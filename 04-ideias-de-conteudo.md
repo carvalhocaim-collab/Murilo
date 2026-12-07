@@ -83,3 +83,11 @@ As pessoas decidem em 1 ou 2 segundos se continuam assistindo. **Comece no momen
 - "Esse jogo custa R$ 20 e me deu mais medo que..."
 
 > **Regra:** se o Short tem uma introdução, corte a introdução.
+
+---
+
+## Banco de ideias
+
+Ideias aprovadas para fazer (o `/ideias` salva aqui).
+
+- 

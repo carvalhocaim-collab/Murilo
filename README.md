@@ -29,6 +29,7 @@ O objetivo é virar uma renda extra no futuro. Até lá, o canal precisa ser div
 4. [**Ideias de conteúdo**](04-ideias-de-conteudo.md): jogos, títulos e formatos de Shorts
 5. [**Plano de 90 dias**](05-plano-90-dias.md): fases, metas e quando mudar algo
 6. [**Monetização**](06-monetizacao.md): requisitos de cada plataforma e o que esperar
+7. [**O Claude no canal**](07-claude-no-canal.md): o que o Claude faz por você (ideias, textos, thumbnails, edição) e como pedir
 
 ### Modelos para usar toda semana
 - [Checklists de live e de Short](modelos/checklists.md)
