@@ -4,6 +4,7 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 
 ## Quem é o criador e como ele joga
 - Nome do canal: **Muhlipe** (cor de destaque: vermelho-sangue `#E0161B`).
+- **Personagem do canal** (cartoon do criador, traço tremido estilo rabisco + contorno branco): cabelo preto cacheado e volumoso caindo na testa, bigode fino, cavanhaque, pele morena, camiseta verde. Expressões prontas: `medo` (olhos em espiral, boca gritando) e `desconfiado` (olhar de lado). Mantenha esse visual em qualquer arte nova.
 - Joga e grava **no PS5** (lives direto do console para o YouTube; clipes salvos no PS5 e baixados no celular pelo PS App).
 - Dia e horário fixo da live: **ainda não definido** (quando definir, atualize aqui e gere a capa de novo com `--selo`).
 - Tem **até 5 horas por semana** para o canal. **Nunca proponha algo que estoure esse tempo** sem dizer o quanto custa e o que sai para caber.
@@ -26,7 +27,8 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 - `modelos/checklists.md`: checklists de live, Short e anúncio
 - `ferramentas/thumbnail.py`: gera thumbnail 1280x720 a partir de um print do jogo
 - `ferramentas/capa_canal.py`: gera a capa do YouTube (2048x1152) e a foto de perfil (800x800)
-- `identidade-visual/`: capa e foto de perfil atuais do canal
+- `ferramentas/personagem/`: desenho do personagem em SVG + `gerar.js` (gera capa e foto de perfil com o personagem; precisa do Playwright)
+- `identidade-visual/`: capas e fotos de perfil do canal (as versões `-personagem` são as principais)
 - `entrada/`: arquivos que o criador envia (prints, clipes)
 - `saida/`: arquivos gerados (ignorados pelo git; entregue ao criador direto na conversa)
 

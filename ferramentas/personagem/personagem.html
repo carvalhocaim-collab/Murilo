@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Personagem do canal</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  svg { display: block; }
+  .pesada { font-family: "Inter Display", "Inter", sans-serif; font-weight: 900; }
+</style>
+</head>
+<body>
+<svg id="arte" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Parâmetros pela URL: ?modo=capa|perfil&nome=MUHLIPE&slogan=...&selo=...&semente=7
+const P = new URLSearchParams(location.search);
+const MODO = P.get("modo") || "capa";
+const NOME = (P.get("nome") || "MUHLIPE").toUpperCase();
+const SLOGAN = (P.get("slogan") ?? "TERROR & TIRO NO PS5").toUpperCase();
+const SELO = (P.get("selo") ?? "LIVES TODA SEMANA").toUpperCase();
+const SEMENTE = parseInt(P.get("semente") || "7", 10);
+
+// Cores do personagem (baseadas na aparência do criador)
+const COR = {
+  pele: "#B5774F", peleSombra: "#99603F", cabelo: "#2c292e", cabeloTextura: "#0c0b0d", cabeloBrilho: "#4a4650",
+  barba: "#171516", camisa: "#4D7A57", camisaSombra: "#3C6145", destaque: "#E0161B",
+  boca: "#5A1420", lingua: "#D4585E", bochecha: "#E0615A", suor: "#9FD8FF",
+};
+const CONTORNO = 9, ARO = 26;
+
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("arte");
+function el(tag, attrs, pai) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  (pai || svg).appendChild(e);
+  return e;
+}
+function aleatorio(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const R = aleatorio(SEMENTE);
+
+// ---------- definições (filtros de traço "feito à mão") ----------
+const defs = el("defs", {});
+defs.innerHTML = `
+  <filter id="tremido" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="${SEMENTE}" result="ruido"/>
+    <feDisplacementMap in="SourceGraphic" in2="ruido" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="tremidoTexto" x="-10%" y="-30%" width="120%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="${SEMENTE + 3}" result="ruido"/>
+    <feDisplacementMap in="SourceGraphic" in2="ruido" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="granulado" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="2" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/>
+  </filter>
+  <pattern id="retícula" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+    <circle cx="8" cy="8" r="3.2" fill="${COR.destaque}"/>
+  </pattern>
+`;
+
+// ---------- personagem ----------
+function desenharPersonagem(pai, expressao, comControle) {
+  const aro = el("g", { filter: "url(#tremido)" }, pai);
+  const corpo = el("g", { filter: "url(#tremido)" }, pai);
+  const rosto = el("g", { filter: "url(#tremido)" }, pai);
+
+  function forma(tag, attrs, estilo, noAro = true) {
+    if (noAro) el(tag, { ...attrs, fill: "#fff", stroke: "#fff", "stroke-width": ARO, "stroke-linejoin": "round" }, aro);
+    return el(tag, { ...attrs, stroke: "#000", "stroke-width": CONTORNO, "stroke-linejoin": "round", "stroke-linecap": "round", ...estilo }, corpo);
+  }
+  const traco = (d, cor = "#000", largura = 7, pai2 = rosto, extra = {}) =>
+    el("path", { d, fill: "none", stroke: cor, "stroke-width": largura, "stroke-linecap": "round", "stroke-linejoin": "round", ...extra }, pai2);
+
+  const rostoD = "M -128 -60 C -132 60 -92 150 -38 176 C -14 186 14 186 38 176 C 92 150 132 60 128 -60 Z";
+
+  // pescoço, camiseta, braços e controle
+  forma("path", { d: "M -40 120 L -42 228 L 42 228 L 40 120 Z" }, { fill: COR.peleSombra });
+  forma("path", { d: "M -50 190 Q 0 240 50 190 C 125 200 192 236 212 330 L 230 760 L -230 760 L -212 330 C -192 236 -125 200 -50 190 Z" }, { fill: COR.camisa });
+  traco("M -150 300 Q -140 380 -150 520", COR.camisaSombra, 10, corpo);
+  traco("M 150 300 Q 140 380 150 520", COR.camisaSombra, 10, corpo);
+  traco("M -50 192 Q 0 242 50 192", "#000", 9, corpo);
+
+  if (comControle) {
+    // braços dobrados: manga verde no ombro, antebraço subindo até o controle
+    const membro = (d, larg, cor) => {
+      el("path", { d, fill: "none", stroke: "#fff", "stroke-width": larg + ARO + 2 * CONTORNO, "stroke-linecap": "round", "stroke-linejoin": "round" }, aro);
+      el("path", { d, fill: "none", stroke: "#000", "stroke-width": larg + 2 * CONTORNO, "stroke-linecap": "round", "stroke-linejoin": "round" }, corpo);
+      el("path", { d, fill: "none", stroke: cor, "stroke-width": larg, "stroke-linecap": "round", "stroke-linejoin": "round" }, corpo);
+    };
+    for (const l of [-1, 1]) {
+      membro(`M ${l * 215} 300 Q ${l * 240} 400 ${l * 232} 488 Q ${l * 200} 430 ${l * 145} 378`, 58, COR.pele);
+      membro(`M ${l * 206} 268 L ${l * 228} 352`, 74, COR.camisa);
+    }
+    forma("path", { d: "M -112 290 C -60 274 60 274 112 290 C 152 300 178 372 152 398 C 130 416 104 398 90 372 L -90 372 C -104 398 -130 416 -152 398 C -178 372 -152 300 -112 290 Z" }, { fill: "#2a2a30" });
+    el("circle", { cx: -45, cy: 338, r: 19, fill: "#4a4a52", stroke: "#000", "stroke-width": 6 }, corpo);
+    el("circle", { cx: 45, cy: 338, r: 19, fill: "#4a4a52", stroke: "#000", "stroke-width": 6 }, corpo);
+    el("path", { d: "M -104 312 h 10 v -10 h 10 v 10 h 10 v 10 h -10 v 10 h -10 v -10 h -10 Z", fill: "#cfcfd6", stroke: "#000", "stroke-width": 4 }, corpo);
+    for (const [x, y] of [[95, 302], [80, 317], [110, 317], [95, 332]])
+      el("circle", { cx: x, cy: y, r: 7, fill: "#cfcfd6", stroke: "#000", "stroke-width": 4 }, corpo);
+    forma("ellipse", { cx: -138, cy: 372, rx: 34, ry: 28, transform: "rotate(-25 -138 372)" }, { fill: COR.pele });
+    forma("ellipse", { cx: 138, cy: 372, rx: 34, ry: 28, transform: "rotate(25 138 372)" }, { fill: COR.pele });
+  }
+
+  // orelhas e rosto
+  forma("ellipse", { cx: -127, cy: 34, rx: 21, ry: 31 }, { fill: COR.pele });
+  forma("ellipse", { cx: 127, cy: 34, rx: 21, ry: 31 }, { fill: COR.pele });
+  forma("path", { d: rostoD }, { fill: COR.pele });
+
+  // cabelo cacheado: uma silhueta só (sem riscos internos), cinza-escuro com cachos em traço preto
+  const cachos = [{ cx: 0, cy: -112, rx: 160, ry: 98 }];
+  for (let i = 0; i <= 11; i++) {
+    const a = (188 + i * 15) * Math.PI / 180;
+    cachos.push({ cx: Math.cos(a) * 158, cy: -104 + Math.sin(a) * 104, r: 42 + R() * 14 });
+  }
+  for (const lado of [-1, 1]) {
+    cachos.push({ cx: lado * 148, cy: -46, r: 42 });
+    cachos.push({ cx: lado * 145, cy: -8, r: 32 });
+  }
+  for (let x = -108; x <= 108; x += 27) cachos.push({ cx: x, cy: -54 + R() * 10, r: 24 + R() * 7 });
+  const desenhaCacho = (c, estilo, pai2) => c.rx
+    ? el("ellipse", { cx: c.cx, cy: c.cy, rx: c.rx, ry: c.ry, ...estilo }, pai2)
+    : el("circle", { cx: c.cx, cy: c.cy, r: c.r, ...estilo }, pai2);
+  for (const c of cachos) desenhaCacho(c, { fill: "#fff", stroke: "#fff", "stroke-width": ARO }, aro);
+  for (const c of cachos) desenhaCacho(c, { fill: "#000", stroke: "#000", "stroke-width": CONTORNO * 2 }, corpo);
+  for (const c of cachos) desenhaCacho(c, { fill: COR.cabelo }, corpo);
+
+  // cachos espalhados por igual dentro da silhueta
+  const dentro = (x, y, margem) => cachos.some(c => c.rx
+    ? ((x - c.cx) / (c.rx - margem)) ** 2 + ((y - c.cy) / (c.ry - margem)) ** 2 < 1
+    : Math.hypot(x - c.cx, y - c.cy) < c.r - margem);
+  const textura = el("g", { fill: "none", "stroke-linecap": "round" }, corpo);
+  for (let y = -270; y < 10; y += 25) {
+    for (let x = -230 + ((y / 25) % 2) * 12; x < 230; x += 27) {
+      const px = x + (R() - 0.5) * 12, py = y + (R() - 0.5) * 10;
+      if (!dentro(px, py, 14)) continue;
+      const r = 7 + R() * 5, C = 2 * Math.PI * r, giro = R() * 360;
+      el("circle", { cx: px, cy: py, r, stroke: COR.cabeloTextura, "stroke-width": 4.5,
+        "stroke-dasharray": `${C * 0.72} ${C}`, transform: `rotate(${giro} ${px} ${py})` }, textura);
+      if (py < -120 && px < 40 && R() < 0.35)
+        el("circle", { cx: px + 3, cy: py - 3, r: r * 0.55, stroke: COR.cabeloBrilho, "stroke-width": 3.5,
+          "stroke-dasharray": `${C * 0.2} ${C}`, transform: `rotate(200 ${px} ${py})` }, textura);
+    }
+  }
+  // mechas cacheadas caindo na testa
+  for (const [x, comp, lado] of [[-78, 26, 1], [-30, 34, -1], [22, 24, 1], [70, 30, -1]]) {
+    const y0 = -32, d = `M ${x} ${y0} q ${lado * 10} ${comp * 0.35} 0 ${comp * 0.6} q ${-lado * 10} ${comp * 0.3} ${lado * 2} ${comp * 0.45} a 6 6 0 1 ${lado > 0 ? 1 : 0} ${lado * 9} -4`;
+    el("path", { d, fill: "none", stroke: "#fff", "stroke-width": 13, "stroke-linecap": "round" }, aro);
+    traco(d, "#000", 6.5, corpo);
+  }
+
+  // ----- expressão -----
+  const clipId = "clipRosto" + Math.floor(R() * 1e6);
+  el("clipPath", { id: clipId }, defs).appendChild(Object.assign(document.createElementNS(NS, "path"), {})).setAttribute("d", rostoD);
+
+  if (expressao === "medo") {
+    // linhas de pavor na testa (mangá)
+    const pavor = el("g", { "clip-path": `url(#${clipId})`, opacity: 0.6 }, rosto);
+    for (let x = -100; x <= 100; x += 13) traco(`M ${x} -30 L ${x + 2} ${-2 + R() * 10}`, "#3b2a55", 4, pavor);
+    // bochechas vermelhas com riscos
+    for (const lado of [-1, 1]) {
+      el("ellipse", { cx: lado * 92, cy: 82, rx: 26, ry: 13, fill: COR.bochecha, opacity: 0.65 }, rosto);
+      for (let k = -1; k <= 1; k++) traco(`M ${lado * 92 + k * 12 - 4} 88 l 8 -12`, "#a8323a", 3);
+    }
+    // olhos arregalados com rabisco em espiral
+    for (const lado of [-1, 1]) {
+      const cx = lado * 55, cy = 30;
+      el("circle", { cx, cy, r: 45, fill: "#fff", stroke: "#000", "stroke-width": 7 }, rosto);
+      let d = "", a = 0, ox = cx + (R() - 0.5) * 6, oy = cy + (R() - 0.5) * 6;
+      for (let i = 0; i < 190; i++) {
+        a += 0.34 + R() * 0.08;
+        const r = 5 + 24 * Math.abs(Math.sin(i * 0.115 + R() * 0.2));
+        ox += (R() - 0.5) * 1.6; oy += (R() - 0.5) * 1.6;
+        d += (i ? "L" : "M") + (ox + Math.cos(a) * r).toFixed(1) + " " + (oy + Math.sin(a) * r).toFixed(1);
+      }
+      traco(d, "#000", 3.2);
+      el("ellipse", { cx: cx - 18, cy: cy - 20, rx: 8, ry: 6, fill: "#fff" }, rosto);
+    }
+    traco("M -12 74 Q 0 84 12 74", "#000", 5);
+    // boca gritando, bigode e cavanhaque
+    el("path", { d: "M -60 150 Q -34 196 0 194 Q 34 196 60 150 Q 34 172 0 170 Q -34 172 -60 150 Z", fill: COR.barba }, rosto);
+    el("path", { d: "M -30 100 Q 0 93 30 100 Q 40 146 20 164 Q 0 174 -20 164 Q -40 146 -30 100 Z", fill: COR.boca, stroke: "#000", "stroke-width": 7, "stroke-linejoin": "round" }, rosto);
+    el("path", { d: "M -24 104 Q 0 98 24 104 L 22 114 Q 0 110 -22 114 Z", fill: "#fff" }, rosto);
+    el("path", { d: "M -17 158 Q 0 140 17 158 Q 0 168 -17 158 Z", fill: COR.lingua }, rosto);
+    traco("M -40 94 Q 0 82 40 94", COR.barba, 9);
+    // gotas de suor e tremedeira
+    for (const [x, y, s] of [[118, -18, 1], [-122, -2, 0.8], [135, 40, 0.7]])
+      el("path", { d: `M ${x} ${y} q ${-12 * s} ${20 * s} 0 ${28 * s} q ${12 * s} ${-8 * s} 0 ${-28 * s} Z`, fill: COR.suor, stroke: "#000", "stroke-width": 4 }, rosto);
+  } else {
+    // olhar desconfiado de lado (pálpebra pesada)
+    for (const lado of [-1, 1]) {
+      const x0 = lado < 0 ? -92 : 18, x1 = lado < 0 ? -18 : 92;
+      el("path", { d: `M ${x0} 24 L ${x1} 24 Q ${x1 - 16} 46 ${(x0 + x1) / 2} 46 Q ${x0 + 12} 44 ${x0} 24 Z`, fill: "#fff", stroke: "#000", "stroke-width": 5 }, rosto);
+      el("circle", { cx: x1 - 15, cy: 33, r: 10.5, fill: "#000" }, rosto);
+      traco(`M ${x0 - 6} 22 L ${x1 + 4} 23`, "#000", 10);
+    }
+    traco("M -92 6 Q -60 4 -26 9", "#000", 8);
+    traco("M 24 2 Q 58 -14 94 -2", "#000", 8);
+    traco("M -10 76 Q 0 84 10 76", "#000", 5);
+    // bigode fino, boca torta e cavanhaque
+    traco("M -36 98 Q 0 88 36 98", COR.barba, 8);
+    traco("M -22 114 Q 4 119 28 108", "#000", 6);
+    el("path", { d: "M -32 138 Q 0 128 32 138 Q 40 176 0 190 Q -40 176 -32 138 Z", fill: COR.barba }, rosto);
+    for (const lado of [-1, 1]) traco(`M ${lado * 104} 104 Q ${lado * 84} 152 ${lado * 40} 176`, COR.barba, 6, rosto, { opacity: 0.8 });
+  }
+}
+
+// ---------- elementos de cenário ----------
+function linhasDeImpacto(pai, cx, cy, rMin, rMax, qtd, raioMascara) {
+  const mId = "m" + Math.floor(R() * 1e6), gId = "g" + Math.floor(R() * 1e6);
+  el("radialGradient", { id: gId, cx, cy, r: raioMascara, gradientUnits: "userSpaceOnUse" }, defs).innerHTML =
+    `<stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>`;
+  el("mask", { id: mId }, defs).innerHTML = `<rect x="-5000" y="-5000" width="10000" height="10000" fill="url(#${gId})"/>`;
+  const g = el("g", { mask: `url(#${mId})` }, pai);
+  for (let i = 0; i < qtd; i++) {
+    const a = R() * Math.PI * 2, w = 0.003 + R() * 0.011, r0 = rMin + R() * (rMax - rMin), r1 = 3000;
+    const pts = [[a, r0], [a - w, r1], [a + w, r1]].map(([ang, r]) => `${(cx + Math.cos(ang) * r).toFixed(1)},${(cy + Math.sin(ang) * r).toFixed(1)}`);
+    el("polygon", { points: pts.join(" "), fill: R() < 0.25 ? "#ffffff" : "#c21a28", opacity: (0.18 + R() * 0.35).toFixed(2) }, g);
+  }
+}
+function fundoEscuro(w, h, cx, cy, raio) {
+  el("rect", { x: 0, y: 0, width: w, height: h, fill: "#0b090b" });
+  const gid = "brilho" + Math.floor(R() * 1e6);
+  el("radialGradient", { id: gid, cx, cy, r: raio, gradientUnits: "userSpaceOnUse" }, defs).innerHTML =
+    `<stop offset="0" stop-color="#7a0f18" stop-opacity="0.95"/><stop offset="0.55" stop-color="#3a070c" stop-opacity="0.7"/><stop offset="1" stop-color="#0b090b" stop-opacity="0"/>`;
+  el("rect", { x: 0, y: 0, width: w, height: h, fill: `url(#${gid})` });
+}
+function interrogacao(x, y, tam, rot, cor = "#fff") {
+  const t = el("text", { x, y, class: "pesada", "font-size": tam, fill: cor, stroke: "#000", "stroke-width": tam * 0.08, "paint-order": "stroke", transform: `rotate(${rot} ${x} ${y})`, filter: "url(#tremidoTexto)" });
+  t.textContent = "?";
+}
+function tremor(x, y, rot, escala = 1) {
+  const g = el("g", { transform: `translate(${x} ${y}) rotate(${rot}) scale(${escala})`, filter: "url(#tremidoTexto)" });
+  for (const dy of [-14, 14]) el("path", { d: `M 0 ${dy} L 46 ${dy}`, stroke: "#fff", "stroke-width": 8, "stroke-linecap": "round" }, g);
+}
+function fantasminha(x, y, s) {
+  const g = el("g", { transform: `translate(${x} ${y}) scale(${s})`, filter: "url(#tremido)" });
+  const d = "M -60 70 L -60 -10 C -60 -60 60 -60 60 -10 L 60 70 L 40 52 L 20 70 L 0 52 L -20 70 L -40 52 Z";
+  el("path", { d, fill: "#000", stroke: "#000", "stroke-width": 26, "stroke-linejoin": "round" }, g);
+  el("path", { d, fill: "#f4f1f4", stroke: "#000", "stroke-width": 9, "stroke-linejoin": "round" }, g);
+  el("ellipse", { cx: -20, cy: -6, rx: 9, ry: 13, fill: "#000" }, g);
+  el("ellipse", { cx: 20, cy: -6, rx: 9, ry: 13, fill: "#000" }, g);
+  el("ellipse", { cx: 0, cy: 28, rx: 9, ry: 12, fill: "#000" }, g);
+}
+function miraRabiscada(x, y, r) {
+  const g = el("g", { transform: `translate(${x} ${y})`, filter: "url(#tremido)", fill: "none", stroke: COR.destaque, "stroke-width": 9, "stroke-linecap": "round" });
+  el("circle", { cx: 0, cy: 0, r }, g);
+  el("circle", { cx: 0, cy: 0, r: r * 0.18, fill: COR.destaque }, g);
+  for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]])
+    el("path", { d: `M ${dx * r * 0.45} ${dy * r * 0.45} L ${dx * r * 1.3} ${dy * r * 1.3}` }, g);
+}
+
+// texto com contorno grosso, sombra vermelha e letras "pulando"
+function titulo(x, y, larguraMax, tamanhoMax) {
+  const g = el("g", { filter: "url(#tremidoTexto)" });
+  const giros = NOME.split("").map((_, i) => [-5, 3, -2, 4, -3, 2, -4, 3][i % 8]).join(" ");
+  const sombra = el("text", { x: x + 11, y: y + 11, "text-anchor": "middle", class: "pesada", fill: COR.destaque, stroke: "#000", "stroke-width": 18, "paint-order": "stroke", "stroke-linejoin": "round", rotate: giros }, g);
+  const frente = el("text", { x, y, "text-anchor": "middle", class: "pesada", fill: "#fff", stroke: "#000", "stroke-width": 18, "paint-order": "stroke", "stroke-linejoin": "round", rotate: giros }, g);
+  sombra.textContent = frente.textContent = NOME;
+  let tam = tamanhoMax;
+  for (; tam > 40; tam -= 2) {
+    frente.setAttribute("font-size", tam); sombra.setAttribute("font-size", tam);
+    frente.setAttribute("letter-spacing", tam * 0.02); sombra.setAttribute("letter-spacing", tam * 0.02);
+    if (frente.getComputedTextLength() <= larguraMax) break;
+  }
+  return tam;
+}
+function selo(cx, cy, texto, rot) {
+  if (!texto) return;
+  const g = el("g", { transform: `rotate(${rot} ${cx} ${cy})`, filter: "url(#tremidoTexto)" });
+  const t = el("text", { x: cx + 20, y: cy + 12, "text-anchor": "middle", class: "pesada", "font-size": 32, "letter-spacing": 5, fill: "#fff" }, g);
+  t.textContent = texto;
+  const w = t.getComputedTextLength() + 92;
+  const ret = el("rect", { x: cx - w / 2, y: cy - 30, width: w, height: 60, rx: 30, fill: COR.destaque, stroke: "#000", "stroke-width": 7 });
+  g.insertBefore(ret, t);
+  el("circle", { cx: cx - w / 2 + 32, cy, r: 9, fill: "#fff", stroke: "#000", "stroke-width": 3 }, g);
+}
+function slogan(cx, y, larguraMax) {
+  if (!SLOGAN) return;
+  const t = el("text", { x: cx, y, "text-anchor": "middle", class: "pesada", "font-size": 40, "letter-spacing": 9, fill: "#fff", stroke: "#000", "stroke-width": 10, "paint-order": "stroke", filter: "url(#tremidoTexto)" });
+  t.textContent = SLOGAN;
+  for (let tam = 40; tam > 18 && t.getComputedTextLength() > larguraMax; tam -= 2) t.setAttribute("font-size", tam);
+}
+
+// ---------- composições ----------
+function capa() {
+  const W = 2048, H = 1152;
+  svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const hx = 655, hy = 585, esc = 0.72; // cabeça dentro da área segura (406–1641 x 407–745)
+  fundoEscuro(W, H, hx, hy, 1100);
+  el("rect", { x: 0, y: 0, width: W, height: H, fill: "url(#retícula)", opacity: 0.07 });
+  linhasDeImpacto(svg, hx, hy, 300, 460, 190, 1250);
+  // rabiscos que aparecem no computador e na TV (fora da área do celular)
+  miraRabiscada(215, 578, 78);
+  fantasminha(1850, 590, 0.95);
+  interrogacao(1735, 520, 90, 14);
+  interrogacao(330, 690, 70, -12, COR.destaque);
+  // personagem
+  const p = el("g", { transform: `translate(${hx} ${hy}) scale(${esc})` });
+  desenharPersonagem(p, "medo", true);
+  tremor(hx - 238, hy - 10, -20); tremor(hx + 188, hy - 10, 20);
+  const exc = el("text", { x: hx + 176, y: hy - 100, class: "pesada", "font-size": 92, fill: COR.destaque, stroke: "#000", "stroke-width": 9, "paint-order": "stroke", transform: `rotate(14 ${hx + 176} ${hy - 100})`, filter: "url(#tremidoTexto)" });
+  exc.textContent = "!!";
+  // textos
+  const tx = 1262;
+  selo(tx, 468, SELO, -3);
+  titulo(tx, 628, 680, 180);
+  slogan(tx, 700, 680);
+  el("rect", { x: 0, y: 0, width: W, height: H, filter: "url(#granulado)" });
+}
+
+function perfil() {
+  const S = 800;
+  svg.setAttribute("width", S); svg.setAttribute("height", S); svg.setAttribute("viewBox", `0 0 ${S} ${S}`);
+  const hx = 400, hy = 468;
+  fundoEscuro(S, S, hx, hy, 520);
+  el("rect", { x: 0, y: 0, width: S, height: S, fill: "url(#retícula)", opacity: 0.08 });
+  linhasDeImpacto(svg, hx, hy, 300, 380, 120, 620);
+  const p = el("g", { transform: `translate(${hx} ${hy}) scale(1.28)` });
+  desenharPersonagem(p, "desconfiado", false);
+  interrogacao(92, 268, 110, -16);
+  interrogacao(668, 232, 84, 12, COR.destaque);
+  el("rect", { x: 0, y: 0, width: S, height: S, filter: "url(#granulado)" });
+}
+
+document.fonts.ready.then(() => {
+  if (MODO === "perfil") perfil(); else capa();
+  window.pronto = true;
+});
+</script>
+</body>
+</html>
