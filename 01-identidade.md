@@ -26,6 +26,8 @@ Pense nessa pessoa quando escolher título, horário e jogo.
 
 ## Nome do canal
 
+> ✅ **Nome escolhido: Muhlipe.** A capa e a foto de perfil estão em [`identidade-visual/`](identidade-visual/). Para gerar de novo (ex.: quando definir o horário da live): `python3 ferramentas/capa_canal.py --nome Muhlipe --selo "LIVE TODA SEXTA • 20H"`
+
 ### Checklist de um bom nome
 - [ ] Fácil de **falar** (alguém consegue indicar em voz alta?)
 - [ ] Fácil de **escrever** (sem números, underline ou letras trocadas, tipo "Gam3r_xX")

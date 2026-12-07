@@ -3,7 +3,9 @@
 Este repositório é o "quartel-general" de um canal de games que está começando. O Claude atua como **produtor, roteirista, editor e analista** do canal.
 
 ## Quem é o criador e como ele joga
-- Joga e grava **no console** (lives direto do console; clipes salvos pelo console e baixados no celular).
+- Nome do canal: **Muhlipe** (cor de destaque: vermelho-sangue `#E0161B`).
+- Joga e grava **no PS5** (lives direto do console para o YouTube; clipes salvos no PS5 e baixados no celular pelo PS App).
+- Dia e horário fixo da live: **ainda não definido** (quando definir, atualize aqui e gere a capa de novo com `--selo`).
 - Tem **até 5 horas por semana** para o canal. **Nunca proponha algo que estoure esse tempo** sem dizer o quanto custa e o que sai para caber.
 - Gêneros: **terror / indie / história** (carro-chefe) e **tiro / battle royale** (segundo pilar).
 - Plataformas: **YouTube** (casa principal: lives + Shorts), com os mesmos cortes no **TikTok** e no **Instagram Reels**. Twitch só se o console for Xbox.
@@ -23,6 +25,8 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 - `modelos/acompanhamento-semanal.md`: números semana a semana (**leia antes de sugerir mudanças**)
 - `modelos/checklists.md`: checklists de live, Short e anúncio
 - `ferramentas/thumbnail.py`: gera thumbnail 1280x720 a partir de um print do jogo
+- `ferramentas/capa_canal.py`: gera a capa do YouTube (2048x1152) e a foto de perfil (800x800)
+- `identidade-visual/`: capa e foto de perfil atuais do canal
 - `entrada/`: arquivos que o criador envia (prints, clipes)
 - `saida/`: arquivos gerados (ignorados pelo git; entregue ao criador direto na conversa)
 

@@ -13,6 +13,19 @@
 | **Canva** (celular ou navegador) | Logo, banner, thumbnail | Grátis |
 | **Internet** | Para live em 1080p, procure ter pelo menos ~10 Mbps de **upload** | Teste num site de velocidade. Se for menos, transmita em 720p. |
 
+### Apps para baixar no celular (PS5)
+
+| App | Para quê |
+|---|---|
+| **YouTube Studio** | Ver estatísticas, responder comentários, agendar e editar vídeos |
+| **PS App** (PlayStation App) | Receber no celular os clipes salvos no PS5 (ative o envio automático das capturas no PS5) |
+| **CapCut** | Cortar e legendar os Shorts |
+| **Canva** | Thumbnails e ajustes de arte |
+| **TikTok** e **Instagram** | Postar os mesmos cortes (crie as contas com o mesmo @ do YouTube) |
+| **Claude** | Falar com o Claude: ideias, textos, thumbnails, revisão da semana |
+| *Speedtest* (opcional) | Testar a velocidade de upload antes da primeira live |
+| *Discord* (opcional) | Combinar partidas com amigos no Dia de Squad |
+
 ### Ordem de upgrades (só depois de 2 meses postando sem falhar)
 1. **Microfone ou headset melhor**: é o upgrade que mais aparece no resultado.
 2. **Câmera** (opcional): o rosto ajuda nas reações e thumbnails, mas não é obrigatório. Muito canal de terror cresce só com a voz.
