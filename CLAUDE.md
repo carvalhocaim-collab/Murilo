@@ -3,7 +3,7 @@
 Este repositório é o "quartel-general" de um canal de games que está começando. O Claude atua como **produtor, roteirista, editor e analista** do canal.
 
 ## Quem é o criador e como ele joga
-- Nome do canal: **Muhlipe** (cor de destaque: vermelho-sangue `#E0161B`).
+- Nome do canal: **Muhlipe** (cor de destaque: vermelho-sangue `#E0161B`; nos Shorts, **rosa `#FF3D9A`** é o destaque da identidade e o vermelho fica para tensão).
 - **Personagem do canal**: é o **desenho oficial** do criador, em `identidade-visual/personagem-desenho.png` (traço de giz de cera grosso e tremido, cores suaves). Cabelo preto cacheado e volumoso caindo na testa, olhar desconfiado de lado, bigode fino, cavanhaque, bochecha rosada, camiseta verde-escura, com "?" e "!!" em volta. **Use sempre esse desenho, não redesenhe o personagem.** Na capa e nos vídeos ele aparece recortado, com contorno branco de adesivo (`personagem-recorte.png`). Se precisar de outra expressão (ex.: com medo), peça ao criador um desenho novo no mesmo estilo.
 - Joga e grava **no PS5** (lives direto do console para o YouTube; clipes salvos no PS5 e baixados no celular pelo PS App).
 - Dia e horário fixo da live: **ainda não definido** (quando definir, atualize aqui e gere a capa de novo com `--selo`).
@@ -25,6 +25,7 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 - `07-claude-no-canal.md`: o que o Claude faz pelo canal e como pedir
 - `modelos/acompanhamento-semanal.md`: números semana a semana (**leia antes de sugerir mudanças**)
 - `modelos/checklists.md`: checklists de live, Short e anúncio
+- `modelos/referencia-shorts.md`: **referência oficial de Shorts** (formato, layout, cores, narrativa em 4 partes). Siga sempre ao editar um Short.
 - `ferramentas/thumbnail.py`: gera thumbnail 1280x720 a partir de um print do jogo
 - `ferramentas/capa_canal.py`: gera a capa do YouTube (2048x1152) e a foto de perfil (800x800)
 - `ferramentas/personagem/`: `recortar.py` (tira o fundo branco do desenho oficial e põe o contorno branco) + `gerar.js` (gera capa e foto de perfil com o desenho; precisa do Playwright). O personagem antigo em SVG continua no `personagem.html` (use `--desenho ""`), mas não é mais o oficial.
