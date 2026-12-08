@@ -36,7 +36,7 @@ Capítulos para a descrição do YouTube:
 ## Comandos
 ```
 python3 ferramentas/video/longo.py gravacao.mp4 projetos/2026-12-07-marvel-rivals/roteiro.json --saida saida/video-longo.mp4 --pasta saida/partes
-python3 ferramentas/video/short.py gravacao.mp4 --inicio 695.5 --fim 744.95 --congelar 1.5 \
+python3 ferramentas/video/short.py gravacao.mp4 --inicio 695.5 --fim 744.8 --congelar 1.5 \
   --texto "0-6.5|FALTAVAM 20 SEGUNDOS PRA ACABAR...||caixa|desce" ... --saida saida/short-1-tempo-extra.mp4
 python3 ferramentas/video/short.py gravacao.mp4 --trechos "1344.5-1373.5,1363-1367@0.5,1396.2-1400.6" --congelar 1.2 ... --saida saida/short-2-emma-frost-sequencia.mp4
 python3 ferramentas/video/short.py gravacao.mp4 --congelar 1.5 \
@@ -48,7 +48,7 @@ O criador achou que as cenas passavam rápido demais. Na versão 2 cada trecho f
 
 | Short | Duração | Textos de cima (na ordem) |
 |---|---|---|
-| 1: tempo extra | ~51 s | FALTAVAM 20 SEGUNDOS PRA ACABAR... / E A ANGELA NO MEIO DA BRIGA / SEGURA... SEGURA... / O RELÓGIO ZEROU... / ...MAS FOI PRO TEMPO EXTRA! / 5 NOCAUTES SEGUIDOS NO TEMPO EXTRA / E NO FINAL... / VITÓRIA NO TEMPO EXTRA! |
+| 1: tempo extra | ~51 s | FALTAVAM 20 SEGUNDOS PRA ACABAR... / E A ANGELA NO MEIO DA BRIGA / SEGURA... SEGURA... / 3... 2... 1... / ZEROU E FOI PRO TEMPO EXTRA! / 5 NOCAUTES SEGUIDOS NO TEMPO EXTRA / E NO FINAL... / VITÓRIA NO TEMPO EXTRA! |
 | 2: caos na ranqueada | ~43 s | QUANDO A RANQUEADA VIRA UM CAOS... / E EU DE EMMA FROST NO MEIO / TIRO, ESCUDO E EXPLOSÃO PRA TODO LADO / AÍ, NO MEIO DA BAGUNÇA... / SEQUÊNCIA DE 5 NOCAUTES! / DE NOVO, EM CÂMERA LENTA / E O PONTO FICOU COM A GENTE |
 | 3: resumo da ranqueada | ~55 s | FIZ 17 ABATES NUMA RANQUEADA / COMEÇOU A BRIGA PELO PONTO... / ABATE DUPLO! / E SEQUÊNCIA DE 5 NOCAUTES / ROUND 1: PONTO NOSSO / ROUND 2 E OS ABATES NÃO PARARAM / UM ATRÁS DO OUTRO... / 2 ROUNDS, 2 PONTOS / VITÓRIA! / 17 ABATES E SÓ 5 MORTES / OURO I E +30 PONTOS NO RANK |
 
