@@ -48,19 +48,19 @@ Qual herói você mais joga no Marvel Rivals? 👇
 
 ---
 
-## Short 1: tempo extra (Angela)
+## Short 1: tempo extra (Angela), ~51 s
 
 **Título:**
 ```
-Faltavam segundos… e foi pro TEMPO EXTRA 😳 #MarvelRivals #PS5
+O relógio zerou… e a partida NÃO acabou 😳 #MarvelRivals #PS5
 ```
 **Legenda TikTok:**
 ```
-Últimos segundos, tempo extra e 5 nocautes seguidos de Angela. Você teria segurado o ponto? #marvelrivals #ps5 #fps #gameplay #angela
+Faltavam 20 segundos, o relógio zerou e foi pro tempo extra. Aí a Angela fez 5 nocautes seguidos. Você aguentaria essa pressão? #marvelrivals #ps5 #gameplay #angela
 ```
 **Legenda Reels:**
 ```
-Faltavam segundos e ainda foi pro tempo extra 😳 5 nocautes seguidos de Angela. Você teria segurado? #marvelrivals #ps5 #fps #gameplay
+O relógio zerou… e a partida não acabou 😳 Tempo extra, 5 nocautes seguidos de Angela e vitória no final. #marvelrivals #ps5 #gameplay
 ```
 **Comentário fixado:**
 ```
@@ -69,40 +69,40 @@ Angela é forte demais ou foi sorte? 👀
 
 ---
 
-## Short 2: sequência de Emma Frost (ranqueada)
+## Short 2: caos na ranqueada (Emma Frost), ~43 s
 
 **Título:**
 ```
-Ranqueada de Emma Frost: SEQUÊNCIA DE 5 NOCAUTES 💎 #MarvelRivals #PS5
+Quando a ranqueada vira um CAOS… 💥 #MarvelRivals #PS5
 ```
 **Legenda TikTok:**
 ```
-Ponto disputado na ranqueada e a Emma Frost resolveu. Forte demais ou é skill? #marvelrivals #emmafrost #ps5 #fps #gameplay
+Tiro, escudo e explosão pra todo lado, e no meio da bagunça saiu uma sequência de 5 nocautes de Emma Frost. Tem replay em câmera lenta! #marvelrivals #emmafrost #ps5 #gameplay
 ```
 **Legenda Reels:**
 ```
-Ranqueada, ponto disputado e eu de Emma Frost 💎 sequência de 5 nocautes! Forte demais ou é skill? #marvelrivals #emmafrost #ps5 #gameplay
+Quando a ranqueada vira um caos 💥 No meio da bagunça, sequência de 5 nocautes de Emma Frost (com replay em câmera lenta). #marvelrivals #emmafrost #ps5 #gameplay
 ```
 **Comentário fixado:**
 ```
-Emma Frost: forte demais ou é skill? Fala aí 👇
+Deu pra entender alguma coisa nessa luta? 😂 Fala aí 👇
 ```
 
 ---
 
-## Short 3: resumo da ranqueada
+## Short 3: resumo da ranqueada, ~55 s
 
 **Título:**
 ```
-Minha ranqueada de Emma Frost: 17 abates e só 5 mortes #MarvelRivals #PS5
+Fiz 17 abates numa ranqueada (olha o rank no final) #MarvelRivals #PS5
 ```
 **Legenda TikTok:**
 ```
-Resumo da ranqueada: 17 abates, 5 mortes, vitória e Ouro I. Qual é o seu rank? #marvelrivals #ps5 #ranqueada #fps #gameplay
+Abate duplo, sequência de 5 nocautes, 2 rounds e 2 pontos. Terminou em vitória com 17 abates, 5 mortes e +30 pontos no Ouro I. Qual é o seu rank? #marvelrivals #ps5 #ranqueada #gameplay
 ```
 **Legenda Reels:**
 ```
-17 abates, 5 mortes e vitória na ranqueada de Emma Frost 💎 Qual é o seu rank? #marvelrivals #ps5 #ranqueada #gameplay
+17 abates, 5 mortes e vitória na ranqueada 💎 +30 pontos no Ouro I. Qual é o seu rank? #marvelrivals #ps5 #ranqueada #gameplay
 ```
 **Comentário fixado:**
 ```
