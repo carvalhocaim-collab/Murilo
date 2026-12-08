@@ -24,10 +24,11 @@ Roteiro em `roteiro.json`. Foram cortados: os ~6 s de tela de morte/renascer dep
 Capítulos para a descrição do YouTube:
 ```
 0:00 Gancho
-0:23 Partida rápida de Angela
-10:18 Ranqueada de Emma Frost
-13:40 Round 2: Capitão América
-18:20 Final
+0:24 Partida rápida de Angela
+10:19 Ranqueada de Emma Frost
+13:41 Round 2: Capitão América
+18:00 Resultado: vitória e Ouro I
+18:21 Final
 ```
 
 ## Comandos

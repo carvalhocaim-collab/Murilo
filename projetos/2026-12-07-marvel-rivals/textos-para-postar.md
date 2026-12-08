@@ -26,10 +26,10 @@ Se curtiu, se inscreve e ativa o sininho para saber das próximas lives.
 Capítulos:
 0:00 Gancho
 0:24 Partida rápida de Angela
-10:18 Ranqueada de Emma Frost
-13:40 Round 2: Capitão América
-17:59 Resultado: vitória e Ouro I
-18:20 Final
+10:19 Ranqueada de Emma Frost
+13:41 Round 2: Capitão América
+18:00 Resultado: vitória e Ouro I
+18:21 Final
 
 #MarvelRivals #PS5 #gameplay
 ```
