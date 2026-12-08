@@ -26,7 +26,7 @@ Pense nessa pessoa quando escolher título, horário e jogo.
 
 ## Nome do canal
 
-> ✅ **Nome escolhido: Muhlipe.** O personagem do canal é o **desenho oficial** do criador ([`identidade-visual/personagem-desenho.png`](identidade-visual/personagem-desenho.png)). O visual do canal é **estilo rabisco**: preto e branco, traço de lápis, papel claro e um toque de rosa suave. A capa e a foto de perfil estão em [`identidade-visual/`](identidade-visual/). Para gerar de novo com outro selo: `node ferramentas/personagem/gerar.js saida --selo "LIVE TODA SEXTA • 20H"`. Se o desenho mudar, recorte de novo antes: `python3 ferramentas/personagem/recortar.py identidade-visual/personagem-desenho.png identidade-visual/personagem-recorte.png`. A versão alternativa, só com texto, é gerada com: `python3 ferramentas/capa_canal.py --nome Muhlipe --selo "LIVE TODA SEXTA • 20H"`
+> ✅ **Nome escolhido: Muhlipe.** O personagem do canal é o **desenho oficial** do criador ([`identidade-visual/personagem-desenho.png`](identidade-visual/personagem-desenho.png)). O visual do canal é **estilo rabisco**: preto e branco, traço de lápis, papel claro e um toque de bege. A capa e a foto de perfil estão em [`identidade-visual/`](identidade-visual/). Para gerar de novo com outro selo: `node ferramentas/personagem/gerar.js saida --selo "LIVE TODA SEXTA • 20H"`. Se o desenho mudar, recorte de novo antes: `python3 ferramentas/personagem/recortar.py identidade-visual/personagem-desenho.png identidade-visual/personagem-recorte.png`. A versão alternativa, só com texto, é gerada com: `python3 ferramentas/capa_canal.py --nome Muhlipe --selo "LIVE TODA SEXTA • 20H"`
 
 ### Checklist de um bom nome
 - [ ] Fácil de **falar** (alguém consegue indicar em voz alta?)

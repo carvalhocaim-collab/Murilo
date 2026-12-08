@@ -13,7 +13,7 @@
 <body>
 <svg id="arte" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
-// Identidade "rabisco": papel claro, traço preto de caneta, cinza clarinho e rosa suave.
+// Identidade "rabisco": papel claro, traço preto de caneta, cinza clarinho e bege.
 // Parâmetros: ?modo=capa|perfil&nome=MUHLIPE&slogan=...&selo=...&desenho=<png recortado>&semente=7
 const P = new URLSearchParams(location.search);
 const MODO = P.get("modo") || "capa";
@@ -22,7 +22,7 @@ const SLOGAN = P.get("slogan") ?? "terror & tiro no PS5";
 const SELO = P.get("selo") ?? "lives toda semana";
 const DESENHO = P.get("desenho") || "";
 const SEMENTE = parseInt(P.get("semente") || "7", 10);
-const COR = { papel: "#f7f5f1", tinta: "#141414", cinza: "#c9c6c2", rosa: "#f5a3bd", rosaForte: "#ee7fa3" };
+const COR = { papel: "#f7f5f1", tinta: "#141414", cinza: "#c9c6c2", bege: "#e6d3b3", begeForte: "#c9ab7c" };
 const DESENHO_LADO = 1254, DESENHO_CX = 445, DESENHO_CY = 640; // centro do rosto no desenho oficial
 
 const NS = "http://www.w3.org/2000/svg";
@@ -81,7 +81,7 @@ function estrela(x, y, s, rot, cor = COR.cinza) {
   const g = grupo(x, y, rot, s);
   traco(g, "M 0 -30 L 8 -8 L 30 0 L 8 8 L 0 30 L -8 8 L -30 0 L -8 -8 Z", cor, 7);
 }
-function coracao(x, y, s, rot, cor = COR.rosa) {
+function coracao(x, y, s, rot, cor = COR.bege) {
   const g = grupo(x, y, rot, s);
   el("path", { d: "M 0 26 C -40 0 -34 -30 -14 -30 C -4 -30 0 -20 0 -16 C 0 -20 4 -30 14 -30 C 34 -30 40 0 0 26 Z", fill: cor }, g);
 }
@@ -106,8 +106,8 @@ function colarDesenho(cx, cy, altura, esmaecer) {
   el("image", attrs);
 }
 
-// mancha rosa feita à mão (atrás da cabeça)
-function mancha(cx, cy, r, cor = COR.rosa, opac = 0.55) {
+// mancha bege feita à mão (atrás da cabeça)
+function mancha(cx, cy, r, cor = COR.bege, opac = 0.9) {
   const pts = [];
   for (let i = 0; i < 14; i++) {
     const a = i / 14 * Math.PI * 2, rr = r * (0.9 + 0.12 * Math.sin(i * 2.3 + SEMENTE));
@@ -125,16 +125,16 @@ function mancha(cx, cy, r, cor = COR.rosa, opac = 0.55) {
 function titulo(x, y, larguraMax, tamMax) {
   const g = el("g", { filter: "url(#lapis)" });
   const giro = NOME.split("").map((_, i) => [-4, 3, -2, 4, -3, 2, -4, 3][i % 8]).join(" ");
-  const sombra = el("text", { x: x + 9, y: y + 9, "text-anchor": "middle", "font-family": "Marcador", fill: COR.rosa, rotate: giro }, g);
+  const sombra = el("text", { x: x + 9, y: y + 9, "text-anchor": "middle", "font-family": "Marcador", fill: COR.begeForte, rotate: giro }, g);
   const frente = el("text", { x, y, "text-anchor": "middle", "font-family": "Marcador", fill: COR.tinta, rotate: giro }, g);
   sombra.textContent = frente.textContent = NOME;
   for (let t = tamMax; t > 40; t -= 2) {
     frente.setAttribute("font-size", t); sombra.setAttribute("font-size", t);
     if (frente.getComputedTextLength() <= larguraMax) break;
   }
-  // sublinhado rabiscado em rosa
+  // sublinhado rabiscado em bege
   const w = Math.min(frente.getComputedTextLength(), larguraMax);
-  traco(g, `M ${x - w / 2 + 10} ${y + 30} C ${x - w / 6} ${y + 22} ${x + w / 6} ${y + 40} ${x + w / 2 - 10} ${y + 26}`, COR.rosaForte, 12);
+  traco(g, `M ${x - w / 2 + 10} ${y + 30} C ${x - w / 6} ${y + 22} ${x + w / 6} ${y + 40} ${x + w / 2 - 10} ${y + 26}`, COR.begeForte, 12);
 }
 function selo(cx, cy, texto, rot) {
   if (!texto) return;
@@ -142,7 +142,7 @@ function selo(cx, cy, texto, rot) {
   const t = el("text", { x: cx + 14, y: cy + 13, "text-anchor": "middle", "font-family": "Caneta", "font-size": 42, fill: COR.tinta }, g);
   t.textContent = texto;
   const w = t.getComputedTextLength() + 80;
-  const r = el("rect", { x: cx - w / 2, y: cy - 32, width: w, height: 64, rx: 32, fill: COR.rosa, stroke: COR.tinta, "stroke-width": 6 });
+  const r = el("rect", { x: cx - w / 2, y: cy - 32, width: w, height: 64, rx: 32, fill: COR.bege, stroke: COR.tinta, "stroke-width": 6 });
   g.insertBefore(r, t);
   el("circle", { cx: cx - w / 2 + 30, cy, r: 9, fill: "#fff", stroke: COR.tinta, "stroke-width": 4 }, g);
 }
@@ -182,7 +182,7 @@ function perfil() {
   const S = 800;
   svg.setAttribute("width", S); svg.setAttribute("height", S); svg.setAttribute("viewBox", `0 0 ${S} ${S}`);
   papel(S, S);
-  mancha(400, 420, 300, COR.rosa, 0.5);
+  mancha(400, 420, 300, COR.bege, 0.85);
   coracao(650, 560, 0.9, 12);
   estrela(150, 600, 0.9, -10);
   colarDesenho(410, 440, 920, [1030, 1130]);
