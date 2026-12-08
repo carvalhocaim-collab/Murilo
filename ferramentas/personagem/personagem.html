@@ -12,13 +12,17 @@
 <body>
 <svg id="arte" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
-// Parâmetros pela URL: ?modo=capa|perfil&nome=MUHLIPE&slogan=...&selo=...&semente=7
+// Parâmetros pela URL: ?modo=capa|perfil&nome=MUHLIPE&slogan=...&selo=...&semente=7&desenho=<arquivo.png>
+// Com "desenho", usa o desenho oficial recortado (identidade-visual/personagem-recorte.png) no lugar do personagem em SVG.
 const P = new URLSearchParams(location.search);
 const MODO = P.get("modo") || "capa";
 const NOME = (P.get("nome") || "MUHLIPE").toUpperCase();
 const SLOGAN = (P.get("slogan") ?? "TERROR & TIRO NO PS5").toUpperCase();
 const SELO = (P.get("selo") ?? "LIVES TODA SEMANA").toUpperCase();
 const SEMENTE = parseInt(P.get("semente") || "7", 10);
+const DESENHO = P.get("desenho") || "";
+// ponto do desenho (em pixels do arquivo de 1254x1254) que fica no centro do rosto
+const DESENHO_LADO = 1254, DESENHO_CX = 445, DESENHO_CY = 640;
 
 // Cores do personagem (baseadas na aparência do criador)
 const COR = {
@@ -212,6 +216,22 @@ function desenharPersonagem(pai, expressao, comControle) {
   }
 }
 
+// desenho oficial: o centro do rosto vai para (cx, cy); "altura" é o tamanho do arquivo inteiro na arte.
+// "esmaecer" = [y0, y1] em pixels do desenho: a parte de baixo some aos poucos entre essas alturas.
+function colarDesenho(cx, cy, altura, esmaecer) {
+  const k = altura / DESENHO_LADO;
+  const attrs = { href: DESENHO, x: cx - DESENHO_CX * k, y: cy - DESENHO_CY * k, width: DESENHO_LADO * k, height: DESENHO_LADO * k };
+  if (esmaecer) {
+    const [y0, y1] = esmaecer.map(y => cy + (y - DESENHO_CY) * k);
+    el("linearGradient", { id: "esmaece", x1: 0, y1: y0, x2: 0, y2: y1, gradientUnits: "userSpaceOnUse" }, defs).innerHTML =
+      `<stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#555"/><stop offset="1" stop-color="#000"/>`;
+    el("mask", { id: "mascaraDesenho", maskUnits: "userSpaceOnUse", x: -5000, y: -5000, width: 10000, height: 10000 }, defs).innerHTML =
+      `<rect x="-5000" y="-5000" width="10000" height="10000" fill="url(#esmaece)"/>`;
+    attrs.mask = "url(#mascaraDesenho)";
+  }
+  el("image", attrs);
+}
+
 // ---------- elementos de cenário ----------
 function linhasDeImpacto(pai, cx, cy, rMin, rMax, qtd, raioMascara) {
   const mId = "m" + Math.floor(R() * 1e6), gId = "g" + Math.floor(R() * 1e6);
@@ -303,11 +323,15 @@ function capa() {
   interrogacao(1735, 520, 90, 14);
   interrogacao(330, 690, 70, -12, COR.destaque);
   // personagem
-  const p = el("g", { transform: `translate(${hx} ${hy}) scale(${esc})` });
-  desenharPersonagem(p, "medo", true);
-  tremor(hx - 238, hy - 10, -20); tremor(hx + 188, hy - 10, 20);
-  const exc = el("text", { x: hx + 176, y: hy - 100, class: "pesada", "font-size": 92, fill: COR.destaque, stroke: "#000", "stroke-width": 9, "paint-order": "stroke", transform: `rotate(14 ${hx + 176} ${hy - 100})`, filter: "url(#tremidoTexto)" });
-  exc.textContent = "!!";
+  if (DESENHO) {
+    colarDesenho(hx - 10, hy + 32, 600, [940, 1150]);
+  } else {
+    const p = el("g", { transform: `translate(${hx} ${hy}) scale(${esc})` });
+    desenharPersonagem(p, "medo", true);
+    tremor(hx - 238, hy - 10, -20); tremor(hx + 188, hy - 10, 20);
+    const exc = el("text", { x: hx + 176, y: hy - 100, class: "pesada", "font-size": 92, fill: COR.destaque, stroke: "#000", "stroke-width": 9, "paint-order": "stroke", transform: `rotate(14 ${hx + 176} ${hy - 100})`, filter: "url(#tremidoTexto)" });
+    exc.textContent = "!!";
+  }
   // textos
   const tx = 1262;
   selo(tx, 468, SELO, -3);
@@ -323,16 +347,27 @@ function perfil() {
   fundoEscuro(S, S, hx, hy, 520);
   el("rect", { x: 0, y: 0, width: S, height: S, fill: "url(#retícula)", opacity: 0.08 });
   linhasDeImpacto(svg, hx, hy, 300, 380, 120, 620);
-  const p = el("g", { transform: `translate(${hx} ${hy}) scale(1.28)` });
-  desenharPersonagem(p, "desconfiado", false);
-  interrogacao(92, 268, 110, -16);
-  interrogacao(668, 232, 84, 12, COR.destaque);
+  if (DESENHO) {
+    colarDesenho(410, 440, 920, [1030, 1130]);
+  } else {
+    const p = el("g", { transform: `translate(${hx} ${hy}) scale(1.28)` });
+    desenharPersonagem(p, "desconfiado", false);
+    interrogacao(92, 268, 110, -16);
+    interrogacao(668, 232, 84, 12, COR.destaque);
+  }
   el("rect", { x: 0, y: 0, width: S, height: S, filter: "url(#granulado)" });
 }
 
-document.fonts.ready.then(() => {
+async function carregarDesenho() {
+  if (!DESENHO) return;
+  const img = new Image();
+  img.src = DESENHO;
+  await img.decode();
+}
+
+Promise.all([document.fonts.ready, carregarDesenho()]).then(() => {
   if (MODO === "perfil") perfil(); else capa();
-  window.pronto = true;
+  requestAnimationFrame(() => requestAnimationFrame(() => { window.pronto = true; }));
 });
 </script>
 </body>

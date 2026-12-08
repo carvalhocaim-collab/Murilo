@@ -1,0 +1,137 @@
+{
+ "descricao": "Marvel Rivals, gravação de 07/12/2026: partida rápida (Angela) + ranqueada (Emma Frost).",
+ "duracao_total_s": 1120.0,
+ "capitulos": [
+  "0:00 Gancho",
+  "0:23 Partida rápida de Angela",
+  "10:18 Ranqueada de Emma Frost",
+  "13:40 Round 2: Capitão América",
+  "18:20 Final"
+ ],
+ "partes": [
+  {
+   "tipo": "trecho",
+   "de": 724,
+   "ate": 744.5,
+   "texto": {
+    "de": 0.2,
+    "ate": 5,
+    "frase": "NESSE VÍDEO: TEMPO EXTRA E 5 NOCAUTES SEGUIDOS",
+    "destaque": "5 NOCAUTES"
+   }
+  },
+  {
+   "tipo": "imagem",
+   "arquivo": "identidade-visual/capa-youtube-personagem.png",
+   "duracao": 3
+  },
+  {
+   "tipo": "trecho",
+   "de": 105,
+   "ate": 186,
+   "capitulo": {
+    "titulo": "Partida 1",
+    "subtitulo": "Partida rápida • Angela"
+   }
+  },
+  {
+   "tipo": "trecho",
+   "de": 192,
+   "ate": 218
+  },
+  {
+   "tipo": "trecho",
+   "de": 224,
+   "ate": 325
+  },
+  {
+   "tipo": "trecho",
+   "de": 331,
+   "ate": 456
+  },
+  {
+   "tipo": "trecho",
+   "de": 462,
+   "ate": 499
+  },
+  {
+   "tipo": "trecho",
+   "de": 505,
+   "ate": 541
+  },
+  {
+   "tipo": "trecho",
+   "de": 547,
+   "ate": 595
+  },
+  {
+   "tipo": "trecho",
+   "de": 601,
+   "ate": 649
+  },
+  {
+   "tipo": "trecho",
+   "de": 655,
+   "ate": 748
+  },
+  {
+   "tipo": "cartela",
+   "titulo": "Partida 2: Ranqueada",
+   "subtitulo": "agora vale ponto • Emma Frost",
+   "duracao": 3
+  },
+  {
+   "tipo": "trecho",
+   "de": 1196,
+   "ate": 1280,
+   "capitulo": {
+    "titulo": "Partida 2",
+    "subtitulo": "Ranqueada • Emma Frost"
+   }
+  },
+  {
+   "tipo": "trecho",
+   "de": 1286,
+   "ate": 1401
+  },
+  {
+   "tipo": "trecho",
+   "de": 1474,
+   "ate": 1563.5,
+   "capitulo": {
+    "titulo": "Round 2",
+    "subtitulo": "Troquei pro Capitão América"
+   }
+  },
+  {
+   "tipo": "trecho",
+   "de": 1569.5,
+   "ate": 1617
+  },
+  {
+   "tipo": "trecho",
+   "de": 1623,
+   "ate": 1697
+  },
+  {
+   "tipo": "trecho",
+   "de": 1703,
+   "ate": 1731
+  },
+  {
+   "tipo": "trecho",
+   "de": 1737,
+   "ate": 1777.5
+  },
+  {
+   "tipo": "trecho",
+   "de": 745,
+   "ate": 765,
+   "fim": {
+    "frase": "VALEU POR ASSISTIR!",
+    "destaque": "VALEU",
+    "sub": "Se inscreve e vem pra live"
+   }
+  }
+ ]
+}

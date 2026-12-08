@@ -1,5 +1,6 @@
 // Gera a capa e a foto de perfil com o personagem do canal.
 // Uso: node ferramentas/personagem/gerar.js [pasta] [--nome MUHLIPE] [--slogan "..."] [--selo "..."] [--semente 7]
+// Usa o desenho oficial (identidade-visual/personagem-recorte.png). Para o personagem antigo em SVG: --desenho ""
 // Precisa do Playwright com Chromium.
 const path = require("path");
 const fs = require("fs");
@@ -8,10 +9,13 @@ const { chromium } = require("playwright");
 const args = process.argv.slice(2);
 const opcoes = {};
 let pasta = "saida";
+const recorte = path.resolve(__dirname, "../../identidade-visual/personagem-recorte.png");
+if (fs.existsSync(recorte)) opcoes.desenho = "file://" + recorte;
 for (let i = 0; i < args.length; i++) {
   if (args[i].startsWith("--")) opcoes[args[i].slice(2)] = args[++i] ?? "";
   else pasta = args[i];
 }
+if (opcoes.desenho && !opcoes.desenho.startsWith("file://")) opcoes.desenho = "file://" + path.resolve(opcoes.desenho);
 
 (async () => {
   fs.mkdirSync(pasta, { recursive: true });

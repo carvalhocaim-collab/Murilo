@@ -4,7 +4,7 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 
 ## Quem é o criador e como ele joga
 - Nome do canal: **Muhlipe** (cor de destaque: vermelho-sangue `#E0161B`).
-- **Personagem do canal** (cartoon do criador, traço tremido estilo rabisco + contorno branco): cabelo preto cacheado e volumoso caindo na testa, bigode fino, cavanhaque, pele morena, camiseta verde. Expressões prontas: `medo` (olhos em espiral, boca gritando) e `desconfiado` (olhar de lado). Mantenha esse visual em qualquer arte nova.
+- **Personagem do canal**: é o **desenho oficial** do criador, em `identidade-visual/personagem-desenho.png` (traço de giz de cera grosso e tremido, cores suaves). Cabelo preto cacheado e volumoso caindo na testa, olhar desconfiado de lado, bigode fino, cavanhaque, bochecha rosada, camiseta verde-escura, com "?" e "!!" em volta. **Use sempre esse desenho, não redesenhe o personagem.** Na capa e nos vídeos ele aparece recortado, com contorno branco de adesivo (`personagem-recorte.png`). Se precisar de outra expressão (ex.: com medo), peça ao criador um desenho novo no mesmo estilo.
 - Joga e grava **no PS5** (lives direto do console para o YouTube; clipes salvos no PS5 e baixados no celular pelo PS App).
 - Dia e horário fixo da live: **ainda não definido** (quando definir, atualize aqui e gere a capa de novo com `--selo`).
 - Tem **até 5 horas por semana** para o canal. **Nunca proponha algo que estoure esse tempo** sem dizer o quanto custa e o que sai para caber.
@@ -27,8 +27,10 @@ Este repositório é o "quartel-general" de um canal de games que está começan
 - `modelos/checklists.md`: checklists de live, Short e anúncio
 - `ferramentas/thumbnail.py`: gera thumbnail 1280x720 a partir de um print do jogo
 - `ferramentas/capa_canal.py`: gera a capa do YouTube (2048x1152) e a foto de perfil (800x800)
-- `ferramentas/personagem/`: desenho do personagem em SVG + `gerar.js` (gera capa e foto de perfil com o personagem; precisa do Playwright)
-- `identidade-visual/`: capas e fotos de perfil do canal (as versões `-personagem` são as principais)
+- `ferramentas/personagem/`: `recortar.py` (tira o fundo branco do desenho oficial e põe o contorno branco) + `gerar.js` (gera capa e foto de perfil com o desenho; precisa do Playwright). O personagem antigo em SVG continua no `personagem.html` (use `--desenho ""`), mas não é mais o oficial.
+- `identidade-visual/`: desenho oficial (`personagem-desenho.png`), o recorte, e as capas e fotos de perfil do canal (as versões `-personagem` são as principais)
+- `ferramentas/video/`: `short.py` (corta um trecho e vira Short vertical), `longo.py` (monta o vídeo longo a partir de um roteiro JSON) e `textos.py` (textos e marca do canal)
+- `projetos/`: roteiros de edição de cada gravação
 - `entrada/`: arquivos que o criador envia (prints, clipes)
 - `saida/`: arquivos gerados (ignorados pelo git; entregue ao criador direto na conversa)
 
