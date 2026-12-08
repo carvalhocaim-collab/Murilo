@@ -22,18 +22,14 @@
 - **Rosa** (`#FF3D9A`) como destaque da identidade Muhlipe.
 - **Vermelho** (`#E0161B`) como destaque ocasional, para tensão e acontecimentos importantes.
 
-## Títulos de cima: chamativos, mas verdadeiros
-O título é o gancho: precisa dar vontade de ver até o fim, não só descrever o vídeo.
+## Título de cima: UMA frase fixa
+Decisão do criador (08/12/2026): **uma frase só, fixa em cima do começo ao fim**. Nada de textos trocando durante o vídeo.
+
+A frase é o gancho: precisa dar vontade de ver até o fim, não só descrever.
 - **Ruim (só descreve):** "COMO FOI MINHA RANQUEADA DE EMMA FROST"
 - **Bom (gancho):** "O RELÓGIO ZEROU... E A PARTIDA NÃO ACABOU", "QUANDO A RANQUEADA VIRA UM CAOS...", "FIZ 17 ABATES NUMA RANQUEADA"
 
-Fórmulas que funcionam:
-1. **Tensão com reticências**: "FALTAVAM 20 SEGUNDOS PRA ACABAR..." (a pessoa fica para ver o que aconteceu).
-2. **Número logo de cara**: "FIZ 17 ABATES NUMA RANQUEADA" (só com número conferido no placar).
-3. **Situação que todo mundo conhece**: "QUANDO A RANQUEADA VIRA UM CAOS..."
-4. **Virada em duas partes**: um texto puxa ("O RELÓGIO ZEROU...") e o seguinte entrega ("...MAS FOI PRO TEMPO EXTRA!").
-
-Frases curtas (até ~6 palavras), uma ideia por texto, trocando a cada fase da história.
+Fórmulas: tensão com reticências, número logo de cara (conferido no placar), situação que todo mundo conhece, ou virada ("ZEROU... E NÃO ACABOU"). Até ~8 palavras, com 1 ou 2 palavras em destaque.
 
 ## Narrativa: o Short conta uma pequena história
 1. **Contexto**: onde estou, o que está em jogo.
@@ -41,7 +37,7 @@ Frases curtas (até ~6 palavras), uma ideia por texto, trocando a cada fase da h
 3. **Momento principal**: a jogada, o susto, a virada.
 4. **Resultado**: vitória, derrota, reação, conclusão.
 
-Use chamadas visuais diferentes conforme a gameplay evolui (faixa colorida no contexto, texto grande no momento principal, faixa no resultado...).
+A história é contada pela própria gameplay e pelos efeitos (zoom, tremor, clarão, câmera lenta), não por textos trocando.
 
 ## Regras
 - **Não repetir sempre os mesmos títulos, efeitos e transições.** Cada Short recebe a edição que combina com a história dele.

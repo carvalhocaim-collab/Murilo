@@ -46,10 +46,12 @@ python3 ferramentas/video/short.py gravacao.mp4 --congelar 1.5 \
 ## Shorts: versão 2 (mais longos)
 O criador achou que as cenas passavam rápido demais. Na versão 2 cada trecho fica mais tempo na tela, o Short 2 ganhou replay em câmera lenta e os finais ficam parados por ~1,5 s.
 
-| Short | Duração | Textos de cima (na ordem) |
+Versão final: **uma frase fixa em cima** (pedido do criador), sem textos trocando.
+
+| Short | Duração | Frase fixa |
 |---|---|---|
-| 1: tempo extra | ~51 s | FALTAVAM 20 SEGUNDOS PRA ACABAR... / E A ANGELA NO MEIO DA BRIGA / SEGURA... SEGURA... / 3... 2... 1... / ZEROU E FOI PRO TEMPO EXTRA! / 5 NOCAUTES SEGUIDOS NO TEMPO EXTRA / E NO FINAL... / VITÓRIA NO TEMPO EXTRA! |
-| 2: caos na ranqueada | ~43 s | QUANDO A RANQUEADA VIRA UM CAOS... / E EU DE EMMA FROST NO MEIO / TIRO, ESCUDO E EXPLOSÃO PRA TODO LADO / AÍ, NO MEIO DA BAGUNÇA... / SEQUÊNCIA DE 5 NOCAUTES! / DE NOVO, EM CÂMERA LENTA / E O PONTO FICOU COM A GENTE |
-| 3: resumo da ranqueada | ~55 s | FIZ 17 ABATES NUMA RANQUEADA / COMEÇOU A BRIGA PELO PONTO... / ABATE DUPLO! / E SEQUÊNCIA DE 5 NOCAUTES / ROUND 1: PONTO NOSSO / ROUND 2 E OS ABATES NÃO PARARAM / UM ATRÁS DO OUTRO... / 2 ROUNDS, 2 PONTOS / VITÓRIA! / 17 ABATES E SÓ 5 MORTES / OURO I E +30 PONTOS NO RANK |
+| 1: tempo extra | ~51 s | O RELÓGIO ZEROU... E A PARTIDA NÃO ACABOU |
+| 2: caos na ranqueada | ~43 s | QUANDO A RANQUEADA VIRA UM CAOS... |
+| 3: resumo da ranqueada | ~55 s | FIZ 17 ABATES NUMA RANQUEADA |
 
 Conferido na tela: o cronômetro em 0:22 aos 11:35 e o TEMPO EXTRA aos 11:57. O banner "SEQUÊNCIA DE 5 NOCAUTES!" aparece aos 12:06, 20:27 e 22:46. A tela "CAPTURADO" do round 1 aparece aos 23:19 e a dos 2 pontos aos 29:13 (sem 3º round, ou seja, 2 a 0). O placar final dá 17/5/2. A tela do rank mostra Ouro I com 14/100 e +30. Evite 29:31 a 29:33, que é a carta de MVP de outro jogador (Mahina_sl), e 12:26 em diante na partida 1, que é o MVP do Valentin53.
