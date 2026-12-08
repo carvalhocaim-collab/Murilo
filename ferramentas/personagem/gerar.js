@@ -1,6 +1,7 @@
 // Gera a capa e a foto de perfil com o personagem do canal.
 // Uso: node ferramentas/personagem/gerar.js [pasta] [--nome MUHLIPE] [--slogan "..."] [--selo "..."] [--semente 7]
-// Usa o desenho oficial (identidade-visual/personagem-recorte.png). Para o personagem antigo em SVG: --desenho ""
+// Usa o desenho oficial (identidade-visual/personagem-recorte.png) no estilo "rabisco" (papel claro, preto e rosa).
+// --estilo vermelho: capa antiga escura/vermelha. --desenho "": personagem antigo em SVG (só no estilo vermelho).
 // Precisa do Playwright com Chromium.
 const path = require("path");
 const fs = require("fs");
@@ -20,7 +21,9 @@ if (opcoes.desenho && !opcoes.desenho.startsWith("file://")) opcoes.desenho = "f
 (async () => {
   fs.mkdirSync(pasta, { recursive: true });
   const browser = await chromium.launch();
-  const html = "file://" + path.resolve(__dirname, "personagem.html");
+  const estilo = opcoes.estilo || "rabisco";
+  delete opcoes.estilo;
+  const html = "file://" + path.resolve(__dirname, estilo === "vermelho" ? "personagem.html" : "rabisco.html");
   const pecas = [
     { modo: "capa", w: 2048, h: 1152, arquivo: "capa-youtube-personagem.png" },
     { modo: "perfil", w: 800, h: 800, arquivo: "foto-perfil-personagem.png" },
