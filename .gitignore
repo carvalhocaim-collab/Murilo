@@ -1,0 +1,7 @@
+# vídeos e projetos de edição não vão para o git
+projetos/
+*.mp4
+*.mov
+*.mkv
+*.wav
+__pycache__/
