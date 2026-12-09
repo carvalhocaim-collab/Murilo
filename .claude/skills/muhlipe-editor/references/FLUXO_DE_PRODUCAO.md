@@ -29,7 +29,7 @@ vídeos não vão para o GitHub.
 | 6 | Áudio | cadeia do GUIA_DE_AUDIO | `render/ep_audio.mp4` | ouvir trecho |
 | 7 | Expressões | `expressoes.csv` + `sobrepor_expressoes.py` | `render/ep_final.mp4` | **sim** (lista antes do render) |
 | 8 | Legendas | transcrição revisada | `ep_final.srt` | opcional |
-| 9 | Capa | `montar_capa.py` (2–3 opções) | `capas/` | **sim** |
+| 9 | Capa | 2 ideias → `briefing_capa.py` → arte (IA/artista) → `montar_capa.py --arte` | `capas/` | **sim** (ideia e arte final) |
 | 10 | Revisão | checklist do GUIA_EDICAO | — | — |
 | 11 | Entrega | — | final + capa + srt (+ pacote CapCut) | — |
 | 12 | Feedback | `notas.md` + "Registro de ajustes" do SKILL.md | regras atualizadas | — |
@@ -104,7 +104,7 @@ aprovação.** No PC do Muhlipe, verificar de novo com `ffmpeg -version` e
 | fundo transparente (alternativa) | rembg (modelo `isnet-anime`) | ❌ | grátis | Python + onnxruntime; modelo ~170 MB | recorta automaticamente; pode errar nos cachos |
 | separar voz do jogo (gravação com 1 faixa) | Demucs | ❌ | grátis | Python + PyTorch (vários GB); lento em CPU | abaixar o jogo mesmo com faixa única |
 | cortes de silêncio automáticos | auto-editor | ❌ | grátis | Python | alternativa pronta ao `cortes.csv`; exporta para Premiere/Resolve, não CapCut |
-| arte nova de capa | artista ou IA de imagem externa | — | varia | referências oficiais + briefing | cenas inéditas com o personagem |
+| ilustração da capa (direção v2) | IA de imagem que aceite referências do personagem, ou artista | ❌ (Claude não gera imagens) | IA: assinatura mensal ou por imagem; artista: por arte (conferir preços atuais) | referências oficiais + briefing do `briefing_capa.py` | capas cinematográficas com o Muhlipe dentro de cada jogo |
 | render rápido | NVENC/QuickSync (placa de vídeo) | não há GPU aqui | grátis | GPU NVIDIA/Intel no PC | render final várias vezes mais rápido |
 
 Prioridade sugerida: (1) PNGs transparentes originais; (2) gravar voz e jogo em

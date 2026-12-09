@@ -1,106 +1,162 @@
-# Direção de capas (thumbnails)
+# Direção de capas (thumbnails) — v2: ilustração cinematográfica
 
-Cada episódio tem uma capa própria, com proposta visual ligada ao jogo e ao momento
-principal do vídeo. O Muhlipe participa da composição de forma natural e sempre no
-estilo das ilustrações oficiais.
+Adotada em 2026-12-09. Substitui a direção anterior ("adesivo sobre quadro da gameplay"),
+que fica só como plano B (ver "Caminhos de produção").
 
-## Princípios
+## Conceito
 
-1. **Um momento, uma ideia.** A capa promete o melhor momento real do episódio.
-   Nada de prometer o que não acontece no vídeo.
-2. **O jogo é reconhecível**: o fundo é um quadro da própria gameplay do episódio
-   (ou arte nova feita para a capa, se aprovada).
-3. **O Muhlipe reage ao que está na cena**: a expressão combina com o momento
-   (chocado com a explosão, irritado com a morte, confiante com o clutch).
-4. **Estilo dos desenhos, não "gamer neon"**: contorno preto grosso, cores chapadas
-   e quentes, cara de adesivo desenhado à mão. Sem brilho neon, glitch, raios ou
-   setas vermelhas genéricas como padrão.
-5. **Lê em tamanho pequeno**: a capa aparece com ~320 px de largura. Conferir sempre
-   o arquivo `_mini.png`.
+Cada capa é uma **ilustração digital cinematográfica** em que o Muhlipe **vive dentro
+do universo do jogo**: personagem integrado ao cenário, iluminação dramática, pose
+expressiva e uma composição que conta o momento do episódio.
 
-## Composição base (1280x720)
+O Muhlipe é o protagonista visual da marca. Ele é **reinterpretado** para cada jogo
+(roupa, pose, luz, acessórios), sem virar outra pessoa.
 
-- Personagem em um lado ocupando ~75–85% da altura, levemente girado (±3°), com
-  contorno de adesivo creme. Pode "sair" da borda de baixo.
-- Texto do outro lado, 2–5 palavras, no máximo 2 linhas, MAIÚSCULAS, branco/creme
-  com contorno preto grosso e sombra deslocada na cor de destaque do tema.
-- Fundo escurecido em degradê atrás do texto para dar leitura, sem esconder o jogo.
-- Selo opcional pequeno no canto (nome do jogo ou número do episódio).
-- Nada importante no canto inferior direito (o YouTube coloca a duração ali).
+**Regra principal:** cada jogo tem uma ambientação própria, mas todas as capas parecem
+do mesmo canal.
 
-## Por jogo
+## O que é fixo e o que muda no Muhlipe
 
-Os temas de `montar_capa.py` mudam só as cores de destaque. O que torna a capa
-"daquele jogo" é a **cena escolhida** e os elementos do universo.
+| Fixo (sempre) | Pode mudar |
+|---|---|
+| cabelo preto, cacheado e volumoso, com cachos soltos fora da silhueta | roupa, uniforme, armadura, acessórios do jogo |
+| óculos retangulares de armação fina e escura, com reflexo nas lentes | pose, ângulo de câmera, enquadramento |
+| pele marrom quente, rubor magenta nas bochechas | iluminação e cor da luz sobre ele |
+| barba rala no queixo e bigode fino | expressão (dentro do que o momento pede) |
+| traços do rosto (formato, nariz, proporções) | sujeira, suor, ferimentos leves, efeitos |
+| verde-oliva como cor-assinatura (detalhe na roupa, quando combinar) | paleta geral da cena |
 
-| Jogo | Cena de fundo | Elementos que combinam | Cores (`--tema`) |
-|---|---|---|---|
-| **GTA** | perseguição, explosão, carro capotado, estrelas de procurado, pôr do sol na cidade | dinheiro, polícia, carros, "WASTED/BUSTED" que aconteceu de verdade no episódio | `gta`: laranja pôr do sol + verde dinheiro |
-| **Marvel Rivals** | luta de equipe, ultimate, herói usado na partida, tela de vitória/derrota | o herói que o Muhlipe jogou, efeitos de poder, clima de HQ | `marvel-rivals`: vermelho + amarelo HQ |
-| **Valorant** | clutch, ace, spike, agente usado, mapa reconhecível | placar real do round, habilidade marcante, a arma da jogada | `valorant`: vermelho + creme |
-| **Outros** | o momento mais reconhecível do jogo | identidade do próprio jogo (paleta, símbolo, cenário) | `padrao`: magenta do rubor + verde da camiseta |
+Os olhos normalmente ficam escondidos pelo reflexo dos óculos; aparecem em reações
+fortes (susto, pavor, choque), por cima ou através das lentes, como na folha de
+expressões. Isso vira um recurso de assinatura do canal.
 
-Para jogos novos: estude 2–3 quadros do episódio, identifique a paleta e o elemento
-mais icônico, e proponha um tema novo (adicione a `TEMAS` em `montar_capa.py`
-depois que o Muhlipe aprovar).
+**Aquiles** (opcional, só quando fizer sentido): sempre igual a
+`assets/REFERENCIAS_ORIGINAIS/aquiles_referencia_oficial.png`: marrom e creme, máscara
+escura, peito/focinho/patas brancos, olhos azuis e faixa branca. Pode estar em cena
+(no ombro, escondido, dormindo, reagindo), mas nunca com a pelagem mudada.
 
-Logos e artes oficiais dos jogos: só use se o Muhlipe fornecer e quiser usar.
-O padrão é o quadro da própria gameplay. Nunca copie capa de outro criador.
+## Linguagem visual (o que a referência de estilo ensina)
 
-## Texto
+Referência: `assets/REFERENCIAS_ESTILO/estilo_cinematografico_01.jpg` (só local, não vai
+para o git). Usar como **inspiração**, nunca copiar a composição, os personagens ou o
+cenário.
 
-- Fala ou reação **real** do episódio, ou uma descrição honesta do momento.
-  Ex.: "ELE NÃO VIU ISSO", "CLUTCH 1v4?", "O PIOR MOTORISTA DE LOS SANTOS".
-- Não repetir o título do vídeo palavra por palavra: título e capa se completam.
-- Fonte atual: Inter Black (pode ser trocada por uma manuscrita em `assets/FONTES/`,
-  que combina mais com as letras dos desenhos).
+- **Profundidade em 3 planos**: algo bem perto da câmera (mão, arma, objeto, desfocado
+  ou cortado pela borda), o personagem no plano médio, a ameaça ou o contexto ao fundo.
+- **Luz com intenção**: uma fonte principal forte e colorida (porta, lanterna, explosão,
+  pôr do sol), contraluz recortando a silhueta, sombras duras e chapadas.
+- **Ameaça ou contexto em silhueta**: o perigo do episódio aparece escuro, com poucos
+  detalhes (olhos brilhando, contorno), e conta a história sem texto.
+- **Perspectiva dinâmica**: câmera inclinada, baixa ou com grande-angular; nada frontal e parado.
+- **Expressão exagerada e legível**: olhos arregalados, gotas de suor, boca tensa.
+- **Paleta limitada**: 2–3 cores dominantes da cena + um acento quente (a pele, o rubor,
+  um objeto vermelho) que puxa o olho para o rosto.
+- **Pintura digital com cel shading**: formas de cor chapadas, pinceladas visíveis nos
+  fundos, contornos suaves; não é foto, não é 3D.
 
-## Como produzir
+O que une todas as capas do canal (assinatura):
 
-**Caminho A: montagem (disponível agora)**
+1. O rosto do Muhlipe é sempre o ponto mais legível da imagem.
+2. Óculos com reflexo + cabelo volumoso formam uma silhueta reconhecível mesmo pequena.
+3. Um toque de verde-oliva e/ou magenta do personagem.
+4. Mesma família de acabamento (pintura cinematográfica), mesma tipografia do título.
+
+## Antes de criar (obrigatório)
+
+1. **Jogo**: qual é.
+2. **Conteúdo**: o que acontece no episódio (transcrição, decupagem, conversa com o Muhlipe).
+3. **Momento principal**: o acontecimento real que a capa promete, **com o minuto em que
+   aparece**. Sem momento verificado, não há capa.
+4. **Papel do Muhlipe**: o que ele é na cena (sobrevivente, piloto de fuga, herói,
+   vítima do bug, atirador no clutch…).
+5. **Cena**: cenário, iluminação, pose, expressão, roupa, se o Aquiles entra.
+6. **Proposta original**: 2 ideias de composição diferentes, descritas em 2–3 linhas,
+   para o Muhlipe escolher antes de produzir.
+
+Não invente acontecimentos. Exagero visual é permitido (é ilustração), mas a situação
+precisa existir no vídeo: se ele fugiu de um inimigo, a capa pode dramatizar a fuga;
+não pode mostrar um chefe que não aparece.
+
+## Por jogo (pontos de partida)
+
+Sugestões iniciais; ajustar ao episódio. O `briefing_capa.py` usa estes valores quando
+nada for informado.
+
+| Jogo | Papel típico do Muhlipe | Cenário | Luz | Roupa |
+|---|---|---|---|---|
+| **GTA** | criminoso/piloto em fuga, vítima do caos | rua de cidade ensolarada com palmeiras, carros, viatura | pôr do sol dourado, contraluz laranja | camisa aberta sobre a camiseta verde-oliva, jaqueta urbana |
+| **Marvel Rivals** | herói em ação no meio da luta | arena destruída, destroços no ar, poderes | luz colorida do poder + contraluz | traje de herói **original** com verde-oliva e magenta, óculos mantidos |
+| **Outlast** | sobrevivente fugindo ou escondido | corredor de hospício, porta entreaberta, ameaça em silhueta | visão noturna verde, lanterna fraca | camiseta verde-oliva suja, câmera filmadora na mão |
+| **Valorant** | agente no clutch | site da spike, fumaça, habilidades | contraluz com partículas | roupa tática com detalhes verde-oliva |
+| **Outros** | o que o episódio pedir | cenário mais reconhecível do jogo | coerente com o clima do jogo | adequada ao universo, com acento verde-oliva |
+
+Personagens oficiais dos jogos podem aparecer como contexto (em silhueta, ao fundo),
+nunca como protagonistas da capa. Não usar logos oficiais dentro da ilustração.
+
+## Formato e texto
+
+- 16:9, entrega em 1280x720 (arte gerada em resolução maior e reduzida).
+- Composição forte e simples: deve funcionar com ~320 px de largura (`_mini.png`).
+- **Texto opcional e curto** (0–4 palavras). A imagem conta a história; o texto só reforça.
+  Nunca gerar texto dentro da ilustração (IA erra letras): aplicar depois com `montar_capa.py`.
+- Deixar um terço da imagem mais calmo para o título, do lado oposto ao Muhlipe.
+- Nada importante no canto inferior direito (duração do vídeo).
+- Nome do gato, quando escrito: **Aquiles**.
+
+## Caminhos de produção
+
+Claude **não gera imagens**. Claude dirige: entende o episódio, propõe a cena, escreve o
+briefing, confere o resultado e finaliza a capa.
+
+**A. IA de imagem com referências** (rápido, menor custo)
+
+1. `scripts/briefing_capa.py --jogo ... --momento "..." --minuto mm:ss --expressao "..." --saida PROJETO/capas/briefing.md`
+2. Usar o prompt do briefing numa ferramenta que aceite **imagens de referência do
+   personagem**, anexando as referências listadas no briefing.
+3. Gerar várias opções, escolher as que passam no checklist de identidade.
+4. Risco principal: a IA "deriva" o personagem (muda rosto, cabelo, tira os óculos).
+   Com o tempo, as capas aprovadas viram referências extras e reduzem a deriva
+   (`assets/THUMBNAILS/`).
+
+**B. Artista** (mais consistente)
+
+Mandar o briefing + referências. Pedir arquivo em camadas (personagem separado do
+fundo), que também pode virar novas expressões para os vídeos.
+
+**C. Montagem** (plano B, quando não houver ilustração a tempo)
+
+`montar_capa.py --video ... --expressao ...`: quadro da gameplay + expressão oficial +
+texto. Não segue a direção v2; usar só como provisório.
+
+**Finalização (A ou B):**
 
 ```bash
-python3 scripts/montar_capa.py --video GRAVACAO.mp4 --tempo 12:34 \
-  --expressao chocado --texto "ELE NÃO|VIU ISSO" --tema gta --selo "GTA" \
-  --lado direita --saida PROJETO/capas/capa_a.jpg
+python3 scripts/montar_capa.py --arte ARTE.png --texto "NÃO OLHA|PRA TRÁS" --lado direita \
+  --saida PROJETO/capas/capa_final.jpg
 ```
 
-Gere **2 ou 3 variações** (outro quadro, outra expressão, outro texto), mostre as três
-lado a lado com as miniaturas, explique a ideia de cada uma e deixe o Muhlipe escolher.
+Ajusta para 1280x720, aplica o título (opcional) e gera `capa_final_mini.png`.
 
-**Caminho B: arte nova (cena desenhada)**
+## Checklist de aprovação
 
-Quando a capa pedir o Muhlipe *dentro* da cena (dirigindo o carro do GTA, com o
-uniforme do herói etc.), isso exige ilustração nova. Claude não gera imagens. As
-opções são:
+Conteúdo
+- [ ] O momento da capa existe no vídeo (minuto anotado no briefing).
+- [ ] A capa não promete nada que o vídeo não entrega.
 
-1. **Artista** (melhor consistência): mandar as referências oficiais + o briefing abaixo.
-2. **IA de imagem externa** com as referências anexadas. Risco: a IA muda o
-   personagem (ex.: já houve uma versão do Aquiles com a pelagem errada). Toda imagem gerada precisa
-   ser conferida com o checklist da IDENTIDADE_VISUAL antes de ser usada.
+Identidade (comparar lado a lado com `muhlipe_perfil.jpg`)
+- [ ] Cabelo preto, cacheado e volumoso.
+- [ ] Óculos retangulares presentes.
+- [ ] Pele marrom quente, barba rala e bigode fino; rosto reconhecível como o Muhlipe.
+- [ ] Se o Aquiles aparece: idêntico à referência oficial.
 
-Briefing / prompt modelo (preencher entre colchetes):
+Arte
+- [ ] Muhlipe integrado ao cenário (luz e sombra da cena caem sobre ele; não parece recortado e colado).
+- [ ] Profundidade, luz dramática, pose expressiva.
+- [ ] Composição original (não copia a referência de estilo nem arte oficial).
+- [ ] Sem texto/logos gerados pela IA, sem mãos ou rostos deformados.
 
-```
-Ilustração 16:9 para capa do YouTube. Personagem: o mesmo das imagens de referência
-anexadas, sem nenhuma alteração: homem de pele marrom quente, cabelo preto
-cacheado e volumoso, óculos retangulares de armação fina com reflexo que esconde os
-olhos, barba rala, camiseta verde-oliva. Estilo idêntico às referências: contorno
-preto grosso com textura de giz, cores chapadas, sombras magenta nas bochechas,
-sem degradê, sem 3D, sem anime, sem neon. Expressão: [expressão do catálogo].
-Cena: [momento real do episódio] no universo de [jogo], com [elementos].
-Deixar o lado [esquerdo/direito] com espaço livre para texto.
-```
+Formato
+- [ ] 1280x720, JPG < 2 MB, leitura clara no `_mini.png`, canto inferior direito livre.
 
-A arte aprovada vai para `assets/THUMBNAILS/` e pode virar referência para as próximas.
-
-## Checklist da capa
-
-- [ ] O momento da capa existe no vídeo.
-- [ ] Personagem fiel às referências (pele, cabelo, óculos, barba, camiseta).
-- [ ] Se o Aquiles aparece, é igual a `aquiles_referencia_oficial.png` (marrom e creme,
-      máscara escura, olhos azuis, faixa branca), nunca a versão preto e branco.
-- [ ] Texto da capa escreve o nome como **Aquiles**.
-- [ ] Texto lê bem no `_mini.png`.
-- [ ] Canto inferior direito livre.
-- [ ] JPG 1280x720 com menos de 2 MB.
+Capa aprovada → copiar para `assets/THUMBNAILS/AAAA-MM-DD_jogo_assunto.jpg` (vira
+referência para as próximas).

@@ -16,9 +16,10 @@ O Muhlipe não usa câmera: a presença dele é a **voz** e o **personagem ilust
 2. **Não invente.** Nada de falas, acontecimentos, placares, kills ou reações que não
    estejam na gravação. Momento, citação ou legenda só entra se foi ouvido/visto
    (transcrição, quadro extraído ou confirmação do Muhlipe). Na dúvida, pergunte.
-3. **Personagens são oficiais.** Use só as artes de `assets/`. Pode redimensionar,
-   emoldurar e posicionar; não pode redesenhar, recolorir nem "corrigir" a aparência.
-   Detalhes em [references/IDENTIDADE_VISUAL.md](references/IDENTIDADE_VISUAL.md).
+3. **Personagens são oficiais.** Nos vídeos, use só as artes de `assets/`: pode
+   redimensionar, emoldurar e posicionar; não pode redesenhar nem recolorir. Nas capas,
+   o Muhlipe é reinterpretado para cada jogo, preservando cabelo, óculos, pele, barba e
+   rosto. Detalhes em [references/IDENTIDADE_VISUAL.md](references/IDENTIDADE_VISUAL.md).
 4. **Gameplay é a protagonista.** Expressões são pontuais e não cobrem a ação.
 5. **Só vídeo longo, 16:9.** Shorts/Reels/TikTok estão fora do escopo desta skill e
    suas diretrizes não devem ser alteradas por ela.
@@ -41,8 +42,10 @@ Detalhado em [references/FLUXO_DE_PRODUCAO.md](references/FLUXO_DE_PRODUCAO.md).
 6. **Expressões**: `expressoes.csv` → `scripts/sobrepor_expressoes.py`. Tempos no
    vídeo JÁ CORTADO. Ver [references/GUIA_EDICAO.md](references/GUIA_EDICAO.md).
 7. **Legendas**: `.srt` revisado; queimado no vídeo ou entregue separado para o CapCut.
-8. **Capa**: 2–3 propostas com `scripts/montar_capa.py`, conferindo a miniatura
-   pequena. Ver [references/DIRECAO_DE_CAPAS.md](references/DIRECAO_DE_CAPAS.md).
+8. **Capa**: ilustração cinematográfica com o Muhlipe dentro do universo do jogo.
+   Verificar o momento real, propor 2 ideias, gerar o briefing (`scripts/briefing_capa.py`),
+   receber a arte (IA ou artista), conferir a identidade e finalizar com
+   `scripts/montar_capa.py --arte`. Ver [references/DIRECAO_DE_CAPAS.md](references/DIRECAO_DE_CAPAS.md).
 9. **Revisão final** (checklist do fluxo) e entrega.
 
 ## Scripts
@@ -54,7 +57,9 @@ Detalhado em [references/FLUXO_DE_PRODUCAO.md](references/FLUXO_DE_PRODUCAO.md).
 | `detectar_momentos.py VIDEO --saida DIR [--faixa N] [--quadros]` | picos de volume e silêncios candidatos |
 | `aplicar_cortes.py GRAV cortes.csv SAIDA [--simular] [--rapido]` | remove, mantém ou acelera trechos |
 | `sobrepor_expressoes.py VIDEO expressoes.csv SAIDA [--rapido]` | coloca as expressões nos tempos indicados |
-| `montar_capa.py --video V --tempo T --expressao X --texto "A\|B" --tema T --saida capa.jpg` | thumbnail 1280x720 + miniatura de conferência |
+| `briefing_capa.py --jogo J --momento "..." --minuto mm:ss --expressao "..." --saida briefing.md` | briefing + prompt da capa ilustrada (exige o momento real) |
+| `montar_capa.py --arte ARTE --texto "A\|B" --lado direita --saida capa.jpg` | finaliza a ilustração: 1280x720, título opcional, miniatura de conferência |
+| `montar_capa.py --video V --tempo T --expressao X --texto "A\|B" --saida capa.jpg` | plano B: quadro da gameplay + expressão oficial + texto |
 | `teste_rapido.py GRAV PASTA --inicio 10:00 --duracao 300` | teste técnico de ponta a ponta num trecho (escolhas automáticas, só para testar) |
 
 Use `--simular` e `--rapido` para testes; render final sem `--rapido`.
@@ -64,7 +69,8 @@ Para comandos ffmpeg avulsos (fade, GIF, conversões), a skill `edicao-de-video`
 
 Verificadas: ffmpeg/ffprobe 6.1, Python 3 + Pillow + numpy, fontes Inter/DejaVu.
 Ainda **não** instaladas e dependentes de aprovação: transcrição (faster-whisper ou
-whisper.cpp), remoção de fundo (rembg), fonte manuscrita. Antes de instalar qualquer
+whisper.cpp), remoção de fundo (rembg), fonte manuscrita. Claude não gera imagens: as
+ilustrações das capas vêm de uma IA de imagem externa ou de um artista. Antes de instalar qualquer
 coisa, apresente dependências, custo, requisitos e benefício (ver
 [references/FLUXO_DE_PRODUCAO.md](references/FLUXO_DE_PRODUCAO.md#ferramentas)).
 
@@ -88,3 +94,6 @@ a decisão com data e atualize o guia correspondente.
   oficial dele é `assets/REFERENCIAS_ORIGINAIS/aquiles_referencia_oficial.png`
   ("ele é exatamente assim"). As expressões oficiais saem desse desenho; a versão
   recolorida da folha antiga foi descartada.
+- 2026-12-09 — Nova direção de capas (v2): ilustração digital cinematográfica com o
+  Muhlipe reinterpretado dentro do universo de cada jogo. Criados `briefing_capa.py` e o
+  modo `--arte` do `montar_capa.py`; a montagem com adesivo virou plano B.

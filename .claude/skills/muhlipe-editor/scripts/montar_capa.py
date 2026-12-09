@@ -1,12 +1,21 @@
 #!/usr/bin/env python3
-"""Monta uma thumbnail 1280x720 com o fundo do jogo + expressão do Muhlipe + texto.
+"""Finaliza ou monta uma thumbnail 1280x720.
 
-Fundo: --fundo IMAGEM  ou  --video VIDEO --tempo 12:34 (pega o quadro da gameplay).
-O personagem é sempre uma arte oficial de assets/ (nunca redesenhada).
+Dois modos:
+  ACABAMENTO (padrão da direção artística): --arte ILUSTRACAO pronta (feita por artista
+    ou IA a partir do briefing). A arte não recebe filtro; o script só ajusta para 16:9,
+    aplica texto opcional e gera a miniatura de conferência.
+  MONTAGEM (plano B / rascunho): fundo da gameplay (--fundo IMAGEM ou --video V --tempo T)
+    + expressão oficial de assets/ (--expressao) + texto.
 
 Uso:
+  montar_capa.py --arte arte_ep12.png --texto "ELE VOLTOU" --lado direita --saida capa.jpg
   montar_capa.py --video ep.mp4 --tempo 05:12 --expressao chocado \
       --texto "NÃO ACREDITO|NISSO" --tema gta --saida capa.jpg [--lado direita] [--selo "GTA V"]
+
+--lado    lado onde está o personagem; o texto vai no lado oposto.
+--sombra  0–255: escurecimento em degradê atrás do texto (padrão: 175 montagem, 110 arte com
+          texto, 0 arte sem texto).
 
 --texto   use | para quebrar a linha. Curto: 2 a 5 palavras.
 --tema    gta | marvel-rivals | valorant | padrao (só muda as cores de destaque)
@@ -24,6 +33,7 @@ TEMAS = {  # (destaque, secundária) — tons quentes e chapados, como os desenh
     "gta": ((242, 165, 65), (62, 124, 89)),
     "marvel-rivals": ((215, 38, 61), (245, 197, 24)),
     "valorant": ((255, 70, 85), (236, 232, 225)),
+    "outlast": ((156, 196, 92), (40, 44, 36)),
     "padrao": ((194, 71, 122), (107, 123, 69)),
 }
 
@@ -73,7 +83,9 @@ def ajustar_texto(linhas, caminho, largura_max, altura_max):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--fundo"); ap.add_argument("--video"); ap.add_argument("--tempo", default="0")
-    ap.add_argument("--expressao", required=True)
+    ap.add_argument("--arte", help="ilustração pronta (modo acabamento)")
+    ap.add_argument("--expressao", help="expressão oficial a sobrepor (modo montagem)")
+    ap.add_argument("--sombra", type=int)
     ap.add_argument("--texto", default="")
     ap.add_argument("--tema", default="padrao", choices=TEMAS)
     ap.add_argument("--lado", default="direita", choices=["direita", "esquerda"], help="lado do personagem")
@@ -84,25 +96,32 @@ def main():
     fonte = a.fonte or fonte_padrao()
 
     with tempfile.TemporaryDirectory() as tmp:
-        if a.fundo:
+        if a.arte:
+            fundo = Image.open(a.arte)
+        elif a.fundo:
             fundo = Image.open(a.fundo)
         elif a.video:
             fundo = Image.open(quadro(a.video, a.tempo, Path(tmp) / "q.jpg"))
         else:
-            sys.exit("Informe --fundo ou --video.")
+            sys.exit("Informe --arte, --fundo ou --video.")
         fundo = cobrir(fundo.convert("RGB"))
-    fundo = ImageEnhance.Contrast(fundo).enhance(1.08)
-    fundo = ImageEnhance.Color(fundo).enhance(1.12).convert("RGBA")
+    if not a.arte:  # quadro de gameplay: leve realce; ilustração pronta não recebe filtro
+        fundo = ImageEnhance.Contrast(fundo).enhance(1.08)
+        fundo = ImageEnhance.Color(fundo).enhance(1.12)
+    fundo = fundo.convert("RGBA")
     lado_texto = "esquerda" if a.lado == "direita" else "direita"
-    sombra = Image.new("RGBA", (W, H), (12, 10, 10, 255)); sombra.putalpha(gradiente(lado_texto))
-    fundo.alpha_composite(sombra)
+    forca = a.sombra if a.sombra is not None else (175 if not a.arte else (110 if a.texto else 0))
+    if forca > 0:
+        sombra = Image.new("RGBA", (W, H), (12, 10, 10, 255)); sombra.putalpha(gradiente(lado_texto, forca))
+        fundo.alpha_composite(sombra)
 
-    # personagem
-    ad = adesivo(achar_expressao(a.expressao), int(H * 0.80))
-    ad = ad.rotate(-3 if a.lado == "direita" else 3, resample=Image.BICUBIC, expand=True)
-    x = W - ad.width + int(ad.width * 0.04) if a.lado == "direita" else -int(ad.width * 0.04)
-    y = H - ad.height + int(H * 0.06)
-    fundo.alpha_composite(ad, (x, y))
+    # personagem (só no modo montagem)
+    if a.expressao:
+        ad = adesivo(achar_expressao(a.expressao), int(H * 0.80))
+        ad = ad.rotate(-3 if a.lado == "direita" else 3, resample=Image.BICUBIC, expand=True)
+        x = W - ad.width + int(ad.width * 0.04) if a.lado == "direita" else -int(ad.width * 0.04)
+        y = H - ad.height + int(H * 0.06)
+        fundo.alpha_composite(ad, (x, y))
 
     # texto
     if a.texto:

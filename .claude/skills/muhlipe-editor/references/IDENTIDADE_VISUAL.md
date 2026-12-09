@@ -98,14 +98,23 @@ Conferência de transparência e aparência: `assets/AQUILES/aquiles_folha_confe
 
 ## O que pode e o que não pode
 
+Há dois usos diferentes do personagem:
+
+**1. Nos vídeos (expressões):** a arte oficial é usada **sem alteração**.
+
 | Pode | Não pode |
 |---|---|
 | redimensionar, girar levemente (±5°), espelhar se o texto da arte não inverter | redesenhar, mudar cor de pele, cabelo, roupa ou óculos |
 | contorno de adesivo creme (`#F6EEDE`), sombra, cartão arredondado | filtros que mudem o estilo (neon, 3D, realista, anime) |
-| combinar uma expressão com o cenário do jogo | colocar o Muhlipe com roupa/arma/acessório que ele não tem na arte |
-| pedir arte nova ao Muhlipe/artista com base nestas regras | gerar arte nova com IA e tratá-la como oficial sem aprovação |
+| posicionar onde não cubra o HUD | inventar uma expressão nova "parecida" |
 
 Espelhar: não espelhe `02_irritado_ha`, `10_entao_ta_bom` nem as artes com texto.
+
+**2. Nas capas (ilustração cinematográfica):** o Muhlipe é **reinterpretado** para o
+universo de cada jogo: roupa, pose, luz e acessórios podem mudar. Cabelo, óculos, pele,
+barba e traços do rosto não. Regras completas em `DIRECAO_DE_CAPAS.md`. Ilustração
+feita por IA ou artista só vale depois de passar no checklist de identidade e ser
+aprovada pelo Muhlipe.
 
 ## Próximos passos para os assets
 
