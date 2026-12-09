@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Coloca as expressões do Muhlipe/Achilles sobre o vídeo nos momentos indicados.
+"""Coloca as expressões do Muhlipe/Aquiles sobre o vídeo nos momentos indicados.
 
 expressoes.csv  (colunas: inicio,fim,expressao[,posicao][,altura])
   expressao : nome ou parte do nome do arquivo em assets/*/expressoes
-              (ex.: chocado, irritado, entao_ta_bom, achilles_01_feliz) ou um caminho .png
+              (ex.: chocado, irritado, entao_ta_bom, aquiles_01_feliz) ou um caminho .png
   posicao   : inf-esq (padrão), inf-dir, sup-esq, sup-dir
   altura    : fração da altura do vídeo (padrão 0.30)
   Tempos em segundos ou HH:MM:SS(.s) / MM:SS(.s), no tempo do vídeo de ENTRADA.

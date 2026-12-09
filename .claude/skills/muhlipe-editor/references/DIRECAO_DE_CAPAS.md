@@ -76,7 +76,7 @@ opções são:
 
 1. **Artista** (melhor consistência): mandar as referências oficiais + o briefing abaixo.
 2. **IA de imagem externa** com as referências anexadas. Risco: a IA muda o
-   personagem (ex.: já houve uma versão do Achilles com a pelagem errada). Toda imagem gerada precisa
+   personagem (ex.: já houve uma versão do Aquiles com a pelagem errada). Toda imagem gerada precisa
    ser conferida com o checklist da IDENTIDADE_VISUAL antes de ser usada.
 
 Briefing / prompt modelo (preencher entre colchetes):
@@ -98,8 +98,9 @@ A arte aprovada vai para `assets/THUMBNAILS/` e pode virar referência para as p
 
 - [ ] O momento da capa existe no vídeo.
 - [ ] Personagem fiel às referências (pele, cabelo, óculos, barba, camiseta).
-- [ ] Se o Achilles aparece, é a versão oficial (marrom e creme, olhos azuis, faixa branca),
-      nunca a preto e branco.
+- [ ] Se o Aquiles aparece, é igual a `aquiles_referencia_oficial.png` (marrom e creme,
+      máscara escura, olhos azuis, faixa branca), nunca a versão preto e branco.
+- [ ] Texto da capa escreve o nome como **Aquiles**.
 - [ ] Texto lê bem no `_mini.png`.
 - [ ] Canto inferior direito livre.
 - [ ] JPG 1280x720 com menos de 2 MB.

@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 
 RAIZ = Path(__file__).resolve().parent.parent
-PASTAS = [RAIZ / "assets/MUHLIPE/expressoes", RAIZ / "assets/ACHILLES/expressoes"]
+PASTAS = [RAIZ / "assets/MUHLIPE/expressoes", RAIZ / "assets/AQUILES/expressoes"]
 CREME = (246, 238, 222, 255)
 
 

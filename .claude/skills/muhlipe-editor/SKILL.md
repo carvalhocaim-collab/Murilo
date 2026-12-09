@@ -1,6 +1,6 @@
 ---
 name: muhlipe-editor
-description: Editor oficial dos vídeos LONGOS (16:9) do canal gamer Muhlipe no YouTube. Analisa gravações de gameplay, aponta momentos, propõe e aplica cortes, trata áudio e legendas, coloca as expressões ilustradas do Muhlipe (o avatar do canal, que substitui a câmera) e do gato Achilles, e monta thumbnails no estilo dos desenhos oficiais. Use sempre que o pedido envolver um episódio, gravação, gameplay, vídeo longo, capa ou thumbnail do canal Muhlipe, ou jogos como GTA, Marvel Rivals e Valorant no contexto do canal, mesmo sem dizer "muhlipe-editor". Não use para Shorts/Reels/TikTok, que seguem outras diretrizes.
+description: Editor oficial dos vídeos LONGOS (16:9) do canal gamer Muhlipe no YouTube. Analisa gravações de gameplay, aponta momentos, propõe e aplica cortes, trata áudio e legendas, coloca as expressões ilustradas do Muhlipe (o avatar do canal, que substitui a câmera) e do gato Aquiles, e monta thumbnails no estilo dos desenhos oficiais. Use sempre que o pedido envolver um episódio, gravação, gameplay, vídeo longo, capa ou thumbnail do canal Muhlipe, ou jogos como GTA, Marvel Rivals e Valorant no contexto do canal, mesmo sem dizer "muhlipe-editor". Não use para Shorts/Reels/TikTok, que seguem outras diretrizes.
 ---
 
 # Muhlipe Editor — vídeos longos
@@ -84,3 +84,7 @@ a decisão com data e atualize o guia correspondente.
 - 2026-12-09 — Achilles corrigido: a aparência oficial é marrom e creme, rosto e orelhas
   marrom-escuros, máscara escura, peito/focinho/patas brancos, olhos azuis e faixa branca
   na testa. A versão preto e branco com olhos pretos foi removida e não deve ser usada.
+- 2026-12-09 — O gato se chama **Aquiles** (pastas e arquivos renomeados). A referência
+  oficial dele é `assets/REFERENCIAS_ORIGINAIS/aquiles_referencia_oficial.png`
+  ("ele é exatamente assim"). As expressões oficiais saem desse desenho; a versão
+  recolorida da folha antiga foi descartada.
