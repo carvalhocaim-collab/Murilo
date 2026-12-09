@@ -81,3 +81,6 @@ mudança de padrão (ritmo, tamanho das expressões, estilo de capa...), registr
 a decisão com data e atualize o guia correspondente.
 
 - 2026-12-09 — v0.1 criada. Ainda não testada com gravação real (só com vídeo sintético).
+- 2026-12-09 — Achilles corrigido: a aparência oficial é marrom e creme, rosto e orelhas
+  marrom-escuros, máscara escura, peito/focinho/patas brancos, olhos azuis e faixa branca
+  na testa. A versão preto e branco com olhos pretos foi removida e não deve ser usada.

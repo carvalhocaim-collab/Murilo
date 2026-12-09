@@ -31,8 +31,9 @@ Estilo do desenho:
 ## Catálogo de expressões
 
 Arquivos em `assets/MUHLIPE/expressoes/`. Os recortes `01`–`10` vêm da folha
-`folha_expressoes_v1.png` e **ainda têm o fundo escuro** (viram "cartão" nos scripts).
-Só `00_confuso_perfil_transparente.png` tem fundo transparente.
+`REFERENCIAS_ORIGINAIS/folha_expressoes_corrigida.png`. `01`–`08` e `10` **ainda têm o
+fundo escuro** (viram "cartão" nos scripts). `00_confuso_perfil_transparente.png` e
+`09_abraco_achilles.png` têm fundo transparente.
 
 | Arquivo | Expressão | Usar quando… |
 |---|---|---|
@@ -45,7 +46,7 @@ Só `00_confuso_perfil_transparente.png` tem fundo transparente.
 | `06_confiante_oculos` | óculos escuros, joinha | jogada boa, "deixa comigo" |
 | `07_estressado` | mãos na cabeça | perdendo, caos, tudo dando errado |
 | `08_espiando` | só cabelo e óculos atrás da mesa | escondido, stealth, depois de vergonha |
-| `09_abraco_achilles_v1` / `_v2` | abraçando o Achilles | momento fofo, fim de episódio, agradecimento |
+| `09_abraco_achilles` | abraçando o Achilles (pelagem corrigida) | momento fofo, fim de episódio, agradecimento |
 | `10_entao_ta_bom` | óculos pixelados, "Então tá bom, né?" | ironia, aceitar a derrota com estilo |
 
 Quando uma fala do Muhlipe pedir uma emoção que não está no catálogo, **não invente
@@ -53,21 +54,46 @@ uma nova arte**: use a mais próxima e anote o pedido em "Expressões faltando" 
 
 ## Achilles (personagem secundário)
 
-O gato do Muhlipe. Deve manter as **características visuais reais** do gato.
+O gato do Muhlipe. Deve manter as **características visuais reais** do gato,
+confirmadas pelo Muhlipe em 2026-12-09.
 
-> ⚠️ **Pendente de confirmação:** as duas referências recebidas mostram o Achilles
-> diferente.
-> - `v1` (folha principal): preto e branco "tuxedo", olhos pretos.
-> - `v2` (`achilles_v2.png`): marrom-escuro (`#6C4938`) e branco (`#ECDFD1`), máscara
->   escura no rosto, **olhos azuis** (`#709BB5`), orelhas rosadas. O traço também é
->   diferente (mais esboçado), parecido com o de uma IA de imagem.
->
-> Até o Muhlipe confirmar qual é a pelagem real (de preferência com uma foto do gato),
-> **não use o Achilles em capas** e prefira a versão que ele indicar nos vídeos.
-> Depois da confirmação, apague a versão errada ou marque-a como "não usar".
+Aparência oficial (não pode mudar):
 
-Arquivos em `assets/ACHILLES/expressoes/`: `v1_01_feliz`, `v1_02_dormindo`,
-`v1_03_curioso`, `v2_01_feliz`, `v2_02_dormindo`, `v2_03_curioso`.
+- Pelagem **marrom e creme** no corpo (`#805C44`, clareando para creme `#ECDFD1`).
+- **Rosto e orelhas marrom-escuros** (`#462D22`), com **máscara escura** no rosto.
+- **Peito, focinho e patas brancos** (`#ECDFD1`).
+- **Olhos azuis** (`#709BB5`).
+- **Faixa branca** no meio da testa descendo até o nariz.
+- Interior das orelhas rosado; nariz rosa.
+
+Estilo: o mesmo do Muhlipe (contorno preto grosso, textura de giz, cores chapadas).
+
+> ⛔ **Versão incorreta, não usar:** Achilles **preto e branco ("tuxedo") com olhos
+> pretos**. Era o gato da primeira folha de expressões. Foi removido dos assets e da
+> folha de referência. Se aparecer em algum material antigo, substitua.
+
+Arquivos oficiais em `assets/ACHILLES/expressoes/` (PNG com fundo transparente):
+
+| Arquivo | Expressão | Usar quando… |
+|---|---|---|
+| `achilles_01_feliz` | olhos fechados, boca aberta, "ACHILLES!", coração | o Achilles aparece/é chamado, alegria |
+| `achilles_02_dormindo` | enrolado dormindo, "zzz", coração | trecho calmo, pausa, fim de sessão longa |
+| `achilles_03_curioso` | olhos azuis arregalados, "?" | algo estranho na tela, "o que foi isso?" |
+
+Como foram feitos: são os desenhos da folha original (mesmo traço do Muhlipe)
+**recoloridos** digitalmente para a pelagem correta, com a faixa branca acrescentada.
+Não são desenhos novos. Quando houver arte refeita à mão pelo artista, ela substitui
+estes arquivos com o mesmo nome.
+
+Alternativa em `assets/ACHILLES/alternativa_traco_esbocado/` (`achilles_b_*`,
+`abraco_achilles_b`): cores corretas, mas traço mais esboçado, diferente do Muhlipe.
+Usar só se o Muhlipe preferir. O `montar_capa.py` e o `sobrepor_expressoes.py` não
+procuram nessa pasta (para usar, passe o caminho do arquivo).
+
+Referências: `REFERENCIAS_ORIGINAIS/achilles_referencia_cores.png` (cores corretas) e
+`assets/ACHILLES/achilles_folha_conferencia.png` (antes/depois e teste de transparência).
+Foto real do gato: **ainda não recebida**. Quando chegar, salvar como
+`REFERENCIAS_ORIGINAIS/achilles_foto.jpg` e conferir as artes contra ela.
 
 ## O que pode e o que não pode
 
@@ -85,7 +111,8 @@ Espelhar: não espelhe `02_irritado_ha`, `10_entao_ta_bom` nem as artes com text
 1. **PNGs transparentes originais**: o ideal é exportar cada expressão do arquivo de
    desenho com fundo transparente e colocá-la em `assets/MUHLIPE/expressoes/` com o
    mesmo nome. Isso melhora muito vídeos e capas.
-2. Confirmar a pelagem do Achilles (acima).
+2. Foto real do Achilles em `REFERENCIAS_ORIGINAIS/achilles_foto.jpg` e, se possível,
+   redesenho à mão das expressões dele com a pelagem correta.
 3. Fonte manuscrita parecida com as letras dos desenhos em `assets/FONTES/`.
 
 ## Expressões faltando

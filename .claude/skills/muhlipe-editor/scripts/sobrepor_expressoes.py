@@ -3,7 +3,7 @@
 
 expressoes.csv  (colunas: inicio,fim,expressao[,posicao][,altura])
   expressao : nome ou parte do nome do arquivo em assets/*/expressoes
-              (ex.: chocado, irritado, entao_ta_bom, v2_01_feliz) ou um caminho .png
+              (ex.: chocado, irritado, entao_ta_bom, achilles_01_feliz) ou um caminho .png
   posicao   : inf-esq (padrão), inf-dir, sup-esq, sup-dir
   altura    : fração da altura do vídeo (padrão 0.30)
   Tempos em segundos ou HH:MM:SS(.s) / MM:SS(.s), no tempo do vídeo de ENTRADA.
