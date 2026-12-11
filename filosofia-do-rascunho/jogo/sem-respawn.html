@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sem respawn</title>
+<meta name="claude:search" content="Jogo de escolhas em texto em que a pessoa vive uma vida inteira em oito turnos, sem escolher onde nasce. No fim, as mesmas escolhas são aplicadas às três origens possíveis e comparadas lado a lado. Visual noturno de uma cidade com morro, torres e ônibus, em tons de lama. Lembra um jogo de decisões, uma simulação de vida ou uma crítica à meritocracia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1d1712;--pan:#2a2119;--line:#43352a;--ink:#f3ebdf;--mut:#bcab95;--red:#e5482f;--sol:#f2c94c;--mud:#b08a4a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+.hero{position:relative;background:#120d0a}
+.hero svg{display:block;width:100%;height:clamp(240px,46vh,440px)}
+.cap{position:absolute;left:max(5vw,16px);top:clamp(18px,4vw,40px);max-width:560px}
+.cap h1{font-size:clamp(40px,7vw,64px);color:var(--ink)}
+.cap p{margin:.4em 0 0;color:var(--mut);font-size:17px;max-width:30em}
+@media(max-width:700px){.hero svg{height:auto}.cap{position:static;padding:18px max(5vw,16px) 0}}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
+@media(max-width:760px){.game{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--pan);border-top:4px solid var(--red);padding:clamp(18px,3vw,32px)}
+.age{color:var(--sol);font-weight:700;margin:0 0 .3em}
+.stage h2{font-size:clamp(30px,4.4vw,44px)}
+.q{font-size:18px;margin:.6em 0 1.2em;max-width:38em}
+.opts{display:grid;gap:10px}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:6px}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:12px 16px;font-weight:600}
+.opt:hover{border-color:var(--sol)}
+.go{background:var(--sol);color:#1d1712;border:0;padding:12px 22px;font-weight:700}
+.go.alt{background:transparent;color:var(--ink);border:1px solid var(--mut)}
+button:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.res p{margin:.5em 0}
+.res .you{font-size:18px}
+.res .world{border-left:3px solid var(--red);padding-left:14px;color:var(--ink)}
+.res .lbl{display:block;color:var(--mut);font-size:14px;font-weight:600}
+.delta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px;margin:.8em 0 1.2em}
+.delta b.up{color:#9bd48a}.delta b.dn{color:#ff8a73}
+.side{background:var(--pan);padding:clamp(16px,2.5vw,26px)}
+.side h3{font-size:24px;margin-bottom:.2em}
+.sp{color:var(--mut);font-size:15px;margin:0 0 1em}
+.bar{margin:10px 0}
+.bar .t{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.bar .t b{color:var(--ink)}
+.track{height:10px;background:var(--bg);border-radius:5px;overflow:hidden}
+.fill{height:100%;background:var(--mud);border-radius:5px;transition:width .5s}
+.fill.s{background:var(--sol)}.fill.h{background:var(--red)}
+.big{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--red)}
+.note{color:var(--mut);font-size:14px}
+.steps{display:flex;gap:4px;margin:14px 0 0}
+.steps i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.steps i.on{background:var(--sol)}
+.intro{max-width:46em}
+.intro h2{font-size:clamp(32px,5vw,48px);margin-bottom:.3em}
+.spawn{font-size:clamp(36px,6vw,58px);color:var(--sol)}
+.end h2{font-size:clamp(34px,5.4vw,52px);max-width:16em}
+.lead{font-size:19px;max-width:40em;margin:.6em 0 1.4em}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px);margin-bottom:1.6em}
+@media(max-width:640px){.cmp{grid-template-columns:minmax(0,1fr)}}
+.col{background:var(--pan);padding:16px 18px;border-top:4px solid var(--line)}
+.col.me{border-top-color:var(--sol)}
+.col h3{font-size:28px}
+.col .who{color:var(--mut);font-size:14px;margin:0 0 .6em}
+.col .tag{color:var(--sol);font-weight:700}
+.coda{border-top:1px solid var(--line);padding-top:1.2em;max-width:44em}
+.coda p{font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1em}
+.picks{color:var(--mut);font-size:15px;padding-left:1.2em}
+footer{color:var(--mut);font-size:14px}
+footer p{max-width:60em}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Cidade à noite: um morro com casas à esquerda, torres no centro com uma cobertura iluminada, um sol fraco atrás da fumaça e um holofote que desenha um ponto de interrogação nas nuvens.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120d0a"/><stop offset="1" stop-color="#5b3a22"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f3ebdf" stop-opacity=".02"/><stop offset="1" stop-color="#f3ebdf" stop-opacity=".16"/></linearGradient>
+<linearGradient id="mud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3522"/><stop offset="1" stop-color="#2a1d13"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#sky)"/>
+<circle cx="900" cy="318" r="64" fill="#f2c94c" opacity=".38"/>
+<rect x="760" y="300" width="300" height="9" fill="#5b3a22" opacity=".8"/>
+<rect x="780" y="322" width="260" height="7" fill="#5b3a22" opacity=".7"/>
+<polygon points="1040,400 760,70 860,58" fill="url(#beam)"/>
+<ellipse cx="808" cy="64" rx="78" ry="30" fill="#f3ebdf" opacity=".16"/>
+<text x="808" y="80" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="800" font-size="46" fill="#120d0a" opacity=".55">?</text>
+<g fill="#3a2b20">
+<rect x="430" y="170" width="70" height="250"/><rect x="640" y="190" width="60" height="230"/><rect x="980" y="210" width="80" height="210"/><rect x="1100" y="180" width="70" height="240"/><rect x="330" y="230" width="60" height="190"/>
+</g>
+<g fill="#2a2018">
+<rect x="500" y="120" width="96" height="300"/><rect x="600" y="230" width="70" height="190"/><rect x="700" y="250" width="90" height="170"/><rect x="1020" y="260" width="110" height="160"/>
+</g>
+<rect x="500" y="108" width="96" height="14" fill="#2a2018"/>
+<rect x="512" y="96" width="72" height="22" fill="#f2c94c" opacity=".9"/>
+<rect x="512" y="114" width="72" height="4" fill="#1d1712" opacity=".5"/>
+<g id="win"></g>
+<path d="M0 230 C120 210 250 240 330 300 C380 340 420 380 440 420 L0 420 Z" fill="#241a13"/>
+<g id="huts"></g>
+<path d="M0 392 C200 378 420 404 640 390 C860 376 1020 402 1200 388 L1200 420 L0 420 Z" fill="url(#mud)"/>
+<path d="M0 392 C200 378 420 404 640 390 C860 376 1020 402 1200 388" fill="none" stroke="#6b4e31" stroke-width="3"/>
+<g transform="translate(820 352)">
+<rect width="150" height="40" rx="6" fill="#c8442e"/><rect y="28" width="150" height="12" rx="4" fill="#8f2f20"/>
+<rect x="10" y="7" width="22" height="14" rx="2" fill="#f3d98a"/><rect x="38" y="7" width="22" height="14" rx="2" fill="#f3d98a"/><rect x="66" y="7" width="22" height="14" rx="2" fill="#f3d98a"/><rect x="94" y="7" width="22" height="14" rx="2" fill="#f3d98a"/><rect x="124" y="7" width="20" height="20" rx="2" fill="#f3d98a"/>
+<circle cx="30" cy="42" r="9" fill="#120d0a"/><circle cx="120" cy="42" r="9" fill="#120d0a"/>
+</g>
+<g font-family="Public Sans, sans-serif" font-size="15" font-weight="600" fill="#e6d9c6">
+<text x="548" y="88" text-anchor="middle">Cobertura</text>
+<text x="745" y="240" text-anchor="middle">Meio do caminho</text>
+<text x="150" y="200" text-anchor="middle">Fim da linha</text>
+<text x="895" y="340" text-anchor="middle">2 ônibus</text>
+</g>
+</svg>
+<div class="cap">
+<h1>Sem respawn</h1>
+<p>Uma vida em oito turnos. Você escolhe o que fazer. Não escolhe onde nasce.</p>
+</div>
+</header>
+
+<main class="band"><div class="wrap" id="app" aria-live="polite">
+<div class="intro">
+<h2>Antes de jogar, uma regra</h2>
+<p class="lead">Neste jogo, como na vida, o ponto de partida é sorteado. Depois disso, cada escolha é sua.</p>
+<button class="go" id="born">Nascer</button>
+</div>
+</div></main>
+
+<footer class="band"><div class="wrap">
+<p>Da <b>Filosofia do Rascunho</b>, versão 0.5. Companheiro dos capítulos 10, 12 e 16 e dos <i>Salmos da Lama</i>.</p>
+<p>Os números do jogo são ilustrativos. A diferença de cerca de 20 anos na idade média de morte entre bairros ricos e periféricos de uma mesma cidade vem do <i>Mapa da Desigualdade</i>, da Rede Nossa São Paulo.</p>
+</div></footer>
+
+<script>
+{
+const SP={
+A:{n:'Cobertura',d:'Você nasceu com 9.999 moedas. Família com patrimônio, bairro arborizado, plano de saúde desde o berço.',p:10,life:82,mult:2,cost:.5,rec:30,conf:3,conf8:0,start:{d:95,e:90,v:60,s:50}},
+B:{n:'Meio do caminho',d:'Pais assalariados, aluguel em dia quase sempre, escola pública razoável e um ônibus por dia.',p:40,life:76,mult:1,cost:1,rec:10,conf:12,conf8:6,start:{d:40,e:75,v:60,s:50}},
+C:{n:'Fim da linha',d:'Periferia, última parada do ônibus. Mãe com dois empregos, rua sem saneamento.',p:50,life:62,mult:.6,cost:1.5,rec:5,conf:25,conf8:20,start:{d:8,e:65,v:60,s:50}}};
+
+const ST=[
+{a:'Infância',ages:'0 a 14 anos',y:15,q:'A escola existe. O caminho até ela é outra história.',o:[
+ {t:'Ir à escola todo dia',r:'Você aprende a ler o mundo.',fx:{e:-10,s:10}},
+ {t:'Ajudar em casa',r:'Você aprende cedo o peso das contas.',fx:{e:-15,d:5,v:10}},
+ {t:'Brincar na rua',r:'Você faz amigos para a vida inteira.',fx:{v:15,s:5,e:-5}}],
+ ev:{A:{t:'Escola bilíngue, natação e aulas de piano. Ninguém pergunta se você quer; pagam.',fx:{s:10,e:5}},
+     B:{t:'Escola pública com professor dedicado e sem professor de física.',fx:{}},
+     C:{t:'A escola fechou vinte dias no ano por causa de tiroteio. Você aprendeu a contar disparos antes de aprender frações.',fx:{s:-10,e:-10}}}},
+{a:'Adolescência',ages:'15 a 19 anos',y:5,q:'Aos 15, todo mundo diz que o futuro depende só de você.',o:[
+ {t:'Estudar para o vestibular',r:'Noites em claro com a apostila.',fx:{e:-20,s:10,v:-5}},
+ {t:'Começar a trabalhar',r:'O primeiro dinheiro é seu.',fx:{d:15,e:-20}},
+ {t:'Viver a juventude',r:'Festas, primeiros amores, a sensação de que o tempo é infinito.',fx:{v:15,s:5,e:-5,d:-5}}],
+ ev:{A:{t:'Cursinho particular pago pelos pais. Seu único trabalho é estudar.',fx:{s:5}},
+     B:{t:'Cursinho à noite, parcelado em doze vezes. O ônibus das 23h é o mais vazio do dia.',fx:{d:-10,e:-5}},
+     C:{t:'Sua mãe adoeceu. A renda da casa agora também é sua, queira ou não.',fx:{d:-10,e:-15,s:-5}}}},
+{a:'Começo da vida adulta',ages:'20 a 27 anos',y:8,q:'Hora de escolher um caminho. As placas apontam para lados diferentes, dependendo de onde você está.',o:[
+ {t:'Fazer faculdade',r:'Quatro anos para "virar alguém", dizem.',fx:{e:-15,s:15,d:-10}},
+ {t:'Aceitar o primeiro emprego',r:'Carteira assinada, se tiver sorte.',fx:{d:15,e:-15,s:-5}},
+ {t:'Empreender por conta própria',r:'Você vira patrão de si mesmo. E empregado também.',fx:{d:10,e:-25,s:5,v:-5}}],
+ ev:{A:{t:'Estágio por indicação de um tio. A vaga nem chegou a ser anunciada.',fx:{d:15,s:5}},
+     B:{t:'Financiamento estudantil: o diploma vem com um boleto de brinde.',fx:{d:-10}},
+     C:{t:'Três horas de ônibus por dia e trabalho sem carteira. Se adoecer, não recebe.',fx:{e:-15,d:-5}}}},
+{a:'Moradia',ages:'28 a 34 anos',y:7,q:'Você precisa de um lugar para morar.',o:[
+ {t:'Financiar uma casa em 360 parcelas',r:'Assinou. O banco agradece pelos próximos trinta anos.',fx:{d:-20,s:10,e:-5}},
+ {t:'Pagar aluguel',r:'Todo mês, um terço do salário vai embora sem virar nada.',fx:{d:-15}},
+ {t:'Continuar com a família',r:'Casa cheia, pouca privacidade, muita companhia.',fx:{v:10,s:-5,d:5}}],
+ ev:{A:{t:'O apartamento veio de herança. A palavra "parcela" não faz parte do seu vocabulário.',fx:{d:20,s:5}},
+     B:{t:'Os juros fazem o preço da casa chegar perto do dobro.',fx:{d:-10}},
+     C:{t:'Na chuva de março, a água entrou em casa. "Área de risco", disse o laudo. Depois.',fx:{d:-15,s:-10,e:-10}}}},
+{a:'Meio do caminho',ages:'35 a 41 anos',y:7,q:'O cansaço chegou. Toda noite você procura uma saída.',o:[
+ {t:'Ouvir música de fone até dormir',r:'Não é para ouvir música. É para não ouvir o navio.',fx:{e:10,v:-5}},
+ {t:'Ligar para um amigo',r:'Uma conversa de verdade. Coisa rara.',fx:{v:15,s:10,e:-5}},
+ {t:'Tentar a sorte no tigrinho',r:'O tigre ruge e promete o que o salário não cumpre.',fx:{d:-15,s:-10,e:-5,v:-10}}],
+ ev:{A:{t:'Trinta dias de férias em outro país. O descanso também é herança.',fx:{e:25,s:10}},
+     B:{t:'O médico disse "burnout" e receitou descanso. O chefe disse "meta".',fx:{e:-15,s:-5}},
+     C:{t:'Jornada dupla, sem férias há seis anos. Folga é o dia em que não aparece bico.',fx:{e:-20,s:-5}}}},
+{a:'Ano de eleição',ages:'42 a 49 anos',y:8,q:'O grupo da família virou campo de batalha.',o:[
+ {t:'Votar em quem promete tudo',r:'Você ganhou um ídolo. Ele não sabe o seu nome.',fx:{s:5,v:-10}},
+ {t:'Pesquisar e fiscalizar',r:'Dá trabalho. Você vira "o chato do grupo".',fx:{e:-10,s:10,v:-5}},
+ {t:'Não votar: são todos iguais',r:'O cínico dorme tranquilo. A lama também.',fx:{s:-10,e:5}}],
+ ev:{A:{t:'Qualquer que seja o resultado, seus impostos continuam leves e seus contatos, poderosos.',fx:{d:5}},
+     B:{t:'A eleição muda o nome no gabinete. Na sua rua, muda o asfalto em setembro.',fx:{}},
+     C:{t:'Cesta básica em ano de eleição. Em janeiro, o posto continua sem médico.',fx:{s:-5}}}},
+{a:'O corpo cobra',ages:'50 a 59 anos',y:10,q:'O corpo começa a apresentar a conta.',o:[
+ {t:'Cuidar da saúde',r:'Exames, caminhada, comida de verdade.',fx:{e:10,d:-10,s:5}},
+ {t:'Trabalhar mais para fechar o mês',r:'Hora extra é hora de vida vendida.',fx:{d:15,e:-20,v:-10,s:-5}},
+ {t:'Cuidar de alguém da família',r:'Você vira a pessoa que segura todo mundo.',fx:{v:15,e:-15,s:5,d:-5}}],
+ ev:{A:{t:'Plano de saúde completo. O exame sai na mesma semana.',fx:{e:10}},
+     B:{t:'Oito meses na fila para um exame.',fx:{e:-10,s:-5}},
+     C:{t:'O posto não tem médico. O pronto-socorro tem fila no corredor.',fx:{e:-20,s:-5}}}},
+{a:'O tempo que resta',ages:'60 anos em diante',y:0,q:'Quanto tempo ainda resta? Ninguém sabe. A estatística do seu CEP desconfia.',o:[
+ {t:'Ensinar o que aprendeu',r:'Alguém vai carregar um pedaço do seu Rascunho.',fx:{s:15,v:10,e:-5}},
+ {t:'Descansar, finalmente',r:'O descanso que devia ter vindo antes.',fx:{e:15,s:5}},
+ {t:'Continuar trabalhando',r:'Porque a aposentadoria não fecha a conta.',fx:{d:10,e:-15,s:-5}}],
+ ev:{A:{t:'Aposentadoria tranquila, viagens, netos na escola bilíngue.',fx:{s:10,e:10}},
+     B:{t:'Aposentadoria apertada. Os remédios comem metade.',fx:{d:-10}},
+     C:{t:'Anos de trabalho sem carteira não contam para a aposentadoria. Aos 62, a média do seu bairro chega antes.',fx:{d:-10,s:-5}}}}];
+
+const K={d:'Dinheiro',e:'Energia',v:'Vínculos',s:'Sol'};
+const clamp=x=>Math.max(0,Math.min(100,Math.round(x)));
+
+function step(sp,s,i,c){
+ const P=SP[sp],st=ST[i],fx=st.o[c].fx,n={...s};
+ for(const k of ['d','e','v','s']){
+  let x=fx[k]||0;
+  if(k==='d'&&x>0)x*=P.mult;
+  if(k==='e'&&x<0)x*=P.cost;
+  if((k==='s'||k==='v')&&x>0&&s.e<30)x*=.5;
+  n[k]+=x;
+ }
+ const ev=st.ev[sp].fx;
+ for(const k in ev)n[k]+=ev[k];
+ n.e+=P.rec;
+ for(const k of ['d','e','v','s'])n[k]=clamp(n[k]);
+ const yrs=i===7?Math.max(0,P.life-60):st.y;
+ const w=i===0?0:(i===7?P.conf8:P.conf);
+ n.h=(s.h||0)+w*yrs*52;
+ return n;
+}
+function sim(sp,ch){let s={...SP[sp].start,h:0};ch.forEach((c,i)=>{s=step(sp,s,i,c)});return s}
+const days=h=>Math.round(h/24);
+
+let S={view:'intro',sp:null,ch:[],i:0};
+const app=document.getElementById('app');
+
+function pick(){let r=Math.random()*100;for(const k of ['A','B','C']){if((r-=SP[k].p)<0)return k}return 'C'}
+
+function bars(s,sp){
+ const rows=['s','v','d','e'].map(k=>`<div class="bar"><div class="t"><span>${K[k]}</span><b>${s[k]}</b></div><div class="track"><div class="fill ${k==='s'?'s':''}" style="width:${s[k]}%"></div></div></div>`).join('');
+ return `<aside class="side"><h3>${SP[sp].n}</h3><p class="sp">Sol é o sentido que você consegue construir.</p>${rows}
+ <div class="bar"><div class="t"><span>Tempo confiscado</span></div><div class="big">${days(s.h).toLocaleString('pt-BR')} dias</div>
+ <p class="note">Horas tomadas por deslocamento, filas, bicos e horas extras: tempo que não foi escolhido.</p></div>
+ <div class="steps">${ST.map((_,k)=>`<i class="${k<S.i||(k===S.i&&S.view==='res')?'on':''}"></i>`).join('')}</div></aside>`;
+}
+
+function cur(){return S.ch.length?sim(S.sp,S.ch):{...SP[S.sp].start,h:0}}
+
+function render(){
+ if(S.view==='intro'){
+  app.innerHTML=`<div class="intro"><h2>Antes de jogar, uma regra</h2><p class="lead">Neste jogo, como na vida, o ponto de partida é sorteado. Depois disso, cada escolha é sua.</p><button class="go" id="born">Nascer</button></div>`;
+ } else if(S.view==='spawn'){
+  const P=SP[S.sp];
+  app.innerHTML=`<div class="intro"><p class="age">Você nasceu em</p><h2 class="spawn">${P.n}</h2><p class="lead">${P.d}</p>
+  <p class="note">Neste jogo, ${P.p} em cada 100 pessoas nascem aqui. Você não escolheu nada disso.</p><div class="row"><button class="go" id="next">Começar a viver</button></div></div>`;
+ } else if(S.view==='stage'){
+  const st=ST[S.i];
+  app.innerHTML=`<div class="game"><section class="stage"><p class="age">${st.ages}</p><h2>${st.a}</h2><p class="q">${st.q}</p>
+  <div class="opts">${st.o.map((o,k)=>`<button class="opt" data-c="${k}">${o.t}</button>`).join('')}</div></section>${bars(cur(),S.sp)}</div>`;
+ } else if(S.view==='res'){
+  const st=ST[S.i],c=S.ch[S.i],before=S.i?sim(S.sp,S.ch.slice(0,S.i)):{...SP[S.sp].start,h:0},after=cur();
+  const dl=['s','v','d','e'].map(k=>{const x=after[k]-before[k];return x?`<span>${K[k]} <b class="${x>0?'up':'dn'}">${x>0?'+':''}${x}</b></span>`:''}).join('');
+  const last=S.i===ST.length-1;
+  app.innerHTML=`<div class="game"><section class="stage res"><p class="age">${st.ages}</p><h2>${st.a}</h2>
+  <p class="you"><span class="lbl">Você escolheu: ${st.o[c].t}</span>${st.o[c].r}</p>
+  <p class="world"><span class="lbl">Enquanto isso, o mundo</span>${st.ev[S.sp].t}</p>
+  <div class="delta">${dl||'<span>Nada mudou. Às vezes, isso já é uma notícia.</span>'}</div>
+  <button class="go" id="next">${last?'Ver como termina':'Seguir para '+ST[S.i+1].ages}</button></section>${bars(after,S.sp)}</div>`;
+ } else {
+  const me=S.sp,R={A:sim('A',S.ch),B:sim('B',S.ch),C:sim('C',S.ch)};
+  const row=(lab,val,max,cls,txt)=>`<div class="bar"><div class="t"><span>${lab}</span><b>${txt}</b></div><div class="track"><div class="fill ${cls}" style="width:${Math.min(100,val/max*100)}%"></div></div></div>`;
+  const cols=['A','B','C'].map(k=>{const s=R[k];return `<div class="col ${k===me?'me':''}"><h3>${SP[k].n}</h3><p class="who">${k===me?'<span class="tag">A sua vida</span>':'Mesmas escolhas, outro berço'}</p>
+   ${row('Anos vividos',SP[k].life,90,'',SP[k].life)}${row('Sol',s.s,100,'s',s.s)}${row('Vínculos',s.v,100,'',s.v)}${row('Dinheiro',s.d,100,'',s.d)}${row('Energia',s.e,100,'',s.e)}
+   ${row('Tempo confiscado',days(s.h),2600,'h',days(s.h).toLocaleString('pt-BR')+' dias')}</div>`}).join('');
+  app.innerHTML=`<div class="end"><p class="age">Fim de jogo</p><h2>Você fez exatamente as mesmas escolhas nas três vidas abaixo.</h2>
+  <p class="lead">Só mudou o lugar onde você nasceu.</p><div class="cmp">${cols}</div>
+  <div class="coda"><p>Quando o rico vence, o chat escreve "mérito". Quando o pobre perde, escreve "noob". Agora você sabe o que o placar estava medindo.</p>
+  <p class="note">Suas escolhas:</p><ol class="picks">${S.ch.map((c,k)=>`<li>${ST[k].a}: ${ST[k].o[c].t}</li>`).join('')}</ol>
+  <p>A lama não é escolha. O que se faz dentro dela, em parte, é. Confundir as duas coisas é a forma mais comum de chamar desigualdade de mérito.</p>
+  <div class="row"><button class="go" id="again">Nascer de novo</button></div>
+  <p class="note">Na vida, não tem respawn.</p></div></div>`;
+ }
+}
+
+function go(v){S.view=v;render();if(v!=='res')app.scrollIntoView({block:'start',behavior:'smooth'})}
+
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='born'||b.id==='again'){S={view:'spawn',sp:pick(),ch:[],i:0};go('spawn');return}
+ if(b.dataset.c!==undefined){S.ch[S.i]=+b.dataset.c;S.ch.length=S.i+1;go('res');return}
+ if(b.id==='next'){
+  if(S.view==='spawn'){S.i=0;go('stage')}
+  else if(S.i<ST.length-1){S.i++;go('stage')}
+  else go('end');
+ }
+});
+
+const hut=document.getElementById('huts'),win=document.getElementById('win');
+let h='';
+for(let k=0;k<26;k++){const x=10+(k*37)%390,y=250+((k*53)%110)+x*.12;const w=26+(k%3)*6;h+=`<rect x="${x}" y="${y}" width="${w}" height="20" fill="${['#5a3f2b','#6b4a31','#4a3423'][k%3]}"/><rect x="${x+6}" y="${y+6}" width="7" height="7" fill="${k%4?'#f3d98a':'#2a1d13'}"/>`}
+hut.innerHTML=h;
+let w='';
+[[430,170,70],[640,190,60],[330,230,60],[600,230,70],[700,250,90],[980,210,80],[1100,180,70],[1020,260,110]].forEach(([x,y,wd],j)=>{for(let r=y+16;r<390;r+=26)for(let c=x+10;c<x+wd-12;c+=20)if((r+c+j)%3===0)w+=`<rect x="${c}" y="${r}" width="9" height="12" fill="#e9c879" opacity=".75"/>`});
+win.innerHTML=w;
+
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>S);
+const start=d=>{if(d&&d.view&&d.view!=='intro'&&d.sp)S=d;render()};
+if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data);
+}
+</script>
+</body>
+</html>
