@@ -83,6 +83,16 @@ O problema não é apoiar um político ou um partido. É entregar a ele a própr
 
 > *"O cidadão escolhe seu representante, mas não deve entregar a ele os olhos com que enxerga o mundo."*
 
+**O voto que deveria proteger.** O voto é, em princípio, o instrumento pelo qual a população protege a si mesma: escolhe quem decide, cobra e substitui quem falha. Quando é exercido por devoção, desinformação, medo ou troca de favores, ele pode se voltar contra quem vota. A ferramenta de proteção vira mais uma forma de a lama se perpetuar — agora com a assinatura de quem sofre com ela.
+
+**A honestidade ridicularizada.** Existe um sintoma ainda mais profundo: a inversão do valor da honestidade. Em muitos ambientes, ser honesto passou a ser visto como ingenuidade, coisa de "otário". A antiga expressão brasileira "levar vantagem em tudo", que ficou conhecida como "Lei de Gérson", resume essa inversão: quem respeita a regra parece perder para quem a contorna.
+
+Formulação do autor: *"Ser honesto se tornou algo patético."*
+
+Quando a honestidade parece ridícula, a corrupção nem precisa de defensores; basta que as pessoas se sintam tolas por resistir a ela. E quem deixa de esperar honestidade de si mesmo deixa também de exigi-la dos representantes.
+
+O devoto e o cínico parecem opostos, mas se encontram no mesmo lugar: um acredita em tudo o que o ídolo diz, o outro não acredita em nada nem em ninguém. Os dois deixam de examinar a realidade. O bezerro de ouro e o "todos são iguais" são duas maneiras de abandonar a mesma responsabilidade.
+
 ### 10.4. O espetáculo da dor
 
 A vida contemporânea é atravessada por um fluxo contínuo de imagens, notícias, vídeos e narrativas que disputam a atenção de cada pessoa. Nesse fluxo, o sofrimento humano pode se tornar entretenimento, mercadoria e instrumento de popularidade.
@@ -107,6 +117,10 @@ Quando a maior parte da energia de uma pessoa é consumida pela sobrevivência, 
 
 **A escassez ocupa a mente.** Pesquisas em economia comportamental, como as de Sendhil Mullainathan e Eldar Shafir, indicam que a falta persistente de recursos captura a atenção: a mente se concentra no problema urgente e sobra menos espaço para planejar o longo prazo, aprender ou imaginar alternativas. Isso dialoga com o que foi dito em 5.1: a privação não elimina a inteligência de ninguém, mas ocupa o espaço onde ela poderia se expandir. **Quem vive na lama não pensa menos; pensa sob pressão.**
 
+**O trabalho que não protege.** Em países como o Brasil, uma parcela enorme da população trabalha na informalidade — cerca de quatro em cada dez trabalhadores, segundo o IBGE —, sem carteira assinada, férias, aposentadoria garantida ou proteção em caso de doença. Muitos trabalham "por conta própria", como autônomos, ambulantes ou por aplicativo, e carregam sozinhos todos os riscos que, em outro arranjo, seriam divididos. O trabalho, que deveria ser uma das bases do Rascunho, vira uma corda bamba. O esgotamento que resulta disso tem nome: a Organização Mundial da Saúde reconhece o *burnout* como um fenômeno ligado às condições de trabalho.
+
+**Os juros que compram a vida a prazo.** Em uma economia com juros muito altos, necessidades comuns se transformam em dívidas longas. Um celular popular, parcelado, pode custar muito mais do que seu preço e parecer uma conquista. A casa própria exige décadas de pagamento — e há quem morra antes de terminar de pagá-la. Nessas condições, o futuro não é apenas incerto: ele já está comprometido antes de chegar. *(Essa relação entre dívida, tempo e morte é desenvolvida no capítulo "O tempo que nos resta".)*
+
 **A desigualdade vivida como fracasso pessoal.** Há ainda um segundo movimento, mais silencioso. A pessoa começa a interpretar suas dificuldades como falhas exclusivamente individuais. Pergunta-se por que não conquistou aquilo que outros conquistaram, sem considerar diferenças de renda, patrimônio, educação, rede de contatos, saúde e ponto de partida.
 
 Uma narrativa social que trata todo sucesso como mérito acaba tratando toda dificuldade como culpa. Michael Sandel chama atenção para esse lado sombrio da meritocracia: se quem venceu mereceu, quem não venceu também "mereceu" — e a desigualdade ganha o peso adicional da humilhação. Byung-Chul Han descreve uma sociedade em que o indivíduo passa a cobrar e explorar a si mesmo, e vive o próprio esgotamento como falha pessoal.
@@ -117,18 +131,45 @@ Retomando a imagem do jogo (capítulo 14): quando alguém começa com 9.999 moed
 
 ### 10.6. A fuga: descanso ou distância
 
-Quando a realidade se torna difícil de suportar, o indivíduo procura maneiras de escapar dela: entretenimento, redes sociais, jogos, consumo, trabalho excessivo, substâncias, comportamentos repetitivos.
+Quando a realidade se torna difícil de suportar, o indivíduo procura maneiras de escapar dela: entretenimento, redes sociais, jogos, música, leitura, consumo, trabalho excessivo, álcool, drogas, comportamentos repetitivos.
 
 Nenhuma dessas atividades é, em si, um problema. Lazer, prazer, descanso e convivência fazem parte do viver — e não do mero sobreviver. Seria cruel exigir que alguém exausto encare a realidade o tempo todo, sem pausa.
 
-A questão é distinguir o **descanso** da **fuga**. Um critério possível *(proposto pelo assistente, ainda não aprovado)*:
+O problema é outro. Em sociedades marcadas pela lama, aquilo que deveria ser descanso e *hobby* muitas vezes virou fuga: um jeito de cada um construir o próprio mundo, a própria saída, o próprio escape.
+
+**Descanso ou fuga.** Um critério possível *(proposto pelo assistente, ainda não aprovado)*:
 
 - O **descanso** devolve a pessoa à própria vida com um pouco mais de força.
 - A **fuga** torna cada vez mais difícil voltar a ela.
 
-Quando uma atividade se torna a única maneira de suportar a existência, ela deixa de ser pausa e se torna distância. O indivíduo para de procurar formas de enfrentar o que o aflige e passa a procurar, continuamente, algo que o faça esquecer. A vida se transforma em uma corrida para longe da realidade — não necessariamente porque a pessoa deseja abandonar a existência, mas porque permanecer em contato com ela se tornou doloroso demais.
+**Até o que é bom pode virar fuga.** Formulação do autor: *"Não é porque é um ato bom que seja livremente bom."*
 
-Aqui a lama exterior encontra as **Sombras Internas** (capítulo 7). A busca por alívio imediato pertence à sombra instintiva; o desejo de abandonar um hábito e a vontade de repeti-lo expressam a sombra contrária. E há um agravante contemporâneo: parte da economia da atenção é projetada justamente para manter as pessoas olhando. A fuga, que nasce de uma necessidade humana, encontra produtos desenhados para que ela nunca termine.
+Leitura, música, estudo, exercício, fé e até o trabalho enriquecem a vida. Mas podem se tornar fuga quando deixam de fazer parte da vida e passam a ser um lugar para se esconder dela. O que define a fuga não é a atividade, e sim **a função que ela passa a ocupar**. A mesma música pode ser descanso em um dia e, em outro, uma parede entre a pessoa e o mundo. Muita gente conhece o hábito de ouvir música "para sair do mundo".
+
+**A escada da fuga** *(proposta do assistente a partir da formulação do autor, ainda não aprovada)*. A passagem costuma acontecer por degraus:
+
+1. **Prazer:** a atividade é escolhida porque é boa.
+2. **Refúgio:** a pessoa recorre a ela quando a realidade pesa.
+3. **Fuga:** recorre a ela para não precisar encarar a realidade.
+4. **Dependência:** já não consegue ficar sem ela; sem ela, o mundo parece insuportável.
+
+Formulação do autor: *"Tudo pode virar abstinência. Só precisa da gota certa."*
+
+A "gota certa" é o momento em que a lama transborda: a perda, a humilhação, o cansaço, a solidão que se acumulam até que uma atividade comum se torne indispensável. A mesma atividade, com uma gota a mais, muda de degrau. A escada não é inevitável nem sempre linear, e a dependência de substâncias tem também uma dimensão biológica (capítulo 5), que vai além do que a filosofia consegue explicar sozinha.
+
+**As drogas e o desejo de "sair daqui".** Ninguém chega às drogas por um único caminho. Há pelo menos três, que muitas vezes se misturam:
+
+- **Influência:** amigos, grupos e redes sociais que normalizam o uso.
+- **Ambiente:** lugares onde as drogas estão disponíveis e as alternativas, não.
+- **Desejo de saída:** a vontade de perder a noção das coisas, parar de sentir, sair do mundo por algumas horas.
+
+O resultado, em muitos casos, é o estado que o autor chama de *"zumbi"*: o corpo presente, a pessoa ausente. É o extremo da fuga: quem fugia da lama já não consegue voltar.
+
+As experiências do psicólogo Bruce Alexander, conhecidas como *Rat Park*, sugeriram que ratos isolados consumiam muito mais morfina do que ratos que viviam em um ambiente rico em convivência e estímulos. Os resultados são debatidos e não foram plenamente confirmados, mas reforçam uma intuição importante: o ambiente pesa. O médico Gabor Maté resume a mudança de perspectiva: a pergunta não deveria ser apenas "por que o vício?", mas "por que a dor?". Isso não elimina a responsabilidade de ninguém, mas muda o que é preciso fazer: combater a fuga exige também tornar a realidade menos insuportável.
+
+**Fuga não é o mesmo que ferida.** Depressão e *burnout* costumam ser listados ao lado das fugas, mas são outra coisa. A fuga é um movimento, ainda que nem sempre plenamente escolhido, para longe da realidade. A depressão e o *burnout* são condições — feridas, adoecimentos — que podem resultar da lama prolongada, mas também de fatores biológicos e da história pessoal. Ninguém "foge para a depressão"; cai nela. A distinção importa: uma fuga pode ser revista por quem a pratica; uma ferida precisa de cuidado e tratamento, não apenas de força de vontade.
+
+**As Sombras e a economia da atenção.** Aqui a lama exterior encontra as **Sombras Internas** (capítulo 7). A busca por alívio imediato pertence à sombra instintiva; o desejo de abandonar um hábito e a vontade de repeti-lo expressam a sombra contrária. E há um agravante contemporâneo: parte da economia da atenção é projetada justamente para manter as pessoas olhando. A fuga, que nasce de uma necessidade humana, encontra produtos desenhados para que ela nunca termine.
 
 ### 10.7. Sozinho entre muitos
 
@@ -188,7 +229,11 @@ A filosofia afirma o contrário:
 
 **A realidade pode limitar possibilidades, mas não determina o valor humano.** A lama pode cobrir os pés, as mãos, até o rosto. Não alcança aquilo que faz de alguém uma pessoa.
 
-Quando surgem o vazio emocional persistente, a sensação de que o fim se aproxima ou pensamentos sobre a morte, isso não deve ser romantizado como lucidez filosófica, nem tratado como a conclusão lógica de uma análise da sociedade. É sofrimento — e sofrimento merece acolhimento, companhia e cuidado.
+É preciso distinguir duas experiências que costumam ser confundidas quando se fala da morte.
+
+A primeira é a **consciência da finitude**: perceber que a vida é curta, que boa parte dela está sendo consumida pela sobrevivência, e sentir medo de morrer sem ter vivido. É uma inquietação filosófica legítima, talvez uma das mais antigas, e é desenvolvida no capítulo "O tempo que nos resta".
+
+A segunda é o **desejo de não existir**: o vazio persistente, a sensação de que o fim seria um alívio. Isso não deve ser romantizado como lucidez filosófica, nem tratado como a conclusão lógica de uma análise da sociedade. É sofrimento, e sofrimento merece acolhimento, companhia e cuidado.
 
 A filosofia pode ajudar a interpretar a existência. Não substitui o cuidado necessário para preservá-la.
 
@@ -251,6 +296,11 @@ E sobreviver não deveria ser o limite das possibilidades humanas.
 | Distinção conhecer / acostumar-se / estranhar | Proposta do assistente, ainda não aprovada |
 | Indignação descartável | Proposta do assistente, ainda não aprovada |
 | Distinção descanso / fuga | Proposta do assistente, ainda não aprovada |
+| "Não é porque é um ato bom que seja livremente bom" | Formulação do autor (10.6) |
+| "Tudo pode virar abstinência; só precisa da gota certa" | Formulação do autor (10.6) |
+| Escada da fuga (prazer, refúgio, fuga, dependência) | Proposta do assistente a partir do autor, ainda não aprovada |
+| Distinção fuga / ferida | Proposta do assistente, ainda não aprovada |
+| Honestidade ridicularizada | Formulação do autor (10.3) |
 | A voz da lama (interiorização das condições) | Proposta do assistente, ainda não aprovada |
 | Erosão Existencial | Proposta do assistente, ainda não aprovada (capítulo 11) |
 | Estranhamento preservado | Proposta do assistente, ainda não aprovada |
@@ -276,6 +326,8 @@ E sobreviver não deveria ser o limite das possibilidades humanas.
 - **Susan Sontag** — *Diante da Dor dos Outros*: as imagens do sofrimento e seus limites (10.4).
 - **Sendhil Mullainathan e Eldar Shafir** — *Escassez*: como a falta de recursos captura a atenção (10.5).
 - **Michael Sandel** — *A Tirania do Mérito*: meritocracia, sucesso e humilhação (10.5).
+- **Bruce Alexander** — experimentos *Rat Park*: ambiente e dependência (10.6; resultados debatidos).
+- **Gabor Maté** — *In the Realm of Hungry Ghosts*: dependência e dor (10.6).
 - **Byung-Chul Han** — *Sociedade do Cansaço*: autoexploração e esgotamento (10.5).
 - **Sherry Turkle** — *Alone Together*: conexão tecnológica e solidão (10.7).
 - **Émile Durkheim** — *O Suicídio*: a dimensão social de experiências aparentemente individuais (10.8).
