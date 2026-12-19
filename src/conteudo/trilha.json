@@ -1,0 +1,1949 @@
+{
+ "geradoDe": "conteudo/trilha-de-estudos.md",
+ "introducao": [
+  {
+   "titulo": "",
+   "paragrafos": [
+    "A trilha transforma os 13 livros de sentenças de O Livro do Rascunho em 13 módulos de estudo, agrupados em 4 etapas que vão do método ao indivíduo, do indivíduo às condições e das condições à sociedade. Cada módulo pega as sentenças de um livro e as confronta com a tradição: quem já pensou isso antes, com que argumentos, com que evidências e com que objeções.",
+    "O objetivo não é confirmar a Filosofia do Rascunho. É testá-la. Em cada módulo há uma seção Tensões com o Rascunho, que aponta onde uma sentença é imprecisa, exagerada ou contestada pela pesquisa. Essas tensões são o material mais valioso para a próxima versão (0.6)."
+   ],
+   "itens": []
+  },
+  {
+   "titulo": "Estrutura de cada módulo",
+   "paragrafos": [],
+   "itens": [
+    "Pergunta central e sentenças-âncora do livro correspondente.",
+    "Conceitos-chave, com a disciplina de origem (filosofia, psicologia, sociologia).",
+    "Autores e leituras, em três níveis: porta de entrada (verbete de enciclopédia acadêmica), obra principal e aprofundamento.",
+    "Evidências, quando a sentença faz uma afirmação empírica, com o estado atual da pesquisa e seus limites.",
+    "Críticas às teorias estudadas e tensões com o Rascunho.",
+    "Exercício: um de reflexão escrita (rascunho de ensaio) e um de prática, em diálogo com a Segunda Parte do livro."
+   ]
+  },
+  {
+   "titulo": "Ritmo sugerido",
+   "paragrafos": [
+    "Um módulo a cada 2 ou 3 semanas, cerca de 4 a 6 horas por semana, dá uma trilha de 6 a 9 meses. Em cada módulo: leia primeiro o verbete de entrada, depois a obra principal (ou os capítulos indicados), e só então volte às sentenças e escreva. Guarde cada texto produzido como versão datada: o próprio estudo vira um rascunho com histórico."
+   ],
+   "itens": []
+  },
+  {
+   "titulo": "Regra de método",
+   "paragrafos": [
+    "Para cada sentença estudada, responda por escrito a três perguntas: (1) o que ela afirma, em linguagem literal, sem metáfora? (2) que tipo de afirmação é: conceitual, empírica, normativa ou existencial? (3) que evidência ou argumento a sustentaria, e o que a derrubaria? Uma sentença empírica pede dados; uma normativa pede argumento; uma existencial pede experiência examinada. Confundir esses tipos é o erro mais comum de qualquer filosofia de aforismos."
+   ],
+   "itens": []
+  }
+ ],
+ "mapaIntro": "A ordem não segue a numeração do livro. Começa pelo método (como pensar), passa pelo sujeito (quem escreve), depois pelas condições (o papel e a lama) e termina na sociedade (cidade, pão, memória, revolta). Assim, cada etapa usa as ferramentas da anterior.",
+ "etapas": [
+  {
+   "numero": 1,
+   "nome": "Método",
+   "subtitulo": "como pensar"
+  },
+  {
+   "numero": 2,
+   "nome": "Sujeito",
+   "subtitulo": "quem escreve"
+  },
+  {
+   "numero": 3,
+   "nome": "Condições",
+   "subtitulo": "o papel, a lama e o outro"
+  },
+  {
+   "numero": 4,
+   "nome": "Sociedade",
+   "subtitulo": "pão, cidade, memória e revolta"
+  }
+ ],
+ "modulos": [
+  {
+   "id": "m1",
+   "numero": 1,
+   "titulo": "Desta Filosofia",
+   "livro": "XIII",
+   "etapa": 1,
+   "disciplinas": "Filosofia (metafilosofia)",
+   "perguntaCurta": "Como uma filosofia pode criticar a si mesma?",
+   "pergunta": "Como uma filosofia pode orientar uma vida sem virar dogma?",
+   "sentencas": "XIII.1 “Esta filosofia também é um rascunho”; XIII.2 “Se ela virar bezerro, derreta-a”; XIII.3 “Acredite se ela resistir à sua pergunta”.",
+   "conceitos": [
+    {
+     "nome": "Falibilismo",
+     "disciplina": "filosofia",
+     "definicao": "Qualquer crença pode estar errada, mesmo as que justificamos bem. Origem em Charles S. Peirce."
+    },
+    {
+     "nome": "Filosofia como modo de vida",
+     "disciplina": "história da filosofia",
+     "definicao": "Para os antigos, filosofar era um conjunto de exercícios, não só de teses."
+    },
+    {
+     "nome": "Ídolo e iconoclastia",
+     "disciplina": "religião comparada",
+     "definicao": "O bezerro de ouro (Êxodo 32), a jangada budista, o “mate o Buda” de Linji."
+    },
+    {
+     "nome": "Racionalismo crítico",
+     "disciplina": "filosofia da ciência",
+     "definicao": "Uma teoria vale enquanto resiste a tentativas sérias de refutação."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Peirce na Stanford Encyclopedia of Philosophy (SEP), seção sobre falibilismo."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Pierre Hadot, Exercícios espirituais e filosofia antiga (cap. “Exercícios espirituais”); Karl Popper, Conjecturas e refutações, cap. 1."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Charles S. Peirce, “A fixação da crença” (1877); Leszek Kołakowski, “O sacerdote e o bobo da corte” (ensaio, 1959)."
+    }
+   ],
+   "evidencias": [],
+   "criticas": [
+    "Popper foi criticado por Thomas Kuhn e Imre Lakatos: na prática, ninguém abandona uma teoria à primeira refutação, e isso nem sempre é irracional.",
+    "Hadot foi acusado de projetar sobre os antigos uma leitura moderna e quase religiosa da filosofia."
+   ],
+   "tensoes": [
+    "XIII.2 diz “derreta-a”, mas não diz quem decide que a filosofia virou bezerro, nem por qual critério. Sem um critério, o mecanismo de autocrítica fica ornamental.",
+    "Chamar o texto de “Bíblia” e numerá-lo como versículos produz autoridade pela forma, mesmo que o conteúdo peça dúvida. Vale perguntar se a forma não contradiz o conteúdo."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita (1 página)",
+     "texto": "Proponha três critérios observáveis de que a Filosofia do Rascunho virou bezerro (por exemplo, “citar uma sentença para encerrar uma discussão”)."
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Escolha uma sentença marcada com ✦ e escreva a melhor objeção que você conseguir contra ela."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "numero": 2,
+   "titulo": "Do Saber e da Dúvida",
+   "livro": "VI",
+   "etapa": 1,
+   "disciplinas": "Epistemologia, psicologia cognitiva",
+   "perguntaCurta": "Quando é racional acreditar, duvidar ou mudar de ideia?",
+   "pergunta": "Quando é racional acreditar, duvidar ou mudar de ideia?",
+   "sentencas": "VI.2 “A importância de uma crença não prova a sua verdade”; VI.4 “Duvidar de tudo é outra forma de não sair do lugar”; VI.5 sobre fé e pergunta; VI.8 espanto e estranhamento.",
+   "conceitos": [
+    {
+     "nome": "Justificação e evidência",
+     "disciplina": "epistemologia",
+     "definicao": "O que torna uma crença razoável, além de ser verdadeira."
+    },
+    {
+     "nome": "Ceticismo pirrônico",
+     "disciplina": "filosofia antiga",
+     "definicao": "Suspender o juízo diante de razões equivalentes. É o alvo de VI.4."
+    },
+    {
+     "nome": "Ética da crença",
+     "disciplina": "filosofia",
+     "definicao": "O debate entre W. K. Clifford (“é errado acreditar sem evidência suficiente”) e William James (“a vontade de crer”). É o pano de fundo de VI.2 e VI.5."
+    },
+    {
+     "nome": "Raciocínio motivado",
+     "disciplina": "psicologia cognitiva",
+     "definicao": "Tendemos a avaliar argumentos segundo a conclusão que desejamos."
+    },
+    {
+     "nome": "Estranhamento",
+     "disciplina": "sociologia e arte",
+     "definicao": "Tornar estranho o familiar, como em Roberto DaMatta e no “distanciamento” de Brecht."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Ancient Skepticism (SEP); Platão, Apologia de Sócrates."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "W. K. Clifford, “A ética da crença” (1877) e William James, “A vontade de crer” (1896), lidos em par; Platão, Teeteto 155d (o espanto como início da filosofia)."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "Ziva Kunda, “The case for motivated reasoning”, Psychological Bulletin (1990); Hugo Mercier e Dan Sperber, The Enigma of Reason (2017)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Ludwig Wittgenstein, Da certeza; Roberto DaMatta, “O ofício de etnólogo, ou como ter anthropological blues” (1978)."
+    }
+   ],
+   "evidencias": [
+    "O raciocínio motivado é um dos achados mais robustos da psicologia social. Mercier e Sperber acrescentam um dado otimista: pessoas raciocinam melhor em grupo, avaliando argumentos alheios, do que sozinhas."
+   ],
+   "criticas": [
+    "James responde a Clifford que há escolhas vitais em que a evidência nunca chega e não escolher também é escolher.",
+    "Wittgenstein argumenta que algumas certezas (“dobradiças”) não são conclusões, mas condições para qualquer dúvida fazer sentido."
+   ],
+   "tensoes": [
+    "II.6 (“uma convicção que nunca foi questionada não é firme: é intocada”) choca com Wittgenstein: algumas convicções não questionadas são firmes justamente por sustentarem as outras.",
+    "VI.5 assume que a fé pode conviver com a pergunta. James concordaria; Clifford, não. A Filosofia do Rascunho ainda não tomou posição clara entre os dois."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Reconstrua o debate Clifford versus James em uma página e diga de que lado está VI.2."
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Por uma semana, toda vez que discordar de alguém, escreva o argumento dele na versão mais forte possível antes de responder (o “princípio da caridade”)."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "numero": 3,
+   "titulo": "Do Rascunho",
+   "livro": "II",
+   "etapa": 2,
+   "disciplinas": "Filosofia da identidade, psicologia narrativa",
+   "perguntaCurta": "Somos uma história que se revisa?",
+   "pergunta": "A identidade pessoal é uma história que se revisa? E o que permanece quando revisamos?",
+   "sentencas": "II.1 “Em vida, ninguém é passado a limpo”; II.5 “Toda borracha deixa marca”; II.7 sobre coerência e mudança; II.9 “rasgar a folha, nunca o caderno”.",
+   "conceitos": [
+    {
+     "nome": "Identidade narrativa",
+     "disciplina": "filosofia e psicologia",
+     "definicao": "Entendemos quem somos contando nossa vida como história. Paul Ricoeur na filosofia; Dan McAdams na psicologia da personalidade."
+    },
+    {
+     "nome": "Identidade pessoal",
+     "disciplina": "metafísica",
+     "definicao": "O que faz de mim a mesma pessoa ao longo do tempo (memória, corpo, continuidade psicológica)."
+    },
+    {
+     "nome": "Holismo das crenças",
+     "disciplina": "epistemologia",
+     "definicao": "Quine e a imagem de Otto Neurath, o barco reconstruído em alto-mar, tábua por tábua. É quase a mesma imagem de II.9."
+    },
+    {
+     "nome": "Dissonância cognitiva",
+     "disciplina": "psicologia social",
+     "definicao": "O desconforto de manter crenças incompatíveis e as manobras para reduzi-lo, muitas vezes “corretivo” em vez de “rasura”."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Personal Identity (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Paul Ricoeur, O si-mesmo como outro, estudos 5 e 6; Dan McAdams, “The psychology of life stories”, Review of General Psychology (2001)."
+    },
+    {
+     "rotulo": "Contraponto obrigatório",
+     "texto": "Galen Strawson, “Against Narrativity”, Ratio (2004)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Leon Festinger, Teoria da dissonância cognitiva (1957); W. V. Quine e J. Ullian, The Web of Belief."
+    }
+   ],
+   "evidencias": [
+    "Pesquisas de McAdams associam narrativas de “redenção” (algo ruim que levou a algo bom) a maior bem-estar e engajamento. O efeito é correlacional: não se sabe bem se a narrativa causa o bem-estar ou o contrário."
+   ],
+   "criticas": [
+    "Strawson argumenta que muitas pessoas vivem bem de forma “episódica”, sem enxergar a vida como história, e que a exigência de narrativa pode ser uma imposição cultural."
+   ],
+   "tensoes": [
+    "A metáfora inteira do Rascunho pressupõe uma pessoa “narrativa”. Se Strawson estiver certo, ela descreve um tipo de pessoa, não a condição humana.",
+    "II.3 (“o que já não aceita rasura já morreu”) pode ser lida como desprezo pela estabilidade. Há valores (fidelidade, promessa) cuja força está justamente em não ser rasurados a cada dia."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Escreva duas versões curtas da mesma fase difícil da sua vida, uma como “contaminação” (algo bom que virou ruim) e outra como “redenção”. Compare: qual é mais fiel aos fatos?"
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Retome o Exercício 8 do livro (revisão da noite) e registre, por um mês, apenas a primeira pergunta: “o que eu rasurei hoje?”."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "numero": 4,
+   "titulo": "Do Sol",
+   "livro": "III",
+   "etapa": 2,
+   "disciplinas": "Filosofia do sentido, psicologia da motivação",
+   "perguntaCurta": "De onde vem o sentido de uma vida?",
+   "pergunta": "O sentido de uma vida é descoberto, inventado ou recebido?",
+   "sentencas": "III.2 a constelação; III.5 “Sol emprestado ilumina, mas não aquece”; III.9 “Ninguém deveria escolher o Sol de ninguém”.",
+   "conceitos": [
+    {
+     "nome": "Sentido da vida",
+     "disciplina": "filosofia",
+     "definicao": "Três famílias de teoria, a sobrenaturalista (o sentido vem de Deus), a subjetivista (vem do que eu valorizo) e a objetivista (vem de atividades valiosas em si)."
+    },
+    {
+     "nome": "Absurdo",
+     "disciplina": "existencialismo",
+     "definicao": "O choque entre nossa busca de sentido e o silêncio do mundo, em Camus."
+    },
+    {
+     "nome": "Politeísmo de valores",
+     "disciplina": "sociologia",
+     "definicao": "Max Weber descreve a modernidade como um mundo de “muitos deuses” em conflito. É a versão sociológica da constelação."
+    },
+    {
+     "nome": "Motivação autônoma e controlada",
+     "disciplina": "psicologia",
+     "definicao": "A Teoria da Autodeterminação de Deci e Ryan distingue metas internalizadas de metas impostas."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete The Meaning of Life (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Susan Wolf, Meaning in Life and Why It Matters (2010); Albert Camus, O mito de Sísifo; Viktor Frankl, Em busca de sentido."
+    },
+    {
+     "rotulo": "Sociologia",
+     "texto": "Max Weber, “A ciência como vocação” (1917), parte final."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "Richard Ryan e Edward Deci, Self-Determination Theory (2017), capítulos sobre internalização."
+    }
+   ],
+   "evidencias": [
+    "A Teoria da Autodeterminação tem ampla base empírica: metas autônomas se associam a mais persistência e bem-estar do que metas controladas. Ela também mostra que valores recebidos de fora podem ser integrados e virar próprios."
+   ],
+   "criticas": [
+    "Wolf propõe que sentido exige “atração subjetiva” por algo de “valor objetivo”. Subjetivistas respondem que “valor objetivo” é difícil de definir sem impor o gosto de alguém.",
+    "Frankl é inspirador, mas sua obra é mais testemunho e clínica do que teoria testada."
+   ],
+   "tensoes": [
+    "III.5 sugere que todo Sol emprestado “não aquece”. A pesquisa sobre internalização sugere o contrário em muitos casos: quase todo Sol começa emprestado (de pais, professores, tradições) e pode passar a aquecer. A distinção útil talvez seja entre Sol imposto e Sol integrado, não entre próprio e emprestado."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Liste os pontos da sua constelação e, para cada um, de quem você o recebeu. Quais foram integrados e quais continuam impostos?"
+    },
+    {
+     "rotulo": "Ensaio curto",
+     "texto": "“Sísifo feliz” (Camus) é uma resposta ou uma resignação? Responda em uma página."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "numero": 5,
+   "titulo": "Das Sombras",
+   "livro": "V",
+   "etapa": 2,
+   "disciplinas": "Psicologia clínica, ética (acrasia)",
+   "perguntaCurta": "O que é a luta interna, e como se atravessa?",
+   "pergunta": "O que é a luta interna, por que agimos contra o que julgamos melhor, e como atravessar isso?",
+   "sentencas": "V.1 “Só tem sombra quem está sob algum Sol”; V.7 “Não é porque é um ato bom que seja livremente bom”; V.8 sobre abstinência; V.11 sobre depressão.",
+   "conceitos": [
+    {
+     "nome": "Acrasia",
+     "disciplina": "ética",
+     "definicao": "Agir contra o próprio melhor juízo. Discutida de Sócrates e Aristóteles até hoje."
+    },
+    {
+     "nome": "Desejos de segunda ordem",
+     "disciplina": "filosofia da ação",
+     "definicao": "Harry Frankfurt define liberdade da vontade como querer os próprios desejos. É uma chave para ler V.7."
+    },
+    {
+     "nome": "Sombra",
+     "disciplina": "psicologia analítica",
+     "definicao": "Em Jung, as partes de si que não reconhecemos. Imagem poderosa, base empírica fraca."
+    },
+    {
+     "nome": "Dependência",
+     "disciplina": "psicologia e neurociência",
+     "definicao": "O debate entre o modelo de “doença cerebral” e modelos de aprendizagem e contexto social."
+    },
+    {
+     "nome": "Modelo cognitivo da depressão",
+     "disciplina": "psicologia clínica",
+     "definicao": "Aaron Beck; e os determinantes sociais da depressão."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbetes Weakness of Will e Addiction (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Aristóteles, Ética a Nicômaco, livro VII; Harry Frankfurt, “Freedom of the will and the concept of a person” (1971)."
+    },
+    {
+     "rotulo": "Dependência, três posições",
+     "texto": "Gabor Maté, No reino dos fantasmas famintos; Marc Lewis, The Biology of Desire (2015); Markus Heilig et al., “Addiction as a brain disease revised”, Neuropsychopharmacology (2021)."
+    },
+    {
+     "rotulo": "Clínica",
+     "texto": "Steven Hayes, Saia da sua mente e entre na sua vida (Terapia de Aceitação e Compromisso), próxima de V.4 e V.6."
+    }
+   ],
+   "evidencias": [
+    "A Terapia de Aceitação e Compromisso e a terapia cognitivo-comportamental têm eficácia demonstrada em ensaios clínicos para ansiedade e depressão.",
+    "O famoso experimento “Rat Park” (Bruce Alexander), muito usado para dizer que dependência é só ambiente, teve replicações mistas. Use-o como hipótese, não como prova."
+   ],
+   "criticas": [
+    "Maté é um clínico com observações valiosas, mas seus livros não são revisão sistemática de pesquisa. A tese “toda dependência vem de trauma” é contestada: há dependência sem trauma identificável.",
+    "Conceitos junguianos são úteis como linguagem, mas difíceis de testar."
+   ],
+   "tensoes": [
+    "V.1 e V.2 (“quanto mais clara a direção, mais nítida a sombra”) são uma hipótese empírica interessante, mas não testada. Há sombras que nada têm a ver com direção (luto, doença, trauma).",
+    "V.11 está bem apoiada: depressão não é escolha. Mas o livro deveria dizer claramente que depressão pede tratamento profissional, não só “mão”."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Aplique a teoria de Frankfurt a um hábito seu. Qual é o desejo de primeira ordem? E o de segunda?"
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Exercício 4 do livro (teste do descanso) por duas semanas, anotando os resultados em tabela."
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "numero": 6,
+   "titulo": "Do Tempo",
+   "livro": "X",
+   "etapa": 2,
+   "disciplinas": "Filosofia existencial, sociologia do tempo",
+   "perguntaCurta": "Como a finitude muda o que vale a pena?",
+   "pergunta": "Como a consciência da morte muda o que vale a pena, e de quem é o nosso tempo?",
+   "sentencas": "X.1 “Tenho medo de morrer antes de começar”; X.2 “Muito foi confiscado”; X.4 “A morte […] dá peso a cada hora”; X.9 “Útil para quem?”.",
+   "conceitos": [
+    {
+     "nome": "Brevidade e uso do tempo",
+     "disciplina": "estoicismo",
+     "definicao": "Sêneca, a vida não é curta, nós a desperdiçamos."
+    },
+    {
+     "nome": "O mal da morte",
+     "disciplina": "filosofia",
+     "definicao": "Epicuro (“a morte não é nada para nós”) contra Thomas Nagel (a morte nos priva de bens)."
+    },
+    {
+     "nome": "Ser-para-a-morte",
+     "disciplina": "fenomenologia",
+     "definicao": "Em Heidegger, a finitude como condição de uma vida autêntica."
+    },
+    {
+     "nome": "Aceleração social",
+     "disciplina": "sociologia",
+     "definicao": "Hartmut Rosa, a modernidade acelera tudo e produz falta de tempo apesar das máquinas que poupam tempo."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Death (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Sêneca, Sobre a brevidade da vida; Epicuro, Carta a Meneceu; Thomas Nagel, “A morte”, em Questões mortais."
+    },
+    {
+     "rotulo": "Sociologia",
+     "texto": "Hartmut Rosa, Aceleração (ou Alienação e aceleração, versão curta)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Montaigne, Ensaios, I.20 (“Que filosofar é aprender a morrer”); Bernard Williams, “The Makropulos case” (1973)."
+    }
+   ],
+   "evidencias": [
+    "A Teoria do Gerenciamento do Terror (a partir de Ernest Becker) diz que lembrar a morte muda atitudes. O efeito central não se replicou no projeto Many Labs 4 (2022). Trate-a como hipótese em disputa."
+   ],
+   "criticas": [
+    "Epicuro desafia X.4: se a morte não é nada para nós, ela não daria “peso” a nada. Nagel responde que ela tira bens futuros. Williams acrescenta que a imortalidade poderia ser tédio."
+   ],
+   "tensoes": [
+    "X.2 (“confiscado”) mistura duas coisas: tempo tomado por condições injustas e tempo dado por escolha. O Exercício 6 (conta do mês) separa bem as duas; a sentença ainda não."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Um diálogo de uma página entre Epicuro e Nagel sobre X.4."
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Exercício 6 do livro (conta do mês), aplicado a dois dias diferentes, um útil e um de folga."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "numero": 7,
+   "titulo": "Do Papel",
+   "livro": "I",
+   "etapa": 3,
+   "disciplinas": "Sociologia (estrutura e agência), justiça",
+   "perguntaCurta": "Quanto da vida é escolha e quanto é herança?",
+   "pergunta": "Quanto do que somos é escolha e quanto é herança? Como julgar alguém sem ignorar as condições?",
+   "sentencas": "I.1 “Ninguém escolhe o papel”; I.3 “Nascemos no meio de uma frase que outros começaram”; I.5 “Não julgue a letra sem olhar o papel”; I.7 sobre o lápis.",
+   "conceitos": [
+    {
+     "nome": "Estrutura e agência",
+     "disciplina": "sociologia",
+     "definicao": "O debate central da disciplina. Marx abre O 18 de Brumário dizendo que os homens fazem a própria história, mas em circunstâncias herdadas, não escolhidas. É quase o Livro I inteiro."
+    },
+    {
+     "nome": "Habitus e capital cultural",
+     "disciplina": "sociologia",
+     "definicao": "Pierre Bourdieu mostra como a origem social se inscreve no corpo, no gosto e no desempenho escolar."
+    },
+    {
+     "nome": "Situação",
+     "disciplina": "existencialismo",
+     "definicao": "Sartre aceita que nascemos em situação, mas insiste que somos responsáveis pelo que fazemos dela."
+    },
+    {
+     "nome": "Loteria natural e social",
+     "disciplina": "filosofia política",
+     "definicao": "Para Rawls, ninguém merece o ponto de partida. Daí a justiça como equidade."
+    },
+    {
+     "nome": "Capacidades",
+     "disciplina": "economia e filosofia",
+     "definicao": "Amartya Sen mede o bem-estar pelo que a pessoa consegue de fato ser e fazer. É a versão rigorosa do “lápis”."
+    },
+    {
+     "nome": "Erro fundamental de atribuição",
+     "disciplina": "psicologia social",
+     "definicao": "Tendemos a explicar o comportamento alheio por caráter e subestimar a situação. É exatamente I.5."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete The Capability Approach (SEP); Karl Marx, O 18 de Brumário de Luís Bonaparte, primeiro parágrafo do cap. 1."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Pierre Bourdieu e Jean-Claude Passeron, Os herdeiros; Amartya Sen, Desenvolvimento como liberdade, caps. 1 a 4."
+    },
+    {
+     "rotulo": "Contraponto",
+     "texto": "Jean-Paul Sartre, O existencialismo é um humanismo."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "Lee Ross, “The intuitive psychologist and his shortcomings” (1977)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "John Rawls, Uma teoria da justiça, §§ 12 e 17; Anthony Giddens, A constituição da sociedade."
+    }
+   ],
+   "evidencias": [
+    "No Brasil, a mobilidade educacional entre gerações cresceu desde os anos 1990, mas a origem familiar ainda pesa muito na renda. Para dados, procure os estudos do IBGE (PNAD, módulo de mobilidade) e do Ipea.",
+    "O erro fundamental de atribuição é robusto, mas mais forte em culturas individualistas do que em coletivistas."
+   ],
+   "criticas": [
+    "A sociologia de Bourdieu é acusada de determinismo: explica bem a reprodução e mal a mudança e as exceções.",
+    "Sartre é acusado do contrário: superestima a liberdade de quem vive em condições extremas."
+   ],
+   "tensoes": [
+    "O Livro I fica entre Bourdieu e Sartre sem escolher. Isso pode ser virtude (equilíbrio) ou indefinição. Vale formular uma posição explícita: quanto peso dar ao papel e quanto à escrita?"
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Faça o “inventário do papel” da sua vida com as categorias de Bourdieu (capital econômico, cultural e social herdados) e, ao lado, o que você escreveu apesar ou por causa deles."
+    },
+    {
+     "rotulo": "Ensaio",
+     "texto": "Bourdieu ou Sartre, quem descreve melhor a sentença I.1? Duas páginas."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "numero": 8,
+   "titulo": "Da Lama",
+   "livro": "IV",
+   "etapa": 3,
+   "disciplinas": "Sociologia crítica, psicologia social",
+   "perguntaCurta": "Como condições injustas se tornam “normais”?",
+   "pergunta": "Como condições injustas viram “normais”, e como passam a falar dentro de nós?",
+   "sentencas": "IV.1 “A lama não é chão. Só parece, de tanto pisar”; IV.5 “Quando a lama fala dentro de você, usa a sua voz”; IV.6 “‘O problema sou eu’ é a frase preferida da lama”; IV.8 “Pensa sob pressão”.",
+   "conceitos": [
+    {
+     "nome": "Construção social da realidade",
+     "disciplina": "sociologia",
+     "definicao": "Berger e Luckmann mostram como instituições humanas passam a parecer naturais (“reificação”). É IV.1 e XII.5."
+    },
+    {
+     "nome": "Opressor hospedado",
+     "disciplina": "educação e filosofia",
+     "definicao": "Paulo Freire descreve o oprimido que “hospeda” o opressor e passa a pensar com a voz dele. É IV.5 quase literalmente."
+    },
+    {
+     "nome": "Violência simbólica",
+     "disciplina": "sociologia",
+     "definicao": "Em Bourdieu, a dominação aceita como legítima por quem a sofre."
+    },
+    {
+     "nome": "Justificação do sistema",
+     "disciplina": "psicologia social",
+     "definicao": "John Jost mostra que pessoas tendem a defender o sistema em que vivem, inclusive quando ele as prejudica."
+    },
+    {
+     "nome": "Desamparo aprendido e escassez",
+     "disciplina": "psicologia",
+     "definicao": "Seligman e, depois, Maier e Seligman; Mullainathan e Shafir sobre como a escassez consome atenção."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Paulo Freire na Internet Encyclopedia of Philosophy."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Paulo Freire, Pedagogia do oprimido, caps. 1 e 2; Peter Berger e Thomas Luckmann, A construção social da realidade, parte II."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "John Jost, A Theory of System Justification (2020); Sendhil Mullainathan e Eldar Shafir, Escassez (2013); Steven Maier e Martin Seligman, “Learned helplessness at fifty”, Psychological Review (2016)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Pierre Bourdieu, A dominação masculina (o melhor exemplo de violência simbólica); Steven Lukes, Power: A Radical View."
+    }
+   ],
+   "evidencias": [
+    "Maier e Seligman revisaram a própria teoria em 2016: o desamparo seria a resposta padrão ao estresse prolongado, e o aprendizado seria o do controle. O mecanismo mudou, mas a ligação entre falta de controle e passividade continua apoiada.",
+    "Parte dos experimentos de Escassez não se replicou em amostras grandes (O’Donnell et al., 2021). A tese geral é plausível; os efeitos específicos são incertos."
+   ],
+   "criticas": [
+    "Conceitos como “falsa consciência” e “violência simbólica” correm o risco de tratar as pessoas como incapazes de saber o que querem. Quem decide que a voz delas é “a voz da lama”?"
+   ],
+   "tensoes": [
+    "IV.6 é potente, mas, lida sozinha, pode servir de desculpa universal. O Exercício 2 do livro (nomear a lama e o que é meu) corrige isso melhor do que a sentença.",
+    "IV.5 tem o mesmo risco da “falsa consciência”: como distinguir a lama falando da minha própria voz? Falta um critério."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Escolha três frases que você diz a si mesmo em dias ruins e classifique-as: lama (condição), meu (responsabilidade) ou indefinido. Justifique cada uma."
+    },
+    {
+     "rotulo": "Leitura comparada",
+     "texto": "Freire (cap. 1) ao lado de IV.4 a IV.6. Onde o livro diz algo que Freire não disse?"
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "numero": 9,
+   "titulo": "Do Outro",
+   "livro": "VII",
+   "etapa": 3,
+   "disciplinas": "Ética, psicologia social",
+   "perguntaCurta": "O que devemos aos outros, e o que eles nos dão?",
+   "pergunta": "O que devemos aos outros, e quanto do que somos foi escrito por eles?",
+   "sentencas": "VII.1 “Escreva o seu Rascunho sem rasgar o dos outros” (a Regra do Papel Alheio); VII.2 a margem; VII.3 “Ninguém atravessa a lama sozinho”; VII.6 sobre telas.",
+   "conceitos": [
+    {
+     "nome": "Princípio do dano",
+     "disciplina": "filosofia política",
+     "definicao": "John Stuart Mill, a liberdade só pode ser limitada para impedir dano a outros. É o parente mais próximo da Regra do Papel Alheio."
+    },
+    {
+     "nome": "Dignidade",
+     "disciplina": "ética",
+     "definicao": "Kant, tratar a humanidade sempre como fim, nunca só como meio."
+    },
+    {
+     "nome": "Reconhecimento",
+     "disciplina": "teoria crítica",
+     "definicao": "Axel Honneth, nos tornamos pessoas pelo amor, pelo direito e pela estima dos outros. É a teoria da “margem”."
+    },
+    {
+     "nome": "O rosto do outro",
+     "disciplina": "fenomenologia",
+     "definicao": "Levinas, a ética começa na responsabilidade diante do outro."
+    },
+    {
+     "nome": "Deveres negativos e positivos",
+     "disciplina": "ética",
+     "definicao": "Não causar dano versus ajudar. Peter Singer defende deveres positivos fortes."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Recognition (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "John Stuart Mill, Sobre a liberdade, cap. 1; Axel Honneth, Luta por reconhecimento, parte II."
+    },
+    {
+     "rotulo": "Contraponto",
+     "texto": "Peter Singer, “Fome, riqueza e moralidade” (1972)."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "Julianne Holt-Lunstad et al., “Social relationships and mortality risk”, PLoS Medicine (2010)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Emmanuel Levinas, Ética e infinito (entrevistas, a porta mais acessível); Martin Buber, Eu e Tu."
+    }
+   ],
+   "evidencias": [
+    "A meta-análise de Holt-Lunstad (148 estudos) associa vínculos sociais fortes a cerca de 50% mais chance de sobrevivência no período estudado. É um dos dados mais sólidos para VII.3.",
+    "Sobre telas (VII.6), o debate está aberto: Jonathan Haidt (A geração ansiosa, 2024) defende danos graves; Candice Odgers e Amy Orben apontam efeitos médios pequenos e causalidade incerta."
+   ],
+   "criticas": [
+    "O princípio do dano é criticado por ser vago: quase toda ação afeta alguém. O que conta como “dano”?"
+   ],
+   "tensoes": [
+    "A Regra do Papel Alheio é só negativa (não rasgar), enquanto VII.2 e VII.7 pedem algo positivo (escrever na margem, ter tempo para ouvir). Singer mostraria que as duas coisas têm pesos diferentes e precisam de regras diferentes.",
+    "VII.6 é uma afirmação empírica forte sobre um tema em que a pesquisa ainda diverge."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Aplique as cinco formas de dano do Comentário 5 (molhar o papel, tomar o lápis etc.) a um caso real do noticiário. Elas bastam? Falta alguma?"
+    },
+    {
+     "rotulo": "Prática",
+     "texto": "Exercício 7 do livro (escrever na margem), com um registro semanal do que você ofereceu e do que recebeu."
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "numero": 10,
+   "titulo": "Do Pão",
+   "livro": "IX",
+   "etapa": 4,
+   "disciplinas": "Economia política, filosofia moral",
+   "perguntaCurta": "O que é mérito, e quanto vale uma hora de vida?",
+   "pergunta": "O que é mérito, e como medir o valor do trabalho em horas de vida?",
+   "sentencas": "IX.1 “Toda etiqueta esconde um segundo preço: as horas de vida”; IX.2 sobre juros; IX.3 sobre as 9.999 moedas; IX.6 preço e dignidade; IX.8 riqueza sem tempo.",
+   "conceitos": [
+    {
+     "nome": "Custo em vida",
+     "disciplina": "filosofia",
+     "definicao": "Thoreau, em Walden, define o custo de uma coisa como a quantidade de vida trocada por ela. É IX.1."
+    },
+    {
+     "nome": "Alienação do trabalho",
+     "disciplina": "filosofia e sociologia",
+     "definicao": "Marx, o trabalhador separado do produto, da atividade e de si mesmo."
+    },
+    {
+     "nome": "Mérito e merecimento",
+     "disciplina": "filosofia política",
+     "definicao": "Michael Young inventou a palavra “meritocracia” em 1958 como sátira; Michael Sandel a critica hoje; Robert Nozick defende o direito ao que foi adquirido de forma justa."
+    },
+    {
+     "nome": "Juros e preferência temporal",
+     "disciplina": "economia",
+     "definicao": "Por que um real hoje vale mais que um real amanhã (Irving Fisher)."
+    },
+    {
+     "nome": "Possibilidades econômicas",
+     "disciplina": "economia",
+     "definicao": "Keynes previu em 1930 que seus netos trabalhariam cerca de 15 horas por semana. É a pergunta de IX.8."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbetes Desert e Alienation (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Michael Sandel, A tirania do mérito (2020); John Maynard Keynes, “Possibilidades econômicas para nossos netos” (1930, ensaio curto)."
+    },
+    {
+     "rotulo": "Contraponto obrigatório",
+     "texto": "Robert Nozick, Anarquia, Estado e utopia, cap. 7 (o exemplo de Wilt Chamberlain)."
+    },
+    {
+     "rotulo": "Clássicos",
+     "texto": "Karl Marx, Manuscritos econômico-filosóficos (1844), trecho sobre trabalho alienado; Henry David Thoreau, Walden, cap. 1 (“Economia”)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Thomas Piketty, O capital no século XXI, introdução e parte III; Michael Young, The Rise of the Meritocracy."
+    }
+   ],
+   "evidencias": [
+    "Raj Chetty e colegas (Opportunity Insights) mostram nos EUA que a chance de ganhar mais que os pais caiu de cerca de 90% (nascidos em 1940) para cerca de 50% (nascidos em 1980). Dados assim são a base empírica de IX.3 e IX.4."
+   ],
+   "criticas": [
+    "Nozick: se a distribuição inicial foi justa e as trocas foram voluntárias, o resultado é justo, mesmo desigual. Contra Sandel e Rawls.",
+    "Economistas lembram que mérito, mesmo imperfeito, funciona como incentivo. Abolir a ideia pode ter custos."
+   ],
+   "tensoes": [
+    "IX.2 (“juros são horas de vida cobradas antes de serem vividas”) ignora que juros também remuneram risco e espera. A sentença acerta sobre o endividamento abusivo, não sobre os juros em geral.",
+    "IX.4 já é mais equilibrada que IX.3. Vale manter as duas lado a lado."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Cálculo",
+     "texto": "Pegue sua última compra grande, divida pelo seu ganho líquido por hora (descontado o tempo de deslocamento) e escreva o preço em horas."
+    },
+    {
+     "rotulo": "Ensaio",
+     "texto": "Sandel contra Nozick sobre uma herança concreta (uma casa, uma vaga). Duas páginas."
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "numero": 11,
+   "titulo": "Da Cidade",
+   "livro": "VIII",
+   "etapa": 4,
+   "disciplinas": "Ciência política",
+   "perguntaCurta": "O que é ser cidadão sem virar devoto ou cínico?",
+   "pergunta": "Como ser cidadão sem virar devoto nem cínico?",
+   "sentencas": "VIII.1 “O cidadão escolhe o representante, mas não lhe entrega os olhos”; VIII.3 sobre o dono; VIII.4 o devoto e o cínico; VIII.7 corretivo e rasura; VIII.8 Gotham.",
+   "conceitos": [
+    {
+     "nome": "Representação política",
+     "disciplina": "ciência política",
+     "definicao": "Bernard Manin mostra que o governo representativo nasceu como algo diferente da democracia direta."
+    },
+    {
+     "nome": "Prestação de contas",
+     "disciplina": "ciência política",
+     "definicao": "O voto como início, não fim, da relação com o representante (VIII.6)."
+    },
+    {
+     "nome": "Polarização afetiva",
+     "disciplina": "ciência política e psicologia",
+     "definicao": "Não gostar do outro partido mais do que discordar dele. É o terreno de VIII.3."
+    },
+    {
+     "nome": "Verdade factual e poder",
+     "disciplina": "filosofia política",
+     "definicao": "Hannah Arendt, a mentira organizada destrói o chão comum dos fatos. É VIII.7."
+    },
+    {
+     "nome": "Personalismo",
+     "disciplina": "pensamento social brasileiro",
+     "definicao": "Sérgio Buarque de Holanda, o “homem cordial” e a dificuldade de separar o público do privado."
+    },
+    {
+     "nome": "Normalização do desvio",
+     "disciplina": "sociologia",
+     "definicao": "Diane Vaughan, como pequenas transgressões aceitas viram regra. É Gotham."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbetes Political Representation e Hannah Arendt (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Hannah Arendt, “Verdade e política”, em Entre o passado e o futuro; Steven Levitsky e Daniel Ziblatt, Como as democracias morrem (2018)."
+    },
+    {
+     "rotulo": "Contraponto",
+     "texto": "Christopher Achen e Larry Bartels, Democracy for Realists (2016)."
+    },
+    {
+     "rotulo": "Brasil",
+     "texto": "Sérgio Buarque de Holanda, Raízes do Brasil, cap. 5."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Bernard Manin, Princípios do governo representativo; Max Weber, “A política como vocação”."
+    }
+   ],
+   "evidencias": [
+    "Shanto Iyengar et al. (Annual Review of Political Science, 2019) documentam o crescimento da polarização afetiva nos EUA. Pesquisas brasileiras recentes apontam padrão semelhante.",
+    "Achen e Bartels mostram que eleitores votam mais por identidade de grupo do que por avaliação de políticas."
+   ],
+   "criticas": [
+    "Levitsky e Ziblatt foram criticados por idealizar normas democráticas do passado que também excluíam muita gente."
+   ],
+   "tensoes": [
+    "VIII.1 descreve um cidadão ideal que Achen e Bartels dizem quase não existir. A sentença é normativa (“deveria”), mas soa descritiva. Vale deixar isso claro.",
+    "O Exercício 5 (teste do bezerro) é bom, mas funciona só para quem apoia alguém. E o cínico? Falta um “teste do cínico”."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Prática",
+     "texto": "Exercício 5 do livro, e depois o inverso: escreva três méritos reais do político que você mais rejeita."
+    },
+    {
+     "rotulo": "Escrita",
+     "texto": "Proponha o “teste do cínico” que falta, no formato dos exercícios do livro."
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "numero": 12,
+   "titulo": "Da Memória",
+   "livro": "XI",
+   "etapa": 4,
+   "disciplinas": "História, sociologia da memória",
+   "perguntaCurta": "Lembrar o passado protege o presente?",
+   "pergunta": "Lembrar o passado protege o presente, ou pode também aprisioná-lo?",
+   "sentencas": "XI.1 “Os mortos não votam, mas podem perder de novo”; XI.3 “Lições pagas com vidas”; XI.4 sobre o corretivo na história; XI.6 “A humanidade nunca concordou tanto com tão pouco resultado”.",
+   "conceitos": [
+    {
+     "nome": "Memória coletiva",
+     "disciplina": "sociologia",
+     "definicao": "Maurice Halbwachs, a memória é sempre lembrada por grupos e a partir de quadros sociais."
+    },
+    {
+     "nome": "História dos vencidos",
+     "disciplina": "filosofia da história",
+     "definicao": "Walter Benjamin, escovar a história a contrapelo. É XI.1."
+    },
+    {
+     "nome": "Usos e abusos da memória",
+     "disciplina": "filosofia",
+     "definicao": "Tzvetan Todorov distingue memória literal (que repete a ferida) e exemplar (que tira lições). Nietzsche alerta para o excesso de história que paralisa a vida."
+    },
+    {
+     "nome": "Justiça de transição",
+     "disciplina": "história e direito",
+     "definicao": "Comissões da verdade, reparação, memoriais."
+    },
+    {
+     "nome": "Direitos humanos como projeto",
+     "disciplina": "história",
+     "definicao": "Samuel Moyn argumenta que o consenso dos direitos humanos é recente, dos anos 1970. Pano de fundo de XI.6."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbete Walter Benjamin (SEP), seção sobre as teses."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Walter Benjamin, “Sobre o conceito de história” (1940, 18 teses curtas); Tzvetan Todorov, Os abusos da memória."
+    },
+    {
+     "rotulo": "Testemunho",
+     "texto": "Primo Levi, Os afogados e os sobreviventes, cap. 1 (“A memória da ofensa”)."
+    },
+    {
+     "rotulo": "Brasil",
+     "texto": "Relatório da Comissão Nacional da Verdade (2014), volume I, parte de conclusões. Disponível no portal Memórias Reveladas, do Arquivo Nacional."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Paul Ricoeur, A memória, a história, o esquecimento; Friedrich Nietzsche, Da utilidade e desvantagem da história para a vida."
+    }
+   ],
+   "evidencias": [
+    "Não há prova simples de que lembrar evita a repetição. Comparações entre países (Alemanha, Argentina, Brasil, Espanha) mostram políticas de memória diferentes com efeitos discutidos. É campo de debate, não de consenso."
+   ],
+   "criticas": [
+    "A frase atribuída a Santayana (“quem esquece o passado está condenado a repeti-lo”) é contestada por historiadores: a história não se repete de forma simples, e lembrar mal também pode produzir repetição.",
+    "Steven Pinker (Os anjos bons da nossa natureza) argumenta que a violência declinou a longo prazo, contra o pessimismo de XI.6. Sua leitura dos dados também é muito criticada."
+   ],
+   "tensoes": [
+    "XI.4 assume uma relação causal (apagar a história leva a repetir erros) que precisa de casos e mecanismos, não só de imagem.",
+    "XI.6 é uma afirmação empírica forte. Pinker e Moyn oferecem duas formas de testá-la."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Escrita",
+     "texto": "Leia as teses de Benjamin e escolha uma para “traduzir” em sentença no estilo do Livro XI, usando a técnica 5 do Comentário (corte radical)."
+    },
+    {
+     "rotulo": "Pesquisa",
+     "texto": "Escolha um caso brasileiro do relatório da CNV e escreva uma página sobre como ele é lembrado hoje (memoriais, nomes de rua, escolas)."
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "numero": 13,
+   "titulo": "Da Revolta e da Esperança",
+   "livro": "XII",
+   "etapa": 4,
+   "disciplinas": "Filosofia política, psicologia da ação coletiva",
+   "perguntaCurta": "O que transforma indignação em mudança?",
+   "pergunta": "O que transforma estranhamento e indignação em mudança real?",
+   "sentencas": "XII.1 “Estranhar é a primeira forma de resistir”; XII.3 “Indignação que não vira gesto vira barulho”; XII.4 “Eu estranho; logo, ainda existimos”; XII.6 sobre esperança.",
+   "conceitos": [
+    {
+     "nome": "Revolta",
+     "disciplina": "filosofia",
+     "definicao": "Camus, a revolta como recusa que afirma um valor comum (“Eu me revolto, logo existimos”), e o limite que a impede de virar terror."
+    },
+    {
+     "nome": "Esperança como verbo",
+     "disciplina": "educação",
+     "definicao": "Paulo Freire, “esperançar”, esperança que age."
+    },
+    {
+     "nome": "Ação e natalidade",
+     "disciplina": "filosofia política",
+     "definicao": "Hannah Arendt, a capacidade humana de começar algo novo."
+    },
+    {
+     "nome": "Ação coletiva",
+     "disciplina": "psicologia social",
+     "definicao": "O modelo de van Zomeren, Postmes e Spears (2008) explica a ação coletiva por três fatores: sentimento de injustiça, eficácia percebida e identidade de grupo."
+    },
+    {
+     "nome": "Resistência civil",
+     "disciplina": "ciência política",
+     "definicao": "Erica Chenoweth e Maria Stephan comparam campanhas violentas e não violentas."
+    }
+   ],
+   "autores": [
+    {
+     "rotulo": "Entrada",
+     "texto": "Verbetes Hope e Albert Camus (SEP)."
+    },
+    {
+     "rotulo": "Principal",
+     "texto": "Albert Camus, O homem revoltado, introdução e parte I; Paulo Freire, Pedagogia da esperança (1992)."
+    },
+    {
+     "rotulo": "Ciência política",
+     "texto": "Erica Chenoweth e Maria Stephan, Why Civil Resistance Works (2011)."
+    },
+    {
+     "rotulo": "Psicologia",
+     "texto": "Martijn van Zomeren et al., “Toward an integrative social identity model of collective action”, Psychological Bulletin (2008); Gabriele Oettingen, Rethinking Positive Thinking (2014)."
+    },
+    {
+     "rotulo": "Aprofundamento",
+     "texto": "Hannah Arendt, A condição humana, cap. V (“Ação”); Ernst Bloch, O princípio esperança."
+    }
+   ],
+   "evidencias": [
+    "Chenoweth e Stephan encontraram, entre 1900 e 2006, taxas de sucesso das campanhas não violentas cerca de duas vezes maiores que as violentas. A própria Chenoweth registrou depois que a taxa de sucesso caiu bastante a partir dos anos 2010.",
+    "Oettingen mostra que fantasias positivas sozinhas reduzem o esforço. O que funciona é o “contraste mental”: imaginar o objetivo e, em seguida, o obstáculo. Isso apoia XII.6."
+   ],
+   "criticas": [
+    "Sartre e outros acusaram Camus de, ao condenar a violência revolucionária, servir na prática à ordem estabelecida. O debate é sobre quanto custa a pureza moral."
+   ],
+   "tensoes": [
+    "XII.3 está bem apoiada pela pesquisa sobre eficácia. Mas o modelo de van Zomeren lembra que a ação coletiva depende de identidade de grupo, e o livro fala quase sempre no singular (“eu estranho”).",
+    "XII.4 adapta Camus. Vale citar a fonte no próprio livro, como já faz a lista de referências."
+   ],
+   "exercicios": [
+    {
+     "rotulo": "Prática",
+     "texto": "Escolha uma das estranhezas do Exercício 3 e aplique o contraste mental de Oettingen (desejo, resultado, obstáculo, plano)."
+    },
+    {
+     "rotulo": "Ensaio final da trilha",
+     "texto": "Escreva a versão 0.6 de um dos 13 livros, incorporando pelo menos três tensões identificadas nesta trilha, e explique cada rasura."
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "m1-v1",
+   "modulo": "m1",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Falibilismo (filosofia).",
+   "verso": "Qualquer crença pode estar errada, mesmo as que justificamos bem. Origem em Charles S. Peirce."
+  },
+  {
+   "id": "m1-v2",
+   "modulo": "m1",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Filosofia como modo de vida (história da filosofia).",
+   "verso": "Para os antigos, filosofar era um conjunto de exercícios, não só de teses."
+  },
+  {
+   "id": "m1-v3",
+   "modulo": "m1",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ídolo e iconoclastia (religião comparada).",
+   "verso": "O bezerro de ouro (Êxodo 32), a jangada budista, o “mate o Buda” de Linji."
+  },
+  {
+   "id": "m1-v4",
+   "modulo": "m1",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Racionalismo crítico (filosofia da ciência).",
+   "verso": "Uma teoria vale enquanto resiste a tentativas sérias de refutação."
+  },
+  {
+   "id": "m1-a1",
+   "modulo": "m1",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Como uma filosofia pode orientar uma vida sem virar dogma?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Peirce na Stanford Encyclopedia of Philosophy (SEP), seção sobre falibilismo.\nPrincipal: Pierre Hadot, Exercícios espirituais e filosofia antiga (cap. “Exercícios espirituais”); Karl Popper, Conjecturas e refutações, cap. 1.\nAprofundamento: Charles S. Peirce, “A fixação da crença” (1877); Leszek Kołakowski, “O sacerdote e o bobo da corte” (ensaio, 1959)."
+  },
+  {
+   "id": "m1-c1",
+   "modulo": "m1",
+   "nivel": 3,
+   "frente": "Que objeção Kuhn e Lakatos fazem ao critério de refutação de Popper?",
+   "verso": "Popper foi criticado por Thomas Kuhn e Imre Lakatos: na prática, ninguém abandona uma teoria à primeira refutação, e isso nem sempre é irracional."
+  },
+  {
+   "id": "m1-c2",
+   "modulo": "m1",
+   "nivel": 3,
+   "frente": "De que Pierre Hadot foi acusado ao ler a filosofia antiga como modo de vida?",
+   "verso": "Hadot foi acusado de projetar sobre os antigos uma leitura moderna e quase religiosa da filosofia."
+  },
+  {
+   "id": "m1-t1",
+   "modulo": "m1",
+   "nivel": 4,
+   "frente": "Que problema de critério a sentença XIII.2 (“derreta-a”) deixa em aberto?",
+   "verso": "XIII.2 diz “derreta-a”, mas não diz quem decide que a filosofia virou bezerro, nem por qual critério. Sem um critério, o mecanismo de autocrítica fica ornamental."
+  },
+  {
+   "id": "m1-t2",
+   "modulo": "m1",
+   "nivel": 4,
+   "frente": "Por que chamar o texto de “Bíblia” e numerá-lo em versículos cria uma tensão com o que ele pede?",
+   "verso": "Chamar o texto de “Bíblia” e numerá-lo como versículos produz autoridade pela forma, mesmo que o conteúdo peça dúvida. Vale perguntar se a forma não contradiz o conteúdo."
+  },
+  {
+   "id": "m2-v1",
+   "modulo": "m2",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Justificação e evidência (epistemologia).",
+   "verso": "O que torna uma crença razoável, além de ser verdadeira."
+  },
+  {
+   "id": "m2-v2",
+   "modulo": "m2",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ceticismo pirrônico (filosofia antiga).",
+   "verso": "Suspender o juízo diante de razões equivalentes. É o alvo de VI.4."
+  },
+  {
+   "id": "m2-v3",
+   "modulo": "m2",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ética da crença (filosofia).",
+   "verso": "O debate entre W. K. Clifford (“é errado acreditar sem evidência suficiente”) e William James (“a vontade de crer”). É o pano de fundo de VI.2 e VI.5."
+  },
+  {
+   "id": "m2-v4",
+   "modulo": "m2",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Raciocínio motivado (psicologia cognitiva).",
+   "verso": "Tendemos a avaliar argumentos segundo a conclusão que desejamos."
+  },
+  {
+   "id": "m2-v5",
+   "modulo": "m2",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Estranhamento (sociologia e arte).",
+   "verso": "Tornar estranho o familiar, como em Roberto DaMatta e no “distanciamento” de Brecht."
+  },
+  {
+   "id": "m2-a1",
+   "modulo": "m2",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Quando é racional acreditar, duvidar ou mudar de ideia?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Ancient Skepticism (SEP); Platão, Apologia de Sócrates.\nPrincipal: W. K. Clifford, “A ética da crença” (1877) e William James, “A vontade de crer” (1896), lidos em par; Platão, Teeteto 155d (o espanto como início da filosofia).\nPsicologia: Ziva Kunda, “The case for motivated reasoning”, Psychological Bulletin (1990); Hugo Mercier e Dan Sperber, The Enigma of Reason (2017).\nAprofundamento: Ludwig Wittgenstein, Da certeza; Roberto DaMatta, “O ofício de etnólogo, ou como ter anthropological blues” (1978)."
+  },
+  {
+   "id": "m2-c1",
+   "modulo": "m2",
+   "nivel": 3,
+   "frente": "Como William James responde à ética da crença de Clifford?",
+   "verso": "James responde a Clifford que há escolhas vitais em que a evidência nunca chega e não escolher também é escolher."
+  },
+  {
+   "id": "m2-c2",
+   "modulo": "m2",
+   "nivel": 3,
+   "frente": "O que são as certezas-“dobradiças” de Wittgenstein, e o que elas dizem sobre a dúvida?",
+   "verso": "Wittgenstein argumenta que algumas certezas (“dobradiças”) não são conclusões, mas condições para qualquer dúvida fazer sentido."
+  },
+  {
+   "id": "m2-t1",
+   "modulo": "m2",
+   "nivel": 4,
+   "frente": "Por que a sentença II.6 (convicção nunca questionada é “intocada”) choca com Wittgenstein?",
+   "verso": "II.6 (“uma convicção que nunca foi questionada não é firme: é intocada”) choca com Wittgenstein: algumas convicções não questionadas são firmes justamente por sustentarem as outras."
+  },
+  {
+   "id": "m2-t2",
+   "modulo": "m2",
+   "nivel": 4,
+   "frente": "Onde a sentença VI.5 fica no debate entre Clifford e James?",
+   "verso": "VI.5 assume que a fé pode conviver com a pergunta. James concordaria; Clifford, não. A Filosofia do Rascunho ainda não tomou posição clara entre os dois."
+  },
+  {
+   "id": "m3-v1",
+   "modulo": "m3",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Identidade narrativa (filosofia e psicologia).",
+   "verso": "Entendemos quem somos contando nossa vida como história. Paul Ricoeur na filosofia; Dan McAdams na psicologia da personalidade."
+  },
+  {
+   "id": "m3-v2",
+   "modulo": "m3",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Identidade pessoal (metafísica).",
+   "verso": "O que faz de mim a mesma pessoa ao longo do tempo (memória, corpo, continuidade psicológica)."
+  },
+  {
+   "id": "m3-v3",
+   "modulo": "m3",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Holismo das crenças (epistemologia).",
+   "verso": "Quine e a imagem de Otto Neurath, o barco reconstruído em alto-mar, tábua por tábua. É quase a mesma imagem de II.9."
+  },
+  {
+   "id": "m3-v4",
+   "modulo": "m3",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Dissonância cognitiva (psicologia social).",
+   "verso": "O desconforto de manter crenças incompatíveis e as manobras para reduzi-lo, muitas vezes “corretivo” em vez de “rasura”."
+  },
+  {
+   "id": "m3-a1",
+   "modulo": "m3",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “A identidade pessoal é uma história que se revisa? E o que permanece quando revisamos?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Personal Identity (SEP).\nPrincipal: Paul Ricoeur, O si-mesmo como outro, estudos 5 e 6; Dan McAdams, “The psychology of life stories”, Review of General Psychology (2001).\nContraponto obrigatório: Galen Strawson, “Against Narrativity”, Ratio (2004).\nAprofundamento: Leon Festinger, Teoria da dissonância cognitiva (1957); W. V. Quine e J. Ullian, The Web of Belief."
+  },
+  {
+   "id": "m3-c1",
+   "modulo": "m3",
+   "nivel": 3,
+   "frente": "Qual é a objeção de Galen Strawson à ideia de que a identidade é uma narrativa?",
+   "verso": "Strawson argumenta que muitas pessoas vivem bem de forma “episódica”, sem enxergar a vida como história, e que a exigência de narrativa pode ser uma imposição cultural."
+  },
+  {
+   "id": "m3-t1",
+   "modulo": "m3",
+   "nivel": 4,
+   "frente": "Se Strawson estiver certo, o que isso muda no alcance da metáfora do Rascunho?",
+   "verso": "A metáfora inteira do Rascunho pressupõe uma pessoa “narrativa”. Se Strawson estiver certo, ela descreve um tipo de pessoa, não a condição humana."
+  },
+  {
+   "id": "m3-t2",
+   "modulo": "m3",
+   "nivel": 4,
+   "frente": "Que valores ficam em tensão com a sentença II.3 (“o que já não aceita rasura já morreu”)?",
+   "verso": "II.3 (“o que já não aceita rasura já morreu”) pode ser lida como desprezo pela estabilidade. Há valores (fidelidade, promessa) cuja força está justamente em não ser rasurados a cada dia."
+  },
+  {
+   "id": "m4-v1",
+   "modulo": "m4",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Sentido da vida (filosofia).",
+   "verso": "Três famílias de teoria, a sobrenaturalista (o sentido vem de Deus), a subjetivista (vem do que eu valorizo) e a objetivista (vem de atividades valiosas em si)."
+  },
+  {
+   "id": "m4-v2",
+   "modulo": "m4",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Absurdo (existencialismo).",
+   "verso": "O choque entre nossa busca de sentido e o silêncio do mundo, em Camus."
+  },
+  {
+   "id": "m4-v3",
+   "modulo": "m4",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Politeísmo de valores (sociologia).",
+   "verso": "Max Weber descreve a modernidade como um mundo de “muitos deuses” em conflito. É a versão sociológica da constelação."
+  },
+  {
+   "id": "m4-v4",
+   "modulo": "m4",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Motivação autônoma e controlada (psicologia).",
+   "verso": "A Teoria da Autodeterminação de Deci e Ryan distingue metas internalizadas de metas impostas."
+  },
+  {
+   "id": "m4-a1",
+   "modulo": "m4",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “O sentido de uma vida é descoberto, inventado ou recebido?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete The Meaning of Life (SEP).\nPrincipal: Susan Wolf, Meaning in Life and Why It Matters (2010); Albert Camus, O mito de Sísifo; Viktor Frankl, Em busca de sentido.\nSociologia: Max Weber, “A ciência como vocação” (1917), parte final.\nPsicologia: Richard Ryan e Edward Deci, Self-Determination Theory (2017), capítulos sobre internalização."
+  },
+  {
+   "id": "m4-c1",
+   "modulo": "m4",
+   "nivel": 3,
+   "frente": "O que Susan Wolf exige para que uma vida tenha sentido, e o que os subjetivistas respondem?",
+   "verso": "Wolf propõe que sentido exige “atração subjetiva” por algo de “valor objetivo”. Subjetivistas respondem que “valor objetivo” é difícil de definir sem impor o gosto de alguém."
+  },
+  {
+   "id": "m4-c2",
+   "modulo": "m4",
+   "nivel": 3,
+   "frente": "Qual é o limite da obra de Viktor Frankl como teoria?",
+   "verso": "Frankl é inspirador, mas sua obra é mais testemunho e clínica do que teoria testada."
+  },
+  {
+   "id": "m4-t1",
+   "modulo": "m4",
+   "nivel": 4,
+   "frente": "O que a pesquisa sobre internalização diz contra a sentença III.5 (o Sol emprestado “não aquece”)? Que distinção a substituiria?",
+   "verso": "III.5 sugere que todo Sol emprestado “não aquece”. A pesquisa sobre internalização sugere o contrário em muitos casos: quase todo Sol começa emprestado (de pais, professores, tradições) e pode passar a aquecer. A distinção útil talvez seja entre Sol imposto e Sol integrado, não entre próprio e emprestado."
+  },
+  {
+   "id": "m5-v1",
+   "modulo": "m5",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Acrasia (ética).",
+   "verso": "Agir contra o próprio melhor juízo. Discutida de Sócrates e Aristóteles até hoje."
+  },
+  {
+   "id": "m5-v2",
+   "modulo": "m5",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Desejos de segunda ordem (filosofia da ação).",
+   "verso": "Harry Frankfurt define liberdade da vontade como querer os próprios desejos. É uma chave para ler V.7."
+  },
+  {
+   "id": "m5-v3",
+   "modulo": "m5",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Sombra (psicologia analítica).",
+   "verso": "Em Jung, as partes de si que não reconhecemos. Imagem poderosa, base empírica fraca."
+  },
+  {
+   "id": "m5-v4",
+   "modulo": "m5",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Dependência (psicologia e neurociência).",
+   "verso": "O debate entre o modelo de “doença cerebral” e modelos de aprendizagem e contexto social."
+  },
+  {
+   "id": "m5-v5",
+   "modulo": "m5",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Modelo cognitivo da depressão (psicologia clínica).",
+   "verso": "Aaron Beck; e os determinantes sociais da depressão."
+  },
+  {
+   "id": "m5-a1",
+   "modulo": "m5",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “O que é a luta interna, por que agimos contra o que julgamos melhor, e como atravessar isso?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbetes Weakness of Will e Addiction (SEP).\nPrincipal: Aristóteles, Ética a Nicômaco, livro VII; Harry Frankfurt, “Freedom of the will and the concept of a person” (1971).\nDependência, três posições: Gabor Maté, No reino dos fantasmas famintos; Marc Lewis, The Biology of Desire (2015); Markus Heilig et al., “Addiction as a brain disease revised”, Neuropsychopharmacology (2021).\nClínica: Steven Hayes, Saia da sua mente e entre na sua vida (Terapia de Aceitação e Compromisso), próxima de V.4 e V.6."
+  },
+  {
+   "id": "m5-c1",
+   "modulo": "m5",
+   "nivel": 3,
+   "frente": "Que limites tem a tese de Gabor Maté de que toda dependência vem de trauma?",
+   "verso": "Maté é um clínico com observações valiosas, mas seus livros não são revisão sistemática de pesquisa. A tese “toda dependência vem de trauma” é contestada: há dependência sem trauma identificável."
+  },
+  {
+   "id": "m5-c2",
+   "modulo": "m5",
+   "nivel": 3,
+   "frente": "Qual é o limite dos conceitos junguianos (como a sombra)?",
+   "verso": "Conceitos junguianos são úteis como linguagem, mas difíceis de testar."
+  },
+  {
+   "id": "m5-t1",
+   "modulo": "m5",
+   "nivel": 4,
+   "frente": "Que tipo de afirmação são V.1 e V.2 (direção clara, sombra nítida), e que contraexemplos existem?",
+   "verso": "V.1 e V.2 (“quanto mais clara a direção, mais nítida a sombra”) são uma hipótese empírica interessante, mas não testada. Há sombras que nada têm a ver com direção (luto, doença, trauma)."
+  },
+  {
+   "id": "m5-t2",
+   "modulo": "m5",
+   "nivel": 4,
+   "frente": "O que a sentença V.11 acerta sobre a depressão, e o que falta dizer?",
+   "verso": "V.11 está bem apoiada: depressão não é escolha. Mas o livro deveria dizer claramente que depressão pede tratamento profissional, não só “mão”."
+  },
+  {
+   "id": "m6-v1",
+   "modulo": "m6",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Brevidade e uso do tempo (estoicismo).",
+   "verso": "Sêneca, a vida não é curta, nós a desperdiçamos."
+  },
+  {
+   "id": "m6-v2",
+   "modulo": "m6",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: O mal da morte (filosofia).",
+   "verso": "Epicuro (“a morte não é nada para nós”) contra Thomas Nagel (a morte nos priva de bens)."
+  },
+  {
+   "id": "m6-v3",
+   "modulo": "m6",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ser-para-a-morte (fenomenologia).",
+   "verso": "Em Heidegger, a finitude como condição de uma vida autêntica."
+  },
+  {
+   "id": "m6-v4",
+   "modulo": "m6",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Aceleração social (sociologia).",
+   "verso": "Hartmut Rosa, a modernidade acelera tudo e produz falta de tempo apesar das máquinas que poupam tempo."
+  },
+  {
+   "id": "m6-a1",
+   "modulo": "m6",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Como a consciência da morte muda o que vale a pena, e de quem é o nosso tempo?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Death (SEP).\nPrincipal: Sêneca, Sobre a brevidade da vida; Epicuro, Carta a Meneceu; Thomas Nagel, “A morte”, em Questões mortais.\nSociologia: Hartmut Rosa, Aceleração (ou Alienação e aceleração, versão curta).\nAprofundamento: Montaigne, Ensaios, I.20 (“Que filosofar é aprender a morrer”); Bernard Williams, “The Makropulos case” (1973)."
+  },
+  {
+   "id": "m6-c1",
+   "modulo": "m6",
+   "nivel": 3,
+   "frente": "Como Epicuro, Nagel e Williams discordam sobre o mal da morte?",
+   "verso": "Epicuro desafia X.4: se a morte não é nada para nós, ela não daria “peso” a nada. Nagel responde que ela tira bens futuros. Williams acrescenta que a imortalidade poderia ser tédio."
+  },
+  {
+   "id": "m6-t1",
+   "modulo": "m6",
+   "nivel": 4,
+   "frente": "Que duas coisas a sentença X.2 (tempo “confiscado”) mistura?",
+   "verso": "X.2 (“confiscado”) mistura duas coisas: tempo tomado por condições injustas e tempo dado por escolha. O Exercício 6 (conta do mês) separa bem as duas; a sentença ainda não."
+  },
+  {
+   "id": "m7-v1",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Estrutura e agência (sociologia).",
+   "verso": "O debate central da disciplina. Marx abre O 18 de Brumário dizendo que os homens fazem a própria história, mas em circunstâncias herdadas, não escolhidas. É quase o Livro I inteiro."
+  },
+  {
+   "id": "m7-v2",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Habitus e capital cultural (sociologia).",
+   "verso": "Pierre Bourdieu mostra como a origem social se inscreve no corpo, no gosto e no desempenho escolar."
+  },
+  {
+   "id": "m7-v3",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Situação (existencialismo).",
+   "verso": "Sartre aceita que nascemos em situação, mas insiste que somos responsáveis pelo que fazemos dela."
+  },
+  {
+   "id": "m7-v4",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Loteria natural e social (filosofia política).",
+   "verso": "Para Rawls, ninguém merece o ponto de partida. Daí a justiça como equidade."
+  },
+  {
+   "id": "m7-v5",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Capacidades (economia e filosofia).",
+   "verso": "Amartya Sen mede o bem-estar pelo que a pessoa consegue de fato ser e fazer. É a versão rigorosa do “lápis”."
+  },
+  {
+   "id": "m7-v6",
+   "modulo": "m7",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Erro fundamental de atribuição (psicologia social).",
+   "verso": "Tendemos a explicar o comportamento alheio por caráter e subestimar a situação. É exatamente I.5."
+  },
+  {
+   "id": "m7-a1",
+   "modulo": "m7",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Quanto do que somos é escolha e quanto é herança? Como julgar alguém sem ignorar as condições?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete The Capability Approach (SEP); Karl Marx, O 18 de Brumário de Luís Bonaparte, primeiro parágrafo do cap. 1.\nPrincipal: Pierre Bourdieu e Jean-Claude Passeron, Os herdeiros; Amartya Sen, Desenvolvimento como liberdade, caps. 1 a 4.\nContraponto: Jean-Paul Sartre, O existencialismo é um humanismo.\nPsicologia: Lee Ross, “The intuitive psychologist and his shortcomings” (1977).\nAprofundamento: John Rawls, Uma teoria da justiça, §§ 12 e 17; Anthony Giddens, A constituição da sociedade."
+  },
+  {
+   "id": "m7-c1",
+   "modulo": "m7",
+   "nivel": 3,
+   "frente": "Qual é a principal crítica feita à sociologia de Bourdieu?",
+   "verso": "A sociologia de Bourdieu é acusada de determinismo: explica bem a reprodução e mal a mudança e as exceções."
+  },
+  {
+   "id": "m7-c2",
+   "modulo": "m7",
+   "nivel": 3,
+   "frente": "Qual é a crítica oposta, feita a Sartre?",
+   "verso": "Sartre é acusado do contrário: superestima a liberdade de quem vive em condições extremas."
+  },
+  {
+   "id": "m7-t1",
+   "modulo": "m7",
+   "nivel": 4,
+   "frente": "Que posição o Livro I ainda não tomou entre Bourdieu e Sartre?",
+   "verso": "O Livro I fica entre Bourdieu e Sartre sem escolher. Isso pode ser virtude (equilíbrio) ou indefinição. Vale formular uma posição explícita: quanto peso dar ao papel e quanto à escrita?"
+  },
+  {
+   "id": "m8-v1",
+   "modulo": "m8",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Construção social da realidade (sociologia).",
+   "verso": "Berger e Luckmann mostram como instituições humanas passam a parecer naturais (“reificação”). É IV.1 e XII.5."
+  },
+  {
+   "id": "m8-v2",
+   "modulo": "m8",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Opressor hospedado (educação e filosofia).",
+   "verso": "Paulo Freire descreve o oprimido que “hospeda” o opressor e passa a pensar com a voz dele. É IV.5 quase literalmente."
+  },
+  {
+   "id": "m8-v3",
+   "modulo": "m8",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Violência simbólica (sociologia).",
+   "verso": "Em Bourdieu, a dominação aceita como legítima por quem a sofre."
+  },
+  {
+   "id": "m8-v4",
+   "modulo": "m8",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Justificação do sistema (psicologia social).",
+   "verso": "John Jost mostra que pessoas tendem a defender o sistema em que vivem, inclusive quando ele as prejudica."
+  },
+  {
+   "id": "m8-v5",
+   "modulo": "m8",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Desamparo aprendido e escassez (psicologia).",
+   "verso": "Seligman e, depois, Maier e Seligman; Mullainathan e Shafir sobre como a escassez consome atenção."
+  },
+  {
+   "id": "m8-a1",
+   "modulo": "m8",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Como condições injustas viram “normais”, e como passam a falar dentro de nós?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Paulo Freire na Internet Encyclopedia of Philosophy.\nPrincipal: Paulo Freire, Pedagogia do oprimido, caps. 1 e 2; Peter Berger e Thomas Luckmann, A construção social da realidade, parte II.\nPsicologia: John Jost, A Theory of System Justification (2020); Sendhil Mullainathan e Eldar Shafir, Escassez (2013); Steven Maier e Martin Seligman, “Learned helplessness at fifty”, Psychological Review (2016).\nAprofundamento: Pierre Bourdieu, A dominação masculina (o melhor exemplo de violência simbólica); Steven Lukes, Power: A Radical View."
+  },
+  {
+   "id": "m8-c1",
+   "modulo": "m8",
+   "nivel": 3,
+   "frente": "Que risco correm conceitos como “falsa consciência” e “violência simbólica”?",
+   "verso": "Conceitos como “falsa consciência” e “violência simbólica” correm o risco de tratar as pessoas como incapazes de saber o que querem. Quem decide que a voz delas é “a voz da lama”?"
+  },
+  {
+   "id": "m8-t1",
+   "modulo": "m8",
+   "nivel": 4,
+   "frente": "Por que a sentença IV.6, lida sozinha, pode virar uma desculpa universal?",
+   "verso": "IV.6 é potente, mas, lida sozinha, pode servir de desculpa universal. O Exercício 2 do livro (nomear a lama e o que é meu) corrige isso melhor do que a sentença."
+  },
+  {
+   "id": "m8-t2",
+   "modulo": "m8",
+   "nivel": 4,
+   "frente": "Que critério falta à sentença IV.5 (a lama falando com a minha voz)?",
+   "verso": "IV.5 tem o mesmo risco da “falsa consciência”: como distinguir a lama falando da minha própria voz? Falta um critério."
+  },
+  {
+   "id": "m9-v1",
+   "modulo": "m9",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Princípio do dano (filosofia política).",
+   "verso": "John Stuart Mill, a liberdade só pode ser limitada para impedir dano a outros. É o parente mais próximo da Regra do Papel Alheio."
+  },
+  {
+   "id": "m9-v2",
+   "modulo": "m9",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Dignidade (ética).",
+   "verso": "Kant, tratar a humanidade sempre como fim, nunca só como meio."
+  },
+  {
+   "id": "m9-v3",
+   "modulo": "m9",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Reconhecimento (teoria crítica).",
+   "verso": "Axel Honneth, nos tornamos pessoas pelo amor, pelo direito e pela estima dos outros. É a teoria da “margem”."
+  },
+  {
+   "id": "m9-v4",
+   "modulo": "m9",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: O rosto do outro (fenomenologia).",
+   "verso": "Levinas, a ética começa na responsabilidade diante do outro."
+  },
+  {
+   "id": "m9-v5",
+   "modulo": "m9",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Deveres negativos e positivos (ética).",
+   "verso": "Não causar dano versus ajudar. Peter Singer defende deveres positivos fortes."
+  },
+  {
+   "id": "m9-a1",
+   "modulo": "m9",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “O que devemos aos outros, e quanto do que somos foi escrito por eles?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Recognition (SEP).\nPrincipal: John Stuart Mill, Sobre a liberdade, cap. 1; Axel Honneth, Luta por reconhecimento, parte II.\nContraponto: Peter Singer, “Fome, riqueza e moralidade” (1972).\nPsicologia: Julianne Holt-Lunstad et al., “Social relationships and mortality risk”, PLoS Medicine (2010).\nAprofundamento: Emmanuel Levinas, Ética e infinito (entrevistas, a porta mais acessível); Martin Buber, Eu e Tu."
+  },
+  {
+   "id": "m9-c1",
+   "modulo": "m9",
+   "nivel": 3,
+   "frente": "Qual é a principal crítica ao princípio do dano de Mill?",
+   "verso": "O princípio do dano é criticado por ser vago: quase toda ação afeta alguém. O que conta como “dano”?"
+  },
+  {
+   "id": "m9-t1",
+   "modulo": "m9",
+   "nivel": 4,
+   "frente": "Que diferença existe entre a Regra do Papel Alheio e as sentenças VII.2 e VII.7?",
+   "verso": "A Regra do Papel Alheio é só negativa (não rasgar), enquanto VII.2 e VII.7 pedem algo positivo (escrever na margem, ter tempo para ouvir). Singer mostraria que as duas coisas têm pesos diferentes e precisam de regras diferentes."
+  },
+  {
+   "id": "m9-t2",
+   "modulo": "m9",
+   "nivel": 4,
+   "frente": "Qual é o problema da sentença VII.6 diante da pesquisa?",
+   "verso": "VII.6 é uma afirmação empírica forte sobre um tema em que a pesquisa ainda diverge."
+  },
+  {
+   "id": "m10-v1",
+   "modulo": "m10",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Custo em vida (filosofia).",
+   "verso": "Thoreau, em Walden, define o custo de uma coisa como a quantidade de vida trocada por ela. É IX.1."
+  },
+  {
+   "id": "m10-v2",
+   "modulo": "m10",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Alienação do trabalho (filosofia e sociologia).",
+   "verso": "Marx, o trabalhador separado do produto, da atividade e de si mesmo."
+  },
+  {
+   "id": "m10-v3",
+   "modulo": "m10",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Mérito e merecimento (filosofia política).",
+   "verso": "Michael Young inventou a palavra “meritocracia” em 1958 como sátira; Michael Sandel a critica hoje; Robert Nozick defende o direito ao que foi adquirido de forma justa."
+  },
+  {
+   "id": "m10-v4",
+   "modulo": "m10",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Juros e preferência temporal (economia).",
+   "verso": "Por que um real hoje vale mais que um real amanhã (Irving Fisher)."
+  },
+  {
+   "id": "m10-v5",
+   "modulo": "m10",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Possibilidades econômicas (economia).",
+   "verso": "Keynes previu em 1930 que seus netos trabalhariam cerca de 15 horas por semana. É a pergunta de IX.8."
+  },
+  {
+   "id": "m10-a1",
+   "modulo": "m10",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “O que é mérito, e como medir o valor do trabalho em horas de vida?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbetes Desert e Alienation (SEP).\nPrincipal: Michael Sandel, A tirania do mérito (2020); John Maynard Keynes, “Possibilidades econômicas para nossos netos” (1930, ensaio curto).\nContraponto obrigatório: Robert Nozick, Anarquia, Estado e utopia, cap. 7 (o exemplo de Wilt Chamberlain).\nClássicos: Karl Marx, Manuscritos econômico-filosóficos (1844), trecho sobre trabalho alienado; Henry David Thoreau, Walden, cap. 1 (“Economia”).\nAprofundamento: Thomas Piketty, O capital no século XXI, introdução e parte III; Michael Young, The Rise of the Meritocracy."
+  },
+  {
+   "id": "m10-c1",
+   "modulo": "m10",
+   "nivel": 3,
+   "frente": "Qual é o argumento de Nozick sobre a justiça de uma distribuição desigual?",
+   "verso": "Nozick: se a distribuição inicial foi justa e as trocas foram voluntárias, o resultado é justo, mesmo desigual. Contra Sandel e Rawls."
+  },
+  {
+   "id": "m10-c2",
+   "modulo": "m10",
+   "nivel": 3,
+   "frente": "O que economistas lembram em defesa da ideia de mérito?",
+   "verso": "Economistas lembram que mérito, mesmo imperfeito, funciona como incentivo. Abolir a ideia pode ter custos."
+  },
+  {
+   "id": "m10-t1",
+   "modulo": "m10",
+   "nivel": 4,
+   "frente": "O que a sentença IX.2 (juros como “horas de vida cobradas antes”) ignora, e onde ela acerta?",
+   "verso": "IX.2 (“juros são horas de vida cobradas antes de serem vividas”) ignora que juros também remuneram risco e espera. A sentença acerta sobre o endividamento abusivo, não sobre os juros em geral."
+  },
+  {
+   "id": "m10-t2",
+   "modulo": "m10",
+   "nivel": 4,
+   "frente": "Como se relacionam as sentenças IX.3 e IX.4?",
+   "verso": "IX.4 já é mais equilibrada que IX.3. Vale manter as duas lado a lado."
+  },
+  {
+   "id": "m11-v1",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Representação política (ciência política).",
+   "verso": "Bernard Manin mostra que o governo representativo nasceu como algo diferente da democracia direta."
+  },
+  {
+   "id": "m11-v2",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Prestação de contas (ciência política).",
+   "verso": "O voto como início, não fim, da relação com o representante (VIII.6)."
+  },
+  {
+   "id": "m11-v3",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Polarização afetiva (ciência política e psicologia).",
+   "verso": "Não gostar do outro partido mais do que discordar dele. É o terreno de VIII.3."
+  },
+  {
+   "id": "m11-v4",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Verdade factual e poder (filosofia política).",
+   "verso": "Hannah Arendt, a mentira organizada destrói o chão comum dos fatos. É VIII.7."
+  },
+  {
+   "id": "m11-v5",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Personalismo (pensamento social brasileiro).",
+   "verso": "Sérgio Buarque de Holanda, o “homem cordial” e a dificuldade de separar o público do privado."
+  },
+  {
+   "id": "m11-v6",
+   "modulo": "m11",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Normalização do desvio (sociologia).",
+   "verso": "Diane Vaughan, como pequenas transgressões aceitas viram regra. É Gotham."
+  },
+  {
+   "id": "m11-a1",
+   "modulo": "m11",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Como ser cidadão sem virar devoto nem cínico?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbetes Political Representation e Hannah Arendt (SEP).\nPrincipal: Hannah Arendt, “Verdade e política”, em Entre o passado e o futuro; Steven Levitsky e Daniel Ziblatt, Como as democracias morrem (2018).\nContraponto: Christopher Achen e Larry Bartels, Democracy for Realists (2016).\nBrasil: Sérgio Buarque de Holanda, Raízes do Brasil, cap. 5.\nAprofundamento: Bernard Manin, Princípios do governo representativo; Max Weber, “A política como vocação”."
+  },
+  {
+   "id": "m11-c1",
+   "modulo": "m11",
+   "nivel": 3,
+   "frente": "Por que Levitsky e Ziblatt foram criticados?",
+   "verso": "Levitsky e Ziblatt foram criticados por idealizar normas democráticas do passado que também excluíam muita gente."
+  },
+  {
+   "id": "m11-t1",
+   "modulo": "m11",
+   "nivel": 4,
+   "frente": "Por que a sentença VIII.1 soa descritiva, embora seja normativa? O que Achen e Bartels dizem?",
+   "verso": "VIII.1 descreve um cidadão ideal que Achen e Bartels dizem quase não existir. A sentença é normativa (“deveria”), mas soa descritiva. Vale deixar isso claro."
+  },
+  {
+   "id": "m11-t2",
+   "modulo": "m11",
+   "nivel": 4,
+   "frente": "Que limite tem o Exercício 5 (teste do bezerro), e o que falta?",
+   "verso": "O Exercício 5 (teste do bezerro) é bom, mas funciona só para quem apoia alguém. E o cínico? Falta um “teste do cínico”."
+  },
+  {
+   "id": "m12-v1",
+   "modulo": "m12",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Memória coletiva (sociologia).",
+   "verso": "Maurice Halbwachs, a memória é sempre lembrada por grupos e a partir de quadros sociais."
+  },
+  {
+   "id": "m12-v2",
+   "modulo": "m12",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: História dos vencidos (filosofia da história).",
+   "verso": "Walter Benjamin, escovar a história a contrapelo. É XI.1."
+  },
+  {
+   "id": "m12-v3",
+   "modulo": "m12",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Usos e abusos da memória (filosofia).",
+   "verso": "Tzvetan Todorov distingue memória literal (que repete a ferida) e exemplar (que tira lições). Nietzsche alerta para o excesso de história que paralisa a vida."
+  },
+  {
+   "id": "m12-v4",
+   "modulo": "m12",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Justiça de transição (história e direito).",
+   "verso": "Comissões da verdade, reparação, memoriais."
+  },
+  {
+   "id": "m12-v5",
+   "modulo": "m12",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Direitos humanos como projeto (história).",
+   "verso": "Samuel Moyn argumenta que o consenso dos direitos humanos é recente, dos anos 1970. Pano de fundo de XI.6."
+  },
+  {
+   "id": "m12-a1",
+   "modulo": "m12",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “Lembrar o passado protege o presente, ou pode também aprisioná-lo?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbete Walter Benjamin (SEP), seção sobre as teses.\nPrincipal: Walter Benjamin, “Sobre o conceito de história” (1940, 18 teses curtas); Tzvetan Todorov, Os abusos da memória.\nTestemunho: Primo Levi, Os afogados e os sobreviventes, cap. 1 (“A memória da ofensa”).\nBrasil: Relatório da Comissão Nacional da Verdade (2014), volume I, parte de conclusões. Disponível no portal Memórias Reveladas, do Arquivo Nacional.\nAprofundamento: Paul Ricoeur, A memória, a história, o esquecimento; Friedrich Nietzsche, Da utilidade e desvantagem da história para a vida."
+  },
+  {
+   "id": "m12-c1",
+   "modulo": "m12",
+   "nivel": 3,
+   "frente": "Por que historiadores contestam a frase atribuída a Santayana sobre esquecer o passado?",
+   "verso": "A frase atribuída a Santayana (“quem esquece o passado está condenado a repeti-lo”) é contestada por historiadores: a história não se repete de forma simples, e lembrar mal também pode produzir repetição."
+  },
+  {
+   "id": "m12-c2",
+   "modulo": "m12",
+   "nivel": 3,
+   "frente": "O que Steven Pinker argumenta sobre a violência, e qual a ressalva?",
+   "verso": "Steven Pinker (Os anjos bons da nossa natureza) argumenta que a violência declinou a longo prazo, contra o pessimismo de XI.6. Sua leitura dos dados também é muito criticada."
+  },
+  {
+   "id": "m12-t1",
+   "modulo": "m12",
+   "nivel": 4,
+   "frente": "Que relação causal a sentença XI.4 assume, e o que ela precisaria para se sustentar?",
+   "verso": "XI.4 assume uma relação causal (apagar a história leva a repetir erros) que precisa de casos e mecanismos, não só de imagem."
+  },
+  {
+   "id": "m12-t2",
+   "modulo": "m12",
+   "nivel": 4,
+   "frente": "Que tipo de afirmação é XI.6, e como ela poderia ser testada?",
+   "verso": "XI.6 é uma afirmação empírica forte. Pinker e Moyn oferecem duas formas de testá-la."
+  },
+  {
+   "id": "m13-v1",
+   "modulo": "m13",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Revolta (filosofia).",
+   "verso": "Camus, a revolta como recusa que afirma um valor comum (“Eu me revolto, logo existimos”), e o limite que a impede de virar terror."
+  },
+  {
+   "id": "m13-v2",
+   "modulo": "m13",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Esperança como verbo (educação).",
+   "verso": "Paulo Freire, “esperançar”, esperança que age."
+  },
+  {
+   "id": "m13-v3",
+   "modulo": "m13",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ação e natalidade (filosofia política).",
+   "verso": "Hannah Arendt, a capacidade humana de começar algo novo."
+  },
+  {
+   "id": "m13-v4",
+   "modulo": "m13",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Ação coletiva (psicologia social).",
+   "verso": "O modelo de van Zomeren, Postmes e Spears (2008) explica a ação coletiva por três fatores: sentimento de injustiça, eficácia percebida e identidade de grupo."
+  },
+  {
+   "id": "m13-v5",
+   "modulo": "m13",
+   "nivel": 1,
+   "frente": "Explique com suas palavras: Resistência civil (ciência política).",
+   "verso": "Erica Chenoweth e Maria Stephan comparam campanhas violentas e não violentas."
+  },
+  {
+   "id": "m13-a1",
+   "modulo": "m13",
+   "nivel": 2,
+   "frente": "Sobre a pergunta “O que transforma estranhamento e indignação em mudança real?”, quais autores o módulo reúne e o que cada um traz?",
+   "verso": "Entrada: Verbetes Hope e Albert Camus (SEP).\nPrincipal: Albert Camus, O homem revoltado, introdução e parte I; Paulo Freire, Pedagogia da esperança (1992).\nCiência política: Erica Chenoweth e Maria Stephan, Why Civil Resistance Works (2011).\nPsicologia: Martijn van Zomeren et al., “Toward an integrative social identity model of collective action”, Psychological Bulletin (2008); Gabriele Oettingen, Rethinking Positive Thinking (2014).\nAprofundamento: Hannah Arendt, A condição humana, cap. V (“Ação”); Ernst Bloch, O princípio esperança."
+  },
+  {
+   "id": "m13-c1",
+   "modulo": "m13",
+   "nivel": 3,
+   "frente": "De que Sartre acusou Camus no debate sobre a violência revolucionária?",
+   "verso": "Sartre e outros acusaram Camus de, ao condenar a violência revolucionária, servir na prática à ordem estabelecida. O debate é sobre quanto custa a pureza moral."
+  },
+  {
+   "id": "m13-t1",
+   "modulo": "m13",
+   "nivel": 4,
+   "frente": "O que o modelo de van Zomeren acrescenta à sentença XII.3?",
+   "verso": "XII.3 está bem apoiada pela pesquisa sobre eficácia. Mas o modelo de van Zomeren lembra que a ação coletiva depende de identidade de grupo, e o livro fala quase sempre no singular (“eu estranho”)."
+  },
+  {
+   "id": "m13-t2",
+   "modulo": "m13",
+   "nivel": 4,
+   "frente": "O que falta à sentença XII.4 em relação a Camus?",
+   "verso": "XII.4 adapta Camus. Vale citar a fonte no próprio livro, como já faz a lista de referências."
+  }
+ ],
+ "bibliografia": [
+  {
+   "titulo": "",
+   "paragrafos": [
+    "Os verbetes de enciclopédia acadêmica são a porta de entrada de cada módulo: são escritos e revisados por especialistas, citam a bibliografia principal e mostram os debates. Comece sempre por eles."
+   ],
+   "itens": []
+  },
+  {
+   "titulo": "Enciclopédias acadêmicas (gratuitas)",
+   "paragrafos": [],
+   "itens": [
+    "Stanford Encyclopedia of Philosophy: a referência principal em filosofia. Verbetes citados na trilha: Peirce, Ancient Skepticism, Personal Identity, The Meaning of Life, Weakness of Will, Addiction, Death, The Capability Approach, Recognition, Desert, Alienation, Political Representation, Hannah Arendt, Walter Benjamin, Hope, Albert Camus.",
+    "Internet Encyclopedia of Philosophy: complementar à SEP; verbete Paulo Freire."
+   ]
+  },
+  {
+   "titulo": "Onde encontrar artigos e livros",
+   "paragrafos": [],
+   "itens": [
+    "SciELO: artigos acadêmicos brasileiros e latino-americanos, gratuitos e revisados por pares.",
+    "Google Scholar: para achar os artigos de psicologia citados (Kunda 1990, McAdams 2001, Maier e Seligman 2016, Holt-Lunstad 2010, Iyengar 2019, van Zomeren 2008). Muitos têm versão gratuita do autor.",
+    "Portal de Periódicos CAPES: acesso a revistas internacionais por instituições conveniadas.",
+    "Domínio Público: textos clássicos em domínio público."
+   ]
+  },
+  {
+   "titulo": "Como avaliar uma fonte",
+   "paragrafos": [],
+   "itens": [
+    "Quem escreveu, e com que formação no assunto?",
+    "Foi revisada por pares, ou é ensaio, divulgação ou opinião? As três coisas têm valor, mas pesam diferente.",
+    "Em psicologia: o achado foi replicado? Estudos isolados e com amostras pequenas pedem cautela. Nesta trilha, isso já aparece em Rat Park, Escassez e na Teoria do Gerenciamento do Terror.",
+    "A fonte apresenta as críticas que recebeu? Se não apresenta, procure-as."
+   ]
+  },
+  {
+   "titulo": "Nota sobre as referências",
+   "paragrafos": [
+    "Os títulos em português indicam as traduções mais conhecidas; edições e editoras variam. Os endereços dos verbetes da SEP foram conferidos por busca, mas o acesso direto ao site não estava disponível no momento da redação."
+   ],
+   "itens": []
+  }
+ ]
+}

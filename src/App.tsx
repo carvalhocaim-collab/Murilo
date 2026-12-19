@@ -1,0 +1,128 @@
+import type { ReactNode } from 'react';
+import { Coruja, Meandro } from './componentes/Templo';
+import { useEstado } from './dados/estado';
+import { filaRevisoes, moduloAtual } from './dados/srs';
+import { useRota } from './rota';
+import { Ajustes } from './telas/Ajustes';
+import { Inicio } from './telas/Inicio';
+import { Licao } from './telas/Licao';
+import { Metodo } from './telas/Metodo';
+import { Modulo, NaoEncontrado } from './telas/Modulo';
+import { Revisoes } from './telas/Revisoes';
+import { Trilha } from './telas/Trilha';
+
+const ICONES: Record<string, ReactNode> = {
+  inicio: <path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" />,
+  templo: <path d="M3 9 12 4l9 5H3zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18" />,
+  estudar: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
+  revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
+  metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
+  ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
+};
+
+function Icone({ nome }: { nome: string }) {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {ICONES[nome]}
+    </svg>
+  );
+}
+
+export function App() {
+  const { pronto, estados, exerciciosFeitos } = useEstado();
+  const partes = useRota();
+
+  if (!pronto) {
+    return (
+      <div className="carregando" role="status">
+        Abrindo o Centro de Estudos…
+      </div>
+    );
+  }
+
+  const atual = moduloAtual(estados, exerciciosFeitos);
+  const vencidas = filaRevisoes(estados, new Date()).length;
+  const [secao, arg] = partes;
+
+  let tela: ReactNode;
+  let ativa = secao ?? 'inicio';
+  switch (secao) {
+    case undefined:
+      tela = <Inicio />;
+      ativa = 'inicio';
+      break;
+    case 'templo':
+      tela = <Trilha />;
+      break;
+    case 'modulo':
+      tela = <Modulo id={arg} key={arg} />;
+      ativa = 'templo';
+      break;
+    case 'estudar':
+      tela = <Licao id={arg ?? atual.id} key={arg ?? atual.id} />;
+      break;
+    case 'revisoes':
+      tela = <Revisoes />;
+      break;
+    case 'metodo':
+      tela = <Metodo />;
+      break;
+    case 'ajustes':
+      tela = <Ajustes />;
+      break;
+    default:
+      tela = <NaoEncontrado />;
+  }
+
+  const itens = [
+    { id: 'inicio', rotulo: 'Início', href: '#/' },
+    { id: 'templo', rotulo: 'Templo', href: '#/templo' },
+    { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}` },
+    { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas },
+    { id: 'metodo', rotulo: 'Método', href: '#/metodo', soComputador: true },
+    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
+  ];
+
+  return (
+    <>
+      <a href="#conteudo" className="pular" onClick={(e) => { e.preventDefault(); document.getElementById('conteudo')?.focus(); }}>
+        Pular para o conteúdo
+      </a>
+      <header className="topo">
+        <div className="topo-linha">
+          <a href="#/" className="marca">
+            <Coruja />
+            <span>
+              Centro de Estudos <span className="marca-destaque">do Rascunho</span>
+            </span>
+          </a>
+          <nav aria-label="Menu principal" className="menu-topo">
+            {itens.map((i) => (
+              <a key={i.id} href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
+                {i.rotulo}
+                {!!i.contador && <span className="contador" aria-label={`, ${i.contador} vencidas`}>{i.contador}</span>}
+              </a>
+            ))}
+          </nav>
+        </div>
+        <Meandro />
+      </header>
+      <main id="conteudo" tabIndex={-1}>
+        {tela}
+      </main>
+      <nav aria-label="Menu" className="menu-baixo">
+        {itens
+          .filter((i) => !i.soComputador)
+          .map((i) => (
+            <a key={i.id} href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
+              <span className="icone-menu">
+                <Icone nome={i.id} />
+                {!!i.contador && <span className="contador" aria-label={`, ${i.contador} vencidas`}>{i.contador}</span>}
+              </span>
+              {i.rotulo}
+            </a>
+          ))}
+      </nav>
+    </>
+  );
+}

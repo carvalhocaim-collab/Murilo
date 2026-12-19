@@ -1,11 +1,41 @@
-<div align="center">
+# Centro de Estudos do Rascunho
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módulos, com revisões espaçadas e níveis desenhados como um templo grego. Funciona no celular e no computador, pode ser instalado na tela inicial e funciona sem internet.
 
-  <h1>Built with AI Studio</h2>
+## O que tem nesta versão (0.1)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Início**: revisões do dia, módulo atual e placar honesto (quanto você lembrou nas revisões dos últimos 30 dias).
+- **Templo**: as 4 etapas e os 13 módulos, cada um com os 5 níveis (Vocabulário, Mapa, Argumento, Crítica, Autoria).
+- **Lição**: pergunta de abertura → texto-base → explicar de memória → fechamento.
+- **Revisões**: cartões com resposta escrita, agendados pelo FSRS (o algoritmo do Anki), com módulos intercalados.
+- **Exercícios** de cada módulo, guardados como versões datadas.
+- **Ajustes**: tema claro ou escuro, tamanho da letra, meta de lembrança, cartões novos por dia, cópia de segurança.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Ficam para as próximas versões: a professora IA (a Coruja), Meu Rascunho e Relações.
 
-</div>
+## Regras dos níveis
+
+- O nível 1 está sempre aberto; cada nível seguinte abre quando todos os cartões do anterior foram estudados uma vez.
+- Um nível fica de pé quando todos os seus cartões estão **firmes**: lembrados em revisões, com a memória estimada em 14 dias ou mais.
+- O nível 5 pede os exercícios escritos do módulo.
+
+## Seus dados
+
+Tudo fica no navegador do aparelho (IndexedDB), sem conta e sem servidor. Celular e computador **não** se sincronizam sozinhos: use *Ajustes → Baixar cópia de segurança* num aparelho e *Restaurar cópia* no outro.
+
+## Conteúdo
+
+- `conteudo/trilha-de-estudos.md`: a trilha, copiada do documento “Trilha de estudos da Filosofia do Rascunho”.
+- `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
+- `npm run conteudo` gera `src/conteudo/trilha.json` a partir desses dois arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
+
+## Desenvolvimento
+
+```bash
+npm install
+npm run dev       # servidor local
+npm test          # testes da lógica de revisões e níveis
+npm run build     # versão final em dist/
+```
+
+Tecnologia: React, TypeScript, Vite, vite-plugin-pwa, ts-fsrs e idb. A cada push na `main`, o GitHub Actions publica o app no GitHub Pages.

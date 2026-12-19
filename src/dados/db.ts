@@ -1,0 +1,119 @@
+// Armazenamento local (IndexedDB). Nada sai do aparelho.
+import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
+import type { EstadoCartao, RegistroRevisao } from './srs';
+
+export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio';
+
+/** Cada salvamento é uma nova versão datada; nada é sobrescrito. */
+export type Escrita = {
+  id?: number;
+  modulo: string;
+  tipo: TipoEscrita;
+  /** índice do exercício, quando tipo = 'exercicio' */
+  indice: number;
+  texto: string;
+  em: Date;
+};
+
+export type Ajustes = {
+  tema: 'auto' | 'claro' | 'escuro';
+  escala: number;
+  retencao: number;
+  novosPorDia: number;
+};
+
+export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8 };
+
+interface Esquema extends DBSchema {
+  cartoes: { key: string; value: EstadoCartao };
+  revisoes: { key: number; value: RegistroRevisao; indexes: { cartao: string } };
+  escritas: { key: number; value: Escrita; indexes: { modulo: string } };
+  ajustes: { key: string; value: Ajustes };
+}
+
+const NOME = 'centro-de-estudos-do-rascunho';
+let conexao: Promise<IDBPDatabase<Esquema>> | null = null;
+
+export function banco() {
+  conexao ??= openDB<Esquema>(NOME, 1, {
+    upgrade(db) {
+      db.createObjectStore('cartoes', { keyPath: 'id' });
+      db.createObjectStore('revisoes', { keyPath: 'id', autoIncrement: true }).createIndex('cartao', 'cartao');
+      db.createObjectStore('escritas', { keyPath: 'id', autoIncrement: true }).createIndex('modulo', 'modulo');
+      db.createObjectStore('ajustes');
+    },
+  });
+  return conexao;
+}
+
+export async function carregarTudo() {
+  const db = await banco();
+  const [cartoes, revisoes, escritas, ajustes] = await Promise.all([
+    db.getAll('cartoes'),
+    db.getAll('revisoes'),
+    db.getAll('escritas'),
+    db.get('ajustes', 'ajustes'),
+  ]);
+  return { cartoes, revisoes, escritas, ajustes: { ...AJUSTES_PADRAO, ...ajustes } };
+}
+
+export async function salvarRevisao(estado: EstadoCartao, registro: RegistroRevisao | null) {
+  const db = await banco();
+  const tx = db.transaction(['cartoes', 'revisoes'], 'readwrite');
+  await tx.objectStore('cartoes').put(estado);
+  let id: number | undefined;
+  if (registro) id = await tx.objectStore('revisoes').add(registro);
+  await tx.done;
+  return id;
+}
+
+export async function salvarEscrita(e: Escrita) {
+  return (await banco()).add('escritas', e);
+}
+
+export async function salvarAjustes(a: Ajustes) {
+  await (await banco()).put('ajustes', a, 'ajustes');
+}
+
+// ---- Cópia de segurança ----
+
+export const VERSAO_COPIA = 1;
+
+export async function exportar() {
+  const dados = await carregarTudo();
+  return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', versao: VERSAO_COPIA, exportadoEm: new Date(), ...dados }, null, 1);
+}
+
+const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm']);
+
+export function lerCopia(texto: string) {
+  const d = JSON.parse(texto, (k, v) => (CAMPOS_DATA.has(k) && typeof v === 'string' ? new Date(v) : v));
+  if (d?.app !== 'centro-de-estudos-do-rascunho') throw new Error('Este arquivo não é uma cópia do Centro de Estudos do Rascunho.');
+  if (!Array.isArray(d.cartoes) || !Array.isArray(d.revisoes) || !Array.isArray(d.escritas))
+    throw new Error('A cópia está incompleta.');
+  return d as { cartoes: EstadoCartao[]; revisoes: RegistroRevisao[]; escritas: Escrita[]; ajustes: Ajustes; exportadoEm: Date };
+}
+
+/** Substitui todos os dados do aparelho pelos da cópia. */
+export async function importar(texto: string) {
+  const d = lerCopia(texto);
+  const db = await banco();
+  const tx = db.transaction(['cartoes', 'revisoes', 'escritas', 'ajustes'], 'readwrite');
+  await Promise.all([
+    tx.objectStore('cartoes').clear(),
+    tx.objectStore('revisoes').clear(),
+    tx.objectStore('escritas').clear(),
+  ]);
+  for (const c of d.cartoes) await tx.objectStore('cartoes').put(c);
+  for (const r of d.revisoes) await tx.objectStore('revisoes').put(r);
+  for (const e of d.escritas) await tx.objectStore('escritas').put(e);
+  await tx.objectStore('ajustes').put({ ...AJUSTES_PADRAO, ...d.ajustes }, 'ajustes');
+  await tx.done;
+}
+
+export async function apagarTudo() {
+  const db = await banco();
+  const tx = db.transaction(['cartoes', 'revisoes', 'escritas', 'ajustes'], 'readwrite');
+  await Promise.all(['cartoes', 'revisoes', 'escritas', 'ajustes'].map((s) => tx.objectStore(s as 'cartoes').clear()));
+  await tx.done;
+}
