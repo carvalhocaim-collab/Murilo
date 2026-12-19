@@ -1,0 +1,61 @@
+{
+  "id": "hobbes",
+  "nome": "Thomas Hobbes",
+  "datas": "1588–1679",
+  "ano": 1588,
+  "ficha": "thomas-hobbes",
+  "contexto": [
+    "Thomas Hobbes nasceu em Malmesbury, na Inglaterra, em 1588, o ano em que a Armada Espanhola ameaçava invadir o país. Dizia que a mãe deu à luz gêmeos, “eu e o medo”. Estudou em Oxford e passou a vida como preceptor da família aristocrática Cavendish.",
+    "Viajou pela Europa, conheceu Galileu e se apaixonou pela geometria, que via como modelo de raciocínio. Quis construir uma ciência da política com a mesma certeza.",
+    "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento, que terminou com a execução do rei Carlos I. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
+  ],
+  "pergunta": "Por que aceitamos obedecer a um governo, se nascemos livres?",
+  "conceitos": [
+    {
+      "nome": "Estado de natureza",
+      "explicacao": "A situação hipotética dos seres humanos sem governo. Como todos são mais ou menos iguais em força e desejam as mesmas coisas, vivem em competição, desconfiança e busca de glória: uma guerra de todos contra todos.",
+      "exemplo": "O que acontece numa cidade em que a polícia e a justiça desaparecem de repente."
+    },
+    {
+      "nome": "A vida “solitária, pobre, sórdida, brutal e curta”",
+      "explicacao": "Sem um poder comum, não há agricultura, comércio, arte nem ciência, porque ninguém tem segurança de colher o que planta. A frase descreve a vida no estado de natureza.",
+      "exemplo": "Ninguém investe num negócio se não sabe se vai ser roubado amanhã."
+    },
+    {
+      "nome": "Contrato social",
+      "explicacao": "Para sair da guerra, os indivíduos fazem um pacto entre si: cada um abre mão do direito de governar a si mesmo e o transfere a um soberano, desde que todos façam o mesmo.",
+      "exemplo": "Aceitar regras de trânsito e um guarda com autoridade porque, sem isso, todo cruzamento vira briga."
+    },
+    {
+      "nome": "Leviatã e soberania absoluta",
+      "explicacao": "O soberano (o Leviatã, monstro bíblico) deve ter poder absoluto e indivisível, porque um poder dividido leva de volta à guerra civil. O único limite: o súdito pode resistir se o soberano ameaçar a sua vida.",
+      "exemplo": "A capa do Leviatã mostra um gigante cujo corpo é formado por milhares de pessoas."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que precisamos de um soberano absoluto (Leviatã, caps. 13 e 17)",
+    "passos": [
+      "Os seres humanos são aproximadamente iguais: até o mais fraco pode matar o mais forte.",
+      "Desejando as mesmas coisas, entram em competição, desconfiança e disputa por glória.",
+      "Sem um poder comum que os mantenha em respeito, vivem em guerra de todos contra todos.",
+      "A razão mostra que a paz só é possível se todos transferirem sua força a um soberano capaz de punir quem quebrar os pactos.",
+      "Logo, é racional aceitar um soberano com poder absoluto: qualquer governo é melhor que a guerra civil."
+    ],
+    "fonte": "Hobbes, Leviatã (1651), capítulos 13 e 17."
+  },
+  "criticas": [
+    { "quem": "John Locke", "texto": "É absurdo fugir do perigo das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos. O poder precisa de limites." },
+    { "quem": "Jean-Jacques Rousseau", "texto": "Hobbes descreve como “natural” o homem já corrompido pela sociedade; a guerra de todos contra todos seria um retrato do homem civilizado, não do natural." },
+    { "quem": "Antropólogos", "texto": "Sociedades sem Estado não vivem necessariamente em guerra permanente; há muitas formas de cooperação sem soberano." }
+  ],
+  "ligacao": "Hobbes explica por que o medo é um argumento político poderoso: em nome da segurança, aceita-se muita coisa. O Rascunho pode perguntar quem paga o preço dessa troca entre liberdade e ordem.",
+  "leia": "Hobbes, Leviatã, capítulo 13 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Como é o estado de natureza para Hobbes?", "verso": "Uma guerra de todos contra todos, por competição, desconfiança e glória." },
+    { "nivel": 1, "frente": "Como Hobbes descreve a vida no estado de natureza?", "verso": "“Solitária, pobre, sórdida, brutal e curta”." },
+    { "nivel": 1, "frente": "O que é o contrato social em Hobbes?", "verso": "Um pacto em que cada um transfere seu direito de se governar a um soberano, desde que todos façam o mesmo." },
+    { "nivel": 1, "frente": "Por que o soberano deve ter poder absoluto?", "verso": "Porque poder dividido leva de volta à guerra civil." },
+    { "nivel": 1, "frente": "Qual o único limite à obediência em Hobbes?", "verso": "O súdito pode resistir se o soberano ameaçar sua vida." },
+    { "nivel": 4, "frente": "Qual a crítica de Locke a Hobbes?", "verso": "Fugir das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos." }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "weber",
+  "nome": "Max Weber",
+  "datas": "1864–1920",
+  "ano": 1864,
+  "ficha": "max-weber",
+  "contexto": [
+    "Max Weber nasceu em Erfurt, na Prússia, numa família rica: o pai era político liberal, e a mãe, uma protestante muito religiosa. Estudou Direito, História e Economia e virou professor cedo, em Freiburg e Heidelberg.",
+    "Em 1897 brigou feio com o pai, que morreu semanas depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
+    "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Ajudou a redigir a Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
+  ],
+  "pergunta": "Por que obedecemos a quem manda, e por que a vida moderna parece tão organizada e tão fria?",
+  "conceitos": [
+    {
+      "nome": "Ação social e sociologia compreensiva",
+      "explicacao": "A sociologia deve compreender o sentido que as pessoas dão às suas ações. Weber distingue quatro tipos de ação: racional com relação a fins, racional com relação a valores, afetiva e tradicional.",
+      "exemplo": "Estudar para passar no ENEM (fins); não colar por princípio (valores); gritar de raiva (afetiva); almoçar com a família todo domingo porque sempre foi assim (tradicional)."
+    },
+    {
+      "nome": "Tipo ideal",
+      "explicacao": "Um modelo construído pelo pesquisador, exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não é “ideal” no sentido de bom, e nenhum caso real é idêntico a ele.",
+      "exemplo": "O “burocrata perfeito” que segue só as regras escritas, usado para medir quanto uma repartição real se afasta disso."
+    },
+    {
+      "nome": "Os três tipos de dominação legítima",
+      "explicacao": "Obedecemos por tradição (dominação tradicional, como a do rei), por devoção a qualidades extraordinárias de alguém (carismática) ou por regras impessoais e leis (racional-legal, típica da burocracia moderna).",
+      "exemplo": "Um patriarca, um líder religioso carismático e um juiz que aplica a lei."
+    },
+    {
+      "nome": "Ética protestante e espírito do capitalismo",
+      "explicacao": "Certas seitas protestantes, especialmente calvinistas, viam o trabalho metódico e o sucesso como sinal de salvação e condenavam o luxo. Isso favoreceu a acumulação e o espírito do capitalismo moderno.",
+      "exemplo": "Trabalhar muito, poupar e reinvestir, sem gastar com ostentação, como dever moral."
+    },
+    {
+      "nome": "Desencantamento do mundo e jaula de aço",
+      "explicacao": "A modernidade troca explicações mágicas e religiosas por cálculo, técnica e ciência. A racionalização traz eficiência, mas pode prender as pessoas numa “jaula de aço” de regras e metas sem sentido próprio.",
+      "exemplo": "Um atendimento em que tudo segue protocolo e ninguém pode resolver o seu caso fora do sistema."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como uma religião ajudou a criar o capitalismo (A ética protestante)",
+    "passos": [
+      "Na Alemanha da época, protestantes estavam mais presentes entre donos de capital e trabalhadores qualificados do que católicos.",
+      "O calvinismo ensinava a predestinação: Deus já escolheu quem será salvo, e ninguém pode saber com certeza.",
+      "Essa angústia levou os fiéis a buscar sinais da graça numa vida de trabalho metódico, disciplinado e bem-sucedido, sem desfrutar do lucro.",
+      "Trabalhar sempre e não gastar com luxo resulta em acumulação e reinvestimento.",
+      "Logo, uma ética religiosa ajudou a formar o espírito do capitalismo; ideias também movem a economia, não só o contrário."
+    ],
+    "fonte": "Weber, A ética protestante e o espírito do capitalismo (1904–1905)."
+  },
+  "criticas": [
+    { "quem": "Historiadores econômicos (Tawney, Braudel)", "texto": "Formas de capitalismo já existiam antes da Reforma, em cidades católicas como Veneza e Florença; a relação com o protestantismo seria mais fraca do que Weber supõe." },
+    { "quem": "Marxistas", "texto": "Weber inverte a ordem: foram as mudanças econômicas que tornaram certas ideias religiosas atraentes." },
+    { "quem": "Sociólogos quantitativos", "texto": "Estudos posteriores sugerem que a vantagem dos protestantes pode se explicar pela alfabetização (ler a Bíblia), e não pela ética do trabalho." }
+  ],
+  "ligacao": "A jaula de aço descreve a escola e o trabalho medidos só por metas e notas. O Rascunho pode usar Weber para perguntar: essa regra serve para quê, e quem decidiu que ela vale?",
+  "leia": "Weber, A ciência como vocação (nível 3); depois A ética protestante (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Quais os quatro tipos de ação social em Weber?", "verso": "Racional com relação a fins, racional com relação a valores, afetiva e tradicional." },
+    { "nivel": 1, "frente": "O que é um tipo ideal?", "verso": "Um modelo construído exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não quer dizer “bom”." },
+    { "nivel": 1, "frente": "Quais os três tipos de dominação legítima?", "verso": "Tradicional (costume), carismática (qualidades extraordinárias do líder) e racional-legal (regras e leis impessoais)." },
+    { "nivel": 1, "frente": "O que é o desencantamento do mundo?", "verso": "A troca de explicações mágicas e religiosas por cálculo, técnica e ciência na modernidade." },
+    { "nivel": 1, "frente": "O que é a jaula de aço?", "verso": "A racionalização que traz eficiência mas prende as pessoas em regras e metas sem sentido próprio." },
+    { "nivel": 3, "frente": "Como, segundo Weber, a ética calvinista favoreceu o capitalismo?", "verso": "A angústia da predestinação levou a buscar sinais de salvação no trabalho metódico sem gastar com luxo, o que gera acumulação." },
+    { "nivel": 4, "frente": "Qual a crítica histórica à tese de A ética protestante?", "verso": "Já havia capitalismo antes da Reforma em cidades católicas, como Veneza e Florença." }
+  ]
+}

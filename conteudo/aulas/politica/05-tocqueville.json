@@ -1,0 +1,60 @@
+{
+  "id": "tocqueville",
+  "nome": "Alexis de Tocqueville",
+  "datas": "1805–1859",
+  "ano": 1805,
+  "ficha": "alexis-de-tocqueville",
+  "contexto": [
+    "Alexis de Tocqueville nasceu em Paris, numa família nobre. Os pais escaparam por pouco da guilhotina durante o Terror da Revolução Francesa; vários parentes foram executados. Cresceu ouvindo sobre o que a revolução tinha destruído.",
+    "Formado em Direito, virou juiz. Em 1831, com o amigo Gustave de Beaumont, viajou nove meses pelos Estados Unidos, oficialmente para estudar o sistema prisional. Voltou com material para A democracia na América (1835 e 1840).",
+    "Foi deputado e, por alguns meses em 1849, ministro das Relações Exteriores da França. Afastou-se da política depois do golpe de Luís Napoleão em 1851 e escreveu O Antigo Regime e a Revolução (1856). Morreu de tuberculose aos 53 anos."
+  ],
+  "pergunta": "A igualdade pode ameaçar a liberdade?",
+  "conceitos": [
+    {
+      "nome": "Igualdade de condições",
+      "explicacao": "O fato marcante dos Estados Unidos, e o rumo de toda a Europa, era a igualdade de condições: o fim das hierarquias de nascimento. Para Tocqueville, esse movimento era inevitável, e a questão era como orientá-lo.",
+      "exemplo": "Numa sociedade democrática, o filho do sapateiro pode, em tese, ser deputado; numa aristocrática, não."
+    },
+    {
+      "nome": "Tirania da maioria",
+      "explicacao": "Na democracia, a maioria pode oprimir as minorias e, mais sutilmente, sufocar o pensamento: quem discorda é isolado, não preso. “Não conheço país onde haja, em geral, menos independência de espírito e verdadeira liberdade de discussão do que na América.”",
+      "exemplo": "Alguém que deixa de dar a opinião numa rede social porque sabe que será massacrado pela maioria."
+    },
+    {
+      "nome": "Associações e vida local",
+      "explicacao": "O que protege a liberdade americana são as associações civis (clubes, igrejas, jornais, comitês) e o governo local das comunas, onde os cidadãos aprendem a cuidar juntos dos assuntos comuns.",
+      "exemplo": "Vizinhos que se organizam para reformar a praça em vez de esperar a prefeitura."
+    },
+    {
+      "nome": "Individualismo e despotismo brando",
+      "explicacao": "A igualdade pode levar cada um a se fechar na família e nos amigos e deixar o resto para o Estado. Surge então um poder imenso e tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir.",
+      "exemplo": "Cidadãos que só reclamam e esperam soluções prontas, sem participar de nada."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como a democracia pode virar despotismo brando (A democracia na América, vol. II)",
+    "passos": [
+      "A igualdade de condições faz cada um se sentir independente e igual aos outros, mas também fraco e isolado.",
+      "Isolados, os indivíduos se ocupam de seus interesses privados e se afastam dos assuntos públicos (individualismo).",
+      "Eles transferem ao Estado, cada vez mais, as tarefas comuns.",
+      "O Estado cresce e se torna um poder tutelar que regula tudo de forma suave, sem violência.",
+      "Logo, sem associações e participação local, a democracia pode produzir uma servidão confortável, e não a liberdade."
+    ],
+    "fonte": "Tocqueville, A democracia na América (1840), vol. II, parte 4, capítulo 6."
+  },
+  "criticas": [
+    { "quem": "Historiadores da escravidão e dos povos indígenas", "texto": "Tocqueville descreveu a escravidão e o massacre dos indígenas, mas tratou a democracia americana como de “condições iguais” num país em que milhões estavam excluídos." },
+    { "quem": "Críticos do colonialismo", "texto": "Em textos sobre a Argélia, defendeu a colonização francesa e até métodos violentos, o que contradiz seu liberalismo." },
+    { "quem": "Pensadores de esquerda", "texto": "Seu medo do Estado e da maioria pode servir para frear reformas sociais e preservar privilégios em nome da liberdade." }
+  ],
+  "ligacao": "Tocqueville ajuda o Rascunho a valorizar o que se constrói junto: grêmio, associação de bairro, coletivo. Ele mostra que a liberdade não se mantém sozinha, só com o voto.",
+  "leia": "Tocqueville, A democracia na América, trechos selecionados (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é igualdade de condições em Tocqueville?", "verso": "O fim das hierarquias de nascimento, que ele via como movimento inevitável das sociedades modernas." },
+    { "nivel": 1, "frente": "O que é tirania da maioria?", "verso": "A opressão das minorias e o sufocamento do pensamento divergente pela maioria democrática." },
+    { "nivel": 1, "frente": "O que protege a liberdade na América, segundo Tocqueville?", "verso": "As associações civis e o governo local, onde os cidadãos aprendem a cuidar juntos do que é comum." },
+    { "nivel": 1, "frente": "O que é o despotismo brando?", "verso": "Um poder tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir." },
+    { "nivel": 4, "frente": "Qual a contradição de Tocqueville sobre a Argélia?", "verso": "Defendeu a colonização francesa, inclusive com métodos violentos, apesar de seu liberalismo." }
+  ]
+}

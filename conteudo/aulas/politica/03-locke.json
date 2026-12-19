@@ -1,0 +1,66 @@
+{
+  "id": "locke",
+  "nome": "John Locke",
+  "datas": "1632–1704",
+  "ano": 1632,
+  "ficha": "john-locke-e-jean-jacques-rousseau",
+  "contexto": [
+    "John Locke nasceu em Wrington, na Inglaterra, filho de um advogado puritano que lutou ao lado do Parlamento na guerra civil. Estudou em Oxford, onde se formou também em medicina.",
+    "Tornou-se médico e secretário do conde de Shaftesbury, líder da oposição ao absolutismo do rei Carlos II. Quando Shaftesbury caiu, Locke fugiu para a Holanda em 1683.",
+    "Voltou em 1689, depois da Revolução Gloriosa, que limitou o poder do rei e fortaleceu o Parlamento. Nesse ano publicou os Dois tratados sobre o governo, a Carta sobre a tolerância e o Ensaio sobre o entendimento humano. Também investiu em companhias coloniais, inclusive ligadas ao tráfico de escravizados, contradição apontada por muitos estudiosos."
+  ],
+  "pergunta": "O que um governo não pode tirar de ninguém, e o que fazer quando ele tenta?",
+  "conceitos": [
+    {
+      "nome": "Estado de natureza e direitos naturais",
+      "explicacao": "Antes do governo, os homens já vivem sob uma lei natural, conhecida pela razão: ninguém deve prejudicar o outro na vida, na saúde, na liberdade ou nas posses. Os direitos naturais são vida, liberdade e propriedade.",
+      "exemplo": "Mesmo sem polícia, a maioria das pessoas reconhece que tomar a colheita de alguém é errado."
+    },
+    {
+      "nome": "Propriedade pelo trabalho",
+      "explicacao": "Cada um é dono do próprio corpo e do trabalho dele. Quando mistura seu trabalho com algo da natureza, torna aquilo sua propriedade, desde que deixe o suficiente para os outros e não deixe estragar.",
+      "exemplo": "Quem colhe frutas de uma árvore sem dono torna as frutas suas pelo trabalho de colher."
+    },
+    {
+      "nome": "Governo por consentimento",
+      "explicacao": "Os homens criam o governo, por consentimento, para proteger melhor os direitos que já tinham, porque no estado de natureza cada um é juiz em causa própria. O governo é um depositário de confiança, não dono do povo.",
+      "exemplo": "Um juiz imparcial resolve uma briga de vizinhos melhor do que os próprios vizinhos."
+    },
+    {
+      "nome": "Direito de resistência",
+      "explicacao": "Se o governo viola os direitos que deveria proteger, quebra a confiança, e o povo pode resistir e substituí-lo.",
+      "exemplo": "A Declaração de Independência dos EUA (1776) usa esse raciocínio contra o rei inglês."
+    },
+    {
+      "nome": "Tolerância",
+      "explicacao": "O Estado cuida dos bens civis; a salvação da alma é assunto de cada um. Por isso o governo não deve impor uma religião. (Locke excluía ateus e católicos dessa tolerância, o que hoje é visto como limite.)",
+      "exemplo": "Não prender ninguém por frequentar uma igreja diferente da oficial."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o povo pode derrubar um governo (Segundo tratado)",
+    "passos": [
+      "Antes do governo, cada pessoa já tem direitos naturais à vida, à liberdade e à propriedade.",
+      "As pessoas criam o governo por consentimento, apenas para proteger melhor esses direitos.",
+      "O poder do governo, portanto, é limitado pelo fim para o qual foi criado.",
+      "Um governo que viola esses direitos age contra a sua própria razão de existir e quebra a confiança recebida.",
+      "Logo, o povo tem o direito de resistir e de instituir um novo governo."
+    ],
+    "fonte": "Locke, Segundo tratado sobre o governo (1689), capítulos 2, 5, 9 e 19."
+  },
+  "criticas": [
+    { "quem": "Críticos do colonialismo e da escravidão", "texto": "A teoria da propriedade pelo trabalho foi usada para tomar terras indígenas “não cultivadas”, e o próprio Locke investiu no tráfico de escravizados." },
+    { "quem": "Rousseau e Marx", "texto": "Proteger a propriedade como direito natural acaba protegendo a desigualdade: quem já tem muito tem mais a defender pelo Estado." },
+    { "quem": "David Hume", "texto": "Quase nenhum governo nasceu de consentimento: a maioria nasceu de conquista ou usurpação. O contrato é ficção." }
+  ],
+  "ligacao": "Locke está na base das constituições liberais e da ideia de que os direitos vêm antes do governo. O Rascunho pode usar a primeira crítica para perguntar: direitos de quem, e quem ficou de fora?",
+  "leia": "Locke, Segundo tratado sobre o governo, capítulos 2 e 5 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Quais os direitos naturais para Locke?", "verso": "Vida, liberdade e propriedade." },
+    { "nivel": 1, "frente": "Como se adquire propriedade, segundo Locke?", "verso": "Misturando o próprio trabalho com algo da natureza, desde que sobre para os outros e nada estrague." },
+    { "nivel": 1, "frente": "Por que os homens criam o governo, segundo Locke?", "verso": "Por consentimento, para proteger melhor os direitos que já tinham, já que no estado de natureza cada um é juiz em causa própria." },
+    { "nivel": 1, "frente": "O que é o direito de resistência em Locke?", "verso": "Se o governo viola os direitos que deveria proteger, o povo pode resistir e substituí-lo." },
+    { "nivel": 1, "frente": "Qual a diferença entre o estado de natureza de Hobbes e o de Locke?", "verso": "Hobbes: guerra de todos contra todos. Locke: já há uma lei natural e direitos, mas falta um juiz imparcial." },
+    { "nivel": 4, "frente": "Qual a crítica colonial à teoria da propriedade de Locke?", "verso": "Serviu para tomar terras indígenas “não cultivadas”, e Locke investiu no tráfico de escravizados." }
+  ]
+}

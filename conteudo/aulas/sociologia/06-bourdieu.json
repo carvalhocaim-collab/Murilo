@@ -1,0 +1,67 @@
+{
+  "id": "bourdieu",
+  "nome": "Pierre Bourdieu",
+  "datas": "1930–2002",
+  "ano": 1930,
+  "ficha": "pierre-bourdieu",
+  "contexto": [
+    "Pierre Bourdieu nasceu em Denguin, uma aldeia dos Pireneus, no sul da França, filho de um carteiro que tinha sido camponês. Bom aluno, foi parar nas escolas de elite de Paris, onde se sentiu um “estrangeiro de classe”: o sotaque, as roupas e os gostos o denunciavam.",
+    "Formado em filosofia, foi enviado à Argélia como soldado durante a guerra de independência (1955–1957) e ficou lá como professor e pesquisador. Estudar camponeses argelinos e depois os camponeses da sua própria aldeia o levou da filosofia para a sociologia.",
+    "Escreveu Os herdeiros (1964) e A reprodução (1970), com Jean-Claude Passeron, sobre a escola, e A distinção (1979), sobre o gosto. Foi professor do Collège de France e, nos anos 1990, virou intelectual público contra o neoliberalismo, com o livro A miséria do mundo (1993)."
+  ],
+  "pergunta": "Se a escola é igual para todos, por que os filhos de pais com diploma costumam ir melhor?",
+  "conceitos": [
+    {
+      "nome": "Habitus",
+      "explicacao": "Disposições duráveis de pensar, sentir, falar e agir que a pessoa incorpora pela sua posição social, sobretudo na infância. Funcionam como um “sentido do jogo”: parecem naturais, mas foram aprendidas.",
+      "exemplo": "Saber, sem pensar, como se comportar num restaurante caro ou numa entrevista, porque cresceu vendo isso."
+    },
+    {
+      "nome": "Os capitais",
+      "explicacao": "Além do capital econômico (dinheiro, bens), há o cultural (diplomas, conhecimentos, gostos legitimados), o social (rede de contatos) e o simbólico (prestígio e reconhecimento).",
+      "exemplo": "Uma família sem muito dinheiro mas com pais professores e uma estante cheia de livros tem alto capital cultural."
+    },
+    {
+      "nome": "Campo",
+      "explicacao": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital: o campo científico, o artístico, o político, o escolar.",
+      "exemplo": "No campo acadêmico, o que vale são publicações e citações; no campo do futebol, títulos e contratos."
+    },
+    {
+      "nome": "Reprodução escolar",
+      "explicacao": "A escola cobra e premia um capital cultural que as classes altas já trazem de casa, mas trata isso como “dom” ou mérito individual. Assim, transforma desigualdade social em desigualdade de desempenho que parece justa.",
+      "exemplo": "Uma redação avaliada pelo “estilo” favorece quem cresceu ouvindo a norma culta em casa."
+    },
+    {
+      "nome": "Violência simbólica",
+      "explicacao": "A imposição de significados e hierarquias que os próprios dominados aceitam como legítimos, sem perceber que são arbitrários.",
+      "exemplo": "Alguém achar que o próprio sotaque é “errado” e o da capital é “certo”."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como a escola reproduz a desigualdade sem ninguém planejar (A reprodução)",
+    "passos": [
+      "A escola valoriza uma cultura específica (linguagem, referências, maneiras), que é a das classes dominantes.",
+      "Crianças dessas classes recebem essa cultura em casa; as outras precisam aprendê-la do zero na escola.",
+      "A escola avalia todos como se partissem do mesmo ponto e atribui as diferenças ao talento e ao esforço.",
+      "Os que já tinham vantagem vão melhor e recebem diplomas que confirmam a vantagem; os outros acreditam que fracassaram por culpa própria.",
+      "Logo, a escola tende a reproduzir a desigualdade social e a legitimá-la como mérito."
+    ],
+    "fonte": "Bourdieu e Passeron, A reprodução (1970); Bourdieu, “A escola conservadora” (1966)."
+  },
+  "criticas": [
+    { "quem": "Críticos do determinismo", "texto": "A teoria explica bem por que as coisas se repetem, mas mal por que mudam; os casos de mobilidade (como o do próprio Bourdieu) ficam como exceção pouco explicada." },
+    { "quem": "Bernard Lahire", "texto": "As pessoas não têm um habitus único e coerente: carregam disposições plurais, às vezes contraditórias, vindas de vários contextos." },
+    { "quem": "Pesquisas posteriores sobre gosto", "texto": "Hoje as elites tendem a ser “onívoras”, consumindo tanto cultura erudita quanto popular, o que complica a ideia de distinção por gosto." }
+  ],
+  "ligacao": "Bourdieu é central para o Rascunho: mostra por que o esforço individual não basta quando o jogo já começa com regras de outra classe. E a crítica de Lahire lembra que ninguém é só a sua origem.",
+  "leia": "Bourdieu, “A escola conservadora”, em Escritos de educação (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é habitus?", "verso": "Disposições duráveis de pensar, sentir e agir incorporadas pela posição social, que funcionam como um sentido do jogo." },
+    { "nivel": 1, "frente": "Quais os quatro capitais em Bourdieu?", "verso": "Econômico, cultural, social e simbólico." },
+    { "nivel": 1, "frente": "O que é um campo?", "verso": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital." },
+    { "nivel": 1, "frente": "O que é violência simbólica?", "verso": "A imposição de significados e hierarquias que os dominados aceitam como legítimos sem perceber que são arbitrários." },
+    { "nivel": 1, "frente": "O que é capital cultural?", "verso": "Diplomas, conhecimentos e gostos legitimados que uma pessoa tem, muitas vezes herdados da família." },
+    { "nivel": 3, "frente": "Como a escola reproduz a desigualdade, segundo Bourdieu?", "verso": "Cobra uma cultura que as classes altas trazem de casa e trata a vantagem como mérito, legitimando a desigualdade." },
+    { "nivel": 4, "frente": "Qual a crítica de Bernard Lahire a Bourdieu?", "verso": "Ninguém tem um habitus único e coerente: carregamos disposições plurais e às vezes contraditórias." }
+  ]
+}

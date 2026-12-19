@@ -1,0 +1,66 @@
+{
+  "id": "arendt",
+  "nome": "Hannah Arendt",
+  "datas": "1906–1975",
+  "ano": 1906,
+  "ficha": "hannah-arendt",
+  "contexto": [
+    "Hannah Arendt nasceu perto de Hanôver, na Alemanha, numa família judia secular, e cresceu em Königsberg, a cidade de Kant. Estudou filosofia com Martin Heidegger, com quem teve um romance, e com Karl Jaspers.",
+    "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Foi apátrida por 18 anos, até ganhar a cidadania americana em 1951.",
+    "Publicou As origens do totalitarismo (1951) e A condição humana (1958). Em 1961 cobriu, para a revista The New Yorker, o julgamento do nazista Adolf Eichmann em Jerusalém, que virou o livro Eichmann em Jerusalém (1963) e uma enorme polêmica."
+  ],
+  "pergunta": "Como pessoas comuns participam de crimes monstruosos?",
+  "conceitos": [
+    {
+      "nome": "Totalitarismo",
+      "explicacao": "Uma forma de governo nova, diferente da tirania antiga: domina toda a vida, usa ideologia e terror, transforma as massas isoladas em movimento e destrói o espaço em que as pessoas pensam e agem juntas. Nazismo e stalinismo são os dois casos.",
+      "exemplo": "Vizinhos que denunciam vizinhos, crianças que denunciam pais, e uma ideologia que explica tudo."
+    },
+    {
+      "nome": "Banalidade do mal",
+      "explicacao": "Eichmann, que organizou a deportação de milhões de judeus, não parecia um monstro, mas um burocrata comum que repetia clichês. O mal extremo pode vir da incapacidade de pensar, de se colocar no lugar do outro, e não de uma maldade demoníaca.",
+      "exemplo": "Quem diz “eu só cumpria ordens” ou “eu só fazia o meu trabalho” diante de uma injustiça."
+    },
+    {
+      "nome": "Trabalho, obra e ação",
+      "explicacao": "Em A condição humana, Arendt distingue: trabalho (labor), que mantém a vida e se consome; obra (fabricação), que cria objetos duráveis; e ação, que acontece entre as pessoas, pela palavra, e é a atividade política por excelência.",
+      "exemplo": "Cozinhar (trabalho), construir uma mesa (obra), participar de uma assembleia (ação)."
+    },
+    {
+      "nome": "Direito a ter direitos",
+      "explicacao": "Os refugiados e apátridas do século XX mostraram que os “direitos humanos” não protegem quem não pertence a nenhuma comunidade política. O primeiro direito é o de pertencer a um lugar onde se possa ter direitos.",
+      "exemplo": "Um refugiado sem documentos que não tem a quem recorrer quando é explorado."
+    },
+    {
+      "nome": "Pluralidade",
+      "explicacao": "A condição da política é que não existe “o homem”, mas homens no plural, todos iguais e todos diferentes. A política existe para lidar com essa diversidade pela palavra, não pela força.",
+      "exemplo": "Uma discussão em que pessoas diferentes precisam chegar a um acordo sem que uma elimine a outra."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o mal pode ser banal (Eichmann em Jerusalém)",
+    "passos": [
+      "Eichmann organizou a deportação de milhões de pessoas para a morte.",
+      "No julgamento, não mostrou ódio fanático nem traços de monstro: falava por clichês, preocupado com a carreira e com cumprir ordens.",
+      "O que faltava nele era a capacidade de pensar, isto é, de parar e julgar por si mesmo, do ponto de vista dos outros.",
+      "Num sistema que tornava o crime rotina administrativa, essa falta de pensamento foi suficiente para participar do genocídio.",
+      "Logo, o mal extremo não precisa de grandes vilões: pode nascer da obediência irrefletida de pessoas comuns."
+    ],
+    "fonte": "Arendt, Eichmann em Jerusalém: um relato sobre a banalidade do mal (1963)."
+  },
+  "criticas": [
+    { "quem": "Historiadores (David Cesarani, Bettina Stangneth)", "texto": "Documentos encontrados depois mostram que Eichmann era um antissemita convicto e ativo, que encenou no julgamento o papel de burocrata obediente. Arendt teria acreditado na encenação." },
+    { "quem": "Gershom Scholem e líderes judeus", "texto": "Arendt foi dura e injusta ao criticar a cooperação dos conselhos judeus com os nazistas, culpando em parte as vítimas." },
+    { "quem": "Críticos de A condição humana", "texto": "A separação rígida entre o social e o político deixaria fora da política questões como pobreza, trabalho e racismo (ela criticou, por exemplo, a dessegregação das escolas em Little Rock, em 1959)." }
+  ],
+  "ligacao": "A banalidade do mal serve ao Rascunho como alerta: obedecer sem pensar é uma escolha política. E a distinção entre trabalho e ação ajuda a perguntar se a vida de quem só trabalha para sobreviver deixa espaço para agir no mundo.",
+  "leia": "Arendt, Eichmann em Jerusalém, pós-escrito (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é a banalidade do mal?", "verso": "O mal extremo pode vir da incapacidade de pensar e de pessoas comuns que obedecem, e não de uma maldade demoníaca." },
+    { "nivel": 1, "frente": "O que diferencia o totalitarismo da tirania antiga?", "verso": "Domina toda a vida com ideologia e terror, mobiliza massas isoladas e destrói o espaço de pensar e agir juntos." },
+    { "nivel": 1, "frente": "Quais as três atividades de A condição humana?", "verso": "Trabalho (mantém a vida), obra (cria objetos duráveis) e ação (política, entre as pessoas, pela palavra)." },
+    { "nivel": 1, "frente": "O que é o direito a ter direitos?", "verso": "O direito de pertencer a uma comunidade política, sem o qual os direitos humanos não protegem ninguém." },
+    { "nivel": 1, "frente": "O que é pluralidade para Arendt?", "verso": "A condição de que existem homens no plural, iguais e diferentes; a política lida com isso pela palavra." },
+    { "nivel": 4, "frente": "Qual a crítica histórica à tese sobre Eichmann?", "verso": "Documentos mostram que ele era antissemita convicto e encenou o papel de burocrata obediente no julgamento." }
+  ]
+}

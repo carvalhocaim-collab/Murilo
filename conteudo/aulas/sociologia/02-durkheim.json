@@ -1,0 +1,67 @@
+{
+  "id": "durkheim",
+  "nome": "Émile Durkheim",
+  "datas": "1858–1917",
+  "ano": 1858,
+  "ficha": "emile-durkheim",
+  "contexto": [
+    "Émile Durkheim nasceu em Épinal, no leste da França, filho e neto de rabinos. Esperava-se que seguisse a tradição religiosa, mas ele rompeu com ela e estudou filosofia na École Normale Supérieure, em Paris.",
+    "A França da Terceira República queria uma moral laica para substituir a Igreja nas escolas, e Durkheim ajudou a construir isso. Lutou para que a sociologia fosse uma disciplina científica e universitária, com método próprio, e fundou a revista L’Année sociologique.",
+    "Escreveu Da divisão do trabalho social (1893), As regras do método sociológico (1895), O suicídio (1897) e As formas elementares da vida religiosa (1912). Seu filho André morreu na Primeira Guerra Mundial em 1915, e Durkheim morreu dois anos depois, abalado pela perda."
+  ],
+  "pergunta": "O que mantém uma sociedade unida, se cada pessoa quer coisas diferentes?",
+  "conceitos": [
+    {
+      "nome": "Fato social",
+      "explicacao": "Maneiras de agir, pensar e sentir que são exteriores ao indivíduo, gerais na sociedade e exercem coerção sobre ele. Devem ser tratados “como coisas”, isto é, estudados de fora, com dados, e não pela opinião.",
+      "exemplo": "A língua, a moda, as leis: você não as inventou, elas já existiam e você sente a pressão se tentar ignorá-las."
+    },
+    {
+      "nome": "Solidariedade mecânica e orgânica",
+      "explicacao": "Nas sociedades simples, a coesão vem da semelhança (mecânica): todos creem e vivem de modo parecido. Nas modernas, vem da diferença (orgânica): a divisão do trabalho torna cada um dependente dos outros, como órgãos de um corpo.",
+      "exemplo": "Numa aldeia, todos plantam e rezam igual; numa cidade, você depende do motorista, do médico, do padeiro e do programador."
+    },
+    {
+      "nome": "Consciência coletiva",
+      "explicacao": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade. É mais forte nas sociedades de solidariedade mecânica.",
+      "exemplo": "A indignação geral diante de certos crimes mostra valores que a sociedade inteira compartilha."
+    },
+    {
+      "nome": "Anomia",
+      "explicacao": "Estado de falta ou enfraquecimento de normas que regulam desejos e condutas, comum em mudanças rápidas. Sem regras claras, os desejos ficam sem limite e as pessoas sofrem.",
+      "exemplo": "Uma crise econômica súbita, ou um enriquecimento súbito, que desorganiza as expectativas de vida."
+    },
+    {
+      "nome": "Os tipos de suicídio",
+      "explicacao": "Em O suicídio, Durkheim mostra com estatísticas que as taxas variam com a integração e a regulação sociais: egoísta (pouca integração), altruísta (integração excessiva), anômico (pouca regulação) e fatalista (regulação excessiva).",
+      "exemplo": "Ele encontrou taxas mais altas entre protestantes do que entre católicos e entre solteiros do que entre casados, na Europa da época."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que até o suicídio é social (O suicídio)",
+    "passos": [
+      "O suicídio parece o ato mais individual de todos.",
+      "Mas a taxa de suicídio de cada sociedade é estável de um ano para o outro e muda de forma regular entre grupos (religião, estado civil, crises).",
+      "Causas puramente individuais, como o temperamento de cada um, não explicariam essa regularidade entre grupos.",
+      "A regularidade acompanha o grau de integração e de regulação do grupo.",
+      "Logo, a taxa de suicídio é um fato social, explicada por outros fatos sociais."
+    ],
+    "fonte": "Durkheim, O suicídio (1897), introdução e livro II."
+  },
+  "criticas": [
+    { "quem": "Sociólogos interpretativos (Jack Douglas, 1967)", "texto": "As estatísticas oficiais de suicídio dependem de como médicos e famílias classificam as mortes, o que varia por religião e por estigma. Os dados não são “coisas” neutras." },
+    { "quem": "Max Weber e a sociologia compreensiva", "texto": "Explicar só por forças externas esquece o sentido que as pessoas dão às próprias ações." },
+    { "quem": "Críticos do funcionalismo", "texto": "Ao destacar coesão e ordem, Durkheim dá pouca atenção ao conflito, ao poder e à desigualdade." }
+  ],
+  "ligacao": "Durkheim ajuda o Rascunho a mostrar que sofrimentos vividos como pessoais têm padrões sociais. A anomia descreve bem a sensação de quem vê as regras do jogo (escola, emprego) mudarem sem aviso.",
+  "leia": "Durkheim, As regras do método sociológico, capítulo 1 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Quais as três características do fato social?", "verso": "É exterior ao indivíduo, geral na sociedade e exerce coerção sobre ele." },
+    { "nivel": 1, "frente": "Qual a diferença entre solidariedade mecânica e orgânica?", "verso": "Mecânica: coesão pela semelhança (sociedades simples). Orgânica: coesão pela interdependência da divisão do trabalho (modernas)." },
+    { "nivel": 1, "frente": "O que é anomia?", "verso": "Falta ou enfraquecimento das normas que regulam desejos e condutas, comum em mudanças rápidas." },
+    { "nivel": 1, "frente": "O que é consciência coletiva?", "verso": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade." },
+    { "nivel": 1, "frente": "Quais os quatro tipos de suicídio de Durkheim?", "verso": "Egoísta (pouca integração), altruísta (integração demais), anômico (pouca regulação) e fatalista (regulação demais)." },
+    { "nivel": 3, "frente": "Por que Durkheim diz que o suicídio é um fato social?", "verso": "As taxas são estáveis e variam regularmente entre grupos conforme integração e regulação, o que causas individuais não explicam." },
+    { "nivel": 4, "frente": "Qual a crítica às estatísticas de O suicídio?", "verso": "Os números dependem de como médicos e famílias classificam as mortes, o que varia com a religião e o estigma." }
+  ]
+}

@@ -1106,5 +1106,1647 @@
    }
   ],
   "area": "filosofia"
+ },
+ {
+  "id": "maquiavel",
+  "nome": "Nicolau Maquiavel",
+  "datas": "1469–1527",
+  "ano": 1469,
+  "ficha": "nicolau-maquiavel",
+  "contexto": [
+   "Nicolau Maquiavel nasceu em Florença, numa família de pouca riqueza, filho de um advogado que tinha muitos livros. A Itália da época era dividida em cidades e pequenos Estados que viviam em guerra, invadidos por França e Espanha.",
+   "Em 1498, depois da queda do frade Savonarola, virou secretário da Segunda Chancelaria da república florentina. Em missões diplomáticas, conheceu de perto reis, papas e o impiedoso César Bórgia, e organizou uma milícia de cidadãos para Florença.",
+   "Em 1512 os Médici voltaram ao poder, a república caiu e Maquiavel foi preso e torturado sob suspeita de conspiração. Solto, exilou-se no seu sítio perto de Florença, onde escreveu O príncipe (1513) e os Discursos sobre a primeira década de Tito Lívio, que defendem a república."
+  ],
+  "pergunta": "Um governante pode ser bom e, ao mesmo tempo, eficaz? Ou às vezes precisa agir mal para proteger o Estado?",
+  "conceitos": [
+   {
+    "nome": "Verdade efetiva das coisas",
+    "explicacao": "Maquiavel quer tratar da política como ela é, e não como deveria ser. Quem age pelo que deveria ser, num mundo onde muitos não são bons, arruína a si mesmo. É por isso que é visto como fundador da ciência política moderna.",
+    "exemplo": "Analisar como os políticos realmente conquistam e mantêm o poder, não como os manuais de virtude dizem que deveriam."
+   },
+   {
+    "nome": "Virtù e fortuna",
+    "explicacao": "Fortuna é o acaso, as circunstâncias que ninguém controla; virtù é a capacidade do governante de agir com energia, inteligência e oportunidade para dominar essas circunstâncias. A fortuna governa metade das nossas ações; a outra metade é nossa.",
+    "exemplo": "Um rio em cheia não pode ser impedido, mas quem construiu diques antes reduz o estrago (imagem do capítulo 25)."
+   },
+   {
+    "nome": "Ser amado ou temido",
+    "explicacao": "O ideal seria ser as duas coisas, mas, se for preciso escolher, é mais seguro ser temido do que amado, desde que o príncipe evite ser odiado (não tomando os bens e as mulheres dos súditos).",
+    "exemplo": "Um chefe que cumpre o que ameaça é respeitado; um que só agrada perde o controle na primeira crise."
+   },
+   {
+    "nome": "Autonomia da política",
+    "explicacao": "A política tem uma lógica própria, diferente da moral privada e da religião. O príncipe deve “aprender a poder não ser bom” e usar isso conforme a necessidade, mantendo a aparência de virtude.",
+    "exemplo": "Uma decisão dura de governo que seria condenável entre amigos pode ser julgada pelos efeitos para a cidade."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que é melhor ser temido do que amado (O príncipe, cap. 17)",
+   "passos": [
+    "Os homens, em geral, são ingratos, volúveis e interesseiros enquanto você lhes faz bem.",
+    "O amor é um laço de obrigação que eles rompem quando lhes convém.",
+    "O temor é mantido pelo medo do castigo, que nunca falha.",
+    "Mas o ódio leva à revolta, por isso o príncipe deve evitar tocar nos bens e nas famílias dos súditos.",
+    "Logo, se não puder ter os dois, o príncipe deve preferir ser temido sem ser odiado."
+   ],
+   "fonte": "Maquiavel, O príncipe (1513), capítulo 17."
+  },
+  "criticas": [
+   {
+    "quem": "Tradição moral e cristã",
+    "texto": "Separar a política da moral autoriza crueldade e mentira em nome do poder; daí o adjetivo “maquiavélico”."
+   },
+   {
+    "quem": "Leitores republicanos (Rousseau, Gramsci)",
+    "texto": "Rousseau disse que O príncipe é “o livro dos republicanos”: ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo. Os Discursos mostram que ele preferia a república."
+   },
+   {
+    "quem": "Críticos da visão pessimista",
+    "texto": "A ideia de que os homens são maus em geral é uma premissa não demonstrada, que justifica tratá-los com dureza."
+   }
+  ],
+  "ligacao": "Maquiavel ajuda o Rascunho a separar o que os poderosos dizem do que fazem, e a ler a política pelos efeitos. A tensão é saber até onde “o fim justifica os meios”, frase que, aliás, ele nunca escreveu assim.",
+  "leia": "Maquiavel, O príncipe, capítulos 15 a 18 e 25 (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.maquiavel-1",
+    "modulo": "aula:maquiavel",
+    "nivel": 1,
+    "frente": "O que é a “verdade efetiva das coisas” em Maquiavel?",
+    "verso": "Tratar a política como ela é, e não como deveria ser."
+   },
+   {
+    "id": "p.maquiavel-2",
+    "modulo": "aula:maquiavel",
+    "nivel": 1,
+    "frente": "O que são virtù e fortuna?",
+    "verso": "Fortuna: o acaso e as circunstâncias. Virtù: a capacidade do governante de agir com energia e oportunidade para dominá-las."
+   },
+   {
+    "id": "p.maquiavel-3",
+    "modulo": "aula:maquiavel",
+    "nivel": 1,
+    "frente": "É melhor ser amado ou temido, segundo Maquiavel?",
+    "verso": "Temido, se não puder ser os dois, mas sem ser odiado."
+   },
+   {
+    "id": "p.maquiavel-4",
+    "modulo": "aula:maquiavel",
+    "nivel": 1,
+    "frente": "O que é a autonomia da política?",
+    "verso": "A política tem lógica própria, distinta da moral privada e da religião."
+   },
+   {
+    "id": "p.maquiavel-5",
+    "modulo": "aula:maquiavel",
+    "nivel": 1,
+    "frente": "Por que Maquiavel é considerado fundador da ciência política moderna?",
+    "verso": "Porque analisa o poder como ele funciona de fato, separado da moral e da religião."
+   },
+   {
+    "id": "p.maquiavel-6",
+    "modulo": "aula:maquiavel",
+    "nivel": 4,
+    "frente": "Por que Rousseau chamou O príncipe de “livro dos republicanos”?",
+    "verso": "Ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo; nos Discursos ele defende a república."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "hobbes",
+  "nome": "Thomas Hobbes",
+  "datas": "1588–1679",
+  "ano": 1588,
+  "ficha": "thomas-hobbes",
+  "contexto": [
+   "Thomas Hobbes nasceu em Malmesbury, na Inglaterra, em 1588, o ano em que a Armada Espanhola ameaçava invadir o país. Dizia que a mãe deu à luz gêmeos, “eu e o medo”. Estudou em Oxford e passou a vida como preceptor da família aristocrática Cavendish.",
+   "Viajou pela Europa, conheceu Galileu e se apaixonou pela geometria, que via como modelo de raciocínio. Quis construir uma ciência da política com a mesma certeza.",
+   "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento, que terminou com a execução do rei Carlos I. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
+  ],
+  "pergunta": "Por que aceitamos obedecer a um governo, se nascemos livres?",
+  "conceitos": [
+   {
+    "nome": "Estado de natureza",
+    "explicacao": "A situação hipotética dos seres humanos sem governo. Como todos são mais ou menos iguais em força e desejam as mesmas coisas, vivem em competição, desconfiança e busca de glória: uma guerra de todos contra todos.",
+    "exemplo": "O que acontece numa cidade em que a polícia e a justiça desaparecem de repente."
+   },
+   {
+    "nome": "A vida “solitária, pobre, sórdida, brutal e curta”",
+    "explicacao": "Sem um poder comum, não há agricultura, comércio, arte nem ciência, porque ninguém tem segurança de colher o que planta. A frase descreve a vida no estado de natureza.",
+    "exemplo": "Ninguém investe num negócio se não sabe se vai ser roubado amanhã."
+   },
+   {
+    "nome": "Contrato social",
+    "explicacao": "Para sair da guerra, os indivíduos fazem um pacto entre si: cada um abre mão do direito de governar a si mesmo e o transfere a um soberano, desde que todos façam o mesmo.",
+    "exemplo": "Aceitar regras de trânsito e um guarda com autoridade porque, sem isso, todo cruzamento vira briga."
+   },
+   {
+    "nome": "Leviatã e soberania absoluta",
+    "explicacao": "O soberano (o Leviatã, monstro bíblico) deve ter poder absoluto e indivisível, porque um poder dividido leva de volta à guerra civil. O único limite: o súdito pode resistir se o soberano ameaçar a sua vida.",
+    "exemplo": "A capa do Leviatã mostra um gigante cujo corpo é formado por milhares de pessoas."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que precisamos de um soberano absoluto (Leviatã, caps. 13 e 17)",
+   "passos": [
+    "Os seres humanos são aproximadamente iguais: até o mais fraco pode matar o mais forte.",
+    "Desejando as mesmas coisas, entram em competição, desconfiança e disputa por glória.",
+    "Sem um poder comum que os mantenha em respeito, vivem em guerra de todos contra todos.",
+    "A razão mostra que a paz só é possível se todos transferirem sua força a um soberano capaz de punir quem quebrar os pactos.",
+    "Logo, é racional aceitar um soberano com poder absoluto: qualquer governo é melhor que a guerra civil."
+   ],
+   "fonte": "Hobbes, Leviatã (1651), capítulos 13 e 17."
+  },
+  "criticas": [
+   {
+    "quem": "John Locke",
+    "texto": "É absurdo fugir do perigo das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos. O poder precisa de limites."
+   },
+   {
+    "quem": "Jean-Jacques Rousseau",
+    "texto": "Hobbes descreve como “natural” o homem já corrompido pela sociedade; a guerra de todos contra todos seria um retrato do homem civilizado, não do natural."
+   },
+   {
+    "quem": "Antropólogos",
+    "texto": "Sociedades sem Estado não vivem necessariamente em guerra permanente; há muitas formas de cooperação sem soberano."
+   }
+  ],
+  "ligacao": "Hobbes explica por que o medo é um argumento político poderoso: em nome da segurança, aceita-se muita coisa. O Rascunho pode perguntar quem paga o preço dessa troca entre liberdade e ordem.",
+  "leia": "Hobbes, Leviatã, capítulo 13 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.hobbes-1",
+    "modulo": "aula:hobbes",
+    "nivel": 1,
+    "frente": "Como é o estado de natureza para Hobbes?",
+    "verso": "Uma guerra de todos contra todos, por competição, desconfiança e glória."
+   },
+   {
+    "id": "p.hobbes-2",
+    "modulo": "aula:hobbes",
+    "nivel": 1,
+    "frente": "Como Hobbes descreve a vida no estado de natureza?",
+    "verso": "“Solitária, pobre, sórdida, brutal e curta”."
+   },
+   {
+    "id": "p.hobbes-3",
+    "modulo": "aula:hobbes",
+    "nivel": 1,
+    "frente": "O que é o contrato social em Hobbes?",
+    "verso": "Um pacto em que cada um transfere seu direito de se governar a um soberano, desde que todos façam o mesmo."
+   },
+   {
+    "id": "p.hobbes-4",
+    "modulo": "aula:hobbes",
+    "nivel": 1,
+    "frente": "Por que o soberano deve ter poder absoluto?",
+    "verso": "Porque poder dividido leva de volta à guerra civil."
+   },
+   {
+    "id": "p.hobbes-5",
+    "modulo": "aula:hobbes",
+    "nivel": 1,
+    "frente": "Qual o único limite à obediência em Hobbes?",
+    "verso": "O súdito pode resistir se o soberano ameaçar sua vida."
+   },
+   {
+    "id": "p.hobbes-6",
+    "modulo": "aula:hobbes",
+    "nivel": 4,
+    "frente": "Qual a crítica de Locke a Hobbes?",
+    "verso": "Fugir das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "locke",
+  "nome": "John Locke",
+  "datas": "1632–1704",
+  "ano": 1632,
+  "ficha": "john-locke-e-jean-jacques-rousseau",
+  "contexto": [
+   "John Locke nasceu em Wrington, na Inglaterra, filho de um advogado puritano que lutou ao lado do Parlamento na guerra civil. Estudou em Oxford, onde se formou também em medicina.",
+   "Tornou-se médico e secretário do conde de Shaftesbury, líder da oposição ao absolutismo do rei Carlos II. Quando Shaftesbury caiu, Locke fugiu para a Holanda em 1683.",
+   "Voltou em 1689, depois da Revolução Gloriosa, que limitou o poder do rei e fortaleceu o Parlamento. Nesse ano publicou os Dois tratados sobre o governo, a Carta sobre a tolerância e o Ensaio sobre o entendimento humano. Também investiu em companhias coloniais, inclusive ligadas ao tráfico de escravizados, contradição apontada por muitos estudiosos."
+  ],
+  "pergunta": "O que um governo não pode tirar de ninguém, e o que fazer quando ele tenta?",
+  "conceitos": [
+   {
+    "nome": "Estado de natureza e direitos naturais",
+    "explicacao": "Antes do governo, os homens já vivem sob uma lei natural, conhecida pela razão: ninguém deve prejudicar o outro na vida, na saúde, na liberdade ou nas posses. Os direitos naturais são vida, liberdade e propriedade.",
+    "exemplo": "Mesmo sem polícia, a maioria das pessoas reconhece que tomar a colheita de alguém é errado."
+   },
+   {
+    "nome": "Propriedade pelo trabalho",
+    "explicacao": "Cada um é dono do próprio corpo e do trabalho dele. Quando mistura seu trabalho com algo da natureza, torna aquilo sua propriedade, desde que deixe o suficiente para os outros e não deixe estragar.",
+    "exemplo": "Quem colhe frutas de uma árvore sem dono torna as frutas suas pelo trabalho de colher."
+   },
+   {
+    "nome": "Governo por consentimento",
+    "explicacao": "Os homens criam o governo, por consentimento, para proteger melhor os direitos que já tinham, porque no estado de natureza cada um é juiz em causa própria. O governo é um depositário de confiança, não dono do povo.",
+    "exemplo": "Um juiz imparcial resolve uma briga de vizinhos melhor do que os próprios vizinhos."
+   },
+   {
+    "nome": "Direito de resistência",
+    "explicacao": "Se o governo viola os direitos que deveria proteger, quebra a confiança, e o povo pode resistir e substituí-lo.",
+    "exemplo": "A Declaração de Independência dos EUA (1776) usa esse raciocínio contra o rei inglês."
+   },
+   {
+    "nome": "Tolerância",
+    "explicacao": "O Estado cuida dos bens civis; a salvação da alma é assunto de cada um. Por isso o governo não deve impor uma religião. (Locke excluía ateus e católicos dessa tolerância, o que hoje é visto como limite.)",
+    "exemplo": "Não prender ninguém por frequentar uma igreja diferente da oficial."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o povo pode derrubar um governo (Segundo tratado)",
+   "passos": [
+    "Antes do governo, cada pessoa já tem direitos naturais à vida, à liberdade e à propriedade.",
+    "As pessoas criam o governo por consentimento, apenas para proteger melhor esses direitos.",
+    "O poder do governo, portanto, é limitado pelo fim para o qual foi criado.",
+    "Um governo que viola esses direitos age contra a sua própria razão de existir e quebra a confiança recebida.",
+    "Logo, o povo tem o direito de resistir e de instituir um novo governo."
+   ],
+   "fonte": "Locke, Segundo tratado sobre o governo (1689), capítulos 2, 5, 9 e 19."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos do colonialismo e da escravidão",
+    "texto": "A teoria da propriedade pelo trabalho foi usada para tomar terras indígenas “não cultivadas”, e o próprio Locke investiu no tráfico de escravizados."
+   },
+   {
+    "quem": "Rousseau e Marx",
+    "texto": "Proteger a propriedade como direito natural acaba protegendo a desigualdade: quem já tem muito tem mais a defender pelo Estado."
+   },
+   {
+    "quem": "David Hume",
+    "texto": "Quase nenhum governo nasceu de consentimento: a maioria nasceu de conquista ou usurpação. O contrato é ficção."
+   }
+  ],
+  "ligacao": "Locke está na base das constituições liberais e da ideia de que os direitos vêm antes do governo. O Rascunho pode usar a primeira crítica para perguntar: direitos de quem, e quem ficou de fora?",
+  "leia": "Locke, Segundo tratado sobre o governo, capítulos 2 e 5 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.locke-1",
+    "modulo": "aula:locke",
+    "nivel": 1,
+    "frente": "Quais os direitos naturais para Locke?",
+    "verso": "Vida, liberdade e propriedade."
+   },
+   {
+    "id": "p.locke-2",
+    "modulo": "aula:locke",
+    "nivel": 1,
+    "frente": "Como se adquire propriedade, segundo Locke?",
+    "verso": "Misturando o próprio trabalho com algo da natureza, desde que sobre para os outros e nada estrague."
+   },
+   {
+    "id": "p.locke-3",
+    "modulo": "aula:locke",
+    "nivel": 1,
+    "frente": "Por que os homens criam o governo, segundo Locke?",
+    "verso": "Por consentimento, para proteger melhor os direitos que já tinham, já que no estado de natureza cada um é juiz em causa própria."
+   },
+   {
+    "id": "p.locke-4",
+    "modulo": "aula:locke",
+    "nivel": 1,
+    "frente": "O que é o direito de resistência em Locke?",
+    "verso": "Se o governo viola os direitos que deveria proteger, o povo pode resistir e substituí-lo."
+   },
+   {
+    "id": "p.locke-5",
+    "modulo": "aula:locke",
+    "nivel": 1,
+    "frente": "Qual a diferença entre o estado de natureza de Hobbes e o de Locke?",
+    "verso": "Hobbes: guerra de todos contra todos. Locke: já há uma lei natural e direitos, mas falta um juiz imparcial."
+   },
+   {
+    "id": "p.locke-6",
+    "modulo": "aula:locke",
+    "nivel": 4,
+    "frente": "Qual a crítica colonial à teoria da propriedade de Locke?",
+    "verso": "Serviu para tomar terras indígenas “não cultivadas”, e Locke investiu no tráfico de escravizados."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "rousseau",
+  "nome": "Jean-Jacques Rousseau",
+  "datas": "1712–1778",
+  "ano": 1712,
+  "ficha": "john-locke-e-jean-jacques-rousseau",
+  "contexto": [
+   "Jean-Jacques Rousseau nasceu em Genebra, filho de um relojoeiro. A mãe morreu dias depois do parto. Aos 16 anos fugiu da cidade e viveu anos como andarilho, criado, professor de música e secretário, quase sem educação formal.",
+   "Em Paris, conviveu com os iluministas da Enciclopédia, como Diderot. Em 1750 ganhou um concurso da Academia de Dijon defendendo que as ciências e as artes não tinham melhorado a moral, e ficou famoso por ir contra o otimismo da época.",
+   "Escreveu o Discurso sobre a origem da desigualdade (1755), O contrato social e Emílio (1762). Os dois últimos foram queimados em Paris e Genebra, e ele viveu fugindo. Abandonou os cinco filhos que teve com Thérèse Levasseur num orfanato, fato que admitiu nas Confissões. Suas ideias inspiraram os revolucionários franceses depois de sua morte."
+  ],
+  "pergunta": "Se o ser humano nasce bom, de onde vem a desigualdade entre as pessoas?",
+  "conceitos": [
+   {
+    "nome": "O bom selvagem e a corrupção pela sociedade",
+    "explicacao": "No estado de natureza, o ser humano vivia isolado, com poucas necessidades, movido pelo amor de si e pela piedade. Não era mau. É a vida em sociedade, com a comparação e a vaidade, que o corrompe. (A expressão “bom selvagem” não é dele, mas resume a ideia.)",
+    "exemplo": "A inveja nasce quando começamos a nos comparar com os outros e a querer ser vistos."
+   },
+   {
+    "nome": "Origem da desigualdade: a propriedade",
+    "explicacao": "“O primeiro que, tendo cercado um terreno, lembrou-se de dizer ‘isto é meu’ e encontrou pessoas simples o bastante para acreditar nele foi o verdadeiro fundador da sociedade civil.” A propriedade privada gerou a desigualdade, e as leis a consolidaram.",
+    "exemplo": "Os ricos convenceram os pobres a aceitar leis que protegiam as posses dos próprios ricos."
+   },
+   {
+    "nome": "Vontade geral",
+    "explicacao": "A vontade do corpo político voltada ao bem comum, diferente da vontade de todos, que é a soma dos interesses particulares. A lei legítima é expressão da vontade geral.",
+    "exemplo": "Votar pensando no que é melhor para a cidade, e não só no que é melhor para mim."
+   },
+   {
+    "nome": "Soberania popular",
+    "explicacao": "A soberania pertence ao povo e não pode ser transferida nem representada: os deputados são só comissários. Rousseau desconfiava da representação parlamentar.",
+    "exemplo": "Ele dizia que o povo inglês só é livre durante as eleições; depois, volta a ser escravo."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como ser livre vivendo sob leis (O contrato social, livro I)",
+   "passos": [
+    "“O homem nasce livre, e por toda parte encontra-se a ferros.” O problema é encontrar uma associação legítima.",
+    "Cada um se entrega inteiramente à comunidade, com todos os seus direitos, e todos fazem o mesmo.",
+    "Como a condição é igual para todos, ninguém tem interesse em torná-la pesada para os outros.",
+    "Cada um passa a obedecer à vontade geral, da qual faz parte como cidadão.",
+    "Logo, obedecendo à lei que ajudou a fazer, cada um obedece a si mesmo e continua livre."
+   ],
+   "fonte": "Rousseau, O contrato social (1762), livro I, capítulos 1 e 6."
+  },
+  "criticas": [
+   {
+    "quem": "Benjamin Constant e liberais",
+    "texto": "A soberania ilimitada da vontade geral não protege o indivíduo contra a maioria; a ideia de “forçar alguém a ser livre” é perigosa."
+   },
+   {
+    "quem": "Críticos do Terror (Isaiah Berlin, J. L. Talmon)",
+    "texto": "Os jacobinos usaram a ideia de vontade geral para justificar o Terror de 1793–1794, e Rousseau teria aberto caminho para uma “democracia totalitária”."
+   },
+   {
+    "quem": "Mary Wollstonecraft",
+    "texto": "No Emílio, Rousseau defende que a mulher seja educada para agradar e servir o homem, o que contradiz seu discurso de liberdade e igualdade."
+   }
+  ],
+  "ligacao": "Rousseau dá ao Rascunho a frase da desigualdade como construção social, e não como natureza. A crítica de Wollstonecraft lembra que até os defensores da igualdade deixaram metade da humanidade de fora.",
+  "leia": "Rousseau, Discurso sobre a origem da desigualdade, segunda parte (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.rousseau-1",
+    "modulo": "aula:rousseau",
+    "nivel": 1,
+    "frente": "Por que, para Rousseau, o ser humano se corrompe?",
+    "verso": "Pela vida em sociedade, com a comparação, a vaidade e a propriedade; no estado de natureza ele não era mau."
+   },
+   {
+    "id": "p.rousseau-2",
+    "modulo": "aula:rousseau",
+    "nivel": 1,
+    "frente": "Qual a origem da desigualdade, segundo Rousseau?",
+    "verso": "A propriedade privada: o primeiro que cercou um terreno e disse “isto é meu”."
+   },
+   {
+    "id": "p.rousseau-3",
+    "modulo": "aula:rousseau",
+    "nivel": 1,
+    "frente": "Qual a diferença entre vontade geral e vontade de todos?",
+    "verso": "Vontade geral visa o bem comum; vontade de todos é a soma dos interesses particulares."
+   },
+   {
+    "id": "p.rousseau-4",
+    "modulo": "aula:rousseau",
+    "nivel": 1,
+    "frente": "O que é soberania popular para Rousseau?",
+    "verso": "A soberania pertence ao povo e não pode ser transferida nem representada."
+   },
+   {
+    "id": "p.rousseau-5",
+    "modulo": "aula:rousseau",
+    "nivel": 3,
+    "frente": "Como Rousseau concilia lei e liberdade?",
+    "verso": "Obedecendo à vontade geral, da qual faz parte, cada um obedece a si mesmo e continua livre."
+   },
+   {
+    "id": "p.rousseau-6",
+    "modulo": "aula:rousseau",
+    "nivel": 4,
+    "frente": "Qual a crítica de Mary Wollstonecraft a Rousseau?",
+    "verso": "No Emílio, ele quer a mulher educada para agradar e servir o homem, contradizendo seu discurso de igualdade."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "tocqueville",
+  "nome": "Alexis de Tocqueville",
+  "datas": "1805–1859",
+  "ano": 1805,
+  "ficha": "alexis-de-tocqueville",
+  "contexto": [
+   "Alexis de Tocqueville nasceu em Paris, numa família nobre. Os pais escaparam por pouco da guilhotina durante o Terror da Revolução Francesa; vários parentes foram executados. Cresceu ouvindo sobre o que a revolução tinha destruído.",
+   "Formado em Direito, virou juiz. Em 1831, com o amigo Gustave de Beaumont, viajou nove meses pelos Estados Unidos, oficialmente para estudar o sistema prisional. Voltou com material para A democracia na América (1835 e 1840).",
+   "Foi deputado e, por alguns meses em 1849, ministro das Relações Exteriores da França. Afastou-se da política depois do golpe de Luís Napoleão em 1851 e escreveu O Antigo Regime e a Revolução (1856). Morreu de tuberculose aos 53 anos."
+  ],
+  "pergunta": "A igualdade pode ameaçar a liberdade?",
+  "conceitos": [
+   {
+    "nome": "Igualdade de condições",
+    "explicacao": "O fato marcante dos Estados Unidos, e o rumo de toda a Europa, era a igualdade de condições: o fim das hierarquias de nascimento. Para Tocqueville, esse movimento era inevitável, e a questão era como orientá-lo.",
+    "exemplo": "Numa sociedade democrática, o filho do sapateiro pode, em tese, ser deputado; numa aristocrática, não."
+   },
+   {
+    "nome": "Tirania da maioria",
+    "explicacao": "Na democracia, a maioria pode oprimir as minorias e, mais sutilmente, sufocar o pensamento: quem discorda é isolado, não preso. “Não conheço país onde haja, em geral, menos independência de espírito e verdadeira liberdade de discussão do que na América.”",
+    "exemplo": "Alguém que deixa de dar a opinião numa rede social porque sabe que será massacrado pela maioria."
+   },
+   {
+    "nome": "Associações e vida local",
+    "explicacao": "O que protege a liberdade americana são as associações civis (clubes, igrejas, jornais, comitês) e o governo local das comunas, onde os cidadãos aprendem a cuidar juntos dos assuntos comuns.",
+    "exemplo": "Vizinhos que se organizam para reformar a praça em vez de esperar a prefeitura."
+   },
+   {
+    "nome": "Individualismo e despotismo brando",
+    "explicacao": "A igualdade pode levar cada um a se fechar na família e nos amigos e deixar o resto para o Estado. Surge então um poder imenso e tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir.",
+    "exemplo": "Cidadãos que só reclamam e esperam soluções prontas, sem participar de nada."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a democracia pode virar despotismo brando (A democracia na América, vol. II)",
+   "passos": [
+    "A igualdade de condições faz cada um se sentir independente e igual aos outros, mas também fraco e isolado.",
+    "Isolados, os indivíduos se ocupam de seus interesses privados e se afastam dos assuntos públicos (individualismo).",
+    "Eles transferem ao Estado, cada vez mais, as tarefas comuns.",
+    "O Estado cresce e se torna um poder tutelar que regula tudo de forma suave, sem violência.",
+    "Logo, sem associações e participação local, a democracia pode produzir uma servidão confortável, e não a liberdade."
+   ],
+   "fonte": "Tocqueville, A democracia na América (1840), vol. II, parte 4, capítulo 6."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores da escravidão e dos povos indígenas",
+    "texto": "Tocqueville descreveu a escravidão e o massacre dos indígenas, mas tratou a democracia americana como de “condições iguais” num país em que milhões estavam excluídos."
+   },
+   {
+    "quem": "Críticos do colonialismo",
+    "texto": "Em textos sobre a Argélia, defendeu a colonização francesa e até métodos violentos, o que contradiz seu liberalismo."
+   },
+   {
+    "quem": "Pensadores de esquerda",
+    "texto": "Seu medo do Estado e da maioria pode servir para frear reformas sociais e preservar privilégios em nome da liberdade."
+   }
+  ],
+  "ligacao": "Tocqueville ajuda o Rascunho a valorizar o que se constrói junto: grêmio, associação de bairro, coletivo. Ele mostra que a liberdade não se mantém sozinha, só com o voto.",
+  "leia": "Tocqueville, A democracia na América, trechos selecionados (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.tocqueville-1",
+    "modulo": "aula:tocqueville",
+    "nivel": 1,
+    "frente": "O que é igualdade de condições em Tocqueville?",
+    "verso": "O fim das hierarquias de nascimento, que ele via como movimento inevitável das sociedades modernas."
+   },
+   {
+    "id": "p.tocqueville-2",
+    "modulo": "aula:tocqueville",
+    "nivel": 1,
+    "frente": "O que é tirania da maioria?",
+    "verso": "A opressão das minorias e o sufocamento do pensamento divergente pela maioria democrática."
+   },
+   {
+    "id": "p.tocqueville-3",
+    "modulo": "aula:tocqueville",
+    "nivel": 1,
+    "frente": "O que protege a liberdade na América, segundo Tocqueville?",
+    "verso": "As associações civis e o governo local, onde os cidadãos aprendem a cuidar juntos do que é comum."
+   },
+   {
+    "id": "p.tocqueville-4",
+    "modulo": "aula:tocqueville",
+    "nivel": 1,
+    "frente": "O que é o despotismo brando?",
+    "verso": "Um poder tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir."
+   },
+   {
+    "id": "p.tocqueville-5",
+    "modulo": "aula:tocqueville",
+    "nivel": 4,
+    "frente": "Qual a contradição de Tocqueville sobre a Argélia?",
+    "verso": "Defendeu a colonização francesa, inclusive com métodos violentos, apesar de seu liberalismo."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "arendt",
+  "nome": "Hannah Arendt",
+  "datas": "1906–1975",
+  "ano": 1906,
+  "ficha": "hannah-arendt",
+  "contexto": [
+   "Hannah Arendt nasceu perto de Hanôver, na Alemanha, numa família judia secular, e cresceu em Königsberg, a cidade de Kant. Estudou filosofia com Martin Heidegger, com quem teve um romance, e com Karl Jaspers.",
+   "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Foi apátrida por 18 anos, até ganhar a cidadania americana em 1951.",
+   "Publicou As origens do totalitarismo (1951) e A condição humana (1958). Em 1961 cobriu, para a revista The New Yorker, o julgamento do nazista Adolf Eichmann em Jerusalém, que virou o livro Eichmann em Jerusalém (1963) e uma enorme polêmica."
+  ],
+  "pergunta": "Como pessoas comuns participam de crimes monstruosos?",
+  "conceitos": [
+   {
+    "nome": "Totalitarismo",
+    "explicacao": "Uma forma de governo nova, diferente da tirania antiga: domina toda a vida, usa ideologia e terror, transforma as massas isoladas em movimento e destrói o espaço em que as pessoas pensam e agem juntas. Nazismo e stalinismo são os dois casos.",
+    "exemplo": "Vizinhos que denunciam vizinhos, crianças que denunciam pais, e uma ideologia que explica tudo."
+   },
+   {
+    "nome": "Banalidade do mal",
+    "explicacao": "Eichmann, que organizou a deportação de milhões de judeus, não parecia um monstro, mas um burocrata comum que repetia clichês. O mal extremo pode vir da incapacidade de pensar, de se colocar no lugar do outro, e não de uma maldade demoníaca.",
+    "exemplo": "Quem diz “eu só cumpria ordens” ou “eu só fazia o meu trabalho” diante de uma injustiça."
+   },
+   {
+    "nome": "Trabalho, obra e ação",
+    "explicacao": "Em A condição humana, Arendt distingue: trabalho (labor), que mantém a vida e se consome; obra (fabricação), que cria objetos duráveis; e ação, que acontece entre as pessoas, pela palavra, e é a atividade política por excelência.",
+    "exemplo": "Cozinhar (trabalho), construir uma mesa (obra), participar de uma assembleia (ação)."
+   },
+   {
+    "nome": "Direito a ter direitos",
+    "explicacao": "Os refugiados e apátridas do século XX mostraram que os “direitos humanos” não protegem quem não pertence a nenhuma comunidade política. O primeiro direito é o de pertencer a um lugar onde se possa ter direitos.",
+    "exemplo": "Um refugiado sem documentos que não tem a quem recorrer quando é explorado."
+   },
+   {
+    "nome": "Pluralidade",
+    "explicacao": "A condição da política é que não existe “o homem”, mas homens no plural, todos iguais e todos diferentes. A política existe para lidar com essa diversidade pela palavra, não pela força.",
+    "exemplo": "Uma discussão em que pessoas diferentes precisam chegar a um acordo sem que uma elimine a outra."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o mal pode ser banal (Eichmann em Jerusalém)",
+   "passos": [
+    "Eichmann organizou a deportação de milhões de pessoas para a morte.",
+    "No julgamento, não mostrou ódio fanático nem traços de monstro: falava por clichês, preocupado com a carreira e com cumprir ordens.",
+    "O que faltava nele era a capacidade de pensar, isto é, de parar e julgar por si mesmo, do ponto de vista dos outros.",
+    "Num sistema que tornava o crime rotina administrativa, essa falta de pensamento foi suficiente para participar do genocídio.",
+    "Logo, o mal extremo não precisa de grandes vilões: pode nascer da obediência irrefletida de pessoas comuns."
+   ],
+   "fonte": "Arendt, Eichmann em Jerusalém: um relato sobre a banalidade do mal (1963)."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores (David Cesarani, Bettina Stangneth)",
+    "texto": "Documentos encontrados depois mostram que Eichmann era um antissemita convicto e ativo, que encenou no julgamento o papel de burocrata obediente. Arendt teria acreditado na encenação."
+   },
+   {
+    "quem": "Gershom Scholem e líderes judeus",
+    "texto": "Arendt foi dura e injusta ao criticar a cooperação dos conselhos judeus com os nazistas, culpando em parte as vítimas."
+   },
+   {
+    "quem": "Críticos de A condição humana",
+    "texto": "A separação rígida entre o social e o político deixaria fora da política questões como pobreza, trabalho e racismo (ela criticou, por exemplo, a dessegregação das escolas em Little Rock, em 1959)."
+   }
+  ],
+  "ligacao": "A banalidade do mal serve ao Rascunho como alerta: obedecer sem pensar é uma escolha política. E a distinção entre trabalho e ação ajuda a perguntar se a vida de quem só trabalha para sobreviver deixa espaço para agir no mundo.",
+  "leia": "Arendt, Eichmann em Jerusalém, pós-escrito (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.arendt-1",
+    "modulo": "aula:arendt",
+    "nivel": 1,
+    "frente": "O que é a banalidade do mal?",
+    "verso": "O mal extremo pode vir da incapacidade de pensar e de pessoas comuns que obedecem, e não de uma maldade demoníaca."
+   },
+   {
+    "id": "p.arendt-2",
+    "modulo": "aula:arendt",
+    "nivel": 1,
+    "frente": "O que diferencia o totalitarismo da tirania antiga?",
+    "verso": "Domina toda a vida com ideologia e terror, mobiliza massas isoladas e destrói o espaço de pensar e agir juntos."
+   },
+   {
+    "id": "p.arendt-3",
+    "modulo": "aula:arendt",
+    "nivel": 1,
+    "frente": "Quais as três atividades de A condição humana?",
+    "verso": "Trabalho (mantém a vida), obra (cria objetos duráveis) e ação (política, entre as pessoas, pela palavra)."
+   },
+   {
+    "id": "p.arendt-4",
+    "modulo": "aula:arendt",
+    "nivel": 1,
+    "frente": "O que é o direito a ter direitos?",
+    "verso": "O direito de pertencer a uma comunidade política, sem o qual os direitos humanos não protegem ninguém."
+   },
+   {
+    "id": "p.arendt-5",
+    "modulo": "aula:arendt",
+    "nivel": 1,
+    "frente": "O que é pluralidade para Arendt?",
+    "verso": "A condição de que existem homens no plural, iguais e diferentes; a política lida com isso pela palavra."
+   },
+   {
+    "id": "p.arendt-6",
+    "modulo": "aula:arendt",
+    "nivel": 4,
+    "frente": "Qual a crítica histórica à tese sobre Eichmann?",
+    "verso": "Documentos mostram que ele era antissemita convicto e encenou o papel de burocrata obediente no julgamento."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "rawls",
+  "nome": "John Rawls",
+  "datas": "1921–2002",
+  "ano": 1921,
+  "ficha": "john-rawls",
+  "contexto": [
+   "John Rawls nasceu em Baltimore, nos Estados Unidos, filho de um advogado e de uma militante pelo voto feminino. Na infância, pegou duas doenças em sequência e as transmitiu aos dois irmãos mais novos, que morreram. Ficou gago pelo resto da vida.",
+   "Lutou na Segunda Guerra no Pacífico e viu Hiroshima pouco depois da bomba. Saiu da guerra tendo perdido a fé religiosa. Fez carreira como professor de filosofia, a maior parte em Harvard.",
+   "Passou quase vinte anos escrevendo Uma teoria da justiça (1971), livro que reviveu a filosofia política no século XX. Depois escreveu O liberalismo político (1993), sobre como pessoas com visões de mundo diferentes podem conviver sob as mesmas regras."
+  ],
+  "pergunta": "Se você não soubesse em que família ia nascer, que regras escolheria para a sociedade?",
+  "conceitos": [
+   {
+    "nome": "Posição original e véu da ignorância",
+    "explicacao": "Um experimento mental: imagine pessoas escolhendo os princípios da sociedade sem saber que lugar ocupariam nela (rica ou pobre, homem ou mulher, talentosa ou não, de qual religião). Sem saber, escolheriam regras justas para todos.",
+    "exemplo": "Quem corta o bolo pega o último pedaço: corta o mais igual possível."
+   },
+   {
+    "nome": "Princípio da liberdade",
+    "explicacao": "O primeiro princípio: cada pessoa tem direito igual ao mais amplo sistema de liberdades básicas compatível com o mesmo sistema para todos (voto, expressão, consciência, integridade). Ele vem antes do segundo.",
+    "exemplo": "Não se pode tirar a liberdade de expressão de ninguém, mesmo que isso aumentasse a renda de todos."
+   },
+   {
+    "nome": "Princípio da diferença",
+    "explicacao": "Desigualdades sociais e econômicas só são justas se beneficiarem os menos favorecidos e se os cargos estiverem abertos a todos com igualdade equitativa de oportunidades.",
+    "exemplo": "Um médico pode ganhar mais se isso atrair gente boa para a medicina e melhorar a saúde de todos, inclusive dos mais pobres."
+   },
+   {
+    "nome": "Loteria natural",
+    "explicacao": "Ninguém merece os talentos com que nasceu nem a família em que nasceu. Por isso, a distribuição de vantagens não deve depender só dessas sortes; a sociedade deve corrigi-las em favor de quem teve menos.",
+    "exemplo": "Quem nasceu numa casa com livros e tempo para estudar não fez nada para merecer isso."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que escolheríamos o princípio da diferença (Uma teoria da justiça)",
+   "passos": [
+    "Princípios justos são os que pessoas livres e iguais escolheriam numa situação imparcial.",
+    "A posição original, sob o véu da ignorância, garante a imparcialidade: ninguém sabe que lugar vai ocupar.",
+    "Sem saber se acabaria entre os mais pobres, uma pessoa racional não arriscaria uma sociedade em que eles ficam na miséria.",
+    "Ela aceitaria desigualdades apenas se elas melhorassem a situação de quem está pior.",
+    "Logo, os princípios de justiça incluem liberdades iguais para todos e o princípio da diferença."
+   ],
+   "fonte": "Rawls, Uma teoria da justiça (1971), capítulos 1 a 3."
+  },
+  "criticas": [
+   {
+    "quem": "Robert Nozick",
+    "texto": "Redistribuir renda para ajudar os mais pobres viola a liberdade de quem a ganhou legitimamente; tributar o trabalho seria como trabalho forçado."
+   },
+   {
+    "quem": "Comunitaristas (Michael Sandel)",
+    "texto": "Não existe um “eu” sem comunidade, história e valores, como supõe o véu da ignorância; a justiça não pode ser pensada no vazio."
+   },
+   {
+    "quem": "Charles Mills e Susan Okin",
+    "texto": "A teoria ideal de Rawls ignora a injustiça racial real (Mills) e a família como lugar de desigualdade de gênero (Okin)."
+   }
+  ],
+  "ligacao": "O véu da ignorância é uma ferramenta perfeita para o Rascunho: perguntar se uma regra seria aceita por quem não sabe se vai nascer na periferia ou no centro. A loteria natural desmonta a ideia de mérito puro.",
+  "leia": "Michael Sandel, Justiça, capítulo sobre Rawls (nível 2); depois Rawls, Justiça como equidade: uma reformulação (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.rawls-1",
+    "modulo": "aula:rawls",
+    "nivel": 1,
+    "frente": "O que é o véu da ignorância?",
+    "verso": "Escolher as regras da sociedade sem saber que lugar ocuparia nela, o que garante imparcialidade."
+   },
+   {
+    "id": "p.rawls-2",
+    "modulo": "aula:rawls",
+    "nivel": 1,
+    "frente": "Qual o primeiro princípio de justiça de Rawls?",
+    "verso": "Liberdades básicas iguais para todos, o mais amplas possível, e ele vem antes do segundo."
+   },
+   {
+    "id": "p.rawls-3",
+    "modulo": "aula:rawls",
+    "nivel": 1,
+    "frente": "O que é o princípio da diferença?",
+    "verso": "Desigualdades só são justas se beneficiarem os menos favorecidos, com igualdade equitativa de oportunidades."
+   },
+   {
+    "id": "p.rawls-4",
+    "modulo": "aula:rawls",
+    "nivel": 1,
+    "frente": "O que é a loteria natural?",
+    "verso": "Ninguém merece os talentos nem a família em que nasceu; a sociedade deve corrigir essas sortes."
+   },
+   {
+    "id": "p.rawls-5",
+    "modulo": "aula:rawls",
+    "nivel": 3,
+    "frente": "Por que, sob o véu, escolheríamos o princípio da diferença?",
+    "verso": "Sem saber se ficaria entre os mais pobres, ninguém arriscaria uma sociedade em que eles ficam na miséria."
+   },
+   {
+    "id": "p.rawls-6",
+    "modulo": "aula:rawls",
+    "nivel": 4,
+    "frente": "Qual a crítica de Nozick a Rawls?",
+    "verso": "Redistribuir viola a liberdade de quem ganhou legitimamente; tributar o trabalho seria como trabalho forçado."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "bobbio",
+  "nome": "Norberto Bobbio",
+  "datas": "1909–2004",
+  "ano": 1909,
+  "ficha": "norberto-bobbio",
+  "contexto": [
+   "Norberto Bobbio nasceu em Turim, na Itália, filho de um médico. Cresceu sob o fascismo de Mussolini, que chegou ao poder em 1922. Formou-se em Direito e Filosofia e, como muitos professores da época, chegou a escrever uma carta de submissão ao regime para manter o emprego, fato que lamentou publicamente décadas depois.",
+   "Aproximou-se dos grupos antifascistas liberais-socialistas, foi preso em 1943 e, depois da guerra, virou professor de filosofia do direito e de filosofia política em Turim por décadas.",
+   "Escreveu muito para jornais e livros curtos e claros, como O futuro da democracia (1984), A era dos direitos (1990) e Direita e esquerda (1994). Foi nomeado senador vitalício da Itália em 1984."
+  ],
+  "pergunta": "O que, afinal, separa a direita da esquerda, e o que torna uma democracia de verdade?",
+  "conceitos": [
+   {
+    "nome": "Definição mínima de democracia",
+    "explicacao": "Democracia é um conjunto de regras do jogo que diz quem está autorizado a tomar decisões coletivas e com quais procedimentos: sufrágio amplo, maioria, alternativas reais, liberdades de opinião e de organização.",
+    "exemplo": "Eleições com vários partidos, voto secreto e liberdade de imprensa são o mínimo; sem isso não há democracia, por mais que o governo diga que é do povo."
+   },
+   {
+    "nome": "Direita e esquerda",
+    "explicacao": "A diferença essencial está na atitude diante da igualdade: a esquerda tende a ver as desigualdades como sociais e elimináveis; a direita tende a vê-las como naturais ou inevitáveis. Combinada com a atitude diante da liberdade, gera quatro posições (extrema-esquerda, centro-esquerda, centro-direita, extrema-direita).",
+    "exemplo": "Defender cotas e impostos progressivos tende à esquerda; defender que a desigualdade é fruto natural do mérito tende à direita."
+   },
+   {
+    "nome": "A era dos direitos",
+    "explicacao": "Os direitos humanos são históricos: nasceram em lutas e foram conquistados em gerações (civis, políticos, sociais, e novos direitos). O problema hoje não é fundamentá-los, mas protegê-los na prática.",
+    "exemplo": "A Declaração de 1948 já existe; o difícil é garantir que ninguém passe fome ou seja torturado."
+   },
+   {
+    "nome": "Promessas não cumpridas da democracia",
+    "explicacao": "A democracia real não cumpriu várias promessas: o poder invisível continua, as oligarquias persistem, o cidadão educado e participante não se generalizou. Mas, ainda assim, é a melhor forma de governo que temos.",
+    "exemplo": "Grupos de pressão e decisões tomadas fora da vista do público convivem com eleições livres."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a distinção entre direita e esquerda ainda faz sentido (Direita e esquerda)",
+   "passos": [
+    "Muitos dizem que direita e esquerda acabaram, mas continuam usando as palavras para se orientar.",
+    "Uma distinção política útil precisa de um critério que atravesse épocas.",
+    "O critério que se mantém é a atitude diante da igualdade: considerar as desigualdades sociais e elimináveis, ou naturais e inevitáveis.",
+    "Esse critério, combinado com a atitude diante da liberdade, distingue moderados de extremistas em cada lado.",
+    "Logo, a díade direita e esquerda continua significativa, embora o conteúdo de cada lado mude com o tempo."
+   ],
+   "fonte": "Bobbio, Direita e esquerda: razões e significados de uma distinção política (1994)."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos da visão procedimental",
+    "texto": "Definir democracia só por regras do jogo deixa de fora a desigualdade social, que torna o voto de alguns muito mais poderoso que o de outros."
+   },
+   {
+    "quem": "Pensadores conservadores",
+    "texto": "Usar a igualdade como critério central favorece a esquerda, que aparece como defensora de um valor universal, e a direita como defensora da desigualdade."
+   },
+   {
+    "quem": "Cientistas políticos recentes",
+    "texto": "Hoje há divisões que não cabem num só eixo (globalismo e nacionalismo, costumes e economia, ecologia), o que torna a díade insuficiente."
+   }
+  ],
+  "ligacao": "Bobbio ajuda o Rascunho a discutir política sem gritaria: dá um critério claro (a igualdade) e lembra que democracia são regras que protegem também quem perde. Ótimo para redação do ENEM.",
+  "leia": "Bobbio, Direita e esquerda (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.bobbio-1",
+    "modulo": "aula:bobbio",
+    "nivel": 1,
+    "frente": "Qual a definição mínima de democracia de Bobbio?",
+    "verso": "Regras do jogo sobre quem decide e como: sufrágio amplo, maioria, alternativas reais e liberdades de opinião e organização."
+   },
+   {
+    "id": "p.bobbio-2",
+    "modulo": "aula:bobbio",
+    "nivel": 1,
+    "frente": "Qual o critério de Bobbio para distinguir direita e esquerda?",
+    "verso": "A atitude diante da igualdade: desigualdades vistas como sociais e elimináveis (esquerda) ou naturais e inevitáveis (direita)."
+   },
+   {
+    "id": "p.bobbio-3",
+    "modulo": "aula:bobbio",
+    "nivel": 1,
+    "frente": "O que Bobbio diz sobre os direitos humanos em A era dos direitos?",
+    "verso": "São históricos, conquistados em gerações; o problema hoje não é fundamentá-los, mas protegê-los."
+   },
+   {
+    "id": "p.bobbio-4",
+    "modulo": "aula:bobbio",
+    "nivel": 1,
+    "frente": "Quais promessas a democracia não cumpriu, segundo Bobbio?",
+    "verso": "O fim do poder invisível e das oligarquias, e o cidadão educado e participante."
+   },
+   {
+    "id": "p.bobbio-5",
+    "modulo": "aula:bobbio",
+    "nivel": 4,
+    "frente": "Qual a crítica à definição procedimental de democracia?",
+    "verso": "Deixa de fora a desigualdade social, que dá mais poder ao voto de uns do que de outros."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "marx",
+  "nome": "Karl Marx",
+  "datas": "1818–1883",
+  "ano": 1818,
+  "ficha": "karl-marx",
+  "contexto": [
+   "Karl Marx nasceu em Trier, na Prússia, filho de um advogado de família judia que se converteu ao protestantismo para poder exercer a profissão. Estudou Direito e Filosofia em Bonn e Berlim, onde conviveu com os jovens hegelianos, e virou jornalista. Seu jornal foi fechado pela censura em 1843.",
+   "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: três dos seus filhos morreram pequenos. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
+   "Era a Revolução Industrial: fábricas com jornadas de 14 horas, crianças trabalhando, cidades inchadas. Marx passou anos na biblioteca do Museu Britânico estudando economia para escrever O capital, cujo primeiro volume saiu em 1867."
+  ],
+  "pergunta": "Por que quem trabalha mais nem sempre é quem ganha mais?",
+  "conceitos": [
+   {
+    "nome": "Materialismo histórico",
+    "explicacao": "O modo como uma sociedade produz a vida material (as forças produtivas e as relações de produção) é a base sobre a qual se erguem leis, Estado, religião e ideias. A história muda quando essa base entra em conflito consigo mesma.",
+    "exemplo": "A sociedade feudal girava em torno da terra e do senhor; a capitalista gira em torno da fábrica, do salário e do lucro."
+   },
+   {
+    "nome": "Luta de classes",
+    "explicacao": "“A história de todas as sociedades até hoje é a história da luta de classes” (Manifesto). No capitalismo, as duas classes centrais são a burguesia, dona dos meios de produção, e o proletariado, que só tem a força de trabalho para vender.",
+    "exemplo": "Greves por salário e por redução da jornada são uma forma visível desse conflito."
+   },
+   {
+    "nome": "Mais-valia",
+    "explicacao": "O trabalhador produz, numa jornada, mais valor do que recebe de salário. A diferença, apropriada pelo capitalista, é a mais-valia, origem do lucro. Ela cresce aumentando a jornada (absoluta) ou a produtividade (relativa).",
+    "exemplo": "Em 4 horas o operário já produziu o valor do seu salário do dia; as outras 4 horas são trabalho não pago."
+   },
+   {
+    "nome": "Alienação",
+    "explicacao": "Nos Manuscritos de 1844, Marx diz que o trabalhador se separa do produto (que pertence a outro), do próprio ato de trabalhar (que vira só meio de sobreviver), dos outros e da sua capacidade criativa.",
+    "exemplo": "Quem monta uma peça o dia inteiro sem nunca ver o produto final nem decidir nada sobre ele."
+   },
+   {
+    "nome": "Ideologia e fetichismo da mercadoria",
+    "explicacao": "As ideias dominantes de uma época tendem a ser as ideias da classe dominante. E as mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram.",
+    "exemplo": "Ver o preço de um tênis sem pensar em quem o costurou e em que condições."
+   }
+  ],
+  "argumento": {
+   "titulo": "De onde vem o lucro (O capital, livro I)",
+   "passos": [
+    "No mercado, as mercadorias são trocadas, em média, pelo seu valor, que depende do trabalho necessário para produzi-las.",
+    "Se todos trocam equivalentes, o lucro não pode nascer só da troca.",
+    "Existe uma mercadoria especial, a força de trabalho, que ao ser usada produz mais valor do que custa (o salário).",
+    "O capitalista compra a força de trabalho pelo seu valor e fica com o que ela produz além disso.",
+    "Logo, o lucro vem do trabalho não pago, a mais-valia, mesmo sem nenhuma trapaça na troca."
+   ],
+   "fonte": "Marx, O capital (1867), livro I, seções 2 e 3."
+  },
+  "criticas": [
+   {
+    "quem": "Economistas marginalistas (Böhm-Bawerk)",
+    "texto": "O valor não vem do trabalho, mas da utilidade e da escassez percebidas por quem compra; a teoria do valor-trabalho não explica os preços reais."
+   },
+   {
+    "quem": "Max Weber",
+    "texto": "A economia não determina tudo: ideias e crenças religiosas também moldaram o capitalismo."
+   },
+   {
+    "quem": "Historiadores do século XX",
+    "texto": "As revoluções feitas em nome de Marx, como na URSS, criaram regimes autoritários; e o proletariado dos países ricos não ficou cada vez mais pobre como ele previa."
+   }
+  ],
+  "ligacao": "Marx dá ao Rascunho a ideia de que o tempo do trabalhador é apropriado por outro. Quando se fala de tempo confiscado e de esforço que não vira renda, é com ele que se conversa, junto com as críticas sobre o que suas previsões erraram.",
+  "leia": "Marx e Engels, Manifesto Comunista (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.marx-1",
+    "modulo": "aula:marx",
+    "nivel": 1,
+    "frente": "O que é o materialismo histórico?",
+    "verso": "A ideia de que o modo de produzir a vida material é a base sobre a qual se erguem leis, Estado e ideias."
+   },
+   {
+    "id": "p.marx-2",
+    "modulo": "aula:marx",
+    "nivel": 1,
+    "frente": "Quais as duas classes centrais do capitalismo para Marx?",
+    "verso": "Burguesia, dona dos meios de produção, e proletariado, que só tem a força de trabalho para vender."
+   },
+   {
+    "id": "p.marx-3",
+    "modulo": "aula:marx",
+    "nivel": 1,
+    "frente": "O que é mais-valia?",
+    "verso": "O valor que o trabalhador produz além do que recebe de salário, apropriado pelo capitalista. É a origem do lucro."
+   },
+   {
+    "id": "p.marx-4",
+    "modulo": "aula:marx",
+    "nivel": 1,
+    "frente": "O que é alienação do trabalho?",
+    "verso": "A separação do trabalhador do produto, do próprio ato de trabalhar, dos outros e da sua capacidade criativa."
+   },
+   {
+    "id": "p.marx-5",
+    "modulo": "aula:marx",
+    "nivel": 1,
+    "frente": "O que é o fetichismo da mercadoria?",
+    "verso": "As mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram."
+   },
+   {
+    "id": "p.marx-6",
+    "modulo": "aula:marx",
+    "nivel": 3,
+    "frente": "Por que, para Marx, o lucro não vem da troca?",
+    "verso": "Na troca de equivalentes ninguém ganha. O lucro vem da força de trabalho, que produz mais valor do que custa."
+   },
+   {
+    "id": "p.marx-7",
+    "modulo": "aula:marx",
+    "nivel": 4,
+    "frente": "Qual a crítica marginalista a Marx?",
+    "verso": "O valor não vem do trabalho, mas da utilidade e escassez percebidas; a teoria do valor-trabalho não explica preços."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "durkheim",
+  "nome": "Émile Durkheim",
+  "datas": "1858–1917",
+  "ano": 1858,
+  "ficha": "emile-durkheim",
+  "contexto": [
+   "Émile Durkheim nasceu em Épinal, no leste da França, filho e neto de rabinos. Esperava-se que seguisse a tradição religiosa, mas ele rompeu com ela e estudou filosofia na École Normale Supérieure, em Paris.",
+   "A França da Terceira República queria uma moral laica para substituir a Igreja nas escolas, e Durkheim ajudou a construir isso. Lutou para que a sociologia fosse uma disciplina científica e universitária, com método próprio, e fundou a revista L’Année sociologique.",
+   "Escreveu Da divisão do trabalho social (1893), As regras do método sociológico (1895), O suicídio (1897) e As formas elementares da vida religiosa (1912). Seu filho André morreu na Primeira Guerra Mundial em 1915, e Durkheim morreu dois anos depois, abalado pela perda."
+  ],
+  "pergunta": "O que mantém uma sociedade unida, se cada pessoa quer coisas diferentes?",
+  "conceitos": [
+   {
+    "nome": "Fato social",
+    "explicacao": "Maneiras de agir, pensar e sentir que são exteriores ao indivíduo, gerais na sociedade e exercem coerção sobre ele. Devem ser tratados “como coisas”, isto é, estudados de fora, com dados, e não pela opinião.",
+    "exemplo": "A língua, a moda, as leis: você não as inventou, elas já existiam e você sente a pressão se tentar ignorá-las."
+   },
+   {
+    "nome": "Solidariedade mecânica e orgânica",
+    "explicacao": "Nas sociedades simples, a coesão vem da semelhança (mecânica): todos creem e vivem de modo parecido. Nas modernas, vem da diferença (orgânica): a divisão do trabalho torna cada um dependente dos outros, como órgãos de um corpo.",
+    "exemplo": "Numa aldeia, todos plantam e rezam igual; numa cidade, você depende do motorista, do médico, do padeiro e do programador."
+   },
+   {
+    "nome": "Consciência coletiva",
+    "explicacao": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade. É mais forte nas sociedades de solidariedade mecânica.",
+    "exemplo": "A indignação geral diante de certos crimes mostra valores que a sociedade inteira compartilha."
+   },
+   {
+    "nome": "Anomia",
+    "explicacao": "Estado de falta ou enfraquecimento de normas que regulam desejos e condutas, comum em mudanças rápidas. Sem regras claras, os desejos ficam sem limite e as pessoas sofrem.",
+    "exemplo": "Uma crise econômica súbita, ou um enriquecimento súbito, que desorganiza as expectativas de vida."
+   },
+   {
+    "nome": "Os tipos de suicídio",
+    "explicacao": "Em O suicídio, Durkheim mostra com estatísticas que as taxas variam com a integração e a regulação sociais: egoísta (pouca integração), altruísta (integração excessiva), anômico (pouca regulação) e fatalista (regulação excessiva).",
+    "exemplo": "Ele encontrou taxas mais altas entre protestantes do que entre católicos e entre solteiros do que entre casados, na Europa da época."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que até o suicídio é social (O suicídio)",
+   "passos": [
+    "O suicídio parece o ato mais individual de todos.",
+    "Mas a taxa de suicídio de cada sociedade é estável de um ano para o outro e muda de forma regular entre grupos (religião, estado civil, crises).",
+    "Causas puramente individuais, como o temperamento de cada um, não explicariam essa regularidade entre grupos.",
+    "A regularidade acompanha o grau de integração e de regulação do grupo.",
+    "Logo, a taxa de suicídio é um fato social, explicada por outros fatos sociais."
+   ],
+   "fonte": "Durkheim, O suicídio (1897), introdução e livro II."
+  },
+  "criticas": [
+   {
+    "quem": "Sociólogos interpretativos (Jack Douglas, 1967)",
+    "texto": "As estatísticas oficiais de suicídio dependem de como médicos e famílias classificam as mortes, o que varia por religião e por estigma. Os dados não são “coisas” neutras."
+   },
+   {
+    "quem": "Max Weber e a sociologia compreensiva",
+    "texto": "Explicar só por forças externas esquece o sentido que as pessoas dão às próprias ações."
+   },
+   {
+    "quem": "Críticos do funcionalismo",
+    "texto": "Ao destacar coesão e ordem, Durkheim dá pouca atenção ao conflito, ao poder e à desigualdade."
+   }
+  ],
+  "ligacao": "Durkheim ajuda o Rascunho a mostrar que sofrimentos vividos como pessoais têm padrões sociais. A anomia descreve bem a sensação de quem vê as regras do jogo (escola, emprego) mudarem sem aviso.",
+  "leia": "Durkheim, As regras do método sociológico, capítulo 1 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.durkheim-1",
+    "modulo": "aula:durkheim",
+    "nivel": 1,
+    "frente": "Quais as três características do fato social?",
+    "verso": "É exterior ao indivíduo, geral na sociedade e exerce coerção sobre ele."
+   },
+   {
+    "id": "p.durkheim-2",
+    "modulo": "aula:durkheim",
+    "nivel": 1,
+    "frente": "Qual a diferença entre solidariedade mecânica e orgânica?",
+    "verso": "Mecânica: coesão pela semelhança (sociedades simples). Orgânica: coesão pela interdependência da divisão do trabalho (modernas)."
+   },
+   {
+    "id": "p.durkheim-3",
+    "modulo": "aula:durkheim",
+    "nivel": 1,
+    "frente": "O que é anomia?",
+    "verso": "Falta ou enfraquecimento das normas que regulam desejos e condutas, comum em mudanças rápidas."
+   },
+   {
+    "id": "p.durkheim-4",
+    "modulo": "aula:durkheim",
+    "nivel": 1,
+    "frente": "O que é consciência coletiva?",
+    "verso": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade."
+   },
+   {
+    "id": "p.durkheim-5",
+    "modulo": "aula:durkheim",
+    "nivel": 1,
+    "frente": "Quais os quatro tipos de suicídio de Durkheim?",
+    "verso": "Egoísta (pouca integração), altruísta (integração demais), anômico (pouca regulação) e fatalista (regulação demais)."
+   },
+   {
+    "id": "p.durkheim-6",
+    "modulo": "aula:durkheim",
+    "nivel": 3,
+    "frente": "Por que Durkheim diz que o suicídio é um fato social?",
+    "verso": "As taxas são estáveis e variam regularmente entre grupos conforme integração e regulação, o que causas individuais não explicam."
+   },
+   {
+    "id": "p.durkheim-7",
+    "modulo": "aula:durkheim",
+    "nivel": 4,
+    "frente": "Qual a crítica às estatísticas de O suicídio?",
+    "verso": "Os números dependem de como médicos e famílias classificam as mortes, o que varia com a religião e o estigma."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "weber",
+  "nome": "Max Weber",
+  "datas": "1864–1920",
+  "ano": 1864,
+  "ficha": "max-weber",
+  "contexto": [
+   "Max Weber nasceu em Erfurt, na Prússia, numa família rica: o pai era político liberal, e a mãe, uma protestante muito religiosa. Estudou Direito, História e Economia e virou professor cedo, em Freiburg e Heidelberg.",
+   "Em 1897 brigou feio com o pai, que morreu semanas depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
+   "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Ajudou a redigir a Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
+  ],
+  "pergunta": "Por que obedecemos a quem manda, e por que a vida moderna parece tão organizada e tão fria?",
+  "conceitos": [
+   {
+    "nome": "Ação social e sociologia compreensiva",
+    "explicacao": "A sociologia deve compreender o sentido que as pessoas dão às suas ações. Weber distingue quatro tipos de ação: racional com relação a fins, racional com relação a valores, afetiva e tradicional.",
+    "exemplo": "Estudar para passar no ENEM (fins); não colar por princípio (valores); gritar de raiva (afetiva); almoçar com a família todo domingo porque sempre foi assim (tradicional)."
+   },
+   {
+    "nome": "Tipo ideal",
+    "explicacao": "Um modelo construído pelo pesquisador, exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não é “ideal” no sentido de bom, e nenhum caso real é idêntico a ele.",
+    "exemplo": "O “burocrata perfeito” que segue só as regras escritas, usado para medir quanto uma repartição real se afasta disso."
+   },
+   {
+    "nome": "Os três tipos de dominação legítima",
+    "explicacao": "Obedecemos por tradição (dominação tradicional, como a do rei), por devoção a qualidades extraordinárias de alguém (carismática) ou por regras impessoais e leis (racional-legal, típica da burocracia moderna).",
+    "exemplo": "Um patriarca, um líder religioso carismático e um juiz que aplica a lei."
+   },
+   {
+    "nome": "Ética protestante e espírito do capitalismo",
+    "explicacao": "Certas seitas protestantes, especialmente calvinistas, viam o trabalho metódico e o sucesso como sinal de salvação e condenavam o luxo. Isso favoreceu a acumulação e o espírito do capitalismo moderno.",
+    "exemplo": "Trabalhar muito, poupar e reinvestir, sem gastar com ostentação, como dever moral."
+   },
+   {
+    "nome": "Desencantamento do mundo e jaula de aço",
+    "explicacao": "A modernidade troca explicações mágicas e religiosas por cálculo, técnica e ciência. A racionalização traz eficiência, mas pode prender as pessoas numa “jaula de aço” de regras e metas sem sentido próprio.",
+    "exemplo": "Um atendimento em que tudo segue protocolo e ninguém pode resolver o seu caso fora do sistema."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como uma religião ajudou a criar o capitalismo (A ética protestante)",
+   "passos": [
+    "Na Alemanha da época, protestantes estavam mais presentes entre donos de capital e trabalhadores qualificados do que católicos.",
+    "O calvinismo ensinava a predestinação: Deus já escolheu quem será salvo, e ninguém pode saber com certeza.",
+    "Essa angústia levou os fiéis a buscar sinais da graça numa vida de trabalho metódico, disciplinado e bem-sucedido, sem desfrutar do lucro.",
+    "Trabalhar sempre e não gastar com luxo resulta em acumulação e reinvestimento.",
+    "Logo, uma ética religiosa ajudou a formar o espírito do capitalismo; ideias também movem a economia, não só o contrário."
+   ],
+   "fonte": "Weber, A ética protestante e o espírito do capitalismo (1904–1905)."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores econômicos (Tawney, Braudel)",
+    "texto": "Formas de capitalismo já existiam antes da Reforma, em cidades católicas como Veneza e Florença; a relação com o protestantismo seria mais fraca do que Weber supõe."
+   },
+   {
+    "quem": "Marxistas",
+    "texto": "Weber inverte a ordem: foram as mudanças econômicas que tornaram certas ideias religiosas atraentes."
+   },
+   {
+    "quem": "Sociólogos quantitativos",
+    "texto": "Estudos posteriores sugerem que a vantagem dos protestantes pode se explicar pela alfabetização (ler a Bíblia), e não pela ética do trabalho."
+   }
+  ],
+  "ligacao": "A jaula de aço descreve a escola e o trabalho medidos só por metas e notas. O Rascunho pode usar Weber para perguntar: essa regra serve para quê, e quem decidiu que ela vale?",
+  "leia": "Weber, A ciência como vocação (nível 3); depois A ética protestante (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.weber-1",
+    "modulo": "aula:weber",
+    "nivel": 1,
+    "frente": "Quais os quatro tipos de ação social em Weber?",
+    "verso": "Racional com relação a fins, racional com relação a valores, afetiva e tradicional."
+   },
+   {
+    "id": "p.weber-2",
+    "modulo": "aula:weber",
+    "nivel": 1,
+    "frente": "O que é um tipo ideal?",
+    "verso": "Um modelo construído exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não quer dizer “bom”."
+   },
+   {
+    "id": "p.weber-3",
+    "modulo": "aula:weber",
+    "nivel": 1,
+    "frente": "Quais os três tipos de dominação legítima?",
+    "verso": "Tradicional (costume), carismática (qualidades extraordinárias do líder) e racional-legal (regras e leis impessoais)."
+   },
+   {
+    "id": "p.weber-4",
+    "modulo": "aula:weber",
+    "nivel": 1,
+    "frente": "O que é o desencantamento do mundo?",
+    "verso": "A troca de explicações mágicas e religiosas por cálculo, técnica e ciência na modernidade."
+   },
+   {
+    "id": "p.weber-5",
+    "modulo": "aula:weber",
+    "nivel": 1,
+    "frente": "O que é a jaula de aço?",
+    "verso": "A racionalização que traz eficiência mas prende as pessoas em regras e metas sem sentido próprio."
+   },
+   {
+    "id": "p.weber-6",
+    "modulo": "aula:weber",
+    "nivel": 3,
+    "frente": "Como, segundo Weber, a ética calvinista favoreceu o capitalismo?",
+    "verso": "A angústia da predestinação levou a buscar sinais de salvação no trabalho metódico sem gastar com luxo, o que gera acumulação."
+   },
+   {
+    "id": "p.weber-7",
+    "modulo": "aula:weber",
+    "nivel": 4,
+    "frente": "Qual a crítica histórica à tese de A ética protestante?",
+    "verso": "Já havia capitalismo antes da Reforma em cidades católicas, como Veneza e Florença."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "mills",
+  "nome": "C. Wright Mills",
+  "datas": "1916–1962",
+  "ano": 1916,
+  "ficha": "c-wright-mills",
+  "contexto": [
+   "Charles Wright Mills nasceu em Waco, no Texas, filho de um corretor de seguros. Estudou na Universidade do Texas e fez doutorado em Wisconsin. Andava de moto, construiu a própria casa e brigou com boa parte da sociologia americana do seu tempo.",
+   "Foi professor na Universidade Columbia, em Nova York, no auge da Guerra Fria e do macarthismo. Escreveu A nova classe média (White Collar, 1951), sobre os trabalhadores de escritório, A elite do poder (1956), sobre a ligação entre grandes empresas, militares e governo, e A imaginação sociológica (1959).",
+   "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba depois da revolução e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
+  ],
+  "pergunta": "Quando um problema é só meu, e quando ele é de muita gente ao mesmo tempo?",
+  "conceitos": [
+   {
+    "nome": "Imaginação sociológica",
+    "explicacao": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade: ver como a vida de alguém é atravessada por forças maiores que ela.",
+    "exemplo": "Entender que a dificuldade de arrumar o primeiro emprego tem a ver com a economia do país, não só com o currículo."
+   },
+   {
+    "nome": "Inquietações pessoais e questões públicas",
+    "explicacao": "Inquietações pessoais (troubles) acontecem dentro do mundo imediato de alguém; questões públicas (issues) envolvem instituições e estruturas. Muitas inquietações são, na verdade, questões públicas vividas por indivíduos.",
+    "exemplo": "Se um homem está desempregado, é problema dele; se 15 milhões estão, é uma questão da estrutura (exemplo do próprio Mills)."
+   },
+   {
+    "nome": "Elite do poder",
+    "explicacao": "Nos Estados Unidos dos anos 1950, as grandes decisões estavam concentradas num pequeno círculo que circulava entre as cúpulas das grandes empresas, das forças armadas e do governo.",
+    "exemplo": "Um general que vira diretor de empresa de armas e depois conselheiro do governo."
+   },
+   {
+    "nome": "Artesanato intelectual",
+    "explicacao": "No apêndice de A imaginação sociológica, Mills recomenda que o pesquisador mantenha um arquivo pessoal de notas, ideias e experiências, e use a própria vida como material de pesquisa.",
+    "exemplo": "Um caderno onde você anota ideias de leitura e situações vividas que parecem ligadas ao que estuda."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que precisamos da imaginação sociológica (A imaginação sociológica, cap. 1)",
+   "passos": [
+    "As pessoas sentem a vida como uma série de armadilhas e enfrentam os problemas sozinhas.",
+    "Mas o que vivem é moldado por mudanças históricas e estruturais que elas não veem: guerras, crises, mudanças no trabalho.",
+    "Enquanto não ligam a própria vida a essas forças, culpam a si mesmas ou se sentem impotentes.",
+    "A imaginação sociológica permite fazer essa ligação e transformar inquietações privadas em questões públicas.",
+    "Logo, ela é uma qualidade de que todos precisam, não só os sociólogos, para entender a si mesmos e agir politicamente."
+   ],
+   "fonte": "Mills, A imaginação sociológica (1959), capítulo 1, “A promessa”."
+  },
+  "criticas": [
+   {
+    "quem": "Sociólogos funcionalistas (Talcott Parsons e seguidores)",
+    "texto": "A tese da elite do poder simplificaria demais: o poder nos EUA estaria mais disperso entre grupos que competem entre si (visão pluralista, de Robert Dahl)."
+   },
+   {
+    "quem": "Pesquisadores empíricos",
+    "texto": "A crítica de Mills aos estudos quantitativos foi injusta: dados bem coletados são indispensáveis para testar as grandes afirmações."
+   },
+   {
+    "quem": "Leitores atentos ao risco oposto",
+    "texto": "Tudo virar “estrutura” pode apagar a responsabilidade e a escolha individual."
+   }
+  ],
+  "ligacao": "Mills é quase a tese do Rascunho dita com outras palavras: o Rascunho é individual, mas as condições em que ele é construído não são. É o primeiro livro da escada de Sociologia.",
+  "leia": "Mills, A imaginação sociológica, capítulo 1 (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.mills-1",
+    "modulo": "aula:mills",
+    "nivel": 1,
+    "frente": "O que é imaginação sociológica?",
+    "verso": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade."
+   },
+   {
+    "id": "p.mills-2",
+    "modulo": "aula:mills",
+    "nivel": 1,
+    "frente": "Qual a diferença entre inquietação pessoal e questão pública?",
+    "verso": "A inquietação acontece no mundo imediato de alguém; a questão pública envolve instituições e estruturas."
+   },
+   {
+    "id": "p.mills-3",
+    "modulo": "aula:mills",
+    "nivel": 1,
+    "frente": "Qual o exemplo de Mills sobre o desemprego?",
+    "verso": "Um desempregado é problema dele; 15 milhões de desempregados são uma questão da estrutura."
+   },
+   {
+    "id": "p.mills-4",
+    "modulo": "aula:mills",
+    "nivel": 1,
+    "frente": "O que é a elite do poder?",
+    "verso": "O pequeno círculo que concentra as grandes decisões, circulando entre grandes empresas, forças armadas e governo."
+   },
+   {
+    "id": "p.mills-5",
+    "modulo": "aula:mills",
+    "nivel": 4,
+    "frente": "Qual a crítica pluralista à elite do poder?",
+    "verso": "O poder estaria mais disperso entre grupos que competem entre si (Robert Dahl)."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "goffman",
+  "nome": "Erving Goffman",
+  "datas": "1922–1982",
+  "ano": 1922,
+  "ficha": "erving-goffman",
+  "contexto": [
+   "Erving Goffman nasceu em Mannville, no Canadá, filho de imigrantes judeus vindos da Ucrânia. Começou estudando química, trabalhou no departamento nacional de cinema do Canadá e depois foi fazer sociologia na Universidade de Chicago.",
+   "Para o doutorado, morou numa pequena ilha das Shetland, na Escócia, observando o dia a dia dos moradores e dos hóspedes de um hotel. Daí saiu A representação do eu na vida cotidiana (1956).",
+   "Depois passou cerca de um ano observando um grande hospital psiquiátrico em Washington, trabalhando como assistente, o que resultou em Manicômios, prisões e conventos (1961). Escreveu também Estigma (1963). Foi professor em Berkeley e na Pensilvânia, e presidiu a Associação Americana de Sociologia pouco antes de morrer."
+  ],
+  "pergunta": "Somos as mesmas pessoas em casa, na escola e nas redes sociais?",
+  "conceitos": [
+   {
+    "nome": "Representação e dramaturgia",
+    "explicacao": "A vida social funciona como um teatro: em cada situação, representamos um papel e tentamos controlar a impressão que os outros têm de nós (gerenciamento de impressões).",
+    "exemplo": "O jeito de falar numa entrevista de emprego é diferente do jeito de falar com os amigos."
+   },
+   {
+    "nome": "Fachada, palco e bastidores",
+    "explicacao": "A fachada é o conjunto de cenário, aparência e maneiras que usamos na representação. No palco, mantemos o papel; nos bastidores, relaxamos e preparamos a cena.",
+    "exemplo": "O garçom sorridente no salão e o mesmo garçom reclamando na cozinha."
+   },
+   {
+    "nome": "Instituição total",
+    "explicacao": "Lugar onde muitas pessoas, separadas da sociedade, vivem todas as dimensões da vida (dormir, trabalhar, comer) sob uma autoridade única e regras rígidas. Ao entrar, a pessoa passa por uma “mortificação do eu”: perde objetos, roupa, nome e rotina próprios.",
+    "exemplo": "Prisões, hospitais psiquiátricos, quartéis, conventos e internatos."
+   },
+   {
+    "nome": "Estigma",
+    "explicacao": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, de alguém completo a alguém marcado. A pessoa estigmatizada aprende a manipular informação sobre si para evitar a rejeição.",
+    "exemplo": "Esconder que já esteve preso, que tem uma doença ou que mora em determinado lugar para não ser tratado de outro jeito."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a interação é uma representação (A representação do eu)",
+   "passos": [
+    "Quando encontramos alguém, os dois precisam de informação sobre o outro para saber como agir.",
+    "Essa informação vem em grande parte do que cada um mostra: roupa, gestos, fala, cenário.",
+    "Por isso cada pessoa tem interesse em controlar o que mostra, e os outros sabem disso e também interpretam.",
+    "A interação vira um acordo frágil de representações que todos ajudam a sustentar, e os constrangimentos aparecem quando ela falha.",
+    "Logo, o “eu” que os outros veem é em boa parte produzido na própria cena social."
+   ],
+   "fonte": "Goffman, A representação do eu na vida cotidiana (1956/1959), introdução."
+  },
+  "criticas": [
+   {
+    "quem": "Alvin Gouldner",
+    "texto": "A sociologia de Goffman descreve um mundo de aparências e manipulação, mas quase não fala de poder, classe e economia, que definem quem tem que representar para quem."
+   },
+   {
+    "quem": "Leitores céticos do modelo teatral",
+    "texto": "Se tudo é representação, sobra pouco espaço para sinceridade e para um eu autêntico; a metáfora pode ir longe demais."
+   },
+   {
+    "quem": "Críticos do método",
+    "texto": "Muitos achados vêm de observação pessoal e de exemplos escolhidos, difíceis de verificar ou repetir."
+   }
+  ],
+  "ligacao": "Goffman ajuda a ler as redes sociais como palco permanente e a escola como lugar de papéis. O conceito de estigma serve ao Rascunho para falar de quem precisa esconder de onde vem para ser bem tratado.",
+  "leia": "Goffman, Estigma (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.goffman-1",
+    "modulo": "aula:goffman",
+    "nivel": 1,
+    "frente": "O que é gerenciamento de impressões?",
+    "verso": "O esforço de controlar a imagem que os outros têm de nós em cada situação, como num papel de teatro."
+   },
+   {
+    "id": "p.goffman-2",
+    "modulo": "aula:goffman",
+    "nivel": 1,
+    "frente": "Qual a diferença entre palco e bastidores em Goffman?",
+    "verso": "No palco mantemos o papel diante do público; nos bastidores relaxamos e preparamos a cena."
+   },
+   {
+    "id": "p.goffman-3",
+    "modulo": "aula:goffman",
+    "nivel": 1,
+    "frente": "O que é uma instituição total?",
+    "verso": "Lugar onde as pessoas vivem todas as dimensões da vida separadas da sociedade, sob autoridade única e regras rígidas."
+   },
+   {
+    "id": "p.goffman-4",
+    "modulo": "aula:goffman",
+    "nivel": 1,
+    "frente": "O que é mortificação do eu?",
+    "verso": "A perda de objetos, roupa, nome e rotina próprios ao entrar numa instituição total."
+   },
+   {
+    "id": "p.goffman-5",
+    "modulo": "aula:goffman",
+    "nivel": 1,
+    "frente": "O que é estigma para Goffman?",
+    "verso": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, a alguém marcado."
+   },
+   {
+    "id": "p.goffman-6",
+    "modulo": "aula:goffman",
+    "nivel": 4,
+    "frente": "Qual a crítica de Gouldner a Goffman?",
+    "verso": "Descreve aparências e interações, mas quase não fala de poder, classe e economia."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "bourdieu",
+  "nome": "Pierre Bourdieu",
+  "datas": "1930–2002",
+  "ano": 1930,
+  "ficha": "pierre-bourdieu",
+  "contexto": [
+   "Pierre Bourdieu nasceu em Denguin, uma aldeia dos Pireneus, no sul da França, filho de um carteiro que tinha sido camponês. Bom aluno, foi parar nas escolas de elite de Paris, onde se sentiu um “estrangeiro de classe”: o sotaque, as roupas e os gostos o denunciavam.",
+   "Formado em filosofia, foi enviado à Argélia como soldado durante a guerra de independência (1955–1957) e ficou lá como professor e pesquisador. Estudar camponeses argelinos e depois os camponeses da sua própria aldeia o levou da filosofia para a sociologia.",
+   "Escreveu Os herdeiros (1964) e A reprodução (1970), com Jean-Claude Passeron, sobre a escola, e A distinção (1979), sobre o gosto. Foi professor do Collège de France e, nos anos 1990, virou intelectual público contra o neoliberalismo, com o livro A miséria do mundo (1993)."
+  ],
+  "pergunta": "Se a escola é igual para todos, por que os filhos de pais com diploma costumam ir melhor?",
+  "conceitos": [
+   {
+    "nome": "Habitus",
+    "explicacao": "Disposições duráveis de pensar, sentir, falar e agir que a pessoa incorpora pela sua posição social, sobretudo na infância. Funcionam como um “sentido do jogo”: parecem naturais, mas foram aprendidas.",
+    "exemplo": "Saber, sem pensar, como se comportar num restaurante caro ou numa entrevista, porque cresceu vendo isso."
+   },
+   {
+    "nome": "Os capitais",
+    "explicacao": "Além do capital econômico (dinheiro, bens), há o cultural (diplomas, conhecimentos, gostos legitimados), o social (rede de contatos) e o simbólico (prestígio e reconhecimento).",
+    "exemplo": "Uma família sem muito dinheiro mas com pais professores e uma estante cheia de livros tem alto capital cultural."
+   },
+   {
+    "nome": "Campo",
+    "explicacao": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital: o campo científico, o artístico, o político, o escolar.",
+    "exemplo": "No campo acadêmico, o que vale são publicações e citações; no campo do futebol, títulos e contratos."
+   },
+   {
+    "nome": "Reprodução escolar",
+    "explicacao": "A escola cobra e premia um capital cultural que as classes altas já trazem de casa, mas trata isso como “dom” ou mérito individual. Assim, transforma desigualdade social em desigualdade de desempenho que parece justa.",
+    "exemplo": "Uma redação avaliada pelo “estilo” favorece quem cresceu ouvindo a norma culta em casa."
+   },
+   {
+    "nome": "Violência simbólica",
+    "explicacao": "A imposição de significados e hierarquias que os próprios dominados aceitam como legítimos, sem perceber que são arbitrários.",
+    "exemplo": "Alguém achar que o próprio sotaque é “errado” e o da capital é “certo”."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a escola reproduz a desigualdade sem ninguém planejar (A reprodução)",
+   "passos": [
+    "A escola valoriza uma cultura específica (linguagem, referências, maneiras), que é a das classes dominantes.",
+    "Crianças dessas classes recebem essa cultura em casa; as outras precisam aprendê-la do zero na escola.",
+    "A escola avalia todos como se partissem do mesmo ponto e atribui as diferenças ao talento e ao esforço.",
+    "Os que já tinham vantagem vão melhor e recebem diplomas que confirmam a vantagem; os outros acreditam que fracassaram por culpa própria.",
+    "Logo, a escola tende a reproduzir a desigualdade social e a legitimá-la como mérito."
+   ],
+   "fonte": "Bourdieu e Passeron, A reprodução (1970); Bourdieu, “A escola conservadora” (1966)."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos do determinismo",
+    "texto": "A teoria explica bem por que as coisas se repetem, mas mal por que mudam; os casos de mobilidade (como o do próprio Bourdieu) ficam como exceção pouco explicada."
+   },
+   {
+    "quem": "Bernard Lahire",
+    "texto": "As pessoas não têm um habitus único e coerente: carregam disposições plurais, às vezes contraditórias, vindas de vários contextos."
+   },
+   {
+    "quem": "Pesquisas posteriores sobre gosto",
+    "texto": "Hoje as elites tendem a ser “onívoras”, consumindo tanto cultura erudita quanto popular, o que complica a ideia de distinção por gosto."
+   }
+  ],
+  "ligacao": "Bourdieu é central para o Rascunho: mostra por que o esforço individual não basta quando o jogo já começa com regras de outra classe. E a crítica de Lahire lembra que ninguém é só a sua origem.",
+  "leia": "Bourdieu, “A escola conservadora”, em Escritos de educação (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.bourdieu-1",
+    "modulo": "aula:bourdieu",
+    "nivel": 1,
+    "frente": "O que é habitus?",
+    "verso": "Disposições duráveis de pensar, sentir e agir incorporadas pela posição social, que funcionam como um sentido do jogo."
+   },
+   {
+    "id": "p.bourdieu-2",
+    "modulo": "aula:bourdieu",
+    "nivel": 1,
+    "frente": "Quais os quatro capitais em Bourdieu?",
+    "verso": "Econômico, cultural, social e simbólico."
+   },
+   {
+    "id": "p.bourdieu-3",
+    "modulo": "aula:bourdieu",
+    "nivel": 1,
+    "frente": "O que é um campo?",
+    "verso": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital."
+   },
+   {
+    "id": "p.bourdieu-4",
+    "modulo": "aula:bourdieu",
+    "nivel": 1,
+    "frente": "O que é violência simbólica?",
+    "verso": "A imposição de significados e hierarquias que os dominados aceitam como legítimos sem perceber que são arbitrários."
+   },
+   {
+    "id": "p.bourdieu-5",
+    "modulo": "aula:bourdieu",
+    "nivel": 1,
+    "frente": "O que é capital cultural?",
+    "verso": "Diplomas, conhecimentos e gostos legitimados que uma pessoa tem, muitas vezes herdados da família."
+   },
+   {
+    "id": "p.bourdieu-6",
+    "modulo": "aula:bourdieu",
+    "nivel": 3,
+    "frente": "Como a escola reproduz a desigualdade, segundo Bourdieu?",
+    "verso": "Cobra uma cultura que as classes altas trazem de casa e trata a vantagem como mérito, legitimando a desigualdade."
+   },
+   {
+    "id": "p.bourdieu-7",
+    "modulo": "aula:bourdieu",
+    "nivel": 4,
+    "frente": "Qual a crítica de Bernard Lahire a Bourdieu?",
+    "verso": "Ninguém tem um habitus único e coerente: carregamos disposições plurais e às vezes contraditórias."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "florestan",
+  "nome": "Florestan Fernandes",
+  "datas": "1920–1995",
+  "ano": 1920,
+  "ficha": "florestan-fernandes",
+  "contexto": [
+   "Florestan Fernandes nasceu em São Paulo, filho de uma imigrante portuguesa analfabeta que trabalhava como empregada doméstica. Não conheceu o pai. Começou a trabalhar aos seis anos, como engraxate, ajudante de barbearia e garçom, e largou a escola cedo.",
+   "Voltou a estudar adulto, fez o curso de madureza (o supletivo da época) e entrou em Ciências Sociais na USP em 1941. Virou professor catedrático e um dos criadores da sociologia científica no Brasil, a chamada “escola paulista”, com alunos como Fernando Henrique Cardoso e Octavio Ianni.",
+   "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (1964) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
+  ],
+  "pergunta": "Se a escravidão acabou em 1888, por que a desigualdade racial continua tão forte no Brasil?",
+  "conceitos": [
+   {
+    "nome": "Abolição sem integração",
+    "explicacao": "A Lei Áurea libertou os escravizados sem terra, sem indenização, sem escola e sem política de emprego. Os libertos foram largados à própria sorte numa sociedade que preferia o imigrante europeu como trabalhador livre.",
+    "exemplo": "Em São Paulo, as fábricas e fazendas contrataram imigrantes, enquanto a população negra foi empurrada para trabalhos instáveis e para a periferia."
+   },
+   {
+    "nome": "Mito da democracia racial",
+    "explicacao": "A ideia, difundida a partir dos anos 1930, de que o Brasil seria um país sem racismo por causa da mistura. Florestan mostra que essa crença esconde a desigualdade real e dificulta combatê-la, porque nega que ela exista.",
+    "exemplo": "Dizer “aqui não tem racismo, todo mundo é misturado” diante de dados que mostram diferenças grandes de renda e de violência por cor."
+   },
+   {
+    "nome": "Preconceito de “ter preconceito”",
+    "explicacao": "Expressão de Florestan para um traço brasileiro: as pessoas condenam o racismo em público, mas o praticam no cotidiano; o preconceito existe, mas não se admite.",
+    "exemplo": "Ninguém se declara racista, mas pesquisas mostram tratamentos diferentes em seleções de emprego e abordagens policiais."
+   },
+   {
+    "nome": "Revolução burguesa e capitalismo dependente",
+    "explicacao": "No Brasil, a modernização capitalista foi conduzida pelas elites por cima, de forma conservadora, sem incluir as massas e dependente do capital externo. Mudou a economia sem democratizar a sociedade.",
+    "exemplo": "Industrialização acelerada convivendo com exclusão política e social de grande parte da população."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a abolição não integrou o negro (A integração do negro na sociedade de classes)",
+   "passos": [
+    "A abolição transformou o escravizado em trabalhador livre, mas não deu a ele recursos nem preparo para competir no novo mercado.",
+    "As elites e o Estado preferiram o imigrante europeu e não criaram nenhuma política de inclusão para os libertos.",
+    "Sem emprego estável, a população negra ficou à margem, e essa situação foi atribuída a supostos defeitos dela, e não às condições.",
+    "O mito da democracia racial encobriu esse processo, dizendo que as oportunidades eram iguais.",
+    "Logo, a desigualdade racial brasileira não é resto natural do passado: foi produzida e mantida depois da abolição."
+   ],
+   "fonte": "Florestan Fernandes, A integração do negro na sociedade de classes (1964)."
+  },
+  "criticas": [
+   {
+    "quem": "Carlos Hasenbalg e Nelson do Valle Silva",
+    "texto": "Florestan via o racismo como herança que a modernização tenderia a dissolver; os dados dos anos 1970 em diante mostram que ele se reproduz dentro da própria sociedade de classes moderna."
+   },
+   {
+    "quem": "Historiadores da agência negra",
+    "texto": "A ênfase na desorganização e na marginalidade da população negra apaga as formas de organização, resistência e cultura que ela criou (associações, imprensa negra, irmandades)."
+   },
+   {
+    "quem": "Críticos do recorte regional",
+    "texto": "A pesquisa se concentra em São Paulo, com imigração em massa; em outras regiões a dinâmica foi diferente."
+   }
+  ],
+  "ligacao": "Florestan é a ponte direta entre a tese do Rascunho e a história do Brasil: condições desiguais construídas de propósito e depois chamadas de mérito. A crítica da agência negra lembra de não contar essa história só como derrota.",
+  "leia": "Florestan Fernandes, O negro no mundo dos brancos (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.florestan-1",
+    "modulo": "aula:florestan",
+    "nivel": 1,
+    "frente": "O que Florestan quer dizer com abolição sem integração?",
+    "verso": "Os escravizados foram libertados sem terra, escola, indenização ou emprego, e largados numa sociedade que preferia o imigrante."
+   },
+   {
+    "id": "p.florestan-2",
+    "modulo": "aula:florestan",
+    "nivel": 1,
+    "frente": "O que é o mito da democracia racial?",
+    "verso": "A crença de que o Brasil não tem racismo por causa da mistura, que esconde a desigualdade real e dificulta combatê-la."
+   },
+   {
+    "id": "p.florestan-3",
+    "modulo": "aula:florestan",
+    "nivel": 1,
+    "frente": "O que é o “preconceito de ter preconceito”?",
+    "verso": "Condenar o racismo em público e praticá-lo no cotidiano, sem admitir."
+   },
+   {
+    "id": "p.florestan-4",
+    "modulo": "aula:florestan",
+    "nivel": 1,
+    "frente": "O que é a revolução burguesa no Brasil para Florestan?",
+    "verso": "Uma modernização capitalista conduzida pelas elites por cima, dependente e sem democratizar a sociedade."
+   },
+   {
+    "id": "p.florestan-5",
+    "modulo": "aula:florestan",
+    "nivel": 1,
+    "frente": "Em que ano saiu A integração do negro na sociedade de classes?",
+    "verso": "1964."
+   },
+   {
+    "id": "p.florestan-6",
+    "modulo": "aula:florestan",
+    "nivel": 4,
+    "frente": "Qual a crítica de Hasenbalg a Florestan?",
+    "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna."
+   }
+  ],
+  "area": "sociologia"
  }
 ]

@@ -1,0 +1,61 @@
+{
+  "id": "goffman",
+  "nome": "Erving Goffman",
+  "datas": "1922–1982",
+  "ano": 1922,
+  "ficha": "erving-goffman",
+  "contexto": [
+    "Erving Goffman nasceu em Mannville, no Canadá, filho de imigrantes judeus vindos da Ucrânia. Começou estudando química, trabalhou no departamento nacional de cinema do Canadá e depois foi fazer sociologia na Universidade de Chicago.",
+    "Para o doutorado, morou numa pequena ilha das Shetland, na Escócia, observando o dia a dia dos moradores e dos hóspedes de um hotel. Daí saiu A representação do eu na vida cotidiana (1956).",
+    "Depois passou cerca de um ano observando um grande hospital psiquiátrico em Washington, trabalhando como assistente, o que resultou em Manicômios, prisões e conventos (1961). Escreveu também Estigma (1963). Foi professor em Berkeley e na Pensilvânia, e presidiu a Associação Americana de Sociologia pouco antes de morrer."
+  ],
+  "pergunta": "Somos as mesmas pessoas em casa, na escola e nas redes sociais?",
+  "conceitos": [
+    {
+      "nome": "Representação e dramaturgia",
+      "explicacao": "A vida social funciona como um teatro: em cada situação, representamos um papel e tentamos controlar a impressão que os outros têm de nós (gerenciamento de impressões).",
+      "exemplo": "O jeito de falar numa entrevista de emprego é diferente do jeito de falar com os amigos."
+    },
+    {
+      "nome": "Fachada, palco e bastidores",
+      "explicacao": "A fachada é o conjunto de cenário, aparência e maneiras que usamos na representação. No palco, mantemos o papel; nos bastidores, relaxamos e preparamos a cena.",
+      "exemplo": "O garçom sorridente no salão e o mesmo garçom reclamando na cozinha."
+    },
+    {
+      "nome": "Instituição total",
+      "explicacao": "Lugar onde muitas pessoas, separadas da sociedade, vivem todas as dimensões da vida (dormir, trabalhar, comer) sob uma autoridade única e regras rígidas. Ao entrar, a pessoa passa por uma “mortificação do eu”: perde objetos, roupa, nome e rotina próprios.",
+      "exemplo": "Prisões, hospitais psiquiátricos, quartéis, conventos e internatos."
+    },
+    {
+      "nome": "Estigma",
+      "explicacao": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, de alguém completo a alguém marcado. A pessoa estigmatizada aprende a manipular informação sobre si para evitar a rejeição.",
+      "exemplo": "Esconder que já esteve preso, que tem uma doença ou que mora em determinado lugar para não ser tratado de outro jeito."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a interação é uma representação (A representação do eu)",
+    "passos": [
+      "Quando encontramos alguém, os dois precisam de informação sobre o outro para saber como agir.",
+      "Essa informação vem em grande parte do que cada um mostra: roupa, gestos, fala, cenário.",
+      "Por isso cada pessoa tem interesse em controlar o que mostra, e os outros sabem disso e também interpretam.",
+      "A interação vira um acordo frágil de representações que todos ajudam a sustentar, e os constrangimentos aparecem quando ela falha.",
+      "Logo, o “eu” que os outros veem é em boa parte produzido na própria cena social."
+    ],
+    "fonte": "Goffman, A representação do eu na vida cotidiana (1956/1959), introdução."
+  },
+  "criticas": [
+    { "quem": "Alvin Gouldner", "texto": "A sociologia de Goffman descreve um mundo de aparências e manipulação, mas quase não fala de poder, classe e economia, que definem quem tem que representar para quem." },
+    { "quem": "Leitores céticos do modelo teatral", "texto": "Se tudo é representação, sobra pouco espaço para sinceridade e para um eu autêntico; a metáfora pode ir longe demais." },
+    { "quem": "Críticos do método", "texto": "Muitos achados vêm de observação pessoal e de exemplos escolhidos, difíceis de verificar ou repetir." }
+  ],
+  "ligacao": "Goffman ajuda a ler as redes sociais como palco permanente e a escola como lugar de papéis. O conceito de estigma serve ao Rascunho para falar de quem precisa esconder de onde vem para ser bem tratado.",
+  "leia": "Goffman, Estigma (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é gerenciamento de impressões?", "verso": "O esforço de controlar a imagem que os outros têm de nós em cada situação, como num papel de teatro." },
+    { "nivel": 1, "frente": "Qual a diferença entre palco e bastidores em Goffman?", "verso": "No palco mantemos o papel diante do público; nos bastidores relaxamos e preparamos a cena." },
+    { "nivel": 1, "frente": "O que é uma instituição total?", "verso": "Lugar onde as pessoas vivem todas as dimensões da vida separadas da sociedade, sob autoridade única e regras rígidas." },
+    { "nivel": 1, "frente": "O que é mortificação do eu?", "verso": "A perda de objetos, roupa, nome e rotina próprios ao entrar numa instituição total." },
+    { "nivel": 1, "frente": "O que é estigma para Goffman?", "verso": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, a alguém marcado." },
+    { "nivel": 4, "frente": "Qual a crítica de Gouldner a Goffman?", "verso": "Descreve aparências e interações, mas quase não fala de poder, classe e economia." }
+  ]
+}
