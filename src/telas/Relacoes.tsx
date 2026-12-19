@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
-  perguntasParaLembrar, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
+  perguntasParaLembrar, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
   resumoPessoa, sugestoes, ultimaConversa, type Categoria, type Nota, type Pessoa,
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
@@ -468,6 +468,143 @@ function EditarPessoa({ p, salvar, remover, fechar }: {
   );
 }
 
+const ICONE_CANAL: Record<Canal, string> = {
+  pessoalmente: 'M7 21v-2a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z',
+  chamada: 'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z',
+  audio: 'M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v3',
+  mensagem: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',
+  redes: 'M23 7l-7 5 7 5V7zM1 5h15v14H1z',
+};
+
+function IconeCanal({ canal }: { canal: Canal }) {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={ICONE_CANAL[canal]} />
+    </svg>
+  );
+}
+
+const NOME_CANAL = Object.fromEntries(CANAIS.map((c) => [c.id, c.nome])) as Record<Canal, string>;
+
+function PlanoAproximacao({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa> }) {
+  const prog = progressoPlano(p);
+  const [faseId, setFaseId] = useState(prog.atual.id);
+  const [anotando, setAnotando] = useState<string | null>(null);
+  const [nota, setNota] = useState('');
+  const fase = FASES.find((f) => f.id === faseId) ?? FASES[0];
+  const feitas = new Map((p.missoes ?? []).map((m) => [m.id, m]));
+  const pct = Math.round((prog.feitas / prog.total) * 100);
+
+  async function marcar(id: string) {
+    if (feitas.has(id)) {
+      await salvar({ ...p, missoes: (p.missoes ?? []).filter((m) => m.id !== id) });
+      if (anotando === id) setAnotando(null);
+      return;
+    }
+    await salvar({ ...p, missoes: [...(p.missoes ?? []), { id, em: new Date() }] });
+    setNota('');
+    setAnotando(id);
+  }
+
+  async function guardarNota(e: FormEvent, missaoTexto: string) {
+    e.preventDefault();
+    const t = nota.trim();
+    if (t && anotando) {
+      await salvar({
+        ...p,
+        missoes: (p.missoes ?? []).map((m) => (m.id === anotando ? { ...m, nota: t } : m)),
+        conversas: [...p.conversas, { id: novoId(), em: new Date(), plano: missaoTexto, reflexao: t }],
+      });
+    }
+    setAnotando(null);
+  }
+
+  return (
+    <section className="painel plano" aria-labelledby="t-plano">
+      <div className="plano-topo">
+        <div>
+          <h2 id="t-plano" className="sobretitulo">Plano de aproximação</h2>
+          <p className="nota-lateral">Quatro semanas, três missões pequenas por semana. Marque quando fizer e conte como foi.</p>
+        </div>
+        <div className="plano-medidor" role="img" aria-label={`${prog.feitas} de ${prog.total} missões feitas`}>
+          <strong>{prog.feitas}<span>/{prog.total}</span></strong>
+          <span className="barra"><span style={{ width: `${pct}%` }} /></span>
+        </div>
+      </div>
+
+      <div className="fases" role="tablist" aria-label="Fases do plano">
+        {prog.fases.map(({ fase: f, feitas: n }, i) => (
+          <button
+            key={f.id}
+            type="button"
+            role="tab"
+            aria-selected={f.id === fase.id}
+            className={`fase${f.id === fase.id ? ' ativa' : ''}${n === f.missoes.length ? ' completa' : ''}`}
+            onClick={() => setFaseId(f.id)}
+          >
+            <span className="fase-num">{n === f.missoes.length ? '✓' : i + 1}</span>
+            <span>{f.titulo}</span>
+          </button>
+        ))}
+      </div>
+
+      <p className="plano-objetivo">{fase.objetivo}</p>
+      <ul className="missoes">
+        {fase.missoes.map((m) => {
+          const feita = feitas.get(m.id);
+          const texto = textoMissao(m, p);
+          return (
+            <li key={m.id} className={`missao${feita ? ' feita' : ''}`}>
+              <label className="missao-linha">
+                <input type="checkbox" checked={!!feita} onChange={() => marcar(m.id)} />
+                <span className="missao-corpo">
+                  <span className="missao-texto">{texto}</span>
+                  <span className="missao-canal"><IconeCanal canal={m.canal} /> {NOME_CANAL[m.canal]}</span>
+                  <span className="missao-porque">{m.porque}</span>
+                  {feita?.nota && <span className="missao-nota">Como foi: {feita.nota}</span>}
+                </span>
+              </label>
+              {anotando === m.id && (
+                <form className="missao-form" onSubmit={(e) => guardarNota(e, texto)}>
+                  <label className="rotulo" htmlFor={`nota-${m.id}`}>Boa! Como foi? O que você descobriu? (opcional)</label>
+                  <textarea id={`nota-${m.id}`} rows={2} value={nota} onChange={(e) => setNota(e.target.value)} autoFocus />
+                  <div className="acoes">
+                    <button className="botao" type="submit">{nota.trim() ? 'Guardar' : 'Pular'}</button>
+                  </div>
+                </form>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      {prog.feitas === prog.total && (
+        <p className="plano-fim" role="status">Plano completo. Recomece quando quiser: amizade se mantém com contato regular (Dunbar, 2021).</p>
+      )}
+    </section>
+  );
+}
+
+function Canais() {
+  return (
+    <section className="painel" aria-labelledby="t-canais">
+      <h2 id="t-canais" className="sobretitulo">Cada jeito de conversar serve para uma coisa</h2>
+      <p className="nota-lateral">Do que mais aproxima ao que menos aproxima (Sherman, Michikyan e Greenfield, 2013; Kumar e Epley, 2021).</p>
+      <ol className="canais">
+        {CANAIS.map((c) => (
+          <li key={c.id}>
+            <span className="canal-icone"><IconeCanal canal={c.id} /></span>
+            <span>
+              <strong>{c.nome}</strong>
+              <span>{c.bom}</span>
+              <span className="fonte">{c.cuidado}</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
 function baixarFicha(p: Pessoa) {
   const url = URL.createObjectURL(new Blob([exportarFicha(p)], { type: 'application/json' }));
   const a = document.createElement('a');
@@ -522,6 +659,7 @@ export function PessoaTela({ id }: { id?: string }) {
         )}
       </header>
       {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
+      <PlanoAproximacao p={p} salvar={salvar} />
 
       <div className="grade-ficha">
         <div className="coluna-ficha">
@@ -582,6 +720,7 @@ export function PessoaTela({ id }: { id?: string }) {
         </div>
         <div className="coluna-ficha">
           <Conversas p={p} salvar={salvar} />
+          <Canais />
           <Principios />
         </div>
       </div>

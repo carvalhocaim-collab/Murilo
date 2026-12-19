@@ -25,6 +25,8 @@ export type DataImportante = { id: string; titulo: string; dia: string; ano?: nu
 /** Uma conversa: o plano antes e o que você aprendeu depois. */
 export type Conversa = { id: string; em: Date; plano: string; reflexao: string };
 
+export type MissaoFeita = { id: string; em: Date; nota?: string };
+
 export type Pessoa = {
   id: string;
   nome: string;
@@ -40,6 +42,8 @@ export type Pessoa = {
   evitar: Nota[];
   datas: DataImportante[];
   conversas: Conversa[];
+  /** missões do plano de aproximação já feitas */
+  missoes?: MissaoFeita[];
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -356,4 +360,62 @@ export function sugestoes(p: Pessoa, hoje = new Date()): Sugestao[] {
     s.push({ tipo: 'conhecer', texto: 'Você ainda sabe pouco desta pessoa. Escolha uma pergunta leve da lista abaixo e anote o que descobrir.' });
   }
   return s;
+}
+
+
+// ---- Plano de aproximação ----
+
+export type Canal = 'pessoalmente' | 'chamada' | 'audio' | 'mensagem' | 'redes';
+
+/** Para que serve cada jeito de conversar. Ordem: do que mais aproxima ao que menos aproxima. */
+export const CANAIS: { id: Canal; nome: string; bom: string; cuidado: string }[] = [
+  { id: 'pessoalmente', nome: 'Pessoalmente', bom: 'É o que mais aproxima. Fazer algo juntos (jogar, montar, assistir) dá assunto sem esforço.', cuidado: 'Celular de lado enquanto estiverem juntos.' },
+  { id: 'chamada', nome: 'Ligação ou chamada de vídeo', bom: 'Ouvir a voz aproxima bem mais que texto, e a ligação costuma ser menos estranha do que a gente teme.', cuidado: 'Combine antes por mensagem: “posso te ligar rapidinho?”' },
+  { id: 'audio', nome: 'Áudio', bom: 'Leva o tom de voz e o carinho que o texto perde. Bom para contar uma história ou explicar um sentimento.', cuidado: 'Curto: até um minuto.' },
+  { id: 'mensagem', nome: 'Mensagem de texto', bom: 'Ótima para combinar, lembrar e mandar um “pensei em você”.', cuidado: 'Ruim para assunto sério: o tom se perde. Termine o que começar.' },
+  { id: 'redes', nome: 'Instagram e TikTok', bom: 'Mandar um vídeo é um “lembrei de você”. Conta quando vai direto para a pessoa com um comentário seu.', cuidado: 'Só curtir ou rolar o perfil dela não aproxima. Não substitui conversa.' },
+];
+
+export type Missao = { id: string; texto: string; canal: Canal; porque: string };
+export type Fase = { id: string; titulo: string; objetivo: string; missoes: Missao[] };
+
+/** Quatro fases, uma por semana. Cada missão é pequena e vem com o motivo. */
+export const FASES: Fase[] = [
+  { id: 'reconectar', titulo: 'Reconectar', objetivo: 'Mostrar que você se lembra da pessoa, sem pedir nada em troca.', missoes: [
+    { id: 'lembrei', canal: 'redes', texto: 'Mande um vídeo ou meme sobre {fav} com uma frase sua: “lembrei de você por causa disso”.', porque: 'Quem recebe um “lembrei de você” gosta mais do que quem manda imagina (Liu e colegas, 2022).' },
+    { id: 'agradecer', canal: 'mensagem', texto: 'Agradeça uma coisa concreta que {nome} já fez por você, com o exemplo.', porque: 'Agradecer com detalhe mostra que você notou. É responsividade (Reis e Shaver).' },
+    { id: 'continuar', canal: 'mensagem', texto: 'Volte a algo que {nome} contou e pergunte como ficou.', porque: 'Perguntas de continuação aumentam a simpatia (Huang e colegas, 2017).' },
+  ] },
+  { id: 'escutar', titulo: 'Escutar', objetivo: 'Trocar texto por voz e ouvir mais do que falar.', missoes: [
+    { id: 'voz', canal: 'audio', texto: 'Em vez de várias mensagens, mande um áudio curto ou peça para ligar.', porque: 'A voz cria mais ligação que o texto, e a ligação é menos estranha do que tememos (Kumar e Epley, 2021).' },
+    { id: 'escuta', canal: 'chamada', texto: 'Pergunte de algo difícil para {nome} e só escute, sem dar conselho logo.', porque: 'Escuta sem julgamento é o centro da proximidade (Carl Rogers; Reis e Shaver).' },
+    { id: 'descobrir', canal: 'mensagem', texto: 'Descubra uma coisa nova sobre {nome} e guarde na ficha.', porque: 'Perguntar acerta mais que adivinhar (Eyal, Steffel e Epley, 2018).' },
+  ] },
+  { id: 'juntos', titulo: 'Fazer juntos', objetivo: 'Transformar conversa em tempo junto.', missoes: [
+    { id: 'combinar', canal: 'pessoalmente', texto: 'Combine um programa com dia e hora marcados, ligado a {fav}.', porque: 'Amizade cresce com horas juntos, principalmente se divertindo (Hall, 2019).' },
+    { id: 'mundo', canal: 'redes', texto: 'Assista ou jogue algo que {nome} ama e conte o que você achou.', porque: 'Interesse real pelo mundo do outro vira assunto e mostra cuidado.' },
+    { id: 'celular', canal: 'pessoalmente', texto: 'No encontro, deixe o celular de lado por pelo menos uma hora.', porque: 'Num estudo, só ter o celular à vista deixou a conversa menos próxima (Przybylski e Weinstein, 2013). Outros estudos acharam efeito menor.' },
+  ] },
+  { id: 'aprofundar', titulo: 'Aprofundar', objetivo: 'Ir um pouco além do dia a dia, dos dois lados.', missoes: [
+    { id: 'pergunta', canal: 'pessoalmente', texto: 'Faça uma pergunta média da lista e responda também.', porque: 'A proximidade cresce quando os dois se abrem aos poucos (Aron e colegas, 1997).' },
+    { id: 'elogio', canal: 'mensagem', texto: 'Elogie algo que {nome} criou ou fez, dizendo o que você gostou.', porque: 'Subestimamos o quanto um elogio alegra (Zhao e Epley, 2021).' },
+    { id: 'retorno', canal: 'mensagem', texto: 'Depois de um programa juntos, pergunte: “Curtiu? Mudaria alguma coisa?”', porque: 'É o jeito mais simples de descobrir o que a pessoa não gosta.' },
+  ] },
+];
+
+export const TOTAL_MISSOES = FASES.reduce((n, f) => n + f.missoes.length, 0);
+
+/** Troca {nome} e {fav} pelo nome e por um favorito da pessoa. */
+export function textoMissao(m: Missao, p: Pessoa) {
+  const ordem: Categoria[] = ['filme', 'jogo', 'assunto', 'musica', 'esporte', 'lugar'];
+  const favs = ordem.flatMap((c) => p.favoritos.filter((f) => f.categoria === c));
+  const fav = favs.length ? favs[(m.id.length + favs.length) % favs.length].texto.replace(/\s*\(.*\)$/, '') : 'algo que a pessoa curte';
+  return m.texto.replaceAll('{nome}', p.nome).replaceAll('{fav}', fav);
+}
+
+export function progressoPlano(p: Pessoa) {
+  const feitas = new Set((p.missoes ?? []).map((m) => m.id));
+  const fases = FASES.map((f) => ({ fase: f, feitas: f.missoes.filter((m) => feitas.has(m.id)).length }));
+  const atual = fases.find((x) => x.feitas < x.fase.missoes.length)?.fase ?? FASES[FASES.length - 1];
+  return { feitas: feitas.size, total: TOTAL_MISSOES, fases, atual };
 }

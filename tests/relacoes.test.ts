@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { diasAte, exportarFicha, iniciais, juntarFichas, lerFicha, novaPessoa, novoId, perguntasParaLembrar, resumoPessoa, sugestoes } from '../src/dados/relacoes';
+import { diasAte, exportarFicha, iniciais, juntarFichas, lerFicha, novaPessoa, novoId, perguntasParaLembrar, progressoPlano, textoMissao, FASES, resumoPessoa, sugestoes } from '../src/dados/relacoes';
 import { lerCopia } from '../src/dados/db';
 
 describe('relações', () => {
@@ -79,5 +79,18 @@ describe('relações', () => {
     expect(perguntasParaLembrar(p)[0]).toContain('aniversário');
     p.datas.push({ id: novoId(), titulo: 'Aniversário', dia: '05-05' });
     expect(perguntasParaLembrar(p).some((q) => q.includes('aniversário'))).toBe(false);
+  });
+
+  it('acompanha o plano de aproximação e personaliza as missões', () => {
+    const p = novaPessoa('Gabi', '', 0);
+    p.favoritos.push({ id: novoId(), categoria: 'filme', texto: 'Up (favorito)', em: hoje });
+    const m = FASES[0].missoes[0];
+    expect(textoMissao(m, p)).toContain('Up');
+    expect(textoMissao(m, p)).not.toContain('{');
+    expect(progressoPlano(p).atual.id).toBe('reconectar');
+    p.missoes = FASES[0].missoes.map((x) => ({ id: x.id, em: hoje }));
+    const prog = progressoPlano(p);
+    expect(prog.feitas).toBe(3);
+    expect(prog.atual.id).toBe('escutar');
   });
 });
