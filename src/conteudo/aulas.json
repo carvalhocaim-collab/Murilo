@@ -1108,6 +1108,863 @@
   "area": "filosofia"
  },
  {
+  "id": "herodoto",
+  "nome": "Heródoto",
+  "datas": "c. 484–425 a.C.",
+  "ano": -484,
+  "ficha": "herodoto-e-tucidides",
+  "contexto": [
+   "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Envolveu-se em disputas políticas contra o tirano local e teve de deixar a cidade.",
+   "Viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
+   "Escreveu as Histórias, cujo nome grego, historíai, quer dizer “investigações”. O objetivo, diz ele na primeira frase, é que os grandes feitos de gregos e bárbaros não sejam esquecidos, e explicar por que entraram em guerra: as Guerras Médicas (490–479 a.C.). Cícero o chamou de “pai da história”."
+  ],
+  "pergunta": "Como contar o passado quando quase tudo o que temos são relatos de outras pessoas?",
+  "conceitos": [
+   {
+    "nome": "Historía como investigação",
+    "explicacao": "Heródoto não repete mitos: vai atrás de testemunhos, compara versões e às vezes diz em qual acredita. Por isso a história nasce como pesquisa, e não como poesia sobre os deuses.",
+    "exemplo": "Ele conta duas ou três versões sobre a origem de um conflito e diz qual lhe parece mais provável."
+   },
+   {
+    "nome": "Relatar o que se diz",
+    "explicacao": "“Devo relatar o que se diz, mas não sou obrigado a acreditar em tudo.” Heródoto registra até histórias fantásticas, avisando quando duvida delas.",
+    "exemplo": "Conta a lenda de formigas gigantes que cavam ouro na Índia, mas como algo que os persas contam."
+   },
+   {
+    "nome": "Olhar para os outros povos",
+    "explicacao": "Descreve egípcios, persas e citas com curiosidade e às vezes admiração. Mostra que os costumes variam e que cada povo acha os seus os melhores: “o costume é rei de todos”.",
+    "exemplo": "A história de Dario perguntando a gregos e a indianos o que fariam com os mortos: cada um se horroriza com o costume do outro."
+   },
+   {
+    "nome": "Causas humanas e divinas misturadas",
+    "explicacao": "Heródoto procura motivos humanos (vingança, ambição, erros), mas ainda dá lugar a oráculos, sonhos e à vingança divina contra o orgulho excessivo (a hýbris).",
+    "exemplo": "O rei persa Xerxes, cheio de arrogância, manda chicotear o mar e acaba derrotado."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que investigar o passado (Histórias, proêmio)",
+   "passos": [
+    "Os grandes feitos dos homens tendem a ser esquecidos com o tempo.",
+    "Esquecidos, perdem-se tanto a glória dos que agiram quanto a compreensão do que aconteceu.",
+    "Para não perder isso, é preciso investigar: recolher relatos, ver lugares, comparar versões.",
+    "E não basta narrar: é preciso buscar a causa pela qual gregos e persas guerrearam.",
+    "Logo, a história nasce como investigação que preserva a memória e procura explicar."
+   ],
+   "fonte": "Heródoto, Histórias, livro I, proêmio; livro III, 38."
+  },
+  "criticas": [
+   {
+    "quem": "Tucídides",
+    "texto": "Sem citar o nome, critica quem escreve para agradar o público com histórias saborosas em vez de verdades verificadas."
+   },
+   {
+    "quem": "Plutarco",
+    "texto": "No ensaio Sobre a malícia de Heródoto, acusa-o de ser parcial contra algumas cidades gregas e simpático demais aos bárbaros."
+   },
+   {
+    "quem": "Historiadores modernos",
+    "texto": "Muitas informações são de segunda mão ou fantasiosas, e os números (como o tamanho do exército persa) são exagerados. Mas a arqueologia confirmou várias de suas descrições."
+   }
+  ],
+  "ligacao": "Heródoto ensina ao Rascunho um gesto simples: ouvir e comparar versões antes de concluir, e desconfiar de quem acha o próprio costume o único normal.",
+  "leia": "Heródoto, Histórias, livro I, capítulos 1 a 5 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.herodoto-1",
+    "modulo": "aula:herodoto",
+    "nivel": 1,
+    "frente": "O que significa historíai em grego?",
+    "verso": "“Investigações”. A história nasce como pesquisa, não como poesia sobre os deuses."
+   },
+   {
+    "id": "p.herodoto-2",
+    "modulo": "aula:herodoto",
+    "nivel": 1,
+    "frente": "Qual o objetivo das Histórias de Heródoto?",
+    "verso": "Que os grandes feitos de gregos e bárbaros não sejam esquecidos e explicar por que guerrearam (Guerras Médicas)."
+   },
+   {
+    "id": "p.herodoto-3",
+    "modulo": "aula:herodoto",
+    "nivel": 1,
+    "frente": "Quem chamou Heródoto de “pai da história”?",
+    "verso": "Cícero."
+   },
+   {
+    "id": "p.herodoto-4",
+    "modulo": "aula:herodoto",
+    "nivel": 1,
+    "frente": "O que significa “o costume é rei de todos”?",
+    "verso": "Cada povo acha os próprios costumes os melhores; os costumes variam e governam o que achamos normal."
+   },
+   {
+    "id": "p.herodoto-5",
+    "modulo": "aula:herodoto",
+    "nivel": 4,
+    "frente": "Qual a crítica de Tucídides ao estilo de Heródoto?",
+    "verso": "Escrever para agradar o público com histórias saborosas em vez de verdades verificadas."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "tucidides",
+  "nome": "Tucídides",
+  "datas": "c. 460–400 a.C.",
+  "ano": -460,
+  "ficha": "herodoto-e-tucidides",
+  "contexto": [
+   "Tucídides era ateniense, de família rica, dona de minas de ouro na Trácia. Pegou a peste que devastou Atenas em 430 a.C. e sobreviveu, o que lhe permitiu descrever a doença com detalhes de quem a viveu.",
+   "Em 424 a.C., como general, não conseguiu chegar a tempo de salvar a cidade de Anfípolis do general espartano Brásidas. Foi condenado ao exílio e passou vinte anos fora de Atenas.",
+   "Usou o exílio para escrever a História da Guerra do Peloponeso, entre Atenas e Esparta (431–404 a.C.), a guerra que estava vivendo. Por estar fora, pôde ouvir os dois lados. A obra fica inacabada no ano 411 a.C."
+  ],
+  "pergunta": "Por que as grandes potências entram em guerra, mesmo quando todos sairão perdendo?",
+  "conceitos": [
+   {
+    "nome": "Método crítico",
+    "explicacao": "Tucídides diz que não escreveu o que ouviu do primeiro que apareceu, nem o que lhe parecia, mas checou cada fato com o máximo de rigor, sabendo que testemunhas divergem por memória ou por simpatia.",
+    "exemplo": "Comparar o que diferentes jornais dizem de um mesmo fato antes de dar como certo."
+   },
+   {
+    "nome": "Causas humanas",
+    "explicacao": "Nada de deuses ou oráculos como explicação: a história é movida por interesses, medo, honra e ambição humanas. Tucídides distingue os pretextos imediatos da “causa mais verdadeira”.",
+    "exemplo": "Uma briga de fronteira é o pretexto; a disputa de poder entre duas potências é a causa."
+   },
+   {
+    "nome": "Crescimento de Atenas e medo de Esparta",
+    "explicacao": "“A causa mais verdadeira, embora a menos falada, foi o crescimento do poder de Atenas e o medo que isso provocou em Esparta.” Hoje se fala em “armadilha de Tucídides” para a tensão entre uma potência que sobe e outra que se sente ameaçada.",
+    "exemplo": "Analistas usam a ideia para falar da rivalidade entre Estados Unidos e China."
+   },
+   {
+    "nome": "Diálogo dos mélios",
+    "explicacao": "Os atenienses exigem que a pequena ilha de Melos se submeta e dizem: “os fortes fazem o que podem, e os fracos sofrem o que devem”. Melos resiste; os atenienses matam os homens e escravizam mulheres e crianças. O trecho é base do realismo nas relações internacionais.",
+    "exemplo": "Quando uma potência diz que justiça só existe entre iguais em força."
+   },
+   {
+    "nome": "Uma aquisição para sempre",
+    "explicacao": "Tucídides escreve para quem quiser entender o passado e, por ele, o futuro, já que a natureza humana tende a repetir situações parecidas. A obra seria “uma aquisição para sempre”, não um espetáculo de momento.",
+    "exemplo": "A descrição da peste de Atenas é lida até hoje em epidemias, como na de covid."
+   }
+  ],
+  "argumento": {
+   "titulo": "A causa verdadeira da guerra (História da Guerra do Peloponeso, I, 23)",
+   "passos": [
+    "Os gregos discutiam vários motivos para a guerra: disputas em Córcira, Potideia e Mégara.",
+    "Esses motivos eram os pretextos publicamente declarados.",
+    "Por trás deles havia uma mudança na distribuição de poder: Atenas crescia com seu império marítimo.",
+    "Esparta temia perder a sua posição e preferiu a guerra a assistir a esse crescimento.",
+    "Logo, a causa mais verdadeira da guerra foi o poder crescente de Atenas e o medo que provocou em Esparta."
+   ],
+   "fonte": "Tucídides, História da Guerra do Peloponeso, livro I, 22–23; livro V, 84–116."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores modernos",
+    "texto": "Os discursos que Tucídides põe na boca dos personagens foram em grande parte compostos por ele, “o que cada um deveria dizer”, o que mistura relato com interpretação."
+   },
+   {
+    "quem": "Críticos do realismo político",
+    "texto": "Ler o diálogo dos mélios como lição de que só a força importa ignora que Tucídides pode estar mostrando a arrogância que levou Atenas à ruína."
+   },
+   {
+    "quem": "Historiadores sociais",
+    "texto": "É uma história de generais, assembleias e batalhas, com pouco espaço para mulheres, escravizados e a vida cotidiana."
+   }
+  ],
+  "ligacao": "Tucídides ensina ao Rascunho a distinguir pretexto de causa. E o diálogo dos mélios é um texto forte para discutir se a justiça vale quando um lado é muito mais forte.",
+  "leia": "Tucídides, o diálogo dos mélios (livro V) (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.tucidides-1",
+    "modulo": "aula:tucidides",
+    "nivel": 1,
+    "frente": "Qual foi, para Tucídides, a causa mais verdadeira da Guerra do Peloponeso?",
+    "verso": "O crescimento do poder de Atenas e o medo que isso provocou em Esparta."
+   },
+   {
+    "id": "p.tucidides-2",
+    "modulo": "aula:tucidides",
+    "nivel": 1,
+    "frente": "O que diz o diálogo dos mélios?",
+    "verso": "“Os fortes fazem o que podem, e os fracos sofrem o que devem.” Base do realismo nas relações internacionais."
+   },
+   {
+    "id": "p.tucidides-3",
+    "modulo": "aula:tucidides",
+    "nivel": 1,
+    "frente": "Que diferença Tucídides faz entre pretexto e causa?",
+    "verso": "Pretextos são os motivos declarados; a causa verdadeira é a disputa de poder por trás deles."
+   },
+   {
+    "id": "p.tucidides-4",
+    "modulo": "aula:tucidides",
+    "nivel": 1,
+    "frente": "Em que Tucídides difere de Heródoto no método?",
+    "verso": "Exige checar cada testemunho e busca só causas humanas, sem deuses ou oráculos."
+   },
+   {
+    "id": "p.tucidides-5",
+    "modulo": "aula:tucidides",
+    "nivel": 1,
+    "frente": "O que é a “armadilha de Tucídides”?",
+    "verso": "A tensão entre uma potência em ascensão e outra que se sente ameaçada, que pode levar à guerra."
+   },
+   {
+    "id": "p.tucidides-6",
+    "modulo": "aula:tucidides",
+    "nivel": 4,
+    "frente": "Por que os discursos de Tucídides são problemáticos como fonte?",
+    "verso": "Foram em grande parte compostos por ele, com “o que cada um deveria dizer”, misturando relato e interpretação."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "bloch",
+  "nome": "Marc Bloch",
+  "datas": "1886–1944",
+  "ano": 1886,
+  "ficha": "marc-bloch",
+  "contexto": [
+   "Marc Bloch nasceu em Lyon, na França, filho de um professor de história antiga, numa família judia de origem alsaciana. Estudou na École Normale Supérieure e se especializou em história medieval.",
+   "Lutou na Primeira Guerra Mundial e foi condecorado. Depois, foi professor em Estrasburgo, onde conheceu Lucien Febvre. Juntos, fundaram em 1929 a revista Annales d’histoire économique et sociale, que mudou a forma de fazer história no século XX. Escreveu Os reis taumaturgos (1924) e A sociedade feudal (1939–1940).",
+   "Aos 53 anos, voltou ao exército na Segunda Guerra. Depois da derrota de 1940, escreveu A estranha derrota, sobre os erros da França. Entrou na Resistência em Lyon, foi preso e torturado pela Gestapo e fuzilado em 16 de junho de 1944. Deixou inacabado Apologia da história ou O ofício de historiador."
+  ],
+  "pergunta": "Para que serve a história?",
+  "conceitos": [
+   {
+    "nome": "A ciência dos homens no tempo",
+    "explicacao": "A história não é a ciência do passado em geral, mas dos seres humanos, no plural, vivendo no tempo. O historiador é como o ogro da lenda: onde fareja carne humana, ali está sua caça.",
+    "exemplo": "Estudar uma ferramenta antiga interessa ao historiador pelo que diz das pessoas que a usavam."
+   },
+   {
+    "nome": "Vestígios e perguntas",
+    "explicacao": "Não conhecemos o passado diretamente, só por vestígios (documentos, objetos, paisagens, palavras). E os vestígios só falam quando o historiador lhes faz perguntas. Sem pergunta, não há pesquisa.",
+    "exemplo": "Um registro de batismo pode revelar quantas crianças eram filhas de escravizadas, se alguém pergunta isso a ele."
+   },
+   {
+    "nome": "História-problema e Escola dos Annales",
+    "explicacao": "Contra a história só de reis, batalhas e datas, os Annales propuseram uma história que parte de problemas e estuda economia, sociedade e mentalidades, conversando com geografia, sociologia e psicologia.",
+    "exemplo": "Em vez de listar reis, perguntar por que as pessoas acreditavam que o rei curava doenças tocando os doentes."
+   },
+   {
+    "nome": "Compreender o presente pelo passado e o passado pelo presente",
+    "explicacao": "A incompreensão do presente nasce da ignorância do passado, mas também o presente ajuda a entender o passado: o historiador usa o que vê hoje para formular perguntas.",
+    "exemplo": "Bloch dizia que, ao ver os campos da Normandia, entendeu melhor documentos sobre a agricultura medieval."
+   }
+  ],
+  "argumento": {
+   "titulo": "O ofício do historiador (Apologia da história)",
+   "passos": [
+    "Um menino pergunta ao pai historiador: “para que serve a história?”.",
+    "O passado não pode ser observado diretamente; só restam vestígios.",
+    "Esses vestígios não dizem nada sozinhos: é preciso interrogá-los, criticá-los e compará-los.",
+    "Feito com método, esse trabalho permite compreender os homens no tempo, inclusive o próprio presente.",
+    "Logo, a história é um conhecimento legítimo e útil, desde que seja crítica, feita de perguntas e não de datas decoradas."
+   ],
+   "fonte": "Marc Bloch, Apologia da história ou O ofício de historiador (escrito em 1941–1943, publicado em 1949)."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores políticos",
+    "texto": "Os Annales desvalorizaram demais o acontecimento e a política, que voltaram a ser estudados a partir dos anos 1970."
+   },
+   {
+    "quem": "Críticos da história das mentalidades",
+    "texto": "Falar em “mentalidade de uma época” pode apagar diferenças entre classes, regiões e indivíduos."
+   },
+   {
+    "quem": "Pós-estruturalistas (Hayden White)",
+    "texto": "A confiança na história como ciência subestima o quanto o historiador constrói a narrativa, com escolhas de enredo parecidas com as da literatura."
+   }
+  ],
+  "ligacao": "Bloch mostra que a pergunta vem antes do documento: o Rascunho é justamente o caderno das perguntas. E sua vida lembra que o historiador também é cidadão.",
+  "leia": "Marc Bloch, Apologia da história, introdução e capítulo 1 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.bloch-1",
+    "modulo": "aula:bloch",
+    "nivel": 1,
+    "frente": "Como Marc Bloch define a história?",
+    "verso": "“A ciência dos homens no tempo”."
+   },
+   {
+    "id": "p.bloch-2",
+    "modulo": "aula:bloch",
+    "nivel": 1,
+    "frente": "Como conhecemos o passado, segundo Bloch?",
+    "verso": "Por vestígios, que só falam quando o historiador lhes faz perguntas."
+   },
+   {
+    "id": "p.bloch-3",
+    "modulo": "aula:bloch",
+    "nivel": 1,
+    "frente": "O que propôs a Escola dos Annales?",
+    "verso": "Uma história-problema, que estuda economia, sociedade e mentalidades, em vez de só reis e batalhas."
+   },
+   {
+    "id": "p.bloch-4",
+    "modulo": "aula:bloch",
+    "nivel": 1,
+    "frente": "Quem fundou a revista Annales, e quando?",
+    "verso": "Marc Bloch e Lucien Febvre, em 1929."
+   },
+   {
+    "id": "p.bloch-5",
+    "modulo": "aula:bloch",
+    "nivel": 1,
+    "frente": "Como morreu Marc Bloch?",
+    "verso": "Fuzilado pela Gestapo em 1944, por participar da Resistência."
+   },
+   {
+    "id": "p.bloch-6",
+    "modulo": "aula:bloch",
+    "nivel": 4,
+    "frente": "Qual a crítica à história das mentalidades?",
+    "verso": "Falar em mentalidade de uma época pode apagar diferenças entre classes, regiões e indivíduos."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "braudel",
+  "nome": "Fernand Braudel",
+  "datas": "1902–1985",
+  "ano": 1902,
+  "ficha": "fernand-braudel",
+  "contexto": [
+   "Fernand Braudel nasceu em Luméville, uma aldeia da Lorena, no leste da França, e passou parte da infância com a avó no campo. Foi professor de liceu na Argélia por quase dez anos, onde começou a se interessar pelo Mediterrâneo.",
+   "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que foi no Brasil que se tornou inteligente.",
+   "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II (1949). Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
+  ],
+  "pergunta": "Que forças moldam a nossa vida sem que a gente perceba, por serem lentas demais?",
+  "conceitos": [
+   {
+    "nome": "Os três tempos da história",
+    "explicacao": "A história tem durações diferentes: o tempo curto dos acontecimentos (batalhas, governos), o tempo médio das conjunturas (ciclos econômicos de décadas) e a longa duração (geografia, clima, estruturas e mentalidades que mudam em séculos).",
+    "exemplo": "Uma eleição é acontecimento; uma crise econômica de dez anos é conjuntura; a concentração de terras no Brasil desde a colônia é longa duração."
+   },
+   {
+    "nome": "Longa duração",
+    "explicacao": "Estruturas muito lentas que limitam o que as pessoas podem fazer: o relevo, as rotas, os modos de plantar, as crenças. São prisões de longa duração, que mudam quase sem ninguém perceber.",
+    "exemplo": "As montanhas e o mar determinaram por séculos onde se podia plantar e por onde se podia comerciar no Mediterrâneo."
+   },
+   {
+    "nome": "Os acontecimentos como espuma",
+    "explicacao": "Os acontecimentos são como a espuma das ondas: o que mais aparece, mas o que menos explica. Por baixo estão as correntes profundas.",
+    "exemplo": "A troca de um ministro ganha manchetes, mas pesa menos do que a mudança demográfica do país."
+   },
+   {
+    "nome": "Economia-mundo",
+    "explicacao": "Uma parte do planeta economicamente autônoma, organizada em torno de um centro dominante (uma cidade) com zonas intermediárias e periferias. O centro muda ao longo da história: Veneza, Antuérpia, Gênova, Amsterdã, Londres, Nova York.",
+    "exemplo": "Regiões que exportam matéria-prima barata e importam produtos caros estão na periferia de uma economia-mundo."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a história precisa de vários tempos (História e ciências sociais: a longa duração, 1958)",
+   "passos": [
+    "A história tradicional conta acontecimentos: datas, reis, batalhas.",
+    "Mas os acontecimentos se apoiam em ciclos econômicos e sociais mais lentos, que os condicionam.",
+    "E esses ciclos se apoiam em estruturas ainda mais lentas: geografia, técnica, mentalidade.",
+    "Explicar só pelo acontecimento é tomar a espuma pelo mar.",
+    "Logo, a história deve articular os três tempos, com atenção especial à longa duração, que dialoga com as outras ciências sociais."
+   ],
+   "fonte": "Braudel, “História e ciências sociais: a longa duração” (1958); prefácio de O Mediterrâneo (1949)."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores políticos e da ação",
+    "texto": "Ao dar tanto peso às estruturas, Braudel deixa pouco lugar para a escolha humana, as revoluções e a política; Filipe II quase desaparece do livro com o seu nome."
+   },
+   {
+    "quem": "Críticos do determinismo geográfico",
+    "texto": "A ênfase na geografia pode sugerir que o ambiente define o destino dos povos."
+   },
+   {
+    "quem": "Micro-historiadores (Ginzburg, Levi)",
+    "texto": "A visão de cima, das grandes estruturas, perde os indivíduos concretos e suas escolhas, que só aparecem numa escala reduzida."
+   }
+  ],
+  "ligacao": "Braudel dá ao Rascunho a ideia de que muitas desigualdades são de longa duração: vêm de séculos e não mudam com uma eleição. Isso não é fatalismo, mas um aviso sobre o tamanho do esforço necessário.",
+  "leia": "Braudel, Gramática das civilizações, introdução (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.braudel-1",
+    "modulo": "aula:braudel",
+    "nivel": 1,
+    "frente": "Quais os três tempos da história para Braudel?",
+    "verso": "O tempo curto dos acontecimentos, o tempo médio das conjunturas e a longa duração das estruturas."
+   },
+   {
+    "id": "p.braudel-2",
+    "modulo": "aula:braudel",
+    "nivel": 1,
+    "frente": "O que é a longa duração?",
+    "verso": "Estruturas muito lentas (geografia, clima, técnicas, mentalidades) que mudam em séculos e limitam a ação humana."
+   },
+   {
+    "id": "p.braudel-3",
+    "modulo": "aula:braudel",
+    "nivel": 1,
+    "frente": "Por que Braudel compara os acontecimentos à espuma?",
+    "verso": "Porque são o que mais aparece, mas o que menos explica; por baixo estão as correntes profundas."
+   },
+   {
+    "id": "p.braudel-4",
+    "modulo": "aula:braudel",
+    "nivel": 1,
+    "frente": "O que é uma economia-mundo?",
+    "verso": "Uma parte do planeta economicamente autônoma, com um centro dominante, zonas intermediárias e periferias."
+   },
+   {
+    "id": "p.braudel-5",
+    "modulo": "aula:braudel",
+    "nivel": 1,
+    "frente": "Qual a ligação de Braudel com o Brasil?",
+    "verso": "Deu aulas na USP entre 1935 e 1937."
+   },
+   {
+    "id": "p.braudel-6",
+    "modulo": "aula:braudel",
+    "nivel": 4,
+    "frente": "Qual a principal crítica a Braudel?",
+    "verso": "Dá tanto peso às estruturas que sobra pouco lugar para a escolha humana e a política."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "hobsbawm",
+  "nome": "Eric Hobsbawm",
+  "datas": "1917–2012",
+  "ano": 1917,
+  "ficha": "eric-hobsbawm-e-e-p-thompson",
+  "contexto": [
+   "Eric Hobsbawm nasceu em Alexandria, no Egito, em 1917, o ano da Revolução Russa, filho de pai inglês e mãe austríaca, ambos judeus. Cresceu em Viena e ficou órfão de pai e mãe aos 14 anos.",
+   "Foi morar com parentes em Berlim, onde viu a ascensão de Hitler e entrou para a juventude comunista. Em 1933 a família mudou-se para Londres. Estudou em Cambridge e permaneceu no Partido Comunista britânico praticamente a vida inteira, mesmo depois da invasão soviética da Hungria em 1956, decisão pela qual foi muito criticado.",
+   "Foi professor no Birkbeck College, em Londres, escola noturna para trabalhadores adultos. Escreveu a grande síntese do mundo moderno em quatro “eras”: das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991). Também escreveu sobre bandidos sociais, jazz e A invenção das tradições (1983)."
+  ],
+  "pergunta": "Como o mundo em que vivemos foi feito nos últimos duzentos anos?",
+  "conceitos": [
+   {
+    "nome": "Dupla revolução",
+    "explicacao": "O mundo moderno nasce da combinação da Revolução Industrial britânica (economia) com a Revolução Francesa (política). Uma deu as fábricas e o capitalismo industrial; a outra, as ideias de nação, cidadania e direitos.",
+    "exemplo": "A palavra “ideologia”, a bandeira tricolor e a máquina a vapor vêm desse mesmo período."
+   },
+   {
+    "nome": "Longo século XIX e breve século XX",
+    "explicacao": "Os séculos históricos não coincidem com o calendário. O longo século XIX vai de 1789 a 1914; o breve século XX, de 1914 (Primeira Guerra) a 1991 (fim da URSS).",
+    "exemplo": "A “Era dos Extremos” cobre as duas guerras mundiais, a Guerra Fria e o colapso do socialismo soviético."
+   },
+   {
+    "nome": "Invenção das tradições",
+    "explicacao": "Muitas tradições que parecem antiquíssimas foram criadas recentemente, sobretudo entre 1870 e 1914, para dar legitimidade a nações e Estados: hinos, cerimônias, uniformes, datas.",
+    "exemplo": "O kilt escocês com tecidos de cada clã, que parece milenar, foi em grande parte inventado nos séculos XVIII e XIX."
+   },
+   {
+    "nome": "Era de ouro",
+    "explicacao": "O período de 1945 a 1973 foi de crescimento econômico excepcional, Estado de bem-estar e pleno emprego nos países ricos. Depois veio uma era de crises e incertezas.",
+    "exemplo": "Nesse período, muitas famílias operárias da Europa compraram carro, geladeira e televisão pela primeira vez."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que as tradições são inventadas (A invenção das tradições, introdução)",
+   "passos": [
+    "Toda sociedade usa rituais e símbolos que parecem ligar o presente a um passado antigo.",
+    "Em épocas de transformação rápida, as velhas tradições perdem força e surgem novas necessidades de coesão.",
+    "Estados e movimentos criam então novas práticas, apresentadas como antigas, para legitimar a autoridade e criar identidade.",
+    "Isso ocorreu sobretudo entre 1870 e 1914, com a formação de nações e a entrada das massas na política.",
+    "Logo, muitas tradições nacionais são construções recentes, que respondem a necessidades políticas do presente."
+   ],
+   "fonte": "Hobsbawm e Ranger (orgs.), A invenção das tradições (1983), introdução."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos de sua militância (Tony Judt e outros)",
+    "texto": "Hobsbawm minimizou os crimes do stalinismo e, numa entrevista de 1994, disse que os milhões de mortos teriam valido a pena se tivessem produzido uma sociedade comunista, frase que gerou forte reação."
+   },
+   {
+    "quem": "Historiadores liberais e conservadores",
+    "texto": "A Era dos Extremos dá peso demais à economia e à luta de classes e pouco à religião, à cultura e às escolhas individuais."
+   },
+   {
+    "quem": "Historiadores do Sul Global",
+    "texto": "Suas sínteses são muito centradas na Europa; a Ásia, a África e a América Latina aparecem como periferia da história."
+   }
+  ],
+  "ligacao": "Hobsbawm é ótimo para o ENEM, que cobra muito dos séculos XIX e XX. A ideia de tradição inventada ajuda o Rascunho a desconfiar do “sempre foi assim”.",
+  "leia": "Hobsbawm, A era dos extremos, capítulo 1 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.hobsbawm-1",
+    "modulo": "aula:hobsbawm",
+    "nivel": 1,
+    "frente": "O que é a dupla revolução para Hobsbawm?",
+    "verso": "A combinação da Revolução Industrial britânica com a Revolução Francesa, que fundou o mundo moderno."
+   },
+   {
+    "id": "p.hobsbawm-2",
+    "modulo": "aula:hobsbawm",
+    "nivel": 1,
+    "frente": "Quando começa e termina o breve século XX?",
+    "verso": "De 1914 (Primeira Guerra) a 1991 (fim da URSS)."
+   },
+   {
+    "id": "p.hobsbawm-3",
+    "modulo": "aula:hobsbawm",
+    "nivel": 1,
+    "frente": "Quais as quatro eras de Hobsbawm?",
+    "verso": "Das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991)."
+   },
+   {
+    "id": "p.hobsbawm-4",
+    "modulo": "aula:hobsbawm",
+    "nivel": 1,
+    "frente": "O que é uma tradição inventada?",
+    "verso": "Uma prática apresentada como antiga, mas criada recentemente para legitimar Estados e criar identidade."
+   },
+   {
+    "id": "p.hobsbawm-5",
+    "modulo": "aula:hobsbawm",
+    "nivel": 1,
+    "frente": "O que foi a era de ouro?",
+    "verso": "O período de 1945 a 1973 de crescimento excepcional, pleno emprego e Estado de bem-estar nos países ricos."
+   },
+   {
+    "id": "p.hobsbawm-6",
+    "modulo": "aula:hobsbawm",
+    "nivel": 4,
+    "frente": "Por que Hobsbawm foi criticado por sua militância?",
+    "verso": "Ficou no Partido Comunista mesmo depois de 1956 e minimizou os crimes do stalinismo."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "thompson",
+  "nome": "E. P. Thompson",
+  "datas": "1924–1993",
+  "ano": 1924,
+  "ficha": "eric-hobsbawm-e-e-p-thompson",
+  "contexto": [
+   "Edward Palmer Thompson nasceu em Oxford, filho de pais metodistas que tinham sido missionários na Índia. O irmão mais velho, Frank, foi agente britânico junto aos guerrilheiros antifascistas da Bulgária e foi executado em 1944. Edward também lutou na Segunda Guerra, comandando tanques na Itália.",
+   "Depois da guerra, entrou no Partido Comunista, mas saiu em 1956, depois da invasão soviética da Hungria, e ajudou a fundar a “Nova Esquerda” britânica. Por anos, deu aulas de educação de adultos para trabalhadores em Yorkshire, no norte industrial da Inglaterra.",
+   "Dessa experiência saiu A formação da classe operária inglesa (1963), um dos livros de história mais influentes do século XX. Escreveu também sobre a “economia moral da multidão” e sobre o tempo nas fábricas. Nos anos 1980, foi um líder do movimento contra as armas nucleares."
+  ],
+  "pergunta": "Os trabalhadores apenas sofrem a história, ou também a fazem?",
+  "conceitos": [
+   {
+    "nome": "História vista de baixo",
+    "explicacao": "Contar a história a partir das pessoas comuns, de suas experiências e escolhas, e não só dos governantes e das elites.",
+    "exemplo": "Estudar a Revolução Industrial pelo olhar dos tecelões que perderam o ofício, e não só pelas invenções."
+   },
+   {
+    "nome": "Classe como relação e experiência",
+    "explicacao": "A classe não é uma coisa nem uma posição estática definida só pela economia: é um processo que acontece quando pessoas, a partir de experiências comuns, sentem e articulam a identidade de seus interesses contra os de outros.",
+    "exemplo": "Trabalhadores que, em clubes, igrejas e sindicatos, passam a se ver como “nós, os trabalhadores”."
+   },
+   {
+    "nome": "Fez-se a si mesma",
+    "explicacao": "“A classe operária não surgiu como o sol, numa hora marcada. Ela estava presente no seu próprio fazer-se.” Foi formada tanto pelas condições quanto pela ação dos próprios trabalhadores.",
+    "exemplo": "As tradições de resistência, as seitas religiosas e os clubes de debate ajudaram a construir a consciência operária."
+   },
+   {
+    "nome": "Resgatar os derrotados",
+    "explicacao": "Thompson quer resgatar o pobre tecelão, o artesão “obsoleto” e o seguidor utópico “da enorme condescendência da posteridade”. Eles perderam, mas suas lutas tinham sentido no seu tempo.",
+    "exemplo": "Os luditas, que quebravam máquinas, não eram só ignorantes: defendiam costumes e salários ameaçados."
+   },
+   {
+    "nome": "Economia moral e tempo do relógio",
+    "explicacao": "As multidões que protestavam contra a alta do pão no século XVIII agiam segundo uma “economia moral”: a ideia de um preço justo. E a fábrica impôs uma nova disciplina do tempo, medida pelo relógio, contra o ritmo das tarefas.",
+    "exemplo": "Bater ponto e ser descontado por minutos de atraso é uma invenção histórica, não algo natural."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a classe operária se fez (A formação da classe operária inglesa, prefácio)",
+   "passos": [
+    "Muitos marxistas viam a classe como resultado automático das relações de produção.",
+    "Mas pessoas na mesma posição econômica nem sempre agem como classe.",
+    "A classe surge quando pessoas, por experiências comuns (herdadas ou vividas), sentem e expressam interesses comuns contra os de outros.",
+    "Essa experiência é vivida em termos culturais: tradições, valores, ideias, instituições.",
+    "Logo, a classe operária inglesa foi feita também pelos próprios trabalhadores, entre 1780 e 1832, e não só pela economia."
+   ],
+   "fonte": "E. P. Thompson, A formação da classe operária inglesa (1963), prefácio."
+  },
+  "criticas": [
+   {
+    "quem": "Perry Anderson",
+    "texto": "Thompson valoriza tanto a experiência e a ação que perde de vista as estruturas econômicas que limitam o que os trabalhadores podem fazer."
+   },
+   {
+    "quem": "Historiadoras feministas (Joan Scott)",
+    "texto": "A classe operária de Thompson é quase toda masculina; a experiência de classe é tratada sem considerar o gênero."
+   },
+   {
+    "quem": "Historiadores do império",
+    "texto": "O livro fala da Inglaterra quase sem mencionar o império e a escravidão colonial, que eram parte da mesma economia."
+   }
+  ],
+  "ligacao": "Thompson é um aliado direto do Rascunho: pessoas comuns não são só vítimas das condições, também agem sobre elas. E a disciplina do relógio conversa com o tempo confiscado.",
+  "leia": "Thompson, “Tempo, disciplina de trabalho e capitalismo industrial”, em Costumes em comum (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.thompson-1",
+    "modulo": "aula:thompson",
+    "nivel": 1,
+    "frente": "O que é a história vista de baixo?",
+    "verso": "Contar a história a partir das pessoas comuns, de suas experiências e escolhas, e não só das elites."
+   },
+   {
+    "id": "p.thompson-2",
+    "modulo": "aula:thompson",
+    "nivel": 1,
+    "frente": "Como Thompson define classe?",
+    "verso": "Um processo e uma relação: surge quando pessoas, por experiências comuns, articulam interesses comuns contra os de outros."
+   },
+   {
+    "id": "p.thompson-3",
+    "modulo": "aula:thompson",
+    "nivel": 1,
+    "frente": "O que significa dizer que a classe operária “fez-se a si mesma”?",
+    "verso": "Foi formada tanto pelas condições quanto pela ação e cultura dos próprios trabalhadores."
+   },
+   {
+    "id": "p.thompson-4",
+    "modulo": "aula:thompson",
+    "nivel": 1,
+    "frente": "O que é a economia moral da multidão?",
+    "verso": "A ideia de preço justo que guiava os protestos populares contra a alta do pão no século XVIII."
+   },
+   {
+    "id": "p.thompson-5",
+    "modulo": "aula:thompson",
+    "nivel": 1,
+    "frente": "O que Thompson diz sobre o tempo na fábrica?",
+    "verso": "A fábrica impôs uma disciplina do tempo medida pelo relógio, contra o ritmo das tarefas."
+   },
+   {
+    "id": "p.thompson-6",
+    "modulo": "aula:thompson",
+    "nivel": 4,
+    "frente": "Qual a crítica de Joan Scott a Thompson?",
+    "verso": "A classe operária dele é quase toda masculina; ignora o gênero na experiência de classe."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "ginzburg",
+  "nome": "Carlo Ginzburg",
+  "datas": "1939–",
+  "ano": 1939,
+  "ficha": "carlo-ginzburg",
+  "contexto": [
+   "Carlo Ginzburg nasceu em Turim, na Itália, filho de dois escritores, Natalia e Leone Ginzburg. Leone, judeu e antifascista, foi preso e morreu numa prisão nazista em Roma em 1944, quando Carlo tinha quatro anos.",
+   "Estudou em Pisa e começou a pesquisar arquivos da Inquisição no norte da Itália. Ali encontrou processos que davam voz, ainda que distorcida, a camponeses e artesãos que quase nunca deixavam registros escritos.",
+   "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa."
+  ],
+  "pergunta": "O que um único caso, bem estudado, pode revelar sobre uma época inteira?",
+  "conceitos": [
+   {
+    "nome": "Micro-história",
+    "explicacao": "Reduzir a escala de observação, estudando em detalhe um indivíduo, uma aldeia ou um processo, para enxergar o que as grandes sínteses não mostram.",
+    "exemplo": "Estudar a vida de uma única família de operários para entender a industrialização."
+   },
+   {
+    "nome": "O caso Menocchio",
+    "explicacao": "Domenico Scandella, chamado Menocchio, moleiro do Friul, foi processado pela Inquisição no século XVI por dizer que o mundo nasceu como um queijo do qual surgiram vermes, que eram os anjos e Deus. Ginzburg reconstrói como ele leu livros e os misturou com uma cultura camponesa oral.",
+    "exemplo": "Menocchio foi queimado como herege em 1599, depois de um segundo processo."
+   },
+   {
+    "nome": "Circularidade cultural",
+    "explicacao": "A cultura popular e a cultura das elites não são mundos separados: trocam influências o tempo todo, de cima para baixo e de baixo para cima.",
+    "exemplo": "Um moleiro que lê livros eruditos e os interpreta com as ideias da tradição oral camponesa."
+   },
+   {
+    "nome": "Paradigma indiciário",
+    "explicacao": "Um modo de conhecer a partir de pistas pequenas e aparentemente sem importância, como fazem o detetive, o médico e o especialista em arte: sintomas, detalhes, marcas.",
+    "exemplo": "Sherlock Holmes deduzindo de onde alguém veio pela lama nas botas."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como ouvir quem não deixou escritos (O queijo e os vermes, prefácio)",
+   "passos": [
+    "As classes populares do passado quase não deixaram documentos escritos próprios.",
+    "Mas, quando foram julgadas pela Inquisição, suas palavras foram registradas, ainda que filtradas pelos juízes.",
+    "Lendo esses processos com atenção a detalhes, contradições e ao que os juízes não entendiam, é possível reconstruir uma visão de mundo popular.",
+    "Um caso excepcional, como o de Menocchio, revela possibilidades latentes de toda uma cultura.",
+    "Logo, a escala reduzida permite fazer história das classes subalternas, que a história geral deixava em silêncio."
+   ],
+   "fonte": "Ginzburg, O queijo e os vermes (1976), prefácio."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos da representatividade",
+    "texto": "Como saber se um caso excepcional como Menocchio representa algo além de si mesmo? O risco é generalizar a partir de um indivíduo singular."
+   },
+   {
+    "quem": "Críticos do uso de fontes repressivas",
+    "texto": "As palavras de Menocchio chegam filtradas pela Inquisição, sob ameaça de morte; reconstruir sua cultura a partir disso exige muita cautela."
+   },
+   {
+    "quem": "Historiadores das estruturas",
+    "texto": "A micro-história pode virar coleção de casos curiosos, sem explicar as grandes transformações econômicas e sociais."
+   }
+  ],
+  "ligacao": "Ginzburg mostra ao Rascunho que a vida de uma pessoa comum vale como objeto de conhecimento. O próprio Rascunho é um pouco micro-história: um caso, olhado de perto, que diz algo sobre muitos.",
+  "leia": "Ginzburg, O queijo e os vermes (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.ginzburg-1",
+    "modulo": "aula:ginzburg",
+    "nivel": 1,
+    "frente": "O que é a micro-história?",
+    "verso": "Reduzir a escala de observação, estudando em detalhe um caso, para ver o que as grandes sínteses não mostram."
+   },
+   {
+    "id": "p.ginzburg-2",
+    "modulo": "aula:ginzburg",
+    "nivel": 1,
+    "frente": "Quem foi Menocchio?",
+    "verso": "Um moleiro do Friul processado pela Inquisição no século XVI, que dizia que o mundo nasceu como um queijo de onde surgiram vermes."
+   },
+   {
+    "id": "p.ginzburg-3",
+    "modulo": "aula:ginzburg",
+    "nivel": 1,
+    "frente": "O que é circularidade cultural?",
+    "verso": "A troca constante de influências entre cultura popular e cultura das elites."
+   },
+   {
+    "id": "p.ginzburg-4",
+    "modulo": "aula:ginzburg",
+    "nivel": 1,
+    "frente": "O que é o paradigma indiciário?",
+    "verso": "Conhecer a partir de pistas pequenas, como fazem o detetive, o médico e o especialista em arte."
+   },
+   {
+    "id": "p.ginzburg-5",
+    "modulo": "aula:ginzburg",
+    "nivel": 4,
+    "frente": "Qual o principal problema de representatividade na micro-história?",
+    "verso": "Um caso excepcional pode não representar nada além de si mesmo; o risco é generalizar a partir dele."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "sergio-buarque",
+  "nome": "Sérgio Buarque de Holanda",
+  "datas": "1902–1982",
+  "ano": 1902,
+  "ficha": "sergio-buarque-de-holanda",
+  "contexto": [
+   "Sérgio Buarque de Holanda nasceu em São Paulo e participou, ainda jovem, do movimento modernista de 1922, escrevendo críticas literárias. Formou-se em Direito no Rio de Janeiro e trabalhou como jornalista.",
+   "Entre 1929 e 1930 viveu em Berlim como correspondente. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
+   "Depois, virou historiador profissional e professor da USP, com livros como Monções (1945), Caminhos e fronteiras (1957) e Visão do paraíso (1959). Pediu aposentadoria em 1969 em protesto contra a cassação de colegas pela ditadura. Foi um dos fundadores do PT em 1980 e é pai do músico Chico Buarque."
+  ],
+  "pergunta": "Por que no Brasil o público e o privado se misturam tanto?",
+  "conceitos": [
+   {
+    "nome": "Homem cordial",
+    "explicacao": "Cordial vem de cor, coração em latim: não quer dizer bondoso, mas alguém que age pelo coração, pelo afeto e pela intimidade, tanto no amor quanto no ódio. O brasileiro tende a tratar as relações públicas como se fossem pessoais.",
+    "exemplo": "Querer resolver um problema na repartição “conhecendo alguém lá dentro”, em vez de seguir a regra igual para todos."
+   },
+   {
+    "nome": "Patrimonialismo",
+    "explicacao": "Usando o conceito de Weber, Sérgio Buarque mostra que os cargos públicos no Brasil eram tratados como propriedade de quem os ocupava, preenchidos por confiança pessoal e não por competência. Opõe-se ao Estado burocrático e impessoal.",
+    "exemplo": "Nomear parentes e amigos para cargos públicos."
+   },
+   {
+    "nome": "O semeador e o ladrilhador",
+    "explicacao": "Os portugueses colonizaram como semeadores, com cidades que cresciam desordenadamente ao longo do litoral. Os espanhóis, como ladrilhadores, com cidades planejadas em xadrez e penetração no interior.",
+    "exemplo": "O traçado irregular de Salvador ou Ouro Preto comparado ao quadriculado de Lima ou Buenos Aires."
+   },
+   {
+    "nome": "Aventureiro e trabalhador",
+    "explicacao": "Dois tipos ideais: o aventureiro busca grandes ganhos rápidos, sem esforço metódico; o trabalhador valoriza a estabilidade e o esforço lento. A colonização portuguesa teria sido sobretudo obra de aventureiros.",
+    "exemplo": "Buscar enriquecer de uma vez em vez de construir algo devagar."
+   },
+   {
+    "nome": "Nossa revolução",
+    "explicacao": "A modernização brasileira seria uma revolução lenta: a passagem do mundo rural e personalista para o urbano e impessoal, que exigiria superar as raízes ibéricas e construir uma democracia de verdade.",
+    "exemplo": "A abolição e a urbanização como momentos dessa mudança ainda incompleta."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o homem cordial atrapalha a democracia (Raízes do Brasil, cap. 5)",
+   "passos": [
+    "O Estado moderno exige uma ruptura entre o círculo familiar e a esfera pública, com regras impessoais.",
+    "A formação brasileira, rural, patriarcal e personalista, fez da família o modelo de todas as relações.",
+    "O homem cordial leva esse modelo para a vida pública, tratando cargos, leis e instituições pela intimidade e pelo afeto.",
+    "Isso produz patrimonialismo e dificulta regras iguais para todos.",
+    "Logo, a cordialidade, longe de ser uma virtude, é um obstáculo à construção de um Estado democrático e impessoal."
+   ],
+   "fonte": "Sérgio Buarque de Holanda, Raízes do Brasil (1936), capítulo 5, “O homem cordial”."
+  },
+  "criticas": [
+   {
+    "quem": "Cassiano Ricardo",
+    "texto": "Leu “cordial” como bondade e defendeu que o brasileiro é pacífico e generoso, o que Sérgio Buarque precisou rebater explicando o sentido da palavra."
+   },
+   {
+    "quem": "Jessé Souza",
+    "texto": "A ideia de herança ibérica e de cordialidade explica os problemas do Brasil por uma suposta cultura nacional e esconde a desigualdade de classes produzida pela escravidão e pelo capitalismo."
+   },
+   {
+    "quem": "Historiadores recentes",
+    "texto": "O contraste entre semeador português e ladrilhador espanhol é exagerado: houve planejamento urbano português e desordem espanhola."
+   }
+  ],
+  "ligacao": "O homem cordial é um conceito muito cobrado no ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
+  "leia": "Sérgio Buarque de Holanda, Raízes do Brasil, capítulo 5 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.sergio-buarque-1",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 1,
+    "frente": "O que significa “homem cordial” em Sérgio Buarque?",
+    "verso": "Não é bondoso: é quem age pelo coração (afeto, intimidade) e trata as relações públicas como pessoais."
+   },
+   {
+    "id": "p.sergio-buarque-2",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 1,
+    "frente": "O que é patrimonialismo?",
+    "verso": "Tratar os cargos e bens públicos como propriedade de quem os ocupa, preenchidos por confiança pessoal."
+   },
+   {
+    "id": "p.sergio-buarque-3",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 1,
+    "frente": "Qual a diferença entre semeador e ladrilhador?",
+    "verso": "Portugueses semearam cidades desordenadas no litoral; espanhóis ladrilharam cidades planejadas em xadrez."
+   },
+   {
+    "id": "p.sergio-buarque-4",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 1,
+    "frente": "Qual a diferença entre o aventureiro e o trabalhador?",
+    "verso": "O aventureiro busca ganhos rápidos sem esforço metódico; o trabalhador valoriza estabilidade e esforço lento."
+   },
+   {
+    "id": "p.sergio-buarque-5",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 1,
+    "frente": "Em que ano saiu Raízes do Brasil?",
+    "verso": "1936."
+   },
+   {
+    "id": "p.sergio-buarque-6",
+    "modulo": "aula:sergio-buarque",
+    "nivel": 4,
+    "frente": "Qual a crítica de Jessé Souza a Sérgio Buarque?",
+    "verso": "Explicar o Brasil por uma cultura ibérica e cordial esconde a desigualdade de classes produzida pela escravidão."
+   }
+  ],
+  "area": "historia"
+ },
+ {
   "id": "maquiavel",
   "nome": "Nicolau Maquiavel",
   "datas": "1469–1527",

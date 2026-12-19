@@ -1,0 +1,60 @@
+{
+  "id": "herodoto",
+  "nome": "Heródoto",
+  "datas": "c. 484–425 a.C.",
+  "ano": -484,
+  "ficha": "herodoto-e-tucidides",
+  "contexto": [
+    "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Envolveu-se em disputas políticas contra o tirano local e teve de deixar a cidade.",
+    "Viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
+    "Escreveu as Histórias, cujo nome grego, historíai, quer dizer “investigações”. O objetivo, diz ele na primeira frase, é que os grandes feitos de gregos e bárbaros não sejam esquecidos, e explicar por que entraram em guerra: as Guerras Médicas (490–479 a.C.). Cícero o chamou de “pai da história”."
+  ],
+  "pergunta": "Como contar o passado quando quase tudo o que temos são relatos de outras pessoas?",
+  "conceitos": [
+    {
+      "nome": "Historía como investigação",
+      "explicacao": "Heródoto não repete mitos: vai atrás de testemunhos, compara versões e às vezes diz em qual acredita. Por isso a história nasce como pesquisa, e não como poesia sobre os deuses.",
+      "exemplo": "Ele conta duas ou três versões sobre a origem de um conflito e diz qual lhe parece mais provável."
+    },
+    {
+      "nome": "Relatar o que se diz",
+      "explicacao": "“Devo relatar o que se diz, mas não sou obrigado a acreditar em tudo.” Heródoto registra até histórias fantásticas, avisando quando duvida delas.",
+      "exemplo": "Conta a lenda de formigas gigantes que cavam ouro na Índia, mas como algo que os persas contam."
+    },
+    {
+      "nome": "Olhar para os outros povos",
+      "explicacao": "Descreve egípcios, persas e citas com curiosidade e às vezes admiração. Mostra que os costumes variam e que cada povo acha os seus os melhores: “o costume é rei de todos”.",
+      "exemplo": "A história de Dario perguntando a gregos e a indianos o que fariam com os mortos: cada um se horroriza com o costume do outro."
+    },
+    {
+      "nome": "Causas humanas e divinas misturadas",
+      "explicacao": "Heródoto procura motivos humanos (vingança, ambição, erros), mas ainda dá lugar a oráculos, sonhos e à vingança divina contra o orgulho excessivo (a hýbris).",
+      "exemplo": "O rei persa Xerxes, cheio de arrogância, manda chicotear o mar e acaba derrotado."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que investigar o passado (Histórias, proêmio)",
+    "passos": [
+      "Os grandes feitos dos homens tendem a ser esquecidos com o tempo.",
+      "Esquecidos, perdem-se tanto a glória dos que agiram quanto a compreensão do que aconteceu.",
+      "Para não perder isso, é preciso investigar: recolher relatos, ver lugares, comparar versões.",
+      "E não basta narrar: é preciso buscar a causa pela qual gregos e persas guerrearam.",
+      "Logo, a história nasce como investigação que preserva a memória e procura explicar."
+    ],
+    "fonte": "Heródoto, Histórias, livro I, proêmio; livro III, 38."
+  },
+  "criticas": [
+    { "quem": "Tucídides", "texto": "Sem citar o nome, critica quem escreve para agradar o público com histórias saborosas em vez de verdades verificadas." },
+    { "quem": "Plutarco", "texto": "No ensaio Sobre a malícia de Heródoto, acusa-o de ser parcial contra algumas cidades gregas e simpático demais aos bárbaros." },
+    { "quem": "Historiadores modernos", "texto": "Muitas informações são de segunda mão ou fantasiosas, e os números (como o tamanho do exército persa) são exagerados. Mas a arqueologia confirmou várias de suas descrições." }
+  ],
+  "ligacao": "Heródoto ensina ao Rascunho um gesto simples: ouvir e comparar versões antes de concluir, e desconfiar de quem acha o próprio costume o único normal.",
+  "leia": "Heródoto, Histórias, livro I, capítulos 1 a 5 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que significa historíai em grego?", "verso": "“Investigações”. A história nasce como pesquisa, não como poesia sobre os deuses." },
+    { "nivel": 1, "frente": "Qual o objetivo das Histórias de Heródoto?", "verso": "Que os grandes feitos de gregos e bárbaros não sejam esquecidos e explicar por que guerrearam (Guerras Médicas)." },
+    { "nivel": 1, "frente": "Quem chamou Heródoto de “pai da história”?", "verso": "Cícero." },
+    { "nivel": 1, "frente": "O que significa “o costume é rei de todos”?", "verso": "Cada povo acha os próprios costumes os melhores; os costumes variam e governam o que achamos normal." },
+    { "nivel": 4, "frente": "Qual a crítica de Tucídides ao estilo de Heródoto?", "verso": "Escrever para agradar o público com histórias saborosas em vez de verdades verificadas." }
+  ]
+}

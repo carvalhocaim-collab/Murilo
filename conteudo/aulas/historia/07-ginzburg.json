@@ -1,0 +1,60 @@
+{
+  "id": "ginzburg",
+  "nome": "Carlo Ginzburg",
+  "datas": "1939–",
+  "ano": 1939,
+  "ficha": "carlo-ginzburg",
+  "contexto": [
+    "Carlo Ginzburg nasceu em Turim, na Itália, filho de dois escritores, Natalia e Leone Ginzburg. Leone, judeu e antifascista, foi preso e morreu numa prisão nazista em Roma em 1944, quando Carlo tinha quatro anos.",
+    "Estudou em Pisa e começou a pesquisar arquivos da Inquisição no norte da Itália. Ali encontrou processos que davam voz, ainda que distorcida, a camponeses e artesãos que quase nunca deixavam registros escritos.",
+    "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa."
+  ],
+  "pergunta": "O que um único caso, bem estudado, pode revelar sobre uma época inteira?",
+  "conceitos": [
+    {
+      "nome": "Micro-história",
+      "explicacao": "Reduzir a escala de observação, estudando em detalhe um indivíduo, uma aldeia ou um processo, para enxergar o que as grandes sínteses não mostram.",
+      "exemplo": "Estudar a vida de uma única família de operários para entender a industrialização."
+    },
+    {
+      "nome": "O caso Menocchio",
+      "explicacao": "Domenico Scandella, chamado Menocchio, moleiro do Friul, foi processado pela Inquisição no século XVI por dizer que o mundo nasceu como um queijo do qual surgiram vermes, que eram os anjos e Deus. Ginzburg reconstrói como ele leu livros e os misturou com uma cultura camponesa oral.",
+      "exemplo": "Menocchio foi queimado como herege em 1599, depois de um segundo processo."
+    },
+    {
+      "nome": "Circularidade cultural",
+      "explicacao": "A cultura popular e a cultura das elites não são mundos separados: trocam influências o tempo todo, de cima para baixo e de baixo para cima.",
+      "exemplo": "Um moleiro que lê livros eruditos e os interpreta com as ideias da tradição oral camponesa."
+    },
+    {
+      "nome": "Paradigma indiciário",
+      "explicacao": "Um modo de conhecer a partir de pistas pequenas e aparentemente sem importância, como fazem o detetive, o médico e o especialista em arte: sintomas, detalhes, marcas.",
+      "exemplo": "Sherlock Holmes deduzindo de onde alguém veio pela lama nas botas."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como ouvir quem não deixou escritos (O queijo e os vermes, prefácio)",
+    "passos": [
+      "As classes populares do passado quase não deixaram documentos escritos próprios.",
+      "Mas, quando foram julgadas pela Inquisição, suas palavras foram registradas, ainda que filtradas pelos juízes.",
+      "Lendo esses processos com atenção a detalhes, contradições e ao que os juízes não entendiam, é possível reconstruir uma visão de mundo popular.",
+      "Um caso excepcional, como o de Menocchio, revela possibilidades latentes de toda uma cultura.",
+      "Logo, a escala reduzida permite fazer história das classes subalternas, que a história geral deixava em silêncio."
+    ],
+    "fonte": "Ginzburg, O queijo e os vermes (1976), prefácio."
+  },
+  "criticas": [
+    { "quem": "Críticos da representatividade", "texto": "Como saber se um caso excepcional como Menocchio representa algo além de si mesmo? O risco é generalizar a partir de um indivíduo singular." },
+    { "quem": "Críticos do uso de fontes repressivas", "texto": "As palavras de Menocchio chegam filtradas pela Inquisição, sob ameaça de morte; reconstruir sua cultura a partir disso exige muita cautela." },
+    { "quem": "Historiadores das estruturas", "texto": "A micro-história pode virar coleção de casos curiosos, sem explicar as grandes transformações econômicas e sociais." }
+  ],
+  "ligacao": "Ginzburg mostra ao Rascunho que a vida de uma pessoa comum vale como objeto de conhecimento. O próprio Rascunho é um pouco micro-história: um caso, olhado de perto, que diz algo sobre muitos.",
+  "leia": "Ginzburg, O queijo e os vermes (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é a micro-história?", "verso": "Reduzir a escala de observação, estudando em detalhe um caso, para ver o que as grandes sínteses não mostram." },
+    { "nivel": 1, "frente": "Quem foi Menocchio?", "verso": "Um moleiro do Friul processado pela Inquisição no século XVI, que dizia que o mundo nasceu como um queijo de onde surgiram vermes." },
+    { "nivel": 1, "frente": "O que é circularidade cultural?", "verso": "A troca constante de influências entre cultura popular e cultura das elites." },
+    { "nivel": 1, "frente": "O que é o paradigma indiciário?", "verso": "Conhecer a partir de pistas pequenas, como fazem o detetive, o médico e o especialista em arte." },
+    { "nivel": 4, "frente": "Qual o principal problema de representatividade na micro-história?", "verso": "Um caso excepcional pode não representar nada além de si mesmo; o risco é generalizar a partir dele." }
+  ]
+}

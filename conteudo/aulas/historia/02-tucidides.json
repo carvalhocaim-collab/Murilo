@@ -1,0 +1,66 @@
+{
+  "id": "tucidides",
+  "nome": "Tucídides",
+  "datas": "c. 460–400 a.C.",
+  "ano": -460,
+  "ficha": "herodoto-e-tucidides",
+  "contexto": [
+    "Tucídides era ateniense, de família rica, dona de minas de ouro na Trácia. Pegou a peste que devastou Atenas em 430 a.C. e sobreviveu, o que lhe permitiu descrever a doença com detalhes de quem a viveu.",
+    "Em 424 a.C., como general, não conseguiu chegar a tempo de salvar a cidade de Anfípolis do general espartano Brásidas. Foi condenado ao exílio e passou vinte anos fora de Atenas.",
+    "Usou o exílio para escrever a História da Guerra do Peloponeso, entre Atenas e Esparta (431–404 a.C.), a guerra que estava vivendo. Por estar fora, pôde ouvir os dois lados. A obra fica inacabada no ano 411 a.C."
+  ],
+  "pergunta": "Por que as grandes potências entram em guerra, mesmo quando todos sairão perdendo?",
+  "conceitos": [
+    {
+      "nome": "Método crítico",
+      "explicacao": "Tucídides diz que não escreveu o que ouviu do primeiro que apareceu, nem o que lhe parecia, mas checou cada fato com o máximo de rigor, sabendo que testemunhas divergem por memória ou por simpatia.",
+      "exemplo": "Comparar o que diferentes jornais dizem de um mesmo fato antes de dar como certo."
+    },
+    {
+      "nome": "Causas humanas",
+      "explicacao": "Nada de deuses ou oráculos como explicação: a história é movida por interesses, medo, honra e ambição humanas. Tucídides distingue os pretextos imediatos da “causa mais verdadeira”.",
+      "exemplo": "Uma briga de fronteira é o pretexto; a disputa de poder entre duas potências é a causa."
+    },
+    {
+      "nome": "Crescimento de Atenas e medo de Esparta",
+      "explicacao": "“A causa mais verdadeira, embora a menos falada, foi o crescimento do poder de Atenas e o medo que isso provocou em Esparta.” Hoje se fala em “armadilha de Tucídides” para a tensão entre uma potência que sobe e outra que se sente ameaçada.",
+      "exemplo": "Analistas usam a ideia para falar da rivalidade entre Estados Unidos e China."
+    },
+    {
+      "nome": "Diálogo dos mélios",
+      "explicacao": "Os atenienses exigem que a pequena ilha de Melos se submeta e dizem: “os fortes fazem o que podem, e os fracos sofrem o que devem”. Melos resiste; os atenienses matam os homens e escravizam mulheres e crianças. O trecho é base do realismo nas relações internacionais.",
+      "exemplo": "Quando uma potência diz que justiça só existe entre iguais em força."
+    },
+    {
+      "nome": "Uma aquisição para sempre",
+      "explicacao": "Tucídides escreve para quem quiser entender o passado e, por ele, o futuro, já que a natureza humana tende a repetir situações parecidas. A obra seria “uma aquisição para sempre”, não um espetáculo de momento.",
+      "exemplo": "A descrição da peste de Atenas é lida até hoje em epidemias, como na de covid."
+    }
+  ],
+  "argumento": {
+    "titulo": "A causa verdadeira da guerra (História da Guerra do Peloponeso, I, 23)",
+    "passos": [
+      "Os gregos discutiam vários motivos para a guerra: disputas em Córcira, Potideia e Mégara.",
+      "Esses motivos eram os pretextos publicamente declarados.",
+      "Por trás deles havia uma mudança na distribuição de poder: Atenas crescia com seu império marítimo.",
+      "Esparta temia perder a sua posição e preferiu a guerra a assistir a esse crescimento.",
+      "Logo, a causa mais verdadeira da guerra foi o poder crescente de Atenas e o medo que provocou em Esparta."
+    ],
+    "fonte": "Tucídides, História da Guerra do Peloponeso, livro I, 22–23; livro V, 84–116."
+  },
+  "criticas": [
+    { "quem": "Historiadores modernos", "texto": "Os discursos que Tucídides põe na boca dos personagens foram em grande parte compostos por ele, “o que cada um deveria dizer”, o que mistura relato com interpretação." },
+    { "quem": "Críticos do realismo político", "texto": "Ler o diálogo dos mélios como lição de que só a força importa ignora que Tucídides pode estar mostrando a arrogância que levou Atenas à ruína." },
+    { "quem": "Historiadores sociais", "texto": "É uma história de generais, assembleias e batalhas, com pouco espaço para mulheres, escravizados e a vida cotidiana." }
+  ],
+  "ligacao": "Tucídides ensina ao Rascunho a distinguir pretexto de causa. E o diálogo dos mélios é um texto forte para discutir se a justiça vale quando um lado é muito mais forte.",
+  "leia": "Tucídides, o diálogo dos mélios (livro V) (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Qual foi, para Tucídides, a causa mais verdadeira da Guerra do Peloponeso?", "verso": "O crescimento do poder de Atenas e o medo que isso provocou em Esparta." },
+    { "nivel": 1, "frente": "O que diz o diálogo dos mélios?", "verso": "“Os fortes fazem o que podem, e os fracos sofrem o que devem.” Base do realismo nas relações internacionais." },
+    { "nivel": 1, "frente": "Que diferença Tucídides faz entre pretexto e causa?", "verso": "Pretextos são os motivos declarados; a causa verdadeira é a disputa de poder por trás deles." },
+    { "nivel": 1, "frente": "Em que Tucídides difere de Heródoto no método?", "verso": "Exige checar cada testemunho e busca só causas humanas, sem deuses ou oráculos." },
+    { "nivel": 1, "frente": "O que é a “armadilha de Tucídides”?", "verso": "A tensão entre uma potência em ascensão e outra que se sente ameaçada, que pode levar à guerra." },
+    { "nivel": 4, "frente": "Por que os discursos de Tucídides são problemáticos como fonte?", "verso": "Foram em grande parte compostos por ele, com “o que cada um deveria dizer”, misturando relato e interpretação." }
+  ]
+}
