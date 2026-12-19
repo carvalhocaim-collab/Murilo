@@ -181,7 +181,146 @@ export const PRINCIPIOS = [
     texto: 'Num estudo com adultos, virar amigo levou por volta de 50 horas juntos, e virar amigo próximo, mais de 200. Conversa e diversão contam mais que tempo só no mesmo lugar.',
     fonte: 'Hall, Universidade do Kansas, 2018',
   },
+  {
+    titulo: 'Responda aos chamados',
+    texto: 'Um “oi”, um meme ou um “olha isso” é um pedido de atenção. Responder com interesse aproxima; ignorar afasta. Foi estudado em casais e vale como guia para amizades.',
+    fonte: 'Driver e Gottman, 2004',
+  },
+  {
+    titulo: 'Continue o assunto do outro',
+    texto: 'Quem faz perguntas, principalmente perguntas que seguem o que o outro acabou de dizer, é visto como mais simpático.',
+    fonte: 'Huang, Yeomans, Brooks, Minson e Gino, 2017',
+  },
+  {
+    titulo: 'Presente: o gesto vale mais que o preço',
+    texto: 'Quem dá acha que um presente caro gera mais gratidão; quem recebe quase não liga para o preço. Bom para tirar o peso de quem está sem dinheiro.',
+    fonte: 'Flynn e Adams, 2009',
+  },
 ];
+
+/** Livros sobre amizade e conversa, com o quanto cada um se apoia em pesquisa. */
+export const LIVROS = [
+  { titulo: 'Ética a Nicômaco, livros VIII e IX', autor: 'Aristóteles', ideia: 'Há amizades por utilidade, por prazer e pelo bem do outro. A terceira é a mais duradoura e pede tempo e convivência.', evidencia: 'Filosofia: serve para pensar, não é pesquisa.' },
+  { titulo: 'Tornar-se Pessoa (1961)', autor: 'Carl Rogers', ideia: 'Escutar de verdade é tentar entender o mundo do outro sem julgar.', evidencia: 'A escuta ativa tem bom apoio em estudos posteriores.' },
+  { titulo: 'The Relationship Cure (2001)', autor: 'John Gottman e Joan DeClaire', ideia: 'Leva a ideia dos “chamados” para amizades, família e trabalho.', evidencia: 'Baseado na pesquisa do autor com casais.' },
+  { titulo: 'Amigos (2021)', autor: 'Robin Dunbar', ideia: 'Temos poucos amigos próximos, e eles se afastam sem contato regular.', evidencia: 'Escrito por pesquisador, com base em estudos.' },
+  { titulo: 'Comunicação Não Violenta (1999)', autor: 'Marshall Rosenberg', ideia: 'Em conversas difíceis: diga o que observou, o que sentiu, do que precisa e faça um pedido.', evidencia: 'Útil na prática; poucos estudos, de qualidade variada.' },
+  { titulo: 'Como Fazer Amigos e Influenciar Pessoas (1936)', autor: 'Dale Carnegie', ideia: 'Mostre interesse real e lembre o nome das pessoas.', evidencia: 'Autoajuda baseada em histórias. Alguns conselhos batem com a ciência; outros são sobre convencer.' },
+];
+
+/** Hábitos que travam conversas por mensagem, com um jeito melhor de fazer. */
+export const CONSTRUIR_CONVERSA = [
+  { trava: 'Chamar só pelo nome e esperar', exemplo: '“Fulano” … “Opa” … e o assunto não vem.', melhor: 'Mande o nome e o assunto juntos: “Fulano, vi aquele filme e quero saber o que você achou do final.”' },
+  { trava: 'Abrir um assunto e não terminar', exemplo: '“Posso te perguntar uma coisa?” … “Manda” … e a pergunta nunca chega.', melhor: 'Escreva a pergunta inteira de uma vez. Se desistiu, avise: “Esquece, depois te conto.”' },
+  { trava: 'Não voltar ao que a pessoa contou', exemplo: 'A pessoa disse que estava com dor de cabeça e ninguém perguntou depois.', melhor: 'No dia seguinte: “Melhorou?” Retomar mostra que você ouviu.' },
+  { trava: 'Ideia picada em muitas mensagens', exemplo: 'Nove mensagens seguidas para uma frase.', melhor: 'Junte numa ou duas mensagens. Fica mais fácil de responder.' },
+  { trava: 'Responder só “legal” a uma notícia', exemplo: 'A pessoa conta um plano e a resposta é “blz”.', melhor: 'Pergunte um detalhe: “E aí, como foi? Conta mais!”' },
+  { trava: 'Assunto profundo jogado solto', exemplo: '“Eleições.” e mais nada.', melhor: 'Traga sua opinião e uma pergunta aberta: “Eu acho que…, e você, o que pensa?”' },
+];
+
+/** Jeitos respeitosos de descobrir o que a pessoa não gosta. */
+export const DESCOBRIR_EVITAR = {
+  leves: [
+    'Puxe pelo avesso de um gosto: “Qual personagem dessa série você não suporta?”',
+    '“Qual filme que todo mundo ama e você acha ruim?”',
+    '“Tem jogo que você odeia jogar com a gente?”',
+    '“Comida que você não come de jeito nenhum?”',
+  ],
+  amizade: [
+    '“Tem alguma brincadeira do grupo que você não curte?”',
+    '“Quando você está mal, prefere que a gente chame ou que te deixe em paz?”',
+    '“Tem alguma coisa que eu faço que te incomoda e você nunca falou?”',
+  ],
+  cuidados: [
+    'Depois de um programa juntos, pergunte: “Curtiu? Mudaria alguma coisa?”',
+    'Se a pessoa mudar de assunto ou responder curto, anote como “Eu acho”, não como fato.',
+    'Para presente, tudo bem pedir ideia a amigos em comum. Para saber o que a pessoa sente, pergunte a ela.',
+    'O que a pessoa contar em confiança fica com você.',
+    'Uma pergunta por conversa basta. Responda também.',
+  ],
+};
+
+/** Perguntas para você lembrar mais sobre a pessoa, começando pelo que falta na ficha. */
+export function perguntasParaLembrar(p: Pessoa): string[] {
+  const q: string[] = [];
+  const temData = (t: string) => p.datas.some((d) => d.titulo.toLowerCase().includes(t));
+  if (!temData('anivers')) q.push(`Quando é o aniversário de ${p.nome}?`);
+  if (!p.vinculo) q.push('Como vocês se conheceram, e há quanto tempo?');
+  const cats = new Set(p.favoritos.map((f) => f.categoria));
+  if (!cats.has('comida')) q.push('Qual comida ou lanche a pessoa sempre pede?');
+  if (!cats.has('musica')) q.push('Que música a pessoa escuta?');
+  if (!cats.has('presente')) q.push('O que você já deu ou daria de presente? Por quê?');
+  if (!p.evitar.length) q.push('Alguma vez a pessoa reclamou de alguma coisa ou de alguém? Do quê?');
+  q.push(
+    'Quando está mal, a pessoa prefere conversar, se distrair ou ficar sozinha?',
+    'O que a pessoa está fazendo agora: estudo, curso, trabalho, um projeto?',
+    'O que a pessoa já fez por você que você lembra até hoje?',
+    'Qual foi o melhor momento de vocês juntos?',
+  );
+  return q;
+}
+
+// ---- Importar e exportar uma ficha ----
+
+const DATAS_FICHA = new Set(['em', 'criadaEm', 'atualizadaEm']);
+
+/** Arquivo de uma ficha só, para levar de um aparelho a outro ou receber pronta. */
+export function exportarFicha(p: Pessoa) {
+  return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', tipo: 'ficha', pessoa: p }, null, 1);
+}
+
+type NotaEntrada = string | { texto: string; em?: Date | string };
+const paraNota = (n: NotaEntrada, agora: Date): Nota =>
+  typeof n === 'string'
+    ? { id: novoId(), texto: n.trim(), em: agora }
+    : { id: novoId(), texto: String(n.texto).trim(), em: n.em ? new Date(n.em) : agora };
+
+/** Lê um arquivo de ficha. Aceita notas como texto simples, para a ficha poder ser escrita à mão. */
+export function lerFicha(texto: string, agora = new Date()): Pessoa {
+  const d = JSON.parse(texto, (k, v) => (DATAS_FICHA.has(k) && typeof v === 'string' ? new Date(v) : v));
+  if (d?.app !== 'centro-de-estudos-do-rascunho' || d.tipo !== 'ficha' || !d.pessoa?.nome)
+    throw new Error('Este arquivo não é uma ficha de Relações.');
+  const e = d.pessoa;
+  const lista = (x: unknown) => (Array.isArray(x) ? x : []);
+  const cats = new Set<string>(CATEGORIAS.map((c) => c.id));
+  const p = novaPessoa(String(e.nome), String(e.vinculo ?? ''), 0);
+  if (typeof e.cor === 'string') p.cor = e.cor;
+  p.disse = lista(e.disse).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+  p.acho = lista(e.acho).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+  p.evitar = lista(e.evitar).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+  p.favoritos = lista(e.favoritos)
+    .map((f: { categoria?: string; texto: string; em?: Date }) => ({
+      ...paraNota(f, agora),
+      categoria: (cats.has(f.categoria ?? '') ? f.categoria : 'outro') as Categoria,
+    }))
+    .filter((f) => f.texto);
+  p.datas = lista(e.datas)
+    .filter((x: DataImportante) => x?.titulo && /^\d{2}-\d{2}$/.test(x.dia))
+    .map((x: DataImportante) => ({ id: novoId(), titulo: x.titulo, dia: x.dia, ...(x.ano ? { ano: x.ano } : {}) }));
+  p.conversas = lista(e.conversas).map((c: Conversa) => ({
+    id: novoId(), em: c.em ? new Date(c.em) : agora, plano: c.plano ?? '', reflexao: c.reflexao ?? '',
+  }));
+  return p;
+}
+
+/** Junta uma ficha importada a uma que já existe, sem repetir anotações. */
+export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
+  const junta = <T extends { texto: string }>(a: T[], b: T[]) => {
+    const vistos = new Set(a.map((x) => x.texto.toLowerCase()));
+    return [...a, ...b.filter((x) => !vistos.has(x.texto.toLowerCase()))];
+  };
+  const datasVistas = new Set(atual.datas.map((d) => `${d.titulo.toLowerCase()}|${d.dia}`));
+  return {
+    ...atual,
+    vinculo: atual.vinculo || nova.vinculo,
+    disse: junta(atual.disse, nova.disse),
+    acho: junta(atual.acho, nova.acho),
+    evitar: junta(atual.evitar, nova.evitar),
+    favoritos: junta(atual.favoritos, nova.favoritos),
+    datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
+    conversas: [...atual.conversas, ...nova.conversas],
+  };
+}
 
 export type Sugestao = { texto: string; tipo: 'data' | 'confirmar' | 'contato' | 'favorito' | 'conhecer' | 'reflexao' };
 

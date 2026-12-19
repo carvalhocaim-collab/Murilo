@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { diasAte, iniciais, novaPessoa, novoId, resumoPessoa, sugestoes } from '../src/dados/relacoes';
+import { diasAte, exportarFicha, iniciais, juntarFichas, lerFicha, novaPessoa, novoId, perguntasParaLembrar, resumoPessoa, sugestoes } from '../src/dados/relacoes';
 import { lerCopia } from '../src/dados/db';
 
 describe('relações', () => {
@@ -33,5 +33,51 @@ describe('relações', () => {
   it('cópia antiga sem pessoas continua válida', () => {
     const d = lerCopia(JSON.stringify({ app: 'centro-de-estudos-do-rascunho', cartoes: [], revisoes: [], escritas: [], ajustes: {} }));
     expect(d.pessoas).toEqual([]);
+  });
+
+  it('lê uma ficha escrita à mão, com notas em texto simples', () => {
+    const texto = JSON.stringify({
+      app: 'centro-de-estudos-do-rascunho', tipo: 'ficha',
+      pessoa: {
+        nome: 'Bia', vinculo: 'escola',
+        disse: ['gosta de teatro', ''], acho: [{ texto: 'talvez goste de quebra-cabeça' }],
+        favoritos: [{ categoria: 'filme', texto: 'Up' }, { categoria: 'inventada', texto: 'algo' }],
+        datas: [{ titulo: 'Aniversário', dia: '03-10' }, { titulo: 'ruim', dia: '3/10' }],
+      },
+    });
+    const p = lerFicha(texto, hoje);
+    expect(p.nome).toBe('Bia');
+    expect(p.disse.map((n) => n.texto)).toEqual(['gosta de teatro']);
+    expect(p.acho[0].texto).toBe('talvez goste de quebra-cabeça');
+    expect(p.favoritos.map((f) => f.categoria)).toEqual(['filme', 'outro']);
+    expect(p.datas).toHaveLength(1);
+    expect(() => lerFicha('{"app":"outro"}')).toThrow('ficha');
+  });
+
+  it('exporta e lê de volta a mesma ficha', () => {
+    const p = novaPessoa('Caio', 'bairro', 1);
+    p.disse.push({ id: novoId(), texto: 'joga xadrez', em: hoje });
+    const volta = lerFicha(exportarFicha(p), hoje);
+    expect(volta.disse[0].texto).toBe('joga xadrez');
+    expect(volta.disse[0].em).toBeInstanceOf(Date);
+    expect(volta.id).not.toBe(p.id);
+  });
+
+  it('junta fichas sem repetir anotações', () => {
+    const a = novaPessoa('Dani', '', 0);
+    a.disse.push({ id: novoId(), texto: 'Ama pizza', em: hoje });
+    const b = novaPessoa('Dani', 'curso', 0);
+    b.disse.push({ id: novoId(), texto: 'ama pizza', em: hoje }, { id: novoId(), texto: 'desenha', em: hoje });
+    const j = juntarFichas(a, b);
+    expect(j.id).toBe(a.id);
+    expect(j.vinculo).toBe('curso');
+    expect(j.disse.map((n) => n.texto)).toEqual(['Ama pizza', 'desenha']);
+  });
+
+  it('pergunta primeiro pelo que falta na ficha', () => {
+    const p = novaPessoa('Eva', '', 0);
+    expect(perguntasParaLembrar(p)[0]).toContain('aniversário');
+    p.datas.push({ id: novoId(), titulo: 'Aniversário', dia: '05-05' });
+    expect(perguntasParaLembrar(p).some((q) => q.includes('aniversário'))).toBe(false);
   });
 });

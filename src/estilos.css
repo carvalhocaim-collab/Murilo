@@ -585,3 +585,5 @@ input[type='text'] {
 .nivel-livro.n2 { color: var(--azul); }
 .nivel-livro.n3 { color: var(--destaque); }
 .pagina [id] { scroll-margin-top: 110px; }
+.perguntas ul.lista-principios { padding-left: 0; margin-top: 8px; }
+.perguntas-claras summary { color: #A84F2C; }

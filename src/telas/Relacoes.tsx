@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
 import {
-  CATEGORIAS, PERGUNTAS, PRINCIPIOS, diasDesde, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
+  CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
+  perguntasParaLembrar, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
   resumoPessoa, sugestoes, ultimaConversa, type Categoria, type Nota, type Pessoa,
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
@@ -52,8 +53,29 @@ export function Relacoes() {
   const { pessoas, salvar } = usePessoas();
   const [nome, setNome] = useState('');
   const [vinculo, setVinculo] = useState('');
+  const [aviso, setAviso] = useState('');
+  const arquivo = useRef<HTMLInputElement>(null);
 
   if (!pessoas) return <div className="carregando" role="status">Abrindo as Relações…</div>;
+
+  async function importarFicha(f: File) {
+    try {
+      const nova = lerFicha(await f.text());
+      const existente = pessoas!.find((x) => x.nome.trim().toLowerCase() === nova.nome.toLowerCase());
+      if (existente) {
+        if (!window.confirm(`Já existe uma ficha de ${existente.nome}. Juntar as anotações novas a ela? Nada do que já está lá será apagado.`)) return;
+        await salvar(juntarFichas(existente, nova));
+        location.hash = `#/pessoa/${existente.id}`;
+      } else {
+        const p = await salvar({ ...nova, cor: nova.cor || novaPessoa(nova.nome, '', pessoas!.length).cor });
+        location.hash = `#/pessoa/${p.id}`;
+      }
+    } catch (e) {
+      setAviso(e instanceof Error && e.message.includes('ficha') ? e.message : 'Não foi possível ler o arquivo.');
+    } finally {
+      if (arquivo.current) arquivo.current.value = '';
+    }
+  }
 
   const hoje = new Date();
   const ordenadas = [...pessoas].sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
@@ -115,6 +137,14 @@ export function Relacoes() {
             <input id="nova-vinculo" type="text" value={vinculo} onChange={(e) => setVinculo(e.target.value)} placeholder="Escola, trabalho, bairro…" autoComplete="off" />
             <button className="botao" type="submit" disabled={!nome.trim()}>Criar ficha</button>
           </form>
+          <div className="acoes">
+            <label className="botao-secundario">
+              Importar ficha
+              <input ref={arquivo} type="file" accept="application/json,.json" className="escondido" onChange={(e) => e.target.files?.[0] && importarFicha(e.target.files[0])} />
+            </label>
+            {aviso && <span className="nota-lateral" role="status">{aviso}</span>}
+          </div>
+          <p className="nota-lateral">Uma ficha pronta, em arquivo, entra aqui. Se a pessoa já existir, as anotações novas são juntadas.</p>
         </section>
 
         <div className="coluna-relacoes">
@@ -160,6 +190,18 @@ function Principios() {
           </li>
         ))}
       </ul>
+      <details className="perguntas">
+        <summary>Livros sobre amizade e conversa</summary>
+        <ul className="lista-principios">
+          {LIVROS.map((l) => (
+            <li key={l.titulo}>
+              <strong>{l.autor}, <em>{l.titulo}</em></strong>
+              <span>{l.ideia}</span>
+              <span className="fonte">{l.evidencia}</span>
+            </li>
+          ))}
+        </ul>
+      </details>
       <p className="nota-lateral">
         Pouca evidência: “linguagens do amor” e tipos como o MBTI não servem para rotular ninguém. Aqui você anota o que a pessoa mostra, e pergunta o resto.
       </p>
@@ -343,6 +385,19 @@ function Conversas({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pe
             </div>
           ))}
         </details>
+        <details className="perguntas">
+          <summary>Conversas com mais construção</summary>
+          <p className="nota-lateral">Hábitos comuns em mensagens que fazem o assunto morrer, e o que fazer no lugar.</p>
+          <ul className="lista-principios">
+            {CONSTRUIR_CONVERSA.map((c) => (
+              <li key={c.trava}>
+                <strong>{c.trava}</strong>
+                <span className="fonte">{c.exemplo}</span>
+                <span>{c.melhor}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
       </section>
 
       <form className="painel" onSubmit={registrar} aria-labelledby="t-registrar">
@@ -413,6 +468,26 @@ function EditarPessoa({ p, salvar, remover, fechar }: {
   );
 }
 
+function baixarFicha(p: Pessoa) {
+  const url = URL.createObjectURL(new Blob([exportarFicha(p)], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `ficha-${p.nome.toLowerCase().replace(/[^a-z0-9à-ú]+/gi, '-')}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function Lembrar({ p }: { p: Pessoa }) {
+  const qs = perguntasParaLembrar(p);
+  return (
+    <section className="painel" aria-labelledby="t-lembrar">
+      <h2 id="t-lembrar" className="sobretitulo">Perguntas para você lembrar</h2>
+      <p className="nota-lateral">Responda de cabeça e guarde em “Anotar”. Se não souber, vira assunto para a próxima conversa.</p>
+      <ul className="lista-simples">{qs.map((q) => <li key={q}>{q}</li>)}</ul>
+    </section>
+  );
+}
+
 export function PessoaTela({ id }: { id?: string }) {
   const { pessoas, salvar, remover } = usePessoas();
   const [editando, setEditando] = useState(false);
@@ -439,7 +514,12 @@ export function PessoaTela({ id }: { id?: string }) {
             {[p.vinculo, ult ? `última conversa ${haQuanto(diasDesde(ult))}` : 'nenhuma conversa registrada'].filter(Boolean).join(' · ')}
           </p>
         </div>
-        {!editando && <button className="link-botao" type="button" onClick={() => setEditando(true)}>Editar</button>}
+        {!editando && (
+          <span className="botoes-nota">
+            <button className="link-botao" type="button" onClick={() => baixarFicha(p)}>Baixar ficha</button>
+            <button className="link-botao" type="button" onClick={() => setEditando(true)}>Editar</button>
+          </span>
+        )}
       </header>
       {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
 
@@ -486,7 +566,18 @@ export function PessoaTela({ id }: { id?: string }) {
           <section className="painel" aria-labelledby="t-evitar">
             <h2 id="t-evitar" className="sobretitulo">Não gosta, evitar</h2>
             <ListaNotas notas={p.evitar} vazio="Assuntos, brincadeiras ou coisas que incomodam. Saber disso também é cuidado." remover={tirar('evitar')} />
+            <details className="perguntas perguntas-claras">
+              <summary>Como descobrir, com respeito</summary>
+              <p className="nota-lateral">Perguntar funciona melhor que adivinhar (Eyal, Steffel e Epley, 2018).</p>
+              <h3 className="titulo-pequeno">Perguntas leves</h3>
+              <ul>{DESCOBRIR_EVITAR.leves.map((q) => <li key={q}>{q}</li>)}</ul>
+              <h3 className="titulo-pequeno">Sobre a amizade (uma de cada vez)</h3>
+              <ul>{DESCOBRIR_EVITAR.amizade.map((q) => <li key={q}>{q}</li>)}</ul>
+              <h3 className="titulo-pequeno">Cuidados</h3>
+              <ul>{DESCOBRIR_EVITAR.cuidados.map((q) => <li key={q}>{q}</li>)}</ul>
+            </details>
           </section>
+          <Lembrar p={p} />
           <Datas p={p} salvar={salvar} />
         </div>
         <div className="coluna-ficha">
