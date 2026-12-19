@@ -1,0 +1,499 @@
+import { useEffect, useMemo, useState, type FormEvent } from 'react';
+import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
+import {
+  CATEGORIAS, PERGUNTAS, PRINCIPIOS, diasDesde, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
+  resumoPessoa, sugestoes, ultimaConversa, type Categoria, type Nota, type Pessoa,
+} from '../dados/relacoes';
+import { NaoEncontrado } from './Modulo';
+
+const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+
+function usePessoas() {
+  const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
+  useEffect(() => {
+    let vivo = true;
+    carregarPessoas().then((p) => vivo && setPessoas(p));
+    return () => { vivo = false; };
+  }, []);
+  async function salvar(p: Pessoa) {
+    const nova = { ...p, atualizadaEm: new Date() };
+    await salvarPessoa(nova);
+    setPessoas((lista) => {
+      const resto = (lista ?? []).filter((x) => x.id !== nova.id);
+      return [...resto, nova];
+    });
+    return nova;
+  }
+  async function remover(id: string) {
+    await apagarPessoa(id);
+    setPessoas((lista) => (lista ?? []).filter((x) => x.id !== id));
+  }
+  return { pessoas, salvar, remover };
+}
+
+function Avatar({ p, grande }: { p: Pessoa; grande?: boolean }) {
+  return (
+    <span className={`avatar${grande ? ' grande' : ''}`} style={{ background: p.cor }} aria-hidden="true">
+      {iniciais(p.nome)}
+    </span>
+  );
+}
+
+function AvisoPrivado() {
+  return (
+    <p className="aviso-privado">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+      Só você vê. As fichas ficam guardadas neste aparelho e entram na cópia de segurança.
+    </p>
+  );
+}
+
+export function Relacoes() {
+  const { pessoas, salvar } = usePessoas();
+  const [nome, setNome] = useState('');
+  const [vinculo, setVinculo] = useState('');
+
+  if (!pessoas) return <div className="carregando" role="status">Abrindo as Relações…</div>;
+
+  const hoje = new Date();
+  const ordenadas = [...pessoas].sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+  const datas = pessoas
+    .flatMap((p) => p.datas.map((d) => ({ p, d, dias: proximaData({ ...p, datas: [d] }, hoje)!.dias })))
+    .filter((x) => x.dias <= 30)
+    .sort((a, b) => a.dias - b.dias);
+  const semContato = pessoas
+    .map((p) => ({ p, ult: ultimaConversa(p) }))
+    .filter((x) => x.ult && diasDesde(x.ult, hoje) >= 21)
+    .sort((a, b) => a.ult!.getTime() - b.ult!.getTime());
+
+  async function adicionar(e: FormEvent) {
+    e.preventDefault();
+    if (!nome.trim()) return;
+    const p = await salvar(novaPessoa(nome, vinculo, pessoas!.length));
+    setNome('');
+    setVinculo('');
+    location.hash = `#/pessoa/${p.id}`;
+  }
+
+  return (
+    <div className="pagina">
+      <header className="cabeca-pagina">
+        <span className="sobretitulo">Relações</span>
+        <h1>Cuidar das suas amizades</h1>
+        <p className="nota-lateral">
+          Uma ficha para cada amigo: o que a pessoa contou, o que você ainda supõe, os favoritos dela e as datas que importam.
+          Antes de uma conversa, o app junta tudo em sugestões.
+        </p>
+      </header>
+      <AvisoPrivado />
+
+      <div className="grade-relacoes">
+        <section className="painel" aria-labelledby="t-pessoas">
+          <h2 id="t-pessoas" className="sobretitulo">Pessoas</h2>
+          {ordenadas.length === 0 ? (
+            <p>Ainda não há ninguém aqui. Comece pelo amigo com quem você mais conversa.</p>
+          ) : (
+            <ul className="lista-pessoas">
+              {ordenadas.map((p) => (
+                <li key={p.id}>
+                  <a href={`#/pessoa/${p.id}`} className="linha-pessoa">
+                    <Avatar p={p} />
+                    <span>
+                      <strong>{p.nome}</strong>
+                      <span className="nota-lateral">{[p.vinculo, resumoPessoa(p, hoje)].filter(Boolean).join(' · ')}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+          <form onSubmit={adicionar} className="form-pessoa">
+            <h3 className="titulo-pequeno">Adicionar pessoa</h3>
+            <label className="rotulo" htmlFor="nova-nome">Nome ou apelido</label>
+            <input id="nova-nome" type="text" value={nome} onChange={(e) => setNome(e.target.value)} autoComplete="off" />
+            <label className="rotulo" htmlFor="nova-vinculo">De onde vocês se conhecem (opcional)</label>
+            <input id="nova-vinculo" type="text" value={vinculo} onChange={(e) => setVinculo(e.target.value)} placeholder="Escola, trabalho, bairro…" autoComplete="off" />
+            <button className="botao" type="submit" disabled={!nome.trim()}>Criar ficha</button>
+          </form>
+        </section>
+
+        <div className="coluna-relacoes">
+          <section className="painel painel-faixa" aria-labelledby="t-datas">
+            <h2 id="t-datas" className="sobretitulo">Próximas datas</h2>
+            {datas.length === 0 ? (
+              <p className="nota-lateral">Nenhuma data nos próximos 30 dias. Anote aniversários na ficha de cada pessoa.</p>
+            ) : (
+              <ul className="lista-simples">
+                {datas.map(({ p, d, dias }) => (
+                  <li key={d.id}><a href={`#/pessoa/${p.id}`}>{p.nome}</a>: {d.titulo}, {quando(dias)}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+          {semContato.length > 0 && (
+            <section className="painel" aria-labelledby="t-tempo">
+              <h2 id="t-tempo" className="sobretitulo">Faz tempo que vocês não conversam</h2>
+              <ul className="lista-simples">
+                {semContato.map(({ p, ult }) => (
+                  <li key={p.id}><a href={`#/pessoa/${p.id}`}>{p.nome}</a>: última conversa {haQuanto(diasDesde(ult!, hoje))}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <Principios />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Principios() {
+  return (
+    <section className="painel painel-escuro" aria-labelledby="t-principios">
+      <h2 id="t-principios" className="sobretitulo">O que a pesquisa diz que aproxima</h2>
+      <ul className="lista-principios">
+        {PRINCIPIOS.map((p) => (
+          <li key={p.titulo}>
+            <strong>{p.titulo}</strong>
+            <span>{p.texto}</span>
+            <span className="fonte">{p.fonte}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="nota-lateral">
+        Pouca evidência: “linguagens do amor” e tipos como o MBTI não servem para rotular ninguém. Aqui você anota o que a pessoa mostra, e pergunta o resto.
+      </p>
+    </section>
+  );
+}
+
+type Destino = 'disse' | 'acho' | 'favorito' | 'evitar';
+const DESTINOS: { id: Destino; rotulo: string }[] = [
+  { id: 'disse', rotulo: 'A pessoa disse ou mostrou' },
+  { id: 'acho', rotulo: 'Eu acho (a confirmar)' },
+  { id: 'favorito', rotulo: 'Favorito' },
+  { id: 'evitar', rotulo: 'Não gosta, evitar' },
+];
+
+function AnotarRapido({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa> }) {
+  const [texto, setTexto] = useState('');
+  const [destino, setDestino] = useState<Destino>('disse');
+  const [categoria, setCategoria] = useState<Categoria>('comida');
+  const [aviso, setAviso] = useState('');
+
+  async function enviar(e: FormEvent) {
+    e.preventDefault();
+    const t = texto.trim();
+    if (!t) return;
+    const nota: Nota = { id: novoId(), texto: t, em: new Date() };
+    if (destino === 'favorito') await salvar({ ...p, favoritos: [...p.favoritos, { ...nota, categoria }] });
+    else await salvar({ ...p, [destino]: [...p[destino], nota] });
+    setTexto('');
+    setAviso(
+      destino === 'acho'
+        ? 'Guardado como impressão. Lembre: isso é o que você supõe, não um fato. Na próxima conversa, pergunte.'
+        : 'Guardado.',
+    );
+  }
+
+  return (
+    <form className="painel painel-faixa anotar" onSubmit={enviar}>
+      <h2 className="sobretitulo">Anotar sobre {p.nome}</h2>
+      <label className="rotulo" htmlFor="anotar-texto">O que você descobriu ou percebeu?</label>
+      <textarea id="anotar-texto" rows={2} value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Ex.: ama pizza de calabresa; está procurando estágio; não gosta de ligação sem aviso" />
+      <fieldset className="opcoes">
+        <legend>Onde guardar</legend>
+        {DESTINOS.map((d) => (
+          <label key={d.id}>
+            <input type="radio" name="destino" value={d.id} checked={destino === d.id} onChange={() => setDestino(d.id)} />
+            {d.rotulo}
+          </label>
+        ))}
+      </fieldset>
+      {destino === 'favorito' && (
+        <>
+          <label className="rotulo" htmlFor="anotar-cat">Tipo de favorito</label>
+          <select id="anotar-cat" value={categoria} onChange={(e) => setCategoria(e.target.value as Categoria)}>
+            {CATEGORIAS.map((c) => <option key={c.id} value={c.id}>{c.rotulo}</option>)}
+          </select>
+        </>
+      )}
+      <div className="acoes">
+        <button className="botao" type="submit" disabled={!texto.trim()}>Guardar</button>
+        {aviso && <span className="nota-lateral" role="status">{aviso}</span>}
+      </div>
+    </form>
+  );
+}
+
+function ListaNotas({ notas, vazio, remover, acao }: {
+  notas: Nota[]; vazio: string; remover: (id: string) => void; acao?: { rotulo: string; fazer: (id: string) => void };
+}) {
+  if (!notas.length) return <p className="nota-lateral">{vazio}</p>;
+  return (
+    <ul className="lista-notas">
+      {notas.map((n) => (
+        <li key={n.id}>
+          <span>{n.texto}</span>
+          <span className="botoes-nota">
+            {acao && <button type="button" className="link-botao" onClick={() => acao.fazer(n.id)}>{acao.rotulo}</button>}
+            <button type="button" className="link-botao discreto" onClick={() => remover(n.id)} aria-label={`Apagar: ${n.texto}`}>Apagar</button>
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Datas({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa> }) {
+  const [titulo, setTitulo] = useState('Aniversário');
+  const [dia, setDia] = useState(1);
+  const [mes, setMes] = useState(1);
+  const hoje = new Date();
+  const ordenadas = useMemo(
+    () => p.datas.map((d) => ({ d, dias: proximaData({ ...p, datas: [d] }, hoje)!.dias })).sort((a, b) => a.dias - b.dias),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [p.datas],
+  );
+
+  async function adicionar(e: FormEvent) {
+    e.preventDefault();
+    if (!titulo.trim()) return;
+    const diaStr = `${String(mes).padStart(2, '0')}-${String(dia).padStart(2, '0')}`;
+    await salvar({ ...p, datas: [...p.datas, { id: novoId(), titulo: titulo.trim(), dia: diaStr }] });
+    setTitulo('');
+  }
+
+  return (
+    <section className="painel" aria-labelledby="t-datas-p">
+      <h2 id="t-datas-p" className="sobretitulo">Datas que importam</h2>
+      {ordenadas.length > 0 && (
+        <ul className="lista-notas">
+          {ordenadas.map(({ d, dias }) => {
+            const [m, dd] = d.dia.split('-').map(Number);
+            return (
+              <li key={d.id}>
+                <span><strong>{d.titulo}</strong>: {dd} de {MESES[m - 1]} ({quando(dias)})</span>
+                <button type="button" className="link-botao discreto" onClick={() => salvar({ ...p, datas: p.datas.filter((x) => x.id !== d.id) })}>Apagar</button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      <form className="form-data" onSubmit={adicionar}>
+        <div>
+          <label className="rotulo" htmlFor="data-titulo">O quê</label>
+          <input id="data-titulo" type="text" value={titulo} onChange={(e) => setTitulo(e.target.value)} placeholder="Aniversário, formatura, prova…" />
+        </div>
+        <div>
+          <label className="rotulo" htmlFor="data-dia">Dia</label>
+          <select id="data-dia" value={dia} onChange={(e) => setDia(Number(e.target.value))}>
+            {Array.from({ length: 31 }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
+          </select>
+        </div>
+        <div>
+          <label className="rotulo" htmlFor="data-mes">Mês</label>
+          <select id="data-mes" value={mes} onChange={(e) => setMes(Number(e.target.value))}>
+            {MESES.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
+          </select>
+        </div>
+        <button className="botao-secundario" type="submit" disabled={!titulo.trim()}>Adicionar data</button>
+      </form>
+    </section>
+  );
+}
+
+function Conversas({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa> }) {
+  const [plano, setPlano] = useState('');
+  const [reflexao, setReflexao] = useState('');
+  const [msg, setMsg] = useState('');
+  const lista = useMemo(() => [...p.conversas].sort((a, b) => b.em.getTime() - a.em.getTime()), [p.conversas]);
+  const sug = sugestoes(p);
+
+  async function registrar(e: FormEvent) {
+    e.preventDefault();
+    if (!plano.trim() && !reflexao.trim()) return;
+    await salvar({ ...p, conversas: [...p.conversas, { id: novoId(), em: new Date(), plano: plano.trim(), reflexao: reflexao.trim() }] });
+    setPlano('');
+    setReflexao('');
+    setMsg('Conversa registrada.');
+  }
+
+  return (
+    <>
+      <section className="painel painel-escuro" aria-labelledby="t-preparar">
+        <h2 id="t-preparar" className="sobretitulo">Preparar a próxima conversa</h2>
+        {sug.length > 0 ? (
+          <ol className="lista-sugestoes">
+            {sug.map((s, i) => <li key={i}>{s.texto}</li>)}
+          </ol>
+        ) : (
+          <p>Tudo em dia. Uma boa conversa começa com uma pergunta aberta e muita escuta.</p>
+        )}
+        <details className="perguntas">
+          <summary>Perguntas para conhecer melhor</summary>
+          <p className="nota-lateral">
+            Vão das leves às profundas. A proximidade cresce quando as perguntas ficam mais pessoais aos poucos e os dois lados respondem (Aron e colegas, 1997).
+            Não faça como entrevista: uma por conversa basta.
+          </p>
+          {PERGUNTAS.map((g) => (
+            <div key={g.nivel}>
+              <h3 className="titulo-pequeno">{g.nivel}</h3>
+              <ul>{g.itens.map((q) => <li key={q}>{q}</li>)}</ul>
+            </div>
+          ))}
+        </details>
+      </section>
+
+      <form className="painel" onSubmit={registrar} aria-labelledby="t-registrar">
+        <h2 id="t-registrar" className="sobretitulo">Registrar uma conversa</h2>
+        <label className="rotulo" htmlFor="conv-plano">O que você quer falar ou perguntar (antes)</label>
+        <textarea id="conv-plano" rows={2} value={plano} onChange={(e) => setPlano(e.target.value)} />
+        <label className="rotulo" htmlFor="conv-reflexao">Depois: o que funcionou? O que você descobriu que não sabia?</label>
+        <textarea id="conv-reflexao" rows={3} value={reflexao} onChange={(e) => setReflexao(e.target.value)} />
+        <p className="nota-lateral">Se descobriu um gosto ou um fato novo, guarde também em “Anotar”, para aparecer na ficha.</p>
+        <div className="acoes">
+          <button className="botao" type="submit" disabled={!plano.trim() && !reflexao.trim()}>Registrar</button>
+          {msg && <span className="nota-lateral" role="status">{msg}</span>}
+        </div>
+        {lista.length > 0 && (
+          <>
+            <h3 className="titulo-pequeno">Conversas anteriores</h3>
+            <ul className="lista-conversas">
+              {lista.map((c) => (
+                <li key={c.id}>
+                  <span className="sobretitulo">{c.em.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
+                  {c.plano && <p><strong>Plano:</strong> {c.plano}</p>}
+                  {c.reflexao && <p><strong>Depois:</strong> {c.reflexao}</p>}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </form>
+    </>
+  );
+}
+
+function EditarPessoa({ p, salvar, remover, fechar }: {
+  p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa>; remover: (id: string) => Promise<void>; fechar: () => void;
+}) {
+  const [nome, setNome] = useState(p.nome);
+  const [vinculo, setVinculo] = useState(p.vinculo);
+  return (
+    <form
+      className="painel"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        if (!nome.trim()) return;
+        await salvar({ ...p, nome: nome.trim(), vinculo: vinculo.trim() });
+        fechar();
+      }}
+    >
+      <label className="rotulo" htmlFor="ed-nome">Nome ou apelido</label>
+      <input id="ed-nome" type="text" value={nome} onChange={(e) => setNome(e.target.value)} />
+      <label className="rotulo" htmlFor="ed-vinculo">De onde vocês se conhecem</label>
+      <input id="ed-vinculo" type="text" value={vinculo} onChange={(e) => setVinculo(e.target.value)} />
+      <div className="acoes">
+        <button className="botao" type="submit">Salvar</button>
+        <button className="botao-secundario" type="button" onClick={fechar}>Cancelar</button>
+        <button
+          className="botao-perigo"
+          type="button"
+          onClick={async () => {
+            if (!window.confirm(`Apagar a ficha de ${p.nome}, com todas as anotações? Isso não pode ser desfeito.`)) return;
+            await remover(p.id);
+            location.hash = '#/relacoes';
+          }}
+        >
+          Apagar ficha
+        </button>
+      </div>
+    </form>
+  );
+}
+
+export function PessoaTela({ id }: { id?: string }) {
+  const { pessoas, salvar, remover } = usePessoas();
+  const [editando, setEditando] = useState(false);
+  if (!pessoas) return <div className="carregando" role="status">Abrindo a ficha…</div>;
+  const p = pessoas.find((x) => x.id === id);
+  if (!p) return <NaoEncontrado />;
+
+  const porCategoria = CATEGORIAS.map((c) => ({ ...c, itens: p.favoritos.filter((f) => f.categoria === c.id) })).filter((c) => c.itens.length);
+  const tirar = (campo: 'disse' | 'acho' | 'evitar') => (nid: string) => salvar({ ...p, [campo]: p[campo].filter((n) => n.id !== nid) });
+  const confirmar = (nid: string) => {
+    const nota = p.acho.find((n) => n.id === nid)!;
+    return salvar({ ...p, acho: p.acho.filter((n) => n.id !== nid), disse: [...p.disse, { ...nota, em: new Date() }] });
+  };
+  const ult = ultimaConversa(p);
+
+  return (
+    <div className="pagina">
+      <a className="voltar" href="#/relacoes">← Relações</a>
+      <header className="cabeca-pessoa">
+        <Avatar p={p} grande />
+        <div>
+          <h1>{p.nome}</h1>
+          <p className="nota-lateral">
+            {[p.vinculo, ult ? `última conversa ${haQuanto(diasDesde(ult))}` : 'nenhuma conversa registrada'].filter(Boolean).join(' · ')}
+          </p>
+        </div>
+        {!editando && <button className="link-botao" type="button" onClick={() => setEditando(true)}>Editar</button>}
+      </header>
+      {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
+
+      <div className="grade-ficha">
+        <div className="coluna-ficha">
+          <AnotarRapido p={p} salvar={salvar} />
+          <div className="duas-colunas">
+            <section className="painel" aria-labelledby="t-disse">
+              <h2 id="t-disse" className="sobretitulo azul">O que {p.nome} disse ou mostrou</h2>
+              <ListaNotas notas={p.disse} vazio="Nada ainda. É a fonte mais confiável: o que a pessoa contou." remover={tirar('disse')} />
+            </section>
+            <section className="painel" aria-labelledby="t-acho">
+              <h2 id="t-acho" className="sobretitulo">O que eu acho (a confirmar)</h2>
+              <ListaNotas
+                notas={p.acho}
+                vazio="Impressões suas, não fatos. Quando confirmar com a pessoa, passe para o lado do que ela disse."
+                remover={tirar('acho')}
+                acao={{ rotulo: 'Confirmei', fazer: confirmar }}
+              />
+            </section>
+          </div>
+          <section className="painel" aria-labelledby="t-fav">
+            <h2 id="t-fav" className="sobretitulo">Favoritos</h2>
+            {porCategoria.length === 0 ? (
+              <p className="nota-lateral">Nenhum favorito ainda. Em “Anotar”, escolha “Favorito” e o tipo.</p>
+            ) : (
+              <div className="favoritos">
+                {porCategoria.map((c) => (
+                  <div key={c.id}>
+                    <h3 className="titulo-pequeno">{c.rotulo}</h3>
+                    <ul className="chips">
+                      {c.itens.map((f) => (
+                        <li key={f.id} className="chip">
+                          <span aria-hidden="true">★</span> {f.texto}
+                          <button type="button" className="chip-x" aria-label={`Apagar favorito: ${f.texto}`} onClick={() => salvar({ ...p, favoritos: p.favoritos.filter((x) => x.id !== f.id) })}>×</button>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
+          </section>
+          <section className="painel" aria-labelledby="t-evitar">
+            <h2 id="t-evitar" className="sobretitulo">Não gosta, evitar</h2>
+            <ListaNotas notas={p.evitar} vazio="Assuntos, brincadeiras ou coisas que incomodam. Saber disso também é cuidado." remover={tirar('evitar')} />
+          </section>
+          <Datas p={p} salvar={salvar} />
+        </div>
+        <div className="coluna-ficha">
+          <Conversas p={p} salvar={salvar} />
+          <Principios />
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -26,7 +26,7 @@ export function Ajustes() {
       const copia = lerCopia(texto);
       const ok = window.confirm(
         `Restaurar a cópia de ${dataHora(copia.exportadoEm)}? ` +
-          `Ela tem ${copia.cartoes.length} cartões estudados e ${copia.escritas.length} textos. ` +
+          `Ela tem ${copia.cartoes.length} cartões estudados, ${copia.escritas.length} textos e ${copia.pessoas.length} fichas de Relações. ` +
           `Os dados atuais deste aparelho (${estados.size} cartões, ${escritas.length} textos) serão substituídos.`,
       );
       if (!ok) return;
@@ -41,7 +41,7 @@ export function Ajustes() {
   }
 
   async function apagar() {
-    if (!window.confirm('Apagar todo o progresso e todos os textos deste aparelho? Isso não pode ser desfeito. Baixe uma cópia antes, se quiser guardar.')) return;
+    if (!window.confirm('Apagar todo o progresso, todos os textos e as fichas de Relações deste aparelho? Isso não pode ser desfeito. Baixe uma cópia antes, se quiser guardar.')) return;
     await apagarTudo();
     await recarregar();
     setMensagem('Dados apagados.');
