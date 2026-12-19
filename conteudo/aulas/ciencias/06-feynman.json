@@ -1,0 +1,66 @@
+{
+  "id": "feynman",
+  "nome": "Richard Feynman",
+  "datas": "1918–1988",
+  "ano": 1918,
+  "ficha": "richard-feynman",
+  "contexto": [
+    "Richard Feynman nasceu em Nova York e cresceu em Far Rockaway, no Queens, numa família judia de classe média. O pai, vendedor de uniformes, o ensinava a observar a natureza e a diferença entre saber o nome de algo e entender algo. Consertava rádios ainda menino.",
+    "Estudou no MIT e em Princeton. Muito jovem, participou do Projeto Manhattan, em Los Alamos, que construiu a bomba atômica. Ali ficou famoso por abrir os cofres dos colegas para mostrar falhas de segurança. Sua primeira esposa, Arline, morreu de tuberculose em 1945.",
+    "Foi professor em Cornell e no Caltech. Deu aulas no Rio de Janeiro em 1951–1952, onde tocou frigideira numa escola de samba e criticou o ensino de física brasileiro, que via como decoreba. Ganhou o Nobel de Física em 1965 pela eletrodinâmica quântica. Em 1986, na comissão do acidente do ônibus espacial Challenger, mostrou na TV, com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio."
+  ],
+  "pergunta": "Como saber se eu realmente entendi alguma coisa, ou só decorei?",
+  "conceitos": [
+    {
+      "nome": "Não enganar a si mesmo",
+      "explicacao": "“O primeiro princípio é que você não deve enganar a si mesmo, e você é a pessoa mais fácil de enganar.” A integridade científica é relatar também o que pode invalidar o próprio resultado.",
+      "exemplo": "Contar no relatório os experimentos que deram errado, e não só os que confirmam a sua ideia."
+    },
+    {
+      "nome": "Saber o nome não é saber",
+      "explicacao": "O pai mostrou a Feynman que dá para saber o nome de um pássaro em várias línguas e não saber nada sobre o pássaro. O que importa é observar o que ele faz.",
+      "exemplo": "Saber dizer “mitocôndria” sem conseguir explicar o que ela faz e por quê."
+    },
+    {
+      "nome": "Explicar com palavras simples",
+      "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Feynman preparava aulas para calouros como teste do próprio entendimento.",
+      "exemplo": "Tentar explicar um conceito para um irmão mais novo e descobrir onde você trava."
+    },
+    {
+      "nome": "Ciência de culto à carga",
+      "explicacao": "Pesquisas que imitam a forma da ciência (jaleco, gráficos, jargão) sem a honestidade e o rigor que a fazem funcionar. Feynman compara a ilhas do Pacífico que construíram pistas de pouso de madeira esperando que os aviões voltassem.",
+      "exemplo": "Um produto anunciado como “cientificamente comprovado” sem estudo controlado."
+    },
+    {
+      "nome": "Diagramas de Feynman",
+      "explicacao": "Desenhos simples que representam interações entre partículas e facilitam cálculos complicados da física quântica. São usados até hoje.",
+      "exemplo": "Um elétron que emite um fóton é desenhado como uma linha que se divide em duas."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a ciência exige uma honestidade a mais (Ciência de culto à carga, 1974)",
+    "passos": [
+      "Muitas atividades parecem ciência porque seguem a forma: experimentos, números, publicações.",
+      "Mas falta a elas um ingrediente: uma honestidade extrema, que inclui procurar e relatar o que pode estar errado.",
+      "Sem isso, o pesquisador tende a ver o que quer ver e a esconder os resultados incômodos.",
+      "A natureza não se deixa enganar: o que não funciona continua sem funcionar.",
+      "Logo, o primeiro princípio da ciência é não enganar a si mesmo, e só depois não enganar os outros."
+    ],
+    "fonte": "Feynman, discurso de formatura no Caltech, “Ciência de culto à carga” (1974), em O senhor está brincando, Sr. Feynman! (1985)."
+  },
+  "criticas": [
+    { "quem": "Biógrafos e colegas", "texto": "Parte das histórias divertidas de seus livros foi contada e recontada por ele mesmo, e o personagem do gênio brincalhão foi cuidadosamente construído." },
+    { "quem": "Críticas ao comportamento com mulheres", "texto": "Seus livros narram com orgulho atitudes machistas, como técnicas para abordar mulheres em bares, o que hoje é muito criticado." },
+    { "quem": "Educadores brasileiros", "texto": "Sua crítica ao ensino no Brasil de 1952 continua atual em parte, mas ignorava as condições materiais das escolas e dos professores." }
+  ],
+  "ligacao": "Feynman é o espírito do Centro de Estudos: escrever de memória com suas palavras é o teste de Feynman. Se não sai, você ainda não entendeu, e tudo bem: é para isso que o cartão volta.",
+  "leia": "Feynman, O senhor está brincando, Sr. Feynman!, capítulos sobre o Brasil e “Ciência de culto à carga” (nível 1).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Qual o primeiro princípio da ciência para Feynman?", "verso": "Não enganar a si mesmo, e você é a pessoa mais fácil de enganar." },
+    { "nivel": 1, "frente": "O que significa “saber o nome não é saber”?", "verso": "Saber nomear algo não é entender o que ele faz e por quê." },
+    { "nivel": 1, "frente": "O que é ciência de culto à carga?", "verso": "Pesquisa que imita a forma da ciência sem a honestidade e o rigor que a fazem funcionar." },
+    { "nivel": 1, "frente": "Qual teste de entendimento Feynman propunha?", "verso": "Explicar com palavras simples; se não consegue, talvez ainda não tenha entendido." },
+    { "nivel": 1, "frente": "O que Feynman mostrou na investigação do Challenger?", "verso": "Com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio." },
+    { "nivel": 4, "frente": "Que crítica se faz ao personagem de Feynman?", "verso": "O gênio brincalhão foi construído por ele mesmo, e os livros narram com orgulho atitudes machistas." }
+  ]
+}

@@ -76,7 +76,7 @@ export function App() {
       ativa = 'biblioteca';
       break;
     case 'aulas':
-      tela = <Aulas area={arg} key={arg} />;
+      tela = <Aulas area={arg} key={arg ?? 'todas'} />;
       ativa = 'biblioteca';
       break;
     case 'aula':

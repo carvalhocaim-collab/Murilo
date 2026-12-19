@@ -1,0 +1,67 @@
+{
+  "id": "kuhn",
+  "nome": "Thomas Kuhn",
+  "datas": "1922–1996",
+  "ano": 1922,
+  "ficha": "karl-popper-e-thomas-kuhn",
+  "contexto": [
+    "Thomas Samuel Kuhn nasceu em Cincinnati, nos Estados Unidos, filho de um engenheiro. Formou-se e fez doutorado em física em Harvard; durante a Segunda Guerra, trabalhou em pesquisa de radar.",
+    "Em 1947, preparando um curso de ciência para estudantes de humanas, leu a Física de Aristóteles e achou aquilo absurdo. Até que, num dia de verão, entendeu: Aristóteles não era um mau físico; ele pensava com conceitos diferentes, e dentro deles fazia sentido. Isso mudou sua carreira, e ele foi para a história e a filosofia da ciência.",
+    "Publicou A revolução copernicana (1957) e A estrutura das revoluções científicas (1962), um dos livros acadêmicos mais citados do século XX. Foi professor em Berkeley, Princeton e no MIT. A palavra “paradigma”, que ele popularizou, virou de uso comum."
+  ],
+  "pergunta": "A ciência avança somando descobertas, ou por rupturas?",
+  "conceitos": [
+    {
+      "nome": "Paradigma",
+      "explicacao": "O conjunto de teorias, métodos, problemas exemplares e valores que uma comunidade científica compartilha num período. Define que perguntas fazer e o que conta como solução.",
+      "exemplo": "A física newtoniana foi o paradigma da física por cerca de dois séculos."
+    },
+    {
+      "nome": "Ciência normal",
+      "explicacao": "A maior parte do trabalho científico consiste em resolver “quebra-cabeças” dentro do paradigma aceito, sem questioná-lo.",
+      "exemplo": "Calcular com mais precisão a órbita de um planeta usando as leis de Newton."
+    },
+    {
+      "nome": "Anomalia e crise",
+      "explicacao": "Às vezes aparecem resultados que o paradigma não consegue explicar (anomalias). Se se acumulam e resistem, instala-se uma crise, e os cientistas começam a buscar alternativas.",
+      "exemplo": "A órbita de Mercúrio tinha um desvio que a física de Newton não explicava; a relatividade de Einstein explicou."
+    },
+    {
+      "nome": "Revolução científica",
+      "explicacao": "A troca de um paradigma por outro. Não é só acrescentar conhecimento: muda o modo de ver o mundo, como uma mudança de gestalt.",
+      "exemplo": "A passagem do geocentrismo para o heliocentrismo, ou da física newtoniana para a relatividade."
+    },
+    {
+      "nome": "Incomensurabilidade",
+      "explicacao": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra: usam conceitos com sentidos diferentes e valorizam problemas diferentes.",
+      "exemplo": "“Massa” não significa exatamente a mesma coisa para Newton e para Einstein."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como a ciência muda (A estrutura das revoluções científicas)",
+    "passos": [
+      "Na maior parte do tempo, os cientistas trabalham dentro de um paradigma, resolvendo quebra-cabeças.",
+      "Quando surgem anomalias, a primeira reação é ajustá-las ao paradigma, e não abandoná-lo.",
+      "Se as anomalias se acumulam e resistem, há crise, e surgem paradigmas alternativos.",
+      "A comunidade adota um novo paradigma por um processo que envolve argumentos, mas também persuasão e mudança de geração.",
+      "Logo, a ciência não avança só por acúmulo linear: alterna períodos de ciência normal e revoluções."
+    ],
+    "fonte": "Thomas Kuhn, A estrutura das revoluções científicas (1962)."
+  },
+  "criticas": [
+    { "quem": "Karl Popper e seguidores", "texto": "A ciência normal, acrítica, seria um perigo, e Kuhn tornaria a escolha de teorias uma questão de psicologia de grupo, quase irracional." },
+    { "quem": "Margaret Masterman (1970)", "texto": "Kuhn usa a palavra “paradigma” em pelo menos 21 sentidos diferentes no livro, o que a torna vaga; ele depois propôs termos mais precisos." },
+    { "quem": "Críticos do relativismo", "texto": "Se paradigmas são incomensuráveis, como dizer que a ciência progride? Kuhn respondeu que teorias novas resolvem mais e melhores problemas, mas o debate continua." }
+  ],
+  "ligacao": "Kuhn ajuda o Rascunho a entender por que é difícil mudar de ideia: não se troca só uma opinião, mas um jeito de ver. E lembra que as anomalias que você encontra são valiosas.",
+  "leia": "Thomas Kuhn, A estrutura das revoluções científicas, capítulos 1 a 3 (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é um paradigma para Kuhn?", "verso": "O conjunto de teorias, métodos, problemas e valores compartilhados por uma comunidade científica num período." },
+    { "nivel": 1, "frente": "O que é ciência normal?", "verso": "Resolver quebra-cabeças dentro do paradigma aceito, sem questioná-lo." },
+    { "nivel": 1, "frente": "O que é uma anomalia?", "verso": "Um resultado que o paradigma não consegue explicar." },
+    { "nivel": 1, "frente": "O que é uma revolução científica?", "verso": "A troca de um paradigma por outro, que muda o modo de ver o mundo." },
+    { "nivel": 1, "frente": "O que é incomensurabilidade?", "verso": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra." },
+    { "nivel": 3, "frente": "Qual a principal diferença entre Popper e Kuhn?", "verso": "Popper: a ciência avança por refutações. Kuhn: alterna ciência normal e revoluções, e anomalias não derrubam o paradigma de imediato." },
+    { "nivel": 4, "frente": "Qual a crítica de Margaret Masterman a Kuhn?", "verso": "Ele usa “paradigma” em pelo menos 21 sentidos diferentes, o que torna o conceito vago." }
+  ]
+}

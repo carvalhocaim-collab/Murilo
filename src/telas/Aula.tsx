@@ -1,15 +1,22 @@
 import { useState } from 'react';
 import { aulaPorId, aulas, NIVEIS, type Aula, type CartaoConteudo } from '../conteudo';
-import { areaPorId } from '../conteudo/biblioteca';
+import { areaPorId, areas } from '../conteudo/biblioteca';
 import { CartaoEstudo } from '../componentes/CartaoEstudo';
 import { Escrita } from '../componentes/Escrita';
 import { useEstado } from '../dados/estado';
 import { firme, Rating, type Grade } from '../dados/srs';
 import { NaoEncontrado } from './Modulo';
 
-const NOMES_AREA: Record<string, string> = { filosofia: 'Filosofia' };
-
 const ano = (n: number) => (n < 0 ? `${-n} a.C.` : `${n}`);
+
+/** "da Filosofia", "das Ciências" */
+const daArea = (nome: string) => (nome.endsWith('s') ? `das ${nome}` : `da ${nome}`);
+
+/** Aulas de uma área: as escritas para ela e as de pensadores que também têm ficha nela (como Marx em Economia). */
+export function aulasDaArea(area: string) {
+  const fichas = new Set(areaPorId.get(area)?.pensadores.map((p) => p.id) ?? []);
+  return aulas.filter((a) => a.area === area || fichas.has(a.ficha));
+}
 
 function useProgressoAula(a: Aula) {
   const { estados } = useEstado();
@@ -21,32 +28,55 @@ function useProgressoAula(a: Aula) {
   return { estudados, firmes, total: a.cartoes.length };
 }
 
-/** Lista das aulas de uma área, como linha do tempo. */
-export function Aulas({ area = 'filosofia' }: { area?: string }) {
-  const lista = aulas.filter((a) => a.area === area);
+/** A aula para continuar (começada e não terminada) ou a próxima ainda não aberta, na ordem das áreas da Biblioteca. */
+export function aulaSugerida(estudado: (id: string) => boolean) {
+  const emOrdem = areas.flatMap((ar) => aulas.filter((a) => a.area === ar.id));
+  const feitos = (a: Aula) => a.cartoes.filter((c) => estudado(c.id)).length;
+  const comecada = emOrdem.find((a) => feitos(a) > 0 && feitos(a) < a.cartoes.length);
+  if (comecada) return { aula: comecada, continuar: true };
+  const nova = emOrdem.find((a) => feitos(a) === 0);
+  return nova ? { aula: nova, continuar: false } : null;
+}
+
+/** Linha do tempo: de uma área (#/aulas/<área>) ou de todas (#/aulas). */
+export function Aulas({ area }: { area?: string }) {
+  const { estados } = useEstado();
+  const a = area ? areaPorId.get(area) : undefined;
+  if (area && !a) return <NaoEncontrado />;
+  const lista = a ? aulasDaArea(a.id) : aulas;
   if (!lista.length) return <NaoEncontrado />;
-  const nome = NOMES_AREA[area] ?? area;
+  const estudadas = lista.filter((x) => x.cartoes.some((c) => estados.has(c.id))).length;
+  const areasComAula = areas.filter((ar) => aulasDaArea(ar.id).length);
   return (
     <div className="pagina">
-      <a href={`#/biblioteca/${area}`} className="voltar">‹ {areaPorId.get(area)?.nome ?? 'Biblioteca'}</a>
+      <a href={a ? `#/biblioteca/${a.id}` : '#/biblioteca'} className="voltar">‹ {a?.nome ?? 'Biblioteca'}</a>
       <header className="cabeca-pagina">
-        <span className="sobretitulo">Aulas dos pensadores · {nome}</span>
-        <h1>Linha do tempo da {nome}</h1>
+        <span className="sobretitulo">Aulas dos pensadores{a && ` · ${a.nome}`}</span>
+        <h1>{a ? `Linha do tempo ${daArea(a.nome)}` : 'Linha do tempo de todas as áreas'}</h1>
         <p className="subtitulo">
-          {lista.length} aulas, da Grécia antiga ao século XX. Cada uma conta quem foi o pensador, em que mundo viveu, as
-          ideias centrais, um argumento passo a passo e as críticas que recebeu. Os cartões de cada aula entram nas suas
+          {lista.length} aulas em ordem histórica. Cada uma conta quem foi o pensador, em que mundo viveu, as ideias
+          centrais, um argumento passo a passo e as críticas que recebeu. Os cartões de cada aula entram nas suas
           revisões.
         </p>
+        <p className="nota-lateral">{estudadas} de {lista.length} aulas começadas.</p>
       </header>
+      <nav className="filtro-areas" aria-label="Escolher área">
+        <a href="#/aulas" aria-current={!a ? 'page' : undefined}>Todas</a>
+        {areasComAula.map((ar) => (
+          <a key={ar.id} href={`#/aulas/${ar.id}`} aria-current={a?.id === ar.id ? 'page' : undefined}>
+            {ar.nome}
+          </a>
+        ))}
+      </nav>
       <p className="aviso-pequeno">Aulas escritas pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
       <ol className="linha-tempo">
-        {lista.map((a, i) => {
+        {lista.map((x, i) => {
           const anterior = lista[i - 1];
-          const novaEra = !anterior || era(anterior.ano) !== era(a.ano);
+          const novaEra = !anterior || era(anterior.ano) !== era(x.ano);
           return (
-            <li key={a.id}>
-              {novaEra && <span className="era">{era(a.ano)}</span>}
-              <ItemLinha a={a} />
+            <li key={x.id}>
+              {novaEra && <span className="era">{era(x.ano)}</span>}
+              <ItemLinha a={x} mostrarArea={!a} />
             </li>
           );
         })}
@@ -57,13 +87,13 @@ export function Aulas({ area = 'filosofia' }: { area?: string }) {
 
 function era(n: number) {
   if (n < 500) return 'Antiguidade';
-  if (n < 1500) return 'Idade Média';
+  if (n < 1450) return 'Idade Média';
   if (n < 1800) return 'Modernidade';
   if (n < 1900) return 'Século XIX';
   return 'Século XX';
 }
 
-function ItemLinha({ a }: { a: Aula }) {
+function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean }) {
   const { estudados, firmes, total } = useProgressoAula(a);
   return (
     <a href={`#/aula/${a.id}`} className="marco">
@@ -72,6 +102,7 @@ function ItemLinha({ a }: { a: Aula }) {
         <strong>{a.nome}</strong>
         <span className="marco-pergunta">{a.pergunta}</span>
         <span className="nota-lateral">
+          {mostrarArea && `${areaPorId.get(a.area)?.nome} · `}
           {a.datas} ·{' '}
           {estudados === 0 ? `${total} cartões` : `${estudados} de ${total} cartões estudados · ${firmes} firmes`}
         </span>
@@ -277,4 +308,3 @@ export function AulasDaFicha({ ficha }: { ficha: string }) {
   );
 }
 
-export const areasComAulas = new Set(aulas.map((a) => a.area));

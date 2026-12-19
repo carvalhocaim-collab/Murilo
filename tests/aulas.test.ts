@@ -10,6 +10,11 @@ describe('aulas dos pensadores', () => {
     expect(f.map((a) => a.ano)).toEqual([...f.map((a) => a.ano)].sort((x, y) => x - y));
   });
 
+  it('tem aulas em todas as sete áreas', () => {
+    expect(new Set(aulas.map((a) => a.area)).size).toBe(7);
+    expect(aulas.length).toBeGreaterThanOrEqual(50);
+  });
+
   it('cada aula aponta para uma ficha que existe na Biblioteca', () => {
     const fichas = new Set(areas.flatMap((a) => a.pensadores.map((p) => p.id)));
     for (const a of aulas) expect(fichas.has(a.ficha), a.id).toBe(true);

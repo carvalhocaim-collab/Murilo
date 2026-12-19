@@ -5,7 +5,7 @@ import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
 import { aulas } from '../conteudo';
-import { areasComAulas, AulasDaFicha } from './Aula';
+import { aulasDaArea, AulasDaFicha } from './Aula';
 
 const ESTADOS: { v: EstadoLeitura; rotulo: string }[] = [
   { v: 'quero', rotulo: 'Quero ler' },
@@ -92,12 +92,12 @@ export function Biblioteca() {
         </section>
       )}
 
-      <a className="painel painel-faixa destaque-aulas" href="#/aulas/filosofia">
-        <span className="sobretitulo">Novo · Aulas dos pensadores</span>
-        <strong className="titulo-modulo pequeno">Linha do tempo da Filosofia</strong>
+      <a className="painel painel-faixa destaque-aulas" href="#/aulas">
+        <span className="sobretitulo">Aulas dos pensadores</span>
+        <strong className="titulo-modulo pequeno">Linha do tempo de todas as áreas</strong>
         <span>
-          {aulas.filter((a) => a.area === 'filosofia').length} aulas, de Sócrates a Simone de Beauvoir: a vida, o mundo em
-          que viveram, as ideias, um argumento passo a passo e as críticas. Os cartões entram nas revisões.
+          {aulas.length} aulas, de Heródoto a Amartya Sen: a vida de cada pensador, o mundo em que viveu, as ideias, um
+          argumento passo a passo e as críticas. Os cartões entram nas revisões.
         </span>
       </a>
 
@@ -173,10 +173,10 @@ export function AreaBiblioteca({ id }: { id: string }) {
         <p className="subtitulo">{a.intro}</p>
       </header>
 
-      {areasComAulas.has(a.id) && (
+      {aulasDaArea(a.id).length > 0 && (
         <a className="painel painel-faixa destaque-aulas" href={`#/aulas/${a.id}`}>
-          <span className="sobretitulo">Aulas dos pensadores</span>
-          <strong className="titulo-modulo pequeno">Linha do tempo da {a.nome}</strong>
+          <span className="sobretitulo">Aulas dos pensadores · {aulasDaArea(a.id).length} aulas</span>
+          <strong className="titulo-modulo pequeno">Linha do tempo {a.nome.endsWith('s') ? 'das' : 'da'} {a.nome}</strong>
           <span>Comece por aqui: uma aula por pensador, em ordem histórica, com cartões para lembrar.</span>
         </a>
       )}

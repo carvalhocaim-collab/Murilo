@@ -1,6 +1,8 @@
 import { cartoes, ehCartaoDaTrilha, NIVEIS } from '../conteudo';
 import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Templo } from '../componentes/Templo';
+import { areaPorId } from '../conteudo/biblioteca';
+import { aulaSugerida } from './Aula';
 import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
 import {
@@ -19,6 +21,7 @@ export function Inicio() {
   const p = placar(revisoes, agora);
   const firmes = [...estados.values()].filter((e) => ehCartaoDaTrilha(e.id) && firme(e)).length;
   const estudadosTrilha = [...estados.keys()].filter(ehCartaoDaTrilha).length;
+  const sugestao = aulaSugerida((id) => estados.has(id));
   const comecando = estados.size === 0 && escritas.length === 0;
   const rotina = ajustes.rotina;
   const minutos = rotina?.minutos ?? 35;
@@ -105,6 +108,21 @@ export function Inicio() {
               Monte seu plano de estudo
             </span>
             <PlanoRotina />
+          </section>
+        )}
+
+        {sugestao && (
+          <section className="painel painel-faixa">
+            <span className="sobretitulo">
+              {sugestao.continuar ? 'Continuar a aula' : 'Aula de um pensador'} · {areaPorId.get(sugestao.aula.area)?.nome}
+            </span>
+            <a className="titulo-modulo pequeno link-aula" href={`#/aula/${sugestao.aula.id}`}>
+              {sugestao.aula.nome}
+            </a>
+            <span className="marco-pergunta">{sugestao.aula.pergunta}</span>
+            <span className="nota-lateral">
+              Para quando sobrar tempo depois da sessão, ou num dia de folga. <a href="#/aulas">Ver todas as aulas</a>
+            </span>
           </section>
         )}
 

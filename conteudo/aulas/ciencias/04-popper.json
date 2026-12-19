@@ -1,0 +1,61 @@
+{
+  "id": "popper",
+  "nome": "Karl Popper",
+  "datas": "1902–1994",
+  "ano": 1902,
+  "ficha": "karl-popper-e-thomas-kuhn",
+  "contexto": [
+    "Karl Popper nasceu em Viena, numa família de origem judia convertida ao protestantismo; o pai era advogado e tinha uma biblioteca enorme. Depois da Primeira Guerra, a família empobreceu. Popper foi aprendiz de marceneiro, assistente social com crianças e professor primário enquanto estudava.",
+    "Aos 17 anos passou um tempo próximo dos comunistas e se decepcionou quando viu jovens morrerem num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
+    "Publicou A lógica da pesquisa científica em 1934. Com o avanço nazista, emigrou em 1937 para a Nova Zelândia, onde escreveu A sociedade aberta e seus inimigos (1945). Depois foi professor na London School of Economics por mais de vinte anos."
+  ],
+  "pergunta": "O que separa a ciência de outras formas de explicar o mundo?",
+  "conceitos": [
+    {
+      "nome": "Falseabilidade",
+      "explicacao": "Uma teoria é científica se pode ser refutada por alguma observação possível. Uma teoria que explica qualquer resultado, até o contrário, não diz nada sobre o mundo.",
+      "exemplo": "“Todos os cisnes são brancos” é científica: um cisne negro a refuta (e cisnes negros existem na Austrália)."
+    },
+    {
+      "nome": "O problema da indução",
+      "explicacao": "Nenhuma quantidade de confirmações prova uma lei universal, mas uma única refutação basta para derrubá-la. Por isso a ciência não avança acumulando confirmações.",
+      "exemplo": "Ver mil cisnes brancos não prova que todos são brancos."
+    },
+    {
+      "nome": "Conjecturas e refutações",
+      "explicacao": "A ciência avança propondo hipóteses ousadas (conjecturas) e tentando derrubá-las com testes severos. As que sobrevivem são mantidas provisoriamente, nunca provadas de vez.",
+      "exemplo": "A relatividade previu que a luz das estrelas se curvaria perto do Sol; em 1919, um eclipse permitiu testar, e a previsão não falhou. A observação feita em Sobral, no Ceará, foi uma das usadas."
+    },
+    {
+      "nome": "Sociedade aberta",
+      "explicacao": "Assim como a ciência, a política deve permitir a crítica e a correção dos erros. A sociedade aberta é a que permite trocar governantes sem violência; os inimigos dela (Popper cita Platão, Hegel e Marx) prometem verdades definitivas sobre a história.",
+      "exemplo": "Eleições livres são um mecanismo para corrigir erros de governo sem derramamento de sangue."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a falseabilidade é o critério da ciência (A lógica da pesquisa científica)",
+    "passos": [
+      "Leis científicas são universais: falam de todos os casos, inclusive dos que nunca observamos.",
+      "Nenhuma quantidade finita de observações confirma uma afirmação sobre infinitos casos.",
+      "Mas uma única observação contrária mostra que a afirmação universal é falsa.",
+      "Uma teoria só nos diz algo sobre o mundo se proíbe certos acontecimentos, ou seja, se pode ser refutada.",
+      "Logo, o que distingue a ciência não é ser verificada, mas ser falseável e resistir a testes severos."
+    ],
+    "fonte": "Popper, A lógica da pesquisa científica (1934); Conjecturas e refutações (1963)."
+  },
+  "criticas": [
+    { "quem": "Thomas Kuhn", "texto": "Na história real, cientistas não abandonam uma teoria na primeira refutação: tratam as anomalias como problemas a resolver dentro do paradigma." },
+    { "quem": "Imre Lakatos e a tese de Duhem-Quine", "texto": "Uma teoria nunca é testada sozinha, mas junto com hipóteses auxiliares; diante de uma refutação, pode-se sempre culpar uma delas." },
+    { "quem": "Biólogos e cientistas sociais", "texto": "Algumas ciências históricas, como a evolução, não fazem previsões tão precisas quanto a física, mas são científicas mesmo assim (Popper chegou a mudar de ideia sobre o darwinismo)." }
+  ],
+  "ligacao": "Popper dá ao Rascunho uma postura: procurar o que poderia mostrar que você está errado. É também a lógica do placar honesto do Centro de Estudos: testar a memória é tentar refutar a sensação de que você sabe.",
+  "leia": "Popper, Conjecturas e refutações, capítulo 1 (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é falseabilidade?", "verso": "Uma teoria é científica se pode ser refutada por alguma observação possível." },
+    { "nivel": 1, "frente": "Por que, para Popper, confirmações não provam uma lei?", "verso": "Nenhum número finito de casos prova uma afirmação universal, mas um único contraexemplo a derruba." },
+    { "nivel": 1, "frente": "O que são conjecturas e refutações?", "verso": "A ciência avança propondo hipóteses ousadas e tentando derrubá-las com testes severos." },
+    { "nivel": 1, "frente": "O que é a sociedade aberta?", "verso": "A que permite crítica e correção de erros, e a troca de governantes sem violência." },
+    { "nivel": 1, "frente": "Por que Popper achava a psicanálise não científica?", "verso": "Porque explica qualquer comportamento e o seu contrário, sem poder ser refutada." },
+    { "nivel": 4, "frente": "Qual a crítica de Duhem-Quine a Popper?", "verso": "Uma teoria é testada junto com hipóteses auxiliares; diante de uma refutação, pode-se culpar uma delas." }
+  ]
+}

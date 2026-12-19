@@ -1,0 +1,66 @@
+{
+  "id": "ostrom",
+  "nome": "Elinor Ostrom",
+  "datas": "1933–2012",
+  "ano": 1933,
+  "ficha": "elinor-ostrom",
+  "contexto": [
+    "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, disseram que mulher não devia estudar matemática avançada, o que lhe fechou portas na economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
+    "No doutorado, estudou como as cidades do sul da Califórnia administravam juntas a água subterrânea, que estava sendo esgotada e invadida pela água do mar. Com o marido, Vincent Ostrom, fundou na Universidade de Indiana um centro de pesquisa interdisciplinar.",
+    "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia."
+  ],
+  "pergunta": "Um recurso que é de todos está condenado a ser destruído?",
+  "conceitos": [
+    {
+      "nome": "A tragédia dos comuns",
+      "explicacao": "A tese de Garrett Hardin (1968): num pasto aberto a todos, cada pastor ganha ao pôr mais uma vaca, mas o custo do esgotamento é dividido por todos. Resultado: todos põem vacas demais e o pasto é destruído. As soluções seriam privatizar ou deixar o Estado controlar.",
+      "exemplo": "Pesca excessiva num rio em que ninguém controla quanto cada um tira."
+    },
+    {
+      "nome": "Bens comuns",
+      "explicacao": "Recursos de uso coletivo, como pastos, florestas, pesqueiros e água subterrânea, de onde é difícil excluir as pessoas, mas o que um tira diminui o que sobra para os outros.",
+      "exemplo": "Um lençol freático usado por várias fazendas."
+    },
+    {
+      "nome": "Autogestão comunitária",
+      "explicacao": "Ostrom mostrou, com dados de campo, que muitas comunidades criaram regras próprias para usar recursos comuns de forma sustentável por séculos, sem privatizar e sem o Estado mandar.",
+      "exemplo": "Aldeias suíças de Törbel administram pastagens alpinas em comum desde a Idade Média."
+    },
+    {
+      "nome": "Princípios de desenho",
+      "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar.",
+      "exemplo": "Pescadores que decidem juntos os turnos de pesca e fiscalizam uns aos outros."
+    },
+    {
+      "nome": "Policentrismo",
+      "explicacao": "Problemas complexos são melhor governados por vários centros de decisão em escalas diferentes (local, regional, nacional), e não por uma única autoridade.",
+      "exemplo": "Combater a mudança climática com ações de cidades, estados, empresas e países ao mesmo tempo."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a tragédia dos comuns não é inevitável (Governando os comuns)",
+    "passos": [
+      "Hardin supôs que os usuários de um recurso comum não conseguem se comunicar nem criar regras.",
+      "Mas, em muitos lugares, os usuários se conhecem, conversam e têm interesse em manter o recurso para o futuro.",
+      "Estudos de campo mostram comunidades que mantêm pastos, águas e florestas por séculos com regras próprias.",
+      "Esses casos têm princípios em comum que podem ser identificados e reproduzidos.",
+      "Logo, além do mercado e do Estado, há uma terceira via: a autogestão dos comuns pelas próprias comunidades."
+    ],
+    "fonte": "Elinor Ostrom, Governando os comuns (1990), capítulos 1 e 3."
+  },
+  "criticas": [
+    { "quem": "Críticos de escala", "texto": "As soluções funcionam bem em comunidades pequenas e estáveis, mas é difícil aplicá-las a problemas globais, como o clima ou os oceanos, com bilhões de usuários." },
+    { "quem": "Pensadores críticos", "texto": "A ênfase nas regras locais pode ignorar desigualdades de poder dentro das comunidades e pressões externas do mercado." },
+    { "quem": "Economistas tradicionais", "texto": "Os estudos de caso são ricos, mas difíceis de generalizar; o sucesso pode depender de condições muito específicas." }
+  ],
+  "ligacao": "Ostrom dá ao Rascunho uma resposta ao “cada um por si”: pessoas comuns, organizadas, conseguem cuidar do que é de todos. Combina com Tocqueville e com a ideia de agir junto.",
+  "leia": "Elinor Ostrom, Governando os comuns, capítulo 1 (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é a tragédia dos comuns?", "verso": "A tese de Hardin: num recurso aberto a todos, cada um ganha usando mais, e o recurso acaba destruído." },
+    { "nivel": 1, "frente": "O que Ostrom mostrou sobre os comuns?", "verso": "Muitas comunidades criam regras próprias e mantêm recursos comuns por séculos, sem privatizar nem depender do Estado." },
+    { "nivel": 1, "frente": "Cite três princípios de desenho de Ostrom.", "verso": "Limites claros de quem usa, participação dos usuários nas regras, monitoramento e punições graduais (entre outros)." },
+    { "nivel": 1, "frente": "O que é policentrismo?", "verso": "Governar problemas complexos com vários centros de decisão em escalas diferentes." },
+    { "nivel": 1, "frente": "Por que Ostrom é um marco no Nobel de Economia?", "verso": "Foi a primeira mulher a ganhá-lo, em 2009." },
+    { "nivel": 4, "frente": "Qual o limite de escala apontado nas ideias de Ostrom?", "verso": "Funcionam em comunidades pequenas e estáveis, mas são difíceis de aplicar a problemas globais como o clima." }
+  ]
+}

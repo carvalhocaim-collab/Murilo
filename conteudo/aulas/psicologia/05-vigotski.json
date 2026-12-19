@@ -1,0 +1,61 @@
+{
+  "id": "vigotski",
+  "nome": "Lev Vigotski",
+  "datas": "1896–1934",
+  "ano": 1896,
+  "ficha": "jean-piaget-e-lev-vigotski",
+  "contexto": [
+    "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio e estudou Direito em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
+    "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em 1924 fez uma conferência sobre psicologia em Leningrado que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
+    "Tinha tuberculose e trabalhou de forma febril por cerca de dez anos, com colaboradores como Alexander Luria e Alexei Leontiev. Morreu aos 37 anos. Pensamento e linguagem saiu no ano da sua morte, 1934. Pouco depois, sua obra foi censurada no regime de Stálin e só foi redescoberta no Ocidente a partir dos anos 1960."
+  ],
+  "pergunta": "Aprendemos sozinhos, ou primeiro com os outros?",
+  "conceitos": [
+    {
+      "nome": "Origem social das funções mentais",
+      "explicacao": "Toda função mental superior (atenção voluntária, memória lógica, raciocínio) aparece duas vezes: primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica).",
+      "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”."
+    },
+    {
+      "nome": "Zona de desenvolvimento proximal",
+      "explicacao": "A distância entre o que a criança faz sozinha (desenvolvimento real) e o que consegue fazer com a ajuda de alguém mais experiente (desenvolvimento potencial). O bom ensino atua nessa zona, um pouco à frente do desenvolvimento.",
+      "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá."
+    },
+    {
+      "nome": "Mediação e instrumentos",
+      "explicacao": "A relação humana com o mundo é mediada por instrumentos (ferramentas) e signos (linguagem, números, mapas), criados pela cultura. Os signos transformam o próprio pensamento.",
+      "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória."
+    },
+    {
+      "nome": "Pensamento e linguagem",
+      "explicacao": "Pensamento e linguagem têm origens diferentes, mas se encontram por volta dos dois anos. A fala egocêntrica da criança (falar sozinha) vira fala interior e passa a organizar o pensamento.",
+      "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o ensino deve ir à frente do desenvolvimento (A formação social da mente)",
+    "passos": [
+      "Medir só o que a criança faz sozinha revela apenas as funções que já amadureceram.",
+      "Mas há funções em amadurecimento, que aparecem quando a criança é ajudada.",
+      "Duas crianças com o mesmo desempenho sozinhas podem ter zonas de desenvolvimento proximal muito diferentes.",
+      "O aprendizado com os outros desperta processos internos que depois se tornam da própria criança.",
+      "Logo, o bom ensino é o que se adianta ao desenvolvimento, atuando na zona de desenvolvimento proximal."
+    ],
+    "fonte": "Vigotski, A formação social da mente (coletânea, 1978), capítulo 6; Pensamento e linguagem (1934)."
+  },
+  "criticas": [
+    { "quem": "Piaget (resposta de 1962)", "texto": "Piaget concordou em parte, mas defendeu que a fala egocêntrica desaparece porque a criança se socializa, e não porque vira fala interior." },
+    { "quem": "Pesquisadores atuais", "texto": "O conceito de zona de desenvolvimento proximal é usado de forma vaga e difícil de medir; muitas vezes vira sinônimo genérico de “ajudar o aluno”." },
+    { "quem": "Historiadores da obra", "texto": "As traduções ocidentais foram cortadas e editadas, e parte do que se atribui a Vigotski é interpretação de seus seguidores." }
+  ],
+  "ligacao": "Vigotski justifica estudar com outras pessoas e pedir ajuda: o que você faz hoje com alguém, amanhã faz sozinho. O Centro de Estudos funciona como um colega mais experiente, mas não substitui conversar com gente.",
+  "leia": "Vigotski, A formação social da mente, capítulo 6 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é a zona de desenvolvimento proximal?", "verso": "A distância entre o que a criança faz sozinha e o que faz com a ajuda de alguém mais experiente." },
+    { "nivel": 1, "frente": "Como aparecem as funções mentais superiores, segundo Vigotski?", "verso": "Primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica)." },
+    { "nivel": 1, "frente": "O que é mediação em Vigotski?", "verso": "A relação com o mundo passa por instrumentos e signos (linguagem, números) criados pela cultura." },
+    { "nivel": 1, "frente": "O que acontece com a fala egocêntrica, para Vigotski?", "verso": "Vira fala interior e passa a organizar o pensamento." },
+    { "nivel": 1, "frente": "Qual a principal diferença entre Piaget e Vigotski?", "verso": "Piaget enfatiza a construção individual em estágios; Vigotski, o papel dos outros, da linguagem e da cultura." },
+    { "nivel": 4, "frente": "Qual a crítica ao uso atual da zona de desenvolvimento proximal?", "verso": "É usada de forma vaga e difícil de medir, virando sinônimo genérico de ajudar o aluno." }
+  ]
+}

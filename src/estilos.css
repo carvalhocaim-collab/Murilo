@@ -443,3 +443,11 @@ input[type='checkbox'] { accent-color: var(--destaque); width: 18px; height: 18p
 @media (max-width: 560px) {
   .marco { grid-template-columns: 1fr; gap: 4px; }
 }
+.filtro-areas { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtro-areas a {
+  min-height: 40px; display: inline-flex; align-items: center; padding: 6px 14px; border: 1px solid var(--borda);
+  background: var(--superficie); text-decoration: none; color: var(--texto); font-size: 0.92rem; font-weight: 600;
+}
+.filtro-areas a[aria-current='page'] { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
+.link-aula { text-decoration: none; color: var(--texto); }
+.link-aula:hover { color: var(--destaque); }

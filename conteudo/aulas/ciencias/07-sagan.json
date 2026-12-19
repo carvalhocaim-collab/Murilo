@@ -1,0 +1,66 @@
+{
+  "id": "sagan",
+  "nome": "Carl Sagan",
+  "datas": "1934–1996",
+  "ano": 1934,
+  "ficha": "carl-sagan",
+  "contexto": [
+    "Carl Sagan nasceu no Brooklyn, em Nova York, filho de um operário da indústria de roupas que tinha imigrado da Ucrânia. Ficou fascinado pelas estrelas ainda criança, depois de visitar a Feira Mundial de 1939 e perguntar na biblioteca o que eram as estrelas.",
+    "Estudou na Universidade de Chicago e foi professor em Harvard e em Cornell. Trabalhou nas missões da NASA: Mariner, Viking (a Marte) e Voyager. Ajudou a criar o Disco de Ouro das Voyager, com sons e imagens da Terra, e pediu que a Voyager 1 fotografasse a Terra de longe em 1990: o “pálido ponto azul”.",
+    "Apresentou a série de TV Cosmos (1980), vista por centenas de milhões de pessoas. Estudou o efeito estufa em Vênus e alertou para o “inverno nuclear”. Escreveu O mundo assombrado pelos demônios (1995). Morreu aos 62 anos de uma doença da medula óssea."
+  ],
+  "pergunta": "Como se proteger de enganos, mentiras e pseudociências sem virar alguém que não acredita em nada?",
+  "conceitos": [
+    {
+      "nome": "Afirmações extraordinárias",
+      "explicacao": "“Afirmações extraordinárias exigem evidências extraordinárias.” Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova.",
+      "exemplo": "Dizer que choveu ontem exige pouca prova; dizer que alienígenas sequestraram alguém exige muita."
+    },
+    {
+      "nome": "Kit de detecção de mentiras",
+      "explicacao": "Ferramentas do pensamento crítico: buscar confirmação independente dos fatos, debater com quem conhece o assunto, desconfiar de argumentos de autoridade, considerar várias hipóteses, quantificar, verificar se a hipótese pode ser testada e aplicar a navalha de Occam (preferir a explicação mais simples).",
+      "exemplo": "Antes de compartilhar uma notícia, procurar a mesma informação em fontes independentes."
+    },
+    {
+      "nome": "Falácias comuns",
+      "explicacao": "Sagan lista erros de raciocínio: ataque à pessoa (ad hominem), apelo à ignorância (“ninguém provou que é falso, então é verdade”), falsa dicotomia, confundir correlação com causa, espantalho, entre outros.",
+      "exemplo": "“Fulano é contra a vacina e é médico, então a vacina é perigosa” é argumento de autoridade."
+    },
+    {
+      "nome": "O pálido ponto azul",
+      "explicacao": "Na foto tirada a 6 bilhões de quilômetros, a Terra é menos de um pixel. Sagan usa a imagem para falar de humildade e da responsabilidade de cuidar do único lar que conhecemos.",
+      "exemplo": "Todas as guerras, impérios e histórias humanas aconteceram nesse grão de poeira."
+    },
+    {
+      "nome": "Ciência como vela no escuro",
+      "explicacao": "A ciência é uma ferramenta imperfeita, mas a melhor que temos, de se corrigir. Sem educação científica, a democracia fica vulnerável a charlatães e demagogos.",
+      "exemplo": "Cidadãos que não entendem como funciona uma pesquisa ficam à mercê de quem promete curas milagrosas."
+    }
+  ],
+  "argumento": {
+    "titulo": "O dragão na garagem (O mundo assombrado pelos demônios, cap. 10)",
+    "passos": [
+      "Alguém diz: “há um dragão que cospe fogo na minha garagem”.",
+      "Você vai ver e não há nada. Ele diz que o dragão é invisível. Você propõe espalhar farinha para ver pegadas: ele flutua. Usar um sensor de calor: o fogo dele é frio.",
+      "Para cada teste possível, há uma desculpa especial.",
+      "Qual a diferença entre um dragão invisível, que flutua e cospe fogo frio, e nenhum dragão?",
+      "Logo, uma afirmação que não pode ser testada de nenhuma forma não tem valor como conhecimento, por mais que seja dita com convicção."
+    ],
+    "fonte": "Carl Sagan, O mundo assombrado pelos demônios (1995), capítulo 10, “O dragão na minha garagem”."
+  },
+  "criticas": [
+    { "quem": "Cientistas da época", "texto": "Parte da comunidade científica via com desconfiança sua fama na TV; em 1992 ele não foi aceito na Academia Nacional de Ciências dos EUA, o que muitos atribuíram a ciúme da popularidade." },
+    { "quem": "Debate sobre o inverno nuclear", "texto": "As primeiras previsões do inverno nuclear foram consideradas exageradas por alguns cientistas; modelos posteriores confirmaram efeitos sérios, mas menores." },
+    { "quem": "Críticos do cientificismo", "texto": "O ceticismo científico, quando vira desprezo por religiões e culturas tradicionais, pode afastar as pessoas em vez de convencê-las." }
+  ],
+  "ligacao": "Sagan dá ao Rascunho e à redação do ENEM ferramentas práticas contra a desinformação. O kit de detecção de mentiras é um ótimo repertório para temas como fake news.",
+  "leia": "Carl Sagan, O mundo assombrado pelos demônios, capítulo 12 (nível 1).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que significa “afirmações extraordinárias exigem evidências extraordinárias”?", "verso": "Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova." },
+    { "nivel": 1, "frente": "O que é o kit de detecção de mentiras?", "verso": "Ferramentas do pensamento crítico: confirmação independente, desconfiar de autoridade, várias hipóteses, testabilidade, navalha de Occam." },
+    { "nivel": 1, "frente": "O que é a navalha de Occam?", "verso": "Entre explicações que dão conta dos fatos, preferir a mais simples." },
+    { "nivel": 1, "frente": "O que ensina o dragão na garagem?", "verso": "Uma afirmação que não pode ser testada de nenhuma forma não tem valor como conhecimento." },
+    { "nivel": 1, "frente": "O que é o pálido ponto azul?", "verso": "A foto da Terra tirada pela Voyager 1 em 1990, a 6 bilhões de km, que Sagan usou para falar de humildade." },
+    { "nivel": 4, "frente": "Que crítica se faz ao ceticismo científico de Sagan?", "verso": "Quando vira desprezo por religiões e culturas, pode afastar as pessoas em vez de convencê-las." }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "skinner",
+  "nome": "B. F. Skinner",
+  "datas": "1904–1990",
+  "ano": 1904,
+  "ficha": "b-f-skinner",
+  "contexto": [
+    "Burrhus Frederic Skinner nasceu em Susquehanna, uma cidadezinha da Pensilvânia, filho de um advogado. Gostava de construir engenhocas desde menino. Formou-se em literatura inglesa e passou um ano tentando ser escritor, mas concluiu que não tinha nada a dizer.",
+    "Lendo sobre os experimentos de Pavlov e John Watson, foi estudar psicologia em Harvard. Construiu a “caixa de Skinner”, onde ratos e pombos pressionavam alavancas e recebiam comida, para medir com precisão como as consequências mudam o comportamento.",
+    "Publicou O comportamento dos organismos (1938), o romance utópico Walden II (1948), Ciência e comportamento humano (1953) e O mito da liberdade (Beyond Freedom and Dignity, 1971), que causou enorme polêmica. Durante a Segunda Guerra, chegou a treinar pombos para guiar mísseis, projeto que nunca foi usado."
+  ],
+  "pergunta": "Se o ambiente molda o que fazemos, para mudar alguém basta mudar o ambiente?",
+  "conceitos": [
+    {
+      "nome": "Condicionamento operante",
+      "explicacao": "Um comportamento se torna mais ou menos provável conforme as consequências que produz. Diferente do condicionamento de Pavlov (respostas reflexas a estímulos), aqui o organismo age e o ambiente responde.",
+      "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes."
+    },
+    {
+      "nome": "Reforço e punição",
+      "explicacao": "Reforço aumenta a frequência de um comportamento: positivo (acrescenta algo bom) ou negativo (retira algo ruim). Punição diminui a frequência. Skinner achava a punição pouco eficaz e cheia de efeitos colaterais.",
+      "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo)."
+    },
+    {
+      "nome": "Esquemas de reforço",
+      "explicacao": "O momento do reforço importa muito. Reforços intermitentes e imprevisíveis (razão variável) produzem comportamentos muito persistentes.",
+      "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa."
+    },
+    {
+      "nome": "Modelagem",
+      "explicacao": "Comportamentos complexos são ensinados reforçando aproximações sucessivas, passo a passo, até o comportamento final.",
+      "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro."
+    },
+    {
+      "nome": "Behaviorismo radical",
+      "explicacao": "Pensamentos e sentimentos existem, mas também são comportamentos, explicados pela história de reforço da pessoa. A ideia de um “eu” autônomo que escolhe livremente seria uma ficção.",
+      "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que mudar as contingências, e não as pessoas (O mito da liberdade)",
+    "passos": [
+      "O comportamento humano é selecionado por suas consequências, como as espécies são selecionadas na evolução.",
+      "Atribuímos ações boas e más a um “eu interior” livre quando não enxergamos as causas ambientais.",
+      "Punir ou elogiar esse eu imaginário é pouco eficaz e esconde as verdadeiras causas.",
+      "O ambiente sempre controla o comportamento; a questão é se o controle é planejado e benéfico ou acidental e prejudicial.",
+      "Logo, para resolver problemas humanos, devemos planejar ambientes e contingências de reforço, e não apelar à liberdade e à dignidade."
+    ],
+    "fonte": "Skinner, O mito da liberdade (Beyond Freedom and Dignity, 1971); Ciência e comportamento humano (1953)."
+  },
+  "criticas": [
+    { "quem": "Noam Chomsky (resenha de 1959)", "texto": "O behaviorismo não explica a linguagem: crianças produzem frases que nunca ouviram nem foram reforçadas, o que indica estruturas mentais inatas." },
+    { "quem": "Psicologia cognitiva", "texto": "Ignorar os processos mentais internos (memória, atenção, raciocínio) deixa de fora o que mais importa para explicar o comportamento humano." },
+    { "quem": "Críticos éticos e políticos", "texto": "Uma sociedade planejada por engenheiros do comportamento, como em Walden II, levanta a pergunta: quem controla os controladores?" }
+  ],
+  "ligacao": "Skinner dá ao Centro de Estudos uma ideia prática: para manter o estudo, mude o ambiente e as recompensas, não confie só na força de vontade. E explica por que o celular puxa tanto a atenção.",
+  "leia": "Skinner, Ciência e comportamento humano, capítulos 5 e 6 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é condicionamento operante?", "verso": "Um comportamento se torna mais ou menos provável conforme as consequências que produz." },
+    { "nivel": 1, "frente": "Qual a diferença entre reforço positivo e negativo?", "verso": "Ambos aumentam o comportamento: o positivo acrescenta algo bom; o negativo retira algo ruim." },
+    { "nivel": 1, "frente": "Por que reforços intermitentes são tão poderosos?", "verso": "Recompensas imprevisíveis produzem comportamentos muito persistentes, como em caça-níqueis e redes sociais." },
+    { "nivel": 1, "frente": "O que é modelagem?", "verso": "Ensinar comportamentos complexos reforçando aproximações sucessivas, passo a passo." },
+    { "nivel": 1, "frente": "O que diz o behaviorismo radical sobre o “eu” livre?", "verso": "É uma ficção: o comportamento, inclusive pensamentos, é explicado pela história de reforço." },
+    { "nivel": 4, "frente": "Qual a crítica de Chomsky a Skinner?", "verso": "Crianças produzem frases que nunca ouviram, o que o reforço não explica e indica estruturas mentais inatas." }
+  ]
+}

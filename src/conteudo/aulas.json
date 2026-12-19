@@ -1,5 +1,1441 @@
 [
  {
+  "id": "galileu",
+  "nome": "Galileu Galilei",
+  "datas": "1564–1642",
+  "ano": 1564,
+  "ficha": "galileu-galilei",
+  "contexto": [
+   "Galileu Galilei nasceu em Pisa, na Itália, filho de um músico e teórico da música que fazia experimentos com cordas. Começou a estudar medicina, mas largou para se dedicar à matemática. Foi professor em Pisa e depois, por 18 anos, em Pádua, na república de Veneza.",
+   "Em 1609 soube de um instrumento holandês que aproximava objetos distantes, construiu sua própria luneta e a apontou para o céu. Viu montanhas na Lua, as fases de Vênus, manchas no Sol e quatro luas girando em torno de Júpiter. Publicou parte disso em O mensageiro das estrelas (1610) e ficou famoso.",
+   "Defendeu o modelo de Copérnico, em que a Terra gira em torno do Sol. Em 1616 a Igreja proibiu ensinar o copernicanismo como verdade. Em 1632 publicou o Diálogo sobre os dois máximos sistemas do mundo; foi julgado pela Inquisição em 1633, obrigado a renegar a tese e condenado à prisão domiciliar perpétua. Cego no fim da vida, ainda escreveu Duas novas ciências (1638), base da física moderna."
+  ],
+  "pergunta": "Em quem confiar quando a autoridade diz uma coisa e a observação mostra outra?",
+  "conceitos": [
+   {
+    "nome": "O livro da natureza",
+    "explicacao": "“A filosofia está escrita neste grandíssimo livro que está continuamente aberto diante de nossos olhos (o universo)... escrito em língua matemática.” A natureza se lê com matemática e observação, não com citações de Aristóteles.",
+    "exemplo": "Medir quanto tempo uma bola leva para descer um plano inclinado, em vez de perguntar o que os antigos diziam."
+   },
+   {
+    "nome": "Método experimental",
+    "explicacao": "Combinar hipóteses matemáticas com experimentos controlados e medições. Galileu usava planos inclinados para “desacelerar” a queda e medi-la.",
+    "exemplo": "Ele descobriu que a distância percorrida na queda cresce com o quadrado do tempo."
+   },
+   {
+    "nome": "Queda dos corpos",
+    "explicacao": "Contra Aristóteles, que dizia que corpos mais pesados caem mais rápido, Galileu mostrou que, sem a resistência do ar, todos caem com a mesma aceleração.",
+    "exemplo": "Em 1971, um astronauta na Lua soltou um martelo e uma pena ao mesmo tempo: chegaram juntos ao chão."
+   },
+   {
+    "nome": "Inércia e relatividade do movimento",
+    "explicacao": "Um corpo em movimento tende a continuar em movimento se nada o impedir. E dentro de um navio que se move suavemente, não dá para perceber o movimento, o que respondia à objeção de que sentiríamos a Terra girar.",
+    "exemplo": "Num avião em velocidade constante, você joga uma moeda para cima e ela cai de volta na sua mão."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que corpos pesados e leves caem juntos (Duas novas ciências)",
+   "passos": [
+    "Suponha, como Aristóteles, que um corpo pesado cai mais rápido que um leve.",
+    "Amarre os dois juntos. O leve deveria frear o pesado, e o conjunto cairia mais devagar que o pesado sozinho.",
+    "Mas o conjunto é mais pesado que o corpo pesado sozinho, então deveria cair mais rápido.",
+    "A mesma suposição leva a duas conclusões contraditórias.",
+    "Logo, a suposição é falsa: sem resistência do ar, corpos de pesos diferentes caem com a mesma velocidade."
+   ],
+   "fonte": "Galileu, Duas novas ciências (1638), primeira jornada."
+  },
+  "criticas": [
+   {
+    "quem": "Cardeal Roberto Belarmino e a Igreja da época",
+    "texto": "Na época, não havia prova decisiva de que a Terra se movia; Galileu deveria apresentar o copernicanismo como hipótese matemática, não como verdade."
+   },
+   {
+    "quem": "Historiadores da ciência (Paul Feyerabend)",
+    "texto": "Galileu venceu também pela retórica e pela propaganda, não só pelas provas; sua teoria das marés, que ele usava como prova, estava errada."
+   },
+   {
+    "quem": "Historiadores recentes",
+    "texto": "A história de Galileu como “ciência contra religião” é simplificada: houve disputas políticas, pessoais e de autoridade dentro da própria Igreja."
+   }
+  ],
+  "ligacao": "Galileu ensina ao Rascunho que a pergunta “como você sabe?” vale mais que “quem disse?”. E a primeira crítica lembra que nem sempre o lado certo tem todas as provas no momento.",
+  "leia": "Bertolt Brecht, A vida de Galileu (peça, nível 2); Galileu, O mensageiro das estrelas (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.galileu-1",
+    "modulo": "aula:galileu",
+    "nivel": 1,
+    "frente": "Em que língua, segundo Galileu, está escrito o livro da natureza?",
+    "verso": "Em língua matemática; lê-se com observação e medição, não com autoridades."
+   },
+   {
+    "id": "p.galileu-2",
+    "modulo": "aula:galileu",
+    "nivel": 1,
+    "frente": "O que Galileu viu com a luneta em 1609–1610?",
+    "verso": "Montanhas na Lua, fases de Vênus, manchas solares e quatro luas de Júpiter."
+   },
+   {
+    "id": "p.galileu-3",
+    "modulo": "aula:galileu",
+    "nivel": 1,
+    "frente": "O que Galileu mostrou sobre a queda dos corpos?",
+    "verso": "Sem resistência do ar, corpos de pesos diferentes caem com a mesma aceleração."
+   },
+   {
+    "id": "p.galileu-4",
+    "modulo": "aula:galileu",
+    "nivel": 1,
+    "frente": "O que é o princípio da inércia?",
+    "verso": "Um corpo em movimento tende a continuar em movimento se nada o impedir."
+   },
+   {
+    "id": "p.galileu-5",
+    "modulo": "aula:galileu",
+    "nivel": 1,
+    "frente": "O que aconteceu com Galileu em 1633?",
+    "verso": "Foi julgado pela Inquisição, obrigado a renegar o heliocentrismo e condenado à prisão domiciliar."
+   },
+   {
+    "id": "p.galileu-6",
+    "modulo": "aula:galileu",
+    "nivel": 4,
+    "frente": "Qual era o argumento de Belarmino contra Galileu?",
+    "verso": "Não havia prova decisiva de que a Terra se movia; o copernicanismo deveria ser apresentado como hipótese."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "darwin",
+  "nome": "Charles Darwin",
+  "datas": "1809–1882",
+  "ano": 1809,
+  "ficha": "charles-darwin",
+  "contexto": [
+   "Charles Darwin nasceu em Shrewsbury, na Inglaterra, numa família rica: o pai era médico e o avô, Erasmus Darwin, já especulava sobre evolução. Começou medicina em Edimburgo, mas não suportava ver cirurgias sem anestesia. Foi para Cambridge estudar para ser pastor anglicano e lá se apaixonou por coletar besouros.",
+   "Aos 22 anos embarcou no navio HMS Beagle numa viagem de cinco anos (1831–1836) ao redor do mundo. Passou pelo Brasil, onde ficou impressionado com a floresta e horrorizado com a escravidão. Nas ilhas Galápagos, observou que tentilhões e tartarugas variavam de ilha para ilha.",
+   "De volta, formulou a teoria da seleção natural por volta de 1838, mas guardou-a por cerca de vinte anos, coletando provas e com medo da reação religiosa. Em 1858 recebeu uma carta de Alfred Russel Wallace com a mesma ideia; os dois apresentaram juntos, e Darwin publicou A origem das espécies em 1859. Sofreu de uma doença crônica misteriosa a vida toda e perdeu a filha Annie aos dez anos."
+  ],
+  "pergunta": "Como surge tanta diversidade de seres vivos sem ninguém planejar?",
+  "conceitos": [
+   {
+    "nome": "Variação",
+    "explicacao": "Os indivíduos de uma mesma espécie são diferentes entre si, e parte dessas diferenças é herdada pelos descendentes.",
+    "exemplo": "Numa ninhada de filhotes, uns são maiores, outros mais rápidos, outros com pelo mais grosso."
+   },
+   {
+    "nome": "Luta pela existência",
+    "explicacao": "Nascem mais indivíduos do que o ambiente consegue sustentar (ideia tirada de Malthus). Por isso há competição por alimento, abrigo e parceiros, e nem todos sobrevivem e se reproduzem.",
+    "exemplo": "Uma tartaruga marinha põe centenas de ovos, mas pouquíssimos filhotes chegam à idade adulta."
+   },
+   {
+    "nome": "Seleção natural",
+    "explicacao": "Os indivíduos com variações mais vantajosas para aquele ambiente tendem a sobreviver e a deixar mais descendentes. Ao longo de muitas gerações, essas características se acumulam e as espécies mudam.",
+    "exemplo": "Nas Galápagos, tentilhões com bicos mais fortes sobrevivem melhor em anos de seca, quando só restam sementes duras."
+   },
+   {
+    "nome": "Ancestralidade comum",
+    "explicacao": "Todas as espécies descendem, com modificações, de ancestrais comuns, formando uma grande “árvore da vida”. Em A descendência do homem (1871), Darwin incluiu os seres humanos nessa árvore.",
+    "exemplo": "Humanos e chimpanzés não descendem um do outro; têm um ancestral comum que viveu há alguns milhões de anos."
+   },
+   {
+    "nome": "Sem plano prévio",
+    "explicacao": "A seleção natural não tem objetivo nem direção: não busca o “melhor” em geral, só favorece o que funciona naquele ambiente naquele momento.",
+    "exemplo": "Peixes de cavernas escuras perdem os olhos ao longo das gerações, porque ali olhos não ajudam."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a seleção natural modifica as espécies (A origem das espécies, cap. 4)",
+   "passos": [
+    "Os indivíduos variam, e parte das variações é herdada.",
+    "Nascem mais indivíduos do que podem sobreviver, gerando luta pela existência.",
+    "Os que têm variações vantajosas naquele ambiente sobrevivem e se reproduzem mais.",
+    "Essas variações se tornam mais comuns na geração seguinte, e o processo se repete por muitas gerações.",
+    "Logo, as espécies se modificam lentamente e podem originar novas espécies, sem nenhum plano prévio."
+   ],
+   "fonte": "Darwin, A origem das espécies (1859), capítulos 3 e 4."
+  },
+  "criticas": [
+   {
+    "quem": "Cientistas do século XIX (Fleeming Jenkin, Lord Kelvin)",
+    "texto": "Darwin não sabia como a herança funcionava, e Kelvin calculou que a Terra seria jovem demais para tanta evolução. Ambos os problemas foram resolvidos depois, pela genética de Mendel e pela datação radioativa."
+   },
+   {
+    "quem": "Críticos do darwinismo social",
+    "texto": "A expressão “sobrevivência do mais apto” (de Herbert Spencer) foi usada para justificar desigualdade, racismo e eugenia, algo que distorce a teoria biológica."
+   },
+   {
+    "quem": "Biólogos posteriores (Stephen Jay Gould, Niles Eldredge)",
+    "texto": "A evolução nem sempre é lenta e gradual: há longos períodos de estabilidade e mudanças relativamente rápidas (equilíbrio pontuado)."
+   }
+  ],
+  "ligacao": "Darwin ensina ao Rascunho como estruturas complexas surgem sem plano, e a segunda crítica alerta para um erro comum: usar a biologia para dizer que a desigualdade social é natural.",
+  "leia": "Darwin, A viagem do Beagle, trechos sobre o Brasil (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.darwin-1",
+    "modulo": "aula:darwin",
+    "nivel": 1,
+    "frente": "Quais os três ingredientes da seleção natural?",
+    "verso": "Variação herdável, excesso de nascimentos (luta pela existência) e sobrevivência diferencial dos mais adaptados ao ambiente."
+   },
+   {
+    "id": "p.darwin-2",
+    "modulo": "aula:darwin",
+    "nivel": 1,
+    "frente": "Em que ano saiu A origem das espécies?",
+    "verso": "1859."
+   },
+   {
+    "id": "p.darwin-3",
+    "modulo": "aula:darwin",
+    "nivel": 1,
+    "frente": "Quem chegou à mesma ideia que Darwin ao mesmo tempo?",
+    "verso": "Alfred Russel Wallace."
+   },
+   {
+    "id": "p.darwin-4",
+    "modulo": "aula:darwin",
+    "nivel": 1,
+    "frente": "O que é ancestralidade comum?",
+    "verso": "Todas as espécies descendem, com modificações, de ancestrais comuns, formando uma árvore da vida."
+   },
+   {
+    "id": "p.darwin-5",
+    "modulo": "aula:darwin",
+    "nivel": 1,
+    "frente": "A seleção natural tem um objetivo?",
+    "verso": "Não: só favorece o que funciona naquele ambiente naquele momento, sem plano prévio."
+   },
+   {
+    "id": "p.darwin-6",
+    "modulo": "aula:darwin",
+    "nivel": 4,
+    "frente": "O que é o darwinismo social e por que é criticado?",
+    "verso": "O uso da “sobrevivência do mais apto” para justificar desigualdade, racismo e eugenia, distorcendo a biologia."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "curie",
+  "nome": "Marie Curie",
+  "datas": "1867–1934",
+  "ano": 1867,
+  "ficha": "marie-curie",
+  "contexto": [
+   "Maria Skłodowska nasceu em Varsóvia, na Polônia, então ocupada pelo Império Russo, que proibia o ensino da língua e da história polonesas. Os pais eram professores. A mãe morreu de tuberculose quando Maria tinha dez anos.",
+   "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e se formou em física e matemática.",
+   "Casou-se com o físico Pierre Curie. Em 1903 dividiu com ele e Henri Becquerel o Nobel de Física. Pierre morreu atropelado por uma carroça em 1906, e Marie assumiu a cátedra dele, sendo a primeira mulher professora na Sorbonne. Em 1911 ganhou o Nobel de Química. Na Primeira Guerra, criou unidades móveis de raio X para tratar soldados. Morreu em 1934 de anemia aplásica, provavelmente causada pela radiação."
+  ],
+  "pergunta": "Como se descobre algo que ninguém consegue ver?",
+  "conceitos": [
+   {
+    "nome": "Radioatividade",
+    "explicacao": "Becquerel descobriu em 1896 que o urânio emitia raios que impressionavam chapas fotográficas. Marie Curie mostrou que essa emissão vinha do próprio átomo, e não de reações químicas, e criou o termo “radioatividade”.",
+    "exemplo": "A quantidade de radiação dependia só da quantidade de urânio, qualquer que fosse o composto."
+   },
+   {
+    "nome": "Polônio e rádio",
+    "explicacao": "Ao medir minerais de urânio, os Curie perceberam que alguns eram mais radioativos do que o urânio que continham. Concluíram que havia elementos novos e, em 1898, descobriram o polônio (nome em homenagem à Polônia) e o rádio.",
+    "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trabalharam com toneladas de minério num galpão mal ventilado."
+   },
+   {
+    "nome": "Medir com precisão",
+    "explicacao": "O método de Curie foi medir a radiação com precisão, usando um eletrômetro inventado por Pierre e seu irmão, em vez de só observar chapas fotográficas. A medição precisa revelou o que os olhos não viam.",
+    "exemplo": "Diferenças pequenas nas medições indicaram a presença de elementos desconhecidos."
+   },
+   {
+    "nome": "Ciência e sociedade",
+    "explicacao": "Curie recusou-se a patentear o processo de isolamento do rádio, para que outros pesquisassem livremente. A radioatividade levou à radioterapia contra o câncer e, mais tarde, também à energia e às armas nucleares.",
+    "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas em mais de um milhão de exames, segundo estimativas."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que devia existir um elemento novo (1898)",
+   "passos": [
+    "A intensidade da radiação do urânio é proporcional à quantidade de urânio presente.",
+    "Certos minérios, como a pechblenda, emitiam mais radiação do que o urânio que continham explicaria.",
+    "Logo, algo além do urânio estava emitindo radiação nesses minérios.",
+    "Nenhum elemento conhecido tinha essa propriedade em tal intensidade.",
+    "Logo, deveria existir um ou mais elementos novos, fortemente radioativos, o que se confirmou com o polônio e o rádio."
+   ],
+   "fonte": "Pierre Curie e Marie Curie, comunicações à Academia de Ciências de Paris (1898); tese de Marie Curie (1903)."
+  },
+  "criticas": [
+   {
+    "quem": "Imprensa e academia da época",
+    "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um voto, e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica."
+   },
+   {
+    "quem": "Historiadores da ciência",
+    "texto": "O mito da “santa da ciência” apaga o trabalho coletivo do laboratório e as condições inseguras em que pesquisadores e funcionários foram expostos à radiação."
+   },
+   {
+    "quem": "Debate sobre riscos",
+    "texto": "Nas primeiras décadas, o rádio foi vendido em cremes, águas e brinquedos como milagroso, e os riscos demoraram a ser reconhecidos, inclusive pela própria Curie."
+   }
+  ],
+  "ligacao": "Marie Curie é um caso perfeito para o Rascunho: talento enorme diante de barreiras de gênero e nacionalidade, superadas com apoio da irmã e muito trabalho. Mostra que o mérito precisou de condições, e de alguém que ajudasse.",
+  "leia": "Eve Curie, Madame Curie, biografia escrita pela filha (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.curie-1",
+    "modulo": "aula:curie",
+    "nivel": 1,
+    "frente": "O que Marie Curie mostrou sobre a radioatividade?",
+    "verso": "Que a emissão vem do próprio átomo, e não de reações químicas; ela criou o termo “radioatividade”."
+   },
+   {
+    "id": "p.curie-2",
+    "modulo": "aula:curie",
+    "nivel": 1,
+    "frente": "Quais elementos os Curie descobriram em 1898?",
+    "verso": "O polônio e o rádio."
+   },
+   {
+    "id": "p.curie-3",
+    "modulo": "aula:curie",
+    "nivel": 1,
+    "frente": "Por que Marie Curie é única entre os ganhadores do Nobel?",
+    "verso": "É a única pessoa com Nobel em duas ciências diferentes: Física (1903) e Química (1911)."
+   },
+   {
+    "id": "p.curie-4",
+    "modulo": "aula:curie",
+    "nivel": 1,
+    "frente": "Como os Curie perceberam que havia elementos novos?",
+    "verso": "Alguns minérios emitiam mais radiação do que o urânio que continham explicaria."
+   },
+   {
+    "id": "p.curie-5",
+    "modulo": "aula:curie",
+    "nivel": 1,
+    "frente": "Por que Curie não patenteou o processo do rádio?",
+    "verso": "Para que outros pudessem pesquisar livremente."
+   },
+   {
+    "id": "p.curie-6",
+    "modulo": "aula:curie",
+    "nivel": 4,
+    "frente": "Qual problema tem o mito da “santa da ciência”?",
+    "verso": "Apaga o trabalho coletivo do laboratório e as condições inseguras de exposição à radiação."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "popper",
+  "nome": "Karl Popper",
+  "datas": "1902–1994",
+  "ano": 1902,
+  "ficha": "karl-popper-e-thomas-kuhn",
+  "contexto": [
+   "Karl Popper nasceu em Viena, numa família de origem judia convertida ao protestantismo; o pai era advogado e tinha uma biblioteca enorme. Depois da Primeira Guerra, a família empobreceu. Popper foi aprendiz de marceneiro, assistente social com crianças e professor primário enquanto estudava.",
+   "Aos 17 anos passou um tempo próximo dos comunistas e se decepcionou quando viu jovens morrerem num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
+   "Publicou A lógica da pesquisa científica em 1934. Com o avanço nazista, emigrou em 1937 para a Nova Zelândia, onde escreveu A sociedade aberta e seus inimigos (1945). Depois foi professor na London School of Economics por mais de vinte anos."
+  ],
+  "pergunta": "O que separa a ciência de outras formas de explicar o mundo?",
+  "conceitos": [
+   {
+    "nome": "Falseabilidade",
+    "explicacao": "Uma teoria é científica se pode ser refutada por alguma observação possível. Uma teoria que explica qualquer resultado, até o contrário, não diz nada sobre o mundo.",
+    "exemplo": "“Todos os cisnes são brancos” é científica: um cisne negro a refuta (e cisnes negros existem na Austrália)."
+   },
+   {
+    "nome": "O problema da indução",
+    "explicacao": "Nenhuma quantidade de confirmações prova uma lei universal, mas uma única refutação basta para derrubá-la. Por isso a ciência não avança acumulando confirmações.",
+    "exemplo": "Ver mil cisnes brancos não prova que todos são brancos."
+   },
+   {
+    "nome": "Conjecturas e refutações",
+    "explicacao": "A ciência avança propondo hipóteses ousadas (conjecturas) e tentando derrubá-las com testes severos. As que sobrevivem são mantidas provisoriamente, nunca provadas de vez.",
+    "exemplo": "A relatividade previu que a luz das estrelas se curvaria perto do Sol; em 1919, um eclipse permitiu testar, e a previsão não falhou. A observação feita em Sobral, no Ceará, foi uma das usadas."
+   },
+   {
+    "nome": "Sociedade aberta",
+    "explicacao": "Assim como a ciência, a política deve permitir a crítica e a correção dos erros. A sociedade aberta é a que permite trocar governantes sem violência; os inimigos dela (Popper cita Platão, Hegel e Marx) prometem verdades definitivas sobre a história.",
+    "exemplo": "Eleições livres são um mecanismo para corrigir erros de governo sem derramamento de sangue."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a falseabilidade é o critério da ciência (A lógica da pesquisa científica)",
+   "passos": [
+    "Leis científicas são universais: falam de todos os casos, inclusive dos que nunca observamos.",
+    "Nenhuma quantidade finita de observações confirma uma afirmação sobre infinitos casos.",
+    "Mas uma única observação contrária mostra que a afirmação universal é falsa.",
+    "Uma teoria só nos diz algo sobre o mundo se proíbe certos acontecimentos, ou seja, se pode ser refutada.",
+    "Logo, o que distingue a ciência não é ser verificada, mas ser falseável e resistir a testes severos."
+   ],
+   "fonte": "Popper, A lógica da pesquisa científica (1934); Conjecturas e refutações (1963)."
+  },
+  "criticas": [
+   {
+    "quem": "Thomas Kuhn",
+    "texto": "Na história real, cientistas não abandonam uma teoria na primeira refutação: tratam as anomalias como problemas a resolver dentro do paradigma."
+   },
+   {
+    "quem": "Imre Lakatos e a tese de Duhem-Quine",
+    "texto": "Uma teoria nunca é testada sozinha, mas junto com hipóteses auxiliares; diante de uma refutação, pode-se sempre culpar uma delas."
+   },
+   {
+    "quem": "Biólogos e cientistas sociais",
+    "texto": "Algumas ciências históricas, como a evolução, não fazem previsões tão precisas quanto a física, mas são científicas mesmo assim (Popper chegou a mudar de ideia sobre o darwinismo)."
+   }
+  ],
+  "ligacao": "Popper dá ao Rascunho uma postura: procurar o que poderia mostrar que você está errado. É também a lógica do placar honesto do Centro de Estudos: testar a memória é tentar refutar a sensação de que você sabe.",
+  "leia": "Popper, Conjecturas e refutações, capítulo 1 (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.popper-1",
+    "modulo": "aula:popper",
+    "nivel": 1,
+    "frente": "O que é falseabilidade?",
+    "verso": "Uma teoria é científica se pode ser refutada por alguma observação possível."
+   },
+   {
+    "id": "p.popper-2",
+    "modulo": "aula:popper",
+    "nivel": 1,
+    "frente": "Por que, para Popper, confirmações não provam uma lei?",
+    "verso": "Nenhum número finito de casos prova uma afirmação universal, mas um único contraexemplo a derruba."
+   },
+   {
+    "id": "p.popper-3",
+    "modulo": "aula:popper",
+    "nivel": 1,
+    "frente": "O que são conjecturas e refutações?",
+    "verso": "A ciência avança propondo hipóteses ousadas e tentando derrubá-las com testes severos."
+   },
+   {
+    "id": "p.popper-4",
+    "modulo": "aula:popper",
+    "nivel": 1,
+    "frente": "O que é a sociedade aberta?",
+    "verso": "A que permite crítica e correção de erros, e a troca de governantes sem violência."
+   },
+   {
+    "id": "p.popper-5",
+    "modulo": "aula:popper",
+    "nivel": 1,
+    "frente": "Por que Popper achava a psicanálise não científica?",
+    "verso": "Porque explica qualquer comportamento e o seu contrário, sem poder ser refutada."
+   },
+   {
+    "id": "p.popper-6",
+    "modulo": "aula:popper",
+    "nivel": 4,
+    "frente": "Qual a crítica de Duhem-Quine a Popper?",
+    "verso": "Uma teoria é testada junto com hipóteses auxiliares; diante de uma refutação, pode-se culpar uma delas."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "kuhn",
+  "nome": "Thomas Kuhn",
+  "datas": "1922–1996",
+  "ano": 1922,
+  "ficha": "karl-popper-e-thomas-kuhn",
+  "contexto": [
+   "Thomas Samuel Kuhn nasceu em Cincinnati, nos Estados Unidos, filho de um engenheiro. Formou-se e fez doutorado em física em Harvard; durante a Segunda Guerra, trabalhou em pesquisa de radar.",
+   "Em 1947, preparando um curso de ciência para estudantes de humanas, leu a Física de Aristóteles e achou aquilo absurdo. Até que, num dia de verão, entendeu: Aristóteles não era um mau físico; ele pensava com conceitos diferentes, e dentro deles fazia sentido. Isso mudou sua carreira, e ele foi para a história e a filosofia da ciência.",
+   "Publicou A revolução copernicana (1957) e A estrutura das revoluções científicas (1962), um dos livros acadêmicos mais citados do século XX. Foi professor em Berkeley, Princeton e no MIT. A palavra “paradigma”, que ele popularizou, virou de uso comum."
+  ],
+  "pergunta": "A ciência avança somando descobertas, ou por rupturas?",
+  "conceitos": [
+   {
+    "nome": "Paradigma",
+    "explicacao": "O conjunto de teorias, métodos, problemas exemplares e valores que uma comunidade científica compartilha num período. Define que perguntas fazer e o que conta como solução.",
+    "exemplo": "A física newtoniana foi o paradigma da física por cerca de dois séculos."
+   },
+   {
+    "nome": "Ciência normal",
+    "explicacao": "A maior parte do trabalho científico consiste em resolver “quebra-cabeças” dentro do paradigma aceito, sem questioná-lo.",
+    "exemplo": "Calcular com mais precisão a órbita de um planeta usando as leis de Newton."
+   },
+   {
+    "nome": "Anomalia e crise",
+    "explicacao": "Às vezes aparecem resultados que o paradigma não consegue explicar (anomalias). Se se acumulam e resistem, instala-se uma crise, e os cientistas começam a buscar alternativas.",
+    "exemplo": "A órbita de Mercúrio tinha um desvio que a física de Newton não explicava; a relatividade de Einstein explicou."
+   },
+   {
+    "nome": "Revolução científica",
+    "explicacao": "A troca de um paradigma por outro. Não é só acrescentar conhecimento: muda o modo de ver o mundo, como uma mudança de gestalt.",
+    "exemplo": "A passagem do geocentrismo para o heliocentrismo, ou da física newtoniana para a relatividade."
+   },
+   {
+    "nome": "Incomensurabilidade",
+    "explicacao": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra: usam conceitos com sentidos diferentes e valorizam problemas diferentes.",
+    "exemplo": "“Massa” não significa exatamente a mesma coisa para Newton e para Einstein."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a ciência muda (A estrutura das revoluções científicas)",
+   "passos": [
+    "Na maior parte do tempo, os cientistas trabalham dentro de um paradigma, resolvendo quebra-cabeças.",
+    "Quando surgem anomalias, a primeira reação é ajustá-las ao paradigma, e não abandoná-lo.",
+    "Se as anomalias se acumulam e resistem, há crise, e surgem paradigmas alternativos.",
+    "A comunidade adota um novo paradigma por um processo que envolve argumentos, mas também persuasão e mudança de geração.",
+    "Logo, a ciência não avança só por acúmulo linear: alterna períodos de ciência normal e revoluções."
+   ],
+   "fonte": "Thomas Kuhn, A estrutura das revoluções científicas (1962)."
+  },
+  "criticas": [
+   {
+    "quem": "Karl Popper e seguidores",
+    "texto": "A ciência normal, acrítica, seria um perigo, e Kuhn tornaria a escolha de teorias uma questão de psicologia de grupo, quase irracional."
+   },
+   {
+    "quem": "Margaret Masterman (1970)",
+    "texto": "Kuhn usa a palavra “paradigma” em pelo menos 21 sentidos diferentes no livro, o que a torna vaga; ele depois propôs termos mais precisos."
+   },
+   {
+    "quem": "Críticos do relativismo",
+    "texto": "Se paradigmas são incomensuráveis, como dizer que a ciência progride? Kuhn respondeu que teorias novas resolvem mais e melhores problemas, mas o debate continua."
+   }
+  ],
+  "ligacao": "Kuhn ajuda o Rascunho a entender por que é difícil mudar de ideia: não se troca só uma opinião, mas um jeito de ver. E lembra que as anomalias que você encontra são valiosas.",
+  "leia": "Thomas Kuhn, A estrutura das revoluções científicas, capítulos 1 a 3 (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.kuhn-1",
+    "modulo": "aula:kuhn",
+    "nivel": 1,
+    "frente": "O que é um paradigma para Kuhn?",
+    "verso": "O conjunto de teorias, métodos, problemas e valores compartilhados por uma comunidade científica num período."
+   },
+   {
+    "id": "p.kuhn-2",
+    "modulo": "aula:kuhn",
+    "nivel": 1,
+    "frente": "O que é ciência normal?",
+    "verso": "Resolver quebra-cabeças dentro do paradigma aceito, sem questioná-lo."
+   },
+   {
+    "id": "p.kuhn-3",
+    "modulo": "aula:kuhn",
+    "nivel": 1,
+    "frente": "O que é uma anomalia?",
+    "verso": "Um resultado que o paradigma não consegue explicar."
+   },
+   {
+    "id": "p.kuhn-4",
+    "modulo": "aula:kuhn",
+    "nivel": 1,
+    "frente": "O que é uma revolução científica?",
+    "verso": "A troca de um paradigma por outro, que muda o modo de ver o mundo."
+   },
+   {
+    "id": "p.kuhn-5",
+    "modulo": "aula:kuhn",
+    "nivel": 1,
+    "frente": "O que é incomensurabilidade?",
+    "verso": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra."
+   },
+   {
+    "id": "p.kuhn-6",
+    "modulo": "aula:kuhn",
+    "nivel": 3,
+    "frente": "Qual a principal diferença entre Popper e Kuhn?",
+    "verso": "Popper: a ciência avança por refutações. Kuhn: alterna ciência normal e revoluções, e anomalias não derrubam o paradigma de imediato."
+   },
+   {
+    "id": "p.kuhn-7",
+    "modulo": "aula:kuhn",
+    "nivel": 4,
+    "frente": "Qual a crítica de Margaret Masterman a Kuhn?",
+    "verso": "Ele usa “paradigma” em pelo menos 21 sentidos diferentes, o que torna o conceito vago."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "feynman",
+  "nome": "Richard Feynman",
+  "datas": "1918–1988",
+  "ano": 1918,
+  "ficha": "richard-feynman",
+  "contexto": [
+   "Richard Feynman nasceu em Nova York e cresceu em Far Rockaway, no Queens, numa família judia de classe média. O pai, vendedor de uniformes, o ensinava a observar a natureza e a diferença entre saber o nome de algo e entender algo. Consertava rádios ainda menino.",
+   "Estudou no MIT e em Princeton. Muito jovem, participou do Projeto Manhattan, em Los Alamos, que construiu a bomba atômica. Ali ficou famoso por abrir os cofres dos colegas para mostrar falhas de segurança. Sua primeira esposa, Arline, morreu de tuberculose em 1945.",
+   "Foi professor em Cornell e no Caltech. Deu aulas no Rio de Janeiro em 1951–1952, onde tocou frigideira numa escola de samba e criticou o ensino de física brasileiro, que via como decoreba. Ganhou o Nobel de Física em 1965 pela eletrodinâmica quântica. Em 1986, na comissão do acidente do ônibus espacial Challenger, mostrou na TV, com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio."
+  ],
+  "pergunta": "Como saber se eu realmente entendi alguma coisa, ou só decorei?",
+  "conceitos": [
+   {
+    "nome": "Não enganar a si mesmo",
+    "explicacao": "“O primeiro princípio é que você não deve enganar a si mesmo, e você é a pessoa mais fácil de enganar.” A integridade científica é relatar também o que pode invalidar o próprio resultado.",
+    "exemplo": "Contar no relatório os experimentos que deram errado, e não só os que confirmam a sua ideia."
+   },
+   {
+    "nome": "Saber o nome não é saber",
+    "explicacao": "O pai mostrou a Feynman que dá para saber o nome de um pássaro em várias línguas e não saber nada sobre o pássaro. O que importa é observar o que ele faz.",
+    "exemplo": "Saber dizer “mitocôndria” sem conseguir explicar o que ela faz e por quê."
+   },
+   {
+    "nome": "Explicar com palavras simples",
+    "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Feynman preparava aulas para calouros como teste do próprio entendimento.",
+    "exemplo": "Tentar explicar um conceito para um irmão mais novo e descobrir onde você trava."
+   },
+   {
+    "nome": "Ciência de culto à carga",
+    "explicacao": "Pesquisas que imitam a forma da ciência (jaleco, gráficos, jargão) sem a honestidade e o rigor que a fazem funcionar. Feynman compara a ilhas do Pacífico que construíram pistas de pouso de madeira esperando que os aviões voltassem.",
+    "exemplo": "Um produto anunciado como “cientificamente comprovado” sem estudo controlado."
+   },
+   {
+    "nome": "Diagramas de Feynman",
+    "explicacao": "Desenhos simples que representam interações entre partículas e facilitam cálculos complicados da física quântica. São usados até hoje.",
+    "exemplo": "Um elétron que emite um fóton é desenhado como uma linha que se divide em duas."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a ciência exige uma honestidade a mais (Ciência de culto à carga, 1974)",
+   "passos": [
+    "Muitas atividades parecem ciência porque seguem a forma: experimentos, números, publicações.",
+    "Mas falta a elas um ingrediente: uma honestidade extrema, que inclui procurar e relatar o que pode estar errado.",
+    "Sem isso, o pesquisador tende a ver o que quer ver e a esconder os resultados incômodos.",
+    "A natureza não se deixa enganar: o que não funciona continua sem funcionar.",
+    "Logo, o primeiro princípio da ciência é não enganar a si mesmo, e só depois não enganar os outros."
+   ],
+   "fonte": "Feynman, discurso de formatura no Caltech, “Ciência de culto à carga” (1974), em O senhor está brincando, Sr. Feynman! (1985)."
+  },
+  "criticas": [
+   {
+    "quem": "Biógrafos e colegas",
+    "texto": "Parte das histórias divertidas de seus livros foi contada e recontada por ele mesmo, e o personagem do gênio brincalhão foi cuidadosamente construído."
+   },
+   {
+    "quem": "Críticas ao comportamento com mulheres",
+    "texto": "Seus livros narram com orgulho atitudes machistas, como técnicas para abordar mulheres em bares, o que hoje é muito criticado."
+   },
+   {
+    "quem": "Educadores brasileiros",
+    "texto": "Sua crítica ao ensino no Brasil de 1952 continua atual em parte, mas ignorava as condições materiais das escolas e dos professores."
+   }
+  ],
+  "ligacao": "Feynman é o espírito do Centro de Estudos: escrever de memória com suas palavras é o teste de Feynman. Se não sai, você ainda não entendeu, e tudo bem: é para isso que o cartão volta.",
+  "leia": "Feynman, O senhor está brincando, Sr. Feynman!, capítulos sobre o Brasil e “Ciência de culto à carga” (nível 1).",
+  "cartoes": [
+   {
+    "id": "p.feynman-1",
+    "modulo": "aula:feynman",
+    "nivel": 1,
+    "frente": "Qual o primeiro princípio da ciência para Feynman?",
+    "verso": "Não enganar a si mesmo, e você é a pessoa mais fácil de enganar."
+   },
+   {
+    "id": "p.feynman-2",
+    "modulo": "aula:feynman",
+    "nivel": 1,
+    "frente": "O que significa “saber o nome não é saber”?",
+    "verso": "Saber nomear algo não é entender o que ele faz e por quê."
+   },
+   {
+    "id": "p.feynman-3",
+    "modulo": "aula:feynman",
+    "nivel": 1,
+    "frente": "O que é ciência de culto à carga?",
+    "verso": "Pesquisa que imita a forma da ciência sem a honestidade e o rigor que a fazem funcionar."
+   },
+   {
+    "id": "p.feynman-4",
+    "modulo": "aula:feynman",
+    "nivel": 1,
+    "frente": "Qual teste de entendimento Feynman propunha?",
+    "verso": "Explicar com palavras simples; se não consegue, talvez ainda não tenha entendido."
+   },
+   {
+    "id": "p.feynman-5",
+    "modulo": "aula:feynman",
+    "nivel": 1,
+    "frente": "O que Feynman mostrou na investigação do Challenger?",
+    "verso": "Com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio."
+   },
+   {
+    "id": "p.feynman-6",
+    "modulo": "aula:feynman",
+    "nivel": 4,
+    "frente": "Que crítica se faz ao personagem de Feynman?",
+    "verso": "O gênio brincalhão foi construído por ele mesmo, e os livros narram com orgulho atitudes machistas."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "sagan",
+  "nome": "Carl Sagan",
+  "datas": "1934–1996",
+  "ano": 1934,
+  "ficha": "carl-sagan",
+  "contexto": [
+   "Carl Sagan nasceu no Brooklyn, em Nova York, filho de um operário da indústria de roupas que tinha imigrado da Ucrânia. Ficou fascinado pelas estrelas ainda criança, depois de visitar a Feira Mundial de 1939 e perguntar na biblioteca o que eram as estrelas.",
+   "Estudou na Universidade de Chicago e foi professor em Harvard e em Cornell. Trabalhou nas missões da NASA: Mariner, Viking (a Marte) e Voyager. Ajudou a criar o Disco de Ouro das Voyager, com sons e imagens da Terra, e pediu que a Voyager 1 fotografasse a Terra de longe em 1990: o “pálido ponto azul”.",
+   "Apresentou a série de TV Cosmos (1980), vista por centenas de milhões de pessoas. Estudou o efeito estufa em Vênus e alertou para o “inverno nuclear”. Escreveu O mundo assombrado pelos demônios (1995). Morreu aos 62 anos de uma doença da medula óssea."
+  ],
+  "pergunta": "Como se proteger de enganos, mentiras e pseudociências sem virar alguém que não acredita em nada?",
+  "conceitos": [
+   {
+    "nome": "Afirmações extraordinárias",
+    "explicacao": "“Afirmações extraordinárias exigem evidências extraordinárias.” Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova.",
+    "exemplo": "Dizer que choveu ontem exige pouca prova; dizer que alienígenas sequestraram alguém exige muita."
+   },
+   {
+    "nome": "Kit de detecção de mentiras",
+    "explicacao": "Ferramentas do pensamento crítico: buscar confirmação independente dos fatos, debater com quem conhece o assunto, desconfiar de argumentos de autoridade, considerar várias hipóteses, quantificar, verificar se a hipótese pode ser testada e aplicar a navalha de Occam (preferir a explicação mais simples).",
+    "exemplo": "Antes de compartilhar uma notícia, procurar a mesma informação em fontes independentes."
+   },
+   {
+    "nome": "Falácias comuns",
+    "explicacao": "Sagan lista erros de raciocínio: ataque à pessoa (ad hominem), apelo à ignorância (“ninguém provou que é falso, então é verdade”), falsa dicotomia, confundir correlação com causa, espantalho, entre outros.",
+    "exemplo": "“Fulano é contra a vacina e é médico, então a vacina é perigosa” é argumento de autoridade."
+   },
+   {
+    "nome": "O pálido ponto azul",
+    "explicacao": "Na foto tirada a 6 bilhões de quilômetros, a Terra é menos de um pixel. Sagan usa a imagem para falar de humildade e da responsabilidade de cuidar do único lar que conhecemos.",
+    "exemplo": "Todas as guerras, impérios e histórias humanas aconteceram nesse grão de poeira."
+   },
+   {
+    "nome": "Ciência como vela no escuro",
+    "explicacao": "A ciência é uma ferramenta imperfeita, mas a melhor que temos, de se corrigir. Sem educação científica, a democracia fica vulnerável a charlatães e demagogos.",
+    "exemplo": "Cidadãos que não entendem como funciona uma pesquisa ficam à mercê de quem promete curas milagrosas."
+   }
+  ],
+  "argumento": {
+   "titulo": "O dragão na garagem (O mundo assombrado pelos demônios, cap. 10)",
+   "passos": [
+    "Alguém diz: “há um dragão que cospe fogo na minha garagem”.",
+    "Você vai ver e não há nada. Ele diz que o dragão é invisível. Você propõe espalhar farinha para ver pegadas: ele flutua. Usar um sensor de calor: o fogo dele é frio.",
+    "Para cada teste possível, há uma desculpa especial.",
+    "Qual a diferença entre um dragão invisível, que flutua e cospe fogo frio, e nenhum dragão?",
+    "Logo, uma afirmação que não pode ser testada de nenhuma forma não tem valor como conhecimento, por mais que seja dita com convicção."
+   ],
+   "fonte": "Carl Sagan, O mundo assombrado pelos demônios (1995), capítulo 10, “O dragão na minha garagem”."
+  },
+  "criticas": [
+   {
+    "quem": "Cientistas da época",
+    "texto": "Parte da comunidade científica via com desconfiança sua fama na TV; em 1992 ele não foi aceito na Academia Nacional de Ciências dos EUA, o que muitos atribuíram a ciúme da popularidade."
+   },
+   {
+    "quem": "Debate sobre o inverno nuclear",
+    "texto": "As primeiras previsões do inverno nuclear foram consideradas exageradas por alguns cientistas; modelos posteriores confirmaram efeitos sérios, mas menores."
+   },
+   {
+    "quem": "Críticos do cientificismo",
+    "texto": "O ceticismo científico, quando vira desprezo por religiões e culturas tradicionais, pode afastar as pessoas em vez de convencê-las."
+   }
+  ],
+  "ligacao": "Sagan dá ao Rascunho e à redação do ENEM ferramentas práticas contra a desinformação. O kit de detecção de mentiras é um ótimo repertório para temas como fake news.",
+  "leia": "Carl Sagan, O mundo assombrado pelos demônios, capítulo 12 (nível 1).",
+  "cartoes": [
+   {
+    "id": "p.sagan-1",
+    "modulo": "aula:sagan",
+    "nivel": 1,
+    "frente": "O que significa “afirmações extraordinárias exigem evidências extraordinárias”?",
+    "verso": "Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova."
+   },
+   {
+    "id": "p.sagan-2",
+    "modulo": "aula:sagan",
+    "nivel": 1,
+    "frente": "O que é o kit de detecção de mentiras?",
+    "verso": "Ferramentas do pensamento crítico: confirmação independente, desconfiar de autoridade, várias hipóteses, testabilidade, navalha de Occam."
+   },
+   {
+    "id": "p.sagan-3",
+    "modulo": "aula:sagan",
+    "nivel": 1,
+    "frente": "O que é a navalha de Occam?",
+    "verso": "Entre explicações que dão conta dos fatos, preferir a mais simples."
+   },
+   {
+    "id": "p.sagan-4",
+    "modulo": "aula:sagan",
+    "nivel": 1,
+    "frente": "O que ensina o dragão na garagem?",
+    "verso": "Uma afirmação que não pode ser testada de nenhuma forma não tem valor como conhecimento."
+   },
+   {
+    "id": "p.sagan-5",
+    "modulo": "aula:sagan",
+    "nivel": 1,
+    "frente": "O que é o pálido ponto azul?",
+    "verso": "A foto da Terra tirada pela Voyager 1 em 1990, a 6 bilhões de km, que Sagan usou para falar de humildade."
+   },
+   {
+    "id": "p.sagan-6",
+    "modulo": "aula:sagan",
+    "nivel": 4,
+    "frente": "Que crítica se faz ao ceticismo científico de Sagan?",
+    "verso": "Quando vira desprezo por religiões e culturas, pode afastar as pessoas em vez de convencê-las."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "smith",
+  "nome": "Adam Smith",
+  "datas": "1723–1790",
+  "ano": 1723,
+  "ficha": "adam-smith",
+  "contexto": [
+   "Adam Smith nasceu em Kirkcaldy, uma cidade portuária da Escócia. O pai, funcionário da alfândega, morreu antes de ele nascer, e Smith foi criado pela mãe, com quem viveu quase a vida toda. Estudou em Glasgow e em Oxford.",
+   "Foi professor de filosofia moral na Universidade de Glasgow e amigo íntimo de David Hume. Em 1759 publicou Teoria dos sentimentos morais, sobre simpatia e julgamento moral, que considerava seu melhor livro. Depois foi preceptor de um jovem duque em viagem pela França, onde conheceu os fisiocratas e Voltaire.",
+   "Passou dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
+  ],
+  "pergunta": "Por que alguns países ficam ricos e outros não?",
+  "conceitos": [
+   {
+    "nome": "Divisão do trabalho",
+    "explicacao": "Dividir uma tarefa em operações especializadas aumenta enormemente a produtividade. É a principal causa da riqueza das nações.",
+    "exemplo": "Na fábrica de alfinetes descrita por Smith, dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; cada um sozinho mal faria vinte."
+   },
+   {
+    "nome": "Interesse próprio e mercado",
+    "explicacao": "“Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos nosso jantar, mas da atenção que dão ao próprio interesse.” Na troca, cada um ganha atendendo às necessidades do outro.",
+    "exemplo": "A padaria abre cedo porque quer vender, e com isso você tem pão de manhã."
+   },
+   {
+    "nome": "Mão invisível",
+    "explicacao": "Buscando o próprio ganho, o indivíduo é levado, como por uma mão invisível, a promover um fim que não era sua intenção: o interesse da sociedade. A expressão aparece só uma vez em A riqueza das nações.",
+    "exemplo": "Comerciantes que procuram lucro acabam levando produtos aonde há falta deles."
+   },
+   {
+    "nome": "Crítica aos monopólios e aos comerciantes",
+    "explicacao": "Smith desconfiava de comerciantes e industriais: “pessoas do mesmo ramo raramente se reúnem sem que a conversa termine numa conspiração contra o público”. Defendia a concorrência contra monopólios e privilégios do mercantilismo.",
+    "exemplo": "Empresas que combinam preços entre si (cartel) prejudicam todos os consumidores."
+   },
+   {
+    "nome": "O embrutecimento do trabalhador",
+    "explicacao": "O mesmo Smith alerta que a divisão extrema do trabalho torna o trabalhador “tão estúpido e ignorante quanto é possível a uma criatura humana”, e defende escolas públicas para o povo.",
+    "exemplo": "Quem passa o dia apertando o mesmo parafuso perde a chance de exercitar a inteligência."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a divisão do trabalho cria riqueza (A riqueza das nações, livro I, caps. 1–3)",
+   "passos": [
+    "A riqueza de uma nação é a quantidade de bens úteis que seu trabalho produz, e não o ouro que acumula.",
+    "A divisão do trabalho aumenta a produtividade por três motivos: mais destreza, menos tempo perdido trocando de tarefa e invenção de máquinas.",
+    "As pessoas se especializam porque podem trocar o que produzem, já que têm uma tendência natural a trocar.",
+    "Quanto maior o mercado, mais divisão do trabalho é possível.",
+    "Logo, mercados amplos e livres, com divisão do trabalho, são o caminho da riqueza das nações."
+   ],
+   "fonte": "Adam Smith, A riqueza das nações (1776), livro I, capítulos 1 a 3."
+  },
+  "criticas": [
+   {
+    "quem": "Karl Marx",
+    "texto": "Smith via a troca como harmonia, mas não explicou que o lucro nasce do trabalho não pago; a divisão do trabalho também é divisão de poder."
+   },
+   {
+    "quem": "Historiadores do pensamento (Emma Rothschild e outros)",
+    "texto": "A “mão invisível” foi transformada depois em dogma do mercado sem regras, algo que o próprio Smith, com sua defesa da escola pública e sua desconfiança dos comerciantes, não dizia."
+   },
+   {
+    "quem": "Economistas do desenvolvimento",
+    "texto": "A defesa do livre-comércio favorece quem já é industrializado; países pobres que se especializam em matéria-prima podem ficar presos nela."
+   }
+  ],
+  "ligacao": "Smith é útil ao Rascunho de dois jeitos: mostra a força dos mercados e também alerta, já em 1776, que o trabalho repetitivo embrutece e que o povo precisa de escola pública.",
+  "leia": "Adam Smith, A riqueza das nações, livro I, capítulo 1 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.smith-1",
+    "modulo": "aula:smith",
+    "nivel": 1,
+    "frente": "Qual a principal causa da riqueza das nações para Smith?",
+    "verso": "A divisão do trabalho, que aumenta enormemente a produtividade."
+   },
+   {
+    "id": "p.smith-2",
+    "modulo": "aula:smith",
+    "nivel": 1,
+    "frente": "O que mostra o exemplo da fábrica de alfinetes?",
+    "verso": "Dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; sozinhos, cada um mal faria vinte."
+   },
+   {
+    "id": "p.smith-3",
+    "modulo": "aula:smith",
+    "nivel": 1,
+    "frente": "O que é a mão invisível?",
+    "verso": "Buscando o próprio ganho, o indivíduo promove sem querer o interesse da sociedade."
+   },
+   {
+    "id": "p.smith-4",
+    "modulo": "aula:smith",
+    "nivel": 1,
+    "frente": "O que Smith pensava dos comerciantes e monopólios?",
+    "verso": "Desconfiava deles: tendem a conspirar contra o público; defendia a concorrência."
+   },
+   {
+    "id": "p.smith-5",
+    "modulo": "aula:smith",
+    "nivel": 1,
+    "frente": "Que alerta Smith faz sobre a divisão do trabalho?",
+    "verso": "Ela pode embrutecer o trabalhador, por isso defende escolas públicas para o povo."
+   },
+   {
+    "id": "p.smith-6",
+    "modulo": "aula:smith",
+    "nivel": 4,
+    "frente": "Qual a crítica à leitura dogmática da mão invisível?",
+    "verso": "A expressão virou defesa do mercado sem regras, algo que Smith, desconfiado dos comerciantes, não dizia."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "keynes",
+  "nome": "John Maynard Keynes",
+  "datas": "1883–1946",
+  "ano": 1883,
+  "ficha": "john-maynard-keynes",
+  "contexto": [
+   "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres formadas em Cambridge, que depois foi prefeita da cidade. Estudou matemática e foi aluno de Alfred Marshall.",
+   "Fez parte do grupo de Bloomsbury, de artistas e intelectuais como Virginia Woolf. Trabalhou no Tesouro britânico e, em 1919, largou a delegação na conferência de paz de Versalhes. Em As consequências econômicas da paz, previu que as reparações impostas à Alemanha trariam desastre.",
+   "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo na bolsa."
+  ],
+  "pergunta": "Se há gente querendo trabalhar e fábricas paradas, por que o desemprego não se resolve sozinho?",
+  "conceitos": [
+   {
+    "nome": "Demanda efetiva",
+    "explicacao": "O nível de produção e de emprego depende da demanda total da economia: consumo, investimento, gastos do governo e exportações. Se as pessoas e as empresas gastam pouco, as empresas produzem pouco e empregam pouco.",
+    "exemplo": "Numa crise, as famílias cortam gastos com medo, as lojas vendem menos, demitem, e o medo aumenta."
+   },
+   {
+    "nome": "Equilíbrio com desemprego",
+    "explicacao": "Contra os clássicos, Keynes mostra que a economia pode ficar parada num equilíbrio com muito desemprego por muito tempo; o mercado não garante pleno emprego automaticamente.",
+    "exemplo": "Nos anos 1930, o desemprego nos EUA passou de 20% e ficou alto por anos."
+   },
+   {
+    "nome": "Paradoxo da poupança",
+    "explicacao": "Poupar é bom para uma família, mas se todos poupam ao mesmo tempo numa crise, a demanda cai, a renda cai e, no fim, a poupança total pode até diminuir.",
+    "exemplo": "Todos economizando ao mesmo tempo esvaziam o comércio, que demite, e as pessoas passam a ter menos renda para poupar."
+   },
+   {
+    "nome": "Política fiscal anticíclica",
+    "explicacao": "Nas crises, o governo deve gastar mais (obras, investimentos) e cobrar menos impostos para sustentar a demanda; nos tempos bons, pode economizar. O multiplicador faz cada real gasto gerar mais renda.",
+    "exemplo": "Um programa de obras públicas emprega pedreiros, que gastam no comércio, que contrata mais gente."
+   },
+   {
+    "nome": "Espíritos animais e incerteza",
+    "explicacao": "As decisões de investimento dependem de expectativas incertas sobre o futuro e de um impulso espontâneo de agir, os “espíritos animais”, e não de cálculos exatos.",
+    "exemplo": "Um empresário com medo do futuro não investe, mesmo com juros baixos."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o Estado deve agir nas crises (Teoria geral)",
+   "passos": [
+    "O emprego depende da demanda efetiva total da economia.",
+    "Em momentos de incerteza, famílias consomem menos e empresas investem menos, e a demanda cai.",
+    "Reduzir salários não resolve, porque também reduz a demanda; e juros baixos podem não animar o investimento.",
+    "A economia pode então ficar presa num equilíbrio com desemprego elevado.",
+    "Logo, o Estado deve sustentar a demanda com gasto público e política monetária para voltar ao pleno emprego."
+   ],
+   "fonte": "Keynes, A teoria geral do emprego, do juro e da moeda (1936)."
+  },
+  "criticas": [
+   {
+    "quem": "Friedrich Hayek",
+    "texto": "O gasto público e o crédito fácil criam distorções e bolhas; a crise é a correção de investimentos errados, e intervir só adia o ajuste."
+   },
+   {
+    "quem": "Milton Friedman e os monetaristas",
+    "texto": "A estagflação dos anos 1970 (inflação e desemprego juntos) mostrou os limites do keynesianismo; a política deveria focar no controle da moeda."
+   },
+   {
+    "quem": "Críticos da dívida pública",
+    "texto": "Na prática, os governos gastam mais nas crises, mas raramente economizam nos tempos bons, e a dívida cresce sem parar."
+   }
+  ],
+  "ligacao": "Keynes mostra ao Rascunho que o desemprego em massa não é falta de esforço individual, mas falta de demanda. É um argumento direto contra culpar quem não acha emprego numa crise.",
+  "leia": "Keynes, “Possibilidades econômicas para os nossos netos” (1930) (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.keynes-1",
+    "modulo": "aula:keynes",
+    "nivel": 1,
+    "frente": "O que é demanda efetiva?",
+    "verso": "A demanda total da economia (consumo, investimento, gasto público, exportações), que determina produção e emprego."
+   },
+   {
+    "id": "p.keynes-2",
+    "modulo": "aula:keynes",
+    "nivel": 1,
+    "frente": "O que é equilíbrio com desemprego?",
+    "verso": "A economia pode ficar parada com muito desemprego por muito tempo; o mercado não garante pleno emprego sozinho."
+   },
+   {
+    "id": "p.keynes-3",
+    "modulo": "aula:keynes",
+    "nivel": 1,
+    "frente": "O que é o paradoxo da poupança?",
+    "verso": "Se todos poupam ao mesmo tempo numa crise, a demanda e a renda caem, e a poupança total pode até diminuir."
+   },
+   {
+    "id": "p.keynes-4",
+    "modulo": "aula:keynes",
+    "nivel": 1,
+    "frente": "O que é política fiscal anticíclica?",
+    "verso": "O governo gasta mais e cobra menos impostos nas crises para sustentar a demanda, e economiza nos tempos bons."
+   },
+   {
+    "id": "p.keynes-5",
+    "modulo": "aula:keynes",
+    "nivel": 1,
+    "frente": "O que são os espíritos animais?",
+    "verso": "O impulso espontâneo de agir que move os investimentos diante de um futuro incerto."
+   },
+   {
+    "id": "p.keynes-6",
+    "modulo": "aula:keynes",
+    "nivel": 4,
+    "frente": "Que fato dos anos 1970 enfraqueceu o keynesianismo?",
+    "verso": "A estagflação: inflação e desemprego altos ao mesmo tempo."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "hayek",
+  "nome": "Friedrich Hayek",
+  "datas": "1899–1992",
+  "ano": 1899,
+  "ficha": "friedrich-hayek",
+  "contexto": [
+   "Friedrich August von Hayek nasceu em Viena, então capital do Império Austro-Húngaro, numa família de cientistas. Lutou na Primeira Guerra Mundial no front italiano. Formou-se em Direito e Ciência Política e foi aluno de Ludwig von Mises, da Escola Austríaca de economia.",
+   "Em 1931 foi para a London School of Economics e travou um longo debate com Keynes sobre as causas da Grande Depressão. Na época, Keynes venceu e Hayek ficou isolado.",
+   "Em 1944, em plena guerra, publicou O caminho da servidão, alertando que o planejamento econômico central levaria ao totalitarismo. Fundou a Sociedade Mont Pèlerin em 1947, ganhou o Nobel de Economia em 1974 e influenciou os governos de Margaret Thatcher e Ronald Reagan nos anos 1980."
+  ],
+  "pergunta": "Um governo pode planejar a economia inteira de um país?",
+  "conceitos": [
+   {
+    "nome": "Conhecimento disperso",
+    "explicacao": "O conhecimento necessário para organizar a economia não existe concentrado em ninguém: está espalhado em milhões de pessoas, em informações locais, de tempo e lugar, muitas vezes tácitas.",
+    "exemplo": "O dono de uma loja sabe que, naquela rua, naquela semana, vende mais guarda-chuva; nenhum ministério sabe isso."
+   },
+   {
+    "nome": "Preços como sistema de informação",
+    "explicacao": "Os preços resumem e transmitem esse conhecimento disperso. Quando algo fica escasso, o preço sobe, e as pessoas economizam e buscam substitutos sem precisar saber o motivo.",
+    "exemplo": "Se uma mina de estanho fecha, o preço do estanho sobe e milhões de usuários economizam estanho sem saber da mina (exemplo do próprio Hayek)."
+   },
+   {
+    "nome": "Ordem espontânea",
+    "explicacao": "Muitas ordens sociais complexas, como a linguagem, o mercado e o direito comum, surgem da ação de muitos sem que ninguém as tenha planejado.",
+    "exemplo": "Ninguém inventou a língua portuguesa; ela se formou pelo uso de milhões de pessoas."
+   },
+   {
+    "nome": "O caminho da servidão",
+    "explicacao": "Para planejar a economia inteira, o governo precisa decidir fins comuns para todos e impor esse plano, concentrando poder. Isso acaba com a liberdade, mesmo que as intenções sejam boas.",
+    "exemplo": "Um plano central que decide quanto cada fábrica produz precisa também decidir onde cada pessoa trabalha."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o planejamento central falha (O uso do conhecimento na sociedade, 1945)",
+   "passos": [
+    "O problema econômico não é só alocar recursos conhecidos, mas usar um conhecimento que ninguém possui por inteiro.",
+    "Esse conhecimento está disperso em milhões de pessoas e muda o tempo todo.",
+    "Nenhum órgão central consegue reunir e processar tudo isso a tempo.",
+    "O sistema de preços coordena as ações de todos, transmitindo só a informação essencial.",
+    "Logo, mercados com preços livres coordenam a economia melhor do que um planejador central."
+   ],
+   "fonte": "Hayek, “O uso do conhecimento na sociedade” (1945); O caminho da servidão (1944)."
+  },
+  "criticas": [
+   {
+    "quem": "Keynesianos",
+    "texto": "O mercado não se autorregula sempre: crises, desemprego em massa e falta de demanda exigem ação do Estado."
+   },
+   {
+    "quem": "Críticos da desigualdade",
+    "texto": "Preços transmitem informação, mas também refletem quem tem dinheiro: o mercado atende a desejos dos ricos antes de necessidades dos pobres."
+   },
+   {
+    "quem": "Críticos políticos",
+    "texto": "Hayek apoiou a ditadura de Pinochet no Chile, dizendo preferir um ditador liberal a uma democracia sem liberalismo, o que contradiz sua defesa da liberdade."
+   }
+  ],
+  "ligacao": "Hayek ajuda o Rascunho a ver o que o mercado faz bem, e por que decisões de cima para baixo podem falhar. A segunda crítica lembra que nem todo mundo tem como “votar” com dinheiro.",
+  "leia": "Hayek, “O uso do conhecimento na sociedade” (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.hayek-1",
+    "modulo": "aula:hayek",
+    "nivel": 1,
+    "frente": "O que é o conhecimento disperso em Hayek?",
+    "verso": "O conhecimento econômico está espalhado em milhões de pessoas, em informações locais e tácitas que ninguém concentra."
+   },
+   {
+    "id": "p.hayek-2",
+    "modulo": "aula:hayek",
+    "nivel": 1,
+    "frente": "Qual a função dos preços para Hayek?",
+    "verso": "Resumir e transmitir o conhecimento disperso, coordenando as ações de todos."
+   },
+   {
+    "id": "p.hayek-3",
+    "modulo": "aula:hayek",
+    "nivel": 1,
+    "frente": "O que é ordem espontânea?",
+    "verso": "Uma ordem complexa que surge da ação de muitos sem que ninguém a tenha planejado, como a língua e o mercado."
+   },
+   {
+    "id": "p.hayek-4",
+    "modulo": "aula:hayek",
+    "nivel": 1,
+    "frente": "Qual a tese de O caminho da servidão?",
+    "verso": "O planejamento econômico central concentra poder e acaba com a liberdade, mesmo com boas intenções."
+   },
+   {
+    "id": "p.hayek-5",
+    "modulo": "aula:hayek",
+    "nivel": 4,
+    "frente": "Qual contradição política se aponta em Hayek?",
+    "verso": "Apoiou a ditadura de Pinochet, preferindo um ditador liberal a uma democracia sem liberalismo."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "furtado",
+  "nome": "Celso Furtado",
+  "datas": "1920–2004",
+  "ano": 1920,
+  "ficha": "celso-furtado",
+  "contexto": [
+   "Celso Furtado nasceu em Pombal, no sertão da Paraíba, e cresceu vendo as secas e a pobreza do Nordeste. Formou-se em Direito no Rio de Janeiro e lutou na Itália com a Força Expedicionária Brasileira, na Segunda Guerra.",
+   "Fez doutorado em economia em Paris e, a partir de 1949, trabalhou na Cepal, a Comissão Econômica para a América Latina da ONU, em Santiago do Chile, com o argentino Raúl Prebisch. Em 1959 publicou Formação econômica do Brasil, um dos livros mais lidos sobre o país.",
+   "No governo, criou a Sudene, para desenvolver o Nordeste, e foi o primeiro ministro do Planejamento, em 1962. Com o golpe de 1964 teve os direitos políticos cassados e viveu anos no exílio, como professor em Paris. Voltou com a redemocratização e foi ministro da Cultura entre 1986 e 1988."
+  ],
+  "pergunta": "Por que o Brasil cresceu tanto em alguns períodos e mesmo assim continuou tão desigual?",
+  "conceitos": [
+   {
+    "nome": "Subdesenvolvimento como formação própria",
+    "explicacao": "O subdesenvolvimento não é uma etapa que todo país atravessa antes de se desenvolver. É uma formação histórica específica, criada pela forma como países periféricos entraram na economia mundial, e que tende a se reproduzir.",
+    "exemplo": "O Brasil pode crescer e se industrializar sem deixar de ter enormes bolsões de pobreza."
+   },
+   {
+    "nome": "Centro e periferia",
+    "explicacao": "Com a Cepal: países centrais exportam produtos industrializados; os periféricos, produtos primários. A tendência de queda nos preços dos primários em relação aos industrializados (deterioração dos termos de troca) transfere riqueza da periferia para o centro.",
+    "exemplo": "Ter de vender cada vez mais sacas de café para comprar o mesmo trator."
+   },
+   {
+    "nome": "Ciclos econômicos do Brasil",
+    "explicacao": "A economia colonial e imperial viveu de ciclos voltados à exportação (açúcar, ouro, café), que enriqueciam poucos e deixavam pouca base para um desenvolvimento interno.",
+    "exemplo": "As cidades do ouro em Minas, ricas no século XVIII, empobreceram quando o ouro acabou."
+   },
+   {
+    "nome": "Socialização das perdas",
+    "explicacao": "Na crise do café, o governo comprava e queimava o café excedente para manter os preços, com dinheiro de toda a sociedade. Os lucros eram privados; as perdas, divididas por todos.",
+    "exemplo": "Furtado mostra que essa política, sem querer, sustentou a renda e ajudou a industrialização nos anos 1930."
+   },
+   {
+    "nome": "Modernização dos padrões de consumo",
+    "explicacao": "Uma pequena elite copia o consumo dos países ricos, e a indústria se orienta para ela, enquanto a maioria continua excluída. O crescimento não se espalha.",
+    "exemplo": "Shoppings de luxo ao lado de bairros sem saneamento básico."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o subdesenvolvimento se reproduz (Desenvolvimento e subdesenvolvimento, 1961)",
+   "passos": [
+    "Os países periféricos entraram na economia mundial exportando produtos primários para os centros industriais.",
+    "O progresso técnico chegou a eles sobretudo pelo consumo de uma elite, e não pela transformação da produção como um todo.",
+    "Assim, um setor moderno convive com um setor atrasado de baixa produtividade e mão de obra abundante e barata.",
+    "Com mão de obra sobrando, os salários ficam baixos e os ganhos do crescimento se concentram.",
+    "Logo, o subdesenvolvimento é uma estrutura que se reproduz, e superá-lo exige planejamento e reformas, não só crescimento."
+   ],
+   "fonte": "Celso Furtado, Desenvolvimento e subdesenvolvimento (1961); Formação econômica do Brasil (1959)."
+  },
+  "criticas": [
+   {
+    "quem": "Economistas liberais (Roberto Campos e outros)",
+    "texto": "A industrialização protegida e o planejamento estatal geraram ineficiência, inflação e empresas que não competiam com o exterior."
+   },
+   {
+    "quem": "Teóricos da dependência (Fernando Henrique Cardoso, Ruy Mauro Marini)",
+    "texto": "Furtado subestimaria o papel das classes sociais internas e das alianças das elites locais com o capital estrangeiro."
+   },
+   {
+    "quem": "Experiência histórica",
+    "texto": "O crescimento do “milagre” dos anos 1970 e de países asiáticos mostrou caminhos de industrialização diferentes dos previstos pela Cepal."
+   }
+  ],
+  "ligacao": "Furtado é a base econômica do Rascunho para falar do Brasil: crescer não é o mesmo que distribuir. Também é muito útil para questões do ENEM sobre ciclos econômicos e desigualdade regional.",
+  "leia": "Celso Furtado, Formação econômica do Brasil, partes sobre o café (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.furtado-1",
+    "modulo": "aula:furtado",
+    "nivel": 1,
+    "frente": "Por que, para Furtado, o subdesenvolvimento não é uma etapa?",
+    "verso": "É uma formação histórica própria, criada pela inserção periférica na economia mundial, que tende a se reproduzir."
+   },
+   {
+    "id": "p.furtado-2",
+    "modulo": "aula:furtado",
+    "nivel": 1,
+    "frente": "O que é a deterioração dos termos de troca?",
+    "verso": "A queda dos preços dos produtos primários em relação aos industrializados, que transfere riqueza da periferia para o centro."
+   },
+   {
+    "id": "p.furtado-3",
+    "modulo": "aula:furtado",
+    "nivel": 1,
+    "frente": "O que é a socialização das perdas?",
+    "verso": "O governo comprava e queimava o café excedente com dinheiro de todos: lucros privados, perdas divididas."
+   },
+   {
+    "id": "p.furtado-4",
+    "modulo": "aula:furtado",
+    "nivel": 1,
+    "frente": "O que Furtado criou no governo?",
+    "verso": "A Sudene, para desenvolver o Nordeste; foi também o primeiro ministro do Planejamento."
+   },
+   {
+    "id": "p.furtado-5",
+    "modulo": "aula:furtado",
+    "nivel": 1,
+    "frente": "O que é modernização dos padrões de consumo?",
+    "verso": "Uma elite copia o consumo dos países ricos e a indústria se orienta para ela, enquanto a maioria fica excluída."
+   },
+   {
+    "id": "p.furtado-6",
+    "modulo": "aula:furtado",
+    "nivel": 4,
+    "frente": "Qual a crítica liberal a Furtado?",
+    "verso": "A industrialização protegida e o planejamento geraram ineficiência, inflação e empresas pouco competitivas."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "sen",
+  "nome": "Amartya Sen",
+  "datas": "1933–",
+  "ano": 1933,
+  "ficha": "amartya-sen",
+  "contexto": [
+   "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou cerca de 3 milhões de pessoas. Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
+   "Aos dez anos, viu também um trabalhador muçulmano ser esfaqueado num conflito religioso, por ter ido trabalhar num bairro hindu porque precisava do dinheiro. Ali percebeu como a pobreza tira a liberdade de escolher.",
+   "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Ajudou a criar o Índice de Desenvolvimento Humano (IDH) com Mahbub ul Haq."
+  ],
+  "pergunta": "Um país que cresce é, por isso, um país que se desenvolve?",
+  "conceitos": [
+   {
+    "nome": "Desenvolvimento como liberdade",
+    "explicacao": "Desenvolver é expandir as liberdades reais que as pessoas têm de levar a vida que valorizam. A renda é um meio, não o fim.",
+    "exemplo": "Ganhar mais não basta se a pessoa não pode estudar, cuidar da saúde ou participar das decisões da comunidade."
+   },
+   {
+    "nome": "Capacidades",
+    "explicacao": "O que as pessoas são realmente capazes de ser e fazer: estar bem nutrido, saber ler, ter saúde, participar da vida política. Duas pessoas com a mesma renda podem ter capacidades muito diferentes.",
+    "exemplo": "Uma pessoa com deficiência precisa de mais recursos para ter a mesma mobilidade de outra com a mesma renda."
+   },
+   {
+    "nome": "Fomes e titularidades",
+    "explicacao": "Fomes não acontecem só por falta de comida, mas porque grupos perdem a capacidade de obter comida (titularidades): o salário cai, o preço sobe, o emprego some.",
+    "exemplo": "Na fome de Bengala, havia comida; os trabalhadores rurais é que perderam renda para comprá-la."
+   },
+   {
+    "nome": "Democracia e fome",
+    "explicacao": "Nunca houve uma grande fome numa democracia com imprensa livre e eleições, porque o governo seria pressionado a agir.",
+    "exemplo": "A Índia independente e democrática não teve fomes como a de 1943, enquanto a China teve uma fome enorme em 1959–1961."
+   },
+   {
+    "nome": "IDH",
+    "explicacao": "O Índice de Desenvolvimento Humano mede o desenvolvimento por três dimensões: renda, educação e saúde (expectativa de vida), e não só pelo PIB.",
+    "exemplo": "Um país rico em petróleo pode ter PIB alto e IDH mais baixo que um país de renda média com boas escolas e hospitais."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o desenvolvimento deve ser medido pela liberdade (Desenvolvimento como liberdade)",
+   "passos": [
+    "O PIB mede a renda, mas a renda só importa pelo que permite às pessoas fazer e ser.",
+    "Pessoas com a mesma renda podem ter vidas muito diferentes, conforme saúde, educação, gênero ou deficiência.",
+    "Além disso, há privações que a renda não capta: falta de liberdade política, discriminação, doenças evitáveis.",
+    "O que importa, então, é o conjunto de capacidades, as liberdades reais de cada um.",
+    "Logo, desenvolvimento é a expansão das liberdades, e a liberdade é tanto o fim quanto o meio do desenvolvimento."
+   ],
+   "fonte": "Amartya Sen, Desenvolvimento como liberdade (1999), introdução e capítulo 1."
+  },
+  "criticas": [
+   {
+    "quem": "Martha Nussbaum",
+    "texto": "Sen não diz quais capacidades são essenciais; ela propõe uma lista de dez capacidades centrais para tornar a teoria mais útil para políticas públicas."
+   },
+   {
+    "quem": "Críticos marxistas",
+    "texto": "A abordagem das capacidades é individualista e evita falar da estrutura de classes e do poder que produzem a privação."
+   },
+   {
+    "quem": "Economistas práticos",
+    "texto": "Capacidades são difíceis de medir; índices como o IDH simplificam demais o que Sen quer dizer."
+   }
+  ],
+  "ligacao": "Sen é perfeito para a redação do ENEM e para o Rascunho: troca a pergunta “quanto você ganha?” por “o que você é realmente livre para fazer?”.",
+  "leia": "Amartya Sen, Desenvolvimento como liberdade, introdução (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.sen-1",
+    "modulo": "aula:sen",
+    "nivel": 1,
+    "frente": "O que é desenvolvimento para Amartya Sen?",
+    "verso": "A expansão das liberdades reais das pessoas de levar a vida que valorizam; a renda é meio, não fim."
+   },
+   {
+    "id": "p.sen-2",
+    "modulo": "aula:sen",
+    "nivel": 1,
+    "frente": "O que são capacidades?",
+    "verso": "O que as pessoas são realmente capazes de ser e fazer: estar nutrido, saber ler, ter saúde, participar da política."
+   },
+   {
+    "id": "p.sen-3",
+    "modulo": "aula:sen",
+    "nivel": 1,
+    "frente": "Por que, para Sen, fomes acontecem mesmo com comida?",
+    "verso": "Porque grupos perdem a capacidade de obter comida (titularidades): renda cai, preço sobe, emprego some."
+   },
+   {
+    "id": "p.sen-4",
+    "modulo": "aula:sen",
+    "nivel": 1,
+    "frente": "Qual a relação entre democracia e fome, segundo Sen?",
+    "verso": "Nunca houve grande fome numa democracia com imprensa livre e eleições."
+   },
+   {
+    "id": "p.sen-5",
+    "modulo": "aula:sen",
+    "nivel": 1,
+    "frente": "Quais as três dimensões do IDH?",
+    "verso": "Renda, educação e saúde (expectativa de vida)."
+   },
+   {
+    "id": "p.sen-6",
+    "modulo": "aula:sen",
+    "nivel": 4,
+    "frente": "Qual a contribuição de Martha Nussbaum à teoria de Sen?",
+    "verso": "Propôs uma lista de dez capacidades centrais, já que Sen não diz quais são essenciais."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "ostrom",
+  "nome": "Elinor Ostrom",
+  "datas": "1933–2012",
+  "ano": 1933,
+  "ficha": "elinor-ostrom",
+  "contexto": [
+   "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, disseram que mulher não devia estudar matemática avançada, o que lhe fechou portas na economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
+   "No doutorado, estudou como as cidades do sul da Califórnia administravam juntas a água subterrânea, que estava sendo esgotada e invadida pela água do mar. Com o marido, Vincent Ostrom, fundou na Universidade de Indiana um centro de pesquisa interdisciplinar.",
+   "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia."
+  ],
+  "pergunta": "Um recurso que é de todos está condenado a ser destruído?",
+  "conceitos": [
+   {
+    "nome": "A tragédia dos comuns",
+    "explicacao": "A tese de Garrett Hardin (1968): num pasto aberto a todos, cada pastor ganha ao pôr mais uma vaca, mas o custo do esgotamento é dividido por todos. Resultado: todos põem vacas demais e o pasto é destruído. As soluções seriam privatizar ou deixar o Estado controlar.",
+    "exemplo": "Pesca excessiva num rio em que ninguém controla quanto cada um tira."
+   },
+   {
+    "nome": "Bens comuns",
+    "explicacao": "Recursos de uso coletivo, como pastos, florestas, pesqueiros e água subterrânea, de onde é difícil excluir as pessoas, mas o que um tira diminui o que sobra para os outros.",
+    "exemplo": "Um lençol freático usado por várias fazendas."
+   },
+   {
+    "nome": "Autogestão comunitária",
+    "explicacao": "Ostrom mostrou, com dados de campo, que muitas comunidades criaram regras próprias para usar recursos comuns de forma sustentável por séculos, sem privatizar e sem o Estado mandar.",
+    "exemplo": "Aldeias suíças de Törbel administram pastagens alpinas em comum desde a Idade Média."
+   },
+   {
+    "nome": "Princípios de desenho",
+    "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar.",
+    "exemplo": "Pescadores que decidem juntos os turnos de pesca e fiscalizam uns aos outros."
+   },
+   {
+    "nome": "Policentrismo",
+    "explicacao": "Problemas complexos são melhor governados por vários centros de decisão em escalas diferentes (local, regional, nacional), e não por uma única autoridade.",
+    "exemplo": "Combater a mudança climática com ações de cidades, estados, empresas e países ao mesmo tempo."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a tragédia dos comuns não é inevitável (Governando os comuns)",
+   "passos": [
+    "Hardin supôs que os usuários de um recurso comum não conseguem se comunicar nem criar regras.",
+    "Mas, em muitos lugares, os usuários se conhecem, conversam e têm interesse em manter o recurso para o futuro.",
+    "Estudos de campo mostram comunidades que mantêm pastos, águas e florestas por séculos com regras próprias.",
+    "Esses casos têm princípios em comum que podem ser identificados e reproduzidos.",
+    "Logo, além do mercado e do Estado, há uma terceira via: a autogestão dos comuns pelas próprias comunidades."
+   ],
+   "fonte": "Elinor Ostrom, Governando os comuns (1990), capítulos 1 e 3."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos de escala",
+    "texto": "As soluções funcionam bem em comunidades pequenas e estáveis, mas é difícil aplicá-las a problemas globais, como o clima ou os oceanos, com bilhões de usuários."
+   },
+   {
+    "quem": "Pensadores críticos",
+    "texto": "A ênfase nas regras locais pode ignorar desigualdades de poder dentro das comunidades e pressões externas do mercado."
+   },
+   {
+    "quem": "Economistas tradicionais",
+    "texto": "Os estudos de caso são ricos, mas difíceis de generalizar; o sucesso pode depender de condições muito específicas."
+   }
+  ],
+  "ligacao": "Ostrom dá ao Rascunho uma resposta ao “cada um por si”: pessoas comuns, organizadas, conseguem cuidar do que é de todos. Combina com Tocqueville e com a ideia de agir junto.",
+  "leia": "Elinor Ostrom, Governando os comuns, capítulo 1 (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.ostrom-1",
+    "modulo": "aula:ostrom",
+    "nivel": 1,
+    "frente": "O que é a tragédia dos comuns?",
+    "verso": "A tese de Hardin: num recurso aberto a todos, cada um ganha usando mais, e o recurso acaba destruído."
+   },
+   {
+    "id": "p.ostrom-2",
+    "modulo": "aula:ostrom",
+    "nivel": 1,
+    "frente": "O que Ostrom mostrou sobre os comuns?",
+    "verso": "Muitas comunidades criam regras próprias e mantêm recursos comuns por séculos, sem privatizar nem depender do Estado."
+   },
+   {
+    "id": "p.ostrom-3",
+    "modulo": "aula:ostrom",
+    "nivel": 1,
+    "frente": "Cite três princípios de desenho de Ostrom.",
+    "verso": "Limites claros de quem usa, participação dos usuários nas regras, monitoramento e punições graduais (entre outros)."
+   },
+   {
+    "id": "p.ostrom-4",
+    "modulo": "aula:ostrom",
+    "nivel": 1,
+    "frente": "O que é policentrismo?",
+    "verso": "Governar problemas complexos com vários centros de decisão em escalas diferentes."
+   },
+   {
+    "id": "p.ostrom-5",
+    "modulo": "aula:ostrom",
+    "nivel": 1,
+    "frente": "Por que Ostrom é um marco no Nobel de Economia?",
+    "verso": "Foi a primeira mulher a ganhá-lo, em 2009."
+   },
+   {
+    "id": "p.ostrom-6",
+    "modulo": "aula:ostrom",
+    "nivel": 4,
+    "frente": "Qual o limite de escala apontado nas ideias de Ostrom?",
+    "verso": "Funcionam em comunidades pequenas e estáveis, mas são difíceis de aplicar a problemas globais como o clima."
+   }
+  ],
+  "area": "economia"
+ },
+ {
   "id": "socrates",
   "nome": "Sócrates",
   "datas": "c. 470–399 a.C.",
@@ -2815,6 +4251,768 @@
    }
   ],
   "area": "politica"
+ },
+ {
+  "id": "james",
+  "nome": "William James",
+  "datas": "1842–1910",
+  "ano": 1842,
+  "ficha": "william-james",
+  "contexto": [
+   "William James nasceu em Nova York, numa família rica e intelectual. O pai era um teólogo excêntrico que levava os filhos para morar na Europa por longos períodos; o irmão Henry James virou um grande romancista. William quis ser pintor, depois estudou química e medicina em Harvard e participou de uma expedição científica à Amazônia com Louis Agassiz, em 1865.",
+   "Na juventude passou por uma crise depressiva profunda, com dúvidas sobre se tinha algum controle sobre a própria vida. Saiu dela, conta, decidindo que seu primeiro ato de livre-arbítrio seria acreditar no livre-arbítrio.",
+   "Foi professor em Harvard, onde criou um dos primeiros laboratórios de psicologia dos EUA. Os Princípios de psicologia (1890) levaram doze anos para ser escritos. Depois escreveu As variedades da experiência religiosa (1902) e Pragmatismo (1907)."
+  ],
+  "pergunta": "Somos o que pensamos ou o que repetimos todos os dias?",
+  "conceitos": [
+   {
+    "nome": "Fluxo de consciência",
+    "explicacao": "A consciência não é feita de pedaços separados, como elos de uma corrente, mas é um rio ou fluxo contínuo, sempre mudando, pessoal e seletivo.",
+    "exemplo": "Enquanto lê isto, você também sente o corpo, ouve sons e lembra de outras coisas, tudo misturado num fluxo."
+   },
+   {
+    "nome": "Hábito",
+    "explicacao": "O hábito é “o enorme volante da sociedade”: torna as ações automáticas, poupa esforço e define o caráter. Por isso é preciso tornar automáticas, o quanto antes, o maior número possível de ações úteis.",
+    "exemplo": "Estudar sempre no mesmo horário até que sentar para estudar não exija mais decisão."
+   },
+   {
+    "nome": "Teoria James-Lange da emoção",
+    "explicacao": "Normalmente achamos que vemos o urso, sentimos medo e corremos. James inverte: percebemos o urso, o corpo reage (coração acelera, corremos), e a emoção é a sensação dessas mudanças corporais.",
+    "exemplo": "“Não choramos porque estamos tristes; ficamos tristes porque choramos” (formulação simplificada da ideia)."
+   },
+   {
+    "nome": "Pragmatismo",
+    "explicacao": "O significado e a verdade de uma ideia se medem pelas suas consequências práticas na experiência: que diferença faz, na vida, ela ser verdadeira?",
+    "exemplo": "Duas teorias que não mudam nada no que esperamos observar são, na prática, a mesma teoria."
+   },
+   {
+    "nome": "Atenção",
+    "explicacao": "“Minha experiência é aquilo a que concordo em prestar atenção.” A atenção seleciona o que entra na consciência e, por isso, molda a vida.",
+    "exemplo": "Duas pessoas no mesmo passeio voltam com lembranças diferentes conforme o que olharam."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o hábito decide o caráter (Princípios de psicologia, cap. 4)",
+   "passos": [
+    "O sistema nervoso é plástico: cada ação repetida deixa um caminho mais fácil para a próxima.",
+    "Com a repetição, as ações ficam automáticas e passam a exigir menos atenção e esforço.",
+    "Assim, boa parte do que fazemos todo dia é executada pelo hábito, não pela decisão.",
+    "Por volta dos trinta anos, diz James, o caráter já se fixou “como gesso”.",
+    "Logo, devemos tornar automáticas cedo as ações úteis e começar novos hábitos com decisão forte e sem exceções."
+   ],
+   "fonte": "William James, Princípios de psicologia (1890), capítulo 4, “Hábito”."
+  },
+  "criticas": [
+   {
+    "quem": "Walter Cannon e Philip Bard (1927)",
+    "texto": "A teoria James-Lange falha: as mesmas reações corporais aparecem em emoções diferentes, e animais sem retorno das sensações do corpo ainda mostram emoção."
+   },
+   {
+    "quem": "Behavioristas (John Watson)",
+    "texto": "Estudar a consciência por introspecção não é científico; a psicologia deveria estudar só o comportamento observável."
+   },
+   {
+    "quem": "Críticos do pragmatismo (Bertrand Russell)",
+    "texto": "Definir a verdade pelas consequências práticas confunde o que é verdadeiro com o que é útil acreditar."
+   }
+  ],
+  "ligacao": "James é o patrono do jeito do Centro de Estudos: hábito diário, atenção escolhida e estudo que precisa fazer diferença prática. A frase do caráter “como gesso” é exagerada, mas o conselho de começar cedo vale.",
+  "leia": "William James, Princípios de psicologia, capítulo 4, “Hábito” (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.james-1",
+    "modulo": "aula:james",
+    "nivel": 1,
+    "frente": "O que é o fluxo de consciência?",
+    "verso": "A consciência é um rio contínuo e mutável, não pedaços separados."
+   },
+   {
+    "id": "p.james-2",
+    "modulo": "aula:james",
+    "nivel": 1,
+    "frente": "Por que James chama o hábito de “volante da sociedade”?",
+    "verso": "Ele torna as ações automáticas, poupa esforço e define o caráter e a vida social."
+   },
+   {
+    "id": "p.james-3",
+    "modulo": "aula:james",
+    "nivel": 1,
+    "frente": "O que diz a teoria James-Lange da emoção?",
+    "verso": "O corpo reage primeiro, e a emoção é a sensação dessas mudanças corporais."
+   },
+   {
+    "id": "p.james-4",
+    "modulo": "aula:james",
+    "nivel": 1,
+    "frente": "O que é o pragmatismo?",
+    "verso": "O significado e a verdade de uma ideia se medem pelas consequências práticas na experiência."
+   },
+   {
+    "id": "p.james-5",
+    "modulo": "aula:james",
+    "nivel": 1,
+    "frente": "Que conselho James dá para criar hábitos?",
+    "verso": "Começar com decisão forte, não abrir exceções e tornar cedo automáticas as ações úteis."
+   },
+   {
+    "id": "p.james-6",
+    "modulo": "aula:james",
+    "nivel": 4,
+    "frente": "Qual a crítica de Cannon e Bard à teoria James-Lange?",
+    "verso": "As mesmas reações corporais aparecem em emoções diferentes; a emoção não é só a sensação do corpo."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "freud",
+  "nome": "Sigmund Freud",
+  "datas": "1856–1939",
+  "ano": 1856,
+  "ficha": "sigmund-freud",
+  "contexto": [
+   "Sigmund Freud nasceu em Freiberg, na Morávia (hoje Příbor, na República Tcheca), numa família judia de comerciantes, e cresceu em Viena. Formou-se em medicina e pesquisou neurologia. Como judeu, teve a carreira universitária travada pelo antissemitismo.",
+   "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, com o médico Josef Breuer, atendeu pacientes com sintomas físicos sem causa orgânica e descobriu que falar livremente sobre lembranças aliviava esses sintomas. Daí nasceu a psicanálise.",
+   "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs morreram em campos de concentração."
+  ],
+  "pergunta": "Somos donos de nós mesmos, ou há em nós forças que não conhecemos?",
+  "conceitos": [
+   {
+    "nome": "Inconsciente",
+    "explicacao": "Boa parte da vida mental é inconsciente: desejos, medos e lembranças que não acessamos diretamente, mas que influenciam o que fazemos, sentimos e sonhamos. O eu “não é senhor em sua própria casa”.",
+    "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado."
+   },
+   {
+    "nome": "Id, ego e superego",
+    "explicacao": "O id é a parte mais primitiva, de impulsos que buscam prazer imediato; o superego é a consciência moral, formada pelas proibições dos pais e da sociedade; o ego tenta conciliar os dois com a realidade.",
+    "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego)."
+   },
+   {
+    "nome": "Recalque e mecanismos de defesa",
+    "explicacao": "O recalque (repressão) afasta da consciência ideias e desejos insuportáveis. Há outros mecanismos de defesa, como a projeção (atribuir aos outros o que é seu) e a racionalização.",
+    "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção)."
+   },
+   {
+    "nome": "Sonhos e atos falhos",
+    "explicacao": "Os sonhos são “a via régia para o inconsciente”: realizam desejos de forma disfarçada. Esquecimentos, lapsos e trocas de palavras (atos falhos) também revelam o inconsciente.",
+    "exemplo": "Trocar o nome do namorado atual pelo do ex."
+   },
+   {
+    "nome": "Mal-estar na civilização",
+    "explicacao": "A civilização exige que os indivíduos renunciem a parte de seus impulsos sexuais e agressivos. Isso torna possível a vida em comum, mas produz sofrimento e culpa.",
+    "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que supor um inconsciente (O inconsciente, 1915)",
+   "passos": [
+    "Há fatos psíquicos que a consciência sozinha não explica: atos falhos, sonhos, sintomas neuróticos, ideias que surgem do nada.",
+    "Esses fatos têm sentido e se conectam a desejos e lembranças da pessoa.",
+    "Mas a pessoa não tem acesso consciente a esses desejos e lembranças.",
+    "Supor processos mentais inconscientes é a única forma de dar coerência a esses fenômenos.",
+    "Logo, é legítimo e necessário admitir que boa parte da vida mental é inconsciente."
+   ],
+   "fonte": "Freud, “O inconsciente” (1915); A interpretação dos sonhos (1900)."
+  },
+  "criticas": [
+   {
+    "quem": "Karl Popper",
+    "texto": "A psicanálise não é científica porque não pode ser refutada: qualquer comportamento, e o seu contrário, pode ser explicado por ela."
+   },
+   {
+    "quem": "Feministas (Karen Horney, Kate Millett)",
+    "texto": "Freud descreve a mulher como homem incompleto, com “inveja do pênis”, o que reflete os preconceitos de sua época e não a natureza feminina."
+   },
+   {
+    "quem": "Psicologia científica atual",
+    "texto": "Muitas teses específicas (sobre os sonhos ou o complexo de Édipo) não têm apoio experimental, embora a existência de processos mentais inconscientes seja hoje aceita."
+   }
+  ],
+  "ligacao": "Freud ajuda o Rascunho a lembrar que nem toda escolha é transparente para quem escolhe. E o mal-estar na civilização dialoga com o custo de engolir frustrações todos os dias.",
+  "leia": "Freud, O mal-estar na civilização (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.freud-1",
+    "modulo": "aula:freud",
+    "nivel": 1,
+    "frente": "O que é o inconsciente para Freud?",
+    "verso": "A parte da vida mental (desejos, medos, lembranças) que não acessamos diretamente, mas que nos influencia."
+   },
+   {
+    "id": "p.freud-2",
+    "modulo": "aula:freud",
+    "nivel": 1,
+    "frente": "O que são id, ego e superego?",
+    "verso": "Id: impulsos por prazer imediato. Superego: consciência moral. Ego: concilia os dois com a realidade."
+   },
+   {
+    "id": "p.freud-3",
+    "modulo": "aula:freud",
+    "nivel": 1,
+    "frente": "O que é recalque?",
+    "verso": "O mecanismo que afasta da consciência ideias e desejos insuportáveis."
+   },
+   {
+    "id": "p.freud-4",
+    "modulo": "aula:freud",
+    "nivel": 1,
+    "frente": "Por que Freud chama os sonhos de “via régia para o inconsciente”?",
+    "verso": "Porque realizam desejos inconscientes de forma disfarçada e permitem acessá-los."
+   },
+   {
+    "id": "p.freud-5",
+    "modulo": "aula:freud",
+    "nivel": 1,
+    "frente": "Qual a tese de O mal-estar na civilização?",
+    "verso": "A civilização exige renunciar a impulsos sexuais e agressivos, o que permite a vida em comum mas produz sofrimento e culpa."
+   },
+   {
+    "id": "p.freud-6",
+    "modulo": "aula:freud",
+    "nivel": 4,
+    "frente": "Qual a crítica de Popper à psicanálise?",
+    "verso": "Não pode ser refutada: qualquer comportamento e o seu contrário podem ser explicados por ela."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "skinner",
+  "nome": "B. F. Skinner",
+  "datas": "1904–1990",
+  "ano": 1904,
+  "ficha": "b-f-skinner",
+  "contexto": [
+   "Burrhus Frederic Skinner nasceu em Susquehanna, uma cidadezinha da Pensilvânia, filho de um advogado. Gostava de construir engenhocas desde menino. Formou-se em literatura inglesa e passou um ano tentando ser escritor, mas concluiu que não tinha nada a dizer.",
+   "Lendo sobre os experimentos de Pavlov e John Watson, foi estudar psicologia em Harvard. Construiu a “caixa de Skinner”, onde ratos e pombos pressionavam alavancas e recebiam comida, para medir com precisão como as consequências mudam o comportamento.",
+   "Publicou O comportamento dos organismos (1938), o romance utópico Walden II (1948), Ciência e comportamento humano (1953) e O mito da liberdade (Beyond Freedom and Dignity, 1971), que causou enorme polêmica. Durante a Segunda Guerra, chegou a treinar pombos para guiar mísseis, projeto que nunca foi usado."
+  ],
+  "pergunta": "Se o ambiente molda o que fazemos, para mudar alguém basta mudar o ambiente?",
+  "conceitos": [
+   {
+    "nome": "Condicionamento operante",
+    "explicacao": "Um comportamento se torna mais ou menos provável conforme as consequências que produz. Diferente do condicionamento de Pavlov (respostas reflexas a estímulos), aqui o organismo age e o ambiente responde.",
+    "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes."
+   },
+   {
+    "nome": "Reforço e punição",
+    "explicacao": "Reforço aumenta a frequência de um comportamento: positivo (acrescenta algo bom) ou negativo (retira algo ruim). Punição diminui a frequência. Skinner achava a punição pouco eficaz e cheia de efeitos colaterais.",
+    "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo)."
+   },
+   {
+    "nome": "Esquemas de reforço",
+    "explicacao": "O momento do reforço importa muito. Reforços intermitentes e imprevisíveis (razão variável) produzem comportamentos muito persistentes.",
+    "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa."
+   },
+   {
+    "nome": "Modelagem",
+    "explicacao": "Comportamentos complexos são ensinados reforçando aproximações sucessivas, passo a passo, até o comportamento final.",
+    "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro."
+   },
+   {
+    "nome": "Behaviorismo radical",
+    "explicacao": "Pensamentos e sentimentos existem, mas também são comportamentos, explicados pela história de reforço da pessoa. A ideia de um “eu” autônomo que escolhe livremente seria uma ficção.",
+    "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que mudar as contingências, e não as pessoas (O mito da liberdade)",
+   "passos": [
+    "O comportamento humano é selecionado por suas consequências, como as espécies são selecionadas na evolução.",
+    "Atribuímos ações boas e más a um “eu interior” livre quando não enxergamos as causas ambientais.",
+    "Punir ou elogiar esse eu imaginário é pouco eficaz e esconde as verdadeiras causas.",
+    "O ambiente sempre controla o comportamento; a questão é se o controle é planejado e benéfico ou acidental e prejudicial.",
+    "Logo, para resolver problemas humanos, devemos planejar ambientes e contingências de reforço, e não apelar à liberdade e à dignidade."
+   ],
+   "fonte": "Skinner, O mito da liberdade (Beyond Freedom and Dignity, 1971); Ciência e comportamento humano (1953)."
+  },
+  "criticas": [
+   {
+    "quem": "Noam Chomsky (resenha de 1959)",
+    "texto": "O behaviorismo não explica a linguagem: crianças produzem frases que nunca ouviram nem foram reforçadas, o que indica estruturas mentais inatas."
+   },
+   {
+    "quem": "Psicologia cognitiva",
+    "texto": "Ignorar os processos mentais internos (memória, atenção, raciocínio) deixa de fora o que mais importa para explicar o comportamento humano."
+   },
+   {
+    "quem": "Críticos éticos e políticos",
+    "texto": "Uma sociedade planejada por engenheiros do comportamento, como em Walden II, levanta a pergunta: quem controla os controladores?"
+   }
+  ],
+  "ligacao": "Skinner dá ao Centro de Estudos uma ideia prática: para manter o estudo, mude o ambiente e as recompensas, não confie só na força de vontade. E explica por que o celular puxa tanto a atenção.",
+  "leia": "Skinner, Ciência e comportamento humano, capítulos 5 e 6 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.skinner-1",
+    "modulo": "aula:skinner",
+    "nivel": 1,
+    "frente": "O que é condicionamento operante?",
+    "verso": "Um comportamento se torna mais ou menos provável conforme as consequências que produz."
+   },
+   {
+    "id": "p.skinner-2",
+    "modulo": "aula:skinner",
+    "nivel": 1,
+    "frente": "Qual a diferença entre reforço positivo e negativo?",
+    "verso": "Ambos aumentam o comportamento: o positivo acrescenta algo bom; o negativo retira algo ruim."
+   },
+   {
+    "id": "p.skinner-3",
+    "modulo": "aula:skinner",
+    "nivel": 1,
+    "frente": "Por que reforços intermitentes são tão poderosos?",
+    "verso": "Recompensas imprevisíveis produzem comportamentos muito persistentes, como em caça-níqueis e redes sociais."
+   },
+   {
+    "id": "p.skinner-4",
+    "modulo": "aula:skinner",
+    "nivel": 1,
+    "frente": "O que é modelagem?",
+    "verso": "Ensinar comportamentos complexos reforçando aproximações sucessivas, passo a passo."
+   },
+   {
+    "id": "p.skinner-5",
+    "modulo": "aula:skinner",
+    "nivel": 1,
+    "frente": "O que diz o behaviorismo radical sobre o “eu” livre?",
+    "verso": "É uma ficção: o comportamento, inclusive pensamentos, é explicado pela história de reforço."
+   },
+   {
+    "id": "p.skinner-6",
+    "modulo": "aula:skinner",
+    "nivel": 4,
+    "frente": "Qual a crítica de Chomsky a Skinner?",
+    "verso": "Crianças produzem frases que nunca ouviram, o que o reforço não explica e indica estruturas mentais inatas."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "piaget",
+  "nome": "Jean Piaget",
+  "datas": "1896–1980",
+  "ano": 1896,
+  "ficha": "jean-piaget-e-lev-vigotski",
+  "contexto": [
+   "Jean Piaget nasceu em Neuchâtel, na Suíça, filho de um professor de literatura medieval. Foi um menino prodígio: aos onze anos publicou um artigo sobre um pardal albino e, aos vinte e poucos, já tinha doutorado em biologia, estudando moluscos.",
+   "Em Paris, trabalhou aplicando testes de inteligência com Théodore Simon, colaborador de Alfred Binet. Percebeu que os erros das crianças eram mais interessantes que os acertos: crianças da mesma idade erravam do mesmo jeito, o que mostrava uma lógica própria.",
+   "Passou a vida no Instituto Jean-Jacques Rousseau e na Universidade de Genebra, observando crianças, inclusive os próprios três filhos. Chamou sua área de “epistemologia genética”: estudar como o conhecimento se forma e se desenvolve. Escreveu dezenas de livros, como O nascimento da inteligência na criança (1936)."
+  ],
+  "pergunta": "As crianças pensam como adultos que sabem menos, ou pensam de um jeito diferente?",
+  "conceitos": [
+   {
+    "nome": "Construtivismo",
+    "explicacao": "O conhecimento não é simplesmente transmitido de fora para dentro nem nasce pronto: é construído pela criança ao agir sobre o mundo e reorganizar suas ideias.",
+    "exemplo": "Uma criança aprende o que é “pesado” pegando e derrubando objetos, não só ouvindo a palavra."
+   },
+   {
+    "nome": "Assimilação, acomodação e equilibração",
+    "explicacao": "Assimilar é encaixar algo novo nos esquemas que já temos; acomodar é mudar os esquemas quando o novo não cabe. A equilibração é o processo que busca um novo equilíbrio entre os dois.",
+    "exemplo": "A criança chama toda ave de “piu-piu” (assimilação) até ver um pato e criar uma nova categoria (acomodação)."
+   },
+   {
+    "nome": "Os quatro estágios",
+    "explicacao": "Sensório-motor (0 a 2 anos), pré-operatório (2 a 7), operatório concreto (7 a 11) e operatório formal (a partir de 11 ou 12). Cada um tem uma forma própria de pensar, e a ordem é a mesma para todos, embora as idades variem.",
+    "exemplo": "Só no operatório formal um adolescente consegue raciocinar sobre hipóteses abstratas, como “e se a gravidade não existisse?”."
+   },
+   {
+    "nome": "Conservação",
+    "explicacao": "Antes dos 7 anos, mais ou menos, a criança acha que a quantidade muda quando muda a aparência. Compreender que a quantidade se conserva é sinal do pensamento operatório concreto.",
+    "exemplo": "A mesma água passada de um copo largo para um fino e alto parece “mais” para uma criança de 5 anos."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a inteligência se constrói em estágios (A psicologia da inteligência, 1947)",
+   "passos": [
+    "Crianças da mesma idade cometem os mesmos tipos de erro em problemas lógicos.",
+    "Esses erros não são falta de informação, mas expressão de uma lógica própria daquela fase.",
+    "Ao agir sobre o mundo, a criança encontra contradições que a forçam a reorganizar seus esquemas.",
+    "Essas reorganizações seguem uma sequência fixa, cada estágio integrando o anterior.",
+    "Logo, a inteligência é construída ativamente, em estágios qualitativamente diferentes, e não apenas acumulada."
+   ],
+   "fonte": "Piaget, A psicologia da inteligência (1947); O nascimento da inteligência na criança (1936)."
+  },
+  "criticas": [
+   {
+    "quem": "Lev Vigotski",
+    "texto": "Piaget põe a criança como pequena cientista sozinha diante do mundo, subestimando o papel da linguagem, da cultura e dos outros no desenvolvimento."
+   },
+   {
+    "quem": "Pesquisas posteriores (Margaret Donaldson, Renée Baillargeon)",
+    "texto": "Com tarefas mais adequadas e familiares, crianças mostram capacidades bem mais cedo do que Piaget previa."
+   },
+   {
+    "quem": "Estudos interculturais",
+    "texto": "Muitos adultos, em várias culturas, não usam o pensamento operatório formal no dia a dia; os estágios dependem também da escolarização."
+   }
+  ],
+  "ligacao": "Piaget explica por que o Centro de Estudos pede para você tentar responder antes de ler: o conhecimento se constrói quando a ideia que você tem entra em conflito com a nova.",
+  "leia": "Piaget, Seis estudos de psicologia (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.piaget-1",
+    "modulo": "aula:piaget",
+    "nivel": 1,
+    "frente": "O que é construtivismo em Piaget?",
+    "verso": "O conhecimento é construído pela criança ao agir sobre o mundo e reorganizar suas ideias."
+   },
+   {
+    "id": "p.piaget-2",
+    "modulo": "aula:piaget",
+    "nivel": 1,
+    "frente": "Qual a diferença entre assimilação e acomodação?",
+    "verso": "Assimilar: encaixar o novo nos esquemas que já temos. Acomodar: mudar os esquemas quando o novo não cabe."
+   },
+   {
+    "id": "p.piaget-3",
+    "modulo": "aula:piaget",
+    "nivel": 1,
+    "frente": "Quais os quatro estágios de Piaget?",
+    "verso": "Sensório-motor (0–2), pré-operatório (2–7), operatório concreto (7–11) e operatório formal (11–12 em diante)."
+   },
+   {
+    "id": "p.piaget-4",
+    "modulo": "aula:piaget",
+    "nivel": 1,
+    "frente": "O que é conservação?",
+    "verso": "Entender que a quantidade não muda quando muda a aparência; surge no operatório concreto."
+   },
+   {
+    "id": "p.piaget-5",
+    "modulo": "aula:piaget",
+    "nivel": 4,
+    "frente": "Qual a crítica de pesquisas posteriores aos estágios de Piaget?",
+    "verso": "Com tarefas mais adequadas, crianças mostram capacidades bem mais cedo do que ele previa."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "vigotski",
+  "nome": "Lev Vigotski",
+  "datas": "1896–1934",
+  "ano": 1896,
+  "ficha": "jean-piaget-e-lev-vigotski",
+  "contexto": [
+   "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio e estudou Direito em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
+   "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em 1924 fez uma conferência sobre psicologia em Leningrado que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
+   "Tinha tuberculose e trabalhou de forma febril por cerca de dez anos, com colaboradores como Alexander Luria e Alexei Leontiev. Morreu aos 37 anos. Pensamento e linguagem saiu no ano da sua morte, 1934. Pouco depois, sua obra foi censurada no regime de Stálin e só foi redescoberta no Ocidente a partir dos anos 1960."
+  ],
+  "pergunta": "Aprendemos sozinhos, ou primeiro com os outros?",
+  "conceitos": [
+   {
+    "nome": "Origem social das funções mentais",
+    "explicacao": "Toda função mental superior (atenção voluntária, memória lógica, raciocínio) aparece duas vezes: primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica).",
+    "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”."
+   },
+   {
+    "nome": "Zona de desenvolvimento proximal",
+    "explicacao": "A distância entre o que a criança faz sozinha (desenvolvimento real) e o que consegue fazer com a ajuda de alguém mais experiente (desenvolvimento potencial). O bom ensino atua nessa zona, um pouco à frente do desenvolvimento.",
+    "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá."
+   },
+   {
+    "nome": "Mediação e instrumentos",
+    "explicacao": "A relação humana com o mundo é mediada por instrumentos (ferramentas) e signos (linguagem, números, mapas), criados pela cultura. Os signos transformam o próprio pensamento.",
+    "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória."
+   },
+   {
+    "nome": "Pensamento e linguagem",
+    "explicacao": "Pensamento e linguagem têm origens diferentes, mas se encontram por volta dos dois anos. A fala egocêntrica da criança (falar sozinha) vira fala interior e passa a organizar o pensamento.",
+    "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o ensino deve ir à frente do desenvolvimento (A formação social da mente)",
+   "passos": [
+    "Medir só o que a criança faz sozinha revela apenas as funções que já amadureceram.",
+    "Mas há funções em amadurecimento, que aparecem quando a criança é ajudada.",
+    "Duas crianças com o mesmo desempenho sozinhas podem ter zonas de desenvolvimento proximal muito diferentes.",
+    "O aprendizado com os outros desperta processos internos que depois se tornam da própria criança.",
+    "Logo, o bom ensino é o que se adianta ao desenvolvimento, atuando na zona de desenvolvimento proximal."
+   ],
+   "fonte": "Vigotski, A formação social da mente (coletânea, 1978), capítulo 6; Pensamento e linguagem (1934)."
+  },
+  "criticas": [
+   {
+    "quem": "Piaget (resposta de 1962)",
+    "texto": "Piaget concordou em parte, mas defendeu que a fala egocêntrica desaparece porque a criança se socializa, e não porque vira fala interior."
+   },
+   {
+    "quem": "Pesquisadores atuais",
+    "texto": "O conceito de zona de desenvolvimento proximal é usado de forma vaga e difícil de medir; muitas vezes vira sinônimo genérico de “ajudar o aluno”."
+   },
+   {
+    "quem": "Historiadores da obra",
+    "texto": "As traduções ocidentais foram cortadas e editadas, e parte do que se atribui a Vigotski é interpretação de seus seguidores."
+   }
+  ],
+  "ligacao": "Vigotski justifica estudar com outras pessoas e pedir ajuda: o que você faz hoje com alguém, amanhã faz sozinho. O Centro de Estudos funciona como um colega mais experiente, mas não substitui conversar com gente.",
+  "leia": "Vigotski, A formação social da mente, capítulo 6 (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.vigotski-1",
+    "modulo": "aula:vigotski",
+    "nivel": 1,
+    "frente": "O que é a zona de desenvolvimento proximal?",
+    "verso": "A distância entre o que a criança faz sozinha e o que faz com a ajuda de alguém mais experiente."
+   },
+   {
+    "id": "p.vigotski-2",
+    "modulo": "aula:vigotski",
+    "nivel": 1,
+    "frente": "Como aparecem as funções mentais superiores, segundo Vigotski?",
+    "verso": "Primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica)."
+   },
+   {
+    "id": "p.vigotski-3",
+    "modulo": "aula:vigotski",
+    "nivel": 1,
+    "frente": "O que é mediação em Vigotski?",
+    "verso": "A relação com o mundo passa por instrumentos e signos (linguagem, números) criados pela cultura."
+   },
+   {
+    "id": "p.vigotski-4",
+    "modulo": "aula:vigotski",
+    "nivel": 1,
+    "frente": "O que acontece com a fala egocêntrica, para Vigotski?",
+    "verso": "Vira fala interior e passa a organizar o pensamento."
+   },
+   {
+    "id": "p.vigotski-5",
+    "modulo": "aula:vigotski",
+    "nivel": 1,
+    "frente": "Qual a principal diferença entre Piaget e Vigotski?",
+    "verso": "Piaget enfatiza a construção individual em estágios; Vigotski, o papel dos outros, da linguagem e da cultura."
+   },
+   {
+    "id": "p.vigotski-6",
+    "modulo": "aula:vigotski",
+    "nivel": 4,
+    "frente": "Qual a crítica ao uso atual da zona de desenvolvimento proximal?",
+    "verso": "É usada de forma vaga e difícil de medir, virando sinônimo genérico de ajudar o aluno."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "frankl",
+  "nome": "Viktor Frankl",
+  "datas": "1905–1997",
+  "ano": 1905,
+  "ficha": "viktor-frankl",
+  "contexto": [
+   "Viktor Frankl nasceu em Viena, numa família judia. Ainda adolescente, trocou cartas com Freud. Formou-se em medicina e se especializou em psiquiatria e neurologia. Nos anos 1930 organizou centros de aconselhamento para jovens na época de entrega dos boletins, quando os suicídios de estudantes aumentavam, e o número caiu.",
+   "Com a anexação da Áustria pelos nazistas em 1938, passou a atender só pacientes judeus. Em 1942 foi deportado com a família para o gueto de Theresienstadt. Até 1945 passou por quatro campos, entre eles Auschwitz e um anexo de Dachau. Perdeu a mulher, Tilly, os pais e o irmão.",
+   "Libertado, voltou a Viena e, em nove dias, ditou o livro Em busca de sentido (1946), que vendeu milhões de exemplares. Criou a logoterapia, chamada de “terceira escola vienense de psicoterapia”, depois de Freud e Adler. Foi professor em Viena até os 85 anos e tirou licença de piloto aos 67."
+  ],
+  "pergunta": "O que resta de liberdade quando quase tudo nos é tirado?",
+  "conceitos": [
+   {
+    "nome": "Vontade de sentido",
+    "explicacao": "A motivação mais básica do ser humano não seria o prazer (Freud) nem o poder (Adler), mas a busca de sentido para a própria vida.",
+    "exemplo": "Pessoas que aguentam trabalhos difíceis porque sabem para quem ou para que estão fazendo aquilo."
+   },
+   {
+    "nome": "A última das liberdades",
+    "explicacao": "Mesmo nas piores condições, resta a liberdade de escolher a atitude diante do que acontece. “Tudo pode ser tirado de uma pessoa, exceto uma coisa: a última das liberdades humanas.”",
+    "exemplo": "Prisioneiros que dividiam seu último pedaço de pão com outros nos campos."
+   },
+   {
+    "nome": "Três caminhos para o sentido",
+    "explicacao": "O sentido pode ser encontrado criando uma obra ou fazendo algo (valores criativos), vivendo algo ou amando alguém (valores vivenciais) e assumindo uma atitude diante do sofrimento inevitável (valores de atitude).",
+    "exemplo": "No campo, Frankl se mantinha conversando mentalmente com a esposa e imaginando-se dando palestras sobre o que vivia."
+   },
+   {
+    "nome": "Vazio existencial",
+    "explicacao": "A sensação de falta de sentido, comum nas sociedades de abundância, que se manifesta em tédio, apatia e às vezes em vícios e agressividade.",
+    "exemplo": "Ter tudo e não saber para que acordar."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que quem tem um porquê suporta quase qualquer como (Em busca de sentido)",
+   "passos": [
+    "Nos campos, as condições físicas eram parecidas para todos.",
+    "Mesmo assim, os prisioneiros reagiam de modo muito diferente.",
+    "Frankl observou que quem perdia a esperança e o sentido muitas vezes adoecia e morria logo, e quem tinha algo esperando por ele (uma pessoa, uma obra) resistia mais.",
+    "Retomando Nietzsche: “quem tem um porquê para viver suporta quase qualquer como”.",
+    "Logo, encontrar sentido é uma necessidade humana central, e a atitude diante do sofrimento permanece uma escolha."
+   ],
+   "fonte": "Viktor Frankl, Em busca de sentido (1946)."
+  },
+  "criticas": [
+   {
+    "quem": "Sobreviventes e historiadores (Lawrence Langer e outros)",
+    "texto": "Sugerir que a sobrevivência dependia de atitude interior pode desrespeitar quem morreu: nos campos, a sobrevivência dependia sobretudo de sorte, saúde e circunstâncias."
+   },
+   {
+    "quem": "Historiadores da biografia (Timothy Pytell)",
+    "texto": "Frankl passou bem menos tempo em Auschwitz do que muitos leitores imaginam, e houve controvérsias sobre experimentos e sobre sua relação com o pós-guerra austríaco."
+   },
+   {
+    "quem": "Críticos sociais",
+    "texto": "Enfatizar a liberdade de atitude pode servir para pedir resignação diante de sofrimentos que deveriam ser combatidos, e não apenas suportados."
+   }
+  ],
+  "ligacao": "Frankl ajuda o Rascunho a pensar o sentido do esforço. A terceira crítica é fundamental: escolher a atitude não substitui mudar condições injustas. Nota: se algum tema desta aula mexer com você, o CVV atende pelo 188.",
+  "leia": "Viktor Frankl, Em busca de sentido, primeira parte (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.frankl-1",
+    "modulo": "aula:frankl",
+    "nivel": 1,
+    "frente": "O que é a vontade de sentido?",
+    "verso": "Para Frankl, a motivação mais básica do ser humano é buscar sentido, mais que prazer ou poder."
+   },
+   {
+    "id": "p.frankl-2",
+    "modulo": "aula:frankl",
+    "nivel": 1,
+    "frente": "O que é “a última das liberdades humanas”?",
+    "verso": "A liberdade de escolher a atitude diante do que acontece, que resta mesmo quando tudo é tirado."
+   },
+   {
+    "id": "p.frankl-3",
+    "modulo": "aula:frankl",
+    "nivel": 1,
+    "frente": "Quais os três caminhos para o sentido em Frankl?",
+    "verso": "Criar ou fazer algo, viver algo ou amar alguém, e assumir uma atitude diante do sofrimento inevitável."
+   },
+   {
+    "id": "p.frankl-4",
+    "modulo": "aula:frankl",
+    "nivel": 1,
+    "frente": "O que é o vazio existencial?",
+    "verso": "A sensação de falta de sentido, com tédio e apatia, comum em sociedades de abundância."
+   },
+   {
+    "id": "p.frankl-5",
+    "modulo": "aula:frankl",
+    "nivel": 1,
+    "frente": "O que é logoterapia?",
+    "verso": "A psicoterapia criada por Frankl, centrada na busca de sentido."
+   },
+   {
+    "id": "p.frankl-6",
+    "modulo": "aula:frankl",
+    "nivel": 4,
+    "frente": "Qual a crítica de sobreviventes à visão de Frankl?",
+    "verso": "Nos campos, sobreviver dependia sobretudo de sorte e circunstâncias, não de atitude interior."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "kahneman",
+  "nome": "Daniel Kahneman",
+  "datas": "1934–2024",
+  "ano": 1934,
+  "ficha": "daniel-kahneman",
+  "contexto": [
+   "Daniel Kahneman nasceu em Tel Aviv, quando a família estava de visita, e cresceu em Paris. Na França ocupada pelos nazistas, viveu escondido com a família judia; o pai morreu pouco antes do fim da guerra. Em 1948 emigrou para o recém-criado Estado de Israel.",
+   "Estudou psicologia e matemática em Jerusalém e serviu no exército israelense, onde criou um sistema de entrevista para avaliar recrutas que foi usado por décadas. Ali percebeu como os avaliadores confiavam demais nas próprias impressões.",
+   "A partir de 1969, trabalhou com Amos Tversky. Juntos, mostraram que as pessoas erram de modo previsível ao julgar e decidir. Em 2002 ganhou o Nobel de Economia, sem nunca ter feito um curso de economia; Tversky já tinha morrido. Escreveu Rápido e devagar (2011)."
+  ],
+  "pergunta": "Por que pessoas inteligentes erram de forma previsível?",
+  "conceitos": [
+   {
+    "nome": "Sistema 1 e Sistema 2",
+    "explicacao": "O Sistema 1 é rápido, automático, intuitivo e sem esforço; o Sistema 2 é lento, deliberado e exige esforço. O Sistema 2 se acha no comando, mas na maior parte do tempo aceita o que o Sistema 1 sugere.",
+    "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos."
+   },
+   {
+    "nome": "Heurísticas e vieses",
+    "explicacao": "Heurísticas são atalhos mentais que funcionam bem quase sempre, mas produzem erros sistemáticos (vieses). Exemplos: disponibilidade (julgar pela facilidade de lembrar), ancoragem (ficar preso a um número inicial) e representatividade.",
+    "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário."
+   },
+   {
+    "nome": "Aversão à perda e teoria da perspectiva",
+    "explicacao": "Perder dói mais do que ganhar a mesma quantia dá prazer (cerca de duas vezes). E avaliamos resultados como ganhos ou perdas em relação a um ponto de referência, não pelo total.",
+    "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100."
+   },
+   {
+    "nome": "Efeito de enquadramento",
+    "explicacao": "A mesma informação apresentada de formas diferentes leva a decisões diferentes.",
+    "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma."
+   },
+   {
+    "nome": "Excesso de confiança e falácia do planejamento",
+    "explicacao": "Superestimamos o que sabemos e subestimamos quanto tempo e custo as tarefas exigem.",
+    "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que nossos erros são previsíveis (Rápido e devagar)",
+   "passos": [
+    "O Sistema 1 responde a tudo rapidamente, usando atalhos que funcionam na maioria das situações.",
+    "Quando uma pergunta é difícil, ele a troca, sem avisar, por uma mais fácil e responde a esta.",
+    "O Sistema 2, que poderia checar, é preguiçoso e costuma aceitar a resposta pronta.",
+    "Como os atalhos são os mesmos para todos, os erros seguem padrões.",
+    "Logo, os erros de julgamento não são aleatórios: são vieses previsíveis, que podem ser estudados e, em parte, corrigidos."
+   ],
+   "fonte": "Kahneman, Rápido e devagar (2011); Tversky e Kahneman, “Julgamento sob incerteza: heurísticas e vieses” (1974)."
+  },
+  "criticas": [
+   {
+    "quem": "Gerd Gigerenzer",
+    "texto": "As heurísticas não são defeitos: em ambientes reais e incertos, muitas vezes funcionam melhor do que cálculos complexos. Os experimentos de laboratório exageram os “erros”."
+   },
+   {
+    "quem": "Crise de replicação",
+    "texto": "Alguns estudos citados em Rápido e devagar, sobretudo sobre priming, não se confirmaram quando repetidos; o próprio Kahneman reconheceu isso publicamente."
+   },
+   {
+    "quem": "Críticos políticos",
+    "texto": "Tratar más decisões como vieses individuais pode desviar a atenção de condições estruturais, como a escassez, que também pioram as escolhas."
+   }
+  ],
+  "ligacao": "Kahneman explica por que o Centro de Estudos pergunta a sua confiança antes de mostrar a resposta: o Sistema 1 adora ter certeza. E a falácia do planejamento é um bom motivo para estudar um pouco todo dia.",
+  "leia": "Kahneman, Rápido e devagar, parte 1 (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.kahneman-1",
+    "modulo": "aula:kahneman",
+    "nivel": 1,
+    "frente": "Qual a diferença entre Sistema 1 e Sistema 2?",
+    "verso": "Sistema 1: rápido, automático e intuitivo. Sistema 2: lento, deliberado e exige esforço."
+   },
+   {
+    "id": "p.kahneman-2",
+    "modulo": "aula:kahneman",
+    "nivel": 1,
+    "frente": "O que é uma heurística?",
+    "verso": "Um atalho mental que funciona quase sempre, mas produz erros sistemáticos (vieses)."
+   },
+   {
+    "id": "p.kahneman-3",
+    "modulo": "aula:kahneman",
+    "nivel": 1,
+    "frente": "O que é a heurística da disponibilidade?",
+    "verso": "Julgar a frequência de algo pela facilidade de lembrar exemplos dele."
+   },
+   {
+    "id": "p.kahneman-4",
+    "modulo": "aula:kahneman",
+    "nivel": 1,
+    "frente": "O que é aversão à perda?",
+    "verso": "Perder dói mais do que ganhar a mesma quantia dá prazer, cerca de duas vezes."
+   },
+   {
+    "id": "p.kahneman-5",
+    "modulo": "aula:kahneman",
+    "nivel": 1,
+    "frente": "O que é o efeito de enquadramento?",
+    "verso": "A mesma informação apresentada de formas diferentes leva a decisões diferentes."
+   },
+   {
+    "id": "p.kahneman-6",
+    "modulo": "aula:kahneman",
+    "nivel": 4,
+    "frente": "Qual a crítica de Gigerenzer a Kahneman?",
+    "verso": "Heurísticas não são defeitos: em ambientes reais e incertos, muitas vezes funcionam melhor que cálculos complexos."
+   }
+  ],
+  "area": "psicologia"
  },
  {
   "id": "marx",

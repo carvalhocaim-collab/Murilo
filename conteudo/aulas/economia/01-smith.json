@@ -1,0 +1,66 @@
+{
+  "id": "smith",
+  "nome": "Adam Smith",
+  "datas": "1723–1790",
+  "ano": 1723,
+  "ficha": "adam-smith",
+  "contexto": [
+    "Adam Smith nasceu em Kirkcaldy, uma cidade portuária da Escócia. O pai, funcionário da alfândega, morreu antes de ele nascer, e Smith foi criado pela mãe, com quem viveu quase a vida toda. Estudou em Glasgow e em Oxford.",
+    "Foi professor de filosofia moral na Universidade de Glasgow e amigo íntimo de David Hume. Em 1759 publicou Teoria dos sentimentos morais, sobre simpatia e julgamento moral, que considerava seu melhor livro. Depois foi preceptor de um jovem duque em viagem pela França, onde conheceu os fisiocratas e Voltaire.",
+    "Passou dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
+  ],
+  "pergunta": "Por que alguns países ficam ricos e outros não?",
+  "conceitos": [
+    {
+      "nome": "Divisão do trabalho",
+      "explicacao": "Dividir uma tarefa em operações especializadas aumenta enormemente a produtividade. É a principal causa da riqueza das nações.",
+      "exemplo": "Na fábrica de alfinetes descrita por Smith, dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; cada um sozinho mal faria vinte."
+    },
+    {
+      "nome": "Interesse próprio e mercado",
+      "explicacao": "“Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos nosso jantar, mas da atenção que dão ao próprio interesse.” Na troca, cada um ganha atendendo às necessidades do outro.",
+      "exemplo": "A padaria abre cedo porque quer vender, e com isso você tem pão de manhã."
+    },
+    {
+      "nome": "Mão invisível",
+      "explicacao": "Buscando o próprio ganho, o indivíduo é levado, como por uma mão invisível, a promover um fim que não era sua intenção: o interesse da sociedade. A expressão aparece só uma vez em A riqueza das nações.",
+      "exemplo": "Comerciantes que procuram lucro acabam levando produtos aonde há falta deles."
+    },
+    {
+      "nome": "Crítica aos monopólios e aos comerciantes",
+      "explicacao": "Smith desconfiava de comerciantes e industriais: “pessoas do mesmo ramo raramente se reúnem sem que a conversa termine numa conspiração contra o público”. Defendia a concorrência contra monopólios e privilégios do mercantilismo.",
+      "exemplo": "Empresas que combinam preços entre si (cartel) prejudicam todos os consumidores."
+    },
+    {
+      "nome": "O embrutecimento do trabalhador",
+      "explicacao": "O mesmo Smith alerta que a divisão extrema do trabalho torna o trabalhador “tão estúpido e ignorante quanto é possível a uma criatura humana”, e defende escolas públicas para o povo.",
+      "exemplo": "Quem passa o dia apertando o mesmo parafuso perde a chance de exercitar a inteligência."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a divisão do trabalho cria riqueza (A riqueza das nações, livro I, caps. 1–3)",
+    "passos": [
+      "A riqueza de uma nação é a quantidade de bens úteis que seu trabalho produz, e não o ouro que acumula.",
+      "A divisão do trabalho aumenta a produtividade por três motivos: mais destreza, menos tempo perdido trocando de tarefa e invenção de máquinas.",
+      "As pessoas se especializam porque podem trocar o que produzem, já que têm uma tendência natural a trocar.",
+      "Quanto maior o mercado, mais divisão do trabalho é possível.",
+      "Logo, mercados amplos e livres, com divisão do trabalho, são o caminho da riqueza das nações."
+    ],
+    "fonte": "Adam Smith, A riqueza das nações (1776), livro I, capítulos 1 a 3."
+  },
+  "criticas": [
+    { "quem": "Karl Marx", "texto": "Smith via a troca como harmonia, mas não explicou que o lucro nasce do trabalho não pago; a divisão do trabalho também é divisão de poder." },
+    { "quem": "Historiadores do pensamento (Emma Rothschild e outros)", "texto": "A “mão invisível” foi transformada depois em dogma do mercado sem regras, algo que o próprio Smith, com sua defesa da escola pública e sua desconfiança dos comerciantes, não dizia." },
+    { "quem": "Economistas do desenvolvimento", "texto": "A defesa do livre-comércio favorece quem já é industrializado; países pobres que se especializam em matéria-prima podem ficar presos nela." }
+  ],
+  "ligacao": "Smith é útil ao Rascunho de dois jeitos: mostra a força dos mercados e também alerta, já em 1776, que o trabalho repetitivo embrutece e que o povo precisa de escola pública.",
+  "leia": "Adam Smith, A riqueza das nações, livro I, capítulo 1 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Qual a principal causa da riqueza das nações para Smith?", "verso": "A divisão do trabalho, que aumenta enormemente a produtividade." },
+    { "nivel": 1, "frente": "O que mostra o exemplo da fábrica de alfinetes?", "verso": "Dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; sozinhos, cada um mal faria vinte." },
+    { "nivel": 1, "frente": "O que é a mão invisível?", "verso": "Buscando o próprio ganho, o indivíduo promove sem querer o interesse da sociedade." },
+    { "nivel": 1, "frente": "O que Smith pensava dos comerciantes e monopólios?", "verso": "Desconfiava deles: tendem a conspirar contra o público; defendia a concorrência." },
+    { "nivel": 1, "frente": "Que alerta Smith faz sobre a divisão do trabalho?", "verso": "Ela pode embrutecer o trabalhador, por isso defende escolas públicas para o povo." },
+    { "nivel": 4, "frente": "Qual a crítica à leitura dogmática da mão invisível?", "verso": "A expressão virou defesa do mercado sem regras, algo que Smith, desconfiado dos comerciantes, não dizia." }
+  ]
+}
