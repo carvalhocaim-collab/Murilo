@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import * as db from './db';
 import type { Ajustes, Escrita, TipoEscrita } from './db';
-import { novoEstado, responder, type Estados, type EstadoCartao, type Grade, type RegistroRevisao } from './srs';
+import { novoEstado, responder, type Confianca, type Estados, type EstadoCartao, type Grade, type RegistroRevisao } from './srs';
 
 type Valor = {
   pronto: boolean;
@@ -11,7 +11,7 @@ type Valor = {
   ajustes: Ajustes;
   /** quantos exercícios de cada módulo têm ao menos um texto salvo */
   exerciciosFeitos: Map<string, number>;
-  responderCartao: (id: string, nota: Grade, resposta: string) => Promise<void>;
+  responderCartao: (id: string, nota: Grade, resposta: string, confianca?: Confianca) => Promise<void>;
   escrever: (modulo: string, tipo: TipoEscrita, indice: number, texto: string) => Promise<void>;
   versoes: (modulo: string, tipo: TipoEscrita, indice?: number) => Escrita[];
   mudarAjustes: (a: Partial<Ajustes>) => Promise<void>;
@@ -43,11 +43,11 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
   }, [recarregar]);
 
   const responderCartao = useCallback(
-    async (id: string, nota: Grade, resposta: string) => {
+    async (id: string, nota: Grade, resposta: string, confianca?: Confianca) => {
       const agora = new Date();
       const antes: EstadoCartao = estados.get(id) ?? novoEstado(id, agora);
       const depois = responder(antes, nota, agora, ajustes.retencao);
-      const registro: RegistroRevisao = { cartao: id, nota, estadoAntes: antes.card.state, resposta, em: agora };
+      const registro: RegistroRevisao = { cartao: id, nota, estadoAntes: antes.card.state, resposta, em: agora, confianca };
       const rid = await db.salvarRevisao(depois, registro);
       setEstados((m) => new Map(m).set(id, depois));
       setRevisoes((r) => [...r, { ...registro, id: rid }]);

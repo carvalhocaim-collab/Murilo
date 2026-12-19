@@ -4,7 +4,7 @@ import { CartaoEstudo } from '../componentes/CartaoEstudo';
 import { Escrita } from '../componentes/Escrita';
 import { TextoBase } from '../componentes/TextoBase';
 import { useEstado } from '../dados/estado';
-import { filaRevisoes, introduzidosHoje, proximosNovos } from '../dados/srs';
+import { filaRevisoes, introduzidosHoje, proximosNovos, Rating, type Grade } from '../dados/srs';
 import { NaoEncontrado } from './Modulo';
 
 const PASSOS = ['Abrir', 'Ler', 'Lembrar', 'Fechar'] as const;
@@ -23,6 +23,13 @@ export function Licao({ id }: { id: string }) {
   const [indice, setIndice] = useState(0);
 
   if (!m) return <NaoEncontrado />;
+
+  // Reaprendizagem: um cartão marcado "Errei" volta para o fim da sessão até você acertar.
+  function depoisDeResponder(nota: Grade) {
+    if (nota === Rating.Again && sessao) setSessao([...sessao, sessao[indice]]);
+    setIndice((i) => i + 1);
+  }
+  const unicos = sessao ? new Set(sessao.map((c) => c.id)).size : 0;
 
   const agora = new Date();
   const vencidas = filaRevisoes(estados, agora).length;
@@ -105,16 +112,18 @@ export function Licao({ id }: { id: string }) {
           {indice < sessao.length ? (
             <>
               <p className="nota-lateral">
-                Cartão {indice + 1} de {sessao.length}. Responda sem olhar o texto.
+                Cartão {indice + 1} de {sessao.length}
+                {sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}. Responda sem olhar o
+                texto.
               </p>
-              <CartaoEstudo cartao={sessao[indice]} onFeito={() => setIndice((i) => i + 1)} />
+              <CartaoEstudo key={indice} cartao={sessao[indice]} onFeito={depoisDeResponder} />
             </>
           ) : (
             <div className="painel">
               {sessao.length > 0 ? (
                 <p>
-                  Pronto: {sessao.length} {sessao.length === 1 ? 'cartão entrou' : 'cartões entraram'} nas suas
-                  revisões. Eles voltam quando estiverem perto de ser esquecidos.
+                  Pronto: {unicos} {unicos === 1 ? 'cartão entrou' : 'cartões entraram'} nas suas revisões, todos
+                  acertados ao menos uma vez. Eles voltam quando estiverem perto de ser esquecidos.
                 </p>
               ) : restamHoje === 0 ? (
                 <p>

@@ -9,6 +9,8 @@ export type { Card, Grade };
 export type EstadoCartao = { id: string; card: Card; introduzidoEm: Date };
 
 /** Uma revisão feita, com a resposta escrita. */
+export type Confianca = 1 | 2 | 3; // 1 = chute, 2 = acho que sei, 3 = tenho certeza
+
 export type RegistroRevisao = {
   id?: number;
   cartao: string;
@@ -16,6 +18,8 @@ export type RegistroRevisao = {
   estadoAntes: State;
   resposta: string;
   em: Date;
+  /** marcada antes de ver a referência; ausente em registros antigos */
+  confianca?: Confianca;
 };
 
 /** Um cartão conta como firme quando a memória dele dura pelo menos duas semanas. */
@@ -171,4 +175,37 @@ export const inicioDoDia = (d: Date) => new Date(d.getFullYear(), d.getMonth(), 
 export function introduzidosHoje(estados: Estados, agora: Date) {
   const ini = inicioDoDia(agora).getTime();
   return [...estados.values()].filter((e) => e.introduzidoEm.getTime() >= ini).length;
+}
+
+/** Segunda-feira 0h da semana de uma data. */
+export function inicioDaSemana(d: Date) {
+  const ini = inicioDoDia(d);
+  const dia = (ini.getDay() + 6) % 7; // segunda = 0
+  ini.setDate(ini.getDate() - dia);
+  return ini;
+}
+
+/**
+ * Placar semanal: em quantos dias diferentes você estudou em cada semana (segunda a domingo),
+ * da mais antiga para a atual. Conta revisões, cartões novos e textos salvos.
+ */
+export function diasPorSemana(datas: Date[], agora: Date, semanas = 4): { inicio: Date; dias: number }[] {
+  const atual = inicioDaSemana(agora);
+  const out = [];
+  for (let i = semanas - 1; i >= 0; i--) {
+    const inicio = new Date(atual);
+    inicio.setDate(inicio.getDate() - 7 * i);
+    const fim = new Date(inicio);
+    fim.setDate(fim.getDate() + 7);
+    const dias = new Set(
+      datas.filter((d) => d >= inicio && d < fim).map((d) => inicioDoDia(d).getTime()),
+    ).size;
+    out.push({ inicio, dias });
+  }
+  return out;
+}
+
+/** Erros cometidos com certeza: onde mais vale revisar. */
+export function errosComCerteza(registros: RegistroRevisao[]) {
+  return registros.filter((r) => r.confianca === 3 && r.nota === Rating.Again);
 }

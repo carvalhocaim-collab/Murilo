@@ -15,14 +15,25 @@ export type Escrita = {
   em: Date;
 };
 
+/** Plano de rotina no formato "quando eu ___, às ___, eu estudo". */
+export type Rotina = {
+  /** dias da semana, 0 = domingo */
+  dias: number[];
+  hora: string; // "HH:MM"
+  gatilho: string;
+  minutos: number;
+  criadaEm: Date;
+};
+
 export type Ajustes = {
   tema: 'auto' | 'claro' | 'escuro';
   escala: number;
   retencao: number;
   novosPorDia: number;
+  rotina: Rotina | null;
 };
 
-export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8 };
+export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8, rotina: null };
 
 interface Esquema extends DBSchema {
   cartoes: { key: string; value: EstadoCartao };
@@ -107,7 +118,7 @@ export async function exportar() {
   return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', versao: VERSAO_COPIA, exportadoEm: new Date(), ...dados }, null, 1);
 }
 
-const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm']);
+const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm', 'criadaEm']);
 
 export function lerCopia(texto: string) {
   const d = JSON.parse(texto, (k, v) => (CAMPOS_DATA.has(k) && typeof v === 'string' ? new Date(v) : v));

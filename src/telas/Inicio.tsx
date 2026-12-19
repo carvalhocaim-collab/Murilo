@@ -1,20 +1,61 @@
 import { cartoes, NIVEIS } from '../conteudo';
+import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Templo } from '../componentes/Templo';
+import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
-import { filaRevisoes, firme, moduloAtual, nivelAtual, placar, situacaoModulo } from '../dados/srs';
+import {
+  diasPorSemana, filaRevisoes, State, firme, inicioDoDia, introduzidosHoje, moduloAtual, nivelAtual, placar, situacaoModulo,
+} from '../dados/srs';
 import { pct } from '../formatos';
 
 export function Inicio() {
-  const { estados, revisoes, exerciciosFeitos } = useEstado();
+  const { estados, revisoes, escritas, exerciciosFeitos, ajustes } = useEstado();
   const agora = new Date();
+  const hoje = inicioDoDia(agora).getTime();
   const vencidas = filaRevisoes(estados, agora).length;
   const atual = moduloAtual(estados, exerciciosFeitos);
   const sit = situacaoModulo(atual, estados, exerciciosFeitos.get(atual.id) ?? 0);
   const nivel = nivelAtual(sit);
   const p = placar(revisoes, agora);
   const firmes = [...estados.values()].filter(firme).length;
-  const totalCartoes = cartoes.length;
-  const comecando = estados.size === 0;
+  const comecando = estados.size === 0 && escritas.length === 0;
+  const rotina = ajustes.rotina;
+  const minutos = rotina?.minutos ?? 35;
+
+  // Sessão de hoje: revisões primeiro, depois a trilha, depois a escrita.
+  const revisouHoje = revisoes.some((r) => r.em.getTime() >= hoje && r.estadoAntes !== State.New);
+  const novosHoje = introduzidosHoje(estados, agora);
+  const escreveuHoje = escritas.some((e) => e.em.getTime() >= hoje && e.tipo === 'exercicio');
+  const minRevisoes = Math.min(Math.round(minutos * 0.4), Math.max(vencidas ? 2 : 0, Math.ceil(vencidas * 0.75)));
+  const minLicao = Math.round((minutos - minRevisoes) * 0.7);
+  const minEscrita = minutos - minRevisoes - minLicao;
+  const passos = [
+    {
+      feito: vencidas === 0 && revisouHoje,
+      href: '#/revisoes',
+      titulo: 'Revisões',
+      detalhe: vencidas ? `${vencidas} ${vencidas === 1 ? 'cartão vencido' : 'cartões vencidos'}, sem consultar` : 'Nada vencido agora',
+      tempo: vencidas ? `${minRevisoes} min` : '',
+    },
+    {
+      feito: novosHoje > 0,
+      href: `#/estudar/${atual.id}`,
+      titulo: `Lição: ${atual.titulo}`,
+      detalhe: `Módulo ${atual.numero} · pergunta, texto e cartões novos`,
+      tempo: `${minLicao} min`,
+    },
+    {
+      feito: escreveuHoje,
+      href: `#/modulo/${atual.id}#exercicios`,
+      titulo: 'Escrita',
+      detalhe: 'Um exercício do módulo, mesmo que só um parágrafo',
+      tempo: `${minEscrita} min`,
+    },
+  ];
+
+  const datasEstudo = [...revisoes.map((r) => r.em), ...escritas.map((e) => e.em)];
+  const semanas = diasPorSemana(datasEstudo, agora);
+  const meta = rotina?.dias.length ?? 5;
 
   return (
     <div className="pagina">
@@ -24,35 +65,72 @@ export function Inicio() {
       </header>
 
       <div className="grade-inicio">
-        <section className="painel painel-faixa">
-          <span className="sobretitulo">Revisões de hoje</span>
-          {vencidas > 0 ? (
-            <>
-              <p className="numero-grande">{vencidas}</p>
-              <p>
-                {vencidas === 1 ? 'cartão espera' : 'cartões esperam'} por você. Comece por eles: tentar lembrar antes de
-                reler é o que mais fixa.
-              </p>
-              <a className="botao" href="#/revisoes">
-                Revisar agora
-              </a>
-            </>
-          ) : (
-            <p>
-              {comecando
-                ? 'Ainda não há revisões. Elas aparecem depois que você estuda os primeiros cartões.'
-                : 'Nenhuma revisão vencida. Os cartões voltam quando estiverem perto de ser esquecidos.'}
+        <section className="painel painel-escuro modulo-atual" aria-labelledby="sessao">
+          <div>
+            <span className="sobretitulo" id="sessao">
+              Sessão de hoje · cerca de {minutos} minutos
+            </span>
+            <ol className="sessao-hoje">
+              {passos.map((s, i) => (
+                <li key={s.titulo} className={s.feito ? 'feito' : ''}>
+                  <span className="num" aria-hidden="true">
+                    {s.feito ? '✓' : i + 1}
+                  </span>
+                  <a href={s.href}>
+                    {s.titulo}
+                    {s.feito && <span className="escondido"> (feito)</span>}
+                    <span className="detalhe">{s.detalhe}</span>
+                  </a>
+                  <span className="tempo">{s.tempo}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="nota-lateral">
+              Módulo {atual.numero} · {nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'}
             </p>
-          )}
+          </div>
+          <Templo situacao={sit} rotulo={`Templo do módulo ${atual.numero}`} />
+        </section>
+
+        {rotina ? (
+          <section className="painel">
+            <span className="sobretitulo">Seu plano</span>
+            <p className="frase-plano">{frasePlano(rotina)}</p>
+            <a href="#/ajustes">Lembretes e mudanças no plano</a>
+          </section>
+        ) : (
+          <section className="painel painel-faixa inteira" aria-labelledby="plano">
+            <span className="sobretitulo" id="plano">
+              Monte seu plano de estudo
+            </span>
+            <PlanoRotina />
+          </section>
+        )}
+
+        <section className="painel" aria-labelledby="semanas">
+          <span className="sobretitulo" id="semanas">
+            Dias de estudo por semana
+          </span>
+          <div className="semanas">
+            {semanas.map((s, i) => (
+              <div key={s.inicio.getTime()} className={i === semanas.length - 1 ? 'semana atual' : 'semana'}>
+                <div className="semana-barra" aria-hidden="true">
+                  <span style={{ height: `${Math.min(100, (s.dias / meta) * 100)}%` }} />
+                </div>
+                <strong>
+                  {s.dias} de {meta}
+                </strong>
+                {i === semanas.length - 1 ? 'esta semana' : `semana de ${s.inicio.toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' })}`}
+              </div>
+            ))}
+          </div>
+          <p className="nota-lateral">Conta semanas, não sequências: faltar um dia não zera nada.</p>
         </section>
 
         <section className="painel">
           <span className="sobretitulo">Placar honesto · últimos 30 dias</span>
           {p.taxa === null ? (
-            <p>
-              O placar mostra quanto você lembra nas revisões feitas dias depois. Ele aparece depois das primeiras
-              revisões.
-            </p>
+            <p>Mostra quanto você lembra nas revisões feitas dias depois. Aparece depois das primeiras revisões.</p>
           ) : (
             <>
               <p className="numero-grande">{pct(p.taxa)}</p>
@@ -62,34 +140,11 @@ export function Inicio() {
             </>
           )}
           <p className="nota-lateral">
-            {firmes} de {totalCartoes} cartões firmes (lembrados ao longo de duas semanas ou mais) · {estados.size}{' '}
-            estudados
+            {firmes} de {cartoes.length} cartões firmes · {estados.size} estudados
           </p>
         </section>
 
-        <section className="painel painel-escuro modulo-atual">
-          <div>
-            <span className="sobretitulo">
-              Módulo {atual.numero} · Livro {atual.livro}
-            </span>
-            <h2 className="titulo-modulo">{atual.titulo}</h2>
-            <p className="pergunta">{atual.pergunta}</p>
-            <p className="nota-lateral">
-              {nivel > 0 ? `Nível erguido: ${NIVEIS[nivel - 1].nome}` : 'Nenhum nível erguido ainda'}
-            </p>
-            <div className="acoes">
-              <a className="botao" href={`#/estudar/${atual.id}`}>
-                {comecando ? 'Começar o módulo 1' : 'Continuar estudo'}
-              </a>
-              <a className="botao-secundario claro" href={`#/modulo/${atual.id}`}>
-                Ver o módulo
-              </a>
-            </div>
-          </div>
-          <Templo situacao={sit} rotulo={`Templo do módulo ${atual.numero}`} />
-        </section>
-
-        <section className="painel inteira">
+        <section className="painel">
           <span className="sobretitulo">Como funciona</span>
           <p>
             Cada módulo é um templo de cinco níveis. Um nível só fica de pé quando você lembra os cartões dele sem

@@ -1,8 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { moduloPorId, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { useEstado } from '../dados/estado';
-import { novoEstado, previsaoIntervalos, Rating, type Grade } from '../dados/srs';
+import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
+
+const CONFIANCAS: { valor: Confianca; rotulo: string }[] = [
+  { valor: 1, rotulo: 'Chute' },
+  { valor: 2, rotulo: 'Acho que sei' },
+  { valor: 3, rotulo: 'Tenho certeza' },
+];
 
 const NOTAS: { nota: Grade; rotulo: string; dica: string }[] = [
   { nota: Rating.Again, rotulo: 'Errei', dica: 'não lembrei ou errei o essencial' },
@@ -21,12 +27,14 @@ export function CartaoEstudo({
   mostrarModulo = false,
 }: {
   cartao: CartaoConteudo;
-  onFeito: () => void;
+  /** chamado depois de marcar a nota; com "Errei", a sessão põe o cartão de volta no fim */
+  onFeito: (nota: Grade) => void;
   mostrarModulo?: boolean;
 }) {
   const { estados, ajustes, responderCartao } = useEstado();
   const [resposta, setResposta] = useState('');
   const [conferindo, setConferindo] = useState(false);
+  const [confianca, setConfianca] = useState<Confianca | undefined>();
   const [salvando, setSalvando] = useState(false);
   const campo = useRef<HTMLTextAreaElement>(null);
   const titulo = useRef<HTMLHeadingElement>(null);
@@ -34,6 +42,7 @@ export function CartaoEstudo({
   useEffect(() => {
     setResposta('');
     setConferindo(false);
+    setConfianca(undefined);
     campo.current?.focus();
   }, [cartao.id]);
 
@@ -53,8 +62,8 @@ export function CartaoEstudo({
   async function marcar(nota: Grade) {
     setSalvando(true);
     try {
-      await responderCartao(cartao.id, nota, resposta);
-      onFeito();
+      await responderCartao(cartao.id, nota, resposta, confianca);
+      onFeito(nota);
     } finally {
       setSalvando(false);
     }
@@ -85,6 +94,20 @@ export function CartaoEstudo({
             value={resposta}
             onChange={(e) => setResposta(e.target.value)}
           />
+          <fieldset className="confianca">
+            <legend>Quanta certeza você tem?</legend>
+            {CONFIANCAS.map((c) => (
+              <label key={c.valor} className={confianca === c.valor ? 'marcada' : ''}>
+                <input
+                  type="radio"
+                  name={`confianca-${cartao.id}`}
+                  checked={confianca === c.valor}
+                  onChange={() => setConfianca(c.valor)}
+                />
+                {c.rotulo}
+              </label>
+            ))}
+          </fieldset>
           <div className="acoes">
             <button type="button" className="botao" onClick={() => setConferindo(true)}>
               Conferir
@@ -111,8 +134,14 @@ export function CartaoEstudo({
               <p className="texto-leitura pre">{cartao.verso}</p>
             </div>
           </div>
+          {confianca === 3 && (
+            <p className="aviso-pequeno">
+              Você marcou “tenho certeza”. Se errou, preste atenção a este: um erro feito com certeza é dos que mais vale revisar.
+            </p>
+          )}
           <p className="nota-lateral">
-            Compare o essencial, não as palavras. Marque com honestidade: é isso que decide quando o cartão volta.
+            Compare o essencial, não as palavras. Marque com honestidade: é isso que decide quando o cartão volta. Se
+            errar, o cartão volta no fim desta sessão até você acertar.
           </p>
           <div className="notas" role="group" aria-label="Como foi?">
             {NOTAS.map((n) => (

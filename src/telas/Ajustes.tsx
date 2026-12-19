@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { PlanoRotina } from '../componentes/PlanoRotina';
 import { apagarTudo, exportar, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
@@ -52,6 +53,11 @@ export function Ajustes() {
         <span className="sobretitulo">Ajustes</span>
         <h1>Do seu jeito</h1>
       </header>
+
+      <section className="painel" id="rotina">
+        <h2 className="sobretitulo">Plano de estudo</h2>
+        <PlanoRotina />
+      </section>
 
       <section className="painel">
         <h2 className="sobretitulo">Leitura</h2>

@@ -332,3 +332,42 @@ input[type='radio'] { accent-color: var(--destaque); width: 18px; height: 18px; 
 }
 
 .faixa-aviso { max-width: 1120px; margin: 16px auto 0; }
+
+/* ---------- rotina e sessão de hoje ---------- */
+.plano { display: flex; flex-direction: column; gap: 12px; }
+.frase-plano { font-family: var(--fonte-titulo); font-style: italic; font-size: 1.35rem; line-height: 1.35; }
+.campo-texto {
+  width: 100%; max-width: 420px; font: inherit; font-size: 1rem; color: var(--texto);
+  background: var(--campo); border: 1px solid var(--campo-borda); border-radius: 2px; padding: 11px 14px; min-height: 46px;
+}
+.linha-campos { display: flex; flex-wrap: wrap; gap: 16px; }
+.linha-campos > div { display: flex; flex-direction: column; gap: 6px; min-width: 160px; }
+.dias label { text-transform: capitalize; }
+input[type='checkbox'] { accent-color: var(--destaque); width: 18px; height: 18px; }
+
+.confianca { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.confianca legend { font-size: 0.9rem; color: var(--suave); margin-bottom: 6px; padding: 0; width: 100%; }
+.confianca label {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer;
+  border: 1px solid var(--campo-borda); background: var(--campo); border-radius: 3px; font-size: 0.92rem;
+}
+.confianca label.marcada { border-color: var(--azul); outline: 1px solid var(--azul); }
+.confianca input { accent-color: var(--azul); }
+
+.sessao-hoje { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.sessao-hoje li { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.sessao-hoje .num {
+  width: 34px; height: 34px; display: grid; place-items: center; font-family: var(--fonte-rotulo); font-weight: 600;
+  background: var(--escuro-pedra); color: #c9a24a;
+}
+.sessao-hoje li.feito .num { background: var(--terracota); color: #fff; }
+.sessao-hoje .tempo { font-size: 0.85rem; color: var(--escuro-suave); white-space: nowrap; }
+.sessao-hoje a { color: var(--escuro-texto); font-weight: 600; }
+.sessao-hoje .detalhe { display: block; font-size: 0.85rem; color: var(--escuro-suave); font-weight: 400; }
+
+.semanas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; align-items: start; }
+.semana { display: flex; flex-direction: column; gap: 6px; font-size: 0.78rem; color: var(--suave); }
+.semana-barra { height: 64px; background: var(--pedra); position: relative; }
+.semana-barra span { position: absolute; left: 0; right: 0; bottom: 0; background: var(--terracota); }
+.semana strong { font-size: 1rem; color: var(--texto); }
+.semana.atual strong { color: var(--destaque); }

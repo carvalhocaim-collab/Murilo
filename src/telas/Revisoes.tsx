@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { cartaoPorId } from '../conteudo';
 import { CartaoEstudo } from '../componentes/CartaoEstudo';
 import { useEstado } from '../dados/estado';
-import { filaRevisoes } from '../dados/srs';
+import { filaRevisoes, Rating, type Grade } from '../dados/srs';
 
 export function Revisoes() {
   const { estados } = useEstado();
@@ -10,6 +10,13 @@ export function Revisoes() {
   const [fila, setFila] = useState(() => filaRevisoes(estados, new Date()).map((e) => e.id));
   const [indice, setIndice] = useState(0);
   const atual = fila[indice] ? cartaoPorId.get(fila[indice]) : undefined;
+  const unicos = new Set(fila).size;
+
+  // Reaprendizagem: o cartão errado volta para o fim da fila desta sessão até você acertar.
+  function depoisDeResponder(nota: Grade) {
+    if (nota === Rating.Again) setFila((f) => [...f, f[indice]]);
+    setIndice((i) => i + 1);
+  }
   const voltaram = !atual ? filaRevisoes(estados, new Date()) : [];
 
   return (
@@ -25,8 +32,9 @@ export function Revisoes() {
         <>
           <p className="nota-lateral">
             {indice + 1} de {fila.length}
+            {fila.length > unicos && ` (${fila.length - unicos} de volta para reaprender)`}
           </p>
-          <CartaoEstudo cartao={atual} mostrarModulo onFeito={() => setIndice((i) => i + 1)} />
+          <CartaoEstudo key={indice} cartao={atual} mostrarModulo onFeito={depoisDeResponder} />
         </>
       ) : (
         <div className="painel">
@@ -34,8 +42,8 @@ export function Revisoes() {
           {voltaram.length > 0 ? (
             <>
               <p>
-                {voltaram.length} {voltaram.length === 1 ? 'cartão voltou' : 'cartões voltaram'} porque você errou ou achou
-                difícil há pouco.
+                {voltaram.length} {voltaram.length === 1 ? 'cartão já venceu' : 'cartões já venceram'} de novo desde que
+                você abriu esta tela.
               </p>
               <button
                 type="button"
