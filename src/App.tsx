@@ -5,6 +5,7 @@ import { useEstado } from './dados/estado';
 import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
 import { Ajustes } from './telas/Ajustes';
+import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
 import { Licao } from './telas/Licao';
 import { Metodo } from './telas/Metodo';
@@ -18,6 +19,7 @@ const ICONES: Record<string, ReactNode> = {
   estudar: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
+  biblioteca: <path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.8-1 3.2 15.4-3.8 1z" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
 };
 
@@ -65,6 +67,13 @@ export function App() {
     case 'revisoes':
       tela = <Revisoes />;
       break;
+    case 'biblioteca':
+      tela = arg ? <AreaBiblioteca id={arg} key={arg} /> : <Biblioteca />;
+      break;
+    case 'livro':
+      tela = <LivroTela id={arg} key={arg} />;
+      ativa = 'biblioteca';
+      break;
     case 'metodo':
       tela = <Metodo />;
       break;
@@ -80,8 +89,9 @@ export function App() {
     { id: 'templo', rotulo: 'Templo', href: '#/templo' },
     { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}` },
     { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas },
+    { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca' },
     { id: 'metodo', rotulo: 'Método', href: '#/metodo', soComputador: true },
-    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
+    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', soComputador: true },
   ];
 
   return (
@@ -105,6 +115,9 @@ export function App() {
               </a>
             ))}
           </nav>
+          <a href="#/ajustes" className="engrenagem" aria-label="Ajustes">
+            <Icone nome="ajustes" />
+          </a>
         </div>
         <Meandro />
       </header>

@@ -371,3 +371,39 @@ input[type='checkbox'] { accent-color: var(--destaque); width: 18px; height: 18p
 .semana-barra span { position: absolute; left: 0; right: 0; bottom: 0; background: var(--terracota); }
 .semana strong { font-size: 1rem; color: var(--texto); }
 .semana.atual strong { color: var(--destaque); }
+
+/* ---------- biblioteca ---------- */
+.grade-areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.lista-simples { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 6px; }
+.plano-meses { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.plano-meses li { border-left: 3px solid var(--terracota); padding: 4px 0 4px 12px; display: flex; flex-direction: column; gap: 3px; font-size: 0.95rem; }
+.plano-meses .mes { font-family: var(--fonte-rotulo); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--destaque); font-weight: 600; }
+.dialogos { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.dialogos dt { font-family: var(--fonte-titulo); font-size: 1.25rem; font-weight: 600; }
+.dialogos dd { margin: 2px 0 0; font-size: 0.95rem; }
+.degrau { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.degrau h3 { font-family: var(--fonte-titulo); font-size: 1.45rem; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+.degrau-num { width: 34px; height: 34px; display: inline-grid; place-items: center; background: var(--escuro-fundo); color: #c9a24a; font-family: var(--fonte-rotulo); font-size: 1rem; }
+.livros { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.livro { background: var(--superficie); border: 1px solid var(--borda); border-left: 4px solid var(--pedra); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.livro-lendo { border-left-color: var(--azul); }
+.livro-lido { border-left-color: var(--terracota); }
+.livro-titulo { font-family: var(--fonte-titulo); font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+.livro-autor { font-size: 0.88rem; color: var(--suave); }
+.livro-porque { font-family: var(--fonte-leitura); font-size: 1rem; line-height: 1.5; }
+.estado-livro { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.estado-livro button {
+  font: inherit; font-size: 0.85rem; min-height: 40px; padding: 0 12px; cursor: pointer; border-radius: 3px;
+  background: var(--campo); color: var(--texto); border: 1px solid var(--campo-borda);
+}
+.estado-livro button.marcado { color: #fff; border-color: transparent; }
+.estado-livro .estado-quero { background: #6b5a45; }
+.estado-livro .estado-lendo { background: #2b5fb4; }
+.estado-livro .estado-lido { background: #a84f2c; }
+.ficha { background: var(--superficie); border: 1px solid var(--borda); padding: 0 16px; }
+.ficha summary { cursor: pointer; font-family: var(--fonte-titulo); font-size: 1.3rem; font-weight: 600; min-height: 52px; display: flex; align-items: center; }
+.ficha[open] { padding-bottom: 16px; }
+.ficha[open] > p { margin-top: 10px; }
+.cuidado { border-left: 3px solid #c9a24a; padding-left: 12px; font-size: 0.95rem; }
+.engrenagem { display: none; color: #d9c9ae; margin-left: auto; padding: 10px; }
+@media (max-width: 860px) { .engrenagem { display: inline-flex; } }

@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import * as db from './db';
-import type { Ajustes, Escrita, TipoEscrita } from './db';
+import type { Ajustes, Escrita, EstadoLeitura, Leitura, TipoEscrita } from './db';
 import { novoEstado, responder, type Confianca, type Estados, type EstadoCartao, type Grade, type RegistroRevisao } from './srs';
 
 type Valor = {
@@ -9,6 +9,8 @@ type Valor = {
   revisoes: RegistroRevisao[];
   escritas: Escrita[];
   ajustes: Ajustes;
+  leituras: Map<string, Leitura>;
+  marcarLeitura: (id: string, estado: EstadoLeitura | null) => Promise<void>;
   /** quantos exercícios de cada módulo têm ao menos um texto salvo */
   exerciciosFeitos: Map<string, number>;
   responderCartao: (id: string, nota: Grade, resposta: string, confianca?: Confianca) => Promise<void>;
@@ -26,6 +28,7 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
   const [revisoes, setRevisoes] = useState<RegistroRevisao[]>([]);
   const [escritas, setEscritas] = useState<Escrita[]>([]);
   const [ajustes, setAjustes] = useState<Ajustes>(db.AJUSTES_PADRAO);
+  const [leituras, setLeituras] = useState<Map<string, Leitura>>(new Map());
 
   const recarregar = useCallback(async () => {
     const d = await db.carregarTudo();
@@ -33,6 +36,7 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
     setRevisoes(d.revisoes);
     setEscritas(d.escritas);
     setAjustes(d.ajustes);
+    setLeituras(new Map(d.leituras.map((l) => [l.id, l])));
     setPronto(true);
   }, []);
 
@@ -78,6 +82,21 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
     [ajustes],
   );
 
+  const marcarLeitura = useCallback(async (id: string, estado: EstadoLeitura | null) => {
+    if (estado === null) {
+      await (await db.banco()).delete('leituras', id);
+      setLeituras((m) => {
+        const n = new Map(m);
+        n.delete(id);
+        return n;
+      });
+      return;
+    }
+    const l: Leitura = { id, estado, em: new Date() };
+    await db.salvarLeitura(l);
+    setLeituras((m) => new Map(m).set(id, l));
+  }, []);
+
   const exerciciosFeitos = useMemo(() => {
     const m = new Map<string, Set<number>>();
     for (const e of escritas) {
@@ -95,7 +114,7 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
   }, [ajustes.tema, ajustes.escala]);
 
   const valor: Valor = {
-    pronto, estados, revisoes, escritas, ajustes, exerciciosFeitos,
+    pronto, estados, revisoes, escritas, ajustes, leituras, marcarLeitura, exerciciosFeitos,
     responderCartao, escrever, versoes, mudarAjustes, recarregar,
   };
   return <Contexto.Provider value={valor}>{children}</Contexto.Provider>;
