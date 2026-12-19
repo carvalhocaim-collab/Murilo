@@ -5,6 +5,7 @@ import { useEstado } from './dados/estado';
 import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
 import { Ajustes } from './telas/Ajustes';
+import { Aulas, AulaTela } from './telas/Aula';
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
 import { Licao } from './telas/Licao';
@@ -72,6 +73,14 @@ export function App() {
       break;
     case 'livro':
       tela = <LivroTela id={arg} key={arg} />;
+      ativa = 'biblioteca';
+      break;
+    case 'aulas':
+      tela = <Aulas area={arg} key={arg} />;
+      ativa = 'biblioteca';
+      break;
+    case 'aula':
+      tela = <AulaTela id={arg} key={arg} />;
       ativa = 'biblioteca';
       break;
     case 'metodo':

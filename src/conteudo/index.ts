@@ -1,4 +1,5 @@
 import dados from './trilha.json';
+import dadosAulas from './aulas.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -39,8 +40,37 @@ export const modulos = dados.modulos as Modulo[];
 export const cartoes = dados.cartoes as CartaoConteudo[];
 export const bibliografia = dados.bibliografia as Bloco[];
 
+export type Aula = {
+  id: string;
+  area: string;
+  nome: string;
+  datas: string;
+  /** ano de nascimento (negativo = antes de Cristo), usado na linha do tempo */
+  ano: number;
+  /** id da ficha do pensador na Biblioteca */
+  ficha: string;
+  contexto: string[];
+  pergunta: string;
+  conceitos: { nome: string; explicacao: string; exemplo: string }[];
+  argumento: { titulo: string; passos: string[]; fonte: string };
+  criticas: { quem: string; texto: string }[];
+  ligacao: string;
+  leia: string;
+  cartoes: CartaoConteudo[];
+};
+
+/** Aulas dos pensadores, em ordem cronológica. Os cartões delas entram nas revisões, mas não no templo. */
+export const aulas = (dadosAulas as Aula[]).slice().sort((a, b) => a.ano - b.ano);
+export const aulaPorId = new Map(aulas.map((a) => [a.id, a]));
+export const cartoesDeAulas = aulas.flatMap((a) => a.cartoes);
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map(cartoes.map((c) => [c.id, c]));
+export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.');
+/** A aula de onde veio um cartão, se ele for de aula. */
+export const aulaDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
 
 export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: string }[] = [
   { nivel: 1, nome: 'Vocabulário', parte: 'o alicerce', descricao: 'Explicar com suas palavras os conceitos centrais do módulo.' },
@@ -51,4 +81,4 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 ];
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
-export const perguntaARevisar = (c: CartaoConteudo) => c.nivel === 3 || c.nivel === 4;
+export const perguntaARevisar = (c: CartaoConteudo) => c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c);

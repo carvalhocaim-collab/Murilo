@@ -1,0 +1,67 @@
+{
+  "id": "nietzsche",
+  "nome": "Friedrich Nietzsche",
+  "datas": "1844–1900",
+  "ano": 1844,
+  "ficha": "friedrich-nietzsche",
+  "contexto": [
+    "Friedrich Nietzsche nasceu em Röcken, na Prússia, filho de um pastor luterano que morreu quando ele tinha quatro anos. Brilhante em línguas antigas, virou professor de filologia na Universidade de Basileia, na Suíça, aos 24 anos.",
+    "Doente com frequência (enxaquecas, problemas de visão e de estômago), deixou a universidade em 1879 e passou dez anos como andarilho entre Suíça, Itália e França, escrevendo um livro atrás do outro quase sem leitores: A Gaia Ciência (1882), Assim falou Zaratustra (1883–1885), Além do bem e do mal (1886), Genealogia da moral (1887).",
+    "Em janeiro de 1889 sofreu um colapso mental em Turim e não voltou a escrever. A irmã, Elisabeth Förster-Nietzsche, cuidou do espólio, editou seus textos e os aproximou do nacionalismo e do antissemitismo que ele mesmo criticava, o que depois facilitou o uso nazista do seu nome."
+  ],
+  "pergunta": "De onde vêm os nossos valores, e o que acontece quando deixamos de acreditar no que os sustentava?",
+  "conceitos": [
+    {
+      "nome": "A morte de Deus",
+      "explicacao": "Em A Gaia Ciência §125, um louco anuncia na praça: “Deus está morto, e nós o matamos.” Não é uma prova de que Deus não existe, mas um diagnóstico: a cultura europeia deixou de viver pela fé que sustentava seus valores, e ainda não percebeu o tamanho disso.",
+      "exemplo": "Continuar usando as regras de uma casa depois de vender a casa, sem perceber que o chão mudou."
+    },
+    {
+      "nome": "Niilismo",
+      "explicacao": "A sensação de que nada tem valor, que vem quando os valores antigos perdem a base. Nietzsche não defende o niilismo: quer atravessá-lo e criar novos valores.",
+      "exemplo": "O “tanto faz” de quem descobriu que as respostas prontas não convencem mais e não colocou nada no lugar."
+    },
+    {
+      "nome": "Genealogia, moral de senhores e moral de escravos",
+      "explicacao": "Em vez de perguntar se um valor é verdadeiro, Nietzsche pergunta de onde ele veio e a quem serve. A moral dos senhores chama de “bom” o que é forte e nobre; a moral dos escravos nasce do ressentimento dos fracos e chama de “bom” a humildade e de “mau” o forte.",
+      "exemplo": "Quem não pode ter algo e passa a dizer que desejar aquilo é pecado."
+    },
+    {
+      "nome": "Perspectivismo",
+      "explicacao": "Não há visão de lugar nenhum: todo conhecimento é a partir de uma perspectiva, ligado a interesses e afetos. Quanto mais perspectivas sobre algo, mais completo o entendimento.",
+      "exemplo": "Um mesmo bairro descrito por quem mora, por quem investe e por quem é abordado pela polícia nele."
+    },
+    {
+      "nome": "Eterno retorno e amor fati",
+      "explicacao": "Em A Gaia Ciência §341, um demônio pergunta: e se você tivesse de viver esta mesma vida, inteira, infinitas vezes? É um teste: viver de modo a querer que tudo volte. Amor fati é amar o próprio destino, sem querer nada diferente.",
+      "exemplo": "Perguntar sobre uma escolha de hoje: eu aceitaria repetir isso para sempre?"
+    }
+  ],
+  "argumento": {
+    "titulo": "Como nasce a moral de escravos (Genealogia da moral, I)",
+    "passos": [
+      "Na origem, os nobres chamavam de “bom” a si mesmos: fortes, saudáveis, que agem. “Ruim” era só o contrário, o fraco.",
+      "Os dominados não podiam reagir com ação, e acumularam ressentimento.",
+      "O ressentimento cria valores invertendo os anteriores: o forte passa a ser “mau”, e a fraqueza vira virtude (humildade, obediência, paciência).",
+      "Essa inversão, diz Nietzsche, venceu na moral cristã e moderna.",
+      "Logo, nossos valores morais têm uma história e uma psicologia; não caíram do céu, e podem ser questionados."
+    ],
+    "fonte": "Nietzsche, Genealogia da moral (1887), primeira dissertação."
+  },
+  "criticas": [
+    { "quem": "Historiadores do texto", "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, montado a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele." },
+    { "quem": "Leitores democráticos e igualitários", "texto": "O elogio aos fortes e o desprezo pela compaixão e pela igualdade podem servir para justificar hierarquias e crueldade." },
+    { "quem": "Lógicos (falácia genética)", "texto": "Mostrar a origem de um valor não prova que ele seja falso ou ruim: uma ideia pode nascer de ressentimento e ainda assim ser correta." }
+  ],
+  "ligacao": "A genealogia é uma ferramenta do Rascunho: perguntar de onde vem uma regra “natural” e a quem ela serve. O cuidado é o da terceira crítica: descobrir a origem de um valor não dispensa discutir se ele é justo.",
+  "leia": "Nietzsche, A Gaia Ciência, §125 e §341 (nível 3); depois Genealogia da moral, primeira dissertação (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que significa “Deus está morto” em Nietzsche?", "verso": "Um diagnóstico cultural: a Europa deixou de viver pela fé que sustentava seus valores, sem perceber o tamanho disso (Gaia Ciência §125)." },
+    { "nivel": 1, "frente": "O que é o niilismo para Nietzsche?", "verso": "A sensação de que nada tem valor quando os valores antigos perdem a base. Ele quer atravessá-lo e criar novos valores." },
+    { "nivel": 1, "frente": "Qual a diferença entre moral de senhores e moral de escravos?", "verso": "Senhores chamam de bom o forte e nobre; escravos, por ressentimento, chamam o forte de mau e a fraqueza de virtude." },
+    { "nivel": 1, "frente": "O que é o perspectivismo?", "verso": "Todo conhecimento é a partir de uma perspectiva; quanto mais perspectivas, mais completo o entendimento." },
+    { "nivel": 1, "frente": "O que é o eterno retorno como teste?", "verso": "Imaginar viver a mesma vida infinitas vezes e perguntar se você a quereria assim (Gaia Ciência §341)." },
+    { "nivel": 4, "frente": "Por que é preciso cuidado com A vontade de poder?", "verso": "Foi montado pela irmã a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava." },
+    { "nivel": 4, "frente": "O que é a falácia genética, usada contra Nietzsche?", "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta." }
+  ]
+}

@@ -407,3 +407,39 @@ input[type='checkbox'] { accent-color: var(--destaque); width: 18px; height: 18p
 .cuidado { border-left: 3px solid #c9a24a; padding-left: 12px; font-size: 0.95rem; }
 .engrenagem { display: none; color: #d9c9ae; margin-left: auto; padding: 10px; }
 @media (max-width: 860px) { .engrenagem { display: inline-flex; } }
+
+/* ---------- aulas dos pensadores ---------- */
+.destaque-aulas { text-decoration: none; color: var(--texto); gap: 6px; }
+.destaque-aulas:hover { border-color: var(--terracota); color: var(--texto); }
+.links-aula { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.linha-tempo { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid var(--terracota); display: flex; flex-direction: column; gap: 14px; }
+.linha-tempo li { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.linha-tempo .era {
+  font-family: var(--fonte-rotulo); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--destaque); margin: 10px 0 0 -2px;
+}
+.marco {
+  position: relative; display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 14px; padding: 14px 16px;
+  text-decoration: none; color: var(--texto); background: var(--superficie); border: 1px solid var(--borda);
+}
+.marco::before {
+  content: ''; position: absolute; left: -26px; top: 22px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--superficie); border: 2px solid var(--terracota);
+}
+.marco:hover { border-color: var(--terracota); color: var(--texto); }
+.marco-ano { font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; color: var(--destaque); line-height: 1.2; }
+.marco-corpo { display: flex; flex-direction: column; gap: 4px; }
+.marco-corpo strong { font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; }
+.marco-pergunta { font-family: var(--fonte-leitura); font-style: italic; color: var(--suave); line-height: 1.4; }
+.conceitos-aula { display: flex; flex-direction: column; gap: 12px; }
+.conceito-aula { gap: 8px; }
+.conceito-aula h3 { font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; }
+.exemplo { border-left: 3px solid var(--azul); padding-left: 12px; font-size: 0.95rem; }
+.passos-argumento { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; font-family: var(--fonte-leitura); font-size: 1.04rem; line-height: 1.6; }
+.passos-argumento .conclusao { font-weight: 600; }
+.critica-aula { font-family: var(--fonte-leitura); line-height: 1.6; margin-top: 10px; }
+.vizinhos { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; font-weight: 600; }
+.vizinhos a { text-decoration: none; }
+@media (max-width: 560px) {
+  .marco { grid-template-columns: 1fr; gap: 4px; }
+}

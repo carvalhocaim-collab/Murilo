@@ -1,0 +1,59 @@
+{
+  "id": "epicteto",
+  "nome": "Epicteto",
+  "datas": "c. 50–135",
+  "ano": 50,
+  "ficha": "epicteto-e-seneca",
+  "contexto": [
+    "Epicteto nasceu escravizado em Hierápolis, na Frígia (atual Turquia). Em Roma, pertenceu a Epafrodito, secretário do imperador Nero, que lhe permitiu estudar com o estoico Musônio Rufo. Era manco, segundo algumas fontes por maus-tratos.",
+    "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos da cidade, por volta do ano 93. Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
+    "O estoicismo já tinha três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
+  ],
+  "pergunta": "Como ser livre e tranquilo quando quase nada na vida depende de nós?",
+  "conceitos": [
+    {
+      "nome": "Dicotomia do controle",
+      "explicacao": "A primeira frase do Manual separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
+      "exemplo": "A nota da prova não depende só de você; o quanto você estudou, sim. Pôr a energia na segunda coisa é mais sensato."
+    },
+    {
+      "nome": "Os juízos sobre as coisas",
+      "explicacao": "“Não são as coisas que perturbam as pessoas, mas os juízos que elas fazem sobre as coisas” (Manual, 5). O que muda a emoção é a interpretação.",
+      "exemplo": "Ser cortado no trânsito irrita porque julgamos “ele me desrespeitou”. Pensar “ele está com pressa” muda a reação. A terapia cognitiva moderna, segundo seus criadores, se inspirou nessa ideia."
+    },
+    {
+      "nome": "Prohairesis (faculdade de escolha)",
+      "explicacao": "É a parte de nós que dá ou nega assentimento às impressões. Para Epicteto, é a única coisa verdadeiramente nossa e o lugar da liberdade, mesmo para um escravizado.",
+      "exemplo": "Diante de uma ofensa, a primeira reação vem sozinha; aceitar ou não o julgamento “isto é terrível” é escolha."
+    },
+    {
+      "nome": "Papéis",
+      "explicacao": "Cada pessoa tem papéis (filho, cidadão, amigo, profissional) e deve desempenhá-los bem. O papel não é escolhido; o modo de vivê-lo é.",
+      "exemplo": "Você não escolheu sua família, mas escolhe que tipo de irmão é."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que só o que depende de nós importa para a tranquilidade",
+    "passos": [
+      "Se pomos nosso bem em coisas que não dependem de nós, ficamos à mercê delas e de quem as controla.",
+      "Quem está à mercê de outros não é livre e vive com medo de perder.",
+      "Nossos juízos e escolhas dependem só de nós e ninguém pode tirá-los.",
+      "Logo, quem põe seu bem apenas nos próprios juízos e escolhas é livre e tranquilo."
+    ],
+    "fonte": "Epicteto, Manual, 1; Diatribes, I, 1."
+  },
+  "criticas": [
+    { "quem": "Críticos políticos", "texto": "Ensinar que as condições externas não importam pode servir para aceitar a injustiça, em vez de mudá-la." },
+    { "quem": "Psicologia", "texto": "Muito do que parece “depender de nós”, como emoções e juízos automáticos, depende de corpo, história e ambiente. A fronteira é menos nítida do que Epicteto supõe." },
+    { "quem": "Aristóteles (antes dele)", "texto": "Bens externos, como amigos e saúde, fazem parte de uma vida boa; não são indiferentes." }
+  ],
+  "ligacao": "A dicotomia do controle conversa com a lama e a liberdade condicionada. A tensão: o Rascunho insiste que as condições pesam, e Epicteto pode ser lido como se a atitude bastasse.",
+  "leia": "Epicteto, Manual (nível 3). Cabe numa tarde.",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é a dicotomia do controle?", "verso": "Separar o que depende de nós (juízos, desejos, escolhas) do que não depende (corpo, bens, reputação). Sofremos ao tratar como nosso o que não é." },
+    { "nivel": 1, "frente": "Complete e explique: “Não são as coisas que perturbam as pessoas, mas…”", "verso": "“…os juízos que elas fazem sobre as coisas” (Manual, 5). A emoção depende da interpretação." },
+    { "nivel": 1, "frente": "O que é a prohairesis para Epicteto?", "verso": "A faculdade de escolha, que dá ou nega assentimento às impressões. É a única coisa verdadeiramente nossa e o lugar da liberdade." },
+    { "nivel": 3, "frente": "Reconstrua o argumento de Epicteto sobre liberdade.", "verso": "Pôr o bem no que não depende de nós nos deixa à mercê dos outros e com medo. Juízos e escolhas dependem só de nós. Logo, quem põe o bem neles é livre e tranquilo." },
+    { "nivel": 4, "frente": "Qual a crítica política ao estoicismo de Epicteto?", "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la." }
+  ]
+}

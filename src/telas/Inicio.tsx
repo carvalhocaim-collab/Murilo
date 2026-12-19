@@ -1,4 +1,4 @@
-import { cartoes, NIVEIS } from '../conteudo';
+import { cartoes, ehCartaoDaTrilha, NIVEIS } from '../conteudo';
 import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Templo } from '../componentes/Templo';
 import { frasePlano } from '../dados/calendario';
@@ -17,7 +17,8 @@ export function Inicio() {
   const sit = situacaoModulo(atual, estados, exerciciosFeitos.get(atual.id) ?? 0);
   const nivel = nivelAtual(sit);
   const p = placar(revisoes, agora);
-  const firmes = [...estados.values()].filter(firme).length;
+  const firmes = [...estados.values()].filter((e) => ehCartaoDaTrilha(e.id) && firme(e)).length;
+  const estudadosTrilha = [...estados.keys()].filter(ehCartaoDaTrilha).length;
   const comecando = estados.size === 0 && escritas.length === 0;
   const rotina = ajustes.rotina;
   const minutos = rotina?.minutos ?? 35;
@@ -140,7 +141,7 @@ export function Inicio() {
             </>
           )}
           <p className="nota-lateral">
-            {firmes} de {cartoes.length} cartões firmes · {estados.size} estudados
+            {firmes} de {cartoes.length} cartões da trilha firmes · {estudadosTrilha} estudados
           </p>
         </section>
 

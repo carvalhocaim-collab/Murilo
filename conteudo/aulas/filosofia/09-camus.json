@@ -1,0 +1,67 @@
+{
+  "id": "camus",
+  "nome": "Albert Camus",
+  "datas": "1913–1960",
+  "ano": 1913,
+  "ficha": "albert-camus-e-simone-de-beauvoir",
+  "contexto": [
+    "Albert Camus nasceu na Argélia, então colônia francesa, numa família pobre. O pai morreu na Primeira Guerra quando ele tinha menos de um ano, e a mãe, quase surda e analfabeta, trabalhava como faxineira. Um professor primário percebeu seu talento e o ajudou a conseguir bolsa para estudar.",
+    "Teve tuberculose aos 17 anos, o que encerrou o sonho de ser goleiro e atrapalhou a carreira acadêmica. Virou jornalista e, durante a ocupação nazista da França, editou o jornal clandestino da Resistência, Combat.",
+    "Publicou O estrangeiro e O mito de Sísifo em 1942, e A peste em 1947. Em 1951, O homem revoltado provocou a ruptura pública com Jean-Paul Sartre em 1952. Ganhou o Nobel de Literatura em 1957, aos 44 anos, e morreu num acidente de carro em 1960."
+  ],
+  "pergunta": "Se a vida não tem um sentido dado de antemão, vale a pena vivê-la? E como?",
+  "conceitos": [
+    {
+      "nome": "O absurdo",
+      "explicacao": "O absurdo não está no mundo nem em nós, mas no confronto entre os dois: o ser humano pede sentido e clareza, e o mundo responde com silêncio. Surge às vezes de repente, quando a rotina perde o porquê.",
+      "exemplo": "“Acordar, bonde, quatro horas de escritório ou fábrica, refeição, bonde…” e um dia surge a pergunta: para quê?"
+    },
+    {
+      "nome": "Recusar as duas fugas",
+      "explicacao": "Diante do absurdo há duas fugas: o suicídio físico e o “suicídio filosófico”, que é saltar para uma esperança que promete um sentido fora desta vida. Camus recusa as duas: quer manter o absurdo diante dos olhos.",
+      "exemplo": "Não fingir que tudo tem uma explicação pronta, e também não desistir."
+    },
+    {
+      "nome": "Revolta, liberdade e paixão",
+      "explicacao": "A resposta ao absurdo é a revolta: viver lúcido, sem esperança de recompensa, mas com intensidade e liberdade. Em O homem revoltado, a revolta vira coletiva: “Eu me revolto, logo nós somos.”",
+      "exemplo": "O médico Rieux, em A peste, que trata os doentes sem saber se vencerá, só porque é o que precisa ser feito."
+    },
+    {
+      "nome": "Sísifo feliz",
+      "explicacao": "Sísifo foi condenado pelos deuses a empurrar uma pedra montanha acima para vê-la rolar de volta, para sempre. Camus olha para ele na descida, consciente do seu destino, e conclui: “É preciso imaginar Sísifo feliz.”",
+      "exemplo": "Encontrar dignidade numa tarefa repetitiva não porque ela tenha fim, mas pela consciência e pelo modo de fazê-la."
+    },
+    {
+      "nome": "Limite da revolta",
+      "explicacao": "A revolta que vira revolução sem limites acaba matando em nome do futuro. Camus defende uma revolta com medida: nenhum fim justifica qualquer meio.",
+      "exemplo": "Recusar a ideia de que inocentes podem morrer hoje em troca de um paraíso prometido amanhã."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que viver diante do absurdo (O mito de Sísifo)",
+    "passos": [
+      "“Só existe um problema filosófico realmente sério: o suicídio”, isto é, decidir se a vida vale a pena.",
+      "O absurdo é o choque entre o desejo humano de sentido e o silêncio do mundo.",
+      "O suicídio elimina um dos termos do confronto, e a esperança religiosa ou filosófica elimina o outro; os dois fogem do problema em vez de enfrentá-lo.",
+      "Manter o absurdo, vivendo com lucidez, gera três consequências: revolta, liberdade e paixão.",
+      "Logo, a vida pode ser vivida, e vivida plenamente, justamente porque não tem um sentido imposto."
+    ],
+    "fonte": "Camus, O mito de Sísifo (1942)."
+  },
+  "criticas": [
+    { "quem": "Jean-Paul Sartre e Francis Jeanson", "texto": "Na ruptura de 1952, acusaram O homem revoltado de moralismo abstrato: condenar a violência revolucionária sem propor saída concreta deixaria intacta a injustiça existente." },
+    { "quem": "Críticos anticoloniais", "texto": "Na guerra da Argélia, Camus recusou a independência total e disse preferir a mãe à justiça se a violência a ameaçasse. Muitos viram nisso o limite de um francês da colônia." },
+    { "quem": "Filósofos técnicos", "texto": "Camus usa “absurdo” e “suicídio filosófico” de modo mais literário que rigoroso; sua leitura de Kierkegaard e Husserl é considerada apressada." }
+  ],
+  "ligacao": "Camus conversa com quem vive o trabalho repetitivo e cansativo. A tensão com o Rascunho é real: imaginar Sísifo feliz não pode virar desculpa para aceitar a pedra. Por isso a revolta coletiva de O homem revoltado é parte da resposta.",
+  "leia": "Camus, O mito de Sísifo, o capítulo final (nível 3); A peste (nível 2, como romance).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é o absurdo para Camus?", "verso": "O confronto entre o desejo humano de sentido e o silêncio do mundo. Não está só no mundo nem só em nós." },
+    { "nivel": 1, "frente": "O que é o “suicídio filosófico”?", "verso": "Fugir do absurdo saltando para uma esperança que promete sentido fora desta vida. Camus o recusa, assim como o suicídio físico." },
+    { "nivel": 1, "frente": "Quais as três consequências de viver o absurdo com lucidez?", "verso": "Revolta, liberdade e paixão." },
+    { "nivel": 1, "frente": "Por que “é preciso imaginar Sísifo feliz”?", "verso": "Consciente do seu destino, Sísifo é superior à pedra: a luta em si basta para encher um coração humano." },
+    { "nivel": 1, "frente": "O que significa “Eu me revolto, logo nós somos”?", "verso": "A revolta individual revela algo comum a todos: ela cria solidariedade (O homem revoltado, 1951)." },
+    { "nivel": 4, "frente": "Qual foi a crítica de Sartre e Jeanson a O homem revoltado?", "verso": "Moralismo abstrato: condenar a violência revolucionária sem saída concreta deixaria a injustiça intacta." },
+    { "nivel": 4, "frente": "Que crítica Camus recebeu por sua posição sobre a Argélia?", "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia." }
+  ]
+}

@@ -1,0 +1,1110 @@
+[
+ {
+  "id": "socrates",
+  "nome": "Sócrates",
+  "datas": "c. 470–399 a.C.",
+  "ano": -470,
+  "ficha": "socrates-e-platao",
+  "contexto": [
+   "Sócrates viveu em Atenas no século V a.C., o século da democracia direta, do Partenon e das tragédias de Sófocles. Na assembleia, os cidadãos decidiam guerras e leis no voto, e quem falasse bem ganhava poder. Por isso floresceram os sofistas, professores pagos que ensinavam a vencer discussões.",
+   "Sócrates era filho de um escultor e de uma parteira, lutou como soldado na Guerra do Peloponeso contra Esparta e não cobrava para ensinar. Passava o dia na praça (a ágora) conversando com quem aparecesse. Ele não escreveu nada: o que sabemos vem de Platão, de Xenofonte e de uma comédia de Aristófanes que zomba dele. Separar o Sócrates real do personagem de Platão é um problema conhecido como “a questão socrática”.",
+   "Em 399 a.C., logo depois de Atenas perder a guerra e passar por um governo de terror, ele foi acusado de não honrar os deuses da cidade e de corromper os jovens. Foi condenado por um júri de cerca de 500 cidadãos e bebeu cicuta, recusando um plano de fuga."
+  ],
+  "pergunta": "O que é viver bem, e como posso saber se sei aquilo que acho que sei?",
+  "conceitos": [
+   {
+    "nome": "Elenco (o método socrático)",
+    "explicacao": "Sócrates pede uma definição (“o que é a coragem?”), aceita a resposta e faz perguntas até mostrar que ela contradiz outras coisas em que a pessoa também acredita. A conversa costuma terminar sem resposta final, mas com a pessoa sabendo que não sabia.",
+    "exemplo": "Alguém diz que coragem é “nunca recuar”. Sócrates pergunta: e o soldado que recua para atrair o inimigo a uma armadilha, é covarde? A definição precisa ser refeita."
+   },
+   {
+    "nome": "Ignorância reconhecida",
+    "explicacao": "Na Apologia, o oráculo de Delfos diz que ninguém é mais sábio que Sócrates. Ele interroga políticos, poetas e artesãos e conclui que sua única vantagem é não achar que sabe o que não sabe. A frase “só sei que nada sei” é um resumo posterior: não aparece assim em Platão.",
+    "exemplo": "Num debate, quem admite “não tenho dados sobre isso” está, nesse ponto, à frente de quem fala com certeza sem ter."
+   },
+   {
+    "nome": "Cuidado da alma",
+    "explicacao": "Para Sócrates, o mais importante não é dinheiro, fama ou corpo, mas tornar a alma (o caráter, a razão) a melhor possível. Daí a frase da Apologia: “uma vida sem exame não vale a pena ser vivida”.",
+    "exemplo": "Perguntar-se no fim do dia por que você agiu como agiu é um exercício socrático."
+   },
+   {
+    "nome": "Ninguém erra de propósito",
+    "explicacao": "Sócrates sustenta que quem sabe de verdade o que é bom faz o bem; o erro vem da ignorância. É o chamado intelectualismo moral.",
+    "exemplo": "Quem fuma sabendo que faz mal desafia essa tese: parece saber e ainda assim agir contra. Aristóteles vai chamar isso de acrasia."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que não fugir da prisão (Críton)",
+   "passos": [
+    "Nunca se deve cometer injustiça, nem mesmo em resposta a uma injustiça sofrida.",
+    "Ao viver a vida inteira em Atenas, Sócrates aceitou, na prática, um acordo de obedecer às leis da cidade.",
+    "Fugir seria quebrar esse acordo e tentar destruir as leis, o que é cometer injustiça.",
+    "Logo, mesmo condenado injustamente, Sócrates não deve fugir."
+   ],
+   "fonte": "Platão, Críton, 49a–54e."
+  },
+  "criticas": [
+   {
+    "quem": "Aristóteles",
+    "texto": "O intelectualismo ignora a fraqueza da vontade: muita gente sabe o que é melhor e age contra."
+   },
+   {
+    "quem": "Nietzsche",
+    "texto": "Em O crepúsculo dos ídolos, vê em Sócrates o início de uma confiança excessiva na razão, que desvaloriza o instinto e a vida."
+   },
+   {
+    "quem": "Leitores do Críton",
+    "texto": "O argumento do acordo é discutido: ninguém escolheu explicitamente nascer em Atenas, e obedecer a uma lei injusta pode ser cumplicidade."
+   }
+  ],
+  "ligacao": "O elenco é o próprio gesto de rasurar: testar uma convicção até achar a falha. É também o modelo da professora IA do aplicativo, que pergunta em vez de concordar.",
+  "leia": "Platão, Apologia de Sócrates e Críton (nível 3 da escada de Filosofia).",
+  "cartoes": [
+   {
+    "id": "p.socrates-1",
+    "modulo": "aula:socrates",
+    "nivel": 1,
+    "frente": "Como funciona o elenco, o método de Sócrates?",
+    "verso": "Pede uma definição, aceita a resposta e faz perguntas até mostrar que ela contradiz outras crenças da própria pessoa. Costuma terminar sem resposta final, mas com a ignorância reconhecida."
+   },
+   {
+    "id": "p.socrates-2",
+    "modulo": "aula:socrates",
+    "nivel": 1,
+    "frente": "O que é a “ignorância reconhecida” de Sócrates?",
+    "verso": "Sua única vantagem sobre os outros: não achar que sabe o que não sabe (Apologia). “Só sei que nada sei” é um resumo posterior, não está assim em Platão."
+   },
+   {
+    "id": "p.socrates-3",
+    "modulo": "aula:socrates",
+    "nivel": 1,
+    "frente": "O que é o intelectualismo moral?",
+    "verso": "A tese de que ninguém erra de propósito: quem sabe de verdade o que é bom faz o bem, e o erro vem da ignorância."
+   },
+   {
+    "id": "p.socrates-4",
+    "modulo": "aula:socrates",
+    "nivel": 3,
+    "frente": "Reconstrua o argumento do Críton para Sócrates não fugir.",
+    "verso": "Nunca se deve cometer injustiça, nem em resposta a outra. Viver em Atenas foi aceitar o acordo de obedecer às leis. Fugir quebraria o acordo e seria injustiça. Logo, não deve fugir."
+   },
+   {
+    "id": "p.socrates-5",
+    "modulo": "aula:socrates",
+    "nivel": 4,
+    "frente": "Qual a objeção de Aristóteles ao intelectualismo de Sócrates?",
+    "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "platao",
+  "nome": "Platão",
+  "datas": "c. 428–348 a.C.",
+  "ano": -428,
+  "ficha": "socrates-e-platao",
+  "contexto": [
+   "Platão nasceu numa família aristocrática de Atenas e cresceu durante a Guerra do Peloponeso. Parentes seus participaram do governo dos Trinta Tiranos, e depois a democracia restaurada condenou seu mestre Sócrates. Essa experiência o deixou desconfiado tanto da tirania quanto da democracia.",
+   "Por volta de 387 a.C. fundou a Academia, escola que funcionou por séculos e onde estudou Aristóteles. Escreveu diálogos, quase sempre com Sócrates como personagem principal. Nos primeiros, o Sócrates de Platão só pergunta; nos do meio, como A República, ele expõe teorias que provavelmente já são do próprio Platão."
+  ],
+  "pergunta": "O que é real e estável num mundo em que tudo muda, e como organizar a alma e a cidade de acordo com isso?",
+  "conceitos": [
+   {
+    "nome": "Teoria das Formas (ou Ideias)",
+    "explicacao": "As coisas que vemos mudam e são imperfeitas. Mas pensamos com noções perfeitas e estáveis: o círculo perfeito, a justiça em si. Para Platão, essas Formas existem de verdade, fora do tempo, e as coisas do mundo apenas participam delas. Conhecer é chegar às Formas pela razão, não pelos sentidos.",
+    "exemplo": "Nenhum círculo desenhado é perfeito, mas a geometria fala do círculo perfeito. É dele que vem o conhecimento, não do desenho."
+   },
+   {
+    "nome": "Alegoria da caverna",
+    "explicacao": "No livro VII da República, prisioneiros acorrentados veem só sombras na parede e acham que elas são a realidade. Um deles se liberta, sobe dolorosamente até a luz do sol e volta para contar, mas é ridicularizado. A imagem descreve a educação como uma conversão do olhar, do mundo sensível para o inteligível.",
+    "exemplo": "Quem só conhece um assunto por manchetes vive entre sombras; estudar a fundo é sair da caverna, e voltar para explicar costuma ser mal recebido."
+   },
+   {
+    "nome": "Alma tripartida",
+    "explicacao": "A alma tem três partes: razão, ânimo (orgulho, indignação) e apetite (desejos do corpo). A justiça na pessoa é cada parte fazer o seu papel, com a razão governando, o ânimo apoiando e o apetite obedecendo.",
+    "exemplo": "Querer mais um episódio de série às 2 da manhã (apetite), irritar-se consigo mesmo (ânimo) e decidir dormir (razão)."
+   },
+   {
+    "nome": "Filósofo-rei",
+    "explicacao": "A cidade justa espelha a alma justa: deve ser governada por quem conhece o Bem, isto é, pelos filósofos educados para isso. Platão desconfiava de que a maioria, guiada por opiniões, pudesse governar bem.",
+    "exemplo": "A ideia reaparece hoje no debate sobre governos de especialistas (tecnocracia) contra a decisão popular."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a alma tem partes (República IV)",
+   "passos": [
+    "Uma mesma coisa não pode fazer ou sofrer coisas opostas, na mesma parte e ao mesmo tempo.",
+    "Às vezes uma pessoa sente sede e, ao mesmo tempo, se recusa a beber (por exemplo, sabendo que a água está contaminada).",
+    "Desejar beber e recusar beber são opostos.",
+    "Logo, há na alma pelo menos duas partes diferentes: uma que deseja e outra que calcula e recusa."
+   ],
+   "fonte": "Platão, A República, livro IV, 436b–439d."
+  },
+  "criticas": [
+   {
+    "quem": "Aristóteles",
+    "texto": "Separar as Formas das coisas cria um segundo mundo que não explica o nosso. É o argumento do “terceiro homem”, que o próprio Platão já discute no Parmênides."
+   },
+   {
+    "quem": "Karl Popper",
+    "texto": "Em A sociedade aberta e seus inimigos (1945), acusa a República de ser um projeto autoritário, com censura e uma elite que decide por todos."
+   },
+   {
+    "quem": "Empiristas",
+    "texto": "De Aristóteles a Hume, sustentam que o conhecimento começa pelos sentidos, não por Formas acessíveis só à razão."
+   }
+  ],
+  "ligacao": "A caverna conversa com a Cegueira do Rascunho: enxergamos o que nossos hábitos deixam ver. Mas o filósofo-rei choca com a ideia de que cada pessoa escreve o próprio Rascunho.",
+  "leia": "Platão, A República, livro VII (alegoria da caverna), com um comentário ao lado (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.platao-1",
+    "modulo": "aula:platao",
+    "nivel": 1,
+    "frente": "O que é a teoria das Formas de Platão?",
+    "verso": "As coisas sensíveis mudam e são imperfeitas; as Formas (o círculo perfeito, a justiça em si) são reais, estáveis e conhecidas pela razão. As coisas apenas participam delas."
+   },
+   {
+    "id": "p.platao-2",
+    "modulo": "aula:platao",
+    "nivel": 1,
+    "frente": "O que a alegoria da caverna representa?",
+    "verso": "A educação como conversão do olhar: das sombras (opiniões, sentidos) para a luz (conhecimento das Formas). Quem volta para contar é ridicularizado."
+   },
+   {
+    "id": "p.platao-3",
+    "modulo": "aula:platao",
+    "nivel": 1,
+    "frente": "Quais são as três partes da alma em Platão, e o que é a justiça nela?",
+    "verso": "Razão, ânimo e apetite. Justiça é cada parte cumprir seu papel, com a razão governando."
+   },
+   {
+    "id": "p.platao-4",
+    "modulo": "aula:platao",
+    "nivel": 3,
+    "frente": "Reconstrua o argumento de Platão para a alma ter partes.",
+    "verso": "Nada faz coisas opostas na mesma parte ao mesmo tempo. Às vezes temos sede e recusamos beber. Desejar e recusar são opostos. Logo, a alma tem ao menos duas partes: uma deseja, outra calcula."
+   },
+   {
+    "id": "p.platao-5",
+    "modulo": "aula:platao",
+    "nivel": 4,
+    "frente": "Qual a crítica de Popper à República?",
+    "verso": "Em A sociedade aberta e seus inimigos (1945), vê nela um projeto autoritário: censura e uma elite de filósofos decidindo por todos."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "aristoteles",
+  "nome": "Aristóteles",
+  "datas": "384–322 a.C.",
+  "ano": -384,
+  "ficha": "aristoteles",
+  "contexto": [
+   "Aristóteles nasceu em Estagira, no norte da Grécia, filho do médico da corte da Macedônia. Aos 17 anos foi para Atenas e passou cerca de 20 anos na Academia de Platão, até a morte do mestre.",
+   "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu, onde dava aulas caminhando (daí o nome “peripatéticos”). Recolheu constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
+   "Os textos que temos são, em grande parte, anotações de aula, o que explica o estilo seco. A Ética a Nicômaco, por exemplo, é um curso sobre como viver bem."
+  ],
+  "pergunta": "Qual é o bem supremo de uma vida humana, e como alguém se torna bom?",
+  "conceitos": [
+   {
+    "nome": "Eudaimonia",
+    "explicacao": "Costuma ser traduzida por “felicidade”, mas não é um sentimento passageiro. É viver bem e agir bem ao longo de uma vida inteira: uma atividade, não um estado de espírito. Por isso Aristóteles diz que “uma andorinha só não faz verão”.",
+    "exemplo": "Um dia ótimo não torna uma vida feliz; uma vida dedicada a algo que vale a pena, com amigos e virtudes, sim."
+   },
+   {
+    "nome": "Virtude como meio-termo",
+    "explicacao": "A virtude moral é uma disposição de escolher o meio-termo entre dois vícios, um por excesso e outro por falta. O meio-termo não é uma média matemática: é o que é certo para aquela pessoa, naquela situação.",
+    "exemplo": "Coragem fica entre a covardia (falta) e a temeridade (excesso). Generosidade fica entre a avareza e o desperdício."
+   },
+   {
+    "nome": "Hábito (hexis)",
+    "explicacao": "Ninguém nasce virtuoso: tornamo-nos justos praticando atos justos, como nos tornamos tocadores de cítara tocando. O caráter se forma por repetição.",
+    "exemplo": "A rotina de estudo do aplicativo é uma aposta aristotélica: o hábito vem antes da facilidade."
+   },
+   {
+    "nome": "Sabedoria prática (phronesis)",
+    "explicacao": "É a capacidade de deliberar bem sobre o que fazer em casos concretos. Sem ela, as regras gerais não bastam, porque cada situação tem detalhes.",
+    "exemplo": "Dizer a verdade é bom, mas como, quando e para quem dizer uma notícia difícil pede phronesis."
+   },
+   {
+    "nome": "Animal político",
+    "explicacao": "Na Política, o ser humano é por natureza um animal que vive na pólis. Só numa comunidade com leis e amizade alguém realiza plenamente sua natureza.",
+    "exemplo": "Ninguém desenvolve virtudes sozinho numa ilha: elas se aprendem e se exercem com os outros."
+   }
+  ],
+  "argumento": {
+   "titulo": "O argumento da função (Ética a Nicômaco I, 7)",
+   "passos": [
+    "O bem de algo que tem uma função está em exercer bem essa função (o bem do flautista está em tocar bem).",
+    "O ser humano tem uma função própria, aquilo que só ele faz: a atividade da alma de acordo com a razão.",
+    "Logo, o bem humano é a atividade da alma de acordo com a razão, exercida com excelência (virtude).",
+    "E isso ao longo de uma vida completa, porque um só dia não torna ninguém feliz."
+   ],
+   "fonte": "Aristóteles, Ética a Nicômaco, livro I, cap. 7 (1097b–1098a)."
+  },
+  "criticas": [
+   {
+    "quem": "Leitores modernos",
+    "texto": "Na Política, Aristóteles defende a escravidão “por natureza” e considera as mulheres inferiores na deliberação. A pergunta é quanto disso contamina a ética."
+   },
+   {
+    "quem": "Darwin e a ciência moderna",
+    "texto": "A ideia de que cada ser tem uma finalidade natural (teleologia) perdeu força: a evolução explica funções sem um propósito dado."
+   },
+   {
+    "quem": "Kantianos",
+    "texto": "“Aja como o virtuoso agiria” não diz o que fazer num dilema; falta um critério de ação claro."
+   }
+  ],
+  "ligacao": "A ideia de que o caráter é escrito aos poucos, pela prática, é a do Rascunho. A diferença: Aristóteles supõe uma finalidade natural, e o Rascunho fala em finalidade aberta.",
+  "leia": "Aristóteles, Ética a Nicômaco, livros I e II (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.aristoteles-1",
+    "modulo": "aula:aristoteles",
+    "nivel": 1,
+    "frente": "O que é eudaimonia para Aristóteles?",
+    "verso": "Viver e agir bem ao longo de uma vida inteira: uma atividade conforme a virtude, não um sentimento passageiro."
+   },
+   {
+    "id": "p.aristoteles-2",
+    "modulo": "aula:aristoteles",
+    "nivel": 1,
+    "frente": "O que é a virtude como meio-termo? Dê um exemplo.",
+    "verso": "Disposição de escolher o meio entre um vício por excesso e outro por falta, relativo à pessoa e à situação. Ex.: coragem entre covardia e temeridade."
+   },
+   {
+    "id": "p.aristoteles-3",
+    "modulo": "aula:aristoteles",
+    "nivel": 1,
+    "frente": "Como alguém se torna virtuoso, segundo Aristóteles?",
+    "verso": "Pelo hábito: praticando atos justos nos tornamos justos, como tocando cítara nos tornamos citaristas."
+   },
+   {
+    "id": "p.aristoteles-4",
+    "modulo": "aula:aristoteles",
+    "nivel": 1,
+    "frente": "O que é phronesis?",
+    "verso": "Sabedoria prática: deliberar bem sobre o que fazer em casos concretos, onde regras gerais não bastam."
+   },
+   {
+    "id": "p.aristoteles-5",
+    "modulo": "aula:aristoteles",
+    "nivel": 3,
+    "frente": "Reconstrua o argumento da função.",
+    "verso": "O bem de algo está em exercer bem sua função. A função humana própria é a atividade racional da alma. Logo, o bem humano é essa atividade com excelência, ao longo de uma vida completa."
+   },
+   {
+    "id": "p.aristoteles-6",
+    "modulo": "aula:aristoteles",
+    "nivel": 4,
+    "frente": "Qual a crítica kantiana à ética das virtudes?",
+    "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "epicteto",
+  "nome": "Epicteto",
+  "datas": "c. 50–135",
+  "ano": 50,
+  "ficha": "epicteto-e-seneca",
+  "contexto": [
+   "Epicteto nasceu escravizado em Hierápolis, na Frígia (atual Turquia). Em Roma, pertenceu a Epafrodito, secretário do imperador Nero, que lhe permitiu estudar com o estoico Musônio Rufo. Era manco, segundo algumas fontes por maus-tratos.",
+   "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos da cidade, por volta do ano 93. Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
+   "O estoicismo já tinha três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
+  ],
+  "pergunta": "Como ser livre e tranquilo quando quase nada na vida depende de nós?",
+  "conceitos": [
+   {
+    "nome": "Dicotomia do controle",
+    "explicacao": "A primeira frase do Manual separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
+    "exemplo": "A nota da prova não depende só de você; o quanto você estudou, sim. Pôr a energia na segunda coisa é mais sensato."
+   },
+   {
+    "nome": "Os juízos sobre as coisas",
+    "explicacao": "“Não são as coisas que perturbam as pessoas, mas os juízos que elas fazem sobre as coisas” (Manual, 5). O que muda a emoção é a interpretação.",
+    "exemplo": "Ser cortado no trânsito irrita porque julgamos “ele me desrespeitou”. Pensar “ele está com pressa” muda a reação. A terapia cognitiva moderna, segundo seus criadores, se inspirou nessa ideia."
+   },
+   {
+    "nome": "Prohairesis (faculdade de escolha)",
+    "explicacao": "É a parte de nós que dá ou nega assentimento às impressões. Para Epicteto, é a única coisa verdadeiramente nossa e o lugar da liberdade, mesmo para um escravizado.",
+    "exemplo": "Diante de uma ofensa, a primeira reação vem sozinha; aceitar ou não o julgamento “isto é terrível” é escolha."
+   },
+   {
+    "nome": "Papéis",
+    "explicacao": "Cada pessoa tem papéis (filho, cidadão, amigo, profissional) e deve desempenhá-los bem. O papel não é escolhido; o modo de vivê-lo é.",
+    "exemplo": "Você não escolheu sua família, mas escolhe que tipo de irmão é."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que só o que depende de nós importa para a tranquilidade",
+   "passos": [
+    "Se pomos nosso bem em coisas que não dependem de nós, ficamos à mercê delas e de quem as controla.",
+    "Quem está à mercê de outros não é livre e vive com medo de perder.",
+    "Nossos juízos e escolhas dependem só de nós e ninguém pode tirá-los.",
+    "Logo, quem põe seu bem apenas nos próprios juízos e escolhas é livre e tranquilo."
+   ],
+   "fonte": "Epicteto, Manual, 1; Diatribes, I, 1."
+  },
+  "criticas": [
+   {
+    "quem": "Críticos políticos",
+    "texto": "Ensinar que as condições externas não importam pode servir para aceitar a injustiça, em vez de mudá-la."
+   },
+   {
+    "quem": "Psicologia",
+    "texto": "Muito do que parece “depender de nós”, como emoções e juízos automáticos, depende de corpo, história e ambiente. A fronteira é menos nítida do que Epicteto supõe."
+   },
+   {
+    "quem": "Aristóteles (antes dele)",
+    "texto": "Bens externos, como amigos e saúde, fazem parte de uma vida boa; não são indiferentes."
+   }
+  ],
+  "ligacao": "A dicotomia do controle conversa com a lama e a liberdade condicionada. A tensão: o Rascunho insiste que as condições pesam, e Epicteto pode ser lido como se a atitude bastasse.",
+  "leia": "Epicteto, Manual (nível 3). Cabe numa tarde.",
+  "cartoes": [
+   {
+    "id": "p.epicteto-1",
+    "modulo": "aula:epicteto",
+    "nivel": 1,
+    "frente": "O que é a dicotomia do controle?",
+    "verso": "Separar o que depende de nós (juízos, desejos, escolhas) do que não depende (corpo, bens, reputação). Sofremos ao tratar como nosso o que não é."
+   },
+   {
+    "id": "p.epicteto-2",
+    "modulo": "aula:epicteto",
+    "nivel": 1,
+    "frente": "Complete e explique: “Não são as coisas que perturbam as pessoas, mas…”",
+    "verso": "“…os juízos que elas fazem sobre as coisas” (Manual, 5). A emoção depende da interpretação."
+   },
+   {
+    "id": "p.epicteto-3",
+    "modulo": "aula:epicteto",
+    "nivel": 1,
+    "frente": "O que é a prohairesis para Epicteto?",
+    "verso": "A faculdade de escolha, que dá ou nega assentimento às impressões. É a única coisa verdadeiramente nossa e o lugar da liberdade."
+   },
+   {
+    "id": "p.epicteto-4",
+    "modulo": "aula:epicteto",
+    "nivel": 3,
+    "frente": "Reconstrua o argumento de Epicteto sobre liberdade.",
+    "verso": "Pôr o bem no que não depende de nós nos deixa à mercê dos outros e com medo. Juízos e escolhas dependem só de nós. Logo, quem põe o bem neles é livre e tranquilo."
+   },
+   {
+    "id": "p.epicteto-5",
+    "modulo": "aula:epicteto",
+    "nivel": 4,
+    "frente": "Qual a crítica política ao estoicismo de Epicteto?",
+    "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "seneca",
+  "nome": "Sêneca",
+  "datas": "c. 4 a.C.–65 d.C.",
+  "ano": -4,
+  "ficha": "epicteto-e-seneca",
+  "contexto": [
+   "Lúcio Aneu Sêneca nasceu em Córdoba, na Hispânia romana, numa família rica, e foi educado em Roma. Foi advogado e senador, sofreu de doenças respiratórias a vida toda e passou oito anos exilado na Córsega por ordem do imperador Cláudio.",
+   "Chamado de volta, tornou-se tutor e depois conselheiro do jovem Nero, e um dos homens mais ricos de Roma. Quando Nero virou tirano, Sêneca tentou se afastar. Em 65, acusado de participar de uma conspiração, recebeu ordem de se matar e obedeceu.",
+   "Escreveu tragédias, tratados e as Cartas a Lucílio, 124 cartas sobre como viver. É o estoico mais lido de todos os tempos, e também o mais acusado de não viver o que pregava."
+  ],
+  "pergunta": "Por que a vida parece curta, e como usar bem o tempo que temos?",
+  "conceitos": [
+   {
+    "nome": "A vida não é curta: nós a desperdiçamos",
+    "explicacao": "Em Sobre a brevidade da vida, Sêneca diz que recebemos tempo suficiente, mas o gastamos em ambição, em negócios alheios, em agradar os outros e em adiar. A vida só parece curta para quem não a vive.",
+    "exemplo": "Contar quantas horas da semana foram suas e quantas foram tomadas por obrigações que você nem escolheu."
+   },
+   {
+    "nome": "O tempo como único bem nosso",
+    "explicacao": "Na primeira carta a Lucílio: tudo é alheio, só o tempo é nosso, e mesmo assim deixamos que o tirem. Pede que Lucílio “reivindique a si mesmo” e guarde o tempo.",
+    "exemplo": "Ninguém deixa um estranho pegar dinheiro do bolso, mas deixamos que tomem horas sem perceber."
+   },
+   {
+    "nome": "Preparação para a adversidade",
+    "explicacao": "Imaginar com antecedência perdas e dificuldades (pobreza, exílio, morte) para não ser pego de surpresa e para valorizar o presente. Sêneca chegava a praticar alguns dias de vida simples de propósito.",
+    "exemplo": "Pensar “e se eu perder este emprego?” com calma, e planejar, em vez de evitar o pensamento."
+   },
+   {
+    "nome": "Filosofia como terapia",
+    "explicacao": "Para Sêneca, a filosofia não é jogo de palavras: é remédio para a alma, praticado todo dia, com exercícios como o exame de consciência noturno.",
+    "exemplo": "No fim do dia, perguntar: que defeito corrigi hoje? Em que melhorei?"
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a vida parece curta (Sobre a brevidade da vida)",
+   "passos": [
+    "Recebemos tempo suficiente para grandes realizações, se ele for bem usado.",
+    "A maior parte das pessoas gasta esse tempo em coisas que não escolheu de verdade: ambição, luxo, agradar os outros, adiar.",
+    "Tempo gasto assim não é vivido, apenas passado.",
+    "Logo, a vida parece curta não porque é breve, mas porque é desperdiçada; quem se dedica a viver e a pensar tem vida longa."
+   ],
+   "fonte": "Sêneca, Sobre a brevidade da vida, 1–3; Cartas a Lucílio, 1."
+  },
+  "criticas": [
+   {
+    "quem": "Contemporâneos e historiadores",
+    "texto": "Pregava a simplicidade sendo riquíssimo, e o historiador Cássio Dião relata que emprestava dinheiro a juros altos. O próprio Sêneca responde que não se diz sábio, apenas alguém em progresso."
+   },
+   {
+    "quem": "Críticos sociais",
+    "texto": "Tratar o tempo como questão de escolha pessoal ignora quem não controla a própria agenda: o trabalhador, o escravizado, quem cuida de alguém."
+   },
+   {
+    "quem": "Leitores céticos",
+    "texto": "A preparação para a adversidade pode virar ansiedade antecipada para algumas pessoas."
+   }
+  ],
+  "ligacao": "Sobre a brevidade da vida conversa diretamente com o tempo confiscado. A tensão do Rascunho é a mesma da segunda crítica: separar o tempo que desperdiçamos do tempo que nos é tomado por condições injustas.",
+  "leia": "Sêneca, Sobre a brevidade da vida (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.seneca-1",
+    "modulo": "aula:seneca",
+    "nivel": 1,
+    "frente": "Por que, segundo Sêneca, a vida parece curta?",
+    "verso": "Não porque seja breve, mas porque a desperdiçamos em ambição, negócios alheios, agradar os outros e adiar."
+   },
+   {
+    "id": "p.seneca-2",
+    "modulo": "aula:seneca",
+    "nivel": 1,
+    "frente": "O que Sêneca diz sobre o tempo na primeira carta a Lucílio?",
+    "verso": "Tudo é alheio, só o tempo é nosso; mesmo assim deixamos que o tirem. É preciso reivindicar a si mesmo e guardar o tempo."
+   },
+   {
+    "id": "p.seneca-3",
+    "modulo": "aula:seneca",
+    "nivel": 1,
+    "frente": "O que é a preparação para a adversidade?",
+    "verso": "Imaginar com antecedência perdas e dificuldades para não ser pego de surpresa e valorizar o presente."
+   },
+   {
+    "id": "p.seneca-4",
+    "modulo": "aula:seneca",
+    "nivel": 4,
+    "frente": "Qual a acusação de hipocrisia contra Sêneca, e como ele responde?",
+    "verso": "Pregava simplicidade sendo riquíssimo (e, segundo Cássio Dião, emprestava a juros altos). Responde que não se diz sábio, só alguém em progresso."
+   },
+   {
+    "id": "p.seneca-5",
+    "modulo": "aula:seneca",
+    "nivel": 4,
+    "frente": "Que limite social tem a tese de Sêneca sobre o tempo?",
+    "verso": "Trata o tempo como escolha pessoal e ignora quem não controla a própria agenda: trabalhadores, escravizados, cuidadores."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "hume",
+  "nome": "David Hume",
+  "datas": "1711–1776",
+  "ano": 1711,
+  "ficha": "david-hume",
+  "contexto": [
+   "David Hume nasceu em Edimburgo, na Escócia, numa família de pequena nobreza sem muito dinheiro. Estudou na universidade da cidade, desistiu do Direito e, aos vinte e poucos anos, foi para a França escrever o Tratado da natureza humana (1739–1740).",
+   "O livro, nas palavras dele, “saiu natimorto da gráfica”. Hume então reescreveu as ideias em textos mais curtos e claros, como a Investigação sobre o entendimento humano (1748), e ficou famoso como historiador com uma História da Inglaterra em seis volumes.",
+   "Foi recusado duas vezes como professor universitário por ser considerado ateu. Viveu o auge do Iluminismo escocês, foi amigo de Adam Smith e é lembrado como o grande cético do empirismo: aquele que levou a sério a ideia de que todo conhecimento vem da experiência, até as últimas consequências."
+  ],
+  "pergunta": "Como sabemos que o sol vai nascer amanhã, se nunca vimos o amanhã?",
+  "conceitos": [
+   {
+    "nome": "Impressões e ideias",
+    "explicacao": "Tudo o que está na mente é impressão (o que sentimos agora, vivo e forte) ou ideia (cópia mais fraca de uma impressão). Uma ideia que não vem de nenhuma impressão é suspeita de ser só palavra sem sentido.",
+    "exemplo": "Quem nunca provou abacaxi não tem a ideia do gosto de abacaxi, por mais que leia sobre ele."
+   },
+   {
+    "nome": "O problema da causalidade",
+    "explicacao": "Quando uma bola de bilhar bate em outra, vemos um movimento e depois outro. Nunca vemos a “força” ou a “conexão necessária” entre eles. Vemos apenas que um costuma vir depois do outro.",
+    "exemplo": "Apertar o interruptor e a luz acender: o que você observa é só a sequência, não o “porquê” passando de um para o outro."
+   },
+   {
+    "nome": "O problema da indução e o hábito",
+    "explicacao": "Esperamos que o futuro seja como o passado, mas nenhum raciocínio prova isso sem já supor o que quer provar. O que nos leva a esperar é o hábito (costume), não a razão. Para Hume, isso não é motivo para parar de agir, e sim para ser modesto.",
+    "exemplo": "O peru que é alimentado todo dia às 9h e “conclui” que sempre será, até a véspera do Natal (exemplo popularizado depois por Bertrand Russell)."
+   },
+   {
+    "nome": "A razão é escrava das paixões",
+    "explicacao": "A razão mostra fatos e meios, mas não move ninguém sozinha. O que nos faz agir são desejos e sentimentos. Por isso a moral nasce do sentimento (simpatia, aprovação), não de cálculo.",
+    "exemplo": "Saber que exercício faz bem não faz você ir à academia; é preciso querer."
+   },
+   {
+    "nome": "A lei de Hume (ser e dever ser)",
+    "explicacao": "Muitos autores passam, sem perceber, de frases sobre como as coisas são para frases sobre como devem ser. Hume aponta que esse salto precisa ser justificado, porque não decorre só dos fatos.",
+    "exemplo": "“Sempre foi assim” (fato) não prova que “deve continuar assim” (norma)."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a indução não se prova pela razão (Investigação, seção IV)",
+   "passos": [
+    "Todo raciocínio sobre fatos que não vimos (o futuro, o que está longe) se apoia na relação de causa e efeito.",
+    "Conhecemos causa e efeito apenas pela experiência de que certas coisas vieram juntas no passado.",
+    "Para usar essa experiência sobre o futuro, precisamos supor que o futuro será como o passado.",
+    "Essa suposição não é uma verdade lógica (é possível imaginar o contrário sem contradição) e não pode ser provada pela experiência sem andar em círculo.",
+    "Logo, nossa expectativa sobre o futuro não vem da razão, mas do hábito; ela é natural e útil, mas não demonstrada."
+   ],
+   "fonte": "Hume, Investigação sobre o entendimento humano (1748), seções IV e V."
+  },
+  "criticas": [
+   {
+    "quem": "Immanuel Kant",
+    "texto": "Disse que Hume o “despertou do sono dogmático”, mas respondeu que a causalidade não vem do hábito: é uma das formas que a própria mente usa para organizar qualquer experiência possível."
+   },
+   {
+    "quem": "Karl Popper",
+    "texto": "Aceitou que a indução não se justifica, mas disse que a ciência não precisa dela: avança propondo hipóteses e tentando refutá-las, não acumulando confirmações."
+   },
+   {
+    "quem": "Thomas Reid e o senso comum",
+    "texto": "O ceticismo de Hume levaria a duvidar de coisas que ninguém consegue de fato duvidar; se a teoria chega aí, o erro está na teoria das impressões e ideias."
+   }
+  ],
+  "ligacao": "Hume ajuda o Rascunho sempre que alguém diz “é assim porque sempre foi”: a passagem do fato ao dever ser precisa de argumento. E o problema da indução lembra que estatísticas sobre o passado não garantem o futuro de ninguém.",
+  "leia": "Hume, Investigação sobre o entendimento humano, seções IV e V (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.hume-1",
+    "modulo": "aula:hume",
+    "nivel": 1,
+    "frente": "Qual a diferença entre impressão e ideia em Hume?",
+    "verso": "Impressão é o que sentimos agora, vivo e forte; ideia é a cópia mais fraca de uma impressão."
+   },
+   {
+    "id": "p.hume-2",
+    "modulo": "aula:hume",
+    "nivel": 1,
+    "frente": "O que, segundo Hume, realmente observamos quando dizemos que A causa B?",
+    "verso": "Só que B costuma vir depois de A. Não vemos nenhuma força ou conexão necessária entre eles."
+   },
+   {
+    "id": "p.hume-3",
+    "modulo": "aula:hume",
+    "nivel": 1,
+    "frente": "De onde vem a expectativa de que o futuro será como o passado, segundo Hume?",
+    "verso": "Do hábito (costume), não da razão. Nenhum raciocínio prova isso sem andar em círculo."
+   },
+   {
+    "id": "p.hume-4",
+    "modulo": "aula:hume",
+    "nivel": 1,
+    "frente": "O que significa “a razão é escrava das paixões”?",
+    "verso": "A razão mostra fatos e meios, mas quem nos move a agir são desejos e sentimentos. A moral nasce do sentimento."
+   },
+   {
+    "id": "p.hume-5",
+    "modulo": "aula:hume",
+    "nivel": 1,
+    "frente": "O que é a lei de Hume?",
+    "verso": "Não se pode passar de frases sobre como as coisas são para frases sobre como devem ser sem justificar o salto."
+   },
+   {
+    "id": "p.hume-6",
+    "modulo": "aula:hume",
+    "nivel": 4,
+    "frente": "Como Kant respondeu a Hume sobre a causalidade?",
+    "verso": "A causalidade não vem do hábito: é uma forma que a própria mente usa para organizar toda experiência possível."
+   },
+   {
+    "id": "p.hume-7",
+    "modulo": "aula:hume",
+    "nivel": 4,
+    "frente": "Como Popper lidou com o problema da indução?",
+    "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "kant",
+  "nome": "Immanuel Kant",
+  "datas": "1724–1804",
+  "ano": 1724,
+  "ficha": "immanuel-kant",
+  "contexto": [
+   "Immanuel Kant nasceu em Königsberg, na Prússia (hoje Kaliningrado, na Rússia), filho de um seleiro, numa família religiosa e pobre. Quase nunca saiu da cidade e ficou famoso pela rotina tão regular que, segundo a lenda, os vizinhos acertavam o relógio pelo seu passeio da tarde.",
+   "Foi professor por décadas antes de publicar a obra que mudou a filosofia: a Crítica da razão pura (1781), escrita depois de mais de dez anos de silêncio. Vieram depois a Fundamentação da metafísica dos costumes (1785) e a Crítica da razão prática (1788).",
+   "Viveu o Iluminismo e a Revolução Francesa. No texto curto “Resposta à pergunta: o que é o Esclarecimento?” (1784), resumiu o espírito da época: “Ouse saber! Tenha coragem de usar seu próprio entendimento.”"
+  ],
+  "pergunta": "Como saber o que é certo fazer, mesmo quando ninguém está olhando e quando mentir seria vantajoso?",
+  "conceitos": [
+   {
+    "nome": "A revolução copernicana",
+    "explicacao": "Em vez de supor que a mente se ajusta aos objetos, Kant supõe que os objetos, como os conhecemos, se ajustam às formas da mente: espaço, tempo e categorias como causa. Conhecemos as coisas como aparecem para nós (fenômenos), não como são em si.",
+    "exemplo": "Como óculos que não se tiram: tudo que você vê vem com a forma da lente, e você não consegue ver o mundo “sem óculos”."
+   },
+   {
+    "nome": "Esclarecimento e autonomia",
+    "explicacao": "Esclarecimento é sair da menoridade, que é a incapacidade de usar o próprio entendimento sem a direção de outro, por preguiça ou covardia. Autonomia é dar a si mesmo a lei moral pela razão, em vez de obedecer por medo ou interesse.",
+    "exemplo": "Pensar por conta própria em vez de repetir o que o grupo, o influenciador ou o chefe mandam."
+   },
+   {
+    "nome": "Imperativo categórico: a lei universal",
+    "explicacao": "Age apenas segundo uma regra (máxima) que você possa querer que se torne lei para todos. Se a regra, universalizada, se destrói ou você não poderia querê-la, a ação é errada.",
+    "exemplo": "“Prometer pagar sabendo que não vou pagar”: se todos fizessem isso, ninguém mais acreditaria em promessas, e a própria promessa falsa deixaria de funcionar."
+   },
+   {
+    "nome": "Imperativo categórico: a humanidade",
+    "explicacao": "Trate a humanidade, em você e nos outros, sempre também como fim, e nunca apenas como meio. As pessoas têm dignidade, não preço.",
+    "exemplo": "Usar alguém só como degrau, enganando-o, é tratá-lo como coisa. Contratar um serviço honestamente, com respeito, não é."
+   },
+   {
+    "nome": "Dever e boa vontade",
+    "explicacao": "O valor moral de uma ação está na intenção de cumprir o dever, não nas consequências. O comerciante que não engana o cliente só por medo de perder a freguesia age conforme o dever, mas não por dever.",
+    "exemplo": "Devolver a carteira achada porque é o certo, e não porque alguém viu."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a promessa falsa é errada (Fundamentação, seção II)",
+   "passos": [
+    "Uma ação é moralmente permitida se sua máxima pode ser querida como lei universal.",
+    "A máxima é: “quando precisar de dinheiro, prometo pagar, mesmo sabendo que não vou.”",
+    "Universalizada, ninguém mais acreditaria em promessas, e prometer perderia o sentido.",
+    "Assim a máxima se destrói ao ser universalizada: eu só consigo agir assim se os outros não agirem.",
+    "Logo, a promessa falsa é proibida, sejam quais forem as vantagens que ela traria."
+   ],
+   "fonte": "Kant, Fundamentação da metafísica dos costumes (1785), seção II."
+  },
+  "criticas": [
+   {
+    "quem": "Benjamin Constant",
+    "texto": "Se não se pode mentir nunca, seria preciso dizer a verdade até a um assassino que pergunta onde está seu amigo. Kant respondeu, em 1797, mantendo que não há direito de mentir, e muitos leitores acham isso inaceitável."
+   },
+   {
+    "quem": "Hegel",
+    "texto": "O teste da universalização é formal demais: diz o que é contraditório, mas não diz o conteúdo concreto do que fazer em instituições e situações reais."
+   },
+   {
+    "quem": "Ética do cuidado (Carol Gilligan, Nel Noddings)",
+    "texto": "Uma moral de regras universais e imparciais esquece as relações concretas de cuidado, vínculo e dependência que sustentam a vida."
+   }
+  ],
+  "ligacao": "Kant dá ao Rascunho a ideia de dignidade: pessoas não têm preço. Quando alguém é tratado apenas como meio (no trabalho, na escola, na política), a fórmula da humanidade ajuda a nomear o que está errado.",
+  "leia": "Kant, “Resposta à pergunta: o que é o Esclarecimento?” (nível 3); depois Fundamentação da metafísica dos costumes (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.kant-1",
+    "modulo": "aula:kant",
+    "nivel": 1,
+    "frente": "O que é o Esclarecimento para Kant?",
+    "verso": "Sair da menoridade, a incapacidade de usar o próprio entendimento sem a direção de outro. Lema: “ouse saber”."
+   },
+   {
+    "id": "p.kant-2",
+    "modulo": "aula:kant",
+    "nivel": 1,
+    "frente": "O que é a revolução copernicana de Kant?",
+    "verso": "Os objetos, como os conhecemos, se ajustam às formas da mente (espaço, tempo, categorias). Conhecemos fenômenos, não coisas em si."
+   },
+   {
+    "id": "p.kant-3",
+    "modulo": "aula:kant",
+    "nivel": 1,
+    "frente": "Qual a fórmula da lei universal do imperativo categórico?",
+    "verso": "Age apenas segundo uma máxima que você possa querer que se torne lei universal."
+   },
+   {
+    "id": "p.kant-4",
+    "modulo": "aula:kant",
+    "nivel": 1,
+    "frente": "Qual a fórmula da humanidade do imperativo categórico?",
+    "verso": "Trate a humanidade, em você e nos outros, sempre também como fim e nunca apenas como meio."
+   },
+   {
+    "id": "p.kant-5",
+    "modulo": "aula:kant",
+    "nivel": 1,
+    "frente": "Qual a diferença entre agir conforme o dever e agir por dever?",
+    "verso": "Conforme o dever: fazer o certo por interesse ou medo. Por dever: fazer o certo porque é o certo. Só o segundo tem valor moral."
+   },
+   {
+    "id": "p.kant-6",
+    "modulo": "aula:kant",
+    "nivel": 3,
+    "frente": "Por que a promessa falsa é errada, segundo Kant?",
+    "verso": "Universalizada, ninguém acreditaria em promessas e prometer perderia o sentido: a máxima se destrói."
+   },
+   {
+    "id": "p.kant-7",
+    "modulo": "aula:kant",
+    "nivel": 4,
+    "frente": "Qual a objeção de Constant a Kant?",
+    "verso": "Se nunca se pode mentir, seria preciso dizer a verdade ao assassino que procura seu amigo. Kant manteve que não há direito de mentir."
+   },
+   {
+    "id": "p.kant-8",
+    "modulo": "aula:kant",
+    "nivel": 4,
+    "frente": "Qual a crítica de Hegel ao imperativo categórico?",
+    "verso": "É formal demais: mostra o que é contraditório, mas não dá o conteúdo concreto do que fazer."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "nietzsche",
+  "nome": "Friedrich Nietzsche",
+  "datas": "1844–1900",
+  "ano": 1844,
+  "ficha": "friedrich-nietzsche",
+  "contexto": [
+   "Friedrich Nietzsche nasceu em Röcken, na Prússia, filho de um pastor luterano que morreu quando ele tinha quatro anos. Brilhante em línguas antigas, virou professor de filologia na Universidade de Basileia, na Suíça, aos 24 anos.",
+   "Doente com frequência (enxaquecas, problemas de visão e de estômago), deixou a universidade em 1879 e passou dez anos como andarilho entre Suíça, Itália e França, escrevendo um livro atrás do outro quase sem leitores: A Gaia Ciência (1882), Assim falou Zaratustra (1883–1885), Além do bem e do mal (1886), Genealogia da moral (1887).",
+   "Em janeiro de 1889 sofreu um colapso mental em Turim e não voltou a escrever. A irmã, Elisabeth Förster-Nietzsche, cuidou do espólio, editou seus textos e os aproximou do nacionalismo e do antissemitismo que ele mesmo criticava, o que depois facilitou o uso nazista do seu nome."
+  ],
+  "pergunta": "De onde vêm os nossos valores, e o que acontece quando deixamos de acreditar no que os sustentava?",
+  "conceitos": [
+   {
+    "nome": "A morte de Deus",
+    "explicacao": "Em A Gaia Ciência §125, um louco anuncia na praça: “Deus está morto, e nós o matamos.” Não é uma prova de que Deus não existe, mas um diagnóstico: a cultura europeia deixou de viver pela fé que sustentava seus valores, e ainda não percebeu o tamanho disso.",
+    "exemplo": "Continuar usando as regras de uma casa depois de vender a casa, sem perceber que o chão mudou."
+   },
+   {
+    "nome": "Niilismo",
+    "explicacao": "A sensação de que nada tem valor, que vem quando os valores antigos perdem a base. Nietzsche não defende o niilismo: quer atravessá-lo e criar novos valores.",
+    "exemplo": "O “tanto faz” de quem descobriu que as respostas prontas não convencem mais e não colocou nada no lugar."
+   },
+   {
+    "nome": "Genealogia, moral de senhores e moral de escravos",
+    "explicacao": "Em vez de perguntar se um valor é verdadeiro, Nietzsche pergunta de onde ele veio e a quem serve. A moral dos senhores chama de “bom” o que é forte e nobre; a moral dos escravos nasce do ressentimento dos fracos e chama de “bom” a humildade e de “mau” o forte.",
+    "exemplo": "Quem não pode ter algo e passa a dizer que desejar aquilo é pecado."
+   },
+   {
+    "nome": "Perspectivismo",
+    "explicacao": "Não há visão de lugar nenhum: todo conhecimento é a partir de uma perspectiva, ligado a interesses e afetos. Quanto mais perspectivas sobre algo, mais completo o entendimento.",
+    "exemplo": "Um mesmo bairro descrito por quem mora, por quem investe e por quem é abordado pela polícia nele."
+   },
+   {
+    "nome": "Eterno retorno e amor fati",
+    "explicacao": "Em A Gaia Ciência §341, um demônio pergunta: e se você tivesse de viver esta mesma vida, inteira, infinitas vezes? É um teste: viver de modo a querer que tudo volte. Amor fati é amar o próprio destino, sem querer nada diferente.",
+    "exemplo": "Perguntar sobre uma escolha de hoje: eu aceitaria repetir isso para sempre?"
+   }
+  ],
+  "argumento": {
+   "titulo": "Como nasce a moral de escravos (Genealogia da moral, I)",
+   "passos": [
+    "Na origem, os nobres chamavam de “bom” a si mesmos: fortes, saudáveis, que agem. “Ruim” era só o contrário, o fraco.",
+    "Os dominados não podiam reagir com ação, e acumularam ressentimento.",
+    "O ressentimento cria valores invertendo os anteriores: o forte passa a ser “mau”, e a fraqueza vira virtude (humildade, obediência, paciência).",
+    "Essa inversão, diz Nietzsche, venceu na moral cristã e moderna.",
+    "Logo, nossos valores morais têm uma história e uma psicologia; não caíram do céu, e podem ser questionados."
+   ],
+   "fonte": "Nietzsche, Genealogia da moral (1887), primeira dissertação."
+  },
+  "criticas": [
+   {
+    "quem": "Historiadores do texto",
+    "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, montado a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele."
+   },
+   {
+    "quem": "Leitores democráticos e igualitários",
+    "texto": "O elogio aos fortes e o desprezo pela compaixão e pela igualdade podem servir para justificar hierarquias e crueldade."
+   },
+   {
+    "quem": "Lógicos (falácia genética)",
+    "texto": "Mostrar a origem de um valor não prova que ele seja falso ou ruim: uma ideia pode nascer de ressentimento e ainda assim ser correta."
+   }
+  ],
+  "ligacao": "A genealogia é uma ferramenta do Rascunho: perguntar de onde vem uma regra “natural” e a quem ela serve. O cuidado é o da terceira crítica: descobrir a origem de um valor não dispensa discutir se ele é justo.",
+  "leia": "Nietzsche, A Gaia Ciência, §125 e §341 (nível 3); depois Genealogia da moral, primeira dissertação (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.nietzsche-1",
+    "modulo": "aula:nietzsche",
+    "nivel": 1,
+    "frente": "O que significa “Deus está morto” em Nietzsche?",
+    "verso": "Um diagnóstico cultural: a Europa deixou de viver pela fé que sustentava seus valores, sem perceber o tamanho disso (Gaia Ciência §125)."
+   },
+   {
+    "id": "p.nietzsche-2",
+    "modulo": "aula:nietzsche",
+    "nivel": 1,
+    "frente": "O que é o niilismo para Nietzsche?",
+    "verso": "A sensação de que nada tem valor quando os valores antigos perdem a base. Ele quer atravessá-lo e criar novos valores."
+   },
+   {
+    "id": "p.nietzsche-3",
+    "modulo": "aula:nietzsche",
+    "nivel": 1,
+    "frente": "Qual a diferença entre moral de senhores e moral de escravos?",
+    "verso": "Senhores chamam de bom o forte e nobre; escravos, por ressentimento, chamam o forte de mau e a fraqueza de virtude."
+   },
+   {
+    "id": "p.nietzsche-4",
+    "modulo": "aula:nietzsche",
+    "nivel": 1,
+    "frente": "O que é o perspectivismo?",
+    "verso": "Todo conhecimento é a partir de uma perspectiva; quanto mais perspectivas, mais completo o entendimento."
+   },
+   {
+    "id": "p.nietzsche-5",
+    "modulo": "aula:nietzsche",
+    "nivel": 1,
+    "frente": "O que é o eterno retorno como teste?",
+    "verso": "Imaginar viver a mesma vida infinitas vezes e perguntar se você a quereria assim (Gaia Ciência §341)."
+   },
+   {
+    "id": "p.nietzsche-6",
+    "modulo": "aula:nietzsche",
+    "nivel": 4,
+    "frente": "Por que é preciso cuidado com A vontade de poder?",
+    "verso": "Foi montado pela irmã a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava."
+   },
+   {
+    "id": "p.nietzsche-7",
+    "modulo": "aula:nietzsche",
+    "nivel": 4,
+    "frente": "O que é a falácia genética, usada contra Nietzsche?",
+    "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "camus",
+  "nome": "Albert Camus",
+  "datas": "1913–1960",
+  "ano": 1913,
+  "ficha": "albert-camus-e-simone-de-beauvoir",
+  "contexto": [
+   "Albert Camus nasceu na Argélia, então colônia francesa, numa família pobre. O pai morreu na Primeira Guerra quando ele tinha menos de um ano, e a mãe, quase surda e analfabeta, trabalhava como faxineira. Um professor primário percebeu seu talento e o ajudou a conseguir bolsa para estudar.",
+   "Teve tuberculose aos 17 anos, o que encerrou o sonho de ser goleiro e atrapalhou a carreira acadêmica. Virou jornalista e, durante a ocupação nazista da França, editou o jornal clandestino da Resistência, Combat.",
+   "Publicou O estrangeiro e O mito de Sísifo em 1942, e A peste em 1947. Em 1951, O homem revoltado provocou a ruptura pública com Jean-Paul Sartre em 1952. Ganhou o Nobel de Literatura em 1957, aos 44 anos, e morreu num acidente de carro em 1960."
+  ],
+  "pergunta": "Se a vida não tem um sentido dado de antemão, vale a pena vivê-la? E como?",
+  "conceitos": [
+   {
+    "nome": "O absurdo",
+    "explicacao": "O absurdo não está no mundo nem em nós, mas no confronto entre os dois: o ser humano pede sentido e clareza, e o mundo responde com silêncio. Surge às vezes de repente, quando a rotina perde o porquê.",
+    "exemplo": "“Acordar, bonde, quatro horas de escritório ou fábrica, refeição, bonde…” e um dia surge a pergunta: para quê?"
+   },
+   {
+    "nome": "Recusar as duas fugas",
+    "explicacao": "Diante do absurdo há duas fugas: o suicídio físico e o “suicídio filosófico”, que é saltar para uma esperança que promete um sentido fora desta vida. Camus recusa as duas: quer manter o absurdo diante dos olhos.",
+    "exemplo": "Não fingir que tudo tem uma explicação pronta, e também não desistir."
+   },
+   {
+    "nome": "Revolta, liberdade e paixão",
+    "explicacao": "A resposta ao absurdo é a revolta: viver lúcido, sem esperança de recompensa, mas com intensidade e liberdade. Em O homem revoltado, a revolta vira coletiva: “Eu me revolto, logo nós somos.”",
+    "exemplo": "O médico Rieux, em A peste, que trata os doentes sem saber se vencerá, só porque é o que precisa ser feito."
+   },
+   {
+    "nome": "Sísifo feliz",
+    "explicacao": "Sísifo foi condenado pelos deuses a empurrar uma pedra montanha acima para vê-la rolar de volta, para sempre. Camus olha para ele na descida, consciente do seu destino, e conclui: “É preciso imaginar Sísifo feliz.”",
+    "exemplo": "Encontrar dignidade numa tarefa repetitiva não porque ela tenha fim, mas pela consciência e pelo modo de fazê-la."
+   },
+   {
+    "nome": "Limite da revolta",
+    "explicacao": "A revolta que vira revolução sem limites acaba matando em nome do futuro. Camus defende uma revolta com medida: nenhum fim justifica qualquer meio.",
+    "exemplo": "Recusar a ideia de que inocentes podem morrer hoje em troca de um paraíso prometido amanhã."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que viver diante do absurdo (O mito de Sísifo)",
+   "passos": [
+    "“Só existe um problema filosófico realmente sério: o suicídio”, isto é, decidir se a vida vale a pena.",
+    "O absurdo é o choque entre o desejo humano de sentido e o silêncio do mundo.",
+    "O suicídio elimina um dos termos do confronto, e a esperança religiosa ou filosófica elimina o outro; os dois fogem do problema em vez de enfrentá-lo.",
+    "Manter o absurdo, vivendo com lucidez, gera três consequências: revolta, liberdade e paixão.",
+    "Logo, a vida pode ser vivida, e vivida plenamente, justamente porque não tem um sentido imposto."
+   ],
+   "fonte": "Camus, O mito de Sísifo (1942)."
+  },
+  "criticas": [
+   {
+    "quem": "Jean-Paul Sartre e Francis Jeanson",
+    "texto": "Na ruptura de 1952, acusaram O homem revoltado de moralismo abstrato: condenar a violência revolucionária sem propor saída concreta deixaria intacta a injustiça existente."
+   },
+   {
+    "quem": "Críticos anticoloniais",
+    "texto": "Na guerra da Argélia, Camus recusou a independência total e disse preferir a mãe à justiça se a violência a ameaçasse. Muitos viram nisso o limite de um francês da colônia."
+   },
+   {
+    "quem": "Filósofos técnicos",
+    "texto": "Camus usa “absurdo” e “suicídio filosófico” de modo mais literário que rigoroso; sua leitura de Kierkegaard e Husserl é considerada apressada."
+   }
+  ],
+  "ligacao": "Camus conversa com quem vive o trabalho repetitivo e cansativo. A tensão com o Rascunho é real: imaginar Sísifo feliz não pode virar desculpa para aceitar a pedra. Por isso a revolta coletiva de O homem revoltado é parte da resposta.",
+  "leia": "Camus, O mito de Sísifo, o capítulo final (nível 3); A peste (nível 2, como romance).",
+  "cartoes": [
+   {
+    "id": "p.camus-1",
+    "modulo": "aula:camus",
+    "nivel": 1,
+    "frente": "O que é o absurdo para Camus?",
+    "verso": "O confronto entre o desejo humano de sentido e o silêncio do mundo. Não está só no mundo nem só em nós."
+   },
+   {
+    "id": "p.camus-2",
+    "modulo": "aula:camus",
+    "nivel": 1,
+    "frente": "O que é o “suicídio filosófico”?",
+    "verso": "Fugir do absurdo saltando para uma esperança que promete sentido fora desta vida. Camus o recusa, assim como o suicídio físico."
+   },
+   {
+    "id": "p.camus-3",
+    "modulo": "aula:camus",
+    "nivel": 1,
+    "frente": "Quais as três consequências de viver o absurdo com lucidez?",
+    "verso": "Revolta, liberdade e paixão."
+   },
+   {
+    "id": "p.camus-4",
+    "modulo": "aula:camus",
+    "nivel": 1,
+    "frente": "Por que “é preciso imaginar Sísifo feliz”?",
+    "verso": "Consciente do seu destino, Sísifo é superior à pedra: a luta em si basta para encher um coração humano."
+   },
+   {
+    "id": "p.camus-5",
+    "modulo": "aula:camus",
+    "nivel": 1,
+    "frente": "O que significa “Eu me revolto, logo nós somos”?",
+    "verso": "A revolta individual revela algo comum a todos: ela cria solidariedade (O homem revoltado, 1951)."
+   },
+   {
+    "id": "p.camus-6",
+    "modulo": "aula:camus",
+    "nivel": 4,
+    "frente": "Qual foi a crítica de Sartre e Jeanson a O homem revoltado?",
+    "verso": "Moralismo abstrato: condenar a violência revolucionária sem saída concreta deixaria a injustiça intacta."
+   },
+   {
+    "id": "p.camus-7",
+    "modulo": "aula:camus",
+    "nivel": 4,
+    "frente": "Que crítica Camus recebeu por sua posição sobre a Argélia?",
+    "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "beauvoir",
+  "nome": "Simone de Beauvoir",
+  "datas": "1908–1986",
+  "ano": 1908,
+  "ficha": "albert-camus-e-simone-de-beauvoir",
+  "contexto": [
+   "Simone de Beauvoir nasceu em Paris, numa família burguesa católica que empobreceu depois da Primeira Guerra. Sem dote para casar, foi incentivada a estudar e trabalhar. Em 1929 ficou em segundo lugar na agregação de filosofia, o concurso mais difícil da França; Sartre ficou em primeiro.",
+   "Ela e Sartre mantiveram por toda a vida uma relação aberta e uma parceria intelectual. Beauvoir foi professora até 1943 e depois viveu de escrever romances, ensaios e memórias.",
+   "Publicou Por uma moral da ambiguidade em 1947 e O segundo sexo em 1949. O livro foi um escândalo, entrou no índice de livros proibidos do Vaticano e se tornou base do feminismo da segunda metade do século XX. Ela militou pelo direito ao aborto na França e morreu em Paris em 1986."
+  ],
+  "pergunta": "O que faz de alguém uma “mulher”: a natureza ou a sociedade? E por que isso importa para a liberdade?",
+  "conceitos": [
+   {
+    "nome": "“Ninguém nasce mulher: torna-se mulher”",
+    "explicacao": "A frase abre o segundo volume de O segundo sexo. Nenhum destino biológico, psíquico ou econômico define a mulher; é a sociedade, pela educação, costumes e instituições, que produz o que se chama de “feminino”.",
+    "exemplo": "Meninas que ganham bonecas e fogões de brinquedo e meninos que ganham ferramentas e bolas aprendem desde cedo o que “é deles”."
+   },
+   {
+    "nome": "A mulher como o Outro",
+    "explicacao": "A humanidade foi definida a partir do homem, tomado como sujeito, padrão e neutro. A mulher aparece como o Outro, definida em relação a ele, como desvio ou complemento.",
+    "exemplo": "Dizer “o homem” para falar de toda a humanidade, ou testar medicamentos e equipamentos de segurança só em corpos masculinos."
+   },
+   {
+    "nome": "Transcendência e imanência",
+    "explicacao": "Transcendência é projetar-se para o futuro, criar, escolher. Imanência é ficar presa à repetição, à conservação da vida. A opressão confinou as mulheres à imanência (a casa, a repetição) enquanto reservava a transcendência aos homens.",
+    "exemplo": "O trabalho doméstico que se refaz todos os dias e nunca “fica pronto”."
+   },
+   {
+    "nome": "Situação",
+    "explicacao": "A liberdade é real, mas sempre exercida numa situação concreta: corpo, classe, época, leis. Sem mudar as condições materiais (trabalho, renda, direitos), a liberdade fica só no papel.",
+    "exemplo": "Ter direito formal de trabalhar, mas acumular sozinha o cuidado dos filhos."
+   },
+   {
+    "nome": "Moral da ambiguidade",
+    "explicacao": "Somos ao mesmo tempo livres e limitados, sujeitos e objetos. Querer-se livre exige também querer a liberdade dos outros: ninguém se liberta sozinho.",
+    "exemplo": "Defender a própria liberdade enquanto se beneficia da opressão de alguém é uma má-fé."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a mulher “se torna” mulher (O segundo sexo)",
+   "passos": [
+    "A biologia mostra diferenças, mas não diz o que elas significam nem que lugar social cada um deve ocupar.",
+    "Os papéis atribuídos às mulheres variam muito entre épocas e sociedades.",
+    "Se fossem naturais e fixos, não variariam assim; logo, são em grande parte produzidos pela história e pela educação.",
+    "O que é produzido pela sociedade pode ser mudado por ela.",
+    "Logo, a condição feminina não é destino: é situação, e a libertação depende de transformar essa situação."
+   ],
+   "fonte": "Beauvoir, O segundo sexo (1949), introdução e início do volume II."
+  },
+  "criticas": [
+   {
+    "quem": "Feminismo negro (bell hooks, Lélia Gonzalez)",
+    "texto": "O segundo sexo toma como modelo a mulher branca, europeia e de classe média; raça e classe mudam muito o que é ser mulher. Mulheres negras, por exemplo, sempre trabalharam fora de casa."
+   },
+   {
+    "quem": "Judith Butler",
+    "texto": "Beauvoir ainda separa um sexo biológico dado de um gênero construído; Butler pergunta se o próprio “sexo” também não é lido através de normas sociais."
+   },
+   {
+    "quem": "Feminismos da diferença",
+    "texto": "Ao valorizar a transcendência e o trabalho fora de casa, Beauvoir desvalorizaria a maternidade e o cuidado em vez de reconhecê-los como experiência e trabalho."
+   }
+  ],
+  "ligacao": "Beauvoir é central para o Rascunho quando o assunto é trabalho invisível: o cuidado que se refaz todo dia e que ninguém conta como trabalho. A crítica do feminismo negro lembra de perguntar sempre: que mulher está sendo descrita?",
+  "leia": "Beauvoir, O segundo sexo, introdução do volume I (nível 4).",
+  "cartoes": [
+   {
+    "id": "p.beauvoir-1",
+    "modulo": "aula:beauvoir",
+    "nivel": 1,
+    "frente": "O que significa “ninguém nasce mulher: torna-se mulher”?",
+    "verso": "Nenhum destino biológico define a mulher; o “feminino” é produzido pela sociedade, pela educação e pelas instituições."
+   },
+   {
+    "id": "p.beauvoir-2",
+    "modulo": "aula:beauvoir",
+    "nivel": 1,
+    "frente": "O que Beauvoir quer dizer com a mulher como o Outro?",
+    "verso": "A humanidade foi definida a partir do homem como sujeito e padrão; a mulher aparece como desvio ou complemento."
+   },
+   {
+    "id": "p.beauvoir-3",
+    "modulo": "aula:beauvoir",
+    "nivel": 1,
+    "frente": "Qual a diferença entre transcendência e imanência?",
+    "verso": "Transcendência: projetar-se, criar, escolher. Imanência: repetição e conservação. A opressão confinou as mulheres à imanência."
+   },
+   {
+    "id": "p.beauvoir-4",
+    "modulo": "aula:beauvoir",
+    "nivel": 1,
+    "frente": "O que é “situação” em Beauvoir?",
+    "verso": "As condições concretas (corpo, classe, época, leis) em que a liberdade é exercida. Sem mudá-las, a liberdade fica no papel."
+   },
+   {
+    "id": "p.beauvoir-5",
+    "modulo": "aula:beauvoir",
+    "nivel": 1,
+    "frente": "Em que ano saiu O segundo sexo?",
+    "verso": "1949."
+   },
+   {
+    "id": "p.beauvoir-6",
+    "modulo": "aula:beauvoir",
+    "nivel": 4,
+    "frente": "Qual a crítica do feminismo negro a O segundo sexo?",
+    "verso": "Toma como modelo a mulher branca, europeia e de classe média, sem considerar raça e classe."
+   },
+   {
+    "id": "p.beauvoir-7",
+    "modulo": "aula:beauvoir",
+    "nivel": 4,
+    "frente": "Qual a crítica de Judith Butler a Beauvoir?",
+    "verso": "Beauvoir separa sexo biológico e gênero construído; Butler pergunta se o próprio sexo também não é lido por normas sociais."
+   }
+  ],
+  "area": "filosofia"
+ }
+]

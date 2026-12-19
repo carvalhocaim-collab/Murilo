@@ -4,6 +4,8 @@ import { Escrita } from '../componentes/Escrita';
 import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
+import { aulas } from '../conteudo';
+import { areasComAulas, AulasDaFicha } from './Aula';
 
 const ESTADOS: { v: EstadoLeitura; rotulo: string }[] = [
   { v: 'quero', rotulo: 'Quero ler' },
@@ -90,6 +92,15 @@ export function Biblioteca() {
         </section>
       )}
 
+      <a className="painel painel-faixa destaque-aulas" href="#/aulas/filosofia">
+        <span className="sobretitulo">Novo · Aulas dos pensadores</span>
+        <strong className="titulo-modulo pequeno">Linha do tempo da Filosofia</strong>
+        <span>
+          {aulas.filter((a) => a.area === 'filosofia').length} aulas, de Sócrates a Simone de Beauvoir: a vida, o mundo em
+          que viveram, as ideias, um argumento passo a passo e as críticas. Os cartões entram nas revisões.
+        </span>
+      </a>
+
       <ul className="grade-areas">
         {areas.map((a) => {
           const lidos = a.leituras.filter((l) => leituras.get(l.id)?.estado === 'lido').length;
@@ -162,6 +173,14 @@ export function AreaBiblioteca({ id }: { id: string }) {
         <p className="subtitulo">{a.intro}</p>
       </header>
 
+      {areasComAulas.has(a.id) && (
+        <a className="painel painel-faixa destaque-aulas" href={`#/aulas/${a.id}`}>
+          <span className="sobretitulo">Aulas dos pensadores</span>
+          <strong className="titulo-modulo pequeno">Linha do tempo da {a.nome}</strong>
+          <span>Comece por aqui: uma aula por pensador, em ordem histórica, com cartões para lembrar.</span>
+        </a>
+      )}
+
       <section aria-labelledby="escada">
         <h2 id="escada" className="titulo-secao">Escada de leituras</h2>
         <p className="nota-lateral">Do mais fácil ao mais difícil. Comece pelo nível 1: ele dá o vocabulário para todo o resto.</p>
@@ -186,6 +205,7 @@ export function AreaBiblioteca({ id }: { id: string }) {
           <details key={p.id} className="ficha">
             <summary>{p.nome}</summary>
             <p className="texto-leitura">{p.biografia}</p>
+            <AulasDaFicha ficha={p.id} />
             {p.ideia && (
               <p className="texto-leitura">
                 <strong>Ideia central:</strong> {p.ideia}
