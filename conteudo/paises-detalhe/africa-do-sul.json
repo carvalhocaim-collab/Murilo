@@ -1,0 +1,97 @@
+{
+ "id": "africa-do-sul",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "três capitais: Pretória (governo), Cidade do Cabo (Parlamento) e Bloemfontein (Justiça)"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 63 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "12 línguas oficiais, entre elas zulu, xhosa, africâner, inglês e a língua de sinais"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1,22 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "rand"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república parlamentar; o presidente é eleito pelo Parlamento"
+  }
+ ],
+ "geografia": [
+  "A África do Sul ocupa o extremo sul do continente, entre os oceanos Atlântico e Índico, que se encontram perto do Cabo das Agulhas. O interior é um grande planalto, o Highveld, separado do litoral por uma escarpa de montanhas, como os Drakensberg.",
+  "O clima vai do mediterrâneo na região da Cidade do Cabo, com vinhedos, ao semiárido do Karoo e às savanas do nordeste, onde fica o Parque Kruger. O país tem enorme biodiversidade, e a região do Cabo tem uma flora única, o fynbos.",
+  "O subsolo é riquíssimo: a descoberta de diamantes (1867) e de ouro (1886), em Witwatersrand, onde nasceu Joanesburgo, mudou a história do país e do mundo. A África do Sul ainda é grande produtora de platina, ouro e carvão."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Berço da humanidade e primeiros povos",
+   "periodo": "até 1652",
+   "paragrafos": [
+    "Na região foram encontrados alguns dos fósseis mais importantes da evolução humana, por isso uma área perto de Joanesburgo é chamada de Berço da Humanidade. Na caverna de Blombos foram achados objetos gravados com mais de 70 mil anos, entre os sinais mais antigos de pensamento simbólico.",
+    "Os povos san, caçadores-coletores, e os khoikhoi, pastores, viviam ali havia milhares de anos. Povos de língua banta, como os ancestrais dos zulus e xhosas, chegaram ao leste e ao norte nos primeiros séculos da nossa era, com agricultura e ferro. Mapungubwe, no norte, foi um reino com ouro e comércio com a costa do Índico por volta de 1200."
+   ]
+  },
+  {
+   "titulo": "Colonos holandeses e britânicos",
+   "periodo": "1652–1910",
+   "paragrafos": [
+    "Em 1652 a Companhia Holandesa das Índias Orientais fundou a Cidade do Cabo como posto de abastecimento de navios. Os colonos, chamados de bôeres ou africâneres, tomaram terras dos khoikhoi e trouxeram escravizados da Ásia e da África.",
+    "Os britânicos tomaram o Cabo no início do século XIX e aboliram a escravidão em 1834. Muitos bôeres migraram para o interior, no Grande Trek, e fundaram repúblicas próprias, entrando em choque com reinos africanos. O Reino Zulu, que tinha se fortalecido com o rei Shaka, foi derrotado pelos britânicos em 1879, depois de vencê-los na batalha de Isandlwana.",
+    "Com o ouro, os britânicos entraram em guerra com as repúblicas bôeres (1899–1902) e usaram campos de concentração onde morreram dezenas de milhares de mulheres e crianças bôeres e africanas. Em 1910 nasceu a União Sul-Africana, governada pela minoria branca."
+   ]
+  },
+  {
+   "titulo": "Segregação e apartheid",
+   "periodo": "1910–1990",
+   "paragrafos": [
+    "A Lei de Terras de 1913 reservou aos africanos negros, a grande maioria da população, apenas cerca de 7% das terras, depois ampliados para 13%. Em 1912 foi fundado o Congresso Nacional Africano (ANC) para lutar por direitos.",
+    "Em 1948 o Partido Nacional, africâner, criou o apartheid, que quer dizer separação: cada pessoa era classificada por raça, casamentos mistos foram proibidos, bairros, escolas, praias e ônibus foram separados, e os negros precisavam de passes para circular nas cidades. Milhões foram removidos à força para os bantustões.",
+    "Em 1960 a polícia matou 69 manifestantes em Sharpeville, e o ANC foi proibido. Nelson Mandela foi condenado à prisão perpétua em 1964. Em 1976 estudantes de Soweto protestaram contra o ensino obrigatório em africâner, e centenas foram mortos na repressão. Sanções internacionais, boicotes, greves e revoltas nos bairros negros isolaram o regime nos anos 1980."
+   ]
+  },
+  {
+   "titulo": "Mandela e a nação arco-íris",
+   "periodo": "1990–hoje",
+   "paragrafos": [
+    "Em 1990 o presidente F. W. de Klerk legalizou o ANC e libertou Mandela, depois de 27 anos preso. Os dois negociaram o fim do apartheid e ganharam juntos o Nobel da Paz em 1993. Em abril de 1994, nas primeiras eleições com voto de todos, Mandela foi eleito presidente.",
+    "A Comissão da Verdade e Reconciliação, presidida pelo arcebispo Desmond Tutu, ouviu vítimas e ofereceu anistia a quem confessasse crimes políticos por completo, um modelo estudado no mundo todo. A Constituição de 1996 está entre as mais avançadas em direitos.",
+    "Mas as marcas do apartheid continuam: a África do Sul está entre os países mais desiguais do mundo, com desemprego muito alto, violência e problemas de energia. O ANC perdeu a maioria absoluta pela primeira vez em 2024 e passou a governar em coalizão."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Nascido do crime",
+   "autor": "Trevor Noah",
+   "nivel": 1,
+   "sobre": "Memórias engraçadas e duras de um menino filho de mãe negra e pai branco, nascido quando isso era crime no apartheid."
+  },
+  {
+   "titulo": "Longa caminhada até a liberdade",
+   "autor": "Nelson Mandela",
+   "nivel": 2,
+   "sobre": "A autobiografia de Mandela, da infância à presidência. Longa, mas fácil de ler."
+  },
+  {
+   "titulo": "Chora, terra amada",
+   "autor": "Alan Paton",
+   "nivel": 2,
+   "sobre": "Romance de 1948 sobre um pastor negro que vai a Joanesburgo procurar o filho. Lançado no ano em que começou o apartheid."
+  },
+  {
+   "titulo": "Desonra",
+   "autor": "J. M. Coetzee",
+   "nivel": 3,
+   "sobre": "Romance do Nobel sul-africano sobre a África do Sul depois do apartheid. Perturbador e cheio de perguntas morais."
+  }
+ ]
+}

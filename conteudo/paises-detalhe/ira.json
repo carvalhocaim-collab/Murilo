@@ -1,0 +1,103 @@
+{
+ "id": "ira",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Teerã"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 91 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "persa (farsi); também azeri, curdo, árabe, balúchi e outras"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1,65 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "rial"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república islâmica, com um Líder Supremo religioso acima do presidente eleito"
+  }
+ ],
+ "geografia": [
+  "O Irã é um grande planalto cercado de montanhas, como os Zagros a oeste e os Elburz ao norte, onde fica o Damavand, vulcão de mais de 5.600 metros. O centro tem dois grandes desertos, de sal e de areia.",
+  "A água sempre foi o desafio. Há mais de 2.500 anos os persas criaram os qanats, túneis subterrâneos que levam a água das montanhas até as cidades e campos, técnica que se espalhou por vários continentes.",
+  "O país fica entre o Mar Cáspio e o Golfo Pérsico e controla um lado do Estreito de Ormuz, por onde passa uma grande parte do petróleo exportado no mundo. Tem enormes reservas de petróleo e gás."
+ ],
+ "capitulos": [
+  {
+   "titulo": "O Império Persa",
+   "periodo": "c. 550–330 a.C.",
+   "paragrafos": [
+    "Ciro, o Grande, fundou o Império Aquemênida por volta de 550 a.C. Ele se tornou o maior império que o mundo tinha visto, do Egito e da Grécia até a Índia. Ciro ficou conhecido por respeitar religiões locais e por libertar os judeus do exílio na Babilônia.",
+    "Dario I organizou o império em províncias, as satrapias, com estradas, como a Estrada Real, correios e moeda. A capital cerimonial era Persépolis. A religião predominante era o zoroastrismo, que via o mundo como uma luta entre o bem e o mal. As guerras contra as cidades gregas, contadas por Heródoto, terminaram com derrotas persas, e Alexandre, o Grande, conquistou o império em 330 a.C."
+   ]
+  },
+  {
+   "titulo": "Partos, sassânidas e a chegada do islã",
+   "periodo": "247 a.C.–1501",
+   "paragrafos": [
+    "Os partos e depois os sassânidas reconstruíram impérios persas que enfrentaram Roma e Bizâncio por séculos. No século VII os árabes muçulmanos conquistaram a Pérsia. O islã se tornou a religião da maioria, mas a língua e a cultura persas sobreviveram e influenciaram todo o mundo islâmico.",
+    "Poetas como Ferdowsi, que escreveu o Livro dos Reis (Shahnameh) por volta do ano 1000, Rumi e Hafez são lidos até hoje. Sábios persas, como Avicena, médico e filósofo, e o matemático e poeta Omar Khayyam, foram centrais na ciência medieval."
+   ]
+  },
+  {
+   "titulo": "Safávidas, xiismo e a pressão estrangeira",
+   "periodo": "1501–1925",
+   "paragrafos": [
+    "A dinastia safávida, a partir de 1501, fez do islamismo xiita a religião oficial, o que distingue o Irã da maioria sunita do mundo muçulmano até hoje. A capital Isfahan foi uma das cidades mais belas do mundo no século XVII.",
+    "No século XIX a Pérsia ficou espremida entre a Rússia e a Grã-Bretanha, que disputavam a influência sobre o país e arrancaram concessões econômicas. Em 1906 a Revolução Constitucional criou um parlamento. Em 1908 descobriu-se petróleo, explorado por uma empresa britânica."
+   ]
+  },
+  {
+   "titulo": "Os xás Pahlavi e o golpe de 1953",
+   "periodo": "1925–1979",
+   "paragrafos": [
+    "Reza Khan tomou o poder e se tornou xá em 1925, modernizando o país à força. Em 1935 o nome oficial passou de Pérsia para Irã. Seu filho, Mohammad Reza Pahlavi, assumiu em 1941.",
+    "Em 1951 o primeiro-ministro eleito Mohammad Mossadegh nacionalizou o petróleo. Em 1953 um golpe organizado pela CIA americana e pelo serviço secreto britânico o derrubou, fortalecendo o xá. O xá promoveu modernização e direitos para as mulheres, mas governou com uma polícia secreta temida, a Savak, e muita desigualdade."
+   ]
+  },
+  {
+   "titulo": "A Revolução Islâmica",
+   "periodo": "1979–hoje",
+   "paragrafos": [
+    "Em 1979 uma revolução com milhões de pessoas nas ruas, unindo religiosos, estudantes, comunistas e liberais, derrubou o xá. O aiatolá Ruhollah Khomeini voltou do exílio e criou uma república islâmica em que o clérigo xiita tem a palavra final. Os grupos não religiosos foram eliminados, e o véu se tornou obrigatório.",
+    "Ainda em 1979 estudantes ocuparam a embaixada americana e mantiveram reféns por 444 dias, rompendo as relações com os EUA. O Iraque de Saddam invadiu o Irã em 1980, numa guerra de oito anos que matou centenas de milhares.",
+    "Desde então o Irã vive sob sanções por causa do programa nuclear, apoia grupos armados na região e reprime protestos, como os de 2022, após a morte de Mahsa Amini, jovem curda detida pela polícia da moralidade. O movimento ficou conhecido pelo lema Mulher, Vida, Liberdade."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Persépolis",
+   "autor": "Marjane Satrapi",
+   "nivel": 1,
+   "sobre": "Quadrinho autobiográfico de uma menina em Teerã durante a revolução e a guerra com o Iraque. Ótima porta de entrada."
+  },
+  {
+   "titulo": "Lendo Lolita em Teerã",
+   "autor": "Azar Nafisi",
+   "nivel": 2,
+   "sobre": "Memórias de uma professora que reunia alunas em segredo para ler romances proibidos."
+  },
+  {
+   "titulo": "Todos os homens do xá",
+   "autor": "Stephen Kinzer",
+   "nivel": 2,
+   "sobre": "A história do golpe de 1953 contra Mossadegh, escrita como reportagem."
+  },
+  {
+   "titulo": "A History of Modern Iran",
+   "autor": "Ervand Abrahamian",
+   "nivel": 3,
+   "sobre": "O Irã do século XX, de um dos principais historiadores do país. Em inglês."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "china",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Pequim"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 1,41 bilhão (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "mandarim (putonghua) oficial; também cantonês, wu e línguas de minorias como uigur e tibetano"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 9,6 milhões de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "yuan (renminbi)"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "Estado de partido único, dirigido pelo Partido Comunista"
+  }
+ ],
+ "geografia": [
+  "O território chinês desce em degraus de oeste para leste: no oeste, o planalto do Tibete, o mais alto do mundo, e desertos como o Taklamakan e o Gobi; no leste, planícies férteis e o litoral, onde vive a grande maioria da população.",
+  "Dois grandes rios moldaram a civilização: o Amarelo, no norte, chamado de tristeza da China por suas enchentes mortais, e o Yangtzé, o mais longo da Ásia, no centro, onde está a represa das Três Gargantas, a maior usina hidrelétrica do mundo.",
+  "O norte é mais seco e plantava trigo e milhete; o sul é úmido e planta arroz. As montanhas e desertos protegiam a China, mas a fronteira norte, aberta aos povos das estepes, levou à construção das muralhas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Dinastias antigas e a unificação",
+   "periodo": "c. 1600 a.C.–220 d.C.",
+   "paragrafos": [
+    "A dinastia Shang, por volta de 1600 a.C., deixou os registros escritos mais antigos da China, em ossos usados para adivinhação. A escrita chinesa atual descende diretamente deles, o que faz dela uma das escritas em uso contínuo mais antigas do mundo.",
+    "Num período de guerras entre reinos, viveu Confúcio (551–479 a.C.), que ensinou a importância da educação, do respeito à família e do governo pelo exemplo moral. Suas ideias moldaram a China por mais de 2 mil anos. Na mesma época surgiu o taoismo.",
+    "Em 221 a.C. o rei de Qin unificou a China e se proclamou primeiro imperador. Ele padronizou a escrita, as moedas, os pesos e as medidas e foi enterrado com um exército de soldados de terracota. A dinastia Han, que veio depois, consolidou o império e abriu as rotas da Rota da Seda."
+   ]
+  },
+  {
+   "titulo": "O império mais avançado do mundo",
+   "periodo": "220–1644",
+   "paragrafos": [
+    "Durante muitos séculos a China foi a civilização mais rica e tecnologicamente avançada do planeta. Os chineses inventaram o papel, a impressão, a bússola e a pólvora, além da porcelana e do papel-moeda.",
+    "O império era governado por funcionários escolhidos em exames públicos baseados nos clássicos confucianos, um sistema de mérito único no mundo por muito tempo. Na dinastia Song (960–1279) as cidades e o comércio cresceram muito.",
+    "Os mongóis conquistaram a China no século XIII (dinastia Yuan), e foi nesse período que Marco Polo disse ter visitado o país. A dinastia Ming (1368–1644) reconstruiu a Grande Muralha como a conhecemos e enviou as grandes frotas do almirante Zheng He até a África, décadas antes das navegações portuguesas, mas depois parou as expedições."
+   ]
+  },
+  {
+   "titulo": "O século da humilhação",
+   "periodo": "1839–1949",
+   "paragrafos": [
+    "A última dinastia, Qing, de origem manchu, governou de 1644 a 1912. No século XIX a Grã-Bretanha vendia ópio à China para equilibrar o comércio de chá. Quando a China proibiu o ópio, os britânicos fizeram a Primeira Guerra do Ópio (1839–1842), e a China teve de entregar Hong Kong e abrir portos.",
+    "Seguiram-se tratados desiguais com várias potências, a Rebelião Taiping, uma guerra civil que matou talvez 20 milhões de pessoas, e a derrota para o Japão. Em 1912 a dinastia caiu e nasceu a República da China, com Sun Yat-sen.",
+    "A república se fragmentou entre senhores da guerra. Nacionalistas do Kuomintang, liderados por Chiang Kai-shek, e comunistas, liderados por Mao Tsé-Tung, disputaram o país, enquanto o Japão invadia a China (1937–1945), com massacres como o de Nanquim."
+   ]
+  },
+  {
+   "titulo": "A China de Mao",
+   "periodo": "1949–1976",
+   "paragrafos": [
+    "Os comunistas venceram a guerra civil, e Mao proclamou a República Popular da China em 1º de outubro de 1949. Os nacionalistas fugiram para Taiwan, onde existe até hoje um governo separado.",
+    "O Grande Salto Adiante (1958–1962), que tentou industrializar o país à força e coletivizar o campo, causou a maior fome da história: estimativas vão de 15 a mais de 40 milhões de mortos. A Revolução Cultural (1966–1976) mobilizou jovens, os Guardas Vermelhos, contra professores, intelectuais e supostos inimigos, destruindo vidas e patrimônio."
+   ]
+  },
+  {
+   "titulo": "Reforma e nova superpotência",
+   "periodo": "1978–hoje",
+   "paragrafos": [
+    "Depois da morte de Mao, Deng Xiaoping abriu a economia ao mercado e ao investimento estrangeiro a partir de 1978, mantendo o partido único. Em 1989 o exército reprimiu os protestos pela democracia na Praça da Paz Celestial (Tiananmen), com centenas ou milhares de mortos, um tema censurado no país até hoje.",
+    "Nas décadas seguintes a China teve o crescimento econômico mais rápido da história de um grande país e tirou centenas de milhões de pessoas da pobreza extrema. Tornou-se a fábrica do mundo, a maior parceira comercial do Brasil e uma superpotência que disputa com os Estados Unidos.",
+    "Sob Xi Jinping, no poder desde 2012, o controle do partido aumentou, com vigilância digital, repressão em Hong Kong e a detenção em massa de uigures em Xinjiang, denunciada por organizações internacionais."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Viver",
+   "autor": "Yu Hua",
+   "nivel": 1,
+   "sobre": "Romance sobre um homem comum que atravessa a guerra civil, o Grande Salto e a Revolução Cultural. Curto e comovente."
+  },
+  {
+   "titulo": "Cisnes selvagens",
+   "autor": "Jung Chang",
+   "nivel": 2,
+   "sobre": "A história de três gerações de mulheres de uma família chinesa ao longo do século XX."
+  },
+  {
+   "titulo": "Os analectos",
+   "autor": "Confúcio",
+   "nivel": 2,
+   "sobre": "Frases e diálogos do mestre, reunidos por discípulos. Leia aos poucos."
+  },
+  {
+   "titulo": "China: uma nova história",
+   "autor": "John King Fairbank e Merle Goldman",
+   "nivel": 3,
+   "sobre": "Visão geral da China da Antiguidade até hoje, escrita por grandes especialistas."
+  },
+  {
+   "titulo": "Em busca da China moderna",
+   "autor": "Jonathan D. Spence",
+   "nivel": 3,
+   "sobre": "A China dos últimos 400 anos, da dinastia Ming às reformas. Longo e claro."
+  }
+ ]
+}

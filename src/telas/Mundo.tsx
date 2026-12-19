@@ -115,10 +115,53 @@ export function PaisTela({ id }: { id: string }) {
       </header>
       <p className="aviso-pequeno">Escrito pelo Claude e conferido com fontes de referência, ainda a revisar.</p>
 
+      {p.ficha && (
+        <dl className="ficha-pais">
+          {p.ficha.map((f) => (
+            <div key={f.rotulo}>
+              <dt>{f.rotulo}</dt>
+              <dd>{f.valor}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+
+      <nav className="indice-pais" aria-label="Nesta página">
+        <span className="sobretitulo">Nesta página</span>
+        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('porque')?.scrollIntoView(); }}>Por que importa</a>
+        {p.geografia && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('geografia')?.scrollIntoView(); }}>Geografia</a>}
+        {p.capitulos && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('capitulos')?.scrollIntoView(); }}>História em detalhes</a>}
+        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('linha')?.scrollIntoView(); }}>Linha do tempo</a>
+        {p.livros && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('livros')?.scrollIntoView(); }}>Livros</a>}
+        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('cartoes-pais')?.scrollIntoView(); }}>Cartões</a>
+      </nav>
+
       <section className="painel painel-faixa" aria-labelledby="porque">
         <h2 id="porque" className="titulo-secao">Por que importa para o mundo</h2>
         <ul className="lista">{p.porque.map((t, i) => <li key={i}>{t}</li>)}</ul>
       </section>
+
+      {p.geografia && (
+        <section className="painel" aria-labelledby="geografia">
+          <h2 id="geografia" className="titulo-secao">Geografia</h2>
+          {p.geografia.map((t, i) => <p key={i} className="texto-leitura">{t}</p>)}
+        </section>
+      )}
+
+      {p.capitulos && (
+        <section aria-labelledby="capitulos" className="capitulos">
+          <h2 id="capitulos" className="titulo-secao">A história em detalhes</h2>
+          {p.capitulos.map((c, i) => (
+            <article key={c.titulo} className="capitulo">
+              <header>
+                <span className="sobretitulo">Capítulo {i + 1} · {c.periodo}</span>
+                <h3>{c.titulo}</h3>
+              </header>
+              {c.paragrafos.map((t, j) => <p key={j} className="texto-leitura">{t}</p>)}
+            </article>
+          ))}
+        </section>
+      )}
 
       <section aria-labelledby="linha">
         <h2 id="linha" className="titulo-secao">A história em {p.linha.length} momentos</h2>
@@ -155,6 +198,24 @@ export function PaisTela({ id }: { id: string }) {
         <section aria-labelledby="marcos-pais">
           <h2 id="marcos-pais" className="titulo-secao">Momentos marcantes que aconteceram aqui</h2>
           <ListaMarcos lista={marcosAqui} />
+        </section>
+      )}
+
+      {p.livros && (
+        <section className="painel" aria-labelledby="livros">
+          <h2 id="livros" className="titulo-secao">Livros sobre {p.nome}, do mais fácil ao mais difícil</h2>
+          <p className="nota-lateral">Nível 1: leitura gostosa, romance ou relato. Nível 2: história para o público geral. Nível 3: obra densa ou acadêmica. Confira a edição em português antes de comprar.</p>
+          <ol className="lista-livros-pais">
+            {p.livros.map((l) => (
+              <li key={l.titulo}>
+                <span className={`nivel-livro n${l.nivel}`}>Nível {l.nivel}</span>
+                <div>
+                  <strong>{l.titulo}</strong>, <span>{l.autor}</span>
+                  <p>{l.sobre}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </section>
       )}
 

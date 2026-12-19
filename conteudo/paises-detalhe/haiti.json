@@ -1,0 +1,97 @@
+{
+ "id": "haiti",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Porto Príncipe"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 11,7 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "crioulo haitiano e francês"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 27,7 mil km², a parte oeste da ilha de Hispaniola"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "gourde"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república; desde 2021, sem presidente eleito e com instituições em crise"
+  }
+ ],
+ "geografia": [
+  "O Haiti ocupa o terço ocidental da ilha de Hispaniola, no Caribe, que divide com a República Dominicana. É um país muito montanhoso: o nome vem de uma palavra indígena taína que significaria terra de montanhas.",
+  "Na época colonial as florestas foram derrubadas para plantações e, depois, para lenha e carvão. Hoje a cobertura florestal é muito pequena, o que agrava a erosão e as enchentes.",
+  "O país fica na rota dos furacões e sobre falhas geológicas. O terremoto de 12 de janeiro de 2010 destruiu boa parte de Porto Príncipe e matou mais de 200 mil pessoas, segundo as estimativas mais citadas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Taínos e a colônia mais rica do mundo",
+   "periodo": "1492–1789",
+   "paragrafos": [
+    "Colombo desembarcou na ilha em 1492. Os taínos, que viviam ali, foram quase exterminados em poucas décadas por epidemias, massacres e trabalho forçado. A parte oeste da ilha passou à França em 1697 com o nome de Saint-Domingue.",
+    "No século XVIII Saint-Domingue se tornou a colônia mais lucrativa do mundo, produzindo grande parte do açúcar e do café consumidos na Europa. Para isso havia cerca de meio milhão de escravizados, muitos recém-chegados da África, para algumas dezenas de milhares de brancos e pessoas livres de cor. A mortalidade era tão alta que a colônia dependia de novos africanos o tempo todo."
+   ]
+  },
+  {
+   "titulo": "A Revolução Haitiana",
+   "periodo": "1791–1804",
+   "paragrafos": [
+    "Inspirados também pela Revolução Francesa, os escravizados do norte se levantaram em agosto de 1791, depois de uma cerimônia em Bois Caïman. Foi a maior revolta de escravizados da história. Toussaint Louverture, um ex-escravizado, se tornou o principal líder e derrotou tropas espanholas e britânicas.",
+    "A França aboliu a escravidão em 1794, mas Napoleão tentou restabelecê-la e enviou um grande exército em 1802. Toussaint foi capturado e morreu numa prisão na França. Jean-Jacques Dessalines continuou a luta, e os franceses, derrotados e dizimados pela febre amarela, se retiraram.",
+    "Em 1º de janeiro de 1804 nasceu o Haiti, a primeira república governada por pessoas negras e o primeiro país das Américas a abolir a escravidão para sempre. O exemplo apavorou os donos de escravizados de todo o continente, inclusive no Brasil, onde o medo de um novo Haiti influenciou a política do século XIX."
+   ]
+  },
+  {
+   "titulo": "A dívida da independência e o isolamento",
+   "periodo": "1804–1915",
+   "paragrafos": [
+    "As potências escravistas isolaram o novo país. Em 1825, com navios de guerra na costa, a França exigiu uma indenização de 150 milhões de francos para reconhecer a independência, reduzida depois para 90 milhões. O Haiti pagou os antigos senhores pela própria liberdade por décadas, com empréstimos de bancos franceses, o que drenou recursos que poderiam ter ido para escolas e estradas.",
+    "O século XIX teve muitos governos curtos e conflitos internos. A terra foi dividida em pequenas propriedades camponesas, e a elite urbana controlou o comércio e o Estado."
+   ]
+  },
+  {
+   "titulo": "Ocupação americana e os Duvalier",
+   "periodo": "1915–1986",
+   "paragrafos": [
+    "Os Estados Unidos ocuparam o Haiti de 1915 a 1934, controlando as finanças, reescrevendo a Constituição para permitir que estrangeiros comprassem terras e impondo trabalho forçado na construção de estradas. A resistência dos camponeses, os cacos, foi reprimida.",
+    "Em 1957 François Duvalier, o Papa Doc, chegou ao poder e criou uma ditadura com uma milícia temida, os tontons macoutes. Seu filho, Jean-Claude, o Baby Doc, herdou o cargo em 1971 e foi derrubado por protestos em 1986. Milhares de haitianos foram mortos ou fugiram do país."
+   ]
+  },
+  {
+   "titulo": "Democracia frágil, terremoto e gangues",
+   "periodo": "1986–hoje",
+   "paragrafos": [
+    "Jean-Bertrand Aristide, padre ligado aos pobres, foi eleito em 1990, derrubado por um golpe em 1991, restaurado e depois afastado de novo em 2004. A partir de 2004 o Brasil comandou a missão de paz da ONU no Haiti, a MINUSTAH, até 2017. Depois do terremoto de 2010, dezenas de milhares de haitianos migraram para o Brasil.",
+    "Em 2021 o presidente Jovenel Moïse foi assassinado. Desde então gangues armadas dominam grande parte de Porto Príncipe, e milhões de pessoas enfrentam fome e violência. A história do Haiti ajuda a entender como o colonialismo, a dívida e as intervenções estrangeiras pesam até hoje."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O reino deste mundo",
+   "autor": "Alejo Carpentier",
+   "nivel": 1,
+   "sobre": "Romance curto do cubano Carpentier sobre a revolução e os reis haitianos, com o realismo mágico que ele chamava de real maravilhoso."
+  },
+  {
+   "titulo": "Os jacobinos negros",
+   "autor": "C. L. R. James",
+   "nivel": 3,
+   "sobre": "O clássico de 1938 sobre Toussaint Louverture e a revolução. Mostra a revolta como parte da história mundial."
+  },
+  {
+   "titulo": "Haiti: The Aftershocks of History",
+   "autor": "Laurent Dubois",
+   "nivel": 3,
+   "sobre": "História do Haiti desde a independência, explicando a dívida e as intervenções. Em inglês."
+  }
+ ]
+}

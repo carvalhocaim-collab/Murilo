@@ -1,0 +1,113 @@
+{
+ "id": "alemanha",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Berlim"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 84 milhões (2024), a maior da União Europeia"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "alemão"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 357 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal parlamentarista, com 16 estados"
+  }
+ ],
+ "geografia": [
+  "A Alemanha está no centro da Europa e faz fronteira com nove países. Essa posição explica tanto sua força comercial quanto o fato de ter sido palco de tantas guerras.",
+  "O norte é uma grande planície que chega aos mares do Norte e Báltico; o centro tem montanhas médias e florestas, como a Floresta Negra; e o sul sobe até os Alpes, na Baviera. Rios como o Reno, o Elba e o Danúbio são grandes vias de transporte.",
+  "O Vale do Ruhr, com carvão e aço, foi o coração da industrialização alemã. Hoje o país é uma das maiores economias exportadoras do mundo, conhecido pelos carros e máquinas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Tribos germânicas e o Sacro Império",
+   "periodo": "até 1517",
+   "paragrafos": [
+    "Os romanos nunca conquistaram a Germânia além do Reno: em 9 d.C. três legiões foram destruídas na floresta de Teutoburgo. Povos germânicos, como francos, saxões e godos, ocuparam depois boa parte do antigo império.",
+    "Por quase mil anos (962–1806) existiu o Sacro Império Romano-Germânico, uma colcha de centenas de reinos, principados, bispados e cidades livres sob um imperador fraco. Não havia um país chamado Alemanha, mas sim uma língua e uma cultura em comum.",
+    "Por volta de 1450, em Mainz, Johannes Gutenberg desenvolveu a imprensa de tipos móveis, que barateou os livros e espalhou ideias pela Europa com uma rapidez inédita."
+   ]
+  },
+  {
+   "titulo": "Reforma e guerras religiosas",
+   "periodo": "1517–1806",
+   "paragrafos": [
+    "Em 1517 o monge Martinho Lutero criticou a venda de indulgências e iniciou a Reforma Protestante. Graças à imprensa, suas ideias e sua tradução da Bíblia para o alemão se espalharam rapidamente, e a Europa se dividiu entre católicos e protestantes.",
+    "A Guerra dos Trinta Anos (1618–1648), travada principalmente em território alemão, matou uma parte enorme da população em algumas regiões. A Paz de Vestfália, que a encerrou, é vista como o início do sistema de Estados soberanos que ainda organiza o mundo.",
+    "No século XVIII a Prússia, no norte, se tornou uma potência militar. Foi também o século de Kant, de Goethe e de Bach, e Napoleão acabou com o Sacro Império em 1806."
+   ]
+  },
+  {
+   "titulo": "A unificação e o Império Alemão",
+   "periodo": "1815–1918",
+   "paragrafos": [
+    "Depois de Napoleão, cresceu o nacionalismo alemão. A revolução liberal de 1848 fracassou, e a unificação veio de cima, pelas mãos do chanceler prussiano Otto von Bismarck, por meio de três guerras. Em 1871 o rei da Prússia foi proclamado imperador alemão em Versalhes, na França derrotada.",
+    "O novo império se industrializou muito rápido, liderou a química e a eletricidade e criou, com Bismarck, os primeiros seguros sociais do mundo, como aposentadoria e seguro-saúde, em parte para frear os socialistas. A Alemanha também buscou colônias na África, onde cometeu o genocídio dos hererós e namas, na atual Namíbia (1904–1908).",
+    "A rivalidade com as outras potências levou à Primeira Guerra Mundial (1914–1918). A derrota derrubou o imperador."
+   ]
+  },
+  {
+   "titulo": "Weimar, nazismo e Holocausto",
+   "periodo": "1918–1945",
+   "paragrafos": [
+    "A República de Weimar foi a primeira democracia alemã, com uma cultura muito criativa, mas enfrentou o Tratado de Versalhes, a hiperinflação de 1923 e a Grande Depressão. Em 1933 Adolf Hitler, líder do partido nazista, foi nomeado chanceler e em poucos meses transformou o país numa ditadura.",
+    "O regime perseguiu judeus, ciganos (roma e sinti), homossexuais, pessoas com deficiência e opositores. Em 1939 invadiu a Polônia e começou a Segunda Guerra Mundial. No Holocausto, cerca de 6 milhões de judeus foram assassinados de forma sistemática, em fuzilamentos em massa e em campos de extermínio como Auschwitz.",
+    "A guerra terminou com a derrota total da Alemanha em maio de 1945. Líderes nazistas foram julgados no Tribunal de Nuremberg, que ajudou a criar a ideia de crimes contra a humanidade."
+   ]
+  },
+  {
+   "titulo": "Divisão, Muro e reunificação",
+   "periodo": "1945–hoje",
+   "paragrafos": [
+    "O país foi dividido em dois: a Alemanha Ocidental, democrática e capitalista, e a Alemanha Oriental, comunista e ligada à União Soviética. Berlim também foi dividida, e em 1961 o governo oriental construiu um muro para impedir a fuga de seus cidadãos.",
+    "A Alemanha Ocidental teve um milagre econômico e se reconciliou com a França, base da futura União Europeia. Em 9 de novembro de 1989 o Muro de Berlim caiu, e em 3 de outubro de 1990 o país se reunificou.",
+    "A Alemanha de hoje é uma democracia estável que transformou a lembrança do nazismo em política de memória, com memoriais e ensino obrigatório. Também recebeu mais de um milhão de refugiados em 2015 e 2016, e debate o crescimento da extrema direita."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O diário de Anne Frank",
+   "autor": "Anne Frank",
+   "nivel": 1,
+   "sobre": "O diário de uma menina judia alemã escondida em Amsterdã. A forma mais humana de começar a entender o Holocausto."
+  },
+  {
+   "titulo": "Nada de novo no front",
+   "autor": "Erich Maria Remarque",
+   "nivel": 1,
+   "sobre": "Romance de um ex-soldado alemão sobre a Primeira Guerra. Foi queimado pelos nazistas."
+  },
+  {
+   "titulo": "É isto um homem?",
+   "autor": "Primo Levi",
+   "nivel": 2,
+   "sobre": "O testemunho de um químico italiano sobrevivente de Auschwitz. Curto e devastador."
+  },
+  {
+   "titulo": "Eichmann em Jerusalém",
+   "autor": "Hannah Arendt",
+   "nivel": 3,
+   "sobre": "O julgamento de um organizador do Holocausto e a ideia de banalidade do mal. Veja a aula de Arendt antes."
+  },
+  {
+   "titulo": "A chegada do Terceiro Reich",
+   "autor": "Richard J. Evans",
+   "nivel": 3,
+   "sobre": "Como uma democracia virou ditadura em poucos meses. Primeiro volume de uma trilogia."
+  }
+ ]
+}

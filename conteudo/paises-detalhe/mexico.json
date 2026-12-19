@@ -1,0 +1,103 @@
+{
+ "id": "mexico",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Cidade do México"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 130 milhões (2024), o maior país de língua espanhola"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "espanhol e 68 línguas indígenas reconhecidas, como o náuatle e o maia"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1,96 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "peso mexicano"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal presidencialista, com 32 entidades federativas"
+  }
+ ],
+ "geografia": [
+  "O México fica entre os Estados Unidos e a América Central. Duas cordilheiras, a Sierra Madre Ocidental e a Oriental, cercam um planalto central alto, onde está a capital, a mais de 2.200 metros de altitude.",
+  "O norte é seco, com desertos; o sul é tropical e úmido, com florestas na península de Yucatán. Uma faixa de vulcões, como o Popocatépetl, atravessa o país, e os terremotos são frequentes, como o de 1985, que devastou a capital.",
+  "A Cidade do México foi construída sobre o lago onde ficava Tenochtitlán, a capital asteca. Por isso a cidade afunda alguns centímetros por ano, e sofre com falta de água. A fronteira de cerca de 3 mil km com os Estados Unidos é uma das mais atravessadas do mundo."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Olmecas, maias e astecas",
+   "periodo": "c. 1500 a.C.–1519",
+   "paragrafos": [
+    "A Mesoamérica foi um dos poucos lugares do mundo onde a agricultura surgiu de forma independente: ali foram domesticados o milho, o feijão, a abóbora, o tomate, o chocolate e a pimenta. Os olmecas, por volta de 1500 a.C., são considerados a primeira grande civilização da região.",
+    "Os maias, no sul, criaram cidades com pirâmides, uma escrita completa, um calendário preciso e o conceito de zero. Teotihuacán, perto da atual capital, foi uma das maiores cidades do mundo por volta do ano 500.",
+    "Os astecas (ou mexicas) fundaram Tenochtitlán por volta de 1325, numa ilha do lago Texcoco. No início do século XVI ela tinha talvez 200 mil habitantes, mais que a maioria das cidades europeias, e dominava um império que cobrava tributos de muitos povos vizinhos."
+   ]
+  },
+  {
+   "titulo": "A conquista e a Nova Espanha",
+   "periodo": "1519–1810",
+   "paragrafos": [
+    "Hernán Cortés chegou em 1519 com algumas centenas de espanhóis. Conseguiu a aliança de milhares de indígenas inimigos dos astecas, como os tlaxcaltecas, e contou com a tradutora indígena Malinche. A varíola devastou Tenochtitlán, que caiu em 1521.",
+    "A população indígena despencou nas décadas seguintes, por epidemias, guerra e trabalho forçado. A Nova Espanha virou a colônia mais rica do império espanhol, graças à prata de Zacatecas e Guanajuato. Formou-se uma sociedade mestiça, organizada em hierarquias de origem e cor, e a Virgem de Guadalupe tornou-se um símbolo de identidade."
+   ]
+  },
+  {
+   "titulo": "Independência, guerras e a perda do norte",
+   "periodo": "1810–1876",
+   "paragrafos": [
+    "Em 16 de setembro de 1810 o padre Miguel Hidalgo chamou o povo à revolta, o Grito de Dolores. A guerra durou até 1821, quando o México se tornou independente.",
+    "O novo país viveu décadas de instabilidade. O Texas se separou em 1836, e na guerra contra os Estados Unidos (1846–1848) o México perdeu cerca de metade do território, incluindo a Califórnia. Depois, a França impôs um imperador, Maximiliano, derrotado e fuzilado em 1867 pelas forças do presidente Benito Juárez, indígena zapoteca e símbolo do liberalismo mexicano."
+   ]
+  },
+  {
+   "titulo": "A Revolução Mexicana",
+   "periodo": "1876–1940",
+   "paragrafos": [
+    "Porfirio Díaz governou como ditador por mais de 30 anos, modernizando ferrovias e minas, mas concentrando terras nas mãos de poucos. Em 1910 começou a Revolução Mexicana, a primeira grande revolução social do século XX, com líderes populares como Emiliano Zapata, no sul, e Pancho Villa, no norte. Cerca de um milhão de pessoas morreram.",
+    "A Constituição de 1917 trouxe a reforma agrária, direitos trabalhistas e o controle nacional sobre o subsolo, antes até da Revolução Russa. O presidente Lázaro Cárdenas distribuiu terras e nacionalizou o petróleo em 1938. Os muralistas, como Diego Rivera, pintaram a história do povo nas paredes públicas."
+   ]
+  },
+  {
+   "titulo": "O México contemporâneo",
+   "periodo": "1940–hoje",
+   "paragrafos": [
+    "O Partido Revolucionário Institucional (PRI) governou por 71 anos seguidos, num sistema com eleições, mas pouco competitivas. Em 1968 o massacre de estudantes em Tlatelolco, dias antes das Olimpíadas, marcou o país. A democracia plena chegou com a vitória da oposição em 2000.",
+    "Desde 1994 o México tem um acordo de livre comércio com os Estados Unidos e o Canadá, e hoje é um dos maiores exportadores de carros do mundo. Também sofre com a violência ligada aos cartéis do narcotráfico: o país registrou centenas de milhares de homicídios desde 2006, quando o governo declarou guerra às drogas. Em 2024 Claudia Sheinbaum se tornou a primeira mulher presidente."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Pedro Páramo",
+   "autor": "Juan Rulfo",
+   "nivel": 1,
+   "sobre": "Romance curto e misterioso sobre um povoado de mortos, que inspirou García Márquez. Mostra o México rural depois da revolução."
+  },
+  {
+   "titulo": "A visão dos vencidos",
+   "autor": "Miguel León-Portilla",
+   "nivel": 2,
+   "sobre": "A conquista contada a partir de textos indígenas em náuatle."
+  },
+  {
+   "titulo": "O labirinto da solidão",
+   "autor": "Octavio Paz",
+   "nivel": 2,
+   "sobre": "Ensaio do Nobel mexicano sobre a identidade do país. Parecido, em proposta, com Raízes do Brasil."
+  },
+  {
+   "titulo": "A conquista da América: a questão do outro",
+   "autor": "Tzvetan Todorov",
+   "nivel": 2,
+   "sobre": "Como Cortés venceu também pelos signos e pela comunicação."
+  }
+ ]
+}

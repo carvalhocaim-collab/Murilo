@@ -1,0 +1,110 @@
+{
+ "id": "grecia",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Atenas"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 10,4 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "grego"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 132 mil km², com cerca de 6 mil ilhas e ilhotas"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república parlamentar"
+  }
+ ],
+ "geografia": [
+  "A Grécia é feita de montanhas e mar. Cerca de quatro quintos do território são montanhosos, e o litoral é tão recortado, com milhares de ilhas, que quase nenhum lugar fica longe da água.",
+  "Essa geografia ajuda a explicar a história antiga: as montanhas separavam os vales, e por isso os gregos viviam em centenas de cidades-Estado independentes, as pólis, em vez de um só reino. O mar, por outro lado, unia essas cidades pelo comércio e levou colônias gregas da Itália ao Mar Negro.",
+  "O clima mediterrâneo, de verões secos e invernos amenos, favorece a oliveira e a videira, base da alimentação e do comércio desde a Antiguidade. A região tem muitos terremotos, porque fica no encontro de placas tectônicas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Minoicos, micênicos e Homero",
+   "periodo": "c. 3000–700 a.C.",
+   "paragrafos": [
+    "Na ilha de Creta floresceu a civilização minoica, com o grande palácio de Cnossos. No continente vieram os micênicos, guerreiros que usavam uma forma antiga de grego. Por volta de 1200 a.C. esse mundo entrou em colapso, junto com outras civilizações do Mediterrâneo.",
+    "Séculos depois, a Ilíada e a Odisseia, atribuídas a Homero, foram escritas a partir de tradições orais. Os gregos também adaptaram o alfabeto dos fenícios, acrescentando as vogais; dele vêm o alfabeto latino e o cirílico."
+   ]
+  },
+  {
+   "titulo": "A pólis, Atenas e Esparta",
+   "periodo": "c. 700–404 a.C.",
+   "paragrafos": [
+    "Cada pólis tinha suas leis, seus deuses protetores e seu exército de cidadãos. Esparta era uma sociedade militar, sustentada pelo trabalho de servos, os hilotas. Atenas, com as reformas de Sólon e de Clístenes (508 a.C.), criou a democracia: os cidadãos votavam diretamente na assembleia e eram sorteados para cargos.",
+    "Era uma democracia limitada: mulheres, estrangeiros e escravizados, que eram uma grande parte da população, não votavam. Mesmo assim, a ideia de que o povo pode governar a si mesmo nasceu aqui.",
+    "Unidas, as cidades gregas venceram o Império Persa em Maratona (490 a.C.) e Salamina (480 a.C.). Depois Atenas viveu sua era de ouro com Péricles: o Partenon, as tragédias de Sófocles, a história de Heródoto. A rivalidade com Esparta levou à Guerra do Peloponeso (431–404 a.C.), narrada por Tucídides, que Atenas perdeu."
+   ]
+  },
+  {
+   "titulo": "A filosofia e Alexandre",
+   "periodo": "século V–31 a.C.",
+   "paragrafos": [
+    "Sócrates foi condenado à morte em Atenas em 399 a.C. Seu aluno Platão fundou a Academia, e o aluno de Platão, Aristóteles, escreveu sobre lógica, ética, política, biologia e física. Essas três gerações moldaram a filosofia ocidental.",
+    "Aristóteles foi professor de Alexandre, rei da Macedônia, que entre 334 e 323 a.C. conquistou o Império Persa, o Egito e chegou até a Índia. O mundo helenístico que surgiu espalhou a língua e a cultura gregas pelo Oriente. Em Alexandria, no Egito, a grande biblioteca reuniu cientistas como Euclides e Eratóstenes, que calculou a circunferência da Terra.",
+    "Roma conquistou a Grécia no século II a.C., mas absorveu tanto sua cultura que o poeta romano Horácio escreveu que a Grécia conquistada conquistou o seu feroz vencedor."
+   ]
+  },
+  {
+   "titulo": "Bizâncio e os otomanos",
+   "periodo": "330–1821",
+   "paragrafos": [
+    "Quando o imperador Constantino fundou Constantinopla (330), o Império Romano do Oriente, chamado depois de Bizantino, passou a falar grego e a ser cristão ortodoxo. Ele durou mais de mil anos e preservou textos gregos antigos que depois chegaram ao Ocidente.",
+    "Em 1453 os turcos otomanos tomaram Constantinopla. A Grécia ficou sob domínio otomano por quase quatro séculos, mantendo a língua e a Igreja Ortodoxa como base da identidade."
+   ]
+  },
+  {
+   "titulo": "Independência e Grécia moderna",
+   "periodo": "1821–hoje",
+   "paragrafos": [
+    "A guerra de independência começou em 1821 e ganhou apoio da Europa, encantada com a Grécia antiga; o poeta inglês Byron morreu lutando por ela. O reino grego foi reconhecido em 1830 e depois cresceu aos poucos. Em 1923 uma grande troca de populações com a Turquia deslocou mais de um milhão de pessoas.",
+    "No século XX a Grécia sofreu ocupação nazista, uma guerra civil (1946–1949) e uma ditadura militar (1967–1974). Entrou na Comunidade Europeia em 1981. Na crise da dívida, a partir de 2009, o país passou por cortes duros e perdeu cerca de um quarto da sua economia, uma das maiores quedas em tempos de paz num país rico."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Odisseia",
+   "autor": "Homero",
+   "nivel": 1,
+   "sobre": "A volta de Ulisses para casa. Comece por uma adaptação em prosa e depois tente uma tradução em verso, como a de Frederico Lourenço ou a de Trajano Vieira."
+  },
+  {
+   "titulo": "Os gregos",
+   "autor": "H. D. F. Kitto",
+   "nivel": 2,
+   "sobre": "Introdução clássica e bem-humorada sobre como os gregos viviam e pensavam."
+  },
+  {
+   "titulo": "As origens do pensamento grego",
+   "autor": "Jean-Pierre Vernant",
+   "nivel": 2,
+   "sobre": "Livro curto que liga a pólis ao nascimento da filosofia."
+  },
+  {
+   "titulo": "História da Guerra do Peloponeso",
+   "autor": "Tucídides",
+   "nivel": 3,
+   "sobre": "A fonte principal. Leia a Oração Fúnebre de Péricles e o Diálogo dos Mélios primeiro. Veja a aula de Tucídides."
+  },
+  {
+   "titulo": "Histórias",
+   "autor": "Heródoto",
+   "nivel": 3,
+   "sobre": "O primeiro historiador, sobre as Guerras Médicas. Leia por trechos, começando pelo livro VII. Veja a aula de Heródoto."
+  }
+ ]
+}

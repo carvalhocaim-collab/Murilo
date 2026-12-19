@@ -1,0 +1,104 @@
+{
+ "id": "angola",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Luanda"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 37 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "português oficial; umbundu, kimbundu, kikongo, tchokwe e outras línguas bantas"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1,25 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "kwanza"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república presidencialista; o MPLA governa desde a independência"
+  }
+ ],
+ "geografia": [
+  "Angola fica na costa sudoeste da África, de frente para o Brasil do outro lado do Atlântico. Tem uma faixa litorânea seca, que no sul vira o deserto do Namibe, e um grande planalto central, mais fresco e fértil, onde nascem rios que correm para o Congo, o Zambeze e o Atlântico.",
+  "O enclave de Cabinda, separado do resto do país por uma faixa da República Democrática do Congo, concentra boa parte do petróleo. Angola é um dos maiores produtores de petróleo da África e também tem diamantes, que financiaram a guerra civil.",
+  "Luanda, a capital, cresceu muito durante a guerra, quando milhões fugiram do interior, e é uma das maiores cidades de língua portuguesa do mundo."
+ ],
+ "capitulos": [
+  {
+   "titulo": "O Reino do Congo e o Ndongo",
+   "periodo": "até 1575",
+   "paragrafos": [
+    "Antes dos portugueses, povos de língua banta formaram reinos na região. O Reino do Congo, no norte da atual Angola e no Congo, tinha um rei, o manicongo, capital em Mbanza Kongo, impostos e moeda de conchas, os nzimbu.",
+    "Os portugueses chegaram em 1483 com Diogo Cão. O rei do Congo Afonso I se converteu ao cristianismo e trocou cartas com o rei de Portugal, nas quais reclamava que o tráfico de escravizados estava destruindo seu reino. Mais ao sul ficava o Reino do Ndongo, cujo rei tinha o título de ngola, de onde vem o nome Angola."
+   ]
+  },
+  {
+   "titulo": "Luanda e o tráfico para o Brasil",
+   "periodo": "1575–1850",
+   "paragrafos": [
+    "Os portugueses fundaram Luanda em 1576 e transformaram a região numa grande fonte de cativos. Angola foi provavelmente a maior região de embarque de todo o tráfico atlântico, e a maior parte dos escravizados embarcados ali foi para o Brasil.",
+    "A rainha Njinga Mbandi, de Ndongo e Matamba, resistiu aos portugueses por décadas no século XVII, negociando, guerreando e fazendo alianças, inclusive com os holandeses, que ocuparam Luanda entre 1641 e 1648. Uma frota saída do Rio de Janeiro reconquistou Luanda para Portugal, o que mostra o quanto o Brasil e Angola estavam ligados.",
+    "O historiador Luiz Felipe de Alencastro mostrou que a colônia portuguesa funcionava como um sistema no Atlântico Sul, com comerciantes do Rio e de Salvador dominando o tráfico em Luanda. Do kimbundu e do kikongo vieram para o português do Brasil palavras como samba, quitanda, moleque, cafuné e caçula."
+   ]
+  },
+  {
+   "titulo": "A colônia do século XX",
+   "periodo": "1850–1961",
+   "paragrafos": [
+    "Depois do fim do tráfico, Portugal ocupou o interior pela força. Na Conferência de Berlim (1884–1885), as potências europeias reconheceram as fronteiras das colônias africanas, desenhadas sem consultar os africanos.",
+    "Os angolanos foram submetidos a trabalho forçado, impostos e a uma divisão entre indígenas e assimilados, que só eram reconhecidos como cidadãos se adotassem a língua e os costumes portugueses. A partir dos anos 1940, dezenas de milhares de colonos portugueses se mudaram para Angola."
+   ]
+  },
+  {
+   "titulo": "Guerra de independência e guerra civil",
+   "periodo": "1961–2002",
+   "paragrafos": [
+    "A luta armada começou em 1961. Três movimentos lutavam contra Portugal, mas também entre si: o MPLA, de Agostinho Neto, apoiado pela URSS e por Cuba; a FNLA, com base no norte; e a UNITA, de Jonas Savimbi, apoiada pelos EUA e pela África do Sul do apartheid.",
+    "Depois da Revolução dos Cravos em Portugal, Angola ficou independente em 11 de novembro de 1975. O Brasil foi o primeiro país a reconhecer o novo governo. Mas a guerra civil continuou, tornando-se uma das grandes guerras por procuração da Guerra Fria, com tropas cubanas e sul-africanas no país.",
+    "A guerra durou, com pausas, até a morte de Savimbi, em 2002. Estima-se que centenas de milhares morreram, milhões foram deslocados, e o país ficou cheio de minas terrestres."
+   ]
+  },
+  {
+   "titulo": "Petróleo e desigualdade",
+   "periodo": "2002–hoje",
+   "paragrafos": [
+    "Com a paz e a alta do petróleo, Angola cresceu rapidamente e reconstruiu estradas e cidades, com muitos empréstimos da China. Mas a riqueza ficou concentrada: José Eduardo dos Santos governou de 1979 a 2017, e sua família acumulou fortunas, investigadas depois por corrupção.",
+    "João Lourenço, presidente desde 2017, prometeu combater a corrupção. A maioria da população é jovem e muitos vivem na pobreza, apesar da riqueza do subsolo. Os laços culturais com o Brasil, da música à televisão, continuam fortes."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Mayombe",
+   "autor": "Pepetela",
+   "nivel": 1,
+   "sobre": "Romance sobre guerrilheiros do MPLA na floresta, escrito por um escritor que lutou na guerra. Mostra os conflitos dentro do movimento."
+  },
+  {
+   "titulo": "Teoria geral do esquecimento",
+   "autor": "José Eduardo Agualusa",
+   "nivel": 1,
+   "sobre": "Uma portuguesa se tranca num apartamento em Luanda no dia da independência e passa 30 anos ali. Curto e cheio de humor."
+  },
+  {
+   "titulo": "Njinga: a história da rainha guerreira",
+   "autor": "Linda M. Heywood",
+   "nivel": 2,
+   "sobre": "A biografia da rainha que enfrentou os portugueses no século XVII."
+  },
+  {
+   "titulo": "O trato dos viventes",
+   "autor": "Luiz Felipe de Alencastro",
+   "nivel": 3,
+   "sobre": "Mostra que o Brasil colonial se formou fora do Brasil, no Atlântico Sul, ligado a Angola. Clássico da historiografia brasileira."
+  }
+ ]
+}

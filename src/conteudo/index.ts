@@ -78,6 +78,12 @@ export type Pais = {
   aulas: string[];
   leia?: string;
   cartoes: CartaoConteudo[];
+  /** dados rápidos: capital, população, línguas, área… */
+  ficha?: { rotulo: string; valor: string }[];
+  geografia?: string[];
+  capitulos?: { titulo: string; periodo: string; paragrafos: string[] }[];
+  /** livros do mais fácil (1) ao mais difícil (3) */
+  livros?: { titulo: string; autor: string; nivel: 1 | 2 | 3; sobre: string }[];
 };
 
 export type Marco = {

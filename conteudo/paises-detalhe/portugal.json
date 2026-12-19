@@ -1,0 +1,104 @@
+{
+ "id": "portugal",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Lisboa"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 10,6 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "português e, numa pequena região, o mirandês"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 92 mil km², com os arquipélagos dos Açores e da Madeira"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república semipresidencialista, na União Europeia desde 1986"
+  }
+ ],
+ "geografia": [
+  "Portugal fica no extremo oeste da Península Ibérica, de frente para o Atlântico. O rio Tejo divide o país em duas partes: o norte, montanhoso, chuvoso e de pequenas propriedades, e o sul, com planícies quentes e secas como o Alentejo, de grandes propriedades.",
+  "Os arquipélagos dos Açores e da Madeira, no meio do Atlântico, foram ocupados pelos portugueses no século XV e serviram de laboratório para o que viria depois: na Madeira começou o cultivo de cana com trabalho escravizado que seria levado ao Brasil.",
+  "A posição virada para o mar, sem saída terrestre a não ser pela Espanha, ajuda a explicar por que um país pequeno apostou na navegação. As correntes e os ventos do Atlântico, conhecidos aos poucos pelos pilotos, eram o verdadeiro mapa da expansão."
+ ],
+ "capitulos": [
+  {
+   "titulo": "De condado a reino",
+   "periodo": "séculos IX–XIV",
+   "paragrafos": [
+    "A península foi romana e depois visigoda, e a partir de 711 quase toda muçulmana. No norte cristão, o Condado Portucalense ganhou força durante as guerras contra os muçulmanos. D. Afonso Henriques se declarou rei e foi reconhecido por Castela em 1143; Lisboa foi tomada em 1147.",
+    "Em 1249 os portugueses conquistaram o Algarve, e as fronteiras ficaram quase iguais às de hoje, entre as mais antigas da Europa. Na crise de 1383–1385, a vitória em Aljubarrota contra Castela confirmou a independência e levou ao trono a dinastia de Avis, ligada a comerciantes de Lisboa e do Porto."
+   ]
+  },
+  {
+   "titulo": "Os descobrimentos e o primeiro império global",
+   "periodo": "1415–1580",
+   "paragrafos": [
+    "A conquista de Ceuta, no norte da África, em 1415, abriu a expansão. Navegando pela costa africana, os portugueses chegaram ao Cabo da Boa Esperança com Bartolomeu Dias (1488) e à Índia com Vasco da Gama (1498). Pedro Álvares Cabral chegou ao Brasil em 1500.",
+    "Portugal montou uma rede de fortalezas e feitorias da África ao Japão, controlando rotas de especiarias, ouro e pessoas. Também foi pioneiro no tráfico atlântico de africanos escravizados, que ganhou escala com o açúcar das ilhas e do Brasil.",
+    "Em 1578 o jovem rei D. Sebastião morreu na batalha de Alcácer-Quibir, no Marrocos, sem herdeiros. Em 1580 Filipe II da Espanha assumiu a coroa, e por 60 anos os dois reinos tiveram o mesmo rei. Nasceu daí o sebastianismo, a crença na volta do rei perdido."
+   ]
+  },
+  {
+   "titulo": "Restauração, ouro do Brasil e terremoto",
+   "periodo": "1640–1807",
+   "paragrafos": [
+    "Em 1640 os portugueses restauraram a independência com D. João IV, da casa de Bragança. Para enfrentar a Espanha, Portugal se aproximou da Inglaterra, uma aliança que marcaria séculos, como no Tratado de Methuen (1703), que trocava vinho português por tecidos ingleses.",
+    "O ouro de Minas Gerais encheu os cofres no século XVIII, mas boa parte acabou indo pagar importações inglesas. Em 1755 um terremoto seguido de tsunami e incêndio destruiu Lisboa. O Marquês de Pombal reconstruiu a cidade com ruas planejadas, expulsou os jesuítas (1759) e reformou o Estado com mão de ferro. O desastre também provocou um grande debate filosófico na Europa sobre o mal e a Providência."
+   ]
+  },
+  {
+   "titulo": "Corte no Rio, monarquia liberal e ditadura",
+   "periodo": "1807–1974",
+   "paragrafos": [
+    "Com a invasão francesa de 1807, a corte se mudou para o Rio de Janeiro, caso único de uma metrópole governada a partir da colônia. A Revolução Liberal do Porto (1820) exigiu a volta do rei e uma constituição; pouco depois o Brasil se tornou independente.",
+    "O século XIX teve guerras civis entre liberais e absolutistas e uma economia fraca. A república foi proclamada em 1910, mas foi instável, e em 1926 um golpe militar abriu caminho para António de Oliveira Salazar. O Estado Novo português (1933–1974) foi uma ditadura com polícia política, censura e o lema Deus, Pátria e Família.",
+    "Enquanto outras potências deixavam suas colônias, Salazar insistiu em mantê-las. De 1961 a 1974 Portugal travou guerras em Angola, Guiné-Bissau e Moçambique, que custaram muitas vidas e empurraram muitos jovens à emigração."
+   ]
+  },
+  {
+   "titulo": "A Revolução dos Cravos e a democracia",
+   "periodo": "1974–hoje",
+   "paragrafos": [
+    "Em 25 de abril de 1974 capitães cansados da guerra derrubaram a ditadura quase sem violência, e a população colocou cravos nos canos das armas. As colônias africanas ficaram independentes em 1975, e centenas de milhares de portugueses voltaram da África.",
+    "A Constituição de 1976 instalou a democracia. Portugal entrou na Comunidade Europeia em 1986 e adotou o euro. Hoje é um país de emigração e imigração ao mesmo tempo: muitos portugueses vivem fora, e os brasileiros são a maior comunidade estrangeira no país."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Ensaio sobre a cegueira",
+   "autor": "José Saramago",
+   "nivel": 1,
+   "sobre": "Romance do único Nobel de Literatura em língua portuguesa. Não é sobre a história do país, mas é a porta de entrada para Saramago; depois leia O ano da morte de Ricardo Reis, ambientado na Lisboa de Salazar."
+  },
+  {
+   "titulo": "História concisa de Portugal",
+   "autor": "José Hermano Saraiva",
+   "nivel": 2,
+   "sobre": "Visão geral curta, escrita por um divulgador muito conhecido em Portugal."
+  },
+  {
+   "titulo": "O império marítimo português, 1415–1825",
+   "autor": "Charles R. Boxer",
+   "nivel": 3,
+   "sobre": "Clássico sobre como funcionava o império, da Ásia ao Brasil, inclusive o racismo e o tráfico."
+  },
+  {
+   "titulo": "Os Lusíadas",
+   "autor": "Luís de Camões",
+   "nivel": 3,
+   "sobre": "O poema épico de 1572 sobre a viagem de Vasco da Gama. Leia uma edição comentada, por trechos."
+  }
+ ]
+}

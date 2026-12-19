@@ -23,6 +23,21 @@ const paises = ler('conteudo/paises').map(({ f, d }) => {
 });
 const idsPaises = new Set(paises.map((p) => p.id));
 
+// Detalhes de cada país (ficha, geografia, história em capítulos e livros), em arquivos separados.
+for (const { f, d } of ler('conteudo/paises-detalhe')) {
+  const p = paises.find((x) => x.id === d.id);
+  if (!p) throw new Error(`${f}: país sem página ${d.id}`);
+  for (const k of ['ficha', 'geografia', 'capitulos', 'livros']) if (d[k] === undefined) throw new Error(`${f}: falta "${k}"`);
+  for (const l of d.livros) {
+    if (!l.titulo || !l.autor || !l.sobre || ![1, 2, 3].includes(l.nivel)) throw new Error(`${f}: livro incompleto ${l.titulo}`);
+  }
+  for (const c of d.capitulos) if (!c.titulo || !c.periodo || !c.paragrafos?.length) throw new Error(`${f}: capítulo incompleto ${c.titulo}`);
+  d.livros.sort((a, b) => a.nivel - b.nivel);
+  Object.assign(p, { ficha: d.ficha, geografia: d.geografia, capitulos: d.capitulos, livros: d.livros });
+}
+const semDetalhe = paises.filter((p) => !p.capitulos).map((p) => p.id);
+if (semDetalhe.length) console.warn(`Sem detalhes ainda: ${semDetalhe.join(', ')}`);
+
 const marcos = ler('conteudo/marcos').flatMap(({ f, d }) =>
   d.map((m) => {
     for (const k of ['id', 'ano', 'data', 'titulo', 'texto', 'porque', 'areas', 'paises'])

@@ -97,6 +97,100 @@
      "frente": "Que modelo a África do Sul deu ao mundo para lidar com crimes do passado?",
      "verso": "A Comissão da Verdade e Reconciliação (1996)."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "três capitais: Pretória (governo), Cidade do Cabo (Parlamento) e Bloemfontein (Justiça)"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 63 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "12 línguas oficiais, entre elas zulu, xhosa, africâner, inglês e a língua de sinais"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1,22 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "rand"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república parlamentar; o presidente é eleito pelo Parlamento"
+    }
+   ],
+   "geografia": [
+    "A África do Sul ocupa o extremo sul do continente, entre os oceanos Atlântico e Índico, que se encontram perto do Cabo das Agulhas. O interior é um grande planalto, o Highveld, separado do litoral por uma escarpa de montanhas, como os Drakensberg.",
+    "O clima vai do mediterrâneo na região da Cidade do Cabo, com vinhedos, ao semiárido do Karoo e às savanas do nordeste, onde fica o Parque Kruger. O país tem enorme biodiversidade, e a região do Cabo tem uma flora única, o fynbos.",
+    "O subsolo é riquíssimo: a descoberta de diamantes (1867) e de ouro (1886), em Witwatersrand, onde nasceu Joanesburgo, mudou a história do país e do mundo. A África do Sul ainda é grande produtora de platina, ouro e carvão."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Berço da humanidade e primeiros povos",
+     "periodo": "até 1652",
+     "paragrafos": [
+      "Na região foram encontrados alguns dos fósseis mais importantes da evolução humana, por isso uma área perto de Joanesburgo é chamada de Berço da Humanidade. Na caverna de Blombos foram achados objetos gravados com mais de 70 mil anos, entre os sinais mais antigos de pensamento simbólico.",
+      "Os povos san, caçadores-coletores, e os khoikhoi, pastores, viviam ali havia milhares de anos. Povos de língua banta, como os ancestrais dos zulus e xhosas, chegaram ao leste e ao norte nos primeiros séculos da nossa era, com agricultura e ferro. Mapungubwe, no norte, foi um reino com ouro e comércio com a costa do Índico por volta de 1200."
+     ]
+    },
+    {
+     "titulo": "Colonos holandeses e britânicos",
+     "periodo": "1652–1910",
+     "paragrafos": [
+      "Em 1652 a Companhia Holandesa das Índias Orientais fundou a Cidade do Cabo como posto de abastecimento de navios. Os colonos, chamados de bôeres ou africâneres, tomaram terras dos khoikhoi e trouxeram escravizados da Ásia e da África.",
+      "Os britânicos tomaram o Cabo no início do século XIX e aboliram a escravidão em 1834. Muitos bôeres migraram para o interior, no Grande Trek, e fundaram repúblicas próprias, entrando em choque com reinos africanos. O Reino Zulu, que tinha se fortalecido com o rei Shaka, foi derrotado pelos britânicos em 1879, depois de vencê-los na batalha de Isandlwana.",
+      "Com o ouro, os britânicos entraram em guerra com as repúblicas bôeres (1899–1902) e usaram campos de concentração onde morreram dezenas de milhares de mulheres e crianças bôeres e africanas. Em 1910 nasceu a União Sul-Africana, governada pela minoria branca."
+     ]
+    },
+    {
+     "titulo": "Segregação e apartheid",
+     "periodo": "1910–1990",
+     "paragrafos": [
+      "A Lei de Terras de 1913 reservou aos africanos negros, a grande maioria da população, apenas cerca de 7% das terras, depois ampliados para 13%. Em 1912 foi fundado o Congresso Nacional Africano (ANC) para lutar por direitos.",
+      "Em 1948 o Partido Nacional, africâner, criou o apartheid, que quer dizer separação: cada pessoa era classificada por raça, casamentos mistos foram proibidos, bairros, escolas, praias e ônibus foram separados, e os negros precisavam de passes para circular nas cidades. Milhões foram removidos à força para os bantustões.",
+      "Em 1960 a polícia matou 69 manifestantes em Sharpeville, e o ANC foi proibido. Nelson Mandela foi condenado à prisão perpétua em 1964. Em 1976 estudantes de Soweto protestaram contra o ensino obrigatório em africâner, e centenas foram mortos na repressão. Sanções internacionais, boicotes, greves e revoltas nos bairros negros isolaram o regime nos anos 1980."
+     ]
+    },
+    {
+     "titulo": "Mandela e a nação arco-íris",
+     "periodo": "1990–hoje",
+     "paragrafos": [
+      "Em 1990 o presidente F. W. de Klerk legalizou o ANC e libertou Mandela, depois de 27 anos preso. Os dois negociaram o fim do apartheid e ganharam juntos o Nobel da Paz em 1993. Em abril de 1994, nas primeiras eleições com voto de todos, Mandela foi eleito presidente.",
+      "A Comissão da Verdade e Reconciliação, presidida pelo arcebispo Desmond Tutu, ouviu vítimas e ofereceu anistia a quem confessasse crimes políticos por completo, um modelo estudado no mundo todo. A Constituição de 1996 está entre as mais avançadas em direitos.",
+      "Mas as marcas do apartheid continuam: a África do Sul está entre os países mais desiguais do mundo, com desemprego muito alto, violência e problemas de energia. O ANC perdeu a maioria absoluta pela primeira vez em 2024 e passou a governar em coalizão."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Nascido do crime",
+     "autor": "Trevor Noah",
+     "nivel": 1,
+     "sobre": "Memórias engraçadas e duras de um menino filho de mãe negra e pai branco, nascido quando isso era crime no apartheid."
+    },
+    {
+     "titulo": "Longa caminhada até a liberdade",
+     "autor": "Nelson Mandela",
+     "nivel": 2,
+     "sobre": "A autobiografia de Mandela, da infância à presidência. Longa, mas fácil de ler."
+    },
+    {
+     "titulo": "Chora, terra amada",
+     "autor": "Alan Paton",
+     "nivel": 2,
+     "sobre": "Romance de 1948 sobre um pastor negro que vai a Joanesburgo procurar o filho. Lançado no ano em que começou o apartheid."
+    },
+    {
+     "titulo": "Desonra",
+     "autor": "J. M. Coetzee",
+     "nivel": 3,
+     "sobre": "Romance do Nobel sul-africano sobre a África do Sul depois do apartheid. Perturbador e cheio de perguntas morais."
+    }
    ]
   },
   {
@@ -208,6 +302,116 @@
      "frente": "O que simboliza a queda do Muro de Berlim (1989)?",
      "verso": "O fim da Guerra Fria."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Berlim"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 84 milhões (2024), a maior da União Europeia"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "alemão"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 357 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal parlamentarista, com 16 estados"
+    }
+   ],
+   "geografia": [
+    "A Alemanha está no centro da Europa e faz fronteira com nove países. Essa posição explica tanto sua força comercial quanto o fato de ter sido palco de tantas guerras.",
+    "O norte é uma grande planície que chega aos mares do Norte e Báltico; o centro tem montanhas médias e florestas, como a Floresta Negra; e o sul sobe até os Alpes, na Baviera. Rios como o Reno, o Elba e o Danúbio são grandes vias de transporte.",
+    "O Vale do Ruhr, com carvão e aço, foi o coração da industrialização alemã. Hoje o país é uma das maiores economias exportadoras do mundo, conhecido pelos carros e máquinas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Tribos germânicas e o Sacro Império",
+     "periodo": "até 1517",
+     "paragrafos": [
+      "Os romanos nunca conquistaram a Germânia além do Reno: em 9 d.C. três legiões foram destruídas na floresta de Teutoburgo. Povos germânicos, como francos, saxões e godos, ocuparam depois boa parte do antigo império.",
+      "Por quase mil anos (962–1806) existiu o Sacro Império Romano-Germânico, uma colcha de centenas de reinos, principados, bispados e cidades livres sob um imperador fraco. Não havia um país chamado Alemanha, mas sim uma língua e uma cultura em comum.",
+      "Por volta de 1450, em Mainz, Johannes Gutenberg desenvolveu a imprensa de tipos móveis, que barateou os livros e espalhou ideias pela Europa com uma rapidez inédita."
+     ]
+    },
+    {
+     "titulo": "Reforma e guerras religiosas",
+     "periodo": "1517–1806",
+     "paragrafos": [
+      "Em 1517 o monge Martinho Lutero criticou a venda de indulgências e iniciou a Reforma Protestante. Graças à imprensa, suas ideias e sua tradução da Bíblia para o alemão se espalharam rapidamente, e a Europa se dividiu entre católicos e protestantes.",
+      "A Guerra dos Trinta Anos (1618–1648), travada principalmente em território alemão, matou uma parte enorme da população em algumas regiões. A Paz de Vestfália, que a encerrou, é vista como o início do sistema de Estados soberanos que ainda organiza o mundo.",
+      "No século XVIII a Prússia, no norte, se tornou uma potência militar. Foi também o século de Kant, de Goethe e de Bach, e Napoleão acabou com o Sacro Império em 1806."
+     ]
+    },
+    {
+     "titulo": "A unificação e o Império Alemão",
+     "periodo": "1815–1918",
+     "paragrafos": [
+      "Depois de Napoleão, cresceu o nacionalismo alemão. A revolução liberal de 1848 fracassou, e a unificação veio de cima, pelas mãos do chanceler prussiano Otto von Bismarck, por meio de três guerras. Em 1871 o rei da Prússia foi proclamado imperador alemão em Versalhes, na França derrotada.",
+      "O novo império se industrializou muito rápido, liderou a química e a eletricidade e criou, com Bismarck, os primeiros seguros sociais do mundo, como aposentadoria e seguro-saúde, em parte para frear os socialistas. A Alemanha também buscou colônias na África, onde cometeu o genocídio dos hererós e namas, na atual Namíbia (1904–1908).",
+      "A rivalidade com as outras potências levou à Primeira Guerra Mundial (1914–1918). A derrota derrubou o imperador."
+     ]
+    },
+    {
+     "titulo": "Weimar, nazismo e Holocausto",
+     "periodo": "1918–1945",
+     "paragrafos": [
+      "A República de Weimar foi a primeira democracia alemã, com uma cultura muito criativa, mas enfrentou o Tratado de Versalhes, a hiperinflação de 1923 e a Grande Depressão. Em 1933 Adolf Hitler, líder do partido nazista, foi nomeado chanceler e em poucos meses transformou o país numa ditadura.",
+      "O regime perseguiu judeus, ciganos (roma e sinti), homossexuais, pessoas com deficiência e opositores. Em 1939 invadiu a Polônia e começou a Segunda Guerra Mundial. No Holocausto, cerca de 6 milhões de judeus foram assassinados de forma sistemática, em fuzilamentos em massa e em campos de extermínio como Auschwitz.",
+      "A guerra terminou com a derrota total da Alemanha em maio de 1945. Líderes nazistas foram julgados no Tribunal de Nuremberg, que ajudou a criar a ideia de crimes contra a humanidade."
+     ]
+    },
+    {
+     "titulo": "Divisão, Muro e reunificação",
+     "periodo": "1945–hoje",
+     "paragrafos": [
+      "O país foi dividido em dois: a Alemanha Ocidental, democrática e capitalista, e a Alemanha Oriental, comunista e ligada à União Soviética. Berlim também foi dividida, e em 1961 o governo oriental construiu um muro para impedir a fuga de seus cidadãos.",
+      "A Alemanha Ocidental teve um milagre econômico e se reconciliou com a França, base da futura União Europeia. Em 9 de novembro de 1989 o Muro de Berlim caiu, e em 3 de outubro de 1990 o país se reunificou.",
+      "A Alemanha de hoje é uma democracia estável que transformou a lembrança do nazismo em política de memória, com memoriais e ensino obrigatório. Também recebeu mais de um milhão de refugiados em 2015 e 2016, e debate o crescimento da extrema direita."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O diário de Anne Frank",
+     "autor": "Anne Frank",
+     "nivel": 1,
+     "sobre": "O diário de uma menina judia alemã escondida em Amsterdã. A forma mais humana de começar a entender o Holocausto."
+    },
+    {
+     "titulo": "Nada de novo no front",
+     "autor": "Erich Maria Remarque",
+     "nivel": 1,
+     "sobre": "Romance de um ex-soldado alemão sobre a Primeira Guerra. Foi queimado pelos nazistas."
+    },
+    {
+     "titulo": "É isto um homem?",
+     "autor": "Primo Levi",
+     "nivel": 2,
+     "sobre": "O testemunho de um químico italiano sobrevivente de Auschwitz. Curto e devastador."
+    },
+    {
+     "titulo": "Eichmann em Jerusalém",
+     "autor": "Hannah Arendt",
+     "nivel": 3,
+     "sobre": "O julgamento de um organizador do Holocausto e a ideia de banalidade do mal. Veja a aula de Arendt antes."
+    },
+    {
+     "titulo": "A chegada do Terceiro Reich",
+     "autor": "Richard J. Evans",
+     "nivel": 3,
+     "sobre": "Como uma democracia virou ditadura em poucos meses. Primeiro volume de uma trilogia."
+    }
    ]
   },
   {
@@ -298,6 +502,107 @@
      "nivel": 1,
      "frente": "Quando Angola ficou independente?",
      "verso": "Em 11 de novembro de 1975."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Luanda"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 37 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "português oficial; umbundu, kimbundu, kikongo, tchokwe e outras línguas bantas"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1,25 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "kwanza"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república presidencialista; o MPLA governa desde a independência"
+    }
+   ],
+   "geografia": [
+    "Angola fica na costa sudoeste da África, de frente para o Brasil do outro lado do Atlântico. Tem uma faixa litorânea seca, que no sul vira o deserto do Namibe, e um grande planalto central, mais fresco e fértil, onde nascem rios que correm para o Congo, o Zambeze e o Atlântico.",
+    "O enclave de Cabinda, separado do resto do país por uma faixa da República Democrática do Congo, concentra boa parte do petróleo. Angola é um dos maiores produtores de petróleo da África e também tem diamantes, que financiaram a guerra civil.",
+    "Luanda, a capital, cresceu muito durante a guerra, quando milhões fugiram do interior, e é uma das maiores cidades de língua portuguesa do mundo."
+   ],
+   "capitulos": [
+    {
+     "titulo": "O Reino do Congo e o Ndongo",
+     "periodo": "até 1575",
+     "paragrafos": [
+      "Antes dos portugueses, povos de língua banta formaram reinos na região. O Reino do Congo, no norte da atual Angola e no Congo, tinha um rei, o manicongo, capital em Mbanza Kongo, impostos e moeda de conchas, os nzimbu.",
+      "Os portugueses chegaram em 1483 com Diogo Cão. O rei do Congo Afonso I se converteu ao cristianismo e trocou cartas com o rei de Portugal, nas quais reclamava que o tráfico de escravizados estava destruindo seu reino. Mais ao sul ficava o Reino do Ndongo, cujo rei tinha o título de ngola, de onde vem o nome Angola."
+     ]
+    },
+    {
+     "titulo": "Luanda e o tráfico para o Brasil",
+     "periodo": "1575–1850",
+     "paragrafos": [
+      "Os portugueses fundaram Luanda em 1576 e transformaram a região numa grande fonte de cativos. Angola foi provavelmente a maior região de embarque de todo o tráfico atlântico, e a maior parte dos escravizados embarcados ali foi para o Brasil.",
+      "A rainha Njinga Mbandi, de Ndongo e Matamba, resistiu aos portugueses por décadas no século XVII, negociando, guerreando e fazendo alianças, inclusive com os holandeses, que ocuparam Luanda entre 1641 e 1648. Uma frota saída do Rio de Janeiro reconquistou Luanda para Portugal, o que mostra o quanto o Brasil e Angola estavam ligados.",
+      "O historiador Luiz Felipe de Alencastro mostrou que a colônia portuguesa funcionava como um sistema no Atlântico Sul, com comerciantes do Rio e de Salvador dominando o tráfico em Luanda. Do kimbundu e do kikongo vieram para o português do Brasil palavras como samba, quitanda, moleque, cafuné e caçula."
+     ]
+    },
+    {
+     "titulo": "A colônia do século XX",
+     "periodo": "1850–1961",
+     "paragrafos": [
+      "Depois do fim do tráfico, Portugal ocupou o interior pela força. Na Conferência de Berlim (1884–1885), as potências europeias reconheceram as fronteiras das colônias africanas, desenhadas sem consultar os africanos.",
+      "Os angolanos foram submetidos a trabalho forçado, impostos e a uma divisão entre indígenas e assimilados, que só eram reconhecidos como cidadãos se adotassem a língua e os costumes portugueses. A partir dos anos 1940, dezenas de milhares de colonos portugueses se mudaram para Angola."
+     ]
+    },
+    {
+     "titulo": "Guerra de independência e guerra civil",
+     "periodo": "1961–2002",
+     "paragrafos": [
+      "A luta armada começou em 1961. Três movimentos lutavam contra Portugal, mas também entre si: o MPLA, de Agostinho Neto, apoiado pela URSS e por Cuba; a FNLA, com base no norte; e a UNITA, de Jonas Savimbi, apoiada pelos EUA e pela África do Sul do apartheid.",
+      "Depois da Revolução dos Cravos em Portugal, Angola ficou independente em 11 de novembro de 1975. O Brasil foi o primeiro país a reconhecer o novo governo. Mas a guerra civil continuou, tornando-se uma das grandes guerras por procuração da Guerra Fria, com tropas cubanas e sul-africanas no país.",
+      "A guerra durou, com pausas, até a morte de Savimbi, em 2002. Estima-se que centenas de milhares morreram, milhões foram deslocados, e o país ficou cheio de minas terrestres."
+     ]
+    },
+    {
+     "titulo": "Petróleo e desigualdade",
+     "periodo": "2002–hoje",
+     "paragrafos": [
+      "Com a paz e a alta do petróleo, Angola cresceu rapidamente e reconstruiu estradas e cidades, com muitos empréstimos da China. Mas a riqueza ficou concentrada: José Eduardo dos Santos governou de 1979 a 2017, e sua família acumulou fortunas, investigadas depois por corrupção.",
+      "João Lourenço, presidente desde 2017, prometeu combater a corrupção. A maioria da população é jovem e muitos vivem na pobreza, apesar da riqueza do subsolo. Os laços culturais com o Brasil, da música à televisão, continuam fortes."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Mayombe",
+     "autor": "Pepetela",
+     "nivel": 1,
+     "sobre": "Romance sobre guerrilheiros do MPLA na floresta, escrito por um escritor que lutou na guerra. Mostra os conflitos dentro do movimento."
+    },
+    {
+     "titulo": "Teoria geral do esquecimento",
+     "autor": "José Eduardo Agualusa",
+     "nivel": 1,
+     "sobre": "Uma portuguesa se tranca num apartamento em Luanda no dia da independência e passa 30 anos ali. Curto e cheio de humor."
+    },
+    {
+     "titulo": "Njinga: a história da rainha guerreira",
+     "autor": "Linda M. Heywood",
+     "nivel": 2,
+     "sobre": "A biografia da rainha que enfrentou os portugueses no século XVII."
+    },
+    {
+     "titulo": "O trato dos viventes",
+     "autor": "Luiz Felipe de Alencastro",
+     "nivel": 3,
+     "sobre": "Mostra que o Brasil colonial se formou fora do Brasil, no Atlântico Sul, ligado a Angola. Clássico da historiografia brasileira."
     }
    ]
   },
@@ -399,6 +704,107 @@
      "nivel": 1,
      "frente": "O que foi o Julgamento das Juntas (1985)?",
      "verso": "A condenação dos comandantes da ditadura por tribunais civis, marco da justiça de transição."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Buenos Aires"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 46 milhões (2022)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "espanhol"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 2,78 milhões de km², o 8º maior país do mundo"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "peso argentino"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal presidencialista, com 23 províncias e a Cidade Autônoma de Buenos Aires"
+    }
+   ],
+   "geografia": [
+    "A Argentina se estende por mais de 3.500 km de norte a sul, do clima subtropical ao frio da Patagônia e da Terra do Fogo, perto da Antártida. A oeste ficam os Andes, com o Aconcágua, o ponto mais alto das Américas, com quase 7 mil metros.",
+    "No centro estão os Pampas, planícies de solo muito fértil, ideais para gado e grãos. Elas fizeram da Argentina um dos maiores exportadores de carne, soja e trigo do mundo. O rio da Prata, na foz dos rios Paraná e Uruguai, é a porta de entrada da capital.",
+    "Cerca de um terço da população vive na Grande Buenos Aires. Na fronteira com o Brasil e o Paraguai ficam as Cataratas do Iguaçu."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Povos originários e colônia",
+     "periodo": "até 1810",
+     "paragrafos": [
+      "Antes dos europeus, o noroeste fazia parte da área de influência inca, os guaranis viviam no nordeste, e povos caçadores e coletores ocupavam os Pampas e a Patagônia.",
+      "A colonização espanhola começou pelo noroeste, ligado às minas de Potosí. Buenos Aires, fundada de vez em 1580, foi por muito tempo uma cidade periférica, que vivia em parte do contrabando. Em 1776 virou capital do Vice-Reino do Rio da Prata."
+     ]
+    },
+    {
+     "titulo": "Independência e guerras civis",
+     "periodo": "1810–1880",
+     "paragrafos": [
+      "Em maio de 1810, aproveitando a crise da Espanha invadida por Napoleão, Buenos Aires formou uma junta de governo. A independência foi declarada em 1816, e José de San Martín atravessou os Andes para libertar o Chile e o Peru.",
+      "Seguiram décadas de guerras entre unitários, que queriam um governo centralizado em Buenos Aires, e federalistas, ligados aos caudilhos das províncias. Juan Manuel de Rosas governou com mão de ferro entre 1829 e 1852. Domingo Sarmiento, que depois foi presidente, escreveu Facundo, opondo civilização e barbárie. A Constituição veio em 1853.",
+      "Com Brasil e Uruguai, a Argentina lutou na Guerra do Paraguai (1864–1870). Na década de 1870 a chamada Conquista do Deserto tomou as terras indígenas dos Pampas e da Patagônia, com massacres e deslocamentos."
+     ]
+    },
+    {
+     "titulo": "Imigração e riqueza",
+     "periodo": "1880–1930",
+     "paragrafos": [
+      "Entre 1880 e 1930 a Argentina recebeu milhões de imigrantes, sobretudo italianos e espanhóis; em alguns momentos, uma grande parte dos moradores de Buenos Aires tinha nascido fora do país. Exportando carne e trigo para a Europa, o país esteve por volta de 1900 entre os de maior renda por habitante do mundo.",
+      "Buenos Aires se modernizou com metrô, teatros e o tango, nascido nos bairros pobres do porto. O voto secreto e obrigatório para homens veio em 1912."
+     ]
+    },
+    {
+     "titulo": "Perón, golpes e ditadura",
+     "periodo": "1930–1983",
+     "paragrafos": [
+      "Em 1930 aconteceu o primeiro de vários golpes militares do século. Juan Domingo Perón, eleito em 1946, ampliou direitos trabalhistas, nacionalizou empresas e criou o peronismo, movimento que até hoje divide o país. Sua esposa, Eva Perón, era muito popular entre os pobres. O voto feminino veio em 1947. Perón foi derrubado em 1955.",
+      "A ditadura de 1976 a 1983 foi a mais violenta da história argentina. Os militares sequestraram, torturaram e fizeram desaparecer milhares de pessoas, muitas jogadas ao mar em voos da morte; organizações de direitos humanos falam em 30 mil desaparecidos. As Mães da Praça de Maio passaram a marchar todas as quintas-feiras exigindo saber onde estavam seus filhos.",
+      "Em 1982 a ditadura invadiu as Ilhas Malvinas, ocupadas pelo Reino Unido, e foi derrotada. A derrota acelerou a volta da democracia."
+     ]
+    },
+    {
+     "titulo": "Democracia e crises",
+     "periodo": "1983–hoje",
+     "paragrafos": [
+      "O presidente Raúl Alfonsín levou os comandantes da ditadura a julgamento em 1985, algo raro no mundo naquela época. Depois de leis de perdão nos anos 1980 e 1990, os julgamentos foram retomados a partir de 2003.",
+      "A economia teve hiperinflação (1989), um período de paridade do peso com o dólar, e uma crise enorme em 2001, com o confisco de depósitos e cinco presidentes em poucos dias. A inflação alta voltou nos anos 2010 e 2020. Na cultura, o país deu ao mundo Borges, Cortázar, o tango, Maradona e Messi, e um papa, Francisco, eleito em 2013."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Ficções",
+     "autor": "Jorge Luis Borges",
+     "nivel": 2,
+     "sobre": "Contos curtos e cheios de ideias filosóficas. Comece por A biblioteca de Babel e Funes, o memorioso."
+    },
+    {
+     "titulo": "Nunca más",
+     "autor": "Comissão Nacional sobre o Desaparecimento de Pessoas (CONADEP)",
+     "nivel": 2,
+     "sobre": "O relatório de 1984 sobre os crimes da ditadura. Leia trechos; é um documento histórico."
+    },
+    {
+     "titulo": "Brasil e Argentina: um ensaio de história comparada (1850–2002)",
+     "autor": "Boris Fausto e Fernando Devoto",
+     "nivel": 3,
+     "sobre": "Compara os dois países lado a lado: imigração, Estado, Vargas e Perón, ditaduras."
+    },
+    {
+     "titulo": "Facundo: civilização e barbárie",
+     "autor": "Domingo Faustino Sarmiento",
+     "nivel": 3,
+     "sobre": "Clássico de 1845 sobre caudilhos e o futuro do país. Mostra como a elite liberal via o interior e os povos do campo."
     }
    ]
   },
@@ -562,6 +968,141 @@
      "frente": "Cite três conquistas da Constituição de 1988.",
      "verso": "Criou o SUS, tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Brasília"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 203 milhões (Censo 2022)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "português; cerca de 270 línguas indígenas e a Libras"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "8,5 milhões de km², o 5º maior país do mundo"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "real"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federativa presidencialista, 26 estados e o Distrito Federal"
+    }
+   ],
+   "geografia": [
+    "O Brasil ocupa quase metade da América do Sul e faz fronteira com todos os países do continente, menos Chile e Equador. Não tem grandes cordilheiras: o relevo é feito de planaltos antigos e desgastados e de planícies. O ponto mais alto, o Pico da Neblina, no Amazonas, tem cerca de 3 mil metros.",
+    "O país tem seis biomas. A Amazônia cobre quase metade do território; o Cerrado, a savana mais rica em espécies do mundo, é o berço de rios que abastecem três grandes bacias; a Mata Atlântica, onde vive a maior parte da população, já perdeu a maior parte da floresta original; a Caatinga é a região semiárida do Nordeste; o Pampa, no Rio Grande do Sul, é de campos; e o Pantanal é a maior planície alagável do planeta.",
+    "A bacia do Amazonas é a maior do mundo em volume de água. O rio São Francisco, chamado de rio da integração nacional, liga o Sudeste ao Nordeste atravessando o semiárido. No rio Paraná está Itaipu, uma das maiores hidrelétricas do mundo, dividida com o Paraguai.",
+    "A população se concentra perto do litoral, um traço que vem da colonização. O Sudeste reúne cerca de 4 em cada 10 brasileiros, enquanto o Norte, com a maior área, tem a menor densidade. A construção de Brasília, em 1960, foi uma tentativa de puxar o país para o interior."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Os povos que já estavam aqui",
+     "periodo": "até 1500",
+     "paragrafos": [
+      "Quando os portugueses chegaram, viviam no território milhões de pessoas, divididas em centenas de povos. As estimativas variam muito, de 2 a mais de 4 milhões, porque as epidemias mataram grande parte antes de qualquer contagem. Os principais troncos linguísticos eram o tupi, o macro-jê, o aruak e o karib.",
+      "Esses povos não viviam isolados nem parados no tempo. No litoral, os sambaquis, montes de conchas usados também como cemitérios, têm milhares de anos. Na ilha de Marajó floresceu uma cultura de cerâmica sofisticada entre os séculos V e XIV. Na Amazônia, a chamada terra preta, solo fértil criado pela ação humana, mostra que havia aldeias grandes e agricultura duradoura.",
+      "A conquista trouxe guerra, escravização e, principalmente, doenças contra as quais os indígenas não tinham defesa, como a varíola e o sarampo. Mesmo assim muitos povos resistiram. O Censo de 2022 contou cerca de 1,7 milhão de indígenas no Brasil, e a Constituição de 1988 reconheceu o direito deles às terras que ocupam tradicionalmente."
+     ]
+    },
+    {
+     "titulo": "A colônia do açúcar e do ouro",
+     "periodo": "1500–1808",
+     "paragrafos": [
+      "A frota de Pedro Álvares Cabral chegou em abril de 1500. Nas primeiras décadas Portugal só explorou o pau-brasil, árvore que dava tinta vermelha. A partir de 1534 o rei dividiu o litoral em capitanias hereditárias, entregues a particulares, e em 1549 criou um governo-geral em Salvador, que chegou com os primeiros jesuítas.",
+      "O açúcar fez a riqueza da colônia nos séculos XVI e XVII, sobretudo em Pernambuco e na Bahia. Os engenhos dependiam do trabalho de africanos escravizados: o Brasil recebeu cerca de 4,8 milhões de pessoas pelo tráfico atlântico, mais do que qualquer outro lugar das Américas. Os escravizados resistiram de muitas formas, e o quilombo dos Palmares, em Alagoas, durou quase um século até ser destruído em 1694; seu líder Zumbi foi morto em 20 de novembro de 1695.",
+      "Entre 1630 e 1654 os holandeses ocuparam o Nordeste açucareiro, e o governo de Maurício de Nassau no Recife trouxe artistas e cientistas. No fim do século XVII bandeirantes paulistas acharam ouro em Minas Gerais. A corrida do ouro povoou o interior, enriqueceu Portugal e fez a capital mudar de Salvador para o Rio de Janeiro em 1763. Os impostos pesados alimentaram a Inconfidência Mineira (1789), e Tiradentes foi enforcado em 1792."
+     ]
+    },
+    {
+     "titulo": "De corte portuguesa a Império",
+     "periodo": "1808–1889",
+     "paragrafos": [
+      "Fugindo de Napoleão, a família real portuguesa chegou ao Brasil em 1808. Os portos foram abertos ao comércio com outras nações, surgiram a imprensa, o Banco do Brasil e escolas superiores. Em 1815 o Brasil virou Reino Unido a Portugal. Quando a corte voltou a Lisboa e quis reduzir a autonomia brasileira, o príncipe D. Pedro declarou a independência em 1822.",
+      "O Império manteve a monarquia, a grande propriedade e a escravidão. A Constituição de 1824 deu ao imperador o poder moderador, acima dos outros três. Após a abdicação de D. Pedro I (1831), o período regencial teve revoltas em várias províncias, como a Cabanagem no Pará, a Farroupilha no Sul e a Revolta dos Malês, de africanos muçulmanos, em Salvador (1835).",
+      "No longo reinado de D. Pedro II (1840–1889), o café se tornou o motor da economia, primeiro no Vale do Paraíba e depois no oeste paulista. O tráfico de africanos foi proibido em 1850, a Guerra do Paraguai (1864–1870) deixou o Paraguai arrasado e fortaleceu o Exército, e a abolição veio por etapas, sob pressão dos escravizados e do movimento abolicionista: Ventre Livre (1871), Sexagenários (1885) e, enfim, a Lei Áurea de 13 de maio de 1888. O Brasil foi o último país das Américas a abolir a escravidão, e sem reforma que desse terra ou escola aos libertos."
+     ]
+    },
+    {
+     "titulo": "A República do café e a era Vargas",
+     "periodo": "1889–1964",
+     "paragrafos": [
+      "A República foi proclamada por militares em 15 de novembro de 1889. Na Primeira República o poder ficou com as oligarquias estaduais, sobretudo de São Paulo e Minas, e o voto era aberto e controlado pelos coronéis. O Estado reprimiu com violência movimentos populares como Canudos, no sertão da Bahia (1896–1897).",
+      "Milhões de imigrantes europeus e, a partir de 1908, japoneses chegaram para trabalhar nas fazendas e nas cidades. As cidades cresceram, surgiram as primeiras greves operárias, e a Semana de Arte Moderna de 1922 propôs uma cultura brasileira própria.",
+      "A Revolução de 1930 levou Getúlio Vargas ao poder. Ele centralizou o Estado, criou leis trabalhistas (reunidas na CLT em 1943) e o voto secreto, com o voto feminino a partir de 1932, mas também governou como ditador no Estado Novo (1937–1945). Voltou eleito em 1951, criou a Petrobras e se matou em 1954 em meio a uma crise política. Juscelino Kubitschek acelerou a industrialização e inaugurou Brasília em 1960."
+     ]
+    },
+    {
+     "titulo": "Ditadura e redemocratização",
+     "periodo": "1964–hoje",
+     "paragrafos": [
+      "Em 1964 um golpe militar, com apoio de parte da sociedade e dos Estados Unidos, derrubou o presidente João Goulart. A ditadura durou 21 anos. O AI-5, de 1968, fechou o Congresso, acabou com o habeas corpus para crimes políticos e abriu caminho para a censura e a tortura. A economia cresceu muito entre 1968 e 1973, o chamado milagre, mas a renda se concentrou ainda mais.",
+      "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994.",
+      "Desde então o Brasil teve eleições regulares, dois impeachments (1992 e 2016), grande redução da pobreza nos anos 2000 e crises econômicas e políticas na década seguinte. A desigualdade de renda, herança de séculos de escravidão e concentração de terra, continua entre as maiores do mundo."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Quarto de despejo",
+     "autor": "Carolina Maria de Jesus",
+     "nivel": 1,
+     "sobre": "O diário de uma catadora de papel na favela do Canindé, em São Paulo, nos anos 1950. Curto e forte: mostra a fome e a cidade vistas de baixo."
+    },
+    {
+     "titulo": "Vidas secas",
+     "autor": "Graciliano Ramos",
+     "nivel": 1,
+     "sobre": "Romance sobre uma família de retirantes no sertão. Ajuda a entender a seca, a terra e o poder no Nordeste."
+    },
+    {
+     "titulo": "1808",
+     "autor": "Laurentino Gomes",
+     "nivel": 1,
+     "sobre": "Jornalismo histórico sobre a vinda da corte portuguesa. Leitura fácil; depois siga com 1822, 1889 e a trilogia Escravidão, do mesmo autor."
+    },
+    {
+     "titulo": "Brasil: uma biografia",
+     "autor": "Lilia Schwarcz e Heloisa Starling",
+     "nivel": 2,
+     "sobre": "A história do Brasil inteira num só volume, escrita por duas historiadoras para o público geral."
+    },
+    {
+     "titulo": "História concisa do Brasil",
+     "autor": "Boris Fausto",
+     "nivel": 2,
+     "sobre": "Resumo claro e confiável, muito usado para vestibular e ENEM."
+    },
+    {
+     "titulo": "Cidadania no Brasil: o longo caminho",
+     "autor": "José Murilo de Carvalho",
+     "nivel": 2,
+     "sobre": "Explica por que no Brasil os direitos sociais vieram antes dos civis e políticos. Liga história e política."
+    },
+    {
+     "titulo": "O povo brasileiro",
+     "autor": "Darcy Ribeiro",
+     "nivel": 2,
+     "sobre": "Ensaio apaixonado sobre a formação do povo a partir de indígenas, africanos e europeus."
+    },
+    {
+     "titulo": "Raízes do Brasil",
+     "autor": "Sérgio Buarque de Holanda",
+     "nivel": 3,
+     "sobre": "Clássico de 1936 sobre o homem cordial e a herança ibérica. Veja antes a aula de Sérgio Buarque no app."
+    },
+    {
+     "titulo": "Formação do Brasil contemporâneo",
+     "autor": "Caio Prado Júnior",
+     "nivel": 3,
+     "sobre": "Mostra a colônia como empresa voltada para fora, produzindo para o mercado externo. Base de muita interpretação econômica do país."
+    }
    ]
   },
   {
@@ -674,6 +1215,115 @@
      "frente": "O que mudou na China em 1978?",
      "verso": "Deng Xiaoping abriu a economia ao mercado, mantendo o partido único."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Pequim"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 1,41 bilhão (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "mandarim (putonghua) oficial; também cantonês, wu e línguas de minorias como uigur e tibetano"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 9,6 milhões de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "yuan (renminbi)"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "Estado de partido único, dirigido pelo Partido Comunista"
+    }
+   ],
+   "geografia": [
+    "O território chinês desce em degraus de oeste para leste: no oeste, o planalto do Tibete, o mais alto do mundo, e desertos como o Taklamakan e o Gobi; no leste, planícies férteis e o litoral, onde vive a grande maioria da população.",
+    "Dois grandes rios moldaram a civilização: o Amarelo, no norte, chamado de tristeza da China por suas enchentes mortais, e o Yangtzé, o mais longo da Ásia, no centro, onde está a represa das Três Gargantas, a maior usina hidrelétrica do mundo.",
+    "O norte é mais seco e plantava trigo e milhete; o sul é úmido e planta arroz. As montanhas e desertos protegiam a China, mas a fronteira norte, aberta aos povos das estepes, levou à construção das muralhas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Dinastias antigas e a unificação",
+     "periodo": "c. 1600 a.C.–220 d.C.",
+     "paragrafos": [
+      "A dinastia Shang, por volta de 1600 a.C., deixou os registros escritos mais antigos da China, em ossos usados para adivinhação. A escrita chinesa atual descende diretamente deles, o que faz dela uma das escritas em uso contínuo mais antigas do mundo.",
+      "Num período de guerras entre reinos, viveu Confúcio (551–479 a.C.), que ensinou a importância da educação, do respeito à família e do governo pelo exemplo moral. Suas ideias moldaram a China por mais de 2 mil anos. Na mesma época surgiu o taoismo.",
+      "Em 221 a.C. o rei de Qin unificou a China e se proclamou primeiro imperador. Ele padronizou a escrita, as moedas, os pesos e as medidas e foi enterrado com um exército de soldados de terracota. A dinastia Han, que veio depois, consolidou o império e abriu as rotas da Rota da Seda."
+     ]
+    },
+    {
+     "titulo": "O império mais avançado do mundo",
+     "periodo": "220–1644",
+     "paragrafos": [
+      "Durante muitos séculos a China foi a civilização mais rica e tecnologicamente avançada do planeta. Os chineses inventaram o papel, a impressão, a bússola e a pólvora, além da porcelana e do papel-moeda.",
+      "O império era governado por funcionários escolhidos em exames públicos baseados nos clássicos confucianos, um sistema de mérito único no mundo por muito tempo. Na dinastia Song (960–1279) as cidades e o comércio cresceram muito.",
+      "Os mongóis conquistaram a China no século XIII (dinastia Yuan), e foi nesse período que Marco Polo disse ter visitado o país. A dinastia Ming (1368–1644) reconstruiu a Grande Muralha como a conhecemos e enviou as grandes frotas do almirante Zheng He até a África, décadas antes das navegações portuguesas, mas depois parou as expedições."
+     ]
+    },
+    {
+     "titulo": "O século da humilhação",
+     "periodo": "1839–1949",
+     "paragrafos": [
+      "A última dinastia, Qing, de origem manchu, governou de 1644 a 1912. No século XIX a Grã-Bretanha vendia ópio à China para equilibrar o comércio de chá. Quando a China proibiu o ópio, os britânicos fizeram a Primeira Guerra do Ópio (1839–1842), e a China teve de entregar Hong Kong e abrir portos.",
+      "Seguiram-se tratados desiguais com várias potências, a Rebelião Taiping, uma guerra civil que matou talvez 20 milhões de pessoas, e a derrota para o Japão. Em 1912 a dinastia caiu e nasceu a República da China, com Sun Yat-sen.",
+      "A república se fragmentou entre senhores da guerra. Nacionalistas do Kuomintang, liderados por Chiang Kai-shek, e comunistas, liderados por Mao Tsé-Tung, disputaram o país, enquanto o Japão invadia a China (1937–1945), com massacres como o de Nanquim."
+     ]
+    },
+    {
+     "titulo": "A China de Mao",
+     "periodo": "1949–1976",
+     "paragrafos": [
+      "Os comunistas venceram a guerra civil, e Mao proclamou a República Popular da China em 1º de outubro de 1949. Os nacionalistas fugiram para Taiwan, onde existe até hoje um governo separado.",
+      "O Grande Salto Adiante (1958–1962), que tentou industrializar o país à força e coletivizar o campo, causou a maior fome da história: estimativas vão de 15 a mais de 40 milhões de mortos. A Revolução Cultural (1966–1976) mobilizou jovens, os Guardas Vermelhos, contra professores, intelectuais e supostos inimigos, destruindo vidas e patrimônio."
+     ]
+    },
+    {
+     "titulo": "Reforma e nova superpotência",
+     "periodo": "1978–hoje",
+     "paragrafos": [
+      "Depois da morte de Mao, Deng Xiaoping abriu a economia ao mercado e ao investimento estrangeiro a partir de 1978, mantendo o partido único. Em 1989 o exército reprimiu os protestos pela democracia na Praça da Paz Celestial (Tiananmen), com centenas ou milhares de mortos, um tema censurado no país até hoje.",
+      "Nas décadas seguintes a China teve o crescimento econômico mais rápido da história de um grande país e tirou centenas de milhões de pessoas da pobreza extrema. Tornou-se a fábrica do mundo, a maior parceira comercial do Brasil e uma superpotência que disputa com os Estados Unidos.",
+      "Sob Xi Jinping, no poder desde 2012, o controle do partido aumentou, com vigilância digital, repressão em Hong Kong e a detenção em massa de uigures em Xinjiang, denunciada por organizações internacionais."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Viver",
+     "autor": "Yu Hua",
+     "nivel": 1,
+     "sobre": "Romance sobre um homem comum que atravessa a guerra civil, o Grande Salto e a Revolução Cultural. Curto e comovente."
+    },
+    {
+     "titulo": "Cisnes selvagens",
+     "autor": "Jung Chang",
+     "nivel": 2,
+     "sobre": "A história de três gerações de mulheres de uma família chinesa ao longo do século XX."
+    },
+    {
+     "titulo": "Os analectos",
+     "autor": "Confúcio",
+     "nivel": 2,
+     "sobre": "Frases e diálogos do mestre, reunidos por discípulos. Leia aos poucos."
+    },
+    {
+     "titulo": "China: uma nova história",
+     "autor": "John King Fairbank e Merle Goldman",
+     "nivel": 3,
+     "sobre": "Visão geral da China da Antiguidade até hoje, escrita por grandes especialistas."
+    },
+    {
+     "titulo": "Em busca da China moderna",
+     "autor": "Jonathan D. Spence",
+     "nivel": 3,
+     "sobre": "A China dos últimos 400 anos, da dinastia Ming às reformas. Longo e claro."
+    }
    ]
   },
   {
@@ -760,6 +1410,99 @@
      "nivel": 1,
      "frente": "O que foi o período especial em Cuba?",
      "verso": "A crise econômica severa depois do fim da União Soviética, em 1991."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Havana"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 10 milhões, em queda pela emigração"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "espanhol"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 110 mil km², a maior ilha do Caribe"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "peso cubano"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "Estado socialista de partido único (Partido Comunista)"
+    }
+   ],
+   "geografia": [
+    "Cuba é a maior ilha do Caribe, comprida e estreita, a apenas cerca de 150 quilômetros da Flórida. Tem planícies férteis, boas para cana-de-açúcar e tabaco, e serras como a Sierra Maestra, no leste, onde começou a guerrilha de Fidel Castro.",
+    "O clima é tropical, com estação de chuvas e risco de furacões. A posição na entrada do Golfo do México fez de Havana um porto estratégico desde a época colonial, quando as frotas espanholas carregadas de prata se reuniam ali antes de cruzar o Atlântico."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Colônia espanhola e açúcar",
+     "periodo": "1492–1868",
+     "paragrafos": [
+      "Colombo chegou em 1492, e os povos taínos foram dizimados nas primeiras décadas. Durante séculos Cuba foi uma base militar e um porto do império espanhol.",
+      "A grande virada veio depois da Revolução Haitiana: com a destruição das plantações do Haiti, Cuba passou a ocupar o lugar de maior produtora de açúcar, trazendo centenas de milhares de africanos escravizados no século XIX. Havana virou uma das cidades mais ricas das Américas."
+     ]
+    },
+    {
+     "titulo": "Guerras de independência",
+     "periodo": "1868–1902",
+     "paragrafos": [
+      "A primeira guerra de independência começou em 1868, a Guerra dos Dez Anos, e não teve sucesso. A escravidão só foi abolida em 1886, dois anos antes do Brasil. O poeta José Martí organizou a nova guerra, iniciada em 1895, e morreu em combate logo no começo.",
+      "Em 1898 os Estados Unidos entraram na guerra contra a Espanha, depois da explosão do navio Maine em Havana. A Espanha perdeu. Cuba ficou formalmente independente em 1902, mas com a Emenda Platt, que dava aos EUA o direito de intervir na ilha e uma base em Guantánamo, que existe até hoje."
+     ]
+    },
+    {
+     "titulo": "A república e a ditadura de Batista",
+     "periodo": "1902–1959",
+     "paragrafos": [
+      "Na primeira metade do século XX Cuba dependia da venda de açúcar aos Estados Unidos, e empresas americanas controlavam boa parte das usinas, dos bancos e dos serviços. Havana atraía turistas, cassinos e a máfia americana, enquanto o campo era pobre.",
+      "Fulgencio Batista deu um golpe em 1952 e governou como ditador. Em 1953 um grupo liderado pelo jovem advogado Fidel Castro atacou o quartel Moncada e fracassou. Exilado no México, Fidel voltou em 1956 com o argentino Ernesto Che Guevara e iniciou a guerrilha na Sierra Maestra."
+     ]
+    },
+    {
+     "titulo": "A Revolução e a Guerra Fria",
+     "periodo": "1959–1991",
+     "paragrafos": [
+      "Batista fugiu em 1º de janeiro de 1959. O governo revolucionário fez a reforma agrária, nacionalizou empresas americanas e se aproximou da União Soviética. Os Estados Unidos impuseram um embargo, que continua, e apoiaram uma invasão de exilados na Baía dos Porcos (1961), que fracassou.",
+      "Em outubro de 1962 a descoberta de mísseis nucleares soviéticos em Cuba levou à Crise dos Mísseis, o momento em que o mundo esteve mais perto de uma guerra nuclear. Ela terminou com a retirada dos mísseis.",
+      "A revolução universalizou a educação e a saúde, com alfabetização em massa (1961) e muitos médicos, que depois foram enviados a outros países, inclusive ao Brasil. Ao mesmo tempo, criou um regime de partido único, sem eleições livres, com presos políticos, censura e grandes ondas de emigração para os Estados Unidos."
+     ]
+    },
+    {
+     "titulo": "Período especial e crise atual",
+     "periodo": "1991–hoje",
+     "paragrafos": [
+      "Com o fim da União Soviética, Cuba perdeu sua principal fonte de ajuda e petróleo e entrou no Período Especial, com fome e apagões nos anos 1990. O turismo virou fonte importante de renda.",
+      "Fidel deixou o poder em 2008 para seu irmão Raúl e morreu em 2016. Desde 2021 o país vive uma crise grave, com falta de alimentos, remédios e energia, protestos e a maior onda de emigração da sua história."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O homem que amava os cachorros",
+     "autor": "Leonardo Padura",
+     "nivel": 2,
+     "sobre": "Romance de um cubano que vive em Havana sobre o assassinato de Trótski e as utopias do século XX."
+    },
+    {
+     "titulo": "Nossa América",
+     "autor": "José Martí",
+     "nivel": 2,
+     "sobre": "Ensaio de 1891 sobre a identidade latino-americana e o perigo dos Estados Unidos. Curto."
+    },
+    {
+     "titulo": "Cuba: Between Reform and Revolution",
+     "autor": "Louis A. Pérez Jr.",
+     "nivel": 3,
+     "sobre": "A história de Cuba da colônia à revolução, do maior especialista no tema. Em inglês."
     }
    ]
   },
@@ -866,6 +1609,100 @@
      "nivel": 1,
      "frente": "Quem construiu as pirâmides, segundo a arqueologia?",
      "verso": "Trabalhadores organizados e alimentados pelo Estado, não escravizados."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Cairo"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 116 milhões (2024), o país árabe mais populoso"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "árabe"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "libra egípcia"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república presidencialista; na prática, regime autoritário com forte papel militar"
+    }
+   ],
+   "geografia": [
+    "Quase todo o Egito é deserto, parte do Saara. Mais de 9 em cada 10 egípcios vivem numa faixa estreita ao longo do rio Nilo e no seu delta, perto do Mediterrâneo, que juntos ocupam só uma pequena parte do território.",
+    "Por milênios o Nilo enchia todo verão e deixava uma camada de lodo fértil nas margens. Por isso Heródoto chamou o Egito de dádiva do Nilo. Desde 1970 a represa de Assuã controla as cheias e gera energia, mas também reteve o lodo que fertilizava os campos.",
+    "O Egito liga a África à Ásia pela península do Sinai. O Canal de Suez, aberto em 1869, une o Mediterrâneo ao Mar Vermelho e é uma das rotas mais importantes do comércio mundial."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Os faraós",
+     "periodo": "c. 3100–332 a.C.",
+     "paragrafos": [
+      "Por volta de 3100 a.C. o Alto e o Baixo Egito foram unificados sob um só rei. A civilização egípcia durou cerca de 3 mil anos, uma das mais longas da história. O faraó era visto como um deus na Terra, responsável pela ordem do mundo, a maat.",
+      "No Antigo Império foram construídas as pirâmides de Gizé, por volta de 2500 a.C. Hoje os arqueólogos sabem que elas foram erguidas por milhares de trabalhadores organizados e alimentados pelo Estado, e não por escravizados como se dizia. No Novo Império, o Egito dominou do Sudão à Síria, com faraós como Hatshepsut, Akhenaton, que tentou impor o culto a um só deus, e Ramsés II.",
+      "Os egípcios desenvolveram a escrita hieroglífica, o papiro, um calendário solar de 365 dias, a medicina e a matemática prática para medir terras e construir. A escrita só foi decifrada em 1822 por Champollion, graças à Pedra de Roseta."
+     ]
+    },
+    {
+     "titulo": "Gregos, romanos e árabes",
+     "periodo": "332 a.C.–1517",
+     "paragrafos": [
+      "Alexandre, o Grande, conquistou o Egito em 332 a.C. e fundou Alexandria. A dinastia grega dos Ptolomeus governou até Cleópatra VII, que morreu em 30 a.C., quando o Egito passou a Roma. Alexandria, com sua biblioteca e seu farol, foi o maior centro de saber do mundo antigo.",
+      "O Egito se tornou cristão (a Igreja copta existe até hoje) e, a partir de 641, foi conquistado pelos árabes, que trouxeram o islã e a língua árabe. O Cairo, fundado em 969, virou uma das grandes capitais do mundo islâmico, com a universidade de Al-Azhar."
+     ]
+    },
+    {
+     "titulo": "Otomanos, Napoleão e o domínio britânico",
+     "periodo": "1517–1952",
+     "paragrafos": [
+      "Os turcos otomanos conquistaram o Egito em 1517. Em 1798 Napoleão invadiu o país com soldados e também cientistas, que estudaram as ruínas e encontraram a Pedra de Roseta.",
+      "Muhammad Ali, governador a partir de 1805, modernizou o exército, a agricultura e a indústria, e plantou algodão para exportar. O Canal de Suez foi aberto em 1869, mas as dívidas levaram o Egito a perder o controle das finanças, e a Grã-Bretanha ocupou o país em 1882. A independência formal veio em 1922, mas a influência britânica continuou."
+     ]
+    },
+    {
+     "titulo": "Nasser, Sadat e Mubarak",
+     "periodo": "1952–2011",
+     "paragrafos": [
+      "Em 1952 oficiais do exército derrubaram o rei. Gamal Abdel Nasser se tornou presidente e líder do nacionalismo árabe. Em 1956 nacionalizou o Canal de Suez; Grã-Bretanha, França e Israel atacaram, mas recuaram sob pressão dos EUA e da URSS. Nasser fez reforma agrária e construiu a represa de Assuã com ajuda soviética.",
+      "O Egito perdeu a Guerra dos Seis Dias para Israel em 1967. Anwar Sadat, sucessor de Nasser, fez a guerra de 1973 e depois assinou a paz com Israel em Camp David (1978–1979), recuperando o Sinai. Foi assassinado em 1981. Hosni Mubarak governou por 30 anos sob estado de emergência."
+     ]
+    },
+    {
+     "titulo": "Primavera Árabe e depois",
+     "periodo": "2011–hoje",
+     "paragrafos": [
+      "Em 2011 milhões de pessoas ocuparam a praça Tahrir, no Cairo, e derrubaram Mubarak, durante a Primavera Árabe. Em 2012 Mohamed Morsi, da Irmandade Muçulmana, foi o primeiro presidente eleito em eleições livres.",
+      "Em 2013 o exército, liderado pelo general Abdel Fattah al-Sisi, derrubou Morsi; centenas de manifestantes foram mortos na praça Rabaa. Sisi governa desde então, com repressão a opositores. A população cresce rápido, e a disputa com a Etiópia pela água do Nilo, por causa de uma grande represa etíope, é uma questão de sobrevivência."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O Egito Antigo",
+     "autor": "Ciro Flamarion Cardoso",
+     "nivel": 1,
+     "sobre": "Livro curto de um historiador brasileiro especialista no Egito, da coleção Tudo é História."
+    },
+    {
+     "titulo": "Entre dois palácios (Trilogia do Cairo)",
+     "autor": "Naguib Mahfouz",
+     "nivel": 2,
+     "sobre": "Romance do único Nobel de Literatura egípcio sobre uma família do Cairo entre 1917 e 1919, durante a luta contra os britânicos."
+    },
+    {
+     "titulo": "Histórias, livro II",
+     "autor": "Heródoto",
+     "nivel": 3,
+     "sobre": "O livro inteiro sobre o Egito, escrito por volta de 430 a.C. Mistura observação e lenda; veja a aula de Heródoto."
     }
    ]
   },
@@ -978,6 +1815,114 @@
      "nivel": 1,
      "frente": "O que simboliza Guernica?",
      "verso": "O bombardeio de civis na Guerra Civil Espanhola (1937), pintado por Picasso."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Madri"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 48 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "espanhol (castelhano); catalão, galego e basco são oficiais nas suas regiões"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 506 mil km², com as ilhas Baleares e Canárias"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "monarquia parlamentar, com 17 comunidades autônomas"
+    }
+   ],
+   "geografia": [
+    "A Espanha ocupa a maior parte da Península Ibérica. Seu centro é a Meseta, um planalto alto e seco cercado de montanhas; Madri, no meio dele, é uma das capitais mais altas da Europa. Os Pirineus a separam da França, e no sul, a Serra Nevada fica a poucos quilômetros do Mediterrâneo.",
+    "Há várias Espanhas no clima: o norte atlântico é verde e chuvoso; o interior tem verões muito quentes e invernos frios; o litoral mediterrâneo é ameno; e partes do sudeste estão entre as áreas mais secas da Europa. As ilhas Canárias ficam na costa da África.",
+    "O Estreito de Gibraltar, com apenas cerca de 14 quilômetros, separa a Europa da África. Essa proximidade explica a longa presença muçulmana e, hoje, a chegada de migrantes africanos."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Ibéricos, romanos e visigodos",
+     "periodo": "até 711",
+     "paragrafos": [
+      "Antes dos romanos, a península era habitada por iberos, celtas e outros povos, e recebia colônias de fenícios e gregos. As pinturas da caverna de Altamira, com bisões de mais de 30 mil anos, estão entre as mais antigas obras de arte humanas.",
+      "Roma conquistou a Hispânia ao longo de dois séculos e deixou o latim, de onde vêm o espanhol, o português, o catalão e o galego, além de estradas, aquedutos e o cristianismo. Com o fim do império, os visigodos, um povo germânico, formaram um reino com capital em Toledo."
+     ]
+    },
+    {
+     "titulo": "Al-Andalus e a Reconquista",
+     "periodo": "711–1492",
+     "paragrafos": [
+      "Em 711 exércitos muçulmanos vindos do norte da África derrotaram os visigodos e dominaram quase toda a península. Al-Andalus viveu seu auge no Califado de Córdoba, no século X, quando a cidade era uma das maiores da Europa, com bibliotecas, mesquitas e sábios como, mais tarde, o filósofo Averróis e o pensador judeu Maimônides.",
+      "Os reinos cristãos do norte avançaram para o sul ao longo de séculos, num processo que os cristãos chamaram de Reconquista. A convivência entre cristãos, muçulmanos e judeus teve trocas culturais, mas também muita desigualdade e violência; não foi um paraíso de tolerância nem uma guerra contínua.",
+      "O casamento de Isabel de Castela e Fernando de Aragão (1469) uniu as duas maiores coroas. Em 1492 eles tomaram Granada, último reino muçulmano, expulsaram os judeus que não se convertessem e financiaram Colombo. A Inquisição espanhola, criada em 1478, perseguiu convertidos suspeitos de manter a antiga fé."
+     ]
+    },
+    {
+     "titulo": "O império onde o sol não se punha",
+     "periodo": "1492–1700",
+     "paragrafos": [
+      "Em poucas décadas a Espanha conquistou os impérios asteca (1521) e inca (1533) e ocupou a maior parte das Américas. A população indígena caiu de forma catastrófica, principalmente pelas epidemias, mas também pela guerra e pelo trabalho forçado.",
+      "A prata de Potosí e do México financiou guerras na Europa e chegou até a China pelo galeão de Manila, ligando pela primeira vez todos os continentes num mesmo comércio. Sob Carlos V e Filipe II, a Espanha dominou também partes da Itália e dos Países Baixos e, de 1580 a 1640, Portugal.",
+      "O império viveu também o Século de Ouro das artes: Cervantes publicou Dom Quixote em 1605, e Velázquez pintou As Meninas em 1656. Mas as guerras constantes, as falências da coroa e a expulsão dos mouriscos (1609) enfraqueceram o país no século XVII."
+     ]
+    },
+    {
+     "titulo": "Declínio, Napoleão e as independências",
+     "periodo": "1700–1898",
+     "paragrafos": [
+      "Em 1700 a dinastia dos Bourbon, de origem francesa, assumiu o trono depois de uma guerra europeia. Em 1808 Napoleão invadiu a Espanha e colocou seu irmão no trono. O povo se levantou, e a guerra de guerrilhas inspirou os quadros de Goya sobre os horrores da guerra. Em 1812 as Cortes de Cádis escreveram uma das primeiras constituições liberais da Europa.",
+      "Aproveitando o vazio de poder, as colônias americanas se tornaram independentes entre 1810 e 1825. Em 1898 a Espanha perdeu Cuba, Porto Rico e as Filipinas para os Estados Unidos, o fim do império que provocou uma crise de identidade na geração de intelectuais da época."
+     ]
+    },
+    {
+     "titulo": "Guerra Civil, Franco e democracia",
+     "periodo": "1931–hoje",
+     "paragrafos": [
+      "A Segunda República (1931) tentou reformas agrárias, laicas e regionais em um país muito dividido. Em 1936 militares liderados por Francisco Franco se rebelaram. A Guerra Civil (1936–1939) teve massacres dos dois lados; Franco recebeu ajuda da Alemanha nazista e da Itália fascista, e a República, da União Soviética e de voluntários estrangeiros das Brigadas Internacionais.",
+      "Franco governou como ditador até morrer, em 1975, perseguindo opositores e proibindo o uso público do catalão e do basco. O rei Juan Carlos conduziu a transição, e a Constituição de 1978 criou uma democracia com regiões autônomas. A Espanha entrou na Comunidade Europeia em 1986.",
+      "Questões dessa história continuam abertas: o separatismo na Catalunha, que fez um referendo considerado ilegal em 2017, e o debate sobre as valas comuns da Guerra Civil, onde ainda há milhares de desaparecidos."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Dom Quixote",
+     "autor": "Miguel de Cervantes",
+     "nivel": 1,
+     "sobre": "Comece por uma adaptação ou pela primeira parte. É o romance fundador da literatura moderna e mostra a Espanha do Século de Ouro com humor."
+    },
+    {
+     "titulo": "Lutando na Espanha (Homenagem à Catalunha)",
+     "autor": "George Orwell",
+     "nivel": 1,
+     "sobre": "O relato de Orwell como voluntário na Guerra Civil e das brigas internas da esquerda. Leitura de testemunho."
+    },
+    {
+     "titulo": "A conquista da América: a questão do outro",
+     "autor": "Tzvetan Todorov",
+     "nivel": 2,
+     "sobre": "Como Colombo e Cortés enxergaram (ou não) os indígenas. Une história e filosofia."
+    },
+    {
+     "titulo": "A Guerra Civil Espanhola",
+     "autor": "Paul Preston",
+     "nivel": 2,
+     "sobre": "Síntese de um dos maiores especialistas no tema."
+    },
+    {
+     "titulo": "O Mediterrâneo e o mundo mediterrânico na época de Filipe II",
+     "autor": "Fernand Braudel",
+     "nivel": 3,
+     "sobre": "Obra monumental; leia antes a aula de Braudel no app e comece pela primeira parte, sobre geografia."
     }
    ]
   },
@@ -1102,6 +2047,109 @@
      "frente": "O que conquistou o movimento pelos direitos civis?",
      "verso": "O fim da segregação racial legal, com as leis de 1964 e 1965."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Washington, D.C."
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 340 milhões (2024), o 3º país mais populoso"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "não há língua oficial federal; o inglês é a principal, e o espanhol é falado por dezenas de milhões"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 9,8 milhões de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "dólar"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal presidencialista, com 50 estados"
+    }
+   ],
+   "geografia": [
+    "Os Estados Unidos atravessam a América do Norte do Atlântico ao Pacífico, e incluem ainda o Alasca e o Havaí. No leste ficam os Montes Apalaches, antigos e baixos; no oeste, as Montanhas Rochosas, altas e jovens; entre os dois, as Grandes Planícies, uma das maiores áreas agrícolas do mundo.",
+    "O rio Mississippi e seus afluentes drenam boa parte do país e foram a grande estrada do interior. Os Grandes Lagos, na fronteira com o Canadá, formam o maior conjunto de água doce superficial do mundo.",
+    "O país tem quase todos os climas, do ártico no Alasca ao tropical na Flórida e no Havaí, e desertos no sudoeste. Recursos naturais abundantes, terras férteis e dois oceanos que o protegiam de invasões ajudam a explicar seu crescimento."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Povos nativos e colonização",
+     "periodo": "até 1763",
+     "paragrafos": [
+      "Antes dos europeus, centenas de povos viviam na região, com modos de vida muito diferentes: agricultores no sudeste, onde a cidade de Cahokia, perto do Mississippi, chegou a ter milhares de habitantes por volta de 1100; caçadores nas planícies; pescadores no noroeste; e a Confederação Iroquesa no nordeste.",
+      "A colonização inglesa começou em Jamestown, na Virgínia, em 1607. Em 1620 chegaram os peregrinos puritanos do Mayflower, em Massachusetts. Em 1619 os primeiros africanos escravizados foram levados à Virgínia. Ao longo do século XVIII formaram-se 13 colônias, com tabaco, arroz e escravidão no sul, e comércio, pesca e pequenas propriedades no norte."
+     ]
+    },
+    {
+     "titulo": "Independência e Constituição",
+     "periodo": "1763–1800",
+     "paragrafos": [
+      "Depois de uma guerra cara contra a França, a Inglaterra aumentou os impostos sobre as colônias, que reclamavam não ter representantes no Parlamento. Em 1773 colonos jogaram chá no porto de Boston, e em 1775 começou a guerra.",
+      "Em 4 de julho de 1776 o Congresso aprovou a Declaração de Independência, escrita por Thomas Jefferson, afirmando que todos os homens são criados iguais e têm direito à vida, à liberdade e à busca da felicidade, ideias inspiradas em Locke. O próprio Jefferson era dono de escravizados. Com ajuda da França, os americanos venceram em 1781.",
+      "A Constituição de 1787, ainda em vigor, criou uma república federal com separação entre Executivo, Legislativo e Judiciário, inspirada em Montesquieu. George Washington foi o primeiro presidente. Foi a primeira grande república moderna e inspirou movimentos em todo o mundo, inclusive a Inconfidência Mineira."
+     ]
+    },
+    {
+     "titulo": "Expansão, escravidão e Guerra Civil",
+     "periodo": "1800–1877",
+     "paragrafos": [
+      "O país se expandiu para o oeste comprando terras (a Louisiana, da França, em 1803), tomando metade do México na guerra de 1846–1848 e expulsando os povos indígenas, como na Trilha das Lágrimas (1830s), em que milhares morreram.",
+      "A questão da escravidão nos novos territórios dividiu o país. Quando Abraham Lincoln foi eleito, em 1860, estados do sul se separaram. A Guerra Civil (1861–1865) matou mais de 600 mil soldados. Lincoln proclamou a emancipação em 1863, e a 13ª Emenda aboliu a escravidão em 1865. Lincoln foi assassinado dias depois do fim da guerra.",
+      "No período da Reconstrução, ex-escravizados votaram e foram eleitos, mas a partir de 1877 os estados do sul impuseram as leis de segregação, chamadas Jim Crow, e grupos como a Ku Klux Klan usaram o terror."
+     ]
+    },
+    {
+     "titulo": "Imigração, potência industrial e guerras mundiais",
+     "periodo": "1877–1945",
+     "paragrafos": [
+      "No fim do século XIX os Estados Unidos se tornaram a maior economia industrial do mundo, com ferrovias, petróleo, aço e grandes fortunas como as de Rockefeller e Carnegie. Milhões de imigrantes europeus passaram pela ilha de Ellis, em Nova York.",
+      "O país entrou na Primeira Guerra Mundial em 1917. Em 1929 a quebra da Bolsa abriu a Grande Depressão, e o presidente Franklin Roosevelt respondeu com o New Deal, que ampliou o papel do Estado na economia, em sintonia com as ideias de Keynes.",
+      "Depois do ataque japonês a Pearl Harbor, em dezembro de 1941, os Estados Unidos entraram na Segunda Guerra. Em agosto de 1945 lançaram as bombas atômicas sobre Hiroshima e Nagasaki, as únicas usadas em guerra até hoje."
+     ]
+    },
+    {
+     "titulo": "Superpotência, direitos civis e o presente",
+     "periodo": "1945–hoje",
+     "paragrafos": [
+      "Após a guerra, os Estados Unidos lideraram o bloco capitalista na Guerra Fria contra a União Soviética, com guerras na Coreia e no Vietnã e apoio a golpes na América Latina, inclusive no Brasil em 1964. Levaram o ser humano à Lua em 1969.",
+      "O movimento pelos direitos civis, liderado por figuras como Martin Luther King Jr. e Rosa Parks, derrubou a segregação legal com as leis de 1964 e 1965. Depois do fim da URSS, em 1991, o país ficou como única superpotência.",
+      "Os atentados de 11 de setembro de 2001 levaram às guerras no Afeganistão e no Iraque. Barack Obama foi o primeiro presidente negro (2009–2017). O país continua sendo a maior economia do mundo, centro da tecnologia, mas vive forte polarização política."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Narrativa da vida de Frederick Douglass",
+     "autor": "Frederick Douglass",
+     "nivel": 1,
+     "sobre": "A autobiografia de um homem que fugiu da escravidão e virou o maior abolicionista do país. Curta e poderosa."
+    },
+    {
+     "titulo": "O sol é para todos",
+     "autor": "Harper Lee",
+     "nivel": 1,
+     "sobre": "Romance sobre racismo e justiça numa cidade do sul nos anos 1930, contado por uma criança."
+    },
+    {
+     "titulo": "História dos Estados Unidos: das origens ao século XXI",
+     "autor": "Leandro Karnal e outros",
+     "nivel": 2,
+     "sobre": "Visão geral escrita por historiadores brasileiros, pensando no leitor brasileiro."
+    },
+    {
+     "titulo": "A democracia na América",
+     "autor": "Alexis de Tocqueville",
+     "nivel": 3,
+     "sobre": "Um francês observa o país nos anos 1830. Veja a aula de Tocqueville e comece pelos capítulos sobre associações e sobre a tirania da maioria."
+    }
    ]
   },
   {
@@ -1219,6 +2267,114 @@
      "frente": "O que foi a Comuna de Paris?",
      "verso": "O governo operário de Paris em 1871, esmagado pelo exército depois de cerca de dois meses."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Paris"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 68 milhões (2024), contando os territórios de ultramar"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "francês, além de línguas regionais como o bretão, o occitano e o basco"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 550 mil km² na Europa, mais territórios na América, no Caribe, no Índico e no Pacífico"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república semipresidencialista (Quinta República, desde 1958)"
+    }
+   ],
+   "geografia": [
+    "A França tem forma quase hexagonal e fronteiras naturais em vários lados: o Atlântico, o Canal da Mancha, o Mediterrâneo, os Pireneus, os Alpes e o rio Reno. O Monte Branco, nos Alpes, é o ponto mais alto da Europa Ocidental, com cerca de 4.800 metros.",
+    "Grandes planícies e rios navegáveis, como o Sena, o Loire, o Garonne e o Ródano, favoreceram a agricultura e a ligação entre as regiões. A França é até hoje uma das maiores potências agrícolas da Europa.",
+    "Por causa do passado colonial, a França ainda tem territórios fora da Europa, como a Guiana Francesa, que faz fronteira com o Amapá, e ilhas no Caribe e no Índico. Isso faz do Brasil, curiosamente, o país com a maior fronteira terrestre com a França."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Gália, francos e reis",
+     "periodo": "até 1500",
+     "paragrafos": [
+      "A região era a Gália, de povos celtas, conquistada por Júlio César entre 58 e 50 a.C. Depois de Roma, os francos, um povo germânico, deram nome ao país. Seu rei Clóvis se converteu ao cristianismo por volta de 500, e Carlos Magno foi coroado imperador em 800, governando boa parte da Europa Ocidental.",
+      "Na Idade Média os reis franceses foram, aos poucos, impondo seu poder aos senhores feudais. A Guerra dos Cem Anos contra a Inglaterra (1337–1453) teve a figura de Joana d'Arc, queimada em 1431, e terminou com a vitória francesa e um reino mais unido."
+     ]
+    },
+    {
+     "titulo": "A monarquia absoluta e o Iluminismo",
+     "periodo": "1500–1789",
+     "paragrafos": [
+      "As guerras de religião entre católicos e protestantes (huguenotes) marcaram o século XVI, com o massacre da noite de São Bartolomeu em 1572. O Édito de Nantes (1598) deu certa tolerância aos protestantes, revogada depois por Luís XIV.",
+      "Luís XIV, o Rei Sol, reinou de 1643 a 1715 e fez do palácio de Versalhes o símbolo do absolutismo. A França virou o modelo cultural da Europa, e o francês, a língua da diplomacia.",
+      "No século XVIII, filósofos como Voltaire, Montesquieu, Rousseau e Diderot criticaram a Igreja, o absolutismo e os privilégios. Ao mesmo tempo, as guerras e as dívidas, inclusive o apoio à independência dos Estados Unidos, levaram o Estado à falência."
+     ]
+    },
+    {
+     "titulo": "A Revolução Francesa e Napoleão",
+     "periodo": "1789–1815",
+     "paragrafos": [
+      "Em 1789, para resolver a crise financeira, o rei convocou os Estados Gerais. Os deputados do Terceiro Estado se declararam Assembleia Nacional, o povo de Paris tomou a Bastilha em 14 de julho, e em agosto foi aprovada a Declaração dos Direitos do Homem e do Cidadão. Os privilégios feudais foram abolidos.",
+      "A revolução se radicalizou: a monarquia caiu em 1792, Luís XVI foi guilhotinado em 1793, e o governo jacobino de Robespierre aplicou o Terror contra inimigos reais e imaginários. A escravidão nas colônias foi abolida em 1794, depois da revolta dos escravizados no Haiti.",
+      "Napoleão Bonaparte tomou o poder em 1799, se coroou imperador em 1804 e conquistou boa parte da Europa. Ele restabeleceu a escravidão em 1802, mas espalhou o Código Civil, que influenciou leis do mundo todo, inclusive as do Brasil. Foi derrotado em Waterloo, em 1815."
+     ]
+    },
+    {
+     "titulo": "Revoluções, república e império colonial",
+     "periodo": "1815–1945",
+     "paragrafos": [
+      "No século XIX a França oscilou entre monarquia, república e império, com revoluções em 1830 e 1848. A Comuna de Paris (1871), governo popular esmagado pelo exército, virou referência para o movimento operário. A Terceira República (1870–1940) consolidou a escola pública laica e separou Igreja e Estado (1905).",
+      "A França construiu o segundo maior império colonial do mundo, na África, na Indochina e no Caribe. O caso Dreyfus, em que um oficial judeu foi condenado injustamente, dividiu o país e mostrou a força do antissemitismo.",
+      "A Primeira Guerra Mundial (1914–1918) foi travada em grande parte em solo francês, com cerca de 1,4 milhão de soldados franceses mortos. Em 1940 a França foi ocupada pela Alemanha; o regime de Vichy colaborou com os nazistas e ajudou a deportar judeus, enquanto a Resistência e o general De Gaulle lutavam contra a ocupação."
+     ]
+    },
+    {
+     "titulo": "Descolonização e Quinta República",
+     "periodo": "1945–hoje",
+     "paragrafos": [
+      "Depois da guerra, a França perdeu a Indochina (1954) e travou uma guerra brutal para manter a Argélia, com tortura e centenas de milhares de mortos, até a independência argelina em 1962. A crise levou De Gaulle ao poder e à Constituição da Quinta República (1958).",
+      "Maio de 1968, com greves e protestos estudantis, mudou costumes e a cultura política. A França foi uma das fundadoras da integração europeia e é potência nuclear e membro permanente do Conselho de Segurança da ONU. Hoje discute a imigração, a laicidade e a herança colonial."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Os miseráveis",
+     "autor": "Victor Hugo",
+     "nivel": 1,
+     "sobre": "Romance enorme sobre pobreza, justiça e revolta na Paris do século XIX. Há boas edições resumidas para começar."
+    },
+    {
+     "titulo": "A Revolução Francesa",
+     "autor": "Michel Vovelle",
+     "nivel": 2,
+     "sobre": "Introdução curta e clara a 1789 e seus anos seguintes."
+    },
+    {
+     "titulo": "A era das revoluções (1789–1848)",
+     "autor": "Eric Hobsbawm",
+     "nivel": 2,
+     "sobre": "Mostra a Revolução Francesa junto com a Industrial. Veja a aula de Hobsbawm antes."
+    },
+    {
+     "titulo": "O Antigo Regime e a Revolução",
+     "autor": "Alexis de Tocqueville",
+     "nivel": 3,
+     "sobre": "Argumenta que a revolução continuou a centralização da monarquia. Leia depois da aula de Tocqueville."
+    },
+    {
+     "titulo": "A estranha derrota",
+     "autor": "Marc Bloch",
+     "nivel": 3,
+     "sobre": "Escrito pelo historiador em 1940, logo depois da queda da França. Bloch foi fuzilado pelos nazistas em 1944."
+    }
    ]
   },
   {
@@ -1334,6 +2490,113 @@
      "frente": "O que foi o período helenístico?",
      "verso": "A difusão da cultura grega pelo império de Alexandre, do Egito à Índia."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Atenas"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 10,4 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "grego"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 132 mil km², com cerca de 6 mil ilhas e ilhotas"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república parlamentar"
+    }
+   ],
+   "geografia": [
+    "A Grécia é feita de montanhas e mar. Cerca de quatro quintos do território são montanhosos, e o litoral é tão recortado, com milhares de ilhas, que quase nenhum lugar fica longe da água.",
+    "Essa geografia ajuda a explicar a história antiga: as montanhas separavam os vales, e por isso os gregos viviam em centenas de cidades-Estado independentes, as pólis, em vez de um só reino. O mar, por outro lado, unia essas cidades pelo comércio e levou colônias gregas da Itália ao Mar Negro.",
+    "O clima mediterrâneo, de verões secos e invernos amenos, favorece a oliveira e a videira, base da alimentação e do comércio desde a Antiguidade. A região tem muitos terremotos, porque fica no encontro de placas tectônicas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Minoicos, micênicos e Homero",
+     "periodo": "c. 3000–700 a.C.",
+     "paragrafos": [
+      "Na ilha de Creta floresceu a civilização minoica, com o grande palácio de Cnossos. No continente vieram os micênicos, guerreiros que usavam uma forma antiga de grego. Por volta de 1200 a.C. esse mundo entrou em colapso, junto com outras civilizações do Mediterrâneo.",
+      "Séculos depois, a Ilíada e a Odisseia, atribuídas a Homero, foram escritas a partir de tradições orais. Os gregos também adaptaram o alfabeto dos fenícios, acrescentando as vogais; dele vêm o alfabeto latino e o cirílico."
+     ]
+    },
+    {
+     "titulo": "A pólis, Atenas e Esparta",
+     "periodo": "c. 700–404 a.C.",
+     "paragrafos": [
+      "Cada pólis tinha suas leis, seus deuses protetores e seu exército de cidadãos. Esparta era uma sociedade militar, sustentada pelo trabalho de servos, os hilotas. Atenas, com as reformas de Sólon e de Clístenes (508 a.C.), criou a democracia: os cidadãos votavam diretamente na assembleia e eram sorteados para cargos.",
+      "Era uma democracia limitada: mulheres, estrangeiros e escravizados, que eram uma grande parte da população, não votavam. Mesmo assim, a ideia de que o povo pode governar a si mesmo nasceu aqui.",
+      "Unidas, as cidades gregas venceram o Império Persa em Maratona (490 a.C.) e Salamina (480 a.C.). Depois Atenas viveu sua era de ouro com Péricles: o Partenon, as tragédias de Sófocles, a história de Heródoto. A rivalidade com Esparta levou à Guerra do Peloponeso (431–404 a.C.), narrada por Tucídides, que Atenas perdeu."
+     ]
+    },
+    {
+     "titulo": "A filosofia e Alexandre",
+     "periodo": "século V–31 a.C.",
+     "paragrafos": [
+      "Sócrates foi condenado à morte em Atenas em 399 a.C. Seu aluno Platão fundou a Academia, e o aluno de Platão, Aristóteles, escreveu sobre lógica, ética, política, biologia e física. Essas três gerações moldaram a filosofia ocidental.",
+      "Aristóteles foi professor de Alexandre, rei da Macedônia, que entre 334 e 323 a.C. conquistou o Império Persa, o Egito e chegou até a Índia. O mundo helenístico que surgiu espalhou a língua e a cultura gregas pelo Oriente. Em Alexandria, no Egito, a grande biblioteca reuniu cientistas como Euclides e Eratóstenes, que calculou a circunferência da Terra.",
+      "Roma conquistou a Grécia no século II a.C., mas absorveu tanto sua cultura que o poeta romano Horácio escreveu que a Grécia conquistada conquistou o seu feroz vencedor."
+     ]
+    },
+    {
+     "titulo": "Bizâncio e os otomanos",
+     "periodo": "330–1821",
+     "paragrafos": [
+      "Quando o imperador Constantino fundou Constantinopla (330), o Império Romano do Oriente, chamado depois de Bizantino, passou a falar grego e a ser cristão ortodoxo. Ele durou mais de mil anos e preservou textos gregos antigos que depois chegaram ao Ocidente.",
+      "Em 1453 os turcos otomanos tomaram Constantinopla. A Grécia ficou sob domínio otomano por quase quatro séculos, mantendo a língua e a Igreja Ortodoxa como base da identidade."
+     ]
+    },
+    {
+     "titulo": "Independência e Grécia moderna",
+     "periodo": "1821–hoje",
+     "paragrafos": [
+      "A guerra de independência começou em 1821 e ganhou apoio da Europa, encantada com a Grécia antiga; o poeta inglês Byron morreu lutando por ela. O reino grego foi reconhecido em 1830 e depois cresceu aos poucos. Em 1923 uma grande troca de populações com a Turquia deslocou mais de um milhão de pessoas.",
+      "No século XX a Grécia sofreu ocupação nazista, uma guerra civil (1946–1949) e uma ditadura militar (1967–1974). Entrou na Comunidade Europeia em 1981. Na crise da dívida, a partir de 2009, o país passou por cortes duros e perdeu cerca de um quarto da sua economia, uma das maiores quedas em tempos de paz num país rico."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Odisseia",
+     "autor": "Homero",
+     "nivel": 1,
+     "sobre": "A volta de Ulisses para casa. Comece por uma adaptação em prosa e depois tente uma tradução em verso, como a de Frederico Lourenço ou a de Trajano Vieira."
+    },
+    {
+     "titulo": "Os gregos",
+     "autor": "H. D. F. Kitto",
+     "nivel": 2,
+     "sobre": "Introdução clássica e bem-humorada sobre como os gregos viviam e pensavam."
+    },
+    {
+     "titulo": "As origens do pensamento grego",
+     "autor": "Jean-Pierre Vernant",
+     "nivel": 2,
+     "sobre": "Livro curto que liga a pólis ao nascimento da filosofia."
+    },
+    {
+     "titulo": "História da Guerra do Peloponeso",
+     "autor": "Tucídides",
+     "nivel": 3,
+     "sobre": "A fonte principal. Leia a Oração Fúnebre de Péricles e o Diálogo dos Mélios primeiro. Veja a aula de Tucídides."
+    },
+    {
+     "titulo": "Histórias",
+     "autor": "Heródoto",
+     "nivel": 3,
+     "sobre": "O primeiro historiador, sobre as Guerras Médicas. Leia por trechos, começando pelo livro VII. Veja a aula de Heródoto."
+    }
    ]
   },
   {
@@ -1430,6 +2693,100 @@
      "nivel": 1,
      "frente": "O que era o haitianismo?",
      "verso": "O medo das elites escravistas das Américas de uma revolta de escravizados como a do Haiti."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Porto Príncipe"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 11,7 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "crioulo haitiano e francês"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 27,7 mil km², a parte oeste da ilha de Hispaniola"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "gourde"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república; desde 2021, sem presidente eleito e com instituições em crise"
+    }
+   ],
+   "geografia": [
+    "O Haiti ocupa o terço ocidental da ilha de Hispaniola, no Caribe, que divide com a República Dominicana. É um país muito montanhoso: o nome vem de uma palavra indígena taína que significaria terra de montanhas.",
+    "Na época colonial as florestas foram derrubadas para plantações e, depois, para lenha e carvão. Hoje a cobertura florestal é muito pequena, o que agrava a erosão e as enchentes.",
+    "O país fica na rota dos furacões e sobre falhas geológicas. O terremoto de 12 de janeiro de 2010 destruiu boa parte de Porto Príncipe e matou mais de 200 mil pessoas, segundo as estimativas mais citadas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Taínos e a colônia mais rica do mundo",
+     "periodo": "1492–1789",
+     "paragrafos": [
+      "Colombo desembarcou na ilha em 1492. Os taínos, que viviam ali, foram quase exterminados em poucas décadas por epidemias, massacres e trabalho forçado. A parte oeste da ilha passou à França em 1697 com o nome de Saint-Domingue.",
+      "No século XVIII Saint-Domingue se tornou a colônia mais lucrativa do mundo, produzindo grande parte do açúcar e do café consumidos na Europa. Para isso havia cerca de meio milhão de escravizados, muitos recém-chegados da África, para algumas dezenas de milhares de brancos e pessoas livres de cor. A mortalidade era tão alta que a colônia dependia de novos africanos o tempo todo."
+     ]
+    },
+    {
+     "titulo": "A Revolução Haitiana",
+     "periodo": "1791–1804",
+     "paragrafos": [
+      "Inspirados também pela Revolução Francesa, os escravizados do norte se levantaram em agosto de 1791, depois de uma cerimônia em Bois Caïman. Foi a maior revolta de escravizados da história. Toussaint Louverture, um ex-escravizado, se tornou o principal líder e derrotou tropas espanholas e britânicas.",
+      "A França aboliu a escravidão em 1794, mas Napoleão tentou restabelecê-la e enviou um grande exército em 1802. Toussaint foi capturado e morreu numa prisão na França. Jean-Jacques Dessalines continuou a luta, e os franceses, derrotados e dizimados pela febre amarela, se retiraram.",
+      "Em 1º de janeiro de 1804 nasceu o Haiti, a primeira república governada por pessoas negras e o primeiro país das Américas a abolir a escravidão para sempre. O exemplo apavorou os donos de escravizados de todo o continente, inclusive no Brasil, onde o medo de um novo Haiti influenciou a política do século XIX."
+     ]
+    },
+    {
+     "titulo": "A dívida da independência e o isolamento",
+     "periodo": "1804–1915",
+     "paragrafos": [
+      "As potências escravistas isolaram o novo país. Em 1825, com navios de guerra na costa, a França exigiu uma indenização de 150 milhões de francos para reconhecer a independência, reduzida depois para 90 milhões. O Haiti pagou os antigos senhores pela própria liberdade por décadas, com empréstimos de bancos franceses, o que drenou recursos que poderiam ter ido para escolas e estradas.",
+      "O século XIX teve muitos governos curtos e conflitos internos. A terra foi dividida em pequenas propriedades camponesas, e a elite urbana controlou o comércio e o Estado."
+     ]
+    },
+    {
+     "titulo": "Ocupação americana e os Duvalier",
+     "periodo": "1915–1986",
+     "paragrafos": [
+      "Os Estados Unidos ocuparam o Haiti de 1915 a 1934, controlando as finanças, reescrevendo a Constituição para permitir que estrangeiros comprassem terras e impondo trabalho forçado na construção de estradas. A resistência dos camponeses, os cacos, foi reprimida.",
+      "Em 1957 François Duvalier, o Papa Doc, chegou ao poder e criou uma ditadura com uma milícia temida, os tontons macoutes. Seu filho, Jean-Claude, o Baby Doc, herdou o cargo em 1971 e foi derrubado por protestos em 1986. Milhares de haitianos foram mortos ou fugiram do país."
+     ]
+    },
+    {
+     "titulo": "Democracia frágil, terremoto e gangues",
+     "periodo": "1986–hoje",
+     "paragrafos": [
+      "Jean-Bertrand Aristide, padre ligado aos pobres, foi eleito em 1990, derrubado por um golpe em 1991, restaurado e depois afastado de novo em 2004. A partir de 2004 o Brasil comandou a missão de paz da ONU no Haiti, a MINUSTAH, até 2017. Depois do terremoto de 2010, dezenas de milhares de haitianos migraram para o Brasil.",
+      "Em 2021 o presidente Jovenel Moïse foi assassinado. Desde então gangues armadas dominam grande parte de Porto Príncipe, e milhões de pessoas enfrentam fome e violência. A história do Haiti ajuda a entender como o colonialismo, a dívida e as intervenções estrangeiras pesam até hoje."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O reino deste mundo",
+     "autor": "Alejo Carpentier",
+     "nivel": 1,
+     "sobre": "Romance curto do cubano Carpentier sobre a revolução e os reis haitianos, com o realismo mágico que ele chamava de real maravilhoso."
+    },
+    {
+     "titulo": "Os jacobinos negros",
+     "autor": "C. L. R. James",
+     "nivel": 3,
+     "sobre": "O clássico de 1938 sobre Toussaint Louverture e a revolução. Mostra a revolta como parte da história mundial."
+    },
+    {
+     "titulo": "Haiti: The Aftershocks of History",
+     "autor": "Laurent Dubois",
+     "nivel": 3,
+     "sobre": "História do Haiti desde a independência, explicando a dívida e as intervenções. Em inglês."
     }
    ]
   },
@@ -1538,6 +2895,107 @@
      "frente": "Quem governou a Índia antes da Coroa britânica assumir em 1858?",
      "verso": "A Companhia Britânica das Índias Orientais, uma empresa privada."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Nova Délhi"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 1,45 bilhão (2024), o país mais populoso do mundo"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "hindi e inglês na União; 22 línguas reconhecidas na Constituição e centenas de outras"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 3,29 milhões de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "rúpia indiana"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal parlamentarista, a maior democracia do mundo em número de eleitores"
+    }
+   ],
+   "geografia": [
+    "A Índia é um subcontinente. Ao norte, o Himalaia, a cordilheira mais alta do mundo, a separa do resto da Ásia. Abaixo dele ficam as planícies férteis dos rios Indo e Ganges, onde vive uma enorme parte da população; o Ganges é sagrado para os hindus. O sul é o planalto do Decã, entre duas cadeias de montanhas litorâneas.",
+    "A vida gira em torno das monções: de junho a setembro, ventos vindos do oceano trazem a maior parte da chuva do ano. Uma monção fraca pode significar seca e quebra de safra para centenas de milhões de agricultores.",
+    "O país tem do deserto de Thar, no oeste, às florestas tropicais e às regiões mais chuvosas do planeta, no nordeste."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Harappa, os Vedas e o Buda",
+     "periodo": "c. 2600 a.C.–320 d.C.",
+     "paragrafos": [
+      "No vale do Indo floresceu, por volta de 2600 a 1900 a.C., uma das primeiras civilizações urbanas, com cidades planejadas como Harappa e Mohenjo-daro, que tinham ruas retas, esgoto e banhos públicos. Sua escrita ainda não foi decifrada.",
+      "Depois vieram os textos sagrados em sânscrito, os Vedas, base do que viria a ser o hinduísmo, e a organização da sociedade em grupos hereditários que deram origem ao sistema de castas. No século V a.C., Sidarta Gautama, o Buda, ensinou um caminho para superar o sofrimento, e na mesma época Mahavira fundou o jainismo.",
+      "O imperador Ashoka, do Império Máuria, no século III a.C., se arrependeu de uma guerra sangrenta, adotou o budismo e mandou gravar em pedras mensagens de tolerância e não violência. O budismo depois se espalhou pela Ásia."
+     ]
+    },
+    {
+     "titulo": "Ciência, sultões e mogóis",
+     "periodo": "320–1757",
+     "paragrafos": [
+      "No Império Gupta (séculos IV a VI), matemáticos indianos desenvolveram o sistema decimal com o zero, que os árabes levaram à Europa e é o que usamos hoje com o nome de algarismos indo-arábicos. Aryabhata calculou o movimento dos astros.",
+      "A partir do ano 1000 governantes muçulmanos vindos da Ásia Central se estabeleceram no norte, e o Sultanato de Délhi durou séculos. Em 1526 Babur fundou o Império Mogol. Seu neto Akbar promoveu o diálogo entre religiões, e Shah Jahan construiu o Taj Mahal no século XVII. Por volta de 1700 a Índia produzia cerca de um quarto de tudo o que era produzido no mundo, segundo estimativas históricas, sobretudo tecidos de algodão."
+     ]
+    },
+    {
+     "titulo": "O domínio britânico",
+     "periodo": "1757–1947",
+     "paragrafos": [
+      "Os europeus chegaram pelo mar: Vasco da Gama aportou em Calicute em 1498, e os portugueses ficaram em Goa até 1961. A partir de 1757, com a vitória em Plassey, uma empresa privada, a Companhia Britânica das Índias Orientais, passou a governar grandes partes do país, cobrando impostos e com exército próprio.",
+      "Depois da grande revolta de 1857, a coroa britânica assumiu o governo direto, o Raj. A Índia se tornou a joia do império: fornecia matérias-primas, comprava tecidos ingleses e soldados para as guerras britânicas. Grandes fomes, como a de Bengala em 1943, mataram milhões, agravadas pelas políticas coloniais."
+     ]
+    },
+    {
+     "titulo": "Gandhi e a independência",
+     "periodo": "1885–1948",
+     "paragrafos": [
+      "O Congresso Nacional Indiano, fundado em 1885, passou a exigir autogoverno. Mohandas Gandhi, advogado que tinha lutado contra o racismo na África do Sul, liderou a partir de 1920 campanhas de desobediência civil sem violência, como a Marcha do Sal (1930), em que milhares caminharam até o mar para fazer sal, desafiando o monopólio britânico.",
+      "A independência veio em 15 de agosto de 1947, mas com a Partição: o território foi dividido entre a Índia, de maioria hindu, e o Paquistão, de maioria muçulmana. Cerca de 15 milhões de pessoas se deslocaram e centenas de milhares, talvez um milhão ou mais, morreram em massacres. Gandhi foi assassinado em 1948 por um extremista hindu."
+     ]
+    },
+    {
+     "titulo": "A maior democracia do mundo",
+     "periodo": "1947–hoje",
+     "paragrafos": [
+      "O primeiro-ministro Jawaharlal Nehru construiu uma república laica e democrática, com planejamento econômico e não alinhamento na Guerra Fria. A Constituição de 1950, escrita sob a liderança de B. R. Ambedkar, um dalit (casta antes chamada de intocável), proibiu a discriminação por casta.",
+      "Houve guerras com o Paquistão e a China, a disputa pela Caxemira, o estado de emergência de Indira Gandhi (1975–1977) e a Revolução Verde, que acabou com as grandes fomes. Depois das reformas de 1991 a economia cresceu rapidamente, com destaque para tecnologia.",
+      "Em 2023 a Índia passou a China como país mais populoso. Narendra Modi governa desde 2014, com um nacionalismo hindu que, segundo críticos, ameaça a minoria muçulmana e a tradição laica do país."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Autobiografia: minha vida e minhas experiências com a verdade",
+     "autor": "Mohandas K. Gandhi",
+     "nivel": 1,
+     "sobre": "A vida de Gandhi contada por ele mesmo, até 1921."
+    },
+    {
+     "titulo": "Os filhos da meia-noite",
+     "autor": "Salman Rushdie",
+     "nivel": 3,
+     "sobre": "Romance sobre crianças nascidas na hora da independência. Longo e cheio de imaginação."
+    },
+    {
+     "titulo": "The Argumentative Indian",
+     "autor": "Amartya Sen",
+     "nivel": 3,
+     "sobre": "Ensaios sobre a tradição indiana de debate e pluralismo. Veja a aula de Amartya Sen."
+    },
+    {
+     "titulo": "India After Gandhi",
+     "autor": "Ramachandra Guha",
+     "nivel": 3,
+     "sobre": "A história da Índia independente. Longa, mas muito bem escrita. Em inglês."
+    }
    ]
   },
   {
@@ -1629,6 +3087,106 @@
      "nivel": 1,
      "frente": "O que criou a Revolução Iraniana de 1979?",
      "verso": "Uma república islâmica governada por líderes religiosos, liderada pelo aiatolá Khomeini."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Teerã"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 91 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "persa (farsi); também azeri, curdo, árabe, balúchi e outras"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1,65 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "rial"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república islâmica, com um Líder Supremo religioso acima do presidente eleito"
+    }
+   ],
+   "geografia": [
+    "O Irã é um grande planalto cercado de montanhas, como os Zagros a oeste e os Elburz ao norte, onde fica o Damavand, vulcão de mais de 5.600 metros. O centro tem dois grandes desertos, de sal e de areia.",
+    "A água sempre foi o desafio. Há mais de 2.500 anos os persas criaram os qanats, túneis subterrâneos que levam a água das montanhas até as cidades e campos, técnica que se espalhou por vários continentes.",
+    "O país fica entre o Mar Cáspio e o Golfo Pérsico e controla um lado do Estreito de Ormuz, por onde passa uma grande parte do petróleo exportado no mundo. Tem enormes reservas de petróleo e gás."
+   ],
+   "capitulos": [
+    {
+     "titulo": "O Império Persa",
+     "periodo": "c. 550–330 a.C.",
+     "paragrafos": [
+      "Ciro, o Grande, fundou o Império Aquemênida por volta de 550 a.C. Ele se tornou o maior império que o mundo tinha visto, do Egito e da Grécia até a Índia. Ciro ficou conhecido por respeitar religiões locais e por libertar os judeus do exílio na Babilônia.",
+      "Dario I organizou o império em províncias, as satrapias, com estradas, como a Estrada Real, correios e moeda. A capital cerimonial era Persépolis. A religião predominante era o zoroastrismo, que via o mundo como uma luta entre o bem e o mal. As guerras contra as cidades gregas, contadas por Heródoto, terminaram com derrotas persas, e Alexandre, o Grande, conquistou o império em 330 a.C."
+     ]
+    },
+    {
+     "titulo": "Partos, sassânidas e a chegada do islã",
+     "periodo": "247 a.C.–1501",
+     "paragrafos": [
+      "Os partos e depois os sassânidas reconstruíram impérios persas que enfrentaram Roma e Bizâncio por séculos. No século VII os árabes muçulmanos conquistaram a Pérsia. O islã se tornou a religião da maioria, mas a língua e a cultura persas sobreviveram e influenciaram todo o mundo islâmico.",
+      "Poetas como Ferdowsi, que escreveu o Livro dos Reis (Shahnameh) por volta do ano 1000, Rumi e Hafez são lidos até hoje. Sábios persas, como Avicena, médico e filósofo, e o matemático e poeta Omar Khayyam, foram centrais na ciência medieval."
+     ]
+    },
+    {
+     "titulo": "Safávidas, xiismo e a pressão estrangeira",
+     "periodo": "1501–1925",
+     "paragrafos": [
+      "A dinastia safávida, a partir de 1501, fez do islamismo xiita a religião oficial, o que distingue o Irã da maioria sunita do mundo muçulmano até hoje. A capital Isfahan foi uma das cidades mais belas do mundo no século XVII.",
+      "No século XIX a Pérsia ficou espremida entre a Rússia e a Grã-Bretanha, que disputavam a influência sobre o país e arrancaram concessões econômicas. Em 1906 a Revolução Constitucional criou um parlamento. Em 1908 descobriu-se petróleo, explorado por uma empresa britânica."
+     ]
+    },
+    {
+     "titulo": "Os xás Pahlavi e o golpe de 1953",
+     "periodo": "1925–1979",
+     "paragrafos": [
+      "Reza Khan tomou o poder e se tornou xá em 1925, modernizando o país à força. Em 1935 o nome oficial passou de Pérsia para Irã. Seu filho, Mohammad Reza Pahlavi, assumiu em 1941.",
+      "Em 1951 o primeiro-ministro eleito Mohammad Mossadegh nacionalizou o petróleo. Em 1953 um golpe organizado pela CIA americana e pelo serviço secreto britânico o derrubou, fortalecendo o xá. O xá promoveu modernização e direitos para as mulheres, mas governou com uma polícia secreta temida, a Savak, e muita desigualdade."
+     ]
+    },
+    {
+     "titulo": "A Revolução Islâmica",
+     "periodo": "1979–hoje",
+     "paragrafos": [
+      "Em 1979 uma revolução com milhões de pessoas nas ruas, unindo religiosos, estudantes, comunistas e liberais, derrubou o xá. O aiatolá Ruhollah Khomeini voltou do exílio e criou uma república islâmica em que o clérigo xiita tem a palavra final. Os grupos não religiosos foram eliminados, e o véu se tornou obrigatório.",
+      "Ainda em 1979 estudantes ocuparam a embaixada americana e mantiveram reféns por 444 dias, rompendo as relações com os EUA. O Iraque de Saddam invadiu o Irã em 1980, numa guerra de oito anos que matou centenas de milhares.",
+      "Desde então o Irã vive sob sanções por causa do programa nuclear, apoia grupos armados na região e reprime protestos, como os de 2022, após a morte de Mahsa Amini, jovem curda detida pela polícia da moralidade. O movimento ficou conhecido pelo lema Mulher, Vida, Liberdade."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Persépolis",
+     "autor": "Marjane Satrapi",
+     "nivel": 1,
+     "sobre": "Quadrinho autobiográfico de uma menina em Teerã durante a revolução e a guerra com o Iraque. Ótima porta de entrada."
+    },
+    {
+     "titulo": "Lendo Lolita em Teerã",
+     "autor": "Azar Nafisi",
+     "nivel": 2,
+     "sobre": "Memórias de uma professora que reunia alunas em segredo para ler romances proibidos."
+    },
+    {
+     "titulo": "Todos os homens do xá",
+     "autor": "Stephen Kinzer",
+     "nivel": 2,
+     "sobre": "A história do golpe de 1953 contra Mossadegh, escrita como reportagem."
+    },
+    {
+     "titulo": "A History of Modern Iran",
+     "autor": "Ervand Abrahamian",
+     "nivel": 3,
+     "sobre": "O Irã do século XX, de um dos principais historiadores do país. Em inglês."
     }
    ]
   },
@@ -1725,6 +3283,99 @@
      "nivel": 1,
      "frente": "Que palavras vêm do sábio al-Khwarizmi, de Bagdá?",
      "verso": "Álgebra (do título do seu livro) e algoritmo (do seu nome)."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Bagdá"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 46 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "árabe e curdo"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 438 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "dinar iraquiano"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal parlamentarista, com a Região Autônoma do Curdistão"
+    }
+   ],
+   "geografia": [
+    "O Iraque ocupa a maior parte da antiga Mesopotâmia, palavra grega que quer dizer terra entre rios: o Tigre e o Eufrates, que nascem na Turquia e se juntam antes de chegar ao Golfo Pérsico.",
+    "A planície entre os rios é fértil quando irrigada, mas tem verões entre os mais quentes do mundo. O oeste é deserto, o nordeste tem as montanhas do Curdistão, e no sul ficam os pântanos, onde vivem os árabes dos pântanos.",
+    "O Iraque tem algumas das maiores reservas de petróleo do mundo, que respondem pela maior parte da renda do Estado. A falta de água, com represas nos países vizinhos e secas mais frequentes, é um problema crescente."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Suméria, o começo da escrita",
+     "periodo": "c. 4000–2000 a.C.",
+     "paragrafos": [
+      "Na Mesopotâmia surgiram algumas das primeiras cidades do mundo, como Uruk, que por volta de 3000 a.C. tinha dezenas de milhares de habitantes. Os sumérios inventaram a escrita cuneiforme, com marcas em forma de cunha em tabletes de argila, primeiro para registrar contas e depois leis, cartas e poemas.",
+      "Eles também usaram a roda, criaram um sistema de contagem de base 60, que ainda usamos nos 60 minutos da hora e nos 360 graus do círculo, e escreveram a Epopeia de Gilgamesh, uma das obras literárias mais antigas que conhecemos."
+     ]
+    },
+    {
+     "titulo": "Babilônia e Assíria",
+     "periodo": "c. 2000–539 a.C.",
+     "paragrafos": [
+      "O rei Hamurabi, da Babilônia, publicou por volta de 1750 a.C. um dos códigos de leis mais antigos, gravado numa pedra que está hoje no Louvre. Ele previa punições diferentes conforme a posição social de quem cometia ou sofria o crime, e o princípio do olho por olho.",
+      "O Império Assírio, com capital em Nínive, dominou o Oriente Médio pela força militar no século VIII e VII a.C. Depois, Nabucodonosor II reconstruiu a Babilônia e levou os judeus ao exílio. Em 539 a.C. a cidade caiu diante dos persas."
+     ]
+    },
+    {
+     "titulo": "Bagdá, capital do mundo islâmico",
+     "periodo": "637–1258",
+     "paragrafos": [
+      "Os árabes muçulmanos conquistaram a região no século VII. Em 762 o califa abássida al-Mansur fundou Bagdá, que virou uma das maiores cidades do mundo e centro da chamada Era de Ouro islâmica.",
+      "Na Casa da Sabedoria, eruditos traduziram para o árabe obras gregas, persas e indianas. Al-Khwarizmi escreveu um tratado de onde vem a palavra álgebra, e seu nome deu origem à palavra algoritmo. Em 1258 os mongóis saquearam Bagdá, um golpe do qual a cidade demorou séculos a se recuperar."
+     ]
+    },
+    {
+     "titulo": "Otomanos, britânicos e Saddam Hussein",
+     "periodo": "1534–2003",
+     "paragrafos": [
+      "O Iraque fez parte do Império Otomano por quase quatro séculos. Depois da Primeira Guerra, os britânicos juntaram três províncias otomanas, com árabes xiitas no sul, árabes sunitas no centro e curdos no norte, e criaram um reino em 1921, sob o rei Faiçal. A independência veio em 1932.",
+      "A monarquia caiu em 1958. O partido Baath tomou o poder em 1968, e Saddam Hussein governou de 1979 a 2003 com uma ditadura brutal. Ele invadiu o Irã (guerra de 1980 a 1988, com centenas de milhares de mortos), usou armas químicas contra os curdos em Halabja (1988) e invadiu o Kuwait em 1990, sendo expulso por uma coalizão liderada pelos EUA na Guerra do Golfo (1991)."
+     ]
+    },
+    {
+     "titulo": "Invasão, guerra civil e Estado Islâmico",
+     "periodo": "2003–hoje",
+     "paragrafos": [
+      "Em 2003 os Estados Unidos e o Reino Unido invadiram o Iraque, alegando que Saddam tinha armas de destruição em massa, que nunca foram encontradas. Saddam foi derrubado e depois executado (2006). A ocupação desmontou o exército e o Estado e abriu caminho para uma guerra entre sunitas e xiitas e para grupos terroristas.",
+      "Em 2014 o Estado Islâmico tomou Mossul e grandes partes do país, cometendo massacres e o genocídio dos yazidis. Foi derrotado em 2017 por forças iraquianas, curdas e uma coalizão internacional. Hoje o Iraque tem eleições, mas enfrenta corrupção, milícias e disputas entre a influência do Irã e dos Estados Unidos."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "A epopeia de Gilgamesh",
+     "autor": "Anônimo (tradução de Jacyntho Lins Brandão: Ele que o abismo viu)",
+     "nivel": 1,
+     "sobre": "A história do rei que buscou a imortalidade. Curta; a tradução brasileira direta do acádio é de Jacyntho Lins Brandão."
+    },
+    {
+     "titulo": "A história começa na Suméria",
+     "autor": "Samuel Noah Kramer",
+     "nivel": 2,
+     "sobre": "Os primeiros registros de escolas, leis, provérbios e poemas, contados por um grande especialista."
+    },
+    {
+     "titulo": "A History of Iraq",
+     "autor": "Charles Tripp",
+     "nivel": 3,
+     "sobre": "O Iraque moderno, de 1920 até as guerras recentes. Em inglês."
     }
    ]
   },
@@ -1837,6 +3488,106 @@
      "frente": "Quais as marcas do fascismo de Mussolini?",
      "verso": "Partido único, culto ao líder, nacionalismo e violência contra opositores (1922–1943)."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Roma"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 59 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "italiano, além de alemão, francês, esloveno e outras línguas em regiões específicas"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 301 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república parlamentar, com 20 regiões"
+    }
+   ],
+   "geografia": [
+    "A Itália é uma península em forma de bota que entra no Mediterrâneo, com as grandes ilhas da Sicília e da Sardenha. Os Alpes a separam do resto da Europa no norte, e os Apeninos percorrem a península de cima a baixo.",
+    "O vale do rio Pó, no norte, é a área mais fértil e industrializada. O sul, o Mezzogiorno, é mais seco e historicamente mais pobre, uma diferença que marca a política até hoje.",
+    "A Itália tem vulcões ativos, como o Vesúvio, que destruiu Pompeia em 79 d.C., e o Etna, na Sicília. Dentro de Roma fica o Vaticano, o menor país do mundo, sede da Igreja Católica."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Roma: da cidade ao império",
+     "periodo": "753 a.C.–476 d.C.",
+     "paragrafos": [
+      "Segundo a lenda, Roma foi fundada em 753 a.C. Em 509 a.C. os romanos expulsaram os reis e criaram a República, com cônsules eleitos e o Senado. Conquistaram a Itália, venceram Cartago nas Guerras Púnicas e dominaram todo o Mediterrâneo.",
+      "As conquistas trouxeram riqueza e escravizados em massa, e também guerras civis. Júlio César tomou o poder e foi assassinado em 44 a.C.; seu herdeiro, Augusto, tornou-se o primeiro imperador em 27 a.C. O império chegou a ter talvez 60 milhões de habitantes.",
+      "Roma deixou ao mundo o latim, o direito romano (base do direito civil de muitos países, inclusive o Brasil), estradas, cidades e, a partir do século IV, o cristianismo como religião oficial. O Império do Ocidente terminou em 476."
+     ]
+    },
+    {
+     "titulo": "Cidades, papas e Renascimento",
+     "periodo": "476–1600",
+     "paragrafos": [
+      "Depois de Roma, a península ficou dividida entre reinos germânicos, bizantinos, árabes na Sicília, o papa e, mais tarde, cidades independentes. Repúblicas comerciais como Veneza e Gênova dominaram o comércio do Mediterrâneo, e Florença virou centro bancário.",
+      "Foi nessas cidades ricas que nasceu o Renascimento, nos séculos XIV a XVI: Dante, Petrarca, Leonardo da Vinci, Michelangelo, Rafael. Os humanistas redescobriram textos gregos e latinos e colocaram o ser humano no centro.",
+      "Em Florença, Maquiavel escreveu O príncipe (1513), observando como o poder realmente funcionava. Em 1633 Galileu, em Roma, foi condenado pela Inquisição por defender que a Terra gira em torno do Sol."
+     ]
+    },
+    {
+     "titulo": "Unificação e fascismo",
+     "periodo": "1815–1945",
+     "paragrafos": [
+      "A Itália só foi unificada no século XIX, no Risorgimento. O reino do Piemonte, com o primeiro-ministro Cavour, e os voluntários de Giuseppe Garibaldi, que antes tinha lutado no Sul do Brasil na Revolução Farroupilha, uniram a península entre 1859 e 1870, quando Roma virou capital.",
+      "A unificação não acabou com a pobreza, sobretudo no sul. Entre 1880 e 1920 milhões de italianos emigraram, muitos para o Brasil, especialmente para São Paulo e o Sul, e para a Argentina e os Estados Unidos.",
+      "Depois da Primeira Guerra, Benito Mussolini chegou ao poder em 1922 e criou o fascismo: partido único, culto ao líder, violência contra opositores e um Estado que pretendia controlar tudo. Aliou-se a Hitler, aprovou leis antissemitas em 1938 e foi derrubado em 1943. Em 1945 foi capturado e morto por partisans."
+     ]
+    },
+    {
+     "titulo": "República, milagre e desafios",
+     "periodo": "1946–hoje",
+     "paragrafos": [
+      "Em 1946 os italianos votaram pelo fim da monarquia. A nova república foi fundadora da integração europeia e viveu um milagre econômico nos anos 1950 e 1960, com marcas como Fiat e Olivetti.",
+      "O país também enfrentou o terrorismo dos anos de chumbo, nos anos 1970, e a máfia, combatida por juízes como Giovanni Falcone e Paolo Borsellino, assassinados em 1992. Hoje discute a dívida pública, o baixo crescimento, o envelhecimento da população e a chegada de migrantes pelo Mediterrâneo."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O príncipe",
+     "autor": "Nicolau Maquiavel",
+     "nivel": 1,
+     "sobre": "Curto e direto. Leia depois da aula de Maquiavel no app."
+    },
+    {
+     "titulo": "SPQR: uma história da Roma Antiga",
+     "autor": "Mary Beard",
+     "nivel": 2,
+     "sobre": "A história de Roma contada por uma das maiores especialistas, com humor e sem mitos."
+    },
+    {
+     "titulo": "O leopardo",
+     "autor": "Giuseppe Tomasi di Lampedusa",
+     "nivel": 2,
+     "sobre": "Romance sobre uma família aristocrática da Sicília durante a unificação: tudo deve mudar para que tudo fique como está."
+    },
+    {
+     "titulo": "O queijo e os vermes",
+     "autor": "Carlo Ginzburg",
+     "nivel": 2,
+     "sobre": "A história de um moleiro italiano julgado pela Inquisição no século XVI. Veja a aula de Ginzburg."
+    },
+    {
+     "titulo": "A cultura do Renascimento na Itália",
+     "autor": "Jacob Burckhardt",
+     "nivel": 3,
+     "sobre": "Clássico do século XIX que criou a ideia de Renascimento como nascimento do indivíduo moderno. Hoje é lido com críticas."
+    }
    ]
   },
   {
@@ -1944,6 +3695,108 @@
      "frente": "Quando e onde foram lançadas as bombas atômicas?",
      "verso": "Em Hiroshima (6 de agosto) e Nagasaki (9 de agosto) de 1945."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Tóquio"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 124 milhões (2024), em queda"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "japonês; também o ainu, ameaçado, e línguas de Okinawa"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 378 mil km², em mais de 14 mil ilhas"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "iene"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "monarquia parlamentar; o imperador é um símbolo, sem poder político"
+    }
+   ],
+   "geografia": [
+    "O Japão é um arquipélago de milhares de ilhas, com quatro principais: Hokkaido, Honshu, Shikoku e Kyushu. Cerca de três quartos do território são montanhas, então a população se concentra em planícies litorâneas estreitas. A Grande Tóquio é a maior área metropolitana do mundo.",
+    "O país fica no Círculo de Fogo do Pacífico, no encontro de quatro placas tectônicas. Por isso tem cerca de uma centena de vulcões ativos, como o Monte Fuji, e muitos terremotos e tsunamis. O terremoto e tsunami de 11 de março de 2011 mataram cerca de 18 mil pessoas e causaram o acidente nuclear de Fukushima.",
+    "Com poucos recursos minerais e pouca terra plana, o Japão sempre dependeu do mar, do arroz e, no mundo moderno, da importação de energia e matérias-primas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Origens, imperadores e samurais",
+     "periodo": "até 1600",
+     "paragrafos": [
+      "A cultura Jomon, de caçadores e pescadores, fez algumas das cerâmicas mais antigas do mundo. Depois chegaram o cultivo de arroz e o metal vindos do continente. O Japão absorveu da China e da Coreia a escrita, o budismo e o modelo de Estado, mas os adaptou: o xintoísmo, religião local dos espíritos da natureza, continuou ao lado do budismo.",
+      "Na era Heian (794–1185) a corte de Quioto criou uma literatura refinada; Murasaki Shikibu escreveu O conto de Genji, considerado um dos primeiros romances do mundo. A partir de 1185 o poder real passou aos xoguns, chefes militares, e aos samurais, enquanto o imperador ficava como figura sagrada.",
+      "Os mongóis tentaram invadir o Japão em 1274 e 1281 e fracassaram, em parte por tempestades que os japoneses chamaram de kamikaze, vento divino. Os séculos XV e XVI foram de guerras entre senhores feudais."
+     ]
+    },
+    {
+     "titulo": "O xogunato Tokugawa e o país fechado",
+     "periodo": "1600–1853",
+     "paragrafos": [
+      "Os portugueses chegaram ao Japão em 1543, trazendo armas de fogo e missionários jesuítas; palavras como pan, para pão, vêm do português. Depois de unificar o país, Tokugawa Ieyasu se tornou xogum em 1603.",
+      "Os Tokugawa perseguiram os cristãos, expulsaram os portugueses e fecharam o país por mais de 200 anos: só holandeses e chineses podiam comerciar, numa pequena ilha em Nagasaki. Houve paz longa, crescimento das cidades, como Edo, futura Tóquio, e uma cultura popular com teatro kabuki e gravuras como as de Hokusai."
+     ]
+    },
+    {
+     "titulo": "A Restauração Meiji e o império",
+     "periodo": "1853–1945",
+     "paragrafos": [
+      "Em 1853 navios de guerra americanos do comodoro Perry forçaram a abertura do Japão. Para não virar colônia como a China, um grupo de samurais derrubou o xogunato em 1868 e devolveu o poder formal ao imperador Meiji.",
+      "Em poucas décadas o Japão aboliu os samurais, criou escolas públicas, ferrovias, indústrias e um exército moderno, copiando o que via de melhor no Ocidente. Venceu a China (1895) e a Rússia (1905), tornando-se a primeira potência asiática moderna, e anexou Taiwan e a Coreia.",
+      "Em 1908 o navio Kasato Maru trouxe os primeiros 781 imigrantes japoneses ao Brasil, que hoje tem a maior comunidade de descendentes de japoneses fora do Japão. Nos anos 1930 os militares dominaram o governo: o Japão invadiu a Manchúria e a China, aliou-se à Alemanha e atacou os EUA em Pearl Harbor (1941). A ocupação japonesa na Ásia teve massacres, trabalho forçado e exploração sexual de mulheres."
+     ]
+    },
+    {
+     "titulo": "Hiroshima, ocupação e o milagre econômico",
+     "periodo": "1945–1990",
+     "paragrafos": [
+      "Em 6 e 9 de agosto de 1945 os Estados Unidos lançaram bombas atômicas sobre Hiroshima e Nagasaki, matando mais de 100 mil pessoas imediatamente e muitas mais depois. O Japão se rendeu em 15 de agosto.",
+      "Os americanos ocuparam o país até 1952. A Constituição de 1947 criou uma democracia parlamentar, deu voto às mulheres e, no artigo 9, renunciou à guerra. O imperador declarou não ser um deus.",
+      "O Japão reconstruído viveu um milagre econômico e se tornou a segunda maior economia do mundo, com empresas como Toyota, Sony e Honda e métodos de produção copiados no mundo inteiro."
+     ]
+    },
+    {
+     "titulo": "Estagnação e envelhecimento",
+     "periodo": "1990–hoje",
+     "paragrafos": [
+      "No início dos anos 1990 estourou uma enorme bolha de imóveis e ações, e o país entrou em décadas de crescimento baixo. Nessa época muitos dekasseguis, descendentes de japoneses do Brasil, foram trabalhar nas fábricas japonesas.",
+      "O Japão é hoje um dos países mais envelhecidos do mundo, com população em queda e cada vez mais idosos. Ao mesmo tempo, sua cultura pop, como mangá, anime e videogames, tem enorme influência no mundo."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Hiroshima",
+     "autor": "John Hersey",
+     "nivel": 1,
+     "sobre": "Reportagem de 1946 que acompanha seis sobreviventes da bomba. Considerada uma das maiores reportagens do século XX."
+    },
+    {
+     "titulo": "Corações sujos",
+     "autor": "Fernando Morais",
+     "nivel": 1,
+     "sobre": "Os imigrantes japoneses no Brasil que não acreditaram na derrota do Japão em 1945 e a violência da Shindo Renmei."
+    },
+    {
+     "titulo": "Kokoro",
+     "autor": "Natsume Soseki",
+     "nivel": 2,
+     "sobre": "Romance de 1914 sobre amizade, culpa e a passagem do Japão antigo para o moderno."
+    },
+    {
+     "titulo": "O crisântemo e a espada",
+     "autor": "Ruth Benedict",
+     "nivel": 3,
+     "sobre": "Estudo antropológico de 1946, feito para o governo americano. Clássico, mas hoje criticado por generalizar; leia com olhar crítico."
+    }
    ]
   },
   {
@@ -2039,6 +3892,106 @@
      "nivel": 1,
      "frente": "Por que a Constituição mexicana de 1917 é importante?",
      "verso": "É uma das primeiras a garantir direitos sociais, como reforma agrária e direitos trabalhistas."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Cidade do México"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 130 milhões (2024), o maior país de língua espanhola"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "espanhol e 68 línguas indígenas reconhecidas, como o náuatle e o maia"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1,96 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "peso mexicano"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal presidencialista, com 32 entidades federativas"
+    }
+   ],
+   "geografia": [
+    "O México fica entre os Estados Unidos e a América Central. Duas cordilheiras, a Sierra Madre Ocidental e a Oriental, cercam um planalto central alto, onde está a capital, a mais de 2.200 metros de altitude.",
+    "O norte é seco, com desertos; o sul é tropical e úmido, com florestas na península de Yucatán. Uma faixa de vulcões, como o Popocatépetl, atravessa o país, e os terremotos são frequentes, como o de 1985, que devastou a capital.",
+    "A Cidade do México foi construída sobre o lago onde ficava Tenochtitlán, a capital asteca. Por isso a cidade afunda alguns centímetros por ano, e sofre com falta de água. A fronteira de cerca de 3 mil km com os Estados Unidos é uma das mais atravessadas do mundo."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Olmecas, maias e astecas",
+     "periodo": "c. 1500 a.C.–1519",
+     "paragrafos": [
+      "A Mesoamérica foi um dos poucos lugares do mundo onde a agricultura surgiu de forma independente: ali foram domesticados o milho, o feijão, a abóbora, o tomate, o chocolate e a pimenta. Os olmecas, por volta de 1500 a.C., são considerados a primeira grande civilização da região.",
+      "Os maias, no sul, criaram cidades com pirâmides, uma escrita completa, um calendário preciso e o conceito de zero. Teotihuacán, perto da atual capital, foi uma das maiores cidades do mundo por volta do ano 500.",
+      "Os astecas (ou mexicas) fundaram Tenochtitlán por volta de 1325, numa ilha do lago Texcoco. No início do século XVI ela tinha talvez 200 mil habitantes, mais que a maioria das cidades europeias, e dominava um império que cobrava tributos de muitos povos vizinhos."
+     ]
+    },
+    {
+     "titulo": "A conquista e a Nova Espanha",
+     "periodo": "1519–1810",
+     "paragrafos": [
+      "Hernán Cortés chegou em 1519 com algumas centenas de espanhóis. Conseguiu a aliança de milhares de indígenas inimigos dos astecas, como os tlaxcaltecas, e contou com a tradutora indígena Malinche. A varíola devastou Tenochtitlán, que caiu em 1521.",
+      "A população indígena despencou nas décadas seguintes, por epidemias, guerra e trabalho forçado. A Nova Espanha virou a colônia mais rica do império espanhol, graças à prata de Zacatecas e Guanajuato. Formou-se uma sociedade mestiça, organizada em hierarquias de origem e cor, e a Virgem de Guadalupe tornou-se um símbolo de identidade."
+     ]
+    },
+    {
+     "titulo": "Independência, guerras e a perda do norte",
+     "periodo": "1810–1876",
+     "paragrafos": [
+      "Em 16 de setembro de 1810 o padre Miguel Hidalgo chamou o povo à revolta, o Grito de Dolores. A guerra durou até 1821, quando o México se tornou independente.",
+      "O novo país viveu décadas de instabilidade. O Texas se separou em 1836, e na guerra contra os Estados Unidos (1846–1848) o México perdeu cerca de metade do território, incluindo a Califórnia. Depois, a França impôs um imperador, Maximiliano, derrotado e fuzilado em 1867 pelas forças do presidente Benito Juárez, indígena zapoteca e símbolo do liberalismo mexicano."
+     ]
+    },
+    {
+     "titulo": "A Revolução Mexicana",
+     "periodo": "1876–1940",
+     "paragrafos": [
+      "Porfirio Díaz governou como ditador por mais de 30 anos, modernizando ferrovias e minas, mas concentrando terras nas mãos de poucos. Em 1910 começou a Revolução Mexicana, a primeira grande revolução social do século XX, com líderes populares como Emiliano Zapata, no sul, e Pancho Villa, no norte. Cerca de um milhão de pessoas morreram.",
+      "A Constituição de 1917 trouxe a reforma agrária, direitos trabalhistas e o controle nacional sobre o subsolo, antes até da Revolução Russa. O presidente Lázaro Cárdenas distribuiu terras e nacionalizou o petróleo em 1938. Os muralistas, como Diego Rivera, pintaram a história do povo nas paredes públicas."
+     ]
+    },
+    {
+     "titulo": "O México contemporâneo",
+     "periodo": "1940–hoje",
+     "paragrafos": [
+      "O Partido Revolucionário Institucional (PRI) governou por 71 anos seguidos, num sistema com eleições, mas pouco competitivas. Em 1968 o massacre de estudantes em Tlatelolco, dias antes das Olimpíadas, marcou o país. A democracia plena chegou com a vitória da oposição em 2000.",
+      "Desde 1994 o México tem um acordo de livre comércio com os Estados Unidos e o Canadá, e hoje é um dos maiores exportadores de carros do mundo. Também sofre com a violência ligada aos cartéis do narcotráfico: o país registrou centenas de milhares de homicídios desde 2006, quando o governo declarou guerra às drogas. Em 2024 Claudia Sheinbaum se tornou a primeira mulher presidente."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Pedro Páramo",
+     "autor": "Juan Rulfo",
+     "nivel": 1,
+     "sobre": "Romance curto e misterioso sobre um povoado de mortos, que inspirou García Márquez. Mostra o México rural depois da revolução."
+    },
+    {
+     "titulo": "A visão dos vencidos",
+     "autor": "Miguel León-Portilla",
+     "nivel": 2,
+     "sobre": "A conquista contada a partir de textos indígenas em náuatle."
+    },
+    {
+     "titulo": "O labirinto da solidão",
+     "autor": "Octavio Paz",
+     "nivel": 2,
+     "sobre": "Ensaio do Nobel mexicano sobre a identidade do país. Parecido, em proposta, com Raízes do Brasil."
+    },
+    {
+     "titulo": "A conquista da América: a questão do outro",
+     "autor": "Tzvetan Todorov",
+     "nivel": 2,
+     "sobre": "Como Cortés venceu também pelos signos e pela comunicação."
     }
    ]
   },
@@ -2137,6 +4090,106 @@
      "frente": "O que foi a Guerra de Biafra?",
      "verso": "A guerra de separação da região igbo (1967–1970), com uma fome que matou centenas de milhares ou mais."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Abuja"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 230 milhões (2024), o país mais populoso da África"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "inglês oficial; hauçá, iorubá e igbo são as maiores das mais de 500 línguas"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 924 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "naira"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república federal presidencialista, com 36 estados"
+    }
+   ],
+   "geografia": [
+    "A Nigéria fica no oeste da África, no Golfo da Guiné. O rio Níger, que dá nome ao país, e seu afluente Benue formam um grande Y no mapa e dividem o território em regiões. O delta do Níger, no sul, é um dos maiores do mundo, com mangues e muito petróleo.",
+    "O sul é úmido, com florestas tropicais; o centro tem savanas; e o norte é mais seco, chegando ao Sahel, na borda do Saara, onde o avanço do deserto e a falta de chuva aumentam conflitos entre pastores e agricultores.",
+    "Lagos, no litoral, é uma das maiores cidades da África. A população é muito jovem: a idade mediana fica por volta de 18 anos, e a ONU projeta que a Nigéria estará entre os países mais populosos do mundo nas próximas décadas."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Reinos antes dos europeus",
+     "periodo": "até 1800",
+     "paragrafos": [
+      "A cultura Nok, a partir de cerca de 1500 a.C., deixou esculturas de terracota e é uma das mais antigas da África Ocidental a trabalhar o ferro. Ife, cidade sagrada dos iorubás, produziu cabeças de bronze e terracota de grande realismo entre os séculos XII e XV.",
+      "O Reino do Benim, no sul, ficou famoso pelos bronzes, placas de metal que decoravam o palácio do rei, o oba. No norte, as cidades-Estado hauçás e o império de Kanem-Bornu comerciavam pelo Saara e adotaram o islamismo. No sudeste, os igbos viviam em comunidades sem reis centralizados, governadas por conselhos."
+     ]
+    },
+    {
+     "titulo": "O tráfico de escravizados e o Brasil",
+     "periodo": "séculos XVI–XIX",
+     "paragrafos": [
+      "O litoral da atual Nigéria, especialmente a área chamada pelos europeus de Costa dos Escravos e os portos da baía de Biafra, foi uma das principais regiões de embarque no tráfico atlântico. Guerras entre Estados africanos, como no colapso do império iorubá de Oyo no início do século XIX, produziam cativos vendidos aos europeus.",
+      "Muitos iorubás, chamados de nagôs no Brasil, foram trazidos para a Bahia. Deles vêm o candomblé, o culto aos orixás, muitas palavras e comidas. A Revolta dos Malês, em Salvador (1835), foi liderada sobretudo por africanos muçulmanos, muitos hauçás e iorubás. Depois da abolição, alguns ex-escravizados voltaram a Lagos, onde ainda há bairros e casas de estilo brasileiro."
+     ]
+    },
+    {
+     "titulo": "Colonização britânica",
+     "periodo": "1851–1960",
+     "paragrafos": [
+      "Os britânicos ocuparam Lagos em 1861 e foram avançando pelo interior. Em 1897 uma expedição britânica saqueou a cidade do Benim e levou milhares de bronzes, hoje em museus europeus; alguns começaram a ser devolvidos recentemente.",
+      "Em 1914 o norte e o sul foram unidos numa só colônia, a Nigéria, juntando povos com línguas, religiões e histórias muito diferentes. Os britânicos governaram o norte muçulmano por meio dos emires, e o sul, mais cristianizado, recebeu mais escolas, o que criou desigualdades duradouras."
+     ]
+    },
+    {
+     "titulo": "Independência e a guerra de Biafra",
+     "periodo": "1960–1999",
+     "paragrafos": [
+      "A Nigéria ficou independente em 1º de outubro de 1960. As tensões entre as regiões levaram a golpes militares em 1966 e a massacres de igbos no norte. Em 1967 o sudeste, de maioria igbo, declarou independência como República de Biafra.",
+      "A guerra civil (1967–1970) e o bloqueio imposto pelo governo causaram uma fome terrível; estima-se que entre 500 mil e 2 milhões de pessoas morreram, a maioria civis e crianças. Biafra foi derrotada.",
+      "O petróleo, que virou a maior fonte de renda nos anos 1970, enriqueceu elites e militares, mas trouxe corrupção e poluição no delta. Ditaduras militares governaram a maior parte do tempo até 1999; em 1995 o escritor Ken Saro-Wiwa, que defendia o povo ogoni contra a poluição, foi enforcado."
+     ]
+    },
+    {
+     "titulo": "Democracia, Nollywood e desafios",
+     "periodo": "1999–hoje",
+     "paragrafos": [
+      "Desde 1999 a Nigéria tem governos civis eleitos, e em 2015 pela primeira vez um presidente da oposição venceu nas urnas. O norte enfrenta o grupo jihadista Boko Haram, que em 2014 sequestrou 276 meninas de uma escola em Chibok.",
+      "A Nigéria é uma das maiores economias da África e uma potência cultural: a indústria de cinema de Nollywood está entre as que mais produzem filmes no mundo, o afrobeats conquistou o planeta, e escritores como Chinua Achebe, Wole Soyinka, o primeiro africano a ganhar o Nobel de Literatura (1986), e Chimamanda Ngozi Adichie são lidos no mundo todo."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O mundo se despedaça",
+     "autor": "Chinua Achebe",
+     "nivel": 1,
+     "sobre": "Romance sobre uma aldeia igbo na chegada dos missionários e do governo britânico. O livro africano mais lido do mundo."
+    },
+    {
+     "titulo": "O perigo de uma história única",
+     "autor": "Chimamanda Ngozi Adichie",
+     "nivel": 1,
+     "sobre": "Palestra transformada em livrinho sobre os estereótipos que temos de outros povos."
+    },
+    {
+     "titulo": "Meio sol amarelo",
+     "autor": "Chimamanda Ngozi Adichie",
+     "nivel": 2,
+     "sobre": "Romance sobre a guerra de Biafra contado por personagens de diferentes classes."
+    },
+    {
+     "titulo": "A History of Nigeria",
+     "autor": "Toyin Falola e Matthew M. Heaton",
+     "nivel": 3,
+     "sobre": "História completa do país, dos reinos antigos à democracia. Em inglês."
+    }
    ]
   },
   {
@@ -2229,6 +4282,98 @@
      "frente": "Por que os Países Baixos atraíram filósofos no século XVII?",
      "verso": "Pela tolerância religiosa e de pensamento, rara na Europa da época."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Amsterdã (o governo fica em Haia)"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 18 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "neerlandês (holandês); frísio na Frísia"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 42 mil km², menor que o estado do Rio de Janeiro"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "monarquia parlamentar"
+    }
+   ],
+   "geografia": [
+    "Países Baixos quer dizer terras baixas: cerca de um quarto do território fica abaixo do nível do mar. Boa parte do país foi conquistada da água ao longo de séculos, com diques, moinhos que bombeavam água e terras secas chamadas pôlderes.",
+    "O país fica na foz de grandes rios europeus, como o Reno e o Mosa. Por isso Roterdã é o maior porto da Europa, a porta de entrada de mercadorias para a Alemanha e o centro do continente.",
+    "Holanda é o nome de duas províncias, mas virou apelido do país inteiro. O clima é temperado e chuvoso, e o país é um dos maiores exportadores de alimentos do mundo, apesar do tamanho, graças a estufas e alta tecnologia agrícola."
+   ],
+   "capitulos": [
+    {
+     "titulo": "A revolta contra a Espanha",
+     "periodo": "1568–1648",
+     "paragrafos": [
+      "No século XVI a região pertencia aos Habsburgo espanhóis. Muitos holandeses tinham virado protestantes calvinistas, e Filipe II reprimiu com força. Em 1568, liderados por Guilherme de Orange, eles se revoltaram, começando uma guerra que durou 80 anos.",
+      "As províncias do norte declararam independência em 1581 e formaram a República das Sete Províncias Unidas, uma república de mercadores num mundo de reis. A Espanha só reconheceu a independência na Paz de Vestfália, em 1648."
+     ]
+    },
+    {
+     "titulo": "O Século de Ouro",
+     "periodo": "século XVII",
+     "paragrafos": [
+      "No século XVII a pequena república se tornou a maior potência comercial do mundo. Em 1602 nasceu a Companhia das Índias Orientais (VOC), que vendia ações ao público e é considerada uma das primeiras grandes sociedades anônimas. Em Amsterdã funcionou uma das primeiras bolsas de valores.",
+      "A república era relativamente tolerante para a época e acolheu judeus expulsos de Portugal e da Espanha e pensadores perseguidos. Ali viveram Espinosa, que era de família judia portuguesa, e Descartes, e pintaram Rembrandt e Vermeer.",
+      "A riqueza também veio da violência colonial: a VOC dominou a Indonésia à força, e a Companhia das Índias Ocidentais participou do tráfico de africanos escravizados. Entre 1630 e 1654 os holandeses ocuparam o Nordeste do Brasil, com o governo de Maurício de Nassau no Recife."
+     ]
+    },
+    {
+     "titulo": "Reino, colônias e ocupação nazista",
+     "periodo": "1795–1945",
+     "paragrafos": [
+      "A república foi conquistada pela França revolucionária em 1795. Depois de Napoleão, nasceu o Reino dos Países Baixos (1815); a Bélgica se separou em 1830. As colônias, especialmente a Indonésia, continuaram rendendo lucros, com cultivos obrigatórios impostos aos camponeses javaneses. Os holandeses só aboliram a escravidão em 1863.",
+      "Na Segunda Guerra os Países Baixos foram invadidos pela Alemanha em 1940. Cerca de 100 mil judeus holandeses foram deportados e mortos, uma das maiores proporções da Europa Ocidental. Anne Frank, que se escondia em Amsterdã, foi uma delas. O inverno de 1944–1945 trouxe uma fome que matou cerca de 20 mil pessoas."
+     ]
+    },
+    {
+     "titulo": "Pós-guerra: diques, Europa e tolerância",
+     "periodo": "1945–hoje",
+     "paragrafos": [
+      "Depois de uma guerra, a Indonésia ficou independente em 1949. Em 1953 uma grande enchente matou mais de 1.800 pessoas, e o país construiu o Plano Delta, um dos maiores sistemas de proteção contra o mar do mundo. Hoje é referência mundial em adaptação às mudanças climáticas.",
+      "Os Países Baixos foram fundadores da integração europeia e ficaram conhecidos por políticas liberais, como o primeiro casamento entre pessoas do mesmo sexo do mundo (2001). Também debatem a imigração e, há poucos anos, o governo e o rei pediram desculpas oficiais pela escravidão (2022–2023)."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "O diário de Anne Frank",
+     "autor": "Anne Frank",
+     "nivel": 1,
+     "sobre": "Escrito no esconderijo em Amsterdã entre 1942 e 1944."
+    },
+    {
+     "titulo": "Moça com brinco de pérola",
+     "autor": "Tracy Chevalier",
+     "nivel": 1,
+     "sobre": "Romance que imagina a vida em torno do pintor Vermeer, na Delft do Século de Ouro. É ficção, mas mostra bem a época."
+    },
+    {
+     "titulo": "O negócio do Brasil",
+     "autor": "Evaldo Cabral de Mello",
+     "nivel": 2,
+     "sobre": "Como Portugal negociou com os holandeses a devolução do Nordeste. Liga a Holanda à história do Brasil."
+    },
+    {
+     "titulo": "O desconforto da riqueza",
+     "autor": "Simon Schama",
+     "nivel": 3,
+     "sobre": "A cultura holandesa no Século de Ouro: dinheiro, religião e culpa. Longo e cheio de imagens."
+    }
    ]
   },
   {
@@ -2317,6 +4462,99 @@
      "nivel": 1,
      "frente": "Quem foi Túpac Amaru II?",
      "verso": "Líder de uma grande rebelião indígena contra o domínio espanhol (1780–1781), executado em Cusco."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Lima"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 34 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "espanhol, quéchua e aimará, além de dezenas de línguas amazônicas"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 1,29 milhão de km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "sol"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república presidencialista"
+    }
+   ],
+   "geografia": [
+    "O Peru tem três regiões muito diferentes lado a lado. A costa é um deserto estreito, um dos mais secos do mundo, cortado por rios que descem da montanha e formam oásis. A serra são os Andes, com picos acima de 6 mil metros e vales altos. E a selva, a leste, é parte da Amazônia, onde nasce o próprio rio Amazonas.",
+    "O mar do Peru é um dos mais ricos em peixes do planeta, por causa da corrente fria de Humboldt. Quando ela enfraquece, acontece o El Niño, que traz chuvas fortes à costa e afeta o clima do mundo inteiro, inclusive o do Brasil.",
+    "Viver nos Andes exigiu soluções engenhosas: terraços de cultivo nas encostas, armazenamento de alimentos e o aproveitamento de vários andares ecológicos, do vale quente ao pasto gelado. Foi ali que a batata foi domesticada, com milhares de variedades."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Civilizações antes dos incas",
+     "periodo": "c. 3000 a.C.–1400",
+     "paragrafos": [
+      "Os Andes foram outro berço independente da civilização. Caral, na costa, com pirâmides de mais de 4.500 anos, é uma das cidades mais antigas das Américas, contemporânea das pirâmides do Egito.",
+      "Depois vieram culturas como Chavín, os Paracas, com seus tecidos, os Nazca, com as famosas linhas desenhadas no deserto, os Moche, grandes ceramistas e ourives, e os impérios Wari e Chimú. Os incas herdaram muito desses povos."
+     ]
+    },
+    {
+     "titulo": "O Império Inca",
+     "periodo": "c. 1400–1532",
+     "paragrafos": [
+      "A partir de Cusco, os incas construíram em menos de um século o maior império das Américas, o Tawantinsuyu, que ia do atual Equador ao Chile e à Argentina, com cerca de 10 milhões de pessoas.",
+      "O império não tinha escrita alfabética nem moeda, mas registrava números e informações em cordões com nós, os quipus, e organizava o trabalho por meio da mita, um sistema de turnos obrigatórios em troca de proteção e alimentos dos armazéns do Estado. Uma rede de cerca de 40 mil quilômetros de estradas ligava o território, percorrida por mensageiros. Machu Picchu foi construída nesse período."
+     ]
+    },
+    {
+     "titulo": "Conquista e Vice-Reino",
+     "periodo": "1532–1821",
+     "paragrafos": [
+      "Francisco Pizarro chegou em 1532, quando o império saía de uma guerra civil entre os irmãos Atahualpa e Huáscar, e uma epidemia de varíola já tinha matado o imperador anterior. Pizarro capturou Atahualpa em Cajamarca, recebeu um quarto cheio de ouro como resgate e o executou mesmo assim, em 1533.",
+      "O Vice-Reino do Peru, com capital em Lima, foi por séculos o centro do poder espanhol na América do Sul. Os espanhóis reaproveitaram a mita para obrigar indígenas a trabalhar nas minas de prata de Potosí, onde muitos morreram. Em 1780 Túpac Amaru II liderou a maior rebelião indígena da época colonial, esmagada no ano seguinte."
+     ]
+    },
+    {
+     "titulo": "República, guano e guerras",
+     "periodo": "1821–1990",
+     "paragrafos": [
+      "José de San Martín proclamou a independência em 1821, e Simón Bolívar e Antonio José de Sucre a consolidaram em 1824. No século XIX o país enriqueceu com a venda do guano, fezes de aves marinhas usadas como adubo na Europa, mas a riqueza ficou com poucos.",
+      "Na Guerra do Pacífico (1879–1884) Peru e Bolívia perderam para o Chile, e a Bolívia perdeu sua saída para o mar. No século XX houve governos oligárquicos, militares reformistas, como o de Velasco Alvarado, que fez a reforma agrária em 1969, e uma grave crise econômica nos anos 1980."
+     ]
+    },
+    {
+     "titulo": "Violência, Fujimori e instabilidade",
+     "periodo": "1980–hoje",
+     "paragrafos": [
+      "O grupo maoísta Sendero Luminoso iniciou em 1980 uma guerra contra o Estado. A Comissão da Verdade estimou cerca de 69 mil mortos entre 1980 e 2000, a maioria camponeses falantes de quéchua, vítimas tanto da guerrilha quanto das forças do Estado.",
+      "Alberto Fujimori, eleito em 1990, venceu a hiperinflação e prendeu o líder do Sendero, mas fechou o Congresso em 1992 e foi depois condenado por corrupção e violações de direitos humanos. Desde 2016 o Peru vive grande instabilidade, com vários presidentes afastados ou derrubados pelo Congresso, enquanto a economia cresce com a mineração de cobre e ouro."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Comentários reais dos incas",
+     "autor": "Inca Garcilaso de la Vega",
+     "nivel": 2,
+     "sobre": "Escrito em 1609 por um filho de capitão espanhol com uma princesa inca. Leia trechos: é uma das primeiras vozes mestiças da América."
+    },
+    {
+     "titulo": "1491: novas revelações das Américas antes de Colombo",
+     "autor": "Charles C. Mann",
+     "nivel": 2,
+     "sobre": "Jornalismo científico sobre as sociedades americanas antes dos europeus, com capítulos sobre os Andes."
+    },
+    {
+     "titulo": "Conversa no Catedral",
+     "autor": "Mario Vargas Llosa",
+     "nivel": 3,
+     "sobre": "Romance do Nobel peruano sobre a ditadura de Odría nos anos 1950. Complexo, com vozes que se cruzam."
     }
    ]
   },
@@ -2430,6 +4668,107 @@
      "nivel": 1,
      "frente": "O que foi a Revolução dos Cravos?",
      "verso": "A queda quase sem violência da ditadura de Salazar em 25 de abril de 1974, que levou à democracia e à independência das colônias africanas."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Lisboa"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 10,6 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "português e, numa pequena região, o mirandês"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 92 mil km², com os arquipélagos dos Açores e da Madeira"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "euro"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república semipresidencialista, na União Europeia desde 1986"
+    }
+   ],
+   "geografia": [
+    "Portugal fica no extremo oeste da Península Ibérica, de frente para o Atlântico. O rio Tejo divide o país em duas partes: o norte, montanhoso, chuvoso e de pequenas propriedades, e o sul, com planícies quentes e secas como o Alentejo, de grandes propriedades.",
+    "Os arquipélagos dos Açores e da Madeira, no meio do Atlântico, foram ocupados pelos portugueses no século XV e serviram de laboratório para o que viria depois: na Madeira começou o cultivo de cana com trabalho escravizado que seria levado ao Brasil.",
+    "A posição virada para o mar, sem saída terrestre a não ser pela Espanha, ajuda a explicar por que um país pequeno apostou na navegação. As correntes e os ventos do Atlântico, conhecidos aos poucos pelos pilotos, eram o verdadeiro mapa da expansão."
+   ],
+   "capitulos": [
+    {
+     "titulo": "De condado a reino",
+     "periodo": "séculos IX–XIV",
+     "paragrafos": [
+      "A península foi romana e depois visigoda, e a partir de 711 quase toda muçulmana. No norte cristão, o Condado Portucalense ganhou força durante as guerras contra os muçulmanos. D. Afonso Henriques se declarou rei e foi reconhecido por Castela em 1143; Lisboa foi tomada em 1147.",
+      "Em 1249 os portugueses conquistaram o Algarve, e as fronteiras ficaram quase iguais às de hoje, entre as mais antigas da Europa. Na crise de 1383–1385, a vitória em Aljubarrota contra Castela confirmou a independência e levou ao trono a dinastia de Avis, ligada a comerciantes de Lisboa e do Porto."
+     ]
+    },
+    {
+     "titulo": "Os descobrimentos e o primeiro império global",
+     "periodo": "1415–1580",
+     "paragrafos": [
+      "A conquista de Ceuta, no norte da África, em 1415, abriu a expansão. Navegando pela costa africana, os portugueses chegaram ao Cabo da Boa Esperança com Bartolomeu Dias (1488) e à Índia com Vasco da Gama (1498). Pedro Álvares Cabral chegou ao Brasil em 1500.",
+      "Portugal montou uma rede de fortalezas e feitorias da África ao Japão, controlando rotas de especiarias, ouro e pessoas. Também foi pioneiro no tráfico atlântico de africanos escravizados, que ganhou escala com o açúcar das ilhas e do Brasil.",
+      "Em 1578 o jovem rei D. Sebastião morreu na batalha de Alcácer-Quibir, no Marrocos, sem herdeiros. Em 1580 Filipe II da Espanha assumiu a coroa, e por 60 anos os dois reinos tiveram o mesmo rei. Nasceu daí o sebastianismo, a crença na volta do rei perdido."
+     ]
+    },
+    {
+     "titulo": "Restauração, ouro do Brasil e terremoto",
+     "periodo": "1640–1807",
+     "paragrafos": [
+      "Em 1640 os portugueses restauraram a independência com D. João IV, da casa de Bragança. Para enfrentar a Espanha, Portugal se aproximou da Inglaterra, uma aliança que marcaria séculos, como no Tratado de Methuen (1703), que trocava vinho português por tecidos ingleses.",
+      "O ouro de Minas Gerais encheu os cofres no século XVIII, mas boa parte acabou indo pagar importações inglesas. Em 1755 um terremoto seguido de tsunami e incêndio destruiu Lisboa. O Marquês de Pombal reconstruiu a cidade com ruas planejadas, expulsou os jesuítas (1759) e reformou o Estado com mão de ferro. O desastre também provocou um grande debate filosófico na Europa sobre o mal e a Providência."
+     ]
+    },
+    {
+     "titulo": "Corte no Rio, monarquia liberal e ditadura",
+     "periodo": "1807–1974",
+     "paragrafos": [
+      "Com a invasão francesa de 1807, a corte se mudou para o Rio de Janeiro, caso único de uma metrópole governada a partir da colônia. A Revolução Liberal do Porto (1820) exigiu a volta do rei e uma constituição; pouco depois o Brasil se tornou independente.",
+      "O século XIX teve guerras civis entre liberais e absolutistas e uma economia fraca. A república foi proclamada em 1910, mas foi instável, e em 1926 um golpe militar abriu caminho para António de Oliveira Salazar. O Estado Novo português (1933–1974) foi uma ditadura com polícia política, censura e o lema Deus, Pátria e Família.",
+      "Enquanto outras potências deixavam suas colônias, Salazar insistiu em mantê-las. De 1961 a 1974 Portugal travou guerras em Angola, Guiné-Bissau e Moçambique, que custaram muitas vidas e empurraram muitos jovens à emigração."
+     ]
+    },
+    {
+     "titulo": "A Revolução dos Cravos e a democracia",
+     "periodo": "1974–hoje",
+     "paragrafos": [
+      "Em 25 de abril de 1974 capitães cansados da guerra derrubaram a ditadura quase sem violência, e a população colocou cravos nos canos das armas. As colônias africanas ficaram independentes em 1975, e centenas de milhares de portugueses voltaram da África.",
+      "A Constituição de 1976 instalou a democracia. Portugal entrou na Comunidade Europeia em 1986 e adotou o euro. Hoje é um país de emigração e imigração ao mesmo tempo: muitos portugueses vivem fora, e os brasileiros são a maior comunidade estrangeira no país."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Ensaio sobre a cegueira",
+     "autor": "José Saramago",
+     "nivel": 1,
+     "sobre": "Romance do único Nobel de Literatura em língua portuguesa. Não é sobre a história do país, mas é a porta de entrada para Saramago; depois leia O ano da morte de Ricardo Reis, ambientado na Lisboa de Salazar."
+    },
+    {
+     "titulo": "História concisa de Portugal",
+     "autor": "José Hermano Saraiva",
+     "nivel": 2,
+     "sobre": "Visão geral curta, escrita por um divulgador muito conhecido em Portugal."
+    },
+    {
+     "titulo": "O império marítimo português, 1415–1825",
+     "autor": "Charles R. Boxer",
+     "nivel": 3,
+     "sobre": "Clássico sobre como funcionava o império, da Ásia ao Brasil, inclusive o racismo e o tráfico."
+    },
+    {
+     "titulo": "Os Lusíadas",
+     "autor": "Luís de Camões",
+     "nivel": 3,
+     "sobre": "O poema épico de 1572 sobre a viagem de Vasco da Gama. Leia uma edição comentada, por trechos."
     }
    ]
   },
@@ -2548,6 +4887,109 @@
      "frente": "Quem recebeu indenização com a abolição britânica de 1833?",
      "verso": "Os donos de escravizados, e não as pessoas escravizadas."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Londres"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 69 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "inglês; galês, gaélico escocês e irlandês têm reconhecimento regional"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 243 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "libra esterlina"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "monarquia parlamentar formada por Inglaterra, Escócia, País de Gales e Irlanda do Norte"
+    }
+   ],
+   "geografia": [
+    "O Reino Unido fica na ilha da Grã-Bretanha e no nordeste da ilha da Irlanda. Ser ilha protegeu o país de invasões por quase mil anos, desde 1066, e empurrou sua história para o mar.",
+    "O clima é temperado e úmido por causa da Corrente do Golfo, que esquenta o noroeste da Europa. O sul e o leste da Inglaterra são mais planos e agrícolas; a Escócia e o País de Gales são mais montanhosos.",
+    "Jazidas de carvão e ferro, rios navegáveis e portos ajudaram a fazer daqui o berço da Revolução Industrial. A mistura de quatro nações num só Estado explica debates atuais, como os pedidos de independência da Escócia."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Invasões e o nascimento da Inglaterra",
+     "periodo": "até 1485",
+     "paragrafos": [
+      "A ilha foi habitada por povos celtas, conquistada em parte pelos romanos (a partir de 43 d.C.) e depois ocupada por anglos e saxões, povos germânicos que deram origem ao inglês, e por vikings. Em 1066 Guilherme, duque da Normandia, venceu a batalha de Hastings e se tornou rei, trazendo o francês para a corte e um governo centralizado.",
+      "Em 1215 os barões obrigaram o rei João a assinar a Magna Carta, que limitava o poder do rei e garantia que ninguém seria preso sem julgamento legal. Na época valia só para poucos, mas virou símbolo do governo limitado pela lei. No século XIII surgiu o Parlamento."
+     ]
+    },
+    {
+     "titulo": "Reforma, guerra civil e Revolução Gloriosa",
+     "periodo": "1485–1707",
+     "paragrafos": [
+      "Henrique VIII rompeu com o papa em 1534 para poder se divorciar e criou a Igreja da Inglaterra. Sua filha Elizabeth I (1558–1603) consolidou o protestantismo, viu a derrota da Armada espanhola (1588) e a era de Shakespeare.",
+      "No século XVII o conflito entre o rei e o Parlamento virou guerra civil. Carlos I foi decapitado em 1649, e Oliver Cromwell governou uma república. A monarquia voltou em 1660, mas a Revolução Gloriosa de 1688 trocou o rei e, com a Declaração de Direitos de 1689, deu ao Parlamento a palavra final. Locke escreveu nesse contexto, e Hobbes antes, durante a guerra civil.",
+      "Em 1707 Inglaterra e Escócia se uniram, formando a Grã-Bretanha. A Irlanda, dominada por séculos, foi incorporada em 1801."
+     ]
+    },
+    {
+     "titulo": "A Revolução Industrial",
+     "periodo": "1750–1850",
+     "paragrafos": [
+      "A partir de meados do século XVIII, máquinas movidas a água e depois a vapor transformaram a produção de tecidos, a mineração e o transporte. Fábricas, ferrovias (a primeira linha pública a vapor abriu em 1825) e cidades enormes, como Manchester, surgiram em poucas décadas.",
+      "Os historiadores discutem por que a revolução começou aqui: carvão barato, salários altos que incentivavam máquinas, mercados coloniais, instituições que protegiam a propriedade e a ciência aplicada estão entre as explicações. Os lucros do tráfico de escravizados e do algodão das plantações americanas também tiveram papel, num debate ainda aberto.",
+      "As condições de trabalho eram duras, com crianças em fábricas e jornadas de 14 horas. Isso inspirou Dickens, o movimento operário, os sindicatos e as análises de Marx e Engels, que viveram na Inglaterra. Adam Smith, escocês, já tinha escrito A riqueza das nações em 1776."
+     ]
+    },
+    {
+     "titulo": "O maior império da história",
+     "periodo": "1800–1945",
+     "paragrafos": [
+      "No auge, por volta de 1920, o Império Britânico cobria cerca de um quarto das terras e da população do mundo, incluindo a Índia, o Canadá, a Austrália, partes enormes da África e do Oriente Médio. O inglês se espalhou pelo planeta.",
+      "A Grã-Bretanha aboliu o tráfico em 1807 e a escravidão nas colônias em 1833 e pressionou outros países, como o Brasil, a fazer o mesmo. Mas também travou as Guerras do Ópio contra a China, explorou a Índia e foi responsável por fomes e massacres nas colônias.",
+      "Na Segunda Guerra Mundial, sob Winston Churchill, o país resistiu sozinho contra a Alemanha nazista entre a queda da França (1940) e a entrada da URSS e dos EUA na guerra (1941)."
+     ]
+    },
+    {
+     "titulo": "Estado de bem-estar, fim do império e Brexit",
+     "periodo": "1945–hoje",
+     "paragrafos": [
+      "Depois da guerra, o governo trabalhista criou o Serviço Nacional de Saúde (NHS, 1948), gratuito para todos, inspirado no Relatório Beveridge. As colônias se tornaram independentes, começando pela Índia em 1947.",
+      "Nos anos 1980 Margaret Thatcher privatizou empresas, enfrentou sindicatos e reduziu o papel do Estado, influenciando o mundo. Na Irlanda do Norte, décadas de violência entre católicos e protestantes terminaram com o Acordo da Sexta-Feira Santa (1998).",
+      "Em 2016 um plebiscito decidiu a saída da União Europeia, o Brexit, concluída em 2020. Rainha Elizabeth II, que reinou por 70 anos, morreu em 2022, e Carlos III assumiu o trono."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Oliver Twist",
+     "autor": "Charles Dickens",
+     "nivel": 1,
+     "sobre": "Romance sobre um órfão na Londres industrial. Mostra pobreza, trabalho infantil e as casas de trabalho."
+    },
+    {
+     "titulo": "Império: como os britânicos fizeram o mundo moderno",
+     "autor": "Niall Ferguson",
+     "nivel": 2,
+     "sobre": "Visão favorável ao império, muito debatida. Leia junto com críticos, como Os jacobinos negros ou livros sobre a Índia."
+    },
+    {
+     "titulo": "Da Revolução Industrial inglesa ao imperialismo",
+     "autor": "Eric Hobsbawm",
+     "nivel": 2,
+     "sobre": "A economia britânica de 1750 até o século XX, explicada com clareza."
+    },
+    {
+     "titulo": "A formação da classe operária inglesa",
+     "autor": "E. P. Thompson",
+     "nivel": 3,
+     "sobre": "Clássico sobre como trabalhadores comuns criaram sua identidade. Veja a aula de Thompson antes."
+    }
    ]
   },
   {
@@ -2658,6 +5100,113 @@
      "frente": "Quem foi o primeiro ser humano no espaço?",
      "verso": "Iúri Gagárin, soviético, em 1961."
     }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Moscou"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 144 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "russo, além de dezenas de línguas regionais, como o tártaro e o tchetcheno"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 17,1 milhões de km², o maior país do mundo"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "rublo"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "federação presidencialista; na prática, um regime autoritário"
+    }
+   ],
+   "geografia": [
+    "A Rússia é o maior país do mundo, com quase o dobro da área do Brasil, e se estende por 11 fusos horários, da Europa ao Oceano Pacífico. Os Montes Urais dividem a parte europeia, onde vive a maioria da população, da Sibéria, na Ásia.",
+    "Boa parte do território é muito fria: a tundra no extremo norte, com solo congelado o ano todo (o permafrost), e a enorme floresta de coníferas, a taiga. A agricultura se concentra no sudoeste, nas terras negras férteis que continuam pela Ucrânia.",
+    "A Rússia tem algumas das maiores reservas de gás natural, petróleo, madeira e minérios do mundo, e a venda desses recursos sustenta sua economia. O lago Baikal, na Sibéria, é o lago mais profundo e mais antigo do planeta. A falta de portos livres de gelo marcou a política externa russa por séculos."
+   ],
+   "capitulos": [
+    {
+     "titulo": "Da Rus de Kiev aos czares",
+     "periodo": "século IX–1682",
+     "paragrafos": [
+      "O primeiro Estado dos eslavos orientais foi a Rus de Kiev, no século IX, com capital na atual Ucrânia; por isso russos e ucranianos disputam essa herança. Em 988 o príncipe Vladimir se converteu ao cristianismo ortodoxo, vindo de Bizâncio, e com ele vieram o alfabeto cirílico e a arte dos ícones.",
+      "No século XIII os mongóis invadiram a região e dominaram os principados russos por mais de dois séculos. Moscou cresceu como cobradora de impostos para os mongóis e depois liderou a libertação. Ivã IV, o Terrível, foi coroado o primeiro czar em 1547 e começou a expansão para a Sibéria."
+     ]
+    },
+    {
+     "titulo": "O Império Russo",
+     "periodo": "1682–1917",
+     "paragrafos": [
+      "Pedro, o Grande, quis ocidentalizar o país à força: criou uma marinha, mandou cortar barbas e fundou São Petersburgo (1703), que virou a nova capital. Catarina, a Grande, expandiu o império até o Mar Negro e trocou cartas com Voltaire, mas aprofundou a servidão.",
+      "A maioria dos camponeses era serva, presa à terra e ao senhor, uma condição parecida com a escravidão. Em 1812 a invasão de Napoleão fracassou no inverno russo, como Tolstói contou em Guerra e paz. A servidão só foi abolida em 1861, por Alexandre II, que acabou assassinado em 1881.",
+      "O século XIX foi a idade de ouro da literatura russa, com Púchkin, Gógol, Dostoiévski, Tolstói e Tchékhov. Ao mesmo tempo, o império reprimia opositores e minorias, e a industrialização tardia criou um operariado pobre nas cidades."
+     ]
+    },
+    {
+     "titulo": "As revoluções de 1917 e a União Soviética",
+     "periodo": "1917–1953",
+     "paragrafos": [
+      "A Primeira Guerra Mundial foi um desastre para a Rússia. Em fevereiro de 1917 protestos derrubaram o czar Nicolau II. Em outubro, os bolcheviques de Lênin tomaram o poder em nome dos sovietes, os conselhos de operários e soldados. Seguiu-se uma guerra civil sangrenta, e em 1922 nasceu a União Soviética.",
+      "Josef Stálin assumiu o poder depois da morte de Lênin, em 1924. Industrializou o país em ritmo forçado com os planos quinquenais e coletivizou a terra, o que causou fomes terríveis, como a da Ucrânia (1932–1933). Milhões foram presos nos campos de trabalho do Gulag, e centenas de milhares foram fuzilados no Grande Terror (1936–1938).",
+      "Na Segunda Guerra Mundial a URSS foi invadida pela Alemanha em 1941 e perdeu cerca de 27 milhões de pessoas, a maior perda de qualquer país. A vitória em Stalingrado (1943) virou o rumo da guerra, e o Exército Vermelho chegou a Berlim em 1945."
+     ]
+    },
+    {
+     "titulo": "Guerra Fria e fim da URSS",
+     "periodo": "1945–1991",
+     "paragrafos": [
+      "A União Soviética passou a dominar o Leste Europeu e disputou com os Estados Unidos a liderança do mundo, na Guerra Fria. Testou a bomba atômica em 1949, lançou o primeiro satélite, o Sputnik (1957), e levou o primeiro ser humano ao espaço, Iúri Gagárin (1961).",
+      "Depois de Stálin, o terror diminuiu, mas o regime continuou de partido único, com censura e economia planificada pouco eficiente. Mikhail Gorbatchov tentou reformas nos anos 1980, com mais abertura (glasnost) e reestruturação (perestroika). O resultado foi o fim do controle sobre o Leste Europeu e, em dezembro de 1991, a dissolução da União Soviética em 15 países."
+     ]
+    },
+    {
+     "titulo": "A Rússia de Putin",
+     "periodo": "1991–hoje",
+     "paragrafos": [
+      "Os anos 1990 foram de crise: privatizações que enriqueceram poucos, os chamados oligarcas, inflação, queda da expectativa de vida e guerra na Tchetchênia. Vladimir Putin chegou ao poder em 1999–2000 e, com a alta do petróleo, trouxe crescimento e estabilidade, mas foi concentrando poder, controlando a imprensa e prendendo opositores.",
+      "Em 2014 a Rússia anexou a Crimeia, que pertencia à Ucrânia, e em fevereiro de 2022 lançou uma invasão em larga escala da Ucrânia, a maior guerra na Europa desde 1945. A guerra levou a sanções ocidentais e aproximou a Rússia da China."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Um dia na vida de Ivan Deníssovitch",
+     "autor": "Alexander Soljenítsin",
+     "nivel": 1,
+     "sobre": "Romance curto sobre um dia num campo do Gulag, escrito por quem passou por lá."
+    },
+    {
+     "titulo": "A Revolução Russa",
+     "autor": "Sheila Fitzpatrick",
+     "nivel": 2,
+     "sobre": "Introdução curta e equilibrada a 1917 e aos anos de Stálin."
+    },
+    {
+     "titulo": "O fim do homem soviético",
+     "autor": "Svetlana Aleksiévitch",
+     "nivel": 2,
+     "sobre": "Vozes de pessoas comuns sobre o fim da URSS. A autora ganhou o Nobel de Literatura em 2015."
+    },
+    {
+     "titulo": "Dez dias que abalaram o mundo",
+     "autor": "John Reed",
+     "nivel": 2,
+     "sobre": "Reportagem de um jornalista americano que viu a Revolução de Outubro por dentro. Simpática aos bolcheviques; leia com isso em mente."
+    },
+    {
+     "titulo": "Guerra e paz",
+     "autor": "Liev Tolstói",
+     "nivel": 3,
+     "sobre": "O grande romance sobre a invasão de Napoleão. Longo, mas recompensador; leia aos poucos."
+    }
    ]
   },
   {
@@ -2749,6 +5298,101 @@
      "nivel": 1,
      "frente": "Quais reformas fez Atatürk?",
      "verso": "Separou religião e Estado, adotou o alfabeto latino e deu voto às mulheres."
+    }
+   ],
+   "ficha": [
+    {
+     "rotulo": "Capital",
+     "valor": "Ancara"
+    },
+    {
+     "rotulo": "População",
+     "valor": "cerca de 85 milhões (2024)"
+    },
+    {
+     "rotulo": "Línguas",
+     "valor": "turco; o curdo é a segunda língua mais falada"
+    },
+    {
+     "rotulo": "Área",
+     "valor": "cerca de 784 mil km²"
+    },
+    {
+     "rotulo": "Moeda",
+     "valor": "lira turca"
+    },
+    {
+     "rotulo": "Governo",
+     "valor": "república presidencialista, com forte concentração de poder no presidente"
+    }
+   ],
+   "geografia": [
+    "A Turquia fica entre dois continentes: a pequena Trácia, na Europa, e a grande península da Anatólia, na Ásia. Eles são separados pelos estreitos do Bósforo e de Dardanelos, que ligam o Mar Negro ao Mediterrâneo e por isso têm enorme importância militar e comercial.",
+    "A Anatólia é um planalto cercado de montanhas, e o leste é alto e frio, com o monte Ararat. No sudeste nascem o Tigre e o Eufrates, e as represas turcas afetam a água da Síria e do Iraque. O país fica sobre falhas ativas: o terremoto de fevereiro de 2023 matou mais de 50 mil pessoas na Turquia.",
+    "Istambul, de um lado e do outro do Bósforo, é a maior cidade do país e uma das maiores da Europa."
+   ],
+   "capitulos": [
+    {
+     "titulo": "A Anatólia antiga e Bizâncio",
+     "periodo": "até 1071",
+     "paragrafos": [
+      "A Anatólia tem alguns dos sítios mais antigos da humanidade. Göbekli Tepe, com pilares de pedra esculpidos há cerca de 11 mil anos, é anterior à agricultura e mudou o que se pensava sobre os primeiros templos. Çatalhöyük foi uma das primeiras aldeias grandes do mundo.",
+      "Ali viveram os hititas, ficava a Troia da Ilíada e, no litoral, cidades gregas como Mileto e Éfeso, onde nasceu a filosofia. Depois a região foi romana, e em 330 Constantino fundou Constantinopla, capital do Império Bizantino por mais de mil anos. A igreja de Santa Sofia, de 537, foi por séculos a maior do mundo."
+     ]
+    },
+    {
+     "titulo": "Turcos e o Império Otomano",
+     "periodo": "1071–1700",
+     "paragrafos": [
+      "Os turcos, vindos da Ásia Central, venceram os bizantinos em Manzikert (1071) e se espalharam pela Anatólia. No fim do século XIII surgiu o pequeno Estado de Osman, que deu nome aos otomanos.",
+      "Em 1453 o sultão Mehmed II tomou Constantinopla, que virou Istambul, a capital otomana. No século XVI, com Solimão, o Magnífico, o império dominou o sudeste da Europa, o Oriente Médio e o norte da África, e chegou a cercar Viena (1529). Era um império de muitos povos e religiões, em que cristãos e judeus tinham autonomia limitada, mas pagavam impostos diferentes.",
+      "Como os otomanos controlavam as rotas para o Oriente, os europeus buscaram caminhos pelo mar, o que ajudou a impulsionar as navegações portuguesas e espanholas."
+     ]
+    },
+    {
+     "titulo": "Declínio e fim do império",
+     "periodo": "1700–1922",
+     "paragrafos": [
+      "A partir do século XVIII o império perdeu territórios para a Áustria e a Rússia, e os povos dos Bálcãs, como gregos, sérvios e búlgaros, conquistaram a independência. Reformas modernizadoras, as Tanzimat, tentaram salvar o Estado no século XIX. Os europeus o chamavam de o doente da Europa.",
+      "Na Primeira Guerra os otomanos lutaram ao lado da Alemanha. Em 1915 os turcos venceram os britânicos e australianos em Galípoli. No mesmo ano o governo deportou e massacrou a população armênia, matando cerca de um milhão de pessoas, ou mais, no que a maioria dos historiadores e muitos países reconhecem como genocídio. O Estado turco rejeita esse termo até hoje.",
+      "Com a derrota, as potências vencedoras dividiram o império, e britânicos e franceses ficaram com o Oriente Médio árabe."
+     ]
+    },
+    {
+     "titulo": "Atatürk e a república",
+     "periodo": "1919–1950",
+     "paragrafos": [
+      "Mustafa Kemal liderou a guerra de independência contra as tropas gregas e aliadas que ocupavam a Anatólia. Em 1923 proclamou a República da Turquia, com capital em Ancara, e recebeu depois o sobrenome Atatürk, pai dos turcos.",
+      "Suas reformas foram radicais: aboliu o califado, separou religião e Estado, trocou o alfabeto árabe pelo latino em 1928, adotou leis inspiradas nas europeias, deu voto às mulheres em 1934 e mudou até as roupas. Foi uma modernização imposta de cima, com partido único e repressão aos curdos."
+     ]
+    },
+    {
+     "titulo": "Democracia, golpes e Erdogan",
+     "periodo": "1950–hoje",
+     "paragrafos": [
+      "A Turquia teve eleições com vários partidos a partir de 1950, mas os militares, que se viam como guardiões do laicismo, deram golpes em 1960, 1971 e 1980. O país entrou na OTAN em 1952 e pediu adesão à Comunidade Europeia. O conflito com a guerrilha curda do PKK, a partir de 1984, matou dezenas de milhares.",
+      "Recep Tayyip Erdogan, de um partido islâmico conservador, governa desde 2003, primeiro como primeiro-ministro e depois como presidente. Houve crescimento econômico, mas também perseguição a jornalistas e opositores, sobretudo depois de uma tentativa de golpe em 2016. A Turquia é hoje uma potência regional que equilibra relações com o Ocidente, a Rússia e o mundo árabe, e abriga milhões de refugiados sírios."
+     ]
+    }
+   ],
+   "livros": [
+    {
+     "titulo": "Istambul: memória e cidade",
+     "autor": "Orhan Pamuk",
+     "nivel": 2,
+     "sobre": "O Nobel turco mistura sua infância com a história da cidade e a melancolia de um império perdido."
+    },
+    {
+     "titulo": "1453: a guerra santa por Constantinopla",
+     "autor": "Roger Crowley",
+     "nivel": 2,
+     "sobre": "A queda de Constantinopla contada como um romance, com base em fontes da época."
+    },
+    {
+     "titulo": "A queda dos otomanos",
+     "autor": "Eugene Rogan",
+     "nivel": 3,
+     "sobre": "A Primeira Guerra no Oriente Médio e o fim do império, incluindo o genocídio armênio."
     }
    ]
   }

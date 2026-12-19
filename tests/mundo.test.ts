@@ -23,3 +23,17 @@ describe('mundo', () => {
     expect(new Set(marcos.map((m) => m.areas[0])).size).toBe(7);
   });
 });
+
+describe('países em detalhes', () => {
+  it('todo país tem ficha, geografia, capítulos e livros do fácil ao difícil', async () => {
+    const { paises } = await import('../src/conteudo');
+    for (const p of paises) {
+      expect(p.ficha?.length, p.id).toBeGreaterThanOrEqual(4);
+      expect(p.geografia?.length, p.id).toBeGreaterThanOrEqual(2);
+      expect(p.capitulos?.length, p.id).toBeGreaterThanOrEqual(4);
+      expect(p.livros?.length, p.id).toBeGreaterThanOrEqual(3);
+      const niveis = p.livros!.map((l) => l.nivel);
+      expect([...niveis].sort()).toEqual(niveis);
+    }
+  });
+});

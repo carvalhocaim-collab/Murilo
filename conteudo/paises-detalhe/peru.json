@@ -1,0 +1,96 @@
+{
+ "id": "peru",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Lima"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 34 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "espanhol, quéchua e aimará, além de dezenas de línguas amazônicas"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1,29 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "sol"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república presidencialista"
+  }
+ ],
+ "geografia": [
+  "O Peru tem três regiões muito diferentes lado a lado. A costa é um deserto estreito, um dos mais secos do mundo, cortado por rios que descem da montanha e formam oásis. A serra são os Andes, com picos acima de 6 mil metros e vales altos. E a selva, a leste, é parte da Amazônia, onde nasce o próprio rio Amazonas.",
+  "O mar do Peru é um dos mais ricos em peixes do planeta, por causa da corrente fria de Humboldt. Quando ela enfraquece, acontece o El Niño, que traz chuvas fortes à costa e afeta o clima do mundo inteiro, inclusive o do Brasil.",
+  "Viver nos Andes exigiu soluções engenhosas: terraços de cultivo nas encostas, armazenamento de alimentos e o aproveitamento de vários andares ecológicos, do vale quente ao pasto gelado. Foi ali que a batata foi domesticada, com milhares de variedades."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Civilizações antes dos incas",
+   "periodo": "c. 3000 a.C.–1400",
+   "paragrafos": [
+    "Os Andes foram outro berço independente da civilização. Caral, na costa, com pirâmides de mais de 4.500 anos, é uma das cidades mais antigas das Américas, contemporânea das pirâmides do Egito.",
+    "Depois vieram culturas como Chavín, os Paracas, com seus tecidos, os Nazca, com as famosas linhas desenhadas no deserto, os Moche, grandes ceramistas e ourives, e os impérios Wari e Chimú. Os incas herdaram muito desses povos."
+   ]
+  },
+  {
+   "titulo": "O Império Inca",
+   "periodo": "c. 1400–1532",
+   "paragrafos": [
+    "A partir de Cusco, os incas construíram em menos de um século o maior império das Américas, o Tawantinsuyu, que ia do atual Equador ao Chile e à Argentina, com cerca de 10 milhões de pessoas.",
+    "O império não tinha escrita alfabética nem moeda, mas registrava números e informações em cordões com nós, os quipus, e organizava o trabalho por meio da mita, um sistema de turnos obrigatórios em troca de proteção e alimentos dos armazéns do Estado. Uma rede de cerca de 40 mil quilômetros de estradas ligava o território, percorrida por mensageiros. Machu Picchu foi construída nesse período."
+   ]
+  },
+  {
+   "titulo": "Conquista e Vice-Reino",
+   "periodo": "1532–1821",
+   "paragrafos": [
+    "Francisco Pizarro chegou em 1532, quando o império saía de uma guerra civil entre os irmãos Atahualpa e Huáscar, e uma epidemia de varíola já tinha matado o imperador anterior. Pizarro capturou Atahualpa em Cajamarca, recebeu um quarto cheio de ouro como resgate e o executou mesmo assim, em 1533.",
+    "O Vice-Reino do Peru, com capital em Lima, foi por séculos o centro do poder espanhol na América do Sul. Os espanhóis reaproveitaram a mita para obrigar indígenas a trabalhar nas minas de prata de Potosí, onde muitos morreram. Em 1780 Túpac Amaru II liderou a maior rebelião indígena da época colonial, esmagada no ano seguinte."
+   ]
+  },
+  {
+   "titulo": "República, guano e guerras",
+   "periodo": "1821–1990",
+   "paragrafos": [
+    "José de San Martín proclamou a independência em 1821, e Simón Bolívar e Antonio José de Sucre a consolidaram em 1824. No século XIX o país enriqueceu com a venda do guano, fezes de aves marinhas usadas como adubo na Europa, mas a riqueza ficou com poucos.",
+    "Na Guerra do Pacífico (1879–1884) Peru e Bolívia perderam para o Chile, e a Bolívia perdeu sua saída para o mar. No século XX houve governos oligárquicos, militares reformistas, como o de Velasco Alvarado, que fez a reforma agrária em 1969, e uma grave crise econômica nos anos 1980."
+   ]
+  },
+  {
+   "titulo": "Violência, Fujimori e instabilidade",
+   "periodo": "1980–hoje",
+   "paragrafos": [
+    "O grupo maoísta Sendero Luminoso iniciou em 1980 uma guerra contra o Estado. A Comissão da Verdade estimou cerca de 69 mil mortos entre 1980 e 2000, a maioria camponeses falantes de quéchua, vítimas tanto da guerrilha quanto das forças do Estado.",
+    "Alberto Fujimori, eleito em 1990, venceu a hiperinflação e prendeu o líder do Sendero, mas fechou o Congresso em 1992 e foi depois condenado por corrupção e violações de direitos humanos. Desde 2016 o Peru vive grande instabilidade, com vários presidentes afastados ou derrubados pelo Congresso, enquanto a economia cresce com a mineração de cobre e ouro."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Comentários reais dos incas",
+   "autor": "Inca Garcilaso de la Vega",
+   "nivel": 2,
+   "sobre": "Escrito em 1609 por um filho de capitão espanhol com uma princesa inca. Leia trechos: é uma das primeiras vozes mestiças da América."
+  },
+  {
+   "titulo": "1491: novas revelações das Américas antes de Colombo",
+   "autor": "Charles C. Mann",
+   "nivel": 2,
+   "sobre": "Jornalismo científico sobre as sociedades americanas antes dos europeus, com capítulos sobre os Andes."
+  },
+  {
+   "titulo": "Conversa no Catedral",
+   "autor": "Mario Vargas Llosa",
+   "nivel": 3,
+   "sobre": "Romance do Nobel peruano sobre a ditadura de Odría nos anos 1950. Complexo, com vozes que se cruzam."
+  }
+ ]
+}

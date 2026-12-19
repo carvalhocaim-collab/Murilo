@@ -1,0 +1,97 @@
+{
+ "id": "egito",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Cairo"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 116 milhões (2024), o país árabe mais populoso"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "árabe"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 1 milhão de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "libra egípcia"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república presidencialista; na prática, regime autoritário com forte papel militar"
+  }
+ ],
+ "geografia": [
+  "Quase todo o Egito é deserto, parte do Saara. Mais de 9 em cada 10 egípcios vivem numa faixa estreita ao longo do rio Nilo e no seu delta, perto do Mediterrâneo, que juntos ocupam só uma pequena parte do território.",
+  "Por milênios o Nilo enchia todo verão e deixava uma camada de lodo fértil nas margens. Por isso Heródoto chamou o Egito de dádiva do Nilo. Desde 1970 a represa de Assuã controla as cheias e gera energia, mas também reteve o lodo que fertilizava os campos.",
+  "O Egito liga a África à Ásia pela península do Sinai. O Canal de Suez, aberto em 1869, une o Mediterrâneo ao Mar Vermelho e é uma das rotas mais importantes do comércio mundial."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Os faraós",
+   "periodo": "c. 3100–332 a.C.",
+   "paragrafos": [
+    "Por volta de 3100 a.C. o Alto e o Baixo Egito foram unificados sob um só rei. A civilização egípcia durou cerca de 3 mil anos, uma das mais longas da história. O faraó era visto como um deus na Terra, responsável pela ordem do mundo, a maat.",
+    "No Antigo Império foram construídas as pirâmides de Gizé, por volta de 2500 a.C. Hoje os arqueólogos sabem que elas foram erguidas por milhares de trabalhadores organizados e alimentados pelo Estado, e não por escravizados como se dizia. No Novo Império, o Egito dominou do Sudão à Síria, com faraós como Hatshepsut, Akhenaton, que tentou impor o culto a um só deus, e Ramsés II.",
+    "Os egípcios desenvolveram a escrita hieroglífica, o papiro, um calendário solar de 365 dias, a medicina e a matemática prática para medir terras e construir. A escrita só foi decifrada em 1822 por Champollion, graças à Pedra de Roseta."
+   ]
+  },
+  {
+   "titulo": "Gregos, romanos e árabes",
+   "periodo": "332 a.C.–1517",
+   "paragrafos": [
+    "Alexandre, o Grande, conquistou o Egito em 332 a.C. e fundou Alexandria. A dinastia grega dos Ptolomeus governou até Cleópatra VII, que morreu em 30 a.C., quando o Egito passou a Roma. Alexandria, com sua biblioteca e seu farol, foi o maior centro de saber do mundo antigo.",
+    "O Egito se tornou cristão (a Igreja copta existe até hoje) e, a partir de 641, foi conquistado pelos árabes, que trouxeram o islã e a língua árabe. O Cairo, fundado em 969, virou uma das grandes capitais do mundo islâmico, com a universidade de Al-Azhar."
+   ]
+  },
+  {
+   "titulo": "Otomanos, Napoleão e o domínio britânico",
+   "periodo": "1517–1952",
+   "paragrafos": [
+    "Os turcos otomanos conquistaram o Egito em 1517. Em 1798 Napoleão invadiu o país com soldados e também cientistas, que estudaram as ruínas e encontraram a Pedra de Roseta.",
+    "Muhammad Ali, governador a partir de 1805, modernizou o exército, a agricultura e a indústria, e plantou algodão para exportar. O Canal de Suez foi aberto em 1869, mas as dívidas levaram o Egito a perder o controle das finanças, e a Grã-Bretanha ocupou o país em 1882. A independência formal veio em 1922, mas a influência britânica continuou."
+   ]
+  },
+  {
+   "titulo": "Nasser, Sadat e Mubarak",
+   "periodo": "1952–2011",
+   "paragrafos": [
+    "Em 1952 oficiais do exército derrubaram o rei. Gamal Abdel Nasser se tornou presidente e líder do nacionalismo árabe. Em 1956 nacionalizou o Canal de Suez; Grã-Bretanha, França e Israel atacaram, mas recuaram sob pressão dos EUA e da URSS. Nasser fez reforma agrária e construiu a represa de Assuã com ajuda soviética.",
+    "O Egito perdeu a Guerra dos Seis Dias para Israel em 1967. Anwar Sadat, sucessor de Nasser, fez a guerra de 1973 e depois assinou a paz com Israel em Camp David (1978–1979), recuperando o Sinai. Foi assassinado em 1981. Hosni Mubarak governou por 30 anos sob estado de emergência."
+   ]
+  },
+  {
+   "titulo": "Primavera Árabe e depois",
+   "periodo": "2011–hoje",
+   "paragrafos": [
+    "Em 2011 milhões de pessoas ocuparam a praça Tahrir, no Cairo, e derrubaram Mubarak, durante a Primavera Árabe. Em 2012 Mohamed Morsi, da Irmandade Muçulmana, foi o primeiro presidente eleito em eleições livres.",
+    "Em 2013 o exército, liderado pelo general Abdel Fattah al-Sisi, derrubou Morsi; centenas de manifestantes foram mortos na praça Rabaa. Sisi governa desde então, com repressão a opositores. A população cresce rápido, e a disputa com a Etiópia pela água do Nilo, por causa de uma grande represa etíope, é uma questão de sobrevivência."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Entre dois palácios (Trilogia do Cairo)",
+   "autor": "Naguib Mahfouz",
+   "nivel": 2,
+   "sobre": "Romance do único Nobel de Literatura egípcio sobre uma família do Cairo entre 1917 e 1919, durante a luta contra os britânicos."
+  },
+  {
+   "titulo": "O Egito Antigo",
+   "autor": "Ciro Flamarion Cardoso",
+   "nivel": 1,
+   "sobre": "Livro curto de um historiador brasileiro especialista no Egito, da coleção Tudo é História."
+  },
+  {
+   "titulo": "Histórias, livro II",
+   "autor": "Heródoto",
+   "nivel": 3,
+   "sobre": "O livro inteiro sobre o Egito, escrito por volta de 430 a.C. Mistura observação e lenda; veja a aula de Heródoto."
+  }
+ ]
+}

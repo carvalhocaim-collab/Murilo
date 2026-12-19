@@ -1,0 +1,111 @@
+{
+ "id": "franca",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Paris"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 68 milhões (2024), contando os territórios de ultramar"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "francês, além de línguas regionais como o bretão, o occitano e o basco"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 550 mil km² na Europa, mais territórios na América, no Caribe, no Índico e no Pacífico"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república semipresidencialista (Quinta República, desde 1958)"
+  }
+ ],
+ "geografia": [
+  "A França tem forma quase hexagonal e fronteiras naturais em vários lados: o Atlântico, o Canal da Mancha, o Mediterrâneo, os Pireneus, os Alpes e o rio Reno. O Monte Branco, nos Alpes, é o ponto mais alto da Europa Ocidental, com cerca de 4.800 metros.",
+  "Grandes planícies e rios navegáveis, como o Sena, o Loire, o Garonne e o Ródano, favoreceram a agricultura e a ligação entre as regiões. A França é até hoje uma das maiores potências agrícolas da Europa.",
+  "Por causa do passado colonial, a França ainda tem territórios fora da Europa, como a Guiana Francesa, que faz fronteira com o Amapá, e ilhas no Caribe e no Índico. Isso faz do Brasil, curiosamente, o país com a maior fronteira terrestre com a França."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Gália, francos e reis",
+   "periodo": "até 1500",
+   "paragrafos": [
+    "A região era a Gália, de povos celtas, conquistada por Júlio César entre 58 e 50 a.C. Depois de Roma, os francos, um povo germânico, deram nome ao país. Seu rei Clóvis se converteu ao cristianismo por volta de 500, e Carlos Magno foi coroado imperador em 800, governando boa parte da Europa Ocidental.",
+    "Na Idade Média os reis franceses foram, aos poucos, impondo seu poder aos senhores feudais. A Guerra dos Cem Anos contra a Inglaterra (1337–1453) teve a figura de Joana d'Arc, queimada em 1431, e terminou com a vitória francesa e um reino mais unido."
+   ]
+  },
+  {
+   "titulo": "A monarquia absoluta e o Iluminismo",
+   "periodo": "1500–1789",
+   "paragrafos": [
+    "As guerras de religião entre católicos e protestantes (huguenotes) marcaram o século XVI, com o massacre da noite de São Bartolomeu em 1572. O Édito de Nantes (1598) deu certa tolerância aos protestantes, revogada depois por Luís XIV.",
+    "Luís XIV, o Rei Sol, reinou de 1643 a 1715 e fez do palácio de Versalhes o símbolo do absolutismo. A França virou o modelo cultural da Europa, e o francês, a língua da diplomacia.",
+    "No século XVIII, filósofos como Voltaire, Montesquieu, Rousseau e Diderot criticaram a Igreja, o absolutismo e os privilégios. Ao mesmo tempo, as guerras e as dívidas, inclusive o apoio à independência dos Estados Unidos, levaram o Estado à falência."
+   ]
+  },
+  {
+   "titulo": "A Revolução Francesa e Napoleão",
+   "periodo": "1789–1815",
+   "paragrafos": [
+    "Em 1789, para resolver a crise financeira, o rei convocou os Estados Gerais. Os deputados do Terceiro Estado se declararam Assembleia Nacional, o povo de Paris tomou a Bastilha em 14 de julho, e em agosto foi aprovada a Declaração dos Direitos do Homem e do Cidadão. Os privilégios feudais foram abolidos.",
+    "A revolução se radicalizou: a monarquia caiu em 1792, Luís XVI foi guilhotinado em 1793, e o governo jacobino de Robespierre aplicou o Terror contra inimigos reais e imaginários. A escravidão nas colônias foi abolida em 1794, depois da revolta dos escravizados no Haiti.",
+    "Napoleão Bonaparte tomou o poder em 1799, se coroou imperador em 1804 e conquistou boa parte da Europa. Ele restabeleceu a escravidão em 1802, mas espalhou o Código Civil, que influenciou leis do mundo todo, inclusive as do Brasil. Foi derrotado em Waterloo, em 1815."
+   ]
+  },
+  {
+   "titulo": "Revoluções, república e império colonial",
+   "periodo": "1815–1945",
+   "paragrafos": [
+    "No século XIX a França oscilou entre monarquia, república e império, com revoluções em 1830 e 1848. A Comuna de Paris (1871), governo popular esmagado pelo exército, virou referência para o movimento operário. A Terceira República (1870–1940) consolidou a escola pública laica e separou Igreja e Estado (1905).",
+    "A França construiu o segundo maior império colonial do mundo, na África, na Indochina e no Caribe. O caso Dreyfus, em que um oficial judeu foi condenado injustamente, dividiu o país e mostrou a força do antissemitismo.",
+    "A Primeira Guerra Mundial (1914–1918) foi travada em grande parte em solo francês, com cerca de 1,4 milhão de soldados franceses mortos. Em 1940 a França foi ocupada pela Alemanha; o regime de Vichy colaborou com os nazistas e ajudou a deportar judeus, enquanto a Resistência e o general De Gaulle lutavam contra a ocupação."
+   ]
+  },
+  {
+   "titulo": "Descolonização e Quinta República",
+   "periodo": "1945–hoje",
+   "paragrafos": [
+    "Depois da guerra, a França perdeu a Indochina (1954) e travou uma guerra brutal para manter a Argélia, com tortura e centenas de milhares de mortos, até a independência argelina em 1962. A crise levou De Gaulle ao poder e à Constituição da Quinta República (1958).",
+    "Maio de 1968, com greves e protestos estudantis, mudou costumes e a cultura política. A França foi uma das fundadoras da integração europeia e é potência nuclear e membro permanente do Conselho de Segurança da ONU. Hoje discute a imigração, a laicidade e a herança colonial."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Os miseráveis",
+   "autor": "Victor Hugo",
+   "nivel": 1,
+   "sobre": "Romance enorme sobre pobreza, justiça e revolta na Paris do século XIX. Há boas edições resumidas para começar."
+  },
+  {
+   "titulo": "A Revolução Francesa",
+   "autor": "Michel Vovelle",
+   "nivel": 2,
+   "sobre": "Introdução curta e clara a 1789 e seus anos seguintes."
+  },
+  {
+   "titulo": "A era das revoluções (1789–1848)",
+   "autor": "Eric Hobsbawm",
+   "nivel": 2,
+   "sobre": "Mostra a Revolução Francesa junto com a Industrial. Veja a aula de Hobsbawm antes."
+  },
+  {
+   "titulo": "O Antigo Regime e a Revolução",
+   "autor": "Alexis de Tocqueville",
+   "nivel": 3,
+   "sobre": "Argumenta que a revolução continuou a centralização da monarquia. Leia depois da aula de Tocqueville."
+  },
+  {
+   "titulo": "A estranha derrota",
+   "autor": "Marc Bloch",
+   "nivel": 3,
+   "sobre": "Escrito pelo historiador em 1940, logo depois da queda da França. Bloch foi fuzilado pelos nazistas em 1944."
+  }
+ ]
+}

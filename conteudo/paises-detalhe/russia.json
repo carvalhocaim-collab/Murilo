@@ -1,0 +1,110 @@
+{
+ "id": "russia",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Moscou"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 144 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "russo, além de dezenas de línguas regionais, como o tártaro e o tchetcheno"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 17,1 milhões de km², o maior país do mundo"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "rublo"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "federação presidencialista; na prática, um regime autoritário"
+  }
+ ],
+ "geografia": [
+  "A Rússia é o maior país do mundo, com quase o dobro da área do Brasil, e se estende por 11 fusos horários, da Europa ao Oceano Pacífico. Os Montes Urais dividem a parte europeia, onde vive a maioria da população, da Sibéria, na Ásia.",
+  "Boa parte do território é muito fria: a tundra no extremo norte, com solo congelado o ano todo (o permafrost), e a enorme floresta de coníferas, a taiga. A agricultura se concentra no sudoeste, nas terras negras férteis que continuam pela Ucrânia.",
+  "A Rússia tem algumas das maiores reservas de gás natural, petróleo, madeira e minérios do mundo, e a venda desses recursos sustenta sua economia. O lago Baikal, na Sibéria, é o lago mais profundo e mais antigo do planeta. A falta de portos livres de gelo marcou a política externa russa por séculos."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Da Rus de Kiev aos czares",
+   "periodo": "século IX–1682",
+   "paragrafos": [
+    "O primeiro Estado dos eslavos orientais foi a Rus de Kiev, no século IX, com capital na atual Ucrânia; por isso russos e ucranianos disputam essa herança. Em 988 o príncipe Vladimir se converteu ao cristianismo ortodoxo, vindo de Bizâncio, e com ele vieram o alfabeto cirílico e a arte dos ícones.",
+    "No século XIII os mongóis invadiram a região e dominaram os principados russos por mais de dois séculos. Moscou cresceu como cobradora de impostos para os mongóis e depois liderou a libertação. Ivã IV, o Terrível, foi coroado o primeiro czar em 1547 e começou a expansão para a Sibéria."
+   ]
+  },
+  {
+   "titulo": "O Império Russo",
+   "periodo": "1682–1917",
+   "paragrafos": [
+    "Pedro, o Grande, quis ocidentalizar o país à força: criou uma marinha, mandou cortar barbas e fundou São Petersburgo (1703), que virou a nova capital. Catarina, a Grande, expandiu o império até o Mar Negro e trocou cartas com Voltaire, mas aprofundou a servidão.",
+    "A maioria dos camponeses era serva, presa à terra e ao senhor, uma condição parecida com a escravidão. Em 1812 a invasão de Napoleão fracassou no inverno russo, como Tolstói contou em Guerra e paz. A servidão só foi abolida em 1861, por Alexandre II, que acabou assassinado em 1881.",
+    "O século XIX foi a idade de ouro da literatura russa, com Púchkin, Gógol, Dostoiévski, Tolstói e Tchékhov. Ao mesmo tempo, o império reprimia opositores e minorias, e a industrialização tardia criou um operariado pobre nas cidades."
+   ]
+  },
+  {
+   "titulo": "As revoluções de 1917 e a União Soviética",
+   "periodo": "1917–1953",
+   "paragrafos": [
+    "A Primeira Guerra Mundial foi um desastre para a Rússia. Em fevereiro de 1917 protestos derrubaram o czar Nicolau II. Em outubro, os bolcheviques de Lênin tomaram o poder em nome dos sovietes, os conselhos de operários e soldados. Seguiu-se uma guerra civil sangrenta, e em 1922 nasceu a União Soviética.",
+    "Josef Stálin assumiu o poder depois da morte de Lênin, em 1924. Industrializou o país em ritmo forçado com os planos quinquenais e coletivizou a terra, o que causou fomes terríveis, como a da Ucrânia (1932–1933). Milhões foram presos nos campos de trabalho do Gulag, e centenas de milhares foram fuzilados no Grande Terror (1936–1938).",
+    "Na Segunda Guerra Mundial a URSS foi invadida pela Alemanha em 1941 e perdeu cerca de 27 milhões de pessoas, a maior perda de qualquer país. A vitória em Stalingrado (1943) virou o rumo da guerra, e o Exército Vermelho chegou a Berlim em 1945."
+   ]
+  },
+  {
+   "titulo": "Guerra Fria e fim da URSS",
+   "periodo": "1945–1991",
+   "paragrafos": [
+    "A União Soviética passou a dominar o Leste Europeu e disputou com os Estados Unidos a liderança do mundo, na Guerra Fria. Testou a bomba atômica em 1949, lançou o primeiro satélite, o Sputnik (1957), e levou o primeiro ser humano ao espaço, Iúri Gagárin (1961).",
+    "Depois de Stálin, o terror diminuiu, mas o regime continuou de partido único, com censura e economia planificada pouco eficiente. Mikhail Gorbatchov tentou reformas nos anos 1980, com mais abertura (glasnost) e reestruturação (perestroika). O resultado foi o fim do controle sobre o Leste Europeu e, em dezembro de 1991, a dissolução da União Soviética em 15 países."
+   ]
+  },
+  {
+   "titulo": "A Rússia de Putin",
+   "periodo": "1991–hoje",
+   "paragrafos": [
+    "Os anos 1990 foram de crise: privatizações que enriqueceram poucos, os chamados oligarcas, inflação, queda da expectativa de vida e guerra na Tchetchênia. Vladimir Putin chegou ao poder em 1999–2000 e, com a alta do petróleo, trouxe crescimento e estabilidade, mas foi concentrando poder, controlando a imprensa e prendendo opositores.",
+    "Em 2014 a Rússia anexou a Crimeia, que pertencia à Ucrânia, e em fevereiro de 2022 lançou uma invasão em larga escala da Ucrânia, a maior guerra na Europa desde 1945. A guerra levou a sanções ocidentais e aproximou a Rússia da China."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Um dia na vida de Ivan Deníssovitch",
+   "autor": "Alexander Soljenítsin",
+   "nivel": 1,
+   "sobre": "Romance curto sobre um dia num campo do Gulag, escrito por quem passou por lá."
+  },
+  {
+   "titulo": "A Revolução Russa",
+   "autor": "Sheila Fitzpatrick",
+   "nivel": 2,
+   "sobre": "Introdução curta e equilibrada a 1917 e aos anos de Stálin."
+  },
+  {
+   "titulo": "O fim do homem soviético",
+   "autor": "Svetlana Aleksiévitch",
+   "nivel": 2,
+   "sobre": "Vozes de pessoas comuns sobre o fim da URSS. A autora ganhou o Nobel de Literatura em 2015."
+  },
+  {
+   "titulo": "Dez dias que abalaram o mundo",
+   "autor": "John Reed",
+   "nivel": 2,
+   "sobre": "Reportagem de um jornalista americano que viu a Revolução de Outubro por dentro. Simpática aos bolcheviques; leia com isso em mente."
+  },
+  {
+   "titulo": "Guerra e paz",
+   "autor": "Liev Tolstói",
+   "nivel": 3,
+   "sobre": "O grande romance sobre a invasão de Napoleão. Longo, mas recompensador; leia aos poucos."
+  }
+ ]
+}

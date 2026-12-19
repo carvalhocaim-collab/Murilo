@@ -1,0 +1,105 @@
+{
+ "id": "japao",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Tóquio"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 124 milhões (2024), em queda"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "japonês; também o ainu, ameaçado, e línguas de Okinawa"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 378 mil km², em mais de 14 mil ilhas"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "iene"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "monarquia parlamentar; o imperador é um símbolo, sem poder político"
+  }
+ ],
+ "geografia": [
+  "O Japão é um arquipélago de milhares de ilhas, com quatro principais: Hokkaido, Honshu, Shikoku e Kyushu. Cerca de três quartos do território são montanhas, então a população se concentra em planícies litorâneas estreitas. A Grande Tóquio é a maior área metropolitana do mundo.",
+  "O país fica no Círculo de Fogo do Pacífico, no encontro de quatro placas tectônicas. Por isso tem cerca de uma centena de vulcões ativos, como o Monte Fuji, e muitos terremotos e tsunamis. O terremoto e tsunami de 11 de março de 2011 mataram cerca de 18 mil pessoas e causaram o acidente nuclear de Fukushima.",
+  "Com poucos recursos minerais e pouca terra plana, o Japão sempre dependeu do mar, do arroz e, no mundo moderno, da importação de energia e matérias-primas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Origens, imperadores e samurais",
+   "periodo": "até 1600",
+   "paragrafos": [
+    "A cultura Jomon, de caçadores e pescadores, fez algumas das cerâmicas mais antigas do mundo. Depois chegaram o cultivo de arroz e o metal vindos do continente. O Japão absorveu da China e da Coreia a escrita, o budismo e o modelo de Estado, mas os adaptou: o xintoísmo, religião local dos espíritos da natureza, continuou ao lado do budismo.",
+    "Na era Heian (794–1185) a corte de Quioto criou uma literatura refinada; Murasaki Shikibu escreveu O conto de Genji, considerado um dos primeiros romances do mundo. A partir de 1185 o poder real passou aos xoguns, chefes militares, e aos samurais, enquanto o imperador ficava como figura sagrada.",
+    "Os mongóis tentaram invadir o Japão em 1274 e 1281 e fracassaram, em parte por tempestades que os japoneses chamaram de kamikaze, vento divino. Os séculos XV e XVI foram de guerras entre senhores feudais."
+   ]
+  },
+  {
+   "titulo": "O xogunato Tokugawa e o país fechado",
+   "periodo": "1600–1853",
+   "paragrafos": [
+    "Os portugueses chegaram ao Japão em 1543, trazendo armas de fogo e missionários jesuítas; palavras como pan, para pão, vêm do português. Depois de unificar o país, Tokugawa Ieyasu se tornou xogum em 1603.",
+    "Os Tokugawa perseguiram os cristãos, expulsaram os portugueses e fecharam o país por mais de 200 anos: só holandeses e chineses podiam comerciar, numa pequena ilha em Nagasaki. Houve paz longa, crescimento das cidades, como Edo, futura Tóquio, e uma cultura popular com teatro kabuki e gravuras como as de Hokusai."
+   ]
+  },
+  {
+   "titulo": "A Restauração Meiji e o império",
+   "periodo": "1853–1945",
+   "paragrafos": [
+    "Em 1853 navios de guerra americanos do comodoro Perry forçaram a abertura do Japão. Para não virar colônia como a China, um grupo de samurais derrubou o xogunato em 1868 e devolveu o poder formal ao imperador Meiji.",
+    "Em poucas décadas o Japão aboliu os samurais, criou escolas públicas, ferrovias, indústrias e um exército moderno, copiando o que via de melhor no Ocidente. Venceu a China (1895) e a Rússia (1905), tornando-se a primeira potência asiática moderna, e anexou Taiwan e a Coreia.",
+    "Em 1908 o navio Kasato Maru trouxe os primeiros 781 imigrantes japoneses ao Brasil, que hoje tem a maior comunidade de descendentes de japoneses fora do Japão. Nos anos 1930 os militares dominaram o governo: o Japão invadiu a Manchúria e a China, aliou-se à Alemanha e atacou os EUA em Pearl Harbor (1941). A ocupação japonesa na Ásia teve massacres, trabalho forçado e exploração sexual de mulheres."
+   ]
+  },
+  {
+   "titulo": "Hiroshima, ocupação e o milagre econômico",
+   "periodo": "1945–1990",
+   "paragrafos": [
+    "Em 6 e 9 de agosto de 1945 os Estados Unidos lançaram bombas atômicas sobre Hiroshima e Nagasaki, matando mais de 100 mil pessoas imediatamente e muitas mais depois. O Japão se rendeu em 15 de agosto.",
+    "Os americanos ocuparam o país até 1952. A Constituição de 1947 criou uma democracia parlamentar, deu voto às mulheres e, no artigo 9, renunciou à guerra. O imperador declarou não ser um deus.",
+    "O Japão reconstruído viveu um milagre econômico e se tornou a segunda maior economia do mundo, com empresas como Toyota, Sony e Honda e métodos de produção copiados no mundo inteiro."
+   ]
+  },
+  {
+   "titulo": "Estagnação e envelhecimento",
+   "periodo": "1990–hoje",
+   "paragrafos": [
+    "No início dos anos 1990 estourou uma enorme bolha de imóveis e ações, e o país entrou em décadas de crescimento baixo. Nessa época muitos dekasseguis, descendentes de japoneses do Brasil, foram trabalhar nas fábricas japonesas.",
+    "O Japão é hoje um dos países mais envelhecidos do mundo, com população em queda e cada vez mais idosos. Ao mesmo tempo, sua cultura pop, como mangá, anime e videogames, tem enorme influência no mundo."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Hiroshima",
+   "autor": "John Hersey",
+   "nivel": 1,
+   "sobre": "Reportagem de 1946 que acompanha seis sobreviventes da bomba. Considerada uma das maiores reportagens do século XX."
+  },
+  {
+   "titulo": "Corações sujos",
+   "autor": "Fernando Morais",
+   "nivel": 1,
+   "sobre": "Os imigrantes japoneses no Brasil que não acreditaram na derrota do Japão em 1945 e a violência da Shindo Renmei."
+  },
+  {
+   "titulo": "Kokoro",
+   "autor": "Natsume Soseki",
+   "nivel": 2,
+   "sobre": "Romance de 1914 sobre amizade, culpa e a passagem do Japão antigo para o moderno."
+  },
+  {
+   "titulo": "O crisântemo e a espada",
+   "autor": "Ruth Benedict",
+   "nivel": 3,
+   "sobre": "Estudo antropológico de 1946, feito para o governo americano. Clássico, mas hoje criticado por generalizar; leia com olhar crítico."
+  }
+ ]
+}

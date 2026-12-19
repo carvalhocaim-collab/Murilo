@@ -1,0 +1,106 @@
+{
+ "id": "reino-unido",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Londres"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 69 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "inglês; galês, gaélico escocês e irlandês têm reconhecimento regional"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 243 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "libra esterlina"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "monarquia parlamentar formada por Inglaterra, Escócia, País de Gales e Irlanda do Norte"
+  }
+ ],
+ "geografia": [
+  "O Reino Unido fica na ilha da Grã-Bretanha e no nordeste da ilha da Irlanda. Ser ilha protegeu o país de invasões por quase mil anos, desde 1066, e empurrou sua história para o mar.",
+  "O clima é temperado e úmido por causa da Corrente do Golfo, que esquenta o noroeste da Europa. O sul e o leste da Inglaterra são mais planos e agrícolas; a Escócia e o País de Gales são mais montanhosos.",
+  "Jazidas de carvão e ferro, rios navegáveis e portos ajudaram a fazer daqui o berço da Revolução Industrial. A mistura de quatro nações num só Estado explica debates atuais, como os pedidos de independência da Escócia."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Invasões e o nascimento da Inglaterra",
+   "periodo": "até 1485",
+   "paragrafos": [
+    "A ilha foi habitada por povos celtas, conquistada em parte pelos romanos (a partir de 43 d.C.) e depois ocupada por anglos e saxões, povos germânicos que deram origem ao inglês, e por vikings. Em 1066 Guilherme, duque da Normandia, venceu a batalha de Hastings e se tornou rei, trazendo o francês para a corte e um governo centralizado.",
+    "Em 1215 os barões obrigaram o rei João a assinar a Magna Carta, que limitava o poder do rei e garantia que ninguém seria preso sem julgamento legal. Na época valia só para poucos, mas virou símbolo do governo limitado pela lei. No século XIII surgiu o Parlamento."
+   ]
+  },
+  {
+   "titulo": "Reforma, guerra civil e Revolução Gloriosa",
+   "periodo": "1485–1707",
+   "paragrafos": [
+    "Henrique VIII rompeu com o papa em 1534 para poder se divorciar e criou a Igreja da Inglaterra. Sua filha Elizabeth I (1558–1603) consolidou o protestantismo, viu a derrota da Armada espanhola (1588) e a era de Shakespeare.",
+    "No século XVII o conflito entre o rei e o Parlamento virou guerra civil. Carlos I foi decapitado em 1649, e Oliver Cromwell governou uma república. A monarquia voltou em 1660, mas a Revolução Gloriosa de 1688 trocou o rei e, com a Declaração de Direitos de 1689, deu ao Parlamento a palavra final. Locke escreveu nesse contexto, e Hobbes antes, durante a guerra civil.",
+    "Em 1707 Inglaterra e Escócia se uniram, formando a Grã-Bretanha. A Irlanda, dominada por séculos, foi incorporada em 1801."
+   ]
+  },
+  {
+   "titulo": "A Revolução Industrial",
+   "periodo": "1750–1850",
+   "paragrafos": [
+    "A partir de meados do século XVIII, máquinas movidas a água e depois a vapor transformaram a produção de tecidos, a mineração e o transporte. Fábricas, ferrovias (a primeira linha pública a vapor abriu em 1825) e cidades enormes, como Manchester, surgiram em poucas décadas.",
+    "Os historiadores discutem por que a revolução começou aqui: carvão barato, salários altos que incentivavam máquinas, mercados coloniais, instituições que protegiam a propriedade e a ciência aplicada estão entre as explicações. Os lucros do tráfico de escravizados e do algodão das plantações americanas também tiveram papel, num debate ainda aberto.",
+    "As condições de trabalho eram duras, com crianças em fábricas e jornadas de 14 horas. Isso inspirou Dickens, o movimento operário, os sindicatos e as análises de Marx e Engels, que viveram na Inglaterra. Adam Smith, escocês, já tinha escrito A riqueza das nações em 1776."
+   ]
+  },
+  {
+   "titulo": "O maior império da história",
+   "periodo": "1800–1945",
+   "paragrafos": [
+    "No auge, por volta de 1920, o Império Britânico cobria cerca de um quarto das terras e da população do mundo, incluindo a Índia, o Canadá, a Austrália, partes enormes da África e do Oriente Médio. O inglês se espalhou pelo planeta.",
+    "A Grã-Bretanha aboliu o tráfico em 1807 e a escravidão nas colônias em 1833 e pressionou outros países, como o Brasil, a fazer o mesmo. Mas também travou as Guerras do Ópio contra a China, explorou a Índia e foi responsável por fomes e massacres nas colônias.",
+    "Na Segunda Guerra Mundial, sob Winston Churchill, o país resistiu sozinho contra a Alemanha nazista entre a queda da França (1940) e a entrada da URSS e dos EUA na guerra (1941)."
+   ]
+  },
+  {
+   "titulo": "Estado de bem-estar, fim do império e Brexit",
+   "periodo": "1945–hoje",
+   "paragrafos": [
+    "Depois da guerra, o governo trabalhista criou o Serviço Nacional de Saúde (NHS, 1948), gratuito para todos, inspirado no Relatório Beveridge. As colônias se tornaram independentes, começando pela Índia em 1947.",
+    "Nos anos 1980 Margaret Thatcher privatizou empresas, enfrentou sindicatos e reduziu o papel do Estado, influenciando o mundo. Na Irlanda do Norte, décadas de violência entre católicos e protestantes terminaram com o Acordo da Sexta-Feira Santa (1998).",
+    "Em 2016 um plebiscito decidiu a saída da União Europeia, o Brexit, concluída em 2020. Rainha Elizabeth II, que reinou por 70 anos, morreu em 2022, e Carlos III assumiu o trono."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Oliver Twist",
+   "autor": "Charles Dickens",
+   "nivel": 1,
+   "sobre": "Romance sobre um órfão na Londres industrial. Mostra pobreza, trabalho infantil e as casas de trabalho."
+  },
+  {
+   "titulo": "Império: como os britânicos fizeram o mundo moderno",
+   "autor": "Niall Ferguson",
+   "nivel": 2,
+   "sobre": "Visão favorável ao império, muito debatida. Leia junto com críticos, como Os jacobinos negros ou livros sobre a Índia."
+  },
+  {
+   "titulo": "Da Revolução Industrial inglesa ao imperialismo",
+   "autor": "Eric Hobsbawm",
+   "nivel": 2,
+   "sobre": "A economia britânica de 1750 até o século XX, explicada com clareza."
+  },
+  {
+   "titulo": "A formação da classe operária inglesa",
+   "autor": "E. P. Thompson",
+   "nivel": 3,
+   "sobre": "Clássico sobre como trabalhadores comuns criaram sua identidade. Veja a aula de Thompson antes."
+  }
+ ]
+}

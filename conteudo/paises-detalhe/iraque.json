@@ -1,0 +1,96 @@
+{
+ "id": "iraque",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Bagdá"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 46 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "árabe e curdo"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 438 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "dinar iraquiano"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal parlamentarista, com a Região Autônoma do Curdistão"
+  }
+ ],
+ "geografia": [
+  "O Iraque ocupa a maior parte da antiga Mesopotâmia, palavra grega que quer dizer terra entre rios: o Tigre e o Eufrates, que nascem na Turquia e se juntam antes de chegar ao Golfo Pérsico.",
+  "A planície entre os rios é fértil quando irrigada, mas tem verões entre os mais quentes do mundo. O oeste é deserto, o nordeste tem as montanhas do Curdistão, e no sul ficam os pântanos, onde vivem os árabes dos pântanos.",
+  "O Iraque tem algumas das maiores reservas de petróleo do mundo, que respondem pela maior parte da renda do Estado. A falta de água, com represas nos países vizinhos e secas mais frequentes, é um problema crescente."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Suméria, o começo da escrita",
+   "periodo": "c. 4000–2000 a.C.",
+   "paragrafos": [
+    "Na Mesopotâmia surgiram algumas das primeiras cidades do mundo, como Uruk, que por volta de 3000 a.C. tinha dezenas de milhares de habitantes. Os sumérios inventaram a escrita cuneiforme, com marcas em forma de cunha em tabletes de argila, primeiro para registrar contas e depois leis, cartas e poemas.",
+    "Eles também usaram a roda, criaram um sistema de contagem de base 60, que ainda usamos nos 60 minutos da hora e nos 360 graus do círculo, e escreveram a Epopeia de Gilgamesh, uma das obras literárias mais antigas que conhecemos."
+   ]
+  },
+  {
+   "titulo": "Babilônia e Assíria",
+   "periodo": "c. 2000–539 a.C.",
+   "paragrafos": [
+    "O rei Hamurabi, da Babilônia, publicou por volta de 1750 a.C. um dos códigos de leis mais antigos, gravado numa pedra que está hoje no Louvre. Ele previa punições diferentes conforme a posição social de quem cometia ou sofria o crime, e o princípio do olho por olho.",
+    "O Império Assírio, com capital em Nínive, dominou o Oriente Médio pela força militar no século VIII e VII a.C. Depois, Nabucodonosor II reconstruiu a Babilônia e levou os judeus ao exílio. Em 539 a.C. a cidade caiu diante dos persas."
+   ]
+  },
+  {
+   "titulo": "Bagdá, capital do mundo islâmico",
+   "periodo": "637–1258",
+   "paragrafos": [
+    "Os árabes muçulmanos conquistaram a região no século VII. Em 762 o califa abássida al-Mansur fundou Bagdá, que virou uma das maiores cidades do mundo e centro da chamada Era de Ouro islâmica.",
+    "Na Casa da Sabedoria, eruditos traduziram para o árabe obras gregas, persas e indianas. Al-Khwarizmi escreveu um tratado de onde vem a palavra álgebra, e seu nome deu origem à palavra algoritmo. Em 1258 os mongóis saquearam Bagdá, um golpe do qual a cidade demorou séculos a se recuperar."
+   ]
+  },
+  {
+   "titulo": "Otomanos, britânicos e Saddam Hussein",
+   "periodo": "1534–2003",
+   "paragrafos": [
+    "O Iraque fez parte do Império Otomano por quase quatro séculos. Depois da Primeira Guerra, os britânicos juntaram três províncias otomanas, com árabes xiitas no sul, árabes sunitas no centro e curdos no norte, e criaram um reino em 1921, sob o rei Faiçal. A independência veio em 1932.",
+    "A monarquia caiu em 1958. O partido Baath tomou o poder em 1968, e Saddam Hussein governou de 1979 a 2003 com uma ditadura brutal. Ele invadiu o Irã (guerra de 1980 a 1988, com centenas de milhares de mortos), usou armas químicas contra os curdos em Halabja (1988) e invadiu o Kuwait em 1990, sendo expulso por uma coalizão liderada pelos EUA na Guerra do Golfo (1991)."
+   ]
+  },
+  {
+   "titulo": "Invasão, guerra civil e Estado Islâmico",
+   "periodo": "2003–hoje",
+   "paragrafos": [
+    "Em 2003 os Estados Unidos e o Reino Unido invadiram o Iraque, alegando que Saddam tinha armas de destruição em massa, que nunca foram encontradas. Saddam foi derrubado e depois executado (2006). A ocupação desmontou o exército e o Estado e abriu caminho para uma guerra entre sunitas e xiitas e para grupos terroristas.",
+    "Em 2014 o Estado Islâmico tomou Mossul e grandes partes do país, cometendo massacres e o genocídio dos yazidis. Foi derrotado em 2017 por forças iraquianas, curdas e uma coalizão internacional. Hoje o Iraque tem eleições, mas enfrenta corrupção, milícias e disputas entre a influência do Irã e dos Estados Unidos."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "A epopeia de Gilgamesh",
+   "autor": "Anônimo (tradução de Jacyntho Lins Brandão: Ele que o abismo viu)",
+   "nivel": 1,
+   "sobre": "A história do rei que buscou a imortalidade. Curta; a tradução brasileira direta do acádio é de Jacyntho Lins Brandão."
+  },
+  {
+   "titulo": "A história começa na Suméria",
+   "autor": "Samuel Noah Kramer",
+   "nivel": 2,
+   "sobre": "Os primeiros registros de escolas, leis, provérbios e poemas, contados por um grande especialista."
+  },
+  {
+   "titulo": "A History of Iraq",
+   "autor": "Charles Tripp",
+   "nivel": 3,
+   "sobre": "O Iraque moderno, de 1920 até as guerras recentes. Em inglês."
+  }
+ ]
+}
