@@ -1,0 +1,37 @@
+{
+  "id": "portugal",
+  "codigo": "620",
+  "nome": "Portugal",
+  "continente": "Europa",
+  "resumo": "Um país pequeno no extremo oeste da Europa que, nos séculos XV e XVI, abriu as rotas marítimas do Atlântico e do Índico e criou um dos primeiros impérios coloniais globais, do Brasil a Angola, de Goa a Macau. A língua portuguesa, falada hoje por mais de 250 milhões de pessoas, vem daí.",
+  "porque": [
+    "As navegações portuguesas ligaram pela primeira vez, de forma regular, a Europa, a África, a Ásia e a América, começando a globalização.",
+    "Portugal foi pioneiro no tráfico atlântico de africanos escravizados e o país que mais transportou pessoas escravizadas pelo Atlântico, sobretudo para o Brasil.",
+    "O português é uma das línguas mais faladas do mundo, oficial em nove países, em quatro continentes."
+  ],
+  "linha": [
+    { "ano": "1143", "titulo": "Nasce o reino", "texto": "Afonso Henriques é reconhecido rei, e Portugal se torna independente do reino de Leão. Nos séculos seguintes, os portugueses tomam o sul dos muçulmanos, que dominavam a península desde 711." },
+    { "ano": "1415", "titulo": "Ceuta e o início da expansão", "texto": "Portugal conquista Ceuta, no norte da África. É o começo de um século de expansão pelo Atlântico, com a exploração da costa africana e de ilhas como Madeira e Açores." },
+    { "ano": "1444 em diante", "titulo": "O começo do tráfico atlântico", "texto": "Navegadores portugueses passam a capturar e comprar africanos na costa ocidental da África e a vendê-los em Lisboa. Esse comércio cresce até virar o tráfico atlântico, que durou quase quatro séculos." },
+    { "ano": "1488–1498", "titulo": "O caminho para a Índia", "texto": "Bartolomeu Dias contorna o cabo da Boa Esperança em 1488, e Vasco da Gama chega a Calicute, na Índia, em 1498, abrindo uma rota marítima direta para as especiarias da Ásia." },
+    { "ano": "1500", "titulo": "Chegada ao Brasil", "texto": "A frota de Pedro Álvares Cabral, a caminho da Índia, chega ao litoral do Brasil. Pelo Tratado de Tordesilhas (1494), as terras a leste de uma linha imaginária cabiam a Portugal." },
+    { "ano": "1580–1640", "titulo": "União Ibérica", "texto": "Sem herdeiro direto ao trono, Portugal passa a ser governado pelos reis da Espanha por 60 anos. Nesse período, inimigos da Espanha, como os holandeses, atacam colônias portuguesas, incluindo o Brasil." },
+    { "ano": "1755", "titulo": "O terremoto de Lisboa", "texto": "Um terremoto seguido de tsunami e incêndios destrói Lisboa e mata dezenas de milhares de pessoas. A reconstrução, pelo Marquês de Pombal, foi planejada com técnicas antissísmicas, e o desastre abalou o otimismo dos filósofos europeus, como Voltaire." },
+    { "ano": "1807–1821", "titulo": "A corte no Brasil", "texto": "Com a invasão de Napoleão, a família real foge para o Rio de Janeiro. Portugal passa a ser governado a partir de sua colônia, caso único na história." },
+    { "ano": "1933–1974", "titulo": "Estado Novo de Salazar", "texto": "António de Oliveira Salazar governa como ditador e mantém as colônias africanas à força, numa guerra colonial a partir de 1961 em Angola, Guiné e Moçambique." },
+    { "ano": "1974", "titulo": "Revolução dos Cravos", "texto": "Em 25 de abril de 1974, militares derrubam a ditadura quase sem violência. Portugal vira democracia, e as colônias africanas se tornam independentes em 1975." }
+  ],
+  "conexoes": [
+    { "area": "historia", "texto": "Sérgio Buarque de Holanda compara a colonização portuguesa (o “semeador”) à espanhola (o “ladrilhador”) para explicar o Brasil." },
+    { "area": "economia", "texto": "Na Riqueza das nações e na teoria das vantagens comparativas de Ricardo, o comércio de vinho português por tecidos ingleses é o exemplo clássico; Furtado mostra como o ouro brasileiro acabou indo para a Inglaterra." },
+    { "area": "filosofia", "texto": "O terremoto de Lisboa de 1755 provocou um debate filosófico sobre o mal no mundo, com Voltaire criticando a ideia de que vivemos “no melhor dos mundos possíveis”." }
+  ],
+  "aulas": ["sergio-buarque", "furtado"],
+  "leia": "Boris Fausto, História concisa do Brasil, capítulo 1 (nível 1).",
+  "cartoes": [
+    { "frente": "Por que as navegações portuguesas são consideradas um começo da globalização?", "verso": "Ligaram pela primeira vez, de forma regular, Europa, África, Ásia e América por rotas marítimas." },
+    { "frente": "O que fez Vasco da Gama em 1498?", "verso": "Chegou a Calicute, na Índia, abrindo uma rota marítima direta para as especiarias da Ásia." },
+    { "frente": "O que foi a União Ibérica?", "verso": "O período de 1580 a 1640 em que Portugal foi governado pelos reis da Espanha." },
+    { "frente": "O que foi a Revolução dos Cravos?", "verso": "A queda quase sem violência da ditadura de Salazar em 25 de abril de 1974, que levou à democracia e à independência das colônias africanas." }
+  ]
+}

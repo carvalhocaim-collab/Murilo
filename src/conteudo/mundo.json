@@ -1,0 +1,4129 @@
+{
+ "paises": [
+  {
+   "id": "africa-do-sul",
+   "codigo": "710",
+   "nome": "África do Sul",
+   "continente": "África",
+   "resumo": "No extremo sul da África, foi colonizada por holandeses e britânicos. Entre 1948 e 1994, viveu o apartheid, um sistema legal de segregação racial. Sua transição para a democracia, com Nelson Mandela, é um exemplo estudado no mundo inteiro.",
+   "porque": [
+    "Fósseis encontrados na África do Sul, como os de australopitecos, são fundamentais para entender a origem da espécie humana.",
+    "O apartheid foi o exemplo mais explícito de racismo transformado em lei no século XX, e a luta contra ele mobilizou o mundo inteiro.",
+    "A Comissão da Verdade e Reconciliação (1996) virou modelo de como lidar com crimes do passado, inspirando a Comissão Nacional da Verdade brasileira (2012–2014)."
+   ],
+   "linha": [
+    {
+     "ano": "1652",
+     "titulo": "A colônia do Cabo",
+     "texto": "A Companhia Holandesa das Índias Orientais funda uma base na Cidade do Cabo. Os colonos de origem holandesa, chamados bôeres ou africânderes, expandem-se tomando terras dos povos khoisan e bantos."
+    },
+    {
+     "ano": "1867–1886",
+     "titulo": "Diamantes e ouro",
+     "texto": "A descoberta de diamantes em Kimberley e de ouro em Witwatersrand atrai investimento britânico e cria um sistema de trabalho migrante barato para os africanos negros."
+    },
+    {
+     "ano": "1893–1914",
+     "titulo": "Gandhi na África do Sul",
+     "texto": "O jovem advogado indiano Mohandas Gandhi vive na África do Sul e desenvolve ali a resistência não violenta contra leis discriminatórias."
+    },
+    {
+     "ano": "1948",
+     "titulo": "O apartheid",
+     "texto": "O Partido Nacional vence as eleições (só brancos votavam) e cria o apartheid: leis que separavam moradia, escolas, casamentos e transporte por raça."
+    },
+    {
+     "ano": "1960",
+     "titulo": "Massacre de Sharpeville",
+     "texto": "A polícia mata 69 manifestantes que protestavam contra a obrigação de carregar passes. O Congresso Nacional Africano (CNA) é proibido."
+    },
+    {
+     "ano": "1964–1990",
+     "titulo": "Mandela preso",
+     "texto": "Nelson Mandela é condenado à prisão perpétua e passa 27 anos preso. Uma campanha internacional e sanções econômicas pressionam o regime."
+    },
+    {
+     "ano": "1994",
+     "titulo": "Democracia",
+     "texto": "Nas primeiras eleições com voto de todas as raças, Mandela é eleito presidente."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "ciencias",
+     "texto": "Os fósseis sul-africanos confirmaram a previsão de Darwin de que a origem humana estaria na África."
+    },
+    {
+     "area": "politica",
+     "texto": "Arendt e Rawls ajudam a pensar o apartheid como violação de direitos e de igualdade de oportunidades; a Comissão da Verdade é um caso de justiça de transição."
+    },
+    {
+     "area": "sociologia",
+     "texto": "Comparar o racismo legal sul-africano com o racismo sem leis no Brasil ajuda a entender o mito da democracia racial de que Florestan falava."
+    }
+   ],
+   "aulas": [
+    "darwin",
+    "florestan",
+    "rawls"
+   ],
+   "leia": "Nelson Mandela, Longa caminhada até a liberdade (nível 2).",
+   "cartoes": [
+    {
+     "id": "g.africa-do-sul-1",
+     "modulo": "pais:africa-do-sul",
+     "nivel": 1,
+     "frente": "O que foi o apartheid?",
+     "verso": "O sistema legal de segregação racial na África do Sul, de 1948 a 1994."
+    },
+    {
+     "id": "g.africa-do-sul-2",
+     "modulo": "pais:africa-do-sul",
+     "nivel": 1,
+     "frente": "Quantos anos Mandela ficou preso?",
+     "verso": "27 anos."
+    },
+    {
+     "id": "g.africa-do-sul-3",
+     "modulo": "pais:africa-do-sul",
+     "nivel": 1,
+     "frente": "O que foi o massacre de Sharpeville (1960)?",
+     "verso": "A polícia matou 69 manifestantes que protestavam contra a obrigação de carregar passes."
+    },
+    {
+     "id": "g.africa-do-sul-4",
+     "modulo": "pais:africa-do-sul",
+     "nivel": 1,
+     "frente": "Que modelo a África do Sul deu ao mundo para lidar com crimes do passado?",
+     "verso": "A Comissão da Verdade e Reconciliação (1996)."
+    }
+   ]
+  },
+  {
+   "id": "alemanha",
+   "codigo": "276",
+   "nome": "Alemanha",
+   "continente": "Europa",
+   "resumo": "Só se unificou como país em 1871, mas a região foi berço da imprensa de Gutenberg, da Reforma Protestante e de grandes filósofos e cientistas. No século XX, provocou as duas guerras mundiais e o Holocausto, foi dividida na Guerra Fria e reunificada em 1990.",
+   "porque": [
+    "A imprensa de tipos móveis de Gutenberg (por volta de 1450) barateou os livros e espalhou ideias, ajudando a Reforma, a ciência e a alfabetização.",
+    "A Reforma de Lutero (1517) dividiu o cristianismo ocidental e mudou a política, a cultura e até a economia da Europa, como estudou Weber.",
+    "O nazismo e o Holocausto, que matou cerca de 6 milhões de judeus, são o principal exemplo histórico de até onde podem ir o racismo, a propaganda e o totalitarismo."
+   ],
+   "linha": [
+    {
+     "ano": "c. 1450",
+     "titulo": "A imprensa de Gutenberg",
+     "texto": "Em Mainz, Johannes Gutenberg desenvolve a impressão com tipos móveis de metal. Em poucas décadas, milhões de livros circulam pela Europa."
+    },
+    {
+     "ano": "1517",
+     "titulo": "A Reforma Protestante",
+     "texto": "O monge Martinho Lutero publica 95 teses contra a venda de indulgências pela Igreja. A imprensa espalha suas ideias, e o protestantismo se divide em várias igrejas."
+    },
+    {
+     "ano": "1618–1648",
+     "titulo": "Guerra dos Trinta Anos",
+     "texto": "Guerras religiosas e políticas devastam a região. A Paz de Vestfália (1648) estabelece o princípio de Estados soberanos, base das relações internacionais modernas."
+    },
+    {
+     "ano": "1871",
+     "titulo": "Unificação",
+     "texto": "Sob a liderança da Prússia e do chanceler Otto von Bismarck, os Estados alemães se unificam num império. Bismarck cria, nos anos 1880, os primeiros seguros sociais obrigatórios para trabalhadores."
+    },
+    {
+     "ano": "1914–1918",
+     "titulo": "Primeira Guerra Mundial",
+     "texto": "A Alemanha perde a guerra, e o Tratado de Versalhes (1919) impõe perdas territoriais e pesadas reparações, que Keynes previu que trariam desastre."
+    },
+    {
+     "ano": "1933–1945",
+     "titulo": "Nazismo e Holocausto",
+     "texto": "Hitler chega ao poder em 1933 e instala uma ditadura totalitária. A invasão da Polônia em 1939 começa a Segunda Guerra. Os nazistas assassinam cerca de 6 milhões de judeus, além de ciganos, pessoas com deficiência, homossexuais e opositores."
+    },
+    {
+     "ano": "1961–1989",
+     "titulo": "O Muro de Berlim",
+     "texto": "Dividida entre Alemanha Ocidental (capitalista) e Oriental (comunista), o governo oriental ergue um muro em Berlim em 1961. A queda do muro, em 9 de novembro de 1989, simboliza o fim da Guerra Fria."
+    },
+    {
+     "ano": "1990",
+     "titulo": "Reunificação",
+     "texto": "As duas Alemanhas se reunificam, e o país se torna a maior economia da Europa."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "filosofia",
+     "texto": "Kant, Nietzsche e Marx eram alemães; Hannah Arendt estudou com Heidegger antes de fugir do nazismo."
+    },
+    {
+     "area": "sociologia",
+     "texto": "Max Weber ligou a ética protestante ao espírito do capitalismo."
+    },
+    {
+     "area": "politica",
+     "texto": "Arendt escreveu Origens do totalitarismo a partir da experiência nazista, e Eichmann em Jerusalém sobre um dos organizadores do Holocausto."
+    },
+    {
+     "area": "economia",
+     "texto": "Keynes criticou as reparações de Versalhes; a hiperinflação alemã de 1923 é um caso clássico de colapso de uma moeda."
+    }
+   ],
+   "aulas": [
+    "kant",
+    "nietzsche",
+    "marx",
+    "weber",
+    "arendt",
+    "keynes"
+   ],
+   "leia": "Primo Levi, É isto um homem? (nível 2), relato de um sobrevivente de Auschwitz.",
+   "cartoes": [
+    {
+     "id": "g.alemanha-1",
+     "modulo": "pais:alemanha",
+     "nivel": 1,
+     "frente": "Por que a imprensa de Gutenberg foi tão importante?",
+     "verso": "Barateou os livros e espalhou ideias, ajudando a Reforma, a ciência e a alfabetização."
+    },
+    {
+     "id": "g.alemanha-2",
+     "modulo": "pais:alemanha",
+     "nivel": 1,
+     "frente": "O que estabeleceu a Paz de Vestfália (1648)?",
+     "verso": "O princípio de Estados soberanos, base das relações internacionais modernas."
+    },
+    {
+     "id": "g.alemanha-3",
+     "modulo": "pais:alemanha",
+     "nivel": 1,
+     "frente": "Quantos judeus foram assassinados no Holocausto?",
+     "verso": "Cerca de 6 milhões."
+    },
+    {
+     "id": "g.alemanha-4",
+     "modulo": "pais:alemanha",
+     "nivel": 1,
+     "frente": "O que simboliza a queda do Muro de Berlim (1989)?",
+     "verso": "O fim da Guerra Fria."
+    }
+   ]
+  },
+  {
+   "id": "angola",
+   "codigo": "024",
+   "nome": "Angola",
+   "continente": "África",
+   "resumo": "País de língua portuguesa no sudoeste da África, onde existiam os reinos do Congo e do Ndongo. Colônia portuguesa por séculos, foi a principal origem de africanos escravizados levados ao Brasil. Ficou independente em 1975 e viveu uma guerra civil até 2002.",
+   "porque": [
+    "A maior parte dos africanos escravizados trazidos ao Brasil saiu da África Centro-Ocidental, região de Angola e do Congo, segundo o banco de dados Slave Voyages.",
+    "Os povos bantos de Angola deixaram marcas profundas no português do Brasil, em palavras como samba, quitanda, cafuné, moleque e caçula.",
+    "A guerra civil angolana (1975–2002) foi um dos grandes conflitos da Guerra Fria na África, com participação de Cuba, África do Sul, EUA e URSS."
+   ],
+   "linha": [
+    {
+     "ano": "Séc. XIV–XV",
+     "titulo": "Os reinos do Congo e do Ndongo",
+     "texto": "O reino do Congo, com capital em Mbanza Kongo, mantinha comércio e diplomacia com Portugal a partir de 1483. Ao sul ficava o reino do Ndongo, cujo rei tinha o título de ngola, origem do nome Angola."
+    },
+    {
+     "ano": "1576",
+     "titulo": "Fundação de Luanda",
+     "texto": "Os portugueses fundam Luanda, que se torna um dos maiores portos de embarque de escravizados do Atlântico."
+    },
+    {
+     "ano": "1624–1663",
+     "titulo": "Rainha Nzinga",
+     "texto": "Nzinga Mbandi, rainha do Ndongo e de Matamba, resiste aos portugueses por décadas com diplomacia e guerra. É hoje um símbolo nacional angolano."
+    },
+    {
+     "ano": "1648",
+     "titulo": "O Brasil reconquista Luanda",
+     "texto": "Uma expedição saída do Rio de Janeiro, comandada por Salvador Correia de Sá, retoma Luanda dos holandeses, mostrando como Brasil e Angola estavam ligados pelo tráfico."
+    },
+    {
+     "ano": "1961–1975",
+     "titulo": "Guerra de independência",
+     "texto": "Movimentos como o MPLA, a FNLA e a UNITA lutam contra o domínio português. Depois da Revolução dos Cravos em Portugal, Angola se torna independente em 11 de novembro de 1975."
+    },
+    {
+     "ano": "1975–2002",
+     "titulo": "Guerra civil",
+     "texto": "MPLA (apoiado por Cuba e URSS) e UNITA (apoiada por África do Sul e EUA) lutam por quase três décadas. A guerra termina em 2002, com a morte do líder da UNITA, Jonas Savimbi."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "historia",
+     "texto": "Luiz Felipe de Alencastro, em O trato dos viventes, mostra que Brasil e Angola formavam um único sistema econômico no Atlântico Sul."
+    },
+    {
+     "area": "sociologia",
+     "texto": "A herança banto na cultura brasileira é parte do debate sobre identidade, racismo e a democracia racial."
+    },
+    {
+     "area": "politica",
+     "texto": "A independência angolana está ligada à queda da ditadura em Portugal em 1974."
+    }
+   ],
+   "aulas": [
+    "florestan"
+   ],
+   "cartoes": [
+    {
+     "id": "g.angola-1",
+     "modulo": "pais:angola",
+     "nivel": 1,
+     "frente": "De onde saiu a maior parte dos africanos escravizados trazidos ao Brasil?",
+     "verso": "Da África Centro-Ocidental, região de Angola e do Congo."
+    },
+    {
+     "id": "g.angola-2",
+     "modulo": "pais:angola",
+     "nivel": 1,
+     "frente": "Quem foi a rainha Nzinga?",
+     "verso": "Rainha do Ndongo e de Matamba que resistiu aos portugueses por décadas no século XVII."
+    },
+    {
+     "id": "g.angola-3",
+     "modulo": "pais:angola",
+     "nivel": 1,
+     "frente": "Cite três palavras do português do Brasil de origem banto.",
+     "verso": "Samba, quitanda, cafuné (também moleque, caçula)."
+    },
+    {
+     "id": "g.angola-4",
+     "modulo": "pais:angola",
+     "nivel": 1,
+     "frente": "Quando Angola ficou independente?",
+     "verso": "Em 11 de novembro de 1975."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "codigo": "032",
+   "nome": "Argentina",
+   "continente": "América do Sul",
+   "resumo": "Vizinho e rival histórico do Brasil, a Argentina foi no início do século XX um dos países mais ricos do mundo, graças à exportação de carne e trigo. Desde então viveu ciclos de crescimento e crise, golpes militares e o peronismo, movimento que marca sua política até hoje.",
+   "porque": [
+    "É um caso clássico estudado por economistas: como um país rico em 1910 perdeu posição ao longo do século XX.",
+    "A ditadura de 1976 a 1983 fez milhares de desaparecidos, e o julgamento dos comandantes militares em 1985 é um marco mundial de justiça de transição.",
+    "As Mães da Praça de Maio, que protestavam pelos filhos desaparecidos, viraram símbolo internacional de luta por direitos humanos."
+   ],
+   "linha": [
+    {
+     "ano": "1816",
+     "titulo": "Independência",
+     "texto": "As Províncias Unidas do Rio da Prata declaram independência da Espanha no Congresso de Tucumán."
+    },
+    {
+     "ano": "1864–1870",
+     "titulo": "Guerra do Paraguai",
+     "texto": "Argentina, Brasil e Uruguai (a Tríplice Aliança) lutam contra o Paraguai. A guerra devastou o Paraguai, que perdeu grande parte da população."
+    },
+    {
+     "ano": "1880–1914",
+     "titulo": "O celeiro do mundo",
+     "texto": "Com ferrovias inglesas, navios frigoríficos e milhões de imigrantes europeus, a Argentina exporta carne e trigo e se torna um dos países de renda mais alta do mundo."
+    },
+    {
+     "ano": "1946–1955",
+     "titulo": "Perón",
+     "texto": "Juan Domingo Perón governa com forte apoio dos trabalhadores e de sua mulher, Eva Perón. Amplia direitos trabalhistas e o voto feminino (1947), mas persegue opositores. É derrubado por um golpe em 1955."
+    },
+    {
+     "ano": "1976–1983",
+     "titulo": "A última ditadura",
+     "texto": "Uma junta militar instala o terrorismo de Estado: milhares de pessoas são sequestradas, torturadas e mortas (os desaparecidos). Organizações de direitos humanos estimam cerca de 30 mil."
+    },
+    {
+     "ano": "1982",
+     "titulo": "Guerra das Malvinas",
+     "texto": "A ditadura invade as ilhas Malvinas, ocupadas pelo Reino Unido, e perde a guerra, o que acelera o fim do regime."
+    },
+    {
+     "ano": "1985",
+     "titulo": "O Julgamento das Juntas",
+     "texto": "Já na democracia, os comandantes da ditadura são julgados e condenados por tribunais civis, caso raro na época."
+    },
+    {
+     "ano": "2001",
+     "titulo": "A grande crise",
+     "texto": "Depois de anos de câmbio fixo e dívida alta, a economia entra em colapso, com bloqueio dos depósitos bancários e o maior calote de dívida soberana até então."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "A Argentina é estudada pela Cepal e por Furtado como exemplo dos limites de um modelo baseado em exportar produtos primários."
+    },
+    {
+     "area": "politica",
+     "texto": "O peronismo é um caso central para estudar populismo; a justiça de transição argentina é comparada com a anistia brasileira de 1979."
+    },
+    {
+     "area": "historia",
+     "texto": "A Guerra do Paraguai é o maior conflito armado da história da América do Sul."
+    }
+   ],
+   "aulas": [
+    "furtado"
+   ],
+   "cartoes": [
+    {
+     "id": "g.argentina-1",
+     "modulo": "pais:argentina",
+     "nivel": 1,
+     "frente": "Por que a Argentina é um caso estudado por economistas?",
+     "verso": "Foi um dos países mais ricos do mundo por volta de 1910 e perdeu posição ao longo do século XX."
+    },
+    {
+     "id": "g.argentina-2",
+     "modulo": "pais:argentina",
+     "nivel": 1,
+     "frente": "Quem lutou na Guerra do Paraguai?",
+     "verso": "A Tríplice Aliança (Argentina, Brasil e Uruguai) contra o Paraguai, de 1864 a 1870."
+    },
+    {
+     "id": "g.argentina-3",
+     "modulo": "pais:argentina",
+     "nivel": 1,
+     "frente": "O que foram os desaparecidos na Argentina?",
+     "verso": "Pessoas sequestradas, torturadas e mortas pela ditadura de 1976–1983."
+    },
+    {
+     "id": "g.argentina-4",
+     "modulo": "pais:argentina",
+     "nivel": 1,
+     "frente": "O que foi o Julgamento das Juntas (1985)?",
+     "verso": "A condenação dos comandantes da ditadura por tribunais civis, marco da justiça de transição."
+    }
+   ]
+  },
+  {
+   "id": "brasil",
+   "codigo": "076",
+   "nome": "Brasil",
+   "continente": "América do Sul",
+   "resumo": "O maior país da América Latina, formado pelo encontro, quase sempre violento, de povos indígenas, colonizadores portugueses e milhões de africanos escravizados. Foi colônia por mais de três séculos, império depois da independência e república a partir de 1889, e carrega até hoje as marcas da escravidão e da concentração de terra e de renda.",
+   "porque": [
+    "Abriga cerca de 60% da Floresta Amazônica, a maior floresta tropical do mundo, decisiva para o clima e a biodiversidade do planeta.",
+    "Recebeu cerca de 4,8 milhões de africanos escravizados, o maior número entre todos os destinos do tráfico atlântico. Por isso tem a maior população negra fora da África.",
+    "É um dos maiores produtores e exportadores de alimentos do mundo, como soja, café, açúcar e carne, e isso afeta preços e o uso da terra em todo o planeta.",
+    "Foi o último país das Américas a abolir a escravidão (1888), e é um caso estudado no mundo inteiro de como a desigualdade se reproduz depois da abolição."
+   ],
+   "linha": [
+    {
+     "ano": "Antes de 1500",
+     "titulo": "Os povos originários",
+     "texto": "Milhões de indígenas viviam no território, de centenas de povos e línguas, como os dos troncos tupi e macro-jê. Na Amazônia havia sociedades grandes e complexas, com cerâmica sofisticada e solos férteis criados pelo homem (a terra preta)."
+    },
+    {
+     "ano": "1500",
+     "titulo": "A chegada de Cabral",
+     "texto": "Em abril de 1500, a frota de Pedro Álvares Cabral chegou ao litoral do atual sul da Bahia. Pelo Tratado de Tordesilhas (1494), aquelas terras já cabiam a Portugal. Nas primeiras décadas, os portugueses exploraram o pau-brasil com trabalho indígena."
+    },
+    {
+     "ano": "1534–1549",
+     "titulo": "Capitanias e governo-geral",
+     "texto": "A Coroa dividiu o território em capitanias hereditárias, entregues a particulares. Como a maioria fracassou, criou em 1549 o governo-geral, com sede em Salvador, que foi capital até 1763."
+    },
+    {
+     "ano": "Séculos XVI e XVII",
+     "titulo": "Açúcar e escravidão",
+     "texto": "O Nordeste virou o maior produtor de açúcar do mundo, com engenhos movidos pelo trabalho de africanos escravizados. Os indígenas foram dizimados por guerras, escravização e doenças trazidas pelos europeus."
+    },
+    {
+     "ano": "1630–1654",
+     "titulo": "Os holandeses em Pernambuco",
+     "texto": "A Companhia das Índias Ocidentais holandesa ocupou Pernambuco e parte do Nordeste. Expulsos em 1654, os holandeses levaram o conhecimento do açúcar para o Caribe, que passou a concorrer com o Brasil."
+    },
+    {
+     "ano": "Até 1695",
+     "titulo": "Palmares",
+     "texto": "Na serra da Barriga, em Alagoas, pessoas que fugiram da escravidão formaram Palmares, o maior quilombo das Américas, que resistiu por quase um século. Zumbi, seu último líder, foi morto em 20 de novembro de 1695, data hoje lembrada como Dia da Consciência Negra."
+    },
+    {
+     "ano": "Fim do século XVII–XVIII",
+     "titulo": "O ouro de Minas",
+     "texto": "A descoberta de ouro e diamantes em Minas Gerais atraiu milhares de pessoas e deslocou o centro da colônia para o Sudeste. A capital foi transferida para o Rio de Janeiro em 1763. Boa parte do ouro acabou indo para a Inglaterra, por causa dos acordos comerciais com Portugal."
+    },
+    {
+     "ano": "1808",
+     "titulo": "A corte portuguesa no Rio",
+     "texto": "Fugindo da invasão de Napoleão, a família real portuguesa veio para o Brasil. D. João abriu os portos às nações amigas, criou instituições como o Banco do Brasil e a Imprensa Régia, e o Rio virou sede do império português."
+    },
+    {
+     "ano": "1822",
+     "titulo": "Independência",
+     "texto": "Em 7 de setembro de 1822, D. Pedro proclamou a independência. O Brasil virou um império, governado por um membro da família real portuguesa, manteve a escravidão e conservou a unidade do território, ao contrário da América espanhola."
+    },
+    {
+     "ano": "1850",
+     "titulo": "Fim do tráfico e Lei de Terras",
+     "texto": "Sob pressão inglesa, a Lei Eusébio de Queirós proibiu o tráfico de africanos. No mesmo ano, a Lei de Terras determinou que terras públicas só poderiam ser obtidas por compra, o que dificultou o acesso à terra de libertos, imigrantes pobres e trabalhadores livres."
+    },
+    {
+     "ano": "1888–1889",
+     "titulo": "Abolição e República",
+     "texto": "Em 13 de maio de 1888, a Lei Áurea aboliu a escravidão, sem indenização, terra ou escola para os libertos. No ano seguinte, em 15 de novembro de 1889, um golpe militar proclamou a República."
+    },
+    {
+     "ano": "1930–1945",
+     "titulo": "A Era Vargas",
+     "texto": "Getúlio Vargas chegou ao poder em 1930 e governou até 1945, com uma ditadura a partir de 1937 (Estado Novo). Industrializou o país, criou a legislação trabalhista (CLT, 1943) e o voto feminino (1932), mas perseguiu opositores e censurou a imprensa."
+    },
+    {
+     "ano": "1964–1985",
+     "titulo": "A ditadura militar",
+     "texto": "Um golpe em 1964 derrubou o presidente João Goulart. O regime militar fechou o Congresso em alguns momentos, censurou, torturou e matou opositores, sobretudo depois do AI-5 (1968). A economia cresceu muito no “milagre” (1968–1973), mas a desigualdade aumentou."
+    },
+    {
+     "ano": "1988",
+     "titulo": "A Constituição Cidadã",
+     "texto": "Depois da redemocratização, a Constituição de 1988 garantiu direitos sociais, criou o Sistema Único de Saúde (SUS), tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras."
+    },
+    {
+     "ano": "1994",
+     "titulo": "O Plano Real",
+     "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. Nas décadas seguintes, programas sociais e a valorização do salário mínimo reduziram a pobreza, embora a desigualdade continue entre as maiores do mundo."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "Os ciclos do pau-brasil, do açúcar, do ouro e do café explicam por que a economia cresceu voltada para fora. É o tema de Celso Furtado em Formação econômica do Brasil."
+    },
+    {
+     "area": "sociologia",
+     "texto": "A abolição sem integração e o mito da democracia racial, estudados por Florestan Fernandes, explicam boa parte das desigualdades raciais de hoje."
+    },
+    {
+     "area": "historia",
+     "texto": "O “homem cordial” de Sérgio Buarque de Holanda tenta explicar a mistura entre público e privado herdada da colônia."
+    },
+    {
+     "area": "politica",
+     "texto": "A alternância entre ditaduras (1937–1945, 1964–1985) e democracias torna o Brasil um caso importante para pensar como democracias nascem e morrem."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Em 1919, em Sobral, no Ceará, astrônomos fotografaram um eclipse solar que ajudou a confirmar a teoria da relatividade de Einstein."
+    }
+   ],
+   "aulas": [
+    "furtado",
+    "florestan",
+    "sergio-buarque"
+   ],
+   "leia": "Boris Fausto, História concisa do Brasil (nível 1); depois Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia (nível 2).",
+   "cartoes": [
+    {
+     "id": "g.brasil-1",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "Quantos africanos escravizados o Brasil recebeu, aproximadamente, e o que isso significa no mundo?",
+     "verso": "Cerca de 4,8 milhões, o maior número entre todos os destinos do tráfico atlântico."
+    },
+    {
+     "id": "g.brasil-2",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "Por que o Brasil é importante para o clima do planeta?",
+     "verso": "Abriga cerca de 60% da Floresta Amazônica, a maior floresta tropical do mundo."
+    },
+    {
+     "id": "g.brasil-3",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "O que foi Palmares?",
+     "verso": "O maior quilombo das Américas, em Alagoas, que resistiu por quase um século; Zumbi foi morto em 20 de novembro de 1695."
+    },
+    {
+     "id": "g.brasil-4",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "O que determinou a Lei de Terras de 1850, e qual o efeito?",
+     "verso": "Terras públicas só podiam ser obtidas por compra, o que dificultou o acesso à terra de libertos e trabalhadores pobres."
+    },
+    {
+     "id": "g.brasil-5",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "O que mudou com a vinda da corte portuguesa em 1808?",
+     "verso": "Abertura dos portos, criação de instituições (Banco do Brasil, Imprensa Régia) e o Rio virou sede do império português."
+    },
+    {
+     "id": "g.brasil-6",
+     "modulo": "pais:brasil",
+     "nivel": 1,
+     "frente": "Cite três conquistas da Constituição de 1988.",
+     "verso": "Criou o SUS, tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "codigo": "156",
+   "nome": "China",
+   "continente": "Ásia",
+   "resumo": "Uma das civilizações contínuas mais antigas do mundo, unificada como império em 221 a.C. Inventou o papel, a pólvora, a bússola e a impressão. Depois de um século de invasões e guerras, os comunistas tomaram o poder em 1949, e desde 1978 a China viveu o maior crescimento econômico da história.",
+   "porque": [
+    "Papel, impressão, pólvora e bússola, invenções chinesas, transformaram a comunicação, a guerra e a navegação no mundo inteiro.",
+    "Desde as reformas de 1978, cerca de 800 milhões de chineses saíram da pobreza extrema, segundo o Banco Mundial, a maior redução da pobreza da história.",
+    "A China é hoje a maior exportadora do mundo e o principal parceiro comercial do Brasil, que lhe vende sobretudo soja, minério de ferro e petróleo."
+   ],
+   "linha": [
+    {
+     "ano": "c. 500 a.C.",
+     "titulo": "Confúcio",
+     "texto": "Confúcio ensina uma ética baseada no respeito às relações familiares, no estudo e no governo pelo exemplo moral. Suas ideias moldaram a China por mais de dois mil anos."
+    },
+    {
+     "ano": "221 a.C.",
+     "titulo": "Unificação",
+     "texto": "Qin Shi Huang unifica os reinos chineses, padroniza a escrita, as medidas e a moeda, e começa a ligar as muralhas que formariam a Grande Muralha."
+    },
+    {
+     "ano": "c. 105",
+     "titulo": "O papel",
+     "texto": "O funcionário Cai Lun aperfeiçoa a fabricação do papel. A tecnologia chega ao mundo islâmico no século VIII e à Europa só por volta do século XII."
+    },
+    {
+     "ano": "Séc. VII em diante",
+     "titulo": "Exames imperiais",
+     "texto": "O império passa a selecionar funcionários por concursos escritos baseados nos clássicos confucianos. O sistema durou até 1905."
+    },
+    {
+     "ano": "1405–1433",
+     "titulo": "As viagens de Zheng He",
+     "texto": "O almirante Zheng He comanda frotas gigantes até a África Oriental, décadas antes dos portugueses. Depois, o império interrompe as viagens."
+    },
+    {
+     "ano": "1839–1949",
+     "titulo": "O século de humilhação",
+     "texto": "Guerras do Ópio, tratados desiguais, a Rebelião Taiping (com milhões de mortos), a queda do império (1911) e a invasão japonesa marcam um século de crises."
+    },
+    {
+     "ano": "1949",
+     "titulo": "A Revolução Comunista",
+     "texto": "O Partido Comunista de Mao Tsé-tung vence a guerra civil e proclama a República Popular da China."
+    },
+    {
+     "ano": "1958–1962",
+     "titulo": "O Grande Salto Adiante",
+     "texto": "A coletivização forçada e metas irreais de produção provocam uma fome que matou dezenas de milhões de pessoas, a maior fome da história."
+    },
+    {
+     "ano": "1978",
+     "titulo": "Reforma e abertura",
+     "texto": "Deng Xiaoping abre a economia ao mercado e ao investimento estrangeiro, mantendo o partido único. Em 1989, protestos por democracia na praça Tiananmen são reprimidos pelo exército."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "O crescimento chinês é o grande caso do século XX e XXI para debater mercado, Estado e desenvolvimento, de Hayek a Furtado."
+    },
+    {
+     "area": "historia",
+     "texto": "Braudel e outros mostram que, até o século XVIII, a China era uma das regiões mais ricas do mundo; a “grande divergência” com a Europa é um tema central."
+    },
+    {
+     "area": "politica",
+     "texto": "O Grande Salto confirma a tese de Sen de que fomes graves acontecem em regimes sem imprensa livre e eleições."
+    },
+    {
+     "area": "filosofia",
+     "texto": "Confúcio, quase contemporâneo de Sócrates, pensou a ética a partir dos papéis sociais e da educação."
+    }
+   ],
+   "aulas": [
+    "sen",
+    "hayek",
+    "braudel"
+   ],
+   "cartoes": [
+    {
+     "id": "g.china-1",
+     "modulo": "pais:china",
+     "nivel": 1,
+     "frente": "Quais quatro grandes invenções chinesas transformaram o mundo?",
+     "verso": "Papel, impressão, pólvora e bússola."
+    },
+    {
+     "id": "g.china-2",
+     "modulo": "pais:china",
+     "nivel": 1,
+     "frente": "O que foram os exames imperiais chineses?",
+     "verso": "Concursos escritos para selecionar funcionários, baseados nos clássicos confucianos, que duraram até 1905."
+    },
+    {
+     "id": "g.china-3",
+     "modulo": "pais:china",
+     "nivel": 1,
+     "frente": "O que foi o Grande Salto Adiante?",
+     "verso": "A coletivização forçada de 1958–1962, que provocou uma fome com dezenas de milhões de mortos."
+    },
+    {
+     "id": "g.china-4",
+     "modulo": "pais:china",
+     "nivel": 1,
+     "frente": "O que mudou na China em 1978?",
+     "verso": "Deng Xiaoping abriu a economia ao mercado, mantendo o partido único."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "codigo": "192",
+   "nome": "Cuba",
+   "continente": "América Central e Caribe",
+   "resumo": "A maior ilha do Caribe foi colônia espanhola até 1898, grande produtora de açúcar com trabalho escravizado até 1886. A Revolução de 1959 levou Fidel Castro ao poder e transformou Cuba no único Estado socialista das Américas, no centro da Guerra Fria.",
+   "porque": [
+    "A Crise dos Mísseis de 1962, em Cuba, foi o momento em que o mundo esteve mais perto de uma guerra nuclear.",
+    "A Revolução Cubana inspirou guerrilhas e movimentos de esquerda em toda a América Latina, e o medo dela ajudou a justificar golpes militares, como o de 1964 no Brasil.",
+    "O país tem indicadores de alfabetização e saúde altos para a região, mas é uma ditadura de partido único, com presos políticos e pobreza agravada pelo embargo americano e por falhas da economia planificada."
+   ],
+   "linha": [
+    {
+     "ano": "1886",
+     "titulo": "Fim da escravidão",
+     "texto": "Cuba é, junto com o Brasil (1888), um dos últimos lugares das Américas a abolir a escravidão."
+    },
+    {
+     "ano": "1898",
+     "titulo": "Fim do domínio espanhol",
+     "texto": "Depois de guerras de independência lideradas por figuras como José Martí, os EUA entram na guerra contra a Espanha. Cuba fica independente em 1902, mas sob forte tutela americana."
+    },
+    {
+     "ano": "1959",
+     "titulo": "A Revolução",
+     "texto": "Guerrilheiros liderados por Fidel Castro e Che Guevara derrubam o ditador Fulgencio Batista. O novo governo nacionaliza empresas e se aproxima da União Soviética."
+    },
+    {
+     "ano": "1961–1962",
+     "titulo": "Baía dos Porcos e Crise dos Mísseis",
+     "texto": "Em 1961, uma invasão de exilados apoiada pelos EUA fracassa. Em 1962, a descoberta de mísseis nucleares soviéticos na ilha leva a treze dias de tensão máxima, resolvidos com a retirada dos mísseis."
+    },
+    {
+     "ano": "1991",
+     "titulo": "O “período especial”",
+     "texto": "Com o fim da União Soviética, Cuba perde seu principal parceiro e entra numa crise econômica severa, com falta de alimentos e combustível."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "politica",
+     "texto": "A Revolução Cubana é central para estudar Guerra Fria, ditaduras de partido único e a política americana na América Latina."
+    },
+    {
+     "area": "economia",
+     "texto": "Cuba é um caso de economia planificada nas Américas, o tipo de sistema criticado por Hayek."
+    },
+    {
+     "area": "sociologia",
+     "texto": "C. Wright Mills visitou Cuba em 1960 e escreveu Listen, Yankee, a favor da revolução."
+    }
+   ],
+   "aulas": [
+    "mills",
+    "hayek"
+   ],
+   "cartoes": [
+    {
+     "id": "g.cuba-1",
+     "modulo": "pais:cuba",
+     "nivel": 1,
+     "frente": "O que foi a Crise dos Mísseis (1962)?",
+     "verso": "A descoberta de mísseis nucleares soviéticos em Cuba, que deixou o mundo à beira de uma guerra nuclear por treze dias."
+    },
+    {
+     "id": "g.cuba-2",
+     "modulo": "pais:cuba",
+     "nivel": 1,
+     "frente": "Quem liderou a Revolução Cubana de 1959?",
+     "verso": "Fidel Castro e Che Guevara, contra o ditador Fulgencio Batista."
+    },
+    {
+     "id": "g.cuba-3",
+     "modulo": "pais:cuba",
+     "nivel": 1,
+     "frente": "Quando Cuba aboliu a escravidão?",
+     "verso": "Em 1886, dois anos antes do Brasil."
+    },
+    {
+     "id": "g.cuba-4",
+     "modulo": "pais:cuba",
+     "nivel": 1,
+     "frente": "O que foi o período especial em Cuba?",
+     "verso": "A crise econômica severa depois do fim da União Soviética, em 1991."
+    }
+   ]
+  },
+  {
+   "id": "egito",
+   "codigo": "818",
+   "nome": "Egito",
+   "continente": "África",
+   "resumo": "Às margens do rio Nilo floresceu, por cerca de três mil anos, uma das primeiras civilizações do mundo, com faraós, pirâmides e escrita hieroglífica. Depois o Egito foi governado por gregos, romanos, árabes, otomanos e britânicos, até a independência no século XX.",
+   "porque": [
+    "As cheias regulares do Nilo permitiram uma agricultura rica e um Estado centralizado muito antigo, por volta de 3100 a.C.",
+    "Alexandria, fundada por Alexandre em 331 a.C., teve a maior biblioteca da Antiguidade e foi um centro da ciência grega.",
+    "O Canal de Suez (1869) liga o Mediterrâneo ao mar Vermelho e é uma das rotas mais importantes do comércio mundial."
+   ],
+   "linha": [
+    {
+     "ano": "c. 3100 a.C.",
+     "titulo": "Unificação",
+     "texto": "O Alto e o Baixo Egito se unificam sob um único rei. Surge a escrita hieroglífica."
+    },
+    {
+     "ano": "c. 2560 a.C.",
+     "titulo": "As pirâmides de Gizé",
+     "texto": "A Grande Pirâmide é construída para o faraó Quéops. Pesquisas arqueológicas mostram que foi erguida por trabalhadores organizados e alimentados pelo Estado, não por escravizados."
+    },
+    {
+     "ano": "331 a.C.",
+     "titulo": "Alexandria",
+     "texto": "Alexandre conquista o Egito e funda Alexandria. Sob os Ptolomeus, a cidade tem a famosa Biblioteca e o Farol, uma das sete maravilhas."
+    },
+    {
+     "ano": "30 a.C.",
+     "titulo": "Fim do Egito faraônico",
+     "texto": "Com a morte de Cleópatra VII, o Egito vira província romana e o celeiro de trigo de Roma."
+    },
+    {
+     "ano": "641",
+     "titulo": "Conquista árabe",
+     "texto": "Exércitos árabes conquistam o Egito, que se torna majoritariamente muçulmano e de língua árabe. O Cairo, fundado em 969, vira um centro do mundo islâmico."
+    },
+    {
+     "ano": "1822",
+     "titulo": "Os hieróglifos decifrados",
+     "texto": "Jean-François Champollion decifra os hieróglifos usando a Pedra de Roseta, que tinha o mesmo texto em grego e em egípcio."
+    },
+    {
+     "ano": "1869",
+     "titulo": "Canal de Suez",
+     "texto": "É inaugurado o canal, construído em grande parte por trabalho forçado egípcio. Ele encurta a viagem entre a Europa e a Ásia, que antes contornava a África."
+    },
+    {
+     "ano": "1952–1956",
+     "titulo": "Revolução e crise de Suez",
+     "texto": "Militares liderados por Gamal Abdel Nasser derrubam o rei. Em 1956, Nasser nacionaliza o canal, e Reino Unido, França e Israel invadem, mas recuam sob pressão dos EUA e da URSS."
+    },
+    {
+     "ano": "2011",
+     "titulo": "A Primavera Árabe",
+     "texto": "Protestos na praça Tahrir derrubam o presidente Hosni Mubarak, no poder havia 30 anos."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "historia",
+     "texto": "Heródoto visitou o Egito e disse que o país era “um presente do Nilo”."
+    },
+    {
+     "area": "ciencias",
+     "texto": "A Biblioteca de Alexandria reuniu sábios como Euclides e Eratóstenes, que calculou a circunferência da Terra com notável precisão."
+    },
+    {
+     "area": "economia",
+     "texto": "Suez mostra como rotas e canais controlam o comércio mundial; seu bloqueio em 2021 por um navio encalhado afetou cadeias de suprimento no mundo todo."
+    }
+   ],
+   "aulas": [
+    "herodoto"
+   ],
+   "cartoes": [
+    {
+     "id": "g.egito-1",
+     "modulo": "pais:egito",
+     "nivel": 1,
+     "frente": "Por que Heródoto chamou o Egito de “presente do Nilo”?",
+     "verso": "Porque as cheias regulares do rio tornavam possível a agricultura rica que sustentou a civilização."
+    },
+    {
+     "id": "g.egito-2",
+     "modulo": "pais:egito",
+     "nivel": 1,
+     "frente": "Como os hieróglifos foram decifrados?",
+     "verso": "Por Champollion, em 1822, usando a Pedra de Roseta, com o mesmo texto em grego e egípcio."
+    },
+    {
+     "id": "g.egito-3",
+     "modulo": "pais:egito",
+     "nivel": 1,
+     "frente": "Por que o Canal de Suez é importante?",
+     "verso": "Liga o Mediterrâneo ao mar Vermelho e encurta a rota entre a Europa e a Ásia."
+    },
+    {
+     "id": "g.egito-4",
+     "modulo": "pais:egito",
+     "nivel": 1,
+     "frente": "Quem construiu as pirâmides, segundo a arqueologia?",
+     "verso": "Trabalhadores organizados e alimentados pelo Estado, não escravizados."
+    }
+   ]
+  },
+  {
+   "id": "espanha",
+   "codigo": "724",
+   "nome": "Espanha",
+   "continente": "Europa",
+   "resumo": "Por quase oito séculos parte da península foi muçulmana, o que fez da Espanha um lugar de encontro entre cristãos, muçulmanos e judeus. Unificada no fim do século XV, financiou a viagem de Colombo e construiu o maior império colonial das Américas. Hoje o espanhol é a língua materna de mais de 480 milhões de pessoas.",
+   "porque": [
+    "A conquista espanhola da América destruiu impérios como o asteca e o inca e reorganizou a vida de todo um continente; as epidemias trazidas pelos europeus mataram milhões de indígenas.",
+    "A prata de Potosí e do México, extraída com trabalho forçado indígena, circulou pelo mundo inteiro e chegou até a China, irrigando o comércio global dos séculos XVI e XVII.",
+    "O espanhol é a segunda língua materna mais falada do mundo, e a herança espanhola marca quase toda a América Latina."
+   ],
+   "linha": [
+    {
+     "ano": "711",
+     "titulo": "Al-Andalus",
+     "texto": "Exércitos muçulmanos vindos do norte da África conquistam quase toda a península. Córdoba vira uma das maiores e mais cultas cidades da Europa, onde se traduziam e comentavam obras gregas, como as de Aristóteles."
+    },
+    {
+     "ano": "1492",
+     "titulo": "O ano que mudou tudo",
+     "texto": "Os Reis Católicos, Fernando e Isabel, tomam Granada, último reino muçulmano, expulsam os judeus que não se convertessem e financiam a viagem de Cristóvão Colombo, que chega à América em outubro."
+    },
+    {
+     "ano": "1519–1533",
+     "titulo": "Conquista do México e do Peru",
+     "texto": "Hernán Cortés derruba o império asteca (1521), e Francisco Pizarro, o inca (1533). Alianças com povos inimigos dos astecas e as epidemias de varíola foram decisivas."
+    },
+    {
+     "ano": "1545",
+     "titulo": "A prata de Potosí",
+     "texto": "Na atual Bolívia, descobre-se a montanha de prata de Potosí. O trabalho indígena forçado nas minas (a mita) sustentou por séculos a riqueza do império."
+    },
+    {
+     "ano": "1550–1551",
+     "titulo": "Debate de Valladolid",
+     "texto": "O frade Bartolomé de las Casas e o jurista Juan Ginés de Sepúlveda debatem se os indígenas podiam ser escravizados e conquistados pela força. É um dos primeiros debates sobre direitos humanos."
+    },
+    {
+     "ano": "1588",
+     "titulo": "A derrota da Invencível Armada",
+     "texto": "A enorme frota enviada contra a Inglaterra é derrotada por batalhas e tempestades, marcando o começo do declínio do poderio naval espanhol."
+    },
+    {
+     "ano": "1808–1825",
+     "titulo": "Independências na América",
+     "texto": "Com a invasão de Napoleão à Espanha, as colônias americanas se rebelam. Líderes como Simón Bolívar e José de San Martín levam a maioria delas à independência, em vários países separados."
+    },
+    {
+     "ano": "1936–1939",
+     "titulo": "Guerra Civil Espanhola",
+     "texto": "Militares liderados por Francisco Franco, apoiados pela Alemanha nazista e pela Itália fascista, se rebelam contra a república. O bombardeio de Guernica (1937), pintado por Picasso, virou símbolo da guerra contra civis."
+    },
+    {
+     "ano": "1939–1975",
+     "titulo": "Ditadura de Franco",
+     "texto": "Franco governa como ditador até morrer, em 1975. A transição para a democracia culmina na Constituição de 1978."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "filosofia",
+     "texto": "Em Córdoba muçulmana, o filósofo Averróis comentou Aristóteles; esses comentários ajudaram a Europa cristã a redescobrir a filosofia grega."
+    },
+    {
+     "area": "economia",
+     "texto": "A prata americana provocou uma alta geral de preços na Europa no século XVI, a chamada revolução dos preços, um dos primeiros fenômenos de inflação estudados."
+    },
+    {
+     "area": "politica",
+     "texto": "O debate de Valladolid antecipa a pergunta sobre direitos universais que Locke, Kant e a Declaração de 1948 retomariam."
+    },
+    {
+     "area": "historia",
+     "texto": "Braudel escreveu sua grande obra sobre o Mediterrâneo na época do rei espanhol Filipe II."
+    }
+   ],
+   "aulas": [
+    "braudel",
+    "aristoteles"
+   ],
+   "leia": "Eduardo Galeano, As veias abertas da América Latina, capítulos sobre a prata (nível 2), lido junto com críticas ao livro.",
+   "cartoes": [
+    {
+     "id": "g.espanha-1",
+     "modulo": "pais:espanha",
+     "nivel": 1,
+     "frente": "O que aconteceu na Espanha em 1492?",
+     "verso": "Tomada de Granada, expulsão dos judeus e viagem de Colombo à América."
+    },
+    {
+     "id": "g.espanha-2",
+     "modulo": "pais:espanha",
+     "nivel": 1,
+     "frente": "O que foi Potosí?",
+     "verso": "Uma montanha de prata na atual Bolívia, explorada com trabalho indígena forçado (mita), que sustentou o império espanhol."
+    },
+    {
+     "id": "g.espanha-3",
+     "modulo": "pais:espanha",
+     "nivel": 1,
+     "frente": "Sobre o que foi o debate de Valladolid?",
+     "verso": "Se os indígenas podiam ser escravizados e conquistados pela força (Las Casas contra Sepúlveda, 1550–1551)."
+    },
+    {
+     "id": "g.espanha-4",
+     "modulo": "pais:espanha",
+     "nivel": 1,
+     "frente": "O que simboliza Guernica?",
+     "verso": "O bombardeio de civis na Guerra Civil Espanhola (1937), pintado por Picasso."
+    }
+   ]
+  },
+  {
+   "id": "estados-unidos",
+   "codigo": "840",
+   "nome": "Estados Unidos",
+   "continente": "América do Norte",
+   "resumo": "Nasceu de treze colônias inglesas que se tornaram independentes em 1776, criando a primeira república constitucional moderna. Cresceu tomando terras indígenas e com trabalho escravizado no sul, viveu uma guerra civil pela escravidão e se tornou, no século XX, a maior potência econômica e militar do mundo.",
+   "porque": [
+    "A Declaração de Independência (1776) e a Constituição (1787) inspiraram revoluções e constituições no mundo inteiro, inclusive no Brasil republicano.",
+    "Depois de 1945, os EUA lideraram a ordem internacional: a ONU, o FMI, o Banco Mundial e o dólar como moeda global.",
+    "Hollywood, a música, a internet e as grandes empresas de tecnologia americanas influenciam a cultura e a economia de quase todos os países."
+   ],
+   "linha": [
+    {
+     "ano": "1607–1620",
+     "titulo": "As primeiras colônias inglesas",
+     "texto": "Fundação de Jamestown, na Virgínia (1607), e chegada dos peregrinos puritanos no Mayflower (1620). Em 1619 chegam os primeiros africanos escravizados à Virgínia."
+    },
+    {
+     "ano": "1776",
+     "titulo": "Independência",
+     "texto": "Em 4 de julho, as colônias declaram independência, afirmando que todos os homens são criados iguais, com direito à vida, à liberdade e à busca da felicidade, ideias inspiradas em Locke. Muitos dos signatários tinham escravizados."
+    },
+    {
+     "ano": "1787",
+     "titulo": "A Constituição",
+     "texto": "A Constituição cria uma república federal com separação dos poderes. Ainda está em vigor, com emendas, e é a constituição escrita nacional mais antiga do mundo."
+    },
+    {
+     "ano": "1830–1850",
+     "titulo": "Remoção indígena",
+     "texto": "A Lei de Remoção dos Índios (1830) expulsa povos como os cherokees de suas terras no leste. A marcha forçada para o oeste, chamada Trilha das Lágrimas, matou milhares."
+    },
+    {
+     "ano": "1861–1865",
+     "titulo": "Guerra Civil e abolição",
+     "texto": "Os estados do sul, que queriam manter a escravidão, se separam. A guerra mata mais de 600 mil soldados. O norte vence, e a 13ª Emenda (1865) abole a escravidão."
+    },
+    {
+     "ano": "1929",
+     "titulo": "A crise de 1929",
+     "texto": "A quebra da bolsa de Nova York abre a Grande Depressão, que se espalha pelo mundo. O New Deal de Roosevelt responde com obras públicas e seguridade social."
+    },
+    {
+     "ano": "1945",
+     "titulo": "Bombas atômicas",
+     "texto": "Os EUA lançam bombas atômicas sobre Hiroshima e Nagasaki, no Japão, matando mais de 100 mil pessoas. A bomba foi feita no Projeto Manhattan, com cientistas como Feynman."
+    },
+    {
+     "ano": "1954–1968",
+     "titulo": "Movimento pelos direitos civis",
+     "texto": "Martin Luther King Jr., Rosa Parks e milhões de pessoas lutam contra a segregação racial nos estados do sul. A Lei dos Direitos Civis (1964) e a Lei do Direito de Voto (1965) proíbem a discriminação legal."
+    },
+    {
+     "ano": "1969",
+     "titulo": "A chegada à Lua",
+     "texto": "Neil Armstrong e Buzz Aldrin caminham na Lua na missão Apollo 11, o auge da corrida espacial."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "politica",
+     "texto": "Tocqueville estudou a democracia americana em 1831; Rawls escreveu sua teoria da justiça nos EUA dos direitos civis."
+    },
+    {
+     "area": "psicologia",
+     "texto": "William James, Skinner e boa parte da psicologia científica do século XX se desenvolveram nas universidades americanas."
+    },
+    {
+     "area": "economia",
+     "texto": "A crise de 1929 levou à revolução keynesiana; a crise de 2008 começou no mercado imobiliário americano."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Feynman e Sagan trabalharam em projetos americanos como o Projeto Manhattan e as sondas Voyager."
+    },
+    {
+     "area": "sociologia",
+     "texto": "C. Wright Mills e Goffman estudaram a sociedade americana do pós-guerra."
+    }
+   ],
+   "aulas": [
+    "tocqueville",
+    "rawls",
+    "james",
+    "skinner",
+    "mills",
+    "goffman",
+    "feynman",
+    "sagan",
+    "keynes"
+   ],
+   "leia": "Martin Luther King Jr., Carta da prisão de Birmingham (nível 2).",
+   "cartoes": [
+    {
+     "id": "g.estados-unidos-1",
+     "modulo": "pais:estados-unidos",
+     "nivel": 1,
+     "frente": "Que ideias de Locke aparecem na Declaração de Independência dos EUA?",
+     "verso": "Todos são criados iguais, com direitos à vida, à liberdade e à busca da felicidade; o governo existe para protegê-los."
+    },
+    {
+     "id": "g.estados-unidos-2",
+     "modulo": "pais:estados-unidos",
+     "nivel": 1,
+     "frente": "O que causou a Guerra Civil americana (1861–1865)?",
+     "verso": "A escravidão: os estados do sul se separaram para mantê-la; o norte venceu e a 13ª Emenda a aboliu."
+    },
+    {
+     "id": "g.estados-unidos-3",
+     "modulo": "pais:estados-unidos",
+     "nivel": 1,
+     "frente": "O que foi o New Deal?",
+     "verso": "A resposta de Roosevelt à Grande Depressão, com obras públicas e seguridade social."
+    },
+    {
+     "id": "g.estados-unidos-4",
+     "modulo": "pais:estados-unidos",
+     "nivel": 1,
+     "frente": "O que conquistou o movimento pelos direitos civis?",
+     "verso": "O fim da segregação racial legal, com as leis de 1964 e 1965."
+    }
+   ]
+  },
+  {
+   "id": "franca",
+   "codigo": "250",
+   "nome": "França",
+   "continente": "Europa",
+   "resumo": "Berço do Iluminismo e da Revolução Francesa, que espalhou pelo mundo as ideias de cidadania, direitos do homem e soberania do povo. Foi também uma potência colonial na África, no Caribe e na Ásia, e um centro da filosofia, da ciência e das artes.",
+   "porque": [
+    "A Revolução Francesa (1789) criou o vocabulário político moderno: direita e esquerda, cidadão, nação, direitos humanos.",
+    "O Código Civil de Napoleão (1804) serviu de modelo para leis de muitos países, inclusive na América Latina.",
+    "Paris foi por séculos um centro de pensamento: de Descartes a Sartre, Beauvoir, Foucault e Bourdieu."
+   ],
+   "linha": [
+    {
+     "ano": "1637",
+     "titulo": "Descartes",
+     "texto": "René Descartes publica o Discurso do método, com o “penso, logo existo”, e funda a filosofia moderna baseada na dúvida e na razão."
+    },
+    {
+     "ano": "1751–1772",
+     "titulo": "A Enciclopédia",
+     "texto": "Diderot e d’Alembert publicam a Enciclopédia, que reunia o conhecimento da época e criticava a autoridade da Igreja e do rei. Símbolo do Iluminismo."
+    },
+    {
+     "ano": "1789",
+     "titulo": "A Revolução Francesa",
+     "texto": "Em 14 de julho cai a Bastilha, e em agosto a Assembleia aprova a Declaração dos Direitos do Homem e do Cidadão. A monarquia absoluta acaba; o rei Luís XVI é executado em 1793."
+    },
+    {
+     "ano": "1793–1794",
+     "titulo": "O Terror",
+     "texto": "Os jacobinos, liderados por Robespierre, mandam milhares de pessoas para a guilhotina em nome da revolução. O período mostra como uma revolução pela liberdade pode virar perseguição."
+    },
+    {
+     "ano": "1799–1815",
+     "titulo": "Napoleão",
+     "texto": "Napoleão Bonaparte toma o poder, vira imperador e conquista boa parte da Europa, espalhando leis e instituições da revolução, até ser derrotado em Waterloo em 1815."
+    },
+    {
+     "ano": "1848",
+     "titulo": "Primavera dos Povos",
+     "texto": "Uma revolução em Paris derruba o rei e inspira levantes por toda a Europa. A França adota o sufrágio universal masculino e abole a escravidão em suas colônias."
+    },
+    {
+     "ano": "1871",
+     "titulo": "A Comuna de Paris",
+     "texto": "Trabalhadores tomam o governo de Paris por cerca de dois meses. A Comuna é esmagada pelo exército, com milhares de mortos, e vira referência para Marx e para os movimentos operários."
+    },
+    {
+     "ano": "1954–1962",
+     "titulo": "Guerra da Argélia",
+     "texto": "A Argélia luta pela independência numa guerra violenta, com uso de tortura pelo exército francês. Camus, Sartre e Bourdieu se envolveram no debate."
+    },
+    {
+     "ano": "1968",
+     "titulo": "Maio de 68",
+     "texto": "Estudantes e operários fazem protestos e uma greve geral que paralisa o país, com mudanças profundas nos costumes e na cultura."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "politica",
+     "texto": "Rousseau inspirou os revolucionários; Tocqueville analisou a revolução e a democracia; os termos direita e esquerda nasceram da posição dos deputados na Assembleia de 1789."
+    },
+    {
+     "area": "sociologia",
+     "texto": "Durkheim fundou a sociologia universitária na França, e Bourdieu estudou a escola francesa para mostrar como ela reproduz desigualdades."
+    },
+    {
+     "area": "filosofia",
+     "texto": "Camus e Beauvoir pensaram a liberdade e o absurdo na França ocupada pelos nazistas e no pós-guerra."
+    },
+    {
+     "area": "historia",
+     "texto": "A Escola dos Annales, de Marc Bloch e Braudel, nasceu em Estrasburgo e Paris e mudou o modo de fazer história."
+    }
+   ],
+   "aulas": [
+    "rousseau",
+    "tocqueville",
+    "durkheim",
+    "bourdieu",
+    "camus",
+    "beauvoir",
+    "bloch"
+   ],
+   "leia": "Eric Hobsbawm, A era das revoluções, capítulos sobre a Revolução Francesa (nível 2).",
+   "cartoes": [
+    {
+     "id": "g.franca-1",
+     "modulo": "pais:franca",
+     "nivel": 1,
+     "frente": "Que documento a Revolução Francesa aprovou em 1789?",
+     "verso": "A Declaração dos Direitos do Homem e do Cidadão."
+    },
+    {
+     "id": "g.franca-2",
+     "modulo": "pais:franca",
+     "nivel": 1,
+     "frente": "De onde vêm os termos direita e esquerda na política?",
+     "verso": "Da posição dos deputados na Assembleia francesa de 1789."
+    },
+    {
+     "id": "g.franca-3",
+     "modulo": "pais:franca",
+     "nivel": 1,
+     "frente": "O que foi o Terror?",
+     "verso": "O período de 1793–1794 em que os jacobinos mandaram milhares de pessoas para a guilhotina em nome da revolução."
+    },
+    {
+     "id": "g.franca-4",
+     "modulo": "pais:franca",
+     "nivel": 1,
+     "frente": "O que foi a Comuna de Paris?",
+     "verso": "O governo operário de Paris em 1871, esmagado pelo exército depois de cerca de dois meses."
+    }
+   ]
+  },
+  {
+   "id": "grecia",
+   "codigo": "300",
+   "nome": "Grécia",
+   "continente": "Europa",
+   "resumo": "Na Grécia antiga, cidades independentes como Atenas e Esparta criaram a filosofia ocidental, a democracia direta, o teatro, a história como investigação e as bases da matemática e da medicina. A Grécia moderna se tornou independente do Império Otomano em 1830.",
+   "porque": [
+    "Atenas inventou a democracia, no século V a.C., em que os cidadãos votavam diretamente as leis, embora mulheres, estrangeiros e escravizados ficassem de fora.",
+    "Sócrates, Platão e Aristóteles fundaram a filosofia ocidental, e palavras como política, democracia, história e teoria vêm do grego.",
+    "As ideias gregas, preservadas e comentadas por árabes e bizantinos, voltaram à Europa no Renascimento e moldaram a ciência e a arte modernas."
+   ],
+   "linha": [
+    {
+     "ano": "c. 750 a.C.",
+     "titulo": "As cidades-Estado e Homero",
+     "texto": "Surgem as pólis, cidades independentes com seu território. A Ilíada e a Odisseia, atribuídas a Homero, ganham forma escrita e viram base da educação grega."
+    },
+    {
+     "ano": "776 a.C.",
+     "titulo": "Os Jogos Olímpicos",
+     "texto": "Data tradicional dos primeiros jogos em Olímpia, em honra a Zeus, que se repetiam a cada quatro anos."
+    },
+    {
+     "ano": "508 a.C.",
+     "titulo": "A democracia ateniense",
+     "texto": "As reformas de Clístenes organizam a democracia em Atenas: os cidadãos homens adultos votam diretamente na assembleia, e muitos cargos são sorteados."
+    },
+    {
+     "ano": "490–479 a.C.",
+     "titulo": "Guerras Médicas",
+     "texto": "Cidades gregas derrotam as invasões do Império Persa, em batalhas como Maratona (490 a.C.) e Salamina (480 a.C.). Heródoto escreveu a história dessas guerras."
+    },
+    {
+     "ano": "431–404 a.C.",
+     "titulo": "Guerra do Peloponeso",
+     "texto": "Atenas e Esparta lutam por quase trinta anos; Atenas perde. Tucídides, ateniense, escreveu a história da guerra que viveu."
+    },
+    {
+     "ano": "399 a.C.",
+     "titulo": "A morte de Sócrates",
+     "texto": "Sócrates é condenado à morte por um tribunal ateniense, acusado de corromper os jovens e de não honrar os deuses da cidade."
+    },
+    {
+     "ano": "336–323 a.C.",
+     "titulo": "Alexandre, o Grande",
+     "texto": "Aluno de Aristóteles, Alexandre conquista um império da Grécia ao Egito e à Índia, espalhando a cultura grega (período helenístico)."
+    },
+    {
+     "ano": "146 a.C.",
+     "titulo": "Domínio romano",
+     "texto": "A Grécia passa ao domínio de Roma, mas a cultura grega conquista os romanos: a elite romana aprende grego e copia sua filosofia e arte."
+    },
+    {
+     "ano": "1821–1830",
+     "titulo": "Independência moderna",
+     "texto": "Depois de séculos sob o Império Otomano, os gregos lutam pela independência, reconhecida em 1830."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "filosofia",
+     "texto": "Sócrates, Platão e Aristóteles; e, no período helenístico, o estoicismo, que chegaria a Sêneca e Epicteto."
+    },
+    {
+     "area": "historia",
+     "texto": "Heródoto e Tucídides criaram a história como investigação de causas humanas."
+    },
+    {
+     "area": "politica",
+     "texto": "A democracia direta ateniense é a referência a partir da qual pensamos democracia representativa, cidadania e exclusão."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Euclides (geometria), Arquimedes (física) e Hipócrates (medicina) eram gregos."
+    }
+   ],
+   "aulas": [
+    "socrates",
+    "platao",
+    "aristoteles",
+    "herodoto",
+    "tucidides"
+   ],
+   "leia": "Nigel Warburton, Uma breve história da filosofia, capítulos 1 a 4 (nível 1).",
+   "cartoes": [
+    {
+     "id": "g.grecia-1",
+     "modulo": "pais:grecia",
+     "nivel": 1,
+     "frente": "Quem podia votar na democracia ateniense?",
+     "verso": "Só os cidadãos homens adultos; mulheres, estrangeiros e escravizados ficavam de fora."
+    },
+    {
+     "id": "g.grecia-2",
+     "modulo": "pais:grecia",
+     "nivel": 1,
+     "frente": "O que foram as Guerras Médicas?",
+     "verso": "As guerras em que cidades gregas derrotaram as invasões do Império Persa (490–479 a.C.)."
+    },
+    {
+     "id": "g.grecia-3",
+     "modulo": "pais:grecia",
+     "nivel": 1,
+     "frente": "Quem venceu a Guerra do Peloponeso?",
+     "verso": "Esparta, contra Atenas (431–404 a.C.)."
+    },
+    {
+     "id": "g.grecia-4",
+     "modulo": "pais:grecia",
+     "nivel": 1,
+     "frente": "O que foi o período helenístico?",
+     "verso": "A difusão da cultura grega pelo império de Alexandre, do Egito à Índia."
+    }
+   ]
+  },
+  {
+   "id": "haiti",
+   "codigo": "332",
+   "nome": "Haiti",
+   "continente": "América Central e Caribe",
+   "resumo": "Foi a colônia mais rica do mundo, a francesa Saint-Domingue, produtora de açúcar e café com trabalho escravizado. Em 1791, os escravizados se revoltaram e, em 1804, criaram a primeira república negra do mundo e o primeiro país a abolir a escravidão de forma permanente.",
+   "porque": [
+    "A Revolução Haitiana é a única revolta de escravizados da história que resultou na fundação de um país independente.",
+    "O medo de “um novo Haiti” marcou as elites escravistas de todas as Américas, inclusive no Brasil do século XIX.",
+    "A França exigiu, em 1825, uma enorme indenização pela independência, paga por mais de um século, o que ajuda a explicar a pobreza do país."
+   ],
+   "linha": [
+    {
+     "ano": "1697",
+     "titulo": "Saint-Domingue",
+     "texto": "A Espanha cede à França a parte ocidental da ilha de Hispaniola. Ao longo do século XVIII, Saint-Domingue vira a maior produtora mundial de açúcar, com cerca de meio milhão de escravizados."
+    },
+    {
+     "ano": "1791",
+     "titulo": "A revolta",
+     "texto": "Em agosto, escravizados do norte da colônia se levantam numa grande revolta, que vira uma guerra de libertação."
+    },
+    {
+     "ano": "1793–1801",
+     "titulo": "Toussaint Louverture",
+     "texto": "Toussaint Louverture, ex-escravizado, vira o principal líder, derrota espanhóis e ingleses e governa a colônia. A França abole a escravidão em suas colônias em 1794."
+    },
+    {
+     "ano": "1802–1803",
+     "titulo": "Napoleão tenta restaurar a escravidão",
+     "texto": "Napoleão envia um exército para retomar o controle e restaurar a escravidão. Toussaint é preso e morre na França, mas o exército francês é derrotado."
+    },
+    {
+     "ano": "1804",
+     "titulo": "Independência",
+     "texto": "Em 1º de janeiro, Jean-Jacques Dessalines declara a independência do Haiti, primeira república negra e primeiro país a abolir permanentemente a escravidão."
+    },
+    {
+     "ano": "1825",
+     "titulo": "A dívida da independência",
+     "texto": "Sob ameaça de navios de guerra, o Haiti aceita pagar à França uma indenização de 150 milhões de francos (depois reduzida para 90 milhões), além de juros a bancos franceses."
+    },
+    {
+     "ano": "2010",
+     "titulo": "O terremoto",
+     "texto": "Um terremoto devasta a capital, Porto Príncipe, e mata dezenas de milhares de pessoas (as estimativas variam muito, até mais de 200 mil). O Brasil liderava a missão de paz da ONU no país desde 2004."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "politica",
+     "texto": "A Revolução Haitiana radicalizou a ideia de igualdade da Revolução Francesa, aplicando-a a quem a própria França excluía."
+    },
+    {
+     "area": "historia",
+     "texto": "Historiadores como C. L. R. James (Os jacobinos negros, 1938) mostraram a revolução como parte central da era das revoluções."
+    },
+    {
+     "area": "sociologia",
+     "texto": "O haitianismo, o medo de revoltas de escravizados, ajuda a entender a repressão e o racismo no Brasil do século XIX."
+    }
+   ],
+   "aulas": [
+    "hobsbawm"
+   ],
+   "leia": "C. L. R. James, Os jacobinos negros (nível 3).",
+   "cartoes": [
+    {
+     "id": "g.haiti-1",
+     "modulo": "pais:haiti",
+     "nivel": 1,
+     "frente": "Por que a independência do Haiti (1804) é única?",
+     "verso": "É a única revolta de escravizados que fundou um país; o Haiti foi a primeira república negra e aboliu a escravidão de vez."
+    },
+    {
+     "id": "g.haiti-2",
+     "modulo": "pais:haiti",
+     "nivel": 1,
+     "frente": "Quem foi Toussaint Louverture?",
+     "verso": "Ex-escravizado que liderou a Revolução Haitiana e governou a colônia até ser preso pelos franceses."
+    },
+    {
+     "id": "g.haiti-3",
+     "modulo": "pais:haiti",
+     "nivel": 1,
+     "frente": "O que foi a dívida da independência haitiana?",
+     "verso": "A indenização que a França obrigou o Haiti a pagar em 1825, por mais de um século."
+    },
+    {
+     "id": "g.haiti-4",
+     "modulo": "pais:haiti",
+     "nivel": 1,
+     "frente": "O que era o haitianismo?",
+     "verso": "O medo das elites escravistas das Américas de uma revolta de escravizados como a do Haiti."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "codigo": "356",
+   "nome": "Índia",
+   "continente": "Ásia",
+   "resumo": "Berço de uma das civilizações mais antigas (a do vale do Indo), do hinduísmo e do budismo, a Índia foi colônia britânica até 1947, quando se tornou independente por um movimento de massas não violento. Hoje é o país mais populoso do mundo e a maior democracia em número de eleitores.",
+   "porque": [
+    "Os algarismos que usamos, chamados de indo-arábicos, e o zero como número nasceram na Índia e chegaram à Europa por meio dos árabes.",
+    "A independência indiana, liderada por Gandhi com resistência não violenta, inspirou Martin Luther King Jr., Nelson Mandela e movimentos no mundo inteiro.",
+    "Com mais de 1,4 bilhão de habitantes, a Índia passou a China em população em 2023."
+   ],
+   "linha": [
+    {
+     "ano": "c. 2600–1900 a.C.",
+     "titulo": "A civilização do vale do Indo",
+     "texto": "Cidades como Harappa e Mohenjo-Daro, no atual Paquistão e noroeste da Índia, tinham ruas planejadas, esgoto e banheiros, algo raro na época."
+    },
+    {
+     "ano": "c. 500 a.C.",
+     "titulo": "Buda",
+     "texto": "Siddhartha Gautama, o Buda, ensina no norte da Índia o caminho para superar o sofrimento. O budismo se espalha depois pela Ásia."
+    },
+    {
+     "ano": "c. 260 a.C.",
+     "titulo": "Ashoka",
+     "texto": "O imperador Ashoka, arrependido do massacre da guerra de Kalinga, adota o budismo e manda gravar em pedras mensagens de tolerância e não violência."
+    },
+    {
+     "ano": "c. 628",
+     "titulo": "O zero",
+     "texto": "O matemático Brahmagupta escreve regras para operar com o zero como número, inclusive com números negativos."
+    },
+    {
+     "ano": "1757–1858",
+     "titulo": "A Companhia das Índias",
+     "texto": "A Companhia Britânica das Índias Orientais, uma empresa privada, conquista boa parte da Índia. Depois de uma grande revolta em 1857, a Coroa britânica assume o governo direto."
+    },
+    {
+     "ano": "1930",
+     "titulo": "A Marcha do Sal",
+     "texto": "Gandhi caminha cerca de 380 quilômetros até o mar para produzir sal, desafiando o monopólio britânico. Dezenas de milhares de pessoas são presas."
+    },
+    {
+     "ano": "1943",
+     "titulo": "A fome de Bengala",
+     "texto": "Cerca de 3 milhões de pessoas morrem de fome em Bengala, sob governo britânico, mesmo sem uma queda grande na produção de alimentos. Amartya Sen, que viu a fome criança, explicou por quê."
+    },
+    {
+     "ano": "1947",
+     "titulo": "Independência e Partição",
+     "texto": "A Índia britânica é dividida em Índia (maioria hindu) e Paquistão (maioria muçulmana). A partição provoca a migração de cerca de 15 milhões de pessoas e violência que matou centenas de milhares."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "Amartya Sen estudou a fome de Bengala e mostrou que fomes vêm da perda de renda e de direitos, não só da falta de comida."
+    },
+    {
+     "area": "ciencias",
+     "texto": "O zero e o sistema decimal posicional indianos tornaram possível a matemática moderna."
+    },
+    {
+     "area": "politica",
+     "texto": "A resistência não violenta de Gandhi é um caso central para pensar desobediência civil e democracia."
+    },
+    {
+     "area": "filosofia",
+     "texto": "O budismo tem semelhanças com o estoicismo na atenção ao que podemos controlar e ao sofrimento causado pelo desejo."
+    }
+   ],
+   "aulas": [
+    "sen",
+    "epicteto"
+   ],
+   "leia": "Amartya Sen, Desenvolvimento como liberdade, capítulo sobre fomes (nível 3).",
+   "cartoes": [
+    {
+     "id": "g.india-1",
+     "modulo": "pais:india",
+     "nivel": 1,
+     "frente": "Que contribuição da Índia usamos todo dia na matemática?",
+     "verso": "Os algarismos indo-arábicos e o zero como número."
+    },
+    {
+     "id": "g.india-2",
+     "modulo": "pais:india",
+     "nivel": 1,
+     "frente": "O que foi a Marcha do Sal (1930)?",
+     "verso": "Caminhada de Gandhi até o mar para produzir sal, desafiando o monopólio britânico com resistência não violenta."
+    },
+    {
+     "id": "g.india-3",
+     "modulo": "pais:india",
+     "nivel": 1,
+     "frente": "O que foi a Partição de 1947?",
+     "verso": "A divisão da Índia britânica em Índia e Paquistão, com migração de cerca de 15 milhões de pessoas e muita violência."
+    },
+    {
+     "id": "g.india-4",
+     "modulo": "pais:india",
+     "nivel": 1,
+     "frente": "Quem governou a Índia antes da Coroa britânica assumir em 1858?",
+     "verso": "A Companhia Britânica das Índias Orientais, uma empresa privada."
+    }
+   ]
+  },
+  {
+   "id": "ira",
+   "codigo": "364",
+   "nome": "Irã",
+   "continente": "Ásia",
+   "resumo": "Herdeiro da antiga Pérsia, que criou alguns dos maiores impérios da Antiguidade. Tornou-se muçulmano no século VII, mas manteve a língua persa e uma cultura própria. Em 1979, uma revolução criou uma república islâmica governada por líderes religiosos.",
+   "porque": [
+    "O Império Aquemênida, de Ciro e Dario, foi o maior império do mundo antigo, com estradas, correio e tolerância a religiões e costumes locais.",
+    "O Irã tem uma das maiores reservas de petróleo e gás do mundo, o que o pôs no centro de disputas internacionais no século XX.",
+    "A Revolução Iraniana (1979) mostrou que a religião podia ser a base de uma revolução moderna, ao contrário do que muitos teóricos esperavam."
+   ],
+   "linha": [
+    {
+     "ano": "550 a.C.",
+     "titulo": "Ciro, o Grande",
+     "texto": "Ciro funda o Império Aquemênida. Em 539 a.C. conquista a Babilônia e permite que os judeus exilados voltem a Jerusalém."
+    },
+    {
+     "ano": "490–479 a.C.",
+     "titulo": "Guerras contra os gregos",
+     "texto": "Os persas tentam conquistar a Grécia e são derrotados em Maratona, Salamina e Plateia, como conta Heródoto."
+    },
+    {
+     "ano": "330 a.C.",
+     "titulo": "Alexandre",
+     "texto": "Alexandre, o Grande, derrota o último rei aquemênida e incendeia Persépolis."
+    },
+    {
+     "ano": "651",
+     "titulo": "Conquista árabe",
+     "texto": "O Império Sassânida cai diante dos exércitos árabes, e a Pérsia se torna muçulmana, mas mantém a língua persa."
+    },
+    {
+     "ano": "1953",
+     "titulo": "O golpe contra Mossadegh",
+     "texto": "O primeiro-ministro Mohammad Mossadegh, que havia nacionalizado o petróleo, é derrubado por um golpe apoiado por EUA e Reino Unido. O xá Reza Pahlavi passa a governar com poder ditatorial."
+    },
+    {
+     "ano": "1979",
+     "titulo": "Revolução Islâmica",
+     "texto": "Protestos de massa derrubam o xá. O aiatolá Ruhollah Khomeini cria uma república islâmica, com líderes religiosos no comando do Estado."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "historia",
+     "texto": "Heródoto escreveu as Histórias para explicar as guerras entre gregos e persas."
+    },
+    {
+     "area": "politica",
+     "texto": "O golpe de 1953 é um caso estudado de intervenção estrangeira por causa de recursos naturais."
+    },
+    {
+     "area": "sociologia",
+     "texto": "A Revolução de 1979 desafiou a ideia de Weber e de outros de que a modernização levaria inevitavelmente ao desencantamento e ao declínio da religião."
+    }
+   ],
+   "aulas": [
+    "herodoto",
+    "weber"
+   ],
+   "cartoes": [
+    {
+     "id": "g.ira-1",
+     "modulo": "pais:ira",
+     "nivel": 1,
+     "frente": "O que foi o Império Aquemênida?",
+     "verso": "O império persa de Ciro e Dario, o maior do mundo antigo."
+    },
+    {
+     "id": "g.ira-2",
+     "modulo": "pais:ira",
+     "nivel": 1,
+     "frente": "O que Ciro fez ao conquistar a Babilônia em 539 a.C.?",
+     "verso": "Permitiu que os judeus exilados voltassem a Jerusalém."
+    },
+    {
+     "id": "g.ira-3",
+     "modulo": "pais:ira",
+     "nivel": 1,
+     "frente": "Por que Mossadegh foi derrubado em 1953?",
+     "verso": "Havia nacionalizado o petróleo; o golpe foi apoiado por EUA e Reino Unido."
+    },
+    {
+     "id": "g.ira-4",
+     "modulo": "pais:ira",
+     "nivel": 1,
+     "frente": "O que criou a Revolução Iraniana de 1979?",
+     "verso": "Uma república islâmica governada por líderes religiosos, liderada pelo aiatolá Khomeini."
+    }
+   ]
+  },
+  {
+   "id": "iraque",
+   "codigo": "368",
+   "nome": "Iraque",
+   "continente": "Ásia",
+   "resumo": "O território do Iraque corresponde à maior parte da antiga Mesopotâmia, a “terra entre rios” (Tigre e Eufrates), onde surgiram as primeiras cidades, a escrita e as primeiras leis escritas. Bagdá foi a capital do mundo islâmico em sua era de ouro.",
+   "porque": [
+    "Os sumérios criaram a escrita cuneiforme por volta de 3200 a.C., uma das primeiras escritas do mundo, primeiro para registrar contas e estoques.",
+    "O Código de Hamurábi (c. 1754 a.C.) é um dos mais antigos conjuntos de leis escritas conhecidos.",
+    "A Casa da Sabedoria de Bagdá traduziu para o árabe obras gregas, persas e indianas, preservando a ciência antiga e desenvolvendo a álgebra."
+   ],
+   "linha": [
+    {
+     "ano": "c. 3500 a.C.",
+     "titulo": "Uruk, a primeira grande cidade",
+     "texto": "Uruk chega a dezenas de milhares de habitantes, com templos, funcionários e especialistas. É considerada uma das primeiras cidades do mundo."
+    },
+    {
+     "ano": "c. 3200 a.C.",
+     "titulo": "A escrita cuneiforme",
+     "texto": "Os sumérios marcam tabletes de argila com estiletes em forma de cunha. Primeiro registram contas, depois leis, cartas e literatura, como a Epopeia de Gilgamesh."
+    },
+    {
+     "ano": "c. 1754 a.C.",
+     "titulo": "O Código de Hamurábi",
+     "texto": "O rei da Babilônia manda gravar 282 leis numa pedra. As penas variavam conforme a classe social, e algumas seguiam o princípio do “olho por olho”."
+    },
+    {
+     "ano": "762",
+     "titulo": "Bagdá",
+     "texto": "O califa abássida al-Mansur funda Bagdá, que vira uma das maiores cidades do mundo e centro do comércio e da cultura islâmica."
+    },
+    {
+     "ano": "Séc. IX",
+     "titulo": "A Casa da Sabedoria",
+     "texto": "Em Bagdá, sábios traduzem Aristóteles, Euclides e Ptolomeu. Al-Khwarizmi escreve o livro que dá nome à álgebra (al-jabr), e seu nome deu origem à palavra algoritmo."
+    },
+    {
+     "ano": "1258",
+     "titulo": "Destruição mongol",
+     "texto": "Os mongóis tomam e destroem Bagdá, matando muitos de seus habitantes e encerrando o califado abássida."
+    },
+    {
+     "ano": "2003",
+     "titulo": "A invasão americana",
+     "texto": "Os EUA e aliados invadem o Iraque e derrubam Saddam Hussein, alegando armas de destruição em massa que não foram encontradas. Segue-se uma longa guerra civil."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "filosofia",
+     "texto": "As traduções de Bagdá preservaram Aristóteles, que depois chegou à Europa cristã por meio de comentadores árabes."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Al-Khwarizmi deu nome à álgebra e ao algoritmo; os babilônios usavam um sistema de base 60, que sobrevive nos 60 minutos e 360 graus."
+    },
+    {
+     "area": "politica",
+     "texto": "O Código de Hamurábi é ponto de partida para estudar a história do direito e da ideia de leis públicas."
+    }
+   ],
+   "aulas": [
+    "aristoteles"
+   ],
+   "cartoes": [
+    {
+     "id": "g.iraque-1",
+     "modulo": "pais:iraque",
+     "nivel": 1,
+     "frente": "O que significa Mesopotâmia?",
+     "verso": "“Terra entre rios”, entre o Tigre e o Eufrates."
+    },
+    {
+     "id": "g.iraque-2",
+     "modulo": "pais:iraque",
+     "nivel": 1,
+     "frente": "Para que surgiu a escrita cuneiforme?",
+     "verso": "Primeiro para registrar contas e estoques, por volta de 3200 a.C."
+    },
+    {
+     "id": "g.iraque-3",
+     "modulo": "pais:iraque",
+     "nivel": 1,
+     "frente": "O que foi o Código de Hamurábi?",
+     "verso": "Um dos mais antigos conjuntos de leis escritas (c. 1754 a.C.), com penas que variavam conforme a classe social."
+    },
+    {
+     "id": "g.iraque-4",
+     "modulo": "pais:iraque",
+     "nivel": 1,
+     "frente": "Que palavras vêm do sábio al-Khwarizmi, de Bagdá?",
+     "verso": "Álgebra (do título do seu livro) e algoritmo (do seu nome)."
+    }
+   ]
+  },
+  {
+   "id": "italia",
+   "codigo": "380",
+   "nome": "Itália",
+   "continente": "Europa",
+   "resumo": "Centro do Império Romano e da Igreja Católica, berço do Renascimento e do primeiro banco moderno. Só se unificou como país em 1861. No século XX, foi o primeiro país a ter um regime fascista, com Mussolini.",
+   "porque": [
+    "O direito romano é a base do sistema jurídico de grande parte do mundo, inclusive do Brasil, e o latim deu origem ao português, ao espanhol, ao francês e ao italiano.",
+    "O Renascimento, nascido em cidades como Florença, recuperou a cultura greco-romana e transformou a arte, a ciência e a ideia de ser humano.",
+    "O fascismo italiano criou um modelo de ditadura nacionalista de massas imitado em vários países, inclusive em movimentos no Brasil."
+   ],
+   "linha": [
+    {
+     "ano": "753 a.C.",
+     "titulo": "Fundação de Roma",
+     "texto": "Data lendária da fundação de Roma. A cidade passa por monarquia, república (a partir de 509 a.C.) e império."
+    },
+    {
+     "ano": "27 a.C.",
+     "titulo": "O Império Romano",
+     "texto": "Otávio Augusto se torna o primeiro imperador. No auge, o império ia da Grã-Bretanha ao Egito e unia o Mediterrâneo sob as mesmas leis e estradas."
+    },
+    {
+     "ano": "476",
+     "titulo": "Queda do Império do Ocidente",
+     "texto": "O último imperador romano do Ocidente é deposto. A data marca, tradicionalmente, o fim da Antiguidade e o início da Idade Média. O Império do Oriente, com capital em Constantinopla, durou até 1453."
+    },
+    {
+     "ano": "Séculos XIV–XVI",
+     "titulo": "O Renascimento",
+     "texto": "Florença, Veneza e Roma vivem uma explosão artística e intelectual, com Leonardo da Vinci, Michelangelo e Maquiavel, financiada por banqueiros como os Médici."
+    },
+    {
+     "ano": "1633",
+     "titulo": "O julgamento de Galileu",
+     "texto": "Em Roma, a Inquisição obriga Galileu a renegar a tese de que a Terra gira em torno do Sol."
+    },
+    {
+     "ano": "1861",
+     "titulo": "Unificação",
+     "texto": "Depois das campanhas de Giuseppe Garibaldi e da diplomacia do Piemonte, o Reino da Itália é proclamado; Roma vira capital em 1871."
+    },
+    {
+     "ano": "1880–1920",
+     "titulo": "A grande emigração",
+     "texto": "Milhões de italianos pobres emigram para as Américas. Mais de um milhão vieram para o Brasil, sobretudo para as fazendas de café de São Paulo."
+    },
+    {
+     "ano": "1922–1943",
+     "titulo": "Fascismo",
+     "texto": "Benito Mussolini chega ao poder em 1922 e cria uma ditadura com partido único, culto ao líder e violência contra opositores. Aliado de Hitler na Segunda Guerra, é derrubado em 1943."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "politica",
+     "texto": "Maquiavel escreveu O príncipe em Florença; Bobbio pensou a democracia depois de viver o fascismo."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Galileu fundou a física moderna e foi julgado pela Inquisição em Roma."
+    },
+    {
+     "area": "historia",
+     "texto": "Ginzburg estudou o moleiro Menocchio, julgado pela Inquisição no norte da Itália."
+    },
+    {
+     "area": "economia",
+     "texto": "Os bancos de Florença e Veneza criaram técnicas como a contabilidade de partidas dobradas e a letra de câmbio."
+    }
+   ],
+   "aulas": [
+    "maquiavel",
+    "galileu",
+    "ginzburg",
+    "bobbio",
+    "seneca",
+    "epicteto"
+   ],
+   "leia": "E. H. Gombrich, Breve história do mundo, capítulos sobre Roma e o Renascimento (nível 1).",
+   "cartoes": [
+    {
+     "id": "g.italia-1",
+     "modulo": "pais:italia",
+     "nivel": 1,
+     "frente": "Que data marca, tradicionalmente, o fim do Império Romano do Ocidente?",
+     "verso": "476."
+    },
+    {
+     "id": "g.italia-2",
+     "modulo": "pais:italia",
+     "nivel": 1,
+     "frente": "Onde nasceu o Renascimento?",
+     "verso": "Em cidades italianas como Florença, Veneza e Roma, nos séculos XIV a XVI."
+    },
+    {
+     "id": "g.italia-3",
+     "modulo": "pais:italia",
+     "nivel": 1,
+     "frente": "O que liga a Itália às fazendas de café de São Paulo?",
+     "verso": "Mais de um milhão de imigrantes italianos vieram para o Brasil entre 1880 e 1920."
+    },
+    {
+     "id": "g.italia-4",
+     "modulo": "pais:italia",
+     "nivel": 1,
+     "frente": "Quais as marcas do fascismo de Mussolini?",
+     "verso": "Partido único, culto ao líder, nacionalismo e violência contra opositores (1922–1943)."
+    }
+   ]
+  },
+  {
+   "id": "japao",
+   "codigo": "392",
+   "nome": "Japão",
+   "continente": "Ásia",
+   "resumo": "Um arquipélago que ficou mais de dois séculos quase fechado ao mundo e, depois de 1868, se modernizou tão rápido que derrotou a Rússia em 1905. Potência imperialista na Ásia, foi o único país atingido por bombas atômicas, em 1945, e depois virou uma das maiores economias do mundo.",
+   "porque": [
+    "A Restauração Meiji (1868) é o caso clássico de um país não ocidental que se industrializou rapidamente por decisão do Estado.",
+    "Hiroshima e Nagasaki são até hoje os únicos ataques com armas nucleares da história.",
+    "O Brasil tem a maior comunidade de origem japonesa fora do Japão, iniciada com o navio Kasato Maru, em 1908."
+   ],
+   "linha": [
+    {
+     "ano": "1603–1868",
+     "titulo": "Xogunato Tokugawa",
+     "texto": "Os xoguns Tokugawa governam um Japão em paz, mas quase fechado: a partir de 1639, só holandeses e chineses podiam comerciar, e apenas em Nagasaki."
+    },
+    {
+     "ano": "1853",
+     "titulo": "Os navios negros",
+     "texto": "O comodoro americano Matthew Perry chega com navios de guerra e força o Japão a abrir seus portos."
+    },
+    {
+     "ano": "1868",
+     "titulo": "Restauração Meiji",
+     "texto": "O poder volta ao imperador. O novo governo acaba com os samurais como classe, cria escola obrigatória, ferrovias, indústrias e um exército moderno, copiando e adaptando modelos ocidentais."
+    },
+    {
+     "ano": "1905",
+     "titulo": "Vitória sobre a Rússia",
+     "texto": "O Japão vence a Guerra Russo-Japonesa, a primeira vitória de um país asiático sobre uma potência europeia na era moderna."
+    },
+    {
+     "ano": "1908",
+     "titulo": "Kasato Maru",
+     "texto": "Chegam a Santos os primeiros 781 imigrantes japoneses, para trabalhar nas fazendas de café."
+    },
+    {
+     "ano": "1937–1945",
+     "titulo": "Guerra e império",
+     "texto": "O Japão invade a China (com o massacre de Nanquim, 1937), ataca Pearl Harbor em 1941 e ocupa boa parte do Sudeste Asiático."
+    },
+    {
+     "ano": "1945",
+     "titulo": "Hiroshima e Nagasaki",
+     "texto": "Em 6 e 9 de agosto, bombas atômicas americanas destroem as duas cidades. O Japão se rende em 15 de agosto."
+    },
+    {
+     "ano": "1950–1990",
+     "titulo": "O milagre econômico",
+     "texto": "Com indústria voltada à exportação, educação forte e Estado coordenando investimentos, o Japão se torna a segunda maior economia do mundo."
+    },
+    {
+     "ano": "2011",
+     "titulo": "Fukushima",
+     "texto": "Um terremoto e um tsunami matam cerca de 18 mil pessoas e provocam o acidente nuclear de Fukushima."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "O modelo japonês de desenvolvimento liderado pelo Estado é comparado ao brasileiro por economistas do desenvolvimento."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Feynman trabalhou no Projeto Manhattan, que produziu as bombas; o debate sobre a responsabilidade dos cientistas nasceu ali."
+    },
+    {
+     "area": "historia",
+     "texto": "A Era Meiji é um caso de tradição inventada: muitos rituais do “Japão tradicional” foram criados no século XIX, como Hobsbawm descreve para a Europa."
+    }
+   ],
+   "aulas": [
+    "feynman",
+    "hobsbawm"
+   ],
+   "cartoes": [
+    {
+     "id": "g.japao-1",
+     "modulo": "pais:japao",
+     "nivel": 1,
+     "frente": "O que foi a Restauração Meiji (1868)?",
+     "verso": "A volta do poder ao imperador e a modernização acelerada do Japão, com escolas, indústrias e exército modernos."
+    },
+    {
+     "id": "g.japao-2",
+     "modulo": "pais:japao",
+     "nivel": 1,
+     "frente": "Por que a vitória japonesa de 1905 foi marcante?",
+     "verso": "Foi a primeira vitória de um país asiático sobre uma potência europeia (a Rússia) na era moderna."
+    },
+    {
+     "id": "g.japao-3",
+     "modulo": "pais:japao",
+     "nivel": 1,
+     "frente": "O que foi o Kasato Maru?",
+     "verso": "O navio que trouxe os primeiros imigrantes japoneses ao Brasil, em 1908."
+    },
+    {
+     "id": "g.japao-4",
+     "modulo": "pais:japao",
+     "nivel": 1,
+     "frente": "Quando e onde foram lançadas as bombas atômicas?",
+     "verso": "Em Hiroshima (6 de agosto) e Nagasaki (9 de agosto) de 1945."
+    }
+   ]
+  },
+  {
+   "id": "mexico",
+   "codigo": "484",
+   "nome": "México",
+   "continente": "América do Norte",
+   "resumo": "Terra das civilizações olmeca, maia e asteca, conquistada pelos espanhóis no século XVI. Tornou-se independente em 1821, perdeu metade do território para os Estados Unidos em 1848 e fez, em 1910, a primeira grande revolução social do século XX.",
+   "porque": [
+    "Os povos da Mesoamérica domesticaram o milho, o feijão, o tomate, a abóbora, o cacau e a pimenta, que hoje alimentam o mundo inteiro.",
+    "Os maias desenvolveram uma escrita completa, um calendário preciso e o uso do zero.",
+    "A Revolução Mexicana (1910–1920) e sua Constituição de 1917, com direitos trabalhistas e reforma agrária, influenciaram constituições sociais de vários países."
+   ],
+   "linha": [
+    {
+     "ano": "c. 7000 a.C.",
+     "titulo": "A domesticação do milho",
+     "texto": "Agricultores do vale do rio Balsas transformam uma gramínea silvestre, o teosinto, no milho, ao longo de milhares de anos de seleção."
+    },
+    {
+     "ano": "c. 250–900",
+     "titulo": "Período clássico maia",
+     "texto": "Cidades como Tikal, Palenque e Calakmul florescem no sul do México e na América Central, com pirâmides, escrita, astronomia e matemática avançadas."
+    },
+    {
+     "ano": "1325",
+     "titulo": "Tenochtitlán",
+     "texto": "Os mexicas (astecas) fundam Tenochtitlán numa ilha do lago Texcoco. No início do século XVI ela era uma das maiores cidades do mundo, onde hoje é a Cidade do México."
+    },
+    {
+     "ano": "1519–1521",
+     "titulo": "A conquista espanhola",
+     "texto": "Hernán Cortés, aliado a povos inimigos dos mexicas, como os tlaxcaltecas, e ajudado pela epidemia de varíola, derruba o império asteca."
+    },
+    {
+     "ano": "1810–1821",
+     "titulo": "Independência",
+     "texto": "O padre Miguel Hidalgo lança o grito de independência em 1810. Depois de uma longa guerra, o México se torna independente em 1821."
+    },
+    {
+     "ano": "1846–1848",
+     "titulo": "Guerra com os EUA",
+     "texto": "Os Estados Unidos invadem o México, que perde cerca de metade do seu território, incluindo a Califórnia, o Texas (já separado) e o Novo México."
+    },
+    {
+     "ano": "1910–1920",
+     "titulo": "Revolução Mexicana",
+     "texto": "Uma revolta contra a longa ditadura de Porfirio Díaz vira guerra civil. Líderes camponeses como Emiliano Zapata e Pancho Villa lutam por terra. A Constituição de 1917 garante reforma agrária e direitos trabalhistas."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "ciencias",
+     "texto": "A domesticação do milho é um exemplo de seleção artificial, que Darwin usou para explicar a seleção natural."
+    },
+    {
+     "area": "politica",
+     "texto": "A Constituição de 1917 é uma das primeiras a incluir direitos sociais, antes da de Weimar (1919)."
+    },
+    {
+     "area": "historia",
+     "texto": "O encontro entre espanhóis e mexicas é estudado como choque de mundos e como catástrofe demográfica causada por epidemias."
+    }
+   ],
+   "aulas": [
+    "darwin"
+   ],
+   "cartoes": [
+    {
+     "id": "g.mexico-1",
+     "modulo": "pais:mexico",
+     "nivel": 1,
+     "frente": "Que alimentos foram domesticados na Mesoamérica?",
+     "verso": "Milho, feijão, tomate, abóbora, cacau e pimenta."
+    },
+    {
+     "id": "g.mexico-2",
+     "modulo": "pais:mexico",
+     "nivel": 1,
+     "frente": "O que foi Tenochtitlán?",
+     "verso": "A capital asteca, fundada em 1325 numa ilha do lago Texcoco; hoje é a Cidade do México."
+    },
+    {
+     "id": "g.mexico-3",
+     "modulo": "pais:mexico",
+     "nivel": 1,
+     "frente": "O que o México perdeu na guerra com os EUA (1846–1848)?",
+     "verso": "Cerca de metade do território, incluindo a Califórnia e o Novo México."
+    },
+    {
+     "id": "g.mexico-4",
+     "modulo": "pais:mexico",
+     "nivel": 1,
+     "frente": "Por que a Constituição mexicana de 1917 é importante?",
+     "verso": "É uma das primeiras a garantir direitos sociais, como reforma agrária e direitos trabalhistas."
+    }
+   ]
+  },
+  {
+   "id": "nigeria",
+   "codigo": "566",
+   "nome": "Nigéria",
+   "continente": "África",
+   "resumo": "O país mais populoso da África, com mais de 200 milhões de habitantes e centenas de povos e línguas, como iorubás, igbos e hauçás. Suas fronteiras foram traçadas pelos britânicos, que juntaram regiões muito diferentes numa só colônia. Ficou independente em 1960.",
+   "porque": [
+    "Muitos africanos trazidos à força para o Brasil, sobretudo para a Bahia no século XIX, vinham da região do atual sudoeste da Nigéria e do Benin, e a cultura iorubá marca até hoje a religião, a culinária e a língua brasileiras.",
+    "As esculturas de bronze e terracota de Ifé e do Benin estão entre as obras de arte mais sofisticadas do mundo.",
+    "É uma das maiores produtoras de petróleo da África e tem uma das indústrias de cinema mais produtivas do mundo, Nollywood."
+   ],
+   "linha": [
+    {
+     "ano": "c. 500 a.C.",
+     "titulo": "Cultura Nok",
+     "texto": "A cultura Nok produz esculturas de terracota e trabalha o ferro, uma das primeiras da África Ocidental a fazê-lo."
+    },
+    {
+     "ano": "Séc. XII–XV",
+     "titulo": "Ifé e o reino do Benin",
+     "texto": "A cidade de Ifé, sagrada para os iorubás, produz cabeças de bronze e terracota naturalistas. O reino do Benin cria as famosas placas de bronze."
+    },
+    {
+     "ano": "Séc. XVI–XIX",
+     "titulo": "O tráfico pela Costa dos Escravos",
+     "texto": "Portos como Lagos e Badagry participam do tráfico atlântico. Milhões de pessoas da região foram levadas para as Américas, muitas para o Brasil."
+    },
+    {
+     "ano": "1897",
+     "titulo": "O saque do Benin",
+     "texto": "Uma expedição britânica destrói a cidade de Benin e leva milhares de bronzes, hoje espalhados por museus europeus. A devolução é debatida até hoje, e algumas peças já foram restituídas."
+    },
+    {
+     "ano": "1914",
+     "titulo": "A colônia unificada",
+     "texto": "Os britânicos juntam o norte, de maioria muçulmana, e o sul, de maioria cristã e animista, numa só colônia, a Nigéria."
+    },
+    {
+     "ano": "1960",
+     "titulo": "Independência",
+     "texto": "A Nigéria se torna independente do Reino Unido em 1º de outubro."
+    },
+    {
+     "ano": "1967–1970",
+     "titulo": "Guerra de Biafra",
+     "texto": "A região igbo do sudeste se separa como Biafra. A guerra e o bloqueio provocam uma fome que matou, segundo estimativas, de 500 mil a 2 milhões de pessoas."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "sociologia",
+     "texto": "A presença iorubá no Brasil, como no candomblé, é estudada como resistência cultural, tema que Florestan e seus críticos discutem."
+    },
+    {
+     "area": "politica",
+     "texto": "As fronteiras artificiais desenhadas pelos colonizadores europeus são uma causa de conflitos em muitos países africanos."
+    },
+    {
+     "area": "historia",
+     "texto": "O debate sobre a devolução dos bronzes do Benin mostra como a história colonial continua presente nos museus."
+    }
+   ],
+   "aulas": [
+    "florestan"
+   ],
+   "leia": "Chinua Achebe, O mundo se despedaça (romance, nível 2).",
+   "cartoes": [
+    {
+     "id": "g.nigeria-1",
+     "modulo": "pais:nigeria",
+     "nivel": 1,
+     "frente": "Que povo da atual Nigéria marcou fortemente a cultura da Bahia?",
+     "verso": "Os iorubás, presentes na religião (candomblé), na culinária e na língua."
+    },
+    {
+     "id": "g.nigeria-2",
+     "modulo": "pais:nigeria",
+     "nivel": 1,
+     "frente": "O que foi o saque do Benin (1897)?",
+     "verso": "A destruição da cidade de Benin por britânicos, que levaram milhares de bronzes para museus europeus."
+    },
+    {
+     "id": "g.nigeria-3",
+     "modulo": "pais:nigeria",
+     "nivel": 1,
+     "frente": "O que os britânicos fizeram em 1914 na Nigéria?",
+     "verso": "Juntaram o norte muçulmano e o sul cristão numa só colônia."
+    },
+    {
+     "id": "g.nigeria-4",
+     "modulo": "pais:nigeria",
+     "nivel": 1,
+     "frente": "O que foi a Guerra de Biafra?",
+     "verso": "A guerra de separação da região igbo (1967–1970), com uma fome que matou centenas de milhares ou mais."
+    }
+   ]
+  },
+  {
+   "id": "paises-baixos",
+   "codigo": "528",
+   "nome": "Países Baixos",
+   "continente": "Europa",
+   "resumo": "Conhecidos como Holanda, os Países Baixos ganharam boa parte do território ao mar com diques e moinhos. No século XVII, viveram uma “era de ouro” e foram o centro do comércio mundial, com a primeira bolsa de valores moderna e uma tolerância religiosa rara na época.",
+   "porque": [
+    "A Companhia das Índias Orientais (VOC, 1602) foi a primeira grande empresa com ações negociadas em bolsa, e Amsterdã virou o centro financeiro do mundo.",
+    "A tolerância holandesa atraiu pensadores perseguidos em outros países, como Descartes, Spinoza e Locke.",
+    "Os holandeses ocuparam o Nordeste brasileiro (1630–1654) e depois levaram a produção de açúcar ao Caribe."
+   ],
+   "linha": [
+    {
+     "ano": "1568–1648",
+     "titulo": "Guerra dos Oitenta Anos",
+     "texto": "As províncias do norte se revoltam contra o domínio espanhol e formam a República das Províncias Unidas, reconhecida pela Espanha em 1648."
+    },
+    {
+     "ano": "1602",
+     "titulo": "A VOC e a bolsa de Amsterdã",
+     "texto": "É criada a Companhia das Índias Orientais, com ações compradas por milhares de investidores. A bolsa de Amsterdã se torna a primeira bolsa de valores moderna."
+    },
+    {
+     "ano": "1630–1654",
+     "titulo": "O Brasil holandês",
+     "texto": "A Companhia das Índias Ocidentais ocupa Pernambuco. Sob Maurício de Nassau (1637–1644), Recife ganha obras urbanas e recebe artistas e cientistas."
+    },
+    {
+     "ano": "1636–1637",
+     "titulo": "A mania das tulipas",
+     "texto": "O preço de bulbos de tulipa sobe a níveis absurdos e despenca de repente. É citada como uma das primeiras bolhas especulativas, embora historiadores debatam o tamanho real do estrago."
+    },
+    {
+     "ano": "1670",
+     "titulo": "Spinoza",
+     "texto": "O filósofo Baruch Spinoza, expulso da comunidade judaica de Amsterdã, publica o Tratado teológico-político, defendendo a liberdade de pensamento."
+    },
+    {
+     "ano": "Século XVII",
+     "titulo": "Tráfico e colônias",
+     "texto": "Os holandeses também participam do tráfico de escravizados e colonizam a Indonésia, o Suriname e a região do Cabo, na África do Sul."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "Braudel coloca Amsterdã como o centro da economia-mundo no século XVII; a mania das tulipas é estudada em economia comportamental como exemplo de bolha."
+    },
+    {
+     "area": "filosofia",
+     "texto": "Descartes viveu mais de vinte anos nos Países Baixos, e Locke escreveu ali parte de suas obras durante o exílio."
+    },
+    {
+     "area": "historia",
+     "texto": "O Brasil holandês mostra como as guerras europeias se estendiam às colônias."
+    }
+   ],
+   "aulas": [
+    "braudel",
+    "locke"
+   ],
+   "cartoes": [
+    {
+     "id": "g.paises-baixos-1",
+     "modulo": "pais:paises-baixos",
+     "nivel": 1,
+     "frente": "Por que a VOC (1602) é um marco da economia?",
+     "verso": "Foi a primeira grande empresa com ações negociadas em bolsa; Amsterdã virou o centro financeiro do mundo."
+    },
+    {
+     "id": "g.paises-baixos-2",
+     "modulo": "pais:paises-baixos",
+     "nivel": 1,
+     "frente": "Quando os holandeses ocuparam Pernambuco?",
+     "verso": "De 1630 a 1654."
+    },
+    {
+     "id": "g.paises-baixos-3",
+     "modulo": "pais:paises-baixos",
+     "nivel": 1,
+     "frente": "O que foi a mania das tulipas?",
+     "verso": "Uma alta absurda e queda súbita dos preços de bulbos de tulipa (1636–1637), citada como uma das primeiras bolhas especulativas."
+    },
+    {
+     "id": "g.paises-baixos-4",
+     "modulo": "pais:paises-baixos",
+     "nivel": 1,
+     "frente": "Por que os Países Baixos atraíram filósofos no século XVII?",
+     "verso": "Pela tolerância religiosa e de pensamento, rara na Europa da época."
+    }
+   ]
+  },
+  {
+   "id": "peru",
+   "codigo": "604",
+   "nome": "Peru",
+   "continente": "América do Sul",
+   "resumo": "Centro do Império Inca, o maior império das Américas antes da chegada dos europeus, que ia do Equador ao Chile. Conquistado pelos espanhóis em 1532, o Peru foi o coração do vice-reinado espanhol na América do Sul.",
+   "porque": [
+    "Os incas construíram uma rede de mais de 30 mil quilômetros de estradas nos Andes e administravam o império sem escrita alfabética, usando cordões com nós (quipus) para registrar números.",
+    "A batata, domesticada nos Andes, virou alimento básico da Europa e ajudou a sustentar o crescimento da população europeia nos séculos XVIII e XIX.",
+    "Caral, no litoral peruano, é uma das cidades mais antigas das Américas, com cerca de 5 mil anos."
+   ],
+   "linha": [
+    {
+     "ano": "c. 3000 a.C.",
+     "titulo": "Caral",
+     "texto": "No vale do Supe surge Caral, com pirâmides e praças, contemporânea das primeiras cidades do Egito e da Mesopotâmia."
+    },
+    {
+     "ano": "c. 8000–5000 a.C.",
+     "titulo": "A batata",
+     "texto": "Povos andinos domesticam a batata perto do lago Titicaca e desenvolvem centenas de variedades adaptadas à altitude."
+    },
+    {
+     "ano": "c. 1438–1532",
+     "titulo": "O Império Inca",
+     "texto": "A partir de Cusco, os incas criam o Tawantinsuyu, império de cerca de 10 milhões de pessoas, com estradas, terraços agrícolas e armazéns. Machu Picchu é dessa época."
+    },
+    {
+     "ano": "1532–1533",
+     "titulo": "A conquista",
+     "texto": "Francisco Pizarro captura o imperador Atahualpa em Cajamarca, recebe um resgate em ouro e prata e o executa. O império, já dividido por uma guerra civil e por epidemias, cai."
+    },
+    {
+     "ano": "1780–1781",
+     "titulo": "Túpac Amaru II",
+     "texto": "José Gabriel Condorcanqui, descendente dos incas, lidera uma grande rebelião indígena contra os abusos coloniais. É derrotado e executado em Cusco."
+    },
+    {
+     "ano": "1821–1824",
+     "titulo": "Independência",
+     "texto": "San Martín proclama a independência em 1821, e a vitória de Ayacucho (1824) encerra o domínio espanhol na América do Sul."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "O sistema inca de trabalho por turnos para o Estado (mita) foi reaproveitado pelos espanhóis para explorar as minas de prata."
+    },
+    {
+     "area": "ciencias",
+     "texto": "A batata andina mostra como a domesticação de plantas mudou a história de outros continentes: a dependência irlandesa da batata levou à Grande Fome (1845–1852)."
+    },
+    {
+     "area": "historia",
+     "texto": "O caso inca mostra que é possível administrar um império sem escrita alfabética, o que desafia ideias europeias sobre civilização."
+    }
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "g.peru-1",
+     "modulo": "pais:peru",
+     "nivel": 1,
+     "frente": "O que eram os quipus?",
+     "verso": "Cordões com nós usados pelos incas para registrar números e informações."
+    },
+    {
+     "id": "g.peru-2",
+     "modulo": "pais:peru",
+     "nivel": 1,
+     "frente": "Por que a batata andina mudou a história da Europa?",
+     "verso": "Virou alimento básico e ajudou a sustentar o crescimento da população europeia nos séculos XVIII e XIX."
+    },
+    {
+     "id": "g.peru-3",
+     "modulo": "pais:peru",
+     "nivel": 1,
+     "frente": "O que foi Caral?",
+     "verso": "Uma das cidades mais antigas das Américas, com cerca de 5 mil anos, no litoral do Peru."
+    },
+    {
+     "id": "g.peru-4",
+     "modulo": "pais:peru",
+     "nivel": 1,
+     "frente": "Quem foi Túpac Amaru II?",
+     "verso": "Líder de uma grande rebelião indígena contra o domínio espanhol (1780–1781), executado em Cusco."
+    }
+   ]
+  },
+  {
+   "id": "portugal",
+   "codigo": "620",
+   "nome": "Portugal",
+   "continente": "Europa",
+   "resumo": "Um país pequeno no extremo oeste da Europa que, nos séculos XV e XVI, abriu as rotas marítimas do Atlântico e do Índico e criou um dos primeiros impérios coloniais globais, do Brasil a Angola, de Goa a Macau. A língua portuguesa, falada hoje por mais de 250 milhões de pessoas, vem daí.",
+   "porque": [
+    "As navegações portuguesas ligaram pela primeira vez, de forma regular, a Europa, a África, a Ásia e a América, começando a globalização.",
+    "Portugal foi pioneiro no tráfico atlântico de africanos escravizados e o país que mais transportou pessoas escravizadas pelo Atlântico, sobretudo para o Brasil.",
+    "O português é uma das línguas mais faladas do mundo, oficial em nove países, em quatro continentes."
+   ],
+   "linha": [
+    {
+     "ano": "1143",
+     "titulo": "Nasce o reino",
+     "texto": "Afonso Henriques é reconhecido rei, e Portugal se torna independente do reino de Leão. Nos séculos seguintes, os portugueses tomam o sul dos muçulmanos, que dominavam a península desde 711."
+    },
+    {
+     "ano": "1415",
+     "titulo": "Ceuta e o início da expansão",
+     "texto": "Portugal conquista Ceuta, no norte da África. É o começo de um século de expansão pelo Atlântico, com a exploração da costa africana e de ilhas como Madeira e Açores."
+    },
+    {
+     "ano": "1444 em diante",
+     "titulo": "O começo do tráfico atlântico",
+     "texto": "Navegadores portugueses passam a capturar e comprar africanos na costa ocidental da África e a vendê-los em Lisboa. Esse comércio cresce até virar o tráfico atlântico, que durou quase quatro séculos."
+    },
+    {
+     "ano": "1488–1498",
+     "titulo": "O caminho para a Índia",
+     "texto": "Bartolomeu Dias contorna o cabo da Boa Esperança em 1488, e Vasco da Gama chega a Calicute, na Índia, em 1498, abrindo uma rota marítima direta para as especiarias da Ásia."
+    },
+    {
+     "ano": "1500",
+     "titulo": "Chegada ao Brasil",
+     "texto": "A frota de Pedro Álvares Cabral, a caminho da Índia, chega ao litoral do Brasil. Pelo Tratado de Tordesilhas (1494), as terras a leste de uma linha imaginária cabiam a Portugal."
+    },
+    {
+     "ano": "1580–1640",
+     "titulo": "União Ibérica",
+     "texto": "Sem herdeiro direto ao trono, Portugal passa a ser governado pelos reis da Espanha por 60 anos. Nesse período, inimigos da Espanha, como os holandeses, atacam colônias portuguesas, incluindo o Brasil."
+    },
+    {
+     "ano": "1755",
+     "titulo": "O terremoto de Lisboa",
+     "texto": "Um terremoto seguido de tsunami e incêndios destrói Lisboa e mata dezenas de milhares de pessoas. A reconstrução, pelo Marquês de Pombal, foi planejada com técnicas antissísmicas, e o desastre abalou o otimismo dos filósofos europeus, como Voltaire."
+    },
+    {
+     "ano": "1807–1821",
+     "titulo": "A corte no Brasil",
+     "texto": "Com a invasão de Napoleão, a família real foge para o Rio de Janeiro. Portugal passa a ser governado a partir de sua colônia, caso único na história."
+    },
+    {
+     "ano": "1933–1974",
+     "titulo": "Estado Novo de Salazar",
+     "texto": "António de Oliveira Salazar governa como ditador e mantém as colônias africanas à força, numa guerra colonial a partir de 1961 em Angola, Guiné e Moçambique."
+    },
+    {
+     "ano": "1974",
+     "titulo": "Revolução dos Cravos",
+     "texto": "Em 25 de abril de 1974, militares derrubam a ditadura quase sem violência. Portugal vira democracia, e as colônias africanas se tornam independentes em 1975."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "historia",
+     "texto": "Sérgio Buarque de Holanda compara a colonização portuguesa (o “semeador”) à espanhola (o “ladrilhador”) para explicar o Brasil."
+    },
+    {
+     "area": "economia",
+     "texto": "Na Riqueza das nações e na teoria das vantagens comparativas de Ricardo, o comércio de vinho português por tecidos ingleses é o exemplo clássico; Furtado mostra como o ouro brasileiro acabou indo para a Inglaterra."
+    },
+    {
+     "area": "filosofia",
+     "texto": "O terremoto de Lisboa de 1755 provocou um debate filosófico sobre o mal no mundo, com Voltaire criticando a ideia de que vivemos “no melhor dos mundos possíveis”."
+    }
+   ],
+   "aulas": [
+    "sergio-buarque",
+    "furtado"
+   ],
+   "leia": "Boris Fausto, História concisa do Brasil, capítulo 1 (nível 1).",
+   "cartoes": [
+    {
+     "id": "g.portugal-1",
+     "modulo": "pais:portugal",
+     "nivel": 1,
+     "frente": "Por que as navegações portuguesas são consideradas um começo da globalização?",
+     "verso": "Ligaram pela primeira vez, de forma regular, Europa, África, Ásia e América por rotas marítimas."
+    },
+    {
+     "id": "g.portugal-2",
+     "modulo": "pais:portugal",
+     "nivel": 1,
+     "frente": "O que fez Vasco da Gama em 1498?",
+     "verso": "Chegou a Calicute, na Índia, abrindo uma rota marítima direta para as especiarias da Ásia."
+    },
+    {
+     "id": "g.portugal-3",
+     "modulo": "pais:portugal",
+     "nivel": 1,
+     "frente": "O que foi a União Ibérica?",
+     "verso": "O período de 1580 a 1640 em que Portugal foi governado pelos reis da Espanha."
+    },
+    {
+     "id": "g.portugal-4",
+     "modulo": "pais:portugal",
+     "nivel": 1,
+     "frente": "O que foi a Revolução dos Cravos?",
+     "verso": "A queda quase sem violência da ditadura de Salazar em 25 de abril de 1974, que levou à democracia e à independência das colônias africanas."
+    }
+   ]
+  },
+  {
+   "id": "reino-unido",
+   "codigo": "826",
+   "nome": "Reino Unido",
+   "continente": "Europa",
+   "resumo": "Formado por Inglaterra, Escócia, País de Gales e Irlanda do Norte, foi o berço da Revolução Industrial e do parlamentarismo moderno, e construiu o maior império da história, que no auge cobria cerca de um quarto das terras do planeta.",
+   "porque": [
+    "A Revolução Industrial começou na Grã-Bretanha no século XVIII, com máquinas a vapor e fábricas têxteis, e mudou para sempre o trabalho, as cidades e o meio ambiente.",
+    "O império britânico espalhou o inglês, o futebol, o parlamentarismo e o direito comum pelo mundo, mas também a exploração colonial e fronteiras traçadas sem respeito aos povos locais.",
+    "Depois de lucrar muito com o tráfico, o país aboliu o comércio de escravizados em 1807 e passou a pressionar outros, como o Brasil, a fazer o mesmo."
+   ],
+   "linha": [
+    {
+     "ano": "1215",
+     "titulo": "Magna Carta",
+     "texto": "Barões ingleses obrigam o rei João a assinar a Magna Carta, que limitava o poder do rei e garantia que ninguém fosse preso sem julgamento legal. Virou símbolo do governo limitado pela lei."
+    },
+    {
+     "ano": "1642–1651",
+     "titulo": "Guerra civil",
+     "texto": "O Parlamento enfrenta o rei Carlos I, que é executado em 1649. A guerra inspirou o Leviatã, de Hobbes."
+    },
+    {
+     "ano": "1688–1689",
+     "titulo": "Revolução Gloriosa",
+     "texto": "O rei Jaime II é derrubado, e a Declaração de Direitos (Bill of Rights) de 1689 consolida o poder do Parlamento. Locke publica os Dois tratados sobre o governo no mesmo período."
+    },
+    {
+     "ano": "c. 1760–1840",
+     "titulo": "Revolução Industrial",
+     "texto": "Máquinas de fiar, a máquina a vapor de James Watt e as ferrovias transformam a produção. Cidades como Manchester crescem rapidamente, com jornadas longas e trabalho infantil."
+    },
+    {
+     "ano": "1807 e 1833",
+     "titulo": "Fim do tráfico e da escravidão",
+     "texto": "O Parlamento proíbe o tráfico de escravizados em 1807 e abole a escravidão na maior parte do império em 1833, indenizando os donos de escravizados, e não as pessoas escravizadas."
+    },
+    {
+     "ano": "1839–1842",
+     "titulo": "Guerra do Ópio",
+     "texto": "A Grã-Bretanha faz guerra à China para manter o lucrativo comércio de ópio. A China perde e cede Hong Kong, no começo do que os chineses chamam de “século de humilhação”."
+    },
+    {
+     "ano": "1918–1928",
+     "titulo": "Voto das mulheres",
+     "texto": "Depois de anos de luta das sufragistas, mulheres acima de 30 anos ganham o voto em 1918, e todas as adultas em 1928."
+    },
+    {
+     "ano": "1940",
+     "titulo": "Sozinho contra Hitler",
+     "texto": "Com a França derrotada, o Reino Unido de Winston Churchill resiste aos bombardeios alemães na Batalha da Inglaterra."
+    },
+    {
+     "ano": "1947–1960s",
+     "titulo": "Fim do império",
+     "texto": "A Índia se torna independente em 1947, e nas décadas seguintes a maioria das colônias africanas e asiáticas também. Em 1948 é criado o serviço público de saúde (NHS)."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "economia",
+     "texto": "Adam Smith e Keynes eram britânicos; Marx escreveu O capital em Londres, estudando as fábricas inglesas."
+    },
+    {
+     "area": "politica",
+     "texto": "Hobbes e Locke escreveram durante e depois das revoluções inglesas do século XVII."
+    },
+    {
+     "area": "historia",
+     "texto": "E. P. Thompson e Hobsbawm estudaram a formação da classe operária e da indústria britânicas."
+    },
+    {
+     "area": "ciencias",
+     "texto": "Darwin viajou no navio Beagle, da Marinha britânica, e Newton formulou a gravitação em Cambridge."
+    }
+   ],
+   "aulas": [
+    "hobbes",
+    "locke",
+    "smith",
+    "keynes",
+    "thompson",
+    "hobsbawm",
+    "darwin"
+   ],
+   "leia": "E. P. Thompson, “Tempo, disciplina de trabalho e capitalismo industrial” (nível 3).",
+   "cartoes": [
+    {
+     "id": "g.reino-unido-1",
+     "modulo": "pais:reino-unido",
+     "nivel": 1,
+     "frente": "O que foi a Magna Carta (1215)?",
+     "verso": "Um documento que limitou o poder do rei inglês e garantiu que ninguém fosse preso sem julgamento legal."
+    },
+    {
+     "id": "g.reino-unido-2",
+     "modulo": "pais:reino-unido",
+     "nivel": 1,
+     "frente": "Onde e quando começou a Revolução Industrial?",
+     "verso": "Na Grã-Bretanha, por volta de 1760."
+    },
+    {
+     "id": "g.reino-unido-3",
+     "modulo": "pais:reino-unido",
+     "nivel": 1,
+     "frente": "O que foi a Guerra do Ópio?",
+     "verso": "A guerra britânica contra a China (1839–1842) para manter o comércio de ópio; a China cedeu Hong Kong."
+    },
+    {
+     "id": "g.reino-unido-4",
+     "modulo": "pais:reino-unido",
+     "nivel": 1,
+     "frente": "Quem recebeu indenização com a abolição britânica de 1833?",
+     "verso": "Os donos de escravizados, e não as pessoas escravizadas."
+    }
+   ]
+  },
+  {
+   "id": "russia",
+   "codigo": "643",
+   "nome": "Rússia",
+   "continente": "Europa e Ásia",
+   "resumo": "O maior país do mundo em território, entre a Europa e a Ásia. Foi um império governado por czares, depois o centro da União Soviética, o primeiro Estado socialista, e uma das duas superpotências da Guerra Fria.",
+   "porque": [
+    "A Revolução Russa de 1917 criou o primeiro Estado que se dizia socialista e influenciou movimentos e governos em todo o século XX.",
+    "A União Soviética perdeu cerca de 27 milhões de pessoas na Segunda Guerra e teve papel decisivo na derrota da Alemanha nazista.",
+    "A rivalidade entre EUA e URSS na Guerra Fria (1947–1991) dividiu o mundo, levou à corrida espacial e ao risco de guerra nuclear."
+   ],
+   "linha": [
+    {
+     "ano": "1547",
+     "titulo": "Os czares",
+     "texto": "Ivã IV, o Terrível, é coroado o primeiro czar. O império se expande pela Sibéria até o Pacífico."
+    },
+    {
+     "ano": "1861",
+     "titulo": "Fim da servidão",
+     "texto": "O czar Alexandre II liberta cerca de 23 milhões de servos, camponeses presos à terra dos senhores, mas eles precisam pagar pela terra por décadas."
+    },
+    {
+     "ano": "1917",
+     "titulo": "Revolução Russa",
+     "texto": "Em fevereiro, o czar é derrubado. Em outubro, os bolcheviques, liderados por Lenin, tomam o poder. Segue-se uma guerra civil até 1922, quando nasce a União Soviética."
+    },
+    {
+     "ano": "1928–1953",
+     "titulo": "Stálin",
+     "texto": "Josef Stálin industrializa o país à força, coletiviza a agricultura (o que provoca fomes, como o Holodomor na Ucrânia, 1932–1933) e manda milhões de pessoas para os campos de trabalho forçado, os gulags."
+    },
+    {
+     "ano": "1941–1945",
+     "titulo": "A Grande Guerra Patriótica",
+     "texto": "A Alemanha invade a URSS em 1941. A vitória soviética em Stalingrado (1943) vira o rumo da guerra, e o Exército Vermelho chega a Berlim em 1945."
+    },
+    {
+     "ano": "1957–1961",
+     "titulo": "Corrida espacial",
+     "texto": "A URSS lança o Sputnik (1957), primeiro satélite artificial, e Iúri Gagárin se torna o primeiro ser humano no espaço (1961)."
+    },
+    {
+     "ano": "1962",
+     "titulo": "Crise dos mísseis",
+     "texto": "A instalação de mísseis soviéticos em Cuba deixa o mundo à beira de uma guerra nuclear por treze dias."
+    },
+    {
+     "ano": "1991",
+     "titulo": "Fim da União Soviética",
+     "texto": "Depois das reformas de Mikhail Gorbatchov e da queda dos regimes comunistas do Leste Europeu, a URSS se dissolve em quinze países independentes."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "psicologia",
+     "texto": "Vigotski criou sua teoria do desenvolvimento nos primeiros anos da União Soviética, e sua obra foi censurada sob Stálin."
+    },
+    {
+     "area": "politica",
+     "texto": "Arendt estudou o stalinismo, junto com o nazismo, como um dos dois casos de totalitarismo."
+    },
+    {
+     "area": "economia",
+     "texto": "A economia planificada soviética foi o grande alvo das críticas de Hayek ao planejamento central."
+    },
+    {
+     "area": "historia",
+     "texto": "Hobsbawm, comunista, chamou o período 1914–1991 de Era dos Extremos, que começa e termina com a história soviética."
+    }
+   ],
+   "aulas": [
+    "vigotski",
+    "arendt",
+    "hayek",
+    "hobsbawm",
+    "marx"
+   ],
+   "leia": "Eric Hobsbawm, A era dos extremos, capítulos sobre a revolução e a Guerra Fria (nível 2).",
+   "cartoes": [
+    {
+     "id": "g.russia-1",
+     "modulo": "pais:russia",
+     "nivel": 1,
+     "frente": "O que aconteceu na Rússia em outubro de 1917?",
+     "verso": "Os bolcheviques, liderados por Lenin, tomaram o poder."
+    },
+    {
+     "id": "g.russia-2",
+     "modulo": "pais:russia",
+     "nivel": 1,
+     "frente": "O que eram os gulags?",
+     "verso": "Campos de trabalho forçado para onde Stálin mandou milhões de pessoas."
+    },
+    {
+     "id": "g.russia-3",
+     "modulo": "pais:russia",
+     "nivel": 1,
+     "frente": "Qual a importância de Stalingrado?",
+     "verso": "A vitória soviética em 1943 virou o rumo da Segunda Guerra contra a Alemanha."
+    },
+    {
+     "id": "g.russia-4",
+     "modulo": "pais:russia",
+     "nivel": 1,
+     "frente": "Quem foi o primeiro ser humano no espaço?",
+     "verso": "Iúri Gagárin, soviético, em 1961."
+    }
+   ]
+  },
+  {
+   "id": "turquia",
+   "codigo": "792",
+   "nome": "Turquia",
+   "continente": "Europa e Ásia",
+   "resumo": "Ponte entre a Europa e a Ásia, sua maior cidade, Istambul, foi Bizâncio e depois Constantinopla, capital do Império Romano do Oriente por mais de mil anos e depois do Império Otomano. A Turquia moderna foi fundada em 1923 por Mustafa Kemal Atatürk.",
+   "porque": [
+    "Constantinopla preservou o direito romano e a cultura grega durante toda a Idade Média europeia.",
+    "A queda de Constantinopla para os otomanos em 1453 é usada como marco do fim da Idade Média e estimulou os europeus a buscar rotas marítimas para a Ásia.",
+    "O Império Otomano governou por séculos os Bálcãs, o Oriente Médio e o norte da África, e sua queda desenhou muitas das fronteiras atuais da região."
+   ],
+   "linha": [
+    {
+     "ano": "330",
+     "titulo": "Constantinopla",
+     "texto": "O imperador Constantino refunda a antiga Bizâncio como nova capital do Império Romano, com o nome de Constantinopla."
+    },
+    {
+     "ano": "537",
+     "titulo": "Santa Sofia",
+     "texto": "O imperador Justiniano inaugura a basílica de Santa Sofia. No mesmo período, manda compilar o direito romano no Corpus Juris Civilis, base de muitos sistemas jurídicos."
+    },
+    {
+     "ano": "1453",
+     "titulo": "A queda de Constantinopla",
+     "texto": "O sultão otomano Mehmed II toma a cidade com canhões gigantes. É o fim do Império Bizantino. Sábios gregos fogem para a Itália, levando manuscritos."
+    },
+    {
+     "ano": "1520–1566",
+     "titulo": "Solimão, o Magnífico",
+     "texto": "No auge, o Império Otomano chega às portas de Viena e domina o Mediterrâneo oriental."
+    },
+    {
+     "ano": "1915–1917",
+     "titulo": "O genocídio armênio",
+     "texto": "Durante a Primeira Guerra, o governo otomano deporta e mata cerca de um milhão ou mais de armênios. Muitos países e historiadores reconhecem como genocídio; o governo turco contesta o termo."
+    },
+    {
+     "ano": "1923",
+     "titulo": "A República de Atatürk",
+     "texto": "Depois da derrota otomana, Mustafa Kemal funda a república, separa religião e Estado, adota o alfabeto latino e dá o voto às mulheres (1934)."
+    }
+   ],
+   "conexoes": [
+    {
+     "area": "historia",
+     "texto": "1453 é uma das datas usadas para separar a Idade Média da Idade Moderna."
+    },
+    {
+     "area": "politica",
+     "texto": "Arendt estudou o genocídio armênio como precedente dos crimes totalitários do século XX."
+    },
+    {
+     "area": "filosofia",
+     "texto": "Os manuscritos gregos levados de Constantinopla para a Itália alimentaram o Renascimento."
+    }
+   ],
+   "aulas": [
+    "arendt",
+    "platao"
+   ],
+   "cartoes": [
+    {
+     "id": "g.turquia-1",
+     "modulo": "pais:turquia",
+     "nivel": 1,
+     "frente": "Qual era o nome antigo de Istambul?",
+     "verso": "Bizâncio, depois Constantinopla."
+    },
+    {
+     "id": "g.turquia-2",
+     "modulo": "pais:turquia",
+     "nivel": 1,
+     "frente": "Por que 1453 é uma data marcante?",
+     "verso": "Queda de Constantinopla para os otomanos, fim do Império Bizantino e marco do fim da Idade Média."
+    },
+    {
+     "id": "g.turquia-3",
+     "modulo": "pais:turquia",
+     "nivel": 1,
+     "frente": "O que foi o Corpus Juris Civilis?",
+     "verso": "A compilação do direito romano feita por Justiniano, base de muitos sistemas jurídicos."
+    },
+    {
+     "id": "g.turquia-4",
+     "modulo": "pais:turquia",
+     "nivel": 1,
+     "frente": "Quais reformas fez Atatürk?",
+     "verso": "Separou religião e Estado, adotou o alfabeto latino e deu voto às mulheres."
+    }
+   ]
+  }
+ ],
+ "marcos": [
+  {
+   "aulas": [],
+   "id": "his-escrita",
+   "ano": -3200,
+   "data": "c. 3200 a.C.",
+   "titulo": "A invenção da escrita",
+   "texto": "Na Mesopotâmia, os sumérios criam a escrita cuneiforme em tabletes de argila. Pouco depois, os egípcios desenvolvem os hieróglifos.",
+   "porque": "Marca, tradicionalmente, o início da História: a partir daí há registros escritos de leis, contas, mitos e acontecimentos.",
+   "areas": [
+    "historia",
+    "economia"
+   ],
+   "paises": [
+    "iraque",
+    "egito"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "pol-hamurabi",
+   "ano": -1754,
+   "data": "c. 1754 a.C.",
+   "titulo": "O Código de Hamurábi",
+   "texto": "O rei da Babilônia manda gravar 282 leis numa estela de pedra, exposta publicamente.",
+   "porque": "Um dos mais antigos códigos de leis escritas: a ideia de regras públicas, conhecidas por todos, é a base do Estado de direito.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "iraque"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "eco-moeda",
+   "ano": -600,
+   "data": "c. 600 a.C.",
+   "titulo": "As primeiras moedas",
+   "texto": "No reino da Lídia, na atual Turquia, surgem as primeiras moedas cunhadas, de electro, uma liga de ouro e prata.",
+   "porque": "A moeda padronizada facilitou o comércio e a cobrança de impostos e se espalhou pelo mundo grego.",
+   "areas": [
+    "economia",
+    "historia"
+   ],
+   "paises": [
+    "turquia",
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "fil-tales",
+   "ano": -585,
+   "data": "c. 585 a.C.",
+   "titulo": "Tales e o começo da filosofia",
+   "texto": "Em Mileto, cidade grega da Ásia Menor, Tales propõe que tudo vem de um princípio natural, a água, em vez de explicar o mundo só pelos mitos. A tradição diz que ele previu um eclipse em 585 a.C.",
+   "porque": "É tido como o primeiro filósofo: começa a busca de explicações racionais e naturais para o mundo, que daria origem à filosofia e à ciência.",
+   "areas": [
+    "filosofia",
+    "ciencias"
+   ],
+   "paises": [
+    "turquia",
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [
+    "socrates",
+    "aristoteles"
+   ],
+   "id": "pol-democracia",
+   "ano": -508,
+   "data": "508 a.C.",
+   "titulo": "A democracia em Atenas",
+   "texto": "As reformas de Clístenes organizam a democracia ateniense: os cidadãos votam diretamente as leis na assembleia.",
+   "porque": "É a origem da palavra e da ideia de democracia, embora excluísse mulheres, estrangeiros e escravizados.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [
+    "herodoto",
+    "tucidides"
+   ],
+   "id": "his-herodoto",
+   "ano": -430,
+   "data": "c. 430 a.C.",
+   "titulo": "Heródoto escreve as Histórias",
+   "texto": "Heródoto reúne relatos de viagem para explicar as guerras entre gregos e persas e preservar a memória dos grandes feitos.",
+   "porque": "Nasce a história como investigação, que compara versões e busca causas.",
+   "areas": [
+    "historia"
+   ],
+   "paises": [
+    "grecia",
+    "ira",
+    "egito"
+   ]
+  },
+  {
+   "aulas": [
+    "socrates",
+    "platao"
+   ],
+   "id": "fil-socrates",
+   "ano": -399,
+   "data": "399 a.C.",
+   "titulo": "Sócrates é condenado à morte",
+   "texto": "Um tribunal de 500 cidadãos atenienses condena Sócrates por impiedade e por corromper os jovens. Ele recusa fugir e bebe cicuta.",
+   "porque": "Virou o símbolo do pensador que prefere morrer a abandonar a busca da verdade, e levou Platão a escrever os diálogos que fundaram a filosofia ocidental.",
+   "areas": [
+    "filosofia",
+    "politica"
+   ],
+   "paises": [
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [
+    "platao",
+    "aristoteles"
+   ],
+   "id": "fil-academia",
+   "ano": -387,
+   "data": "c. 387 a.C.",
+   "titulo": "Platão funda a Academia",
+   "texto": "Em Atenas, Platão cria uma escola de filosofia e matemática que funcionou por séculos. Aristóteles estudou nela por cerca de vinte anos.",
+   "porque": "É considerada a primeira instituição de ensino superior do Ocidente; a palavra “academia” vem dela.",
+   "areas": [
+    "filosofia"
+   ],
+   "paises": [
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [
+    "epicteto",
+    "seneca"
+   ],
+   "id": "fil-estoa",
+   "ano": -300,
+   "data": "c. 300 a.C.",
+   "titulo": "Nasce o estoicismo",
+   "texto": "Zenão de Cítio ensina no Pórtico Pintado (Stoa Poikile) de Atenas, dando nome à escola estoica.",
+   "porque": "O estoicismo atravessou cinco séculos, chegou a Roma com Sêneca, Epicteto e o imperador Marco Aurélio, e é lido até hoje como filosofia de vida.",
+   "areas": [
+    "filosofia",
+    "psicologia"
+   ],
+   "paises": [
+    "grecia",
+    "italia"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "cie-eratostenes",
+   "ano": -240,
+   "data": "c. 240 a.C.",
+   "titulo": "Eratóstenes mede a Terra",
+   "texto": "Em Alexandria, Eratóstenes compara a sombra do Sol em duas cidades e calcula a circunferência da Terra com notável precisão.",
+   "porque": "Mostra o poder de combinar observação simples e geometria; também prova que os antigos sabiam que a Terra é redonda.",
+   "areas": [
+    "ciencias"
+   ],
+   "paises": [
+    "egito",
+    "grecia"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-476",
+   "ano": 476,
+   "data": "476",
+   "titulo": "Fim do Império Romano do Ocidente",
+   "texto": "O chefe germânico Odoacro depõe o último imperador do Ocidente, Rômulo Augusto.",
+   "porque": "Data usada tradicionalmente para separar a Antiguidade da Idade Média; o Império do Oriente continuou até 1453.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "italia"
+   ]
+  },
+  {
+   "aulas": [
+    "locke"
+   ],
+   "id": "pol-magna-carta",
+   "ano": 1215,
+   "data": "1215",
+   "titulo": "A Magna Carta",
+   "texto": "Barões ingleses obrigam o rei João a aceitar limites ao seu poder, incluindo que ninguém seria preso sem julgamento legal.",
+   "porque": "Virou símbolo de que até o governante está sujeito à lei, ideia retomada por Locke e pelas constituições modernas.",
+   "areas": [
+    "politica"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-1453",
+   "ano": 1453,
+   "data": "1453",
+   "titulo": "Queda de Constantinopla",
+   "texto": "O sultão otomano Mehmed II toma Constantinopla, capital do Império Bizantino.",
+   "porque": "Marco do fim da Idade Média; fechou rotas comerciais e incentivou os europeus a buscar caminhos marítimos para a Ásia.",
+   "areas": [
+    "historia",
+    "economia"
+   ],
+   "paises": [
+    "turquia"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-1492",
+   "ano": 1492,
+   "data": "1492",
+   "titulo": "Colombo chega à América",
+   "texto": "Financiado pelos reis da Espanha, Cristóvão Colombo chega às ilhas do Caribe em 12 de outubro, achando que estava na Ásia.",
+   "porque": "Começa a conquista europeia da América e o intercâmbio colombiano de plantas, animais e doenças, que mudou a alimentação e a população do mundo.",
+   "areas": [
+    "historia",
+    "economia",
+    "ciencias"
+   ],
+   "paises": [
+    "espanha",
+    "mexico",
+    "peru"
+   ]
+  },
+  {
+   "aulas": [
+    "sergio-buarque"
+   ],
+   "id": "his-1500",
+   "ano": 1500,
+   "data": "1500",
+   "titulo": "Cabral chega ao Brasil",
+   "texto": "Em 22 de abril, a frota de Pedro Álvares Cabral chega ao litoral do atual sul da Bahia.",
+   "porque": "Início da colonização portuguesa e do processo que formou o Brasil, com a violência contra os povos indígenas.",
+   "areas": [
+    "historia"
+   ],
+   "paises": [
+    "brasil",
+    "portugal"
+   ]
+  },
+  {
+   "aulas": [
+    "maquiavel"
+   ],
+   "id": "pol-principe",
+   "ano": 1513,
+   "data": "1513",
+   "titulo": "O príncipe",
+   "texto": "Exilado depois da volta dos Médici a Florença, Maquiavel escreve O príncipe, publicado em 1532.",
+   "porque": "Separa a política da moral e da religião e funda a ciência política moderna.",
+   "areas": [
+    "politica",
+    "filosofia"
+   ],
+   "paises": [
+    "italia"
+   ]
+  },
+  {
+   "aulas": [
+    "kuhn",
+    "galileu"
+   ],
+   "id": "cie-copernico",
+   "ano": 1543,
+   "data": "1543",
+   "titulo": "Copérnico põe o Sol no centro",
+   "texto": "No ano de sua morte, Nicolau Copérnico publica Sobre as revoluções das esferas celestes, propondo que a Terra gira em torno do Sol.",
+   "porque": "Começa a Revolução Científica; Kuhn a usou como exemplo de mudança de paradigma.",
+   "areas": [
+    "ciencias",
+    "filosofia"
+   ],
+   "paises": []
+  },
+  {
+   "aulas": [
+    "braudel"
+   ],
+   "id": "eco-potosi",
+   "ano": 1545,
+   "data": "1545",
+   "titulo": "A prata de Potosí",
+   "texto": "Os espanhóis descobrem a montanha de prata de Potosí, na atual Bolívia, explorada com trabalho indígena forçado.",
+   "porque": "A prata americana irrigou o comércio mundial, chegou à China e provocou a revolução dos preços na Europa.",
+   "areas": [
+    "economia",
+    "historia"
+   ],
+   "paises": [
+    "espanha",
+    "peru",
+    "china"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan",
+    "furtado"
+   ],
+   "id": "his-trafico",
+   "ano": 1550,
+   "data": "Séc. XVI–XIX",
+   "titulo": "O tráfico atlântico",
+   "texto": "Cerca de 12,5 milhões de africanos foram embarcados à força para as Américas, e cerca de 10,7 milhões sobreviveram à travessia, segundo o banco de dados Slave Voyages. Cerca de 4,8 milhões desembarcaram no Brasil.",
+   "porque": "A maior migração forçada da história moldou a economia, a população, a cultura e as desigualdades das Américas e da África.",
+   "areas": [
+    "historia",
+    "economia",
+    "sociologia"
+   ],
+   "paises": [
+    "brasil",
+    "angola",
+    "nigeria",
+    "portugal",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "braudel"
+   ],
+   "id": "eco-voc",
+   "ano": 1602,
+   "data": "1602",
+   "titulo": "A primeira bolsa moderna",
+   "texto": "Os holandeses criam a Companhia das Índias Orientais, com ações compradas por milhares de investidores e negociadas na bolsa de Amsterdã.",
+   "porque": "Nasce o modelo de empresa por ações e de mercado financeiro que domina a economia até hoje.",
+   "areas": [
+    "economia"
+   ],
+   "paises": [
+    "paises-baixos"
+   ]
+  },
+  {
+   "aulas": [
+    "galileu"
+   ],
+   "id": "cie-galileu",
+   "ano": 1610,
+   "data": "1610",
+   "titulo": "Galileu aponta o telescópio para o céu",
+   "texto": "Em O mensageiro das estrelas, Galileu descreve as montanhas da Lua e as luas de Júpiter.",
+   "porque": "As observações enfraqueceram o modelo de Aristóteles e Ptolomeu e mostraram o valor de instrumentos e experimentos.",
+   "areas": [
+    "ciencias"
+   ],
+   "paises": [
+    "italia"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "fil-descartes",
+   "ano": 1637,
+   "data": "1637",
+   "titulo": "“Penso, logo existo”",
+   "texto": "Descartes publica o Discurso do método, onde, depois de duvidar de tudo, encontra uma certeza: se penso, existo.",
+   "porque": "Marca o começo da filosofia moderna, centrada no sujeito e no método, e influenciou a ciência por séculos.",
+   "areas": [
+    "filosofia",
+    "ciencias"
+   ],
+   "paises": [
+    "franca",
+    "paises-baixos"
+   ]
+  },
+  {
+   "aulas": [
+    "hobbes"
+   ],
+   "id": "pol-leviata",
+   "ano": 1651,
+   "data": "1651",
+   "titulo": "O Leviatã",
+   "texto": "Depois da guerra civil inglesa e da execução de Carlos I, Hobbes publica o Leviatã, defendendo um soberano forte como única saída para a guerra de todos contra todos.",
+   "porque": "Inaugura a teoria do contrato social, que Locke e Rousseau responderiam.",
+   "areas": [
+    "politica",
+    "filosofia"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "kuhn"
+   ],
+   "id": "cie-newton",
+   "ano": 1687,
+   "data": "1687",
+   "titulo": "Os Principia de Newton",
+   "texto": "Isaac Newton publica as leis do movimento e da gravitação universal, que explicam com as mesmas equações a queda de uma maçã e o movimento dos planetas.",
+   "porque": "A física newtoniana foi o paradigma da ciência por mais de dois séculos.",
+   "areas": [
+    "ciencias",
+    "filosofia"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "thompson",
+    "marx",
+    "smith"
+   ],
+   "id": "soc-industrial",
+   "ano": 1760,
+   "data": "c. 1760–1840",
+   "titulo": "A Revolução Industrial",
+   "texto": "Na Grã-Bretanha, máquinas a vapor, fábricas têxteis e ferrovias transformam a produção. Camponeses viram operários urbanos, com jornadas de até 14 horas e trabalho infantil.",
+   "porque": "Criou a sociedade industrial, a classe operária e as cidades modernas; foi para explicar essa transformação que a sociologia nasceu.",
+   "areas": [
+    "sociologia",
+    "economia",
+    "historia"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "smith"
+   ],
+   "id": "eco-riqueza",
+   "ano": 1776,
+   "data": "1776",
+   "titulo": "A riqueza das nações",
+   "texto": "Adam Smith publica A riqueza das nações, explicando a riqueza pela divisão do trabalho e pelos mercados.",
+   "porque": "Funda a economia política moderna.",
+   "areas": [
+    "economia",
+    "filosofia"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "locke",
+    "tocqueville"
+   ],
+   "id": "pol-1776",
+   "ano": 1776,
+   "data": "1776",
+   "titulo": "A independência dos Estados Unidos",
+   "texto": "As treze colônias declaram independência com base em direitos naturais e no governo por consentimento, ideias de Locke.",
+   "porque": "Criou a primeira república constitucional moderna e inspirou independências nas Américas, inclusive a Inconfidência Mineira.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "estados-unidos",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "kant"
+   ],
+   "id": "fil-esclarecimento",
+   "ano": 1784,
+   "data": "1784",
+   "titulo": "“Ouse saber!”",
+   "texto": "Kant publica “Resposta à pergunta: o que é o Esclarecimento?”, definindo o Iluminismo como a saída da menoridade, a incapacidade de pensar por si.",
+   "porque": "Resume o espírito do Iluminismo, que inspirou a Revolução Francesa, a ciência moderna e a ideia de autonomia.",
+   "areas": [
+    "filosofia",
+    "politica"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "rousseau",
+    "tocqueville",
+    "hobsbawm"
+   ],
+   "id": "pol-1789",
+   "ano": 1789,
+   "data": "1789",
+   "titulo": "A Revolução Francesa",
+   "texto": "Queda da Bastilha em 14 de julho e Declaração dos Direitos do Homem e do Cidadão em agosto.",
+   "porque": "Criou o vocabulário político moderno (cidadão, nação, direita e esquerda, direitos do homem) e espalhou o fim dos privilégios de nascimento.",
+   "areas": [
+    "politica",
+    "historia",
+    "filosofia"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "hobsbawm"
+   ],
+   "id": "his-haiti",
+   "ano": 1804,
+   "data": "1804",
+   "titulo": "Independência do Haiti",
+   "texto": "Depois de uma revolução iniciada em 1791, ex-escravizados declaram a independência de Saint-Domingue, que passa a se chamar Haiti.",
+   "porque": "Primeira república negra e primeiro país a abolir a escravidão de forma permanente; aterrorizou as elites escravistas das Américas.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "haiti",
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "sergio-buarque"
+   ],
+   "id": "his-1822",
+   "ano": 1822,
+   "data": "1822",
+   "titulo": "Independência do Brasil",
+   "texto": "Em 7 de setembro, D. Pedro proclama a independência. O Brasil vira império e mantém a escravidão e a unidade territorial.",
+   "porque": "Uma independência feita “de cima”, pela própria família real, sem rupturas sociais profundas, o que marcaria a história do país.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "brasil",
+    "portugal"
+   ]
+  },
+  {
+   "aulas": [
+    "marx"
+   ],
+   "id": "soc-manifesto",
+   "ano": 1848,
+   "data": "1848",
+   "titulo": "O Manifesto Comunista",
+   "texto": "Marx e Engels publicam em Londres o Manifesto, semanas antes da onda de revoluções que atingiu a Europa em 1848.",
+   "porque": "Um dos textos políticos mais lidos da história; deu origem ao movimento socialista e comunista internacional.",
+   "areas": [
+    "sociologia",
+    "politica",
+    "economia"
+   ],
+   "paises": [
+    "alemanha",
+    "reino-unido",
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "darwin"
+   ],
+   "id": "cie-darwin",
+   "ano": 1859,
+   "data": "1859",
+   "titulo": "A origem das espécies",
+   "texto": "Darwin publica sua teoria da evolução por seleção natural, depois de anos de pesquisa e de receber a carta de Wallace.",
+   "porque": "Mudou a biologia e a visão do lugar do ser humano na natureza.",
+   "areas": [
+    "ciencias",
+    "filosofia"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "marx"
+   ],
+   "id": "eco-capital",
+   "ano": 1867,
+   "data": "1867",
+   "titulo": "O capital",
+   "texto": "Marx publica o primeiro volume de O capital, sobre a origem do lucro e as tendências do capitalismo.",
+   "porque": "A crítica mais influente do capitalismo, base de movimentos e governos no século XX.",
+   "areas": [
+    "economia",
+    "sociologia"
+   ],
+   "paises": [
+    "alemanha",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "james"
+   ],
+   "id": "psi-wundt",
+   "ano": 1879,
+   "data": "1879",
+   "titulo": "O primeiro laboratório de psicologia",
+   "texto": "Wilhelm Wundt abre em Leipzig um laboratório para estudar a mente com experimentos, medindo tempos de reação e sensações.",
+   "porque": "É considerado o nascimento da psicologia como ciência separada da filosofia.",
+   "areas": [
+    "psicologia",
+    "ciencias"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "nietzsche"
+   ],
+   "id": "fil-deus-morto",
+   "ano": 1882,
+   "data": "1882",
+   "titulo": "“Deus está morto”",
+   "texto": "Em A Gaia Ciência, Nietzsche põe na boca de um louco o anúncio de que “Deus está morto, e nós o matamos”.",
+   "porque": "Diagnóstico da crise dos valores na modernidade, que influenciou o existencialismo, a psicanálise e a filosofia do século XX.",
+   "areas": [
+    "filosofia",
+    "sociologia"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan"
+   ],
+   "id": "his-1888",
+   "ano": 1888,
+   "data": "1888",
+   "titulo": "A Lei Áurea",
+   "texto": "Em 13 de maio, a princesa Isabel assina a lei que extingue a escravidão no Brasil, depois de décadas de luta abolicionista, fugas e revoltas de escravizados.",
+   "porque": "O Brasil foi o último país das Américas a abolir a escravidão, e o fez sem dar terra, escola ou indenização aos libertos.",
+   "areas": [
+    "historia",
+    "sociologia",
+    "economia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "james"
+   ],
+   "id": "psi-principios",
+   "ano": 1890,
+   "data": "1890",
+   "titulo": "Princípios de psicologia",
+   "texto": "William James publica, depois de doze anos de trabalho, os dois volumes dos Princípios de psicologia.",
+   "porque": "Fundou a psicologia nos EUA, com ideias como o fluxo de consciência e o poder do hábito.",
+   "areas": [
+    "psicologia",
+    "filosofia"
+   ],
+   "paises": [
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [
+    "durkheim"
+   ],
+   "id": "soc-suicidio",
+   "ano": 1897,
+   "data": "1897",
+   "titulo": "O suicídio, de Durkheim",
+   "texto": "Durkheim usa estatísticas de vários países europeus para mostrar que as taxas de suicídio variam conforme a integração e a regulação sociais.",
+   "porque": "É um dos primeiros grandes estudos empíricos da sociologia e mostrou que até o ato mais íntimo tem causas sociais.",
+   "areas": [
+    "sociologia",
+    "psicologia"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "curie"
+   ],
+   "id": "cie-curie",
+   "ano": 1898,
+   "data": "1898",
+   "titulo": "Polônio e rádio",
+   "texto": "Marie e Pierre Curie anunciam a descoberta de dois novos elementos radioativos, o polônio e o rádio.",
+   "porque": "Abriu o estudo do átomo, a radioterapia e, mais tarde, a energia e as armas nucleares.",
+   "areas": [
+    "ciencias"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "freud"
+   ],
+   "id": "psi-sonhos",
+   "ano": 1900,
+   "data": "1899–1900",
+   "titulo": "A interpretação dos sonhos",
+   "texto": "Freud publica o livro que apresenta o inconsciente e a psicanálise. Vendeu poucas centenas de exemplares nos primeiros anos.",
+   "porque": "Mudou a forma como o Ocidente pensa a mente, a sexualidade e a cultura, muito além da psicologia.",
+   "areas": [
+    "psicologia",
+    "filosofia"
+   ],
+   "paises": []
+  },
+  {
+   "aulas": [
+    "skinner"
+   ],
+   "id": "psi-pavlov",
+   "ano": 1904,
+   "data": "1904",
+   "titulo": "Pavlov e o reflexo condicionado",
+   "texto": "O fisiologista russo Ivan Pavlov ganha o Nobel por estudos da digestão, nos quais descobriu que cães passavam a salivar com estímulos associados à comida.",
+   "porque": "O condicionamento clássico abriu caminho para o behaviorismo de Watson e Skinner.",
+   "areas": [
+    "psicologia",
+    "ciencias"
+   ],
+   "paises": [
+    "russia"
+   ]
+  },
+  {
+   "aulas": [
+    "weber"
+   ],
+   "id": "soc-etica",
+   "ano": 1905,
+   "data": "1904–1905",
+   "titulo": "A ética protestante",
+   "texto": "Weber publica A ética protestante e o espírito do capitalismo, ligando a disciplina religiosa calvinista à acumulação capitalista.",
+   "porque": "Mostrou que ideias e crenças também moldam a economia, em diálogo crítico com Marx.",
+   "areas": [
+    "sociologia",
+    "economia"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "hobsbawm",
+    "keynes",
+    "bloch"
+   ],
+   "id": "his-1914",
+   "ano": 1914,
+   "data": "1914–1918",
+   "titulo": "A Primeira Guerra Mundial",
+   "texto": "Uma guerra entre as potências europeias, com trincheiras, metralhadoras e gás, mata cerca de 17 milhões de pessoas entre soldados e civis.",
+   "porque": "Destruiu quatro impérios (alemão, austro-húngaro, russo e otomano), abriu caminho para a Revolução Russa e o fascismo, e começou o “breve século XX”.",
+   "areas": [
+    "historia",
+    "politica",
+    "economia"
+   ],
+   "paises": [
+    "alemanha",
+    "franca",
+    "reino-unido",
+    "russia",
+    "turquia"
+   ]
+  },
+  {
+   "aulas": [
+    "popper"
+   ],
+   "id": "cie-sobral",
+   "ano": 1919,
+   "data": "1919",
+   "titulo": "O eclipse de Sobral",
+   "texto": "Expedições britânicas fotografam um eclipse solar em Sobral, no Ceará, e na ilha do Príncipe, na África, e medem a curvatura da luz das estrelas prevista por Einstein.",
+   "porque": "Ajudou a confirmar a relatividade geral e é o exemplo clássico de Popper de teoria que arrisca uma previsão.",
+   "areas": [
+    "ciencias",
+    "filosofia"
+   ],
+   "paises": [
+    "brasil",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "cie-penicilina",
+   "ano": 1928,
+   "data": "1928",
+   "titulo": "A penicilina",
+   "texto": "Alexander Fleming percebe que um mofo havia matado bactérias numa placa esquecida em seu laboratório em Londres. A penicilina só foi produzida em massa nos anos 1940.",
+   "porque": "Os antibióticos salvaram centenas de milhões de vidas; mostram também o papel do acaso bem observado na ciência.",
+   "areas": [
+    "ciencias"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "keynes",
+    "furtado"
+   ],
+   "id": "eco-1929",
+   "ano": 1929,
+   "data": "1929",
+   "titulo": "A Grande Depressão",
+   "texto": "Em outubro, a bolsa de Nova York desaba. Bancos quebram, o comércio mundial cai e o desemprego passa de 20% nos EUA. No Brasil, o preço do café despenca.",
+   "porque": "Levou à revolução keynesiana, ao New Deal e, no Brasil, ao fim da República Velha e ao início da industrialização.",
+   "areas": [
+    "economia",
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "estados-unidos",
+    "brasil",
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "arendt"
+   ],
+   "id": "pol-1933",
+   "ano": 1933,
+   "data": "1933",
+   "titulo": "Hitler chega ao poder",
+   "texto": "Nomeado chanceler em janeiro, Hitler usa o incêndio do Parlamento e leis de emergência para destruir a democracia alemã em poucos meses.",
+   "porque": "Mostra que uma democracia pode ser destruída por dentro, com meios legais; é o caso central nos estudos sobre totalitarismo.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan",
+    "sergio-buarque"
+   ],
+   "id": "soc-casa-grande",
+   "ano": 1933,
+   "data": "1933",
+   "titulo": "Casa-grande & senzala",
+   "texto": "Gilberto Freyre publica Casa-grande & senzala, valorizando a mistura entre portugueses, indígenas e africanos na formação do Brasil.",
+   "porque": "Mudou a forma de ver a contribuição africana, mas também ajudou a difundir a ideia de uma convivência racial harmoniosa, que Florestan depois chamaria de mito.",
+   "areas": [
+    "sociologia",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "vigotski",
+    "piaget"
+   ],
+   "id": "psi-vigotski",
+   "ano": 1934,
+   "data": "1934",
+   "titulo": "Pensamento e linguagem",
+   "texto": "Publicado no ano da morte de Vigotski, o livro mostra como a linguagem e os outros formam o pensamento. Logo depois, sua obra é censurada na URSS.",
+   "porque": "Redescoberto no Ocidente nos anos 1960, mudou a pedagogia com a ideia de zona de desenvolvimento proximal.",
+   "areas": [
+    "psicologia",
+    "sociologia"
+   ],
+   "paises": [
+    "russia"
+   ]
+  },
+  {
+   "aulas": [
+    "camus"
+   ],
+   "id": "fil-sisifo",
+   "ano": 1942,
+   "data": "1942",
+   "titulo": "O mito de Sísifo",
+   "texto": "Na França ocupada pelos nazistas, Camus publica O estrangeiro e O mito de Sísifo, sobre o absurdo da existência.",
+   "porque": "Junto com Sartre e Beauvoir, colocou o existencialismo no centro da cultura do pós-guerra.",
+   "areas": [
+    "filosofia"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "keynes"
+   ],
+   "id": "eco-bretton",
+   "ano": 1944,
+   "data": "1944",
+   "titulo": "Bretton Woods",
+   "texto": "Numa conferência nos EUA, 44 países criam o FMI e o Banco Mundial e um sistema de câmbio ligado ao dólar. Keynes liderou a delegação britânica.",
+   "porque": "Organizou a economia mundial do pós-guerra e fez do dólar a moeda central do mundo.",
+   "areas": [
+    "economia",
+    "politica"
+   ],
+   "paises": [
+    "estados-unidos",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "feynman"
+   ],
+   "id": "cie-bomba",
+   "ano": 1945,
+   "data": "1945",
+   "titulo": "A bomba atômica",
+   "texto": "O Projeto Manhattan testa a primeira bomba atômica no deserto do Novo México em julho; em agosto, duas bombas destroem Hiroshima e Nagasaki.",
+   "porque": "A ciência passa a ter poder de destruir a humanidade, e nasce o debate sobre a responsabilidade dos cientistas.",
+   "areas": [
+    "ciencias",
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "estados-unidos",
+    "japao"
+   ]
+  },
+  {
+   "aulas": [
+    "arendt",
+    "frankl",
+    "bloch"
+   ],
+   "id": "his-1945",
+   "ano": 1945,
+   "data": "1939–1945",
+   "titulo": "A Segunda Guerra Mundial",
+   "texto": "A guerra mais mortal da história, com cerca de 70 a 85 milhões de mortos, inclui o Holocausto e termina com as bombas atômicas sobre o Japão.",
+   "porque": "Levou à criação da ONU, à Declaração Universal dos Direitos Humanos, à Guerra Fria e à descolonização da Ásia e da África.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "alemanha",
+    "russia",
+    "estados-unidos",
+    "japao",
+    "reino-unido",
+    "franca",
+    "italia",
+    "china"
+   ]
+  },
+  {
+   "aulas": [
+    "frankl"
+   ],
+   "id": "psi-frankl",
+   "ano": 1946,
+   "data": "1946",
+   "titulo": "Em busca de sentido",
+   "texto": "Libertado dos campos nazistas, Viktor Frankl dita em nove dias o relato de sua experiência e as bases da logoterapia.",
+   "porque": "Um dos livros mais lidos do século XX, que colocou a busca de sentido no centro da psicologia.",
+   "areas": [
+    "psicologia",
+    "filosofia"
+   ],
+   "paises": [
+    "alemanha"
+   ]
+  },
+  {
+   "aulas": [
+    "bobbio",
+    "arendt"
+   ],
+   "id": "pol-1948",
+   "ano": 1948,
+   "data": "1948",
+   "titulo": "Declaração Universal dos Direitos Humanos",
+   "texto": "A Assembleia Geral da ONU aprova, em 10 de dezembro, a Declaração Universal dos Direitos Humanos, depois dos horrores da Segunda Guerra.",
+   "porque": "Pela primeira vez, direitos foram proclamados como de todos os seres humanos, em qualquer país; é a base do direito internacional dos direitos humanos.",
+   "areas": [
+    "politica",
+    "filosofia"
+   ],
+   "paises": []
+  },
+  {
+   "aulas": [
+    "furtado"
+   ],
+   "id": "eco-cepal",
+   "ano": 1949,
+   "data": "1949",
+   "titulo": "A Cepal e a teoria do subdesenvolvimento",
+   "texto": "Na Cepal, em Santiago, Raúl Prebisch publica o estudo que explica a desvantagem dos países que exportam produtos primários. Celso Furtado entra para a equipe.",
+   "porque": "Criou um pensamento econômico latino-americano próprio, que orientou a industrialização da região.",
+   "areas": [
+    "economia"
+   ],
+   "paises": [
+    "brasil",
+    "argentina"
+   ]
+  },
+  {
+   "aulas": [
+    "beauvoir"
+   ],
+   "id": "fil-segundo-sexo",
+   "ano": 1949,
+   "data": "1949",
+   "titulo": "O segundo sexo",
+   "texto": "Simone de Beauvoir publica O segundo sexo, com a frase “ninguém nasce mulher: torna-se mulher”. O livro entra no índice de livros proibidos do Vaticano.",
+   "porque": "Tornou-se a base teórica do feminismo da segunda metade do século XX e do debate sobre gênero como construção social.",
+   "areas": [
+    "filosofia",
+    "sociologia",
+    "politica"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan"
+   ],
+   "id": "soc-unesco",
+   "ano": 1951,
+   "data": "1951–1952",
+   "titulo": "A pesquisa da UNESCO sobre raça no Brasil",
+   "texto": "A UNESCO financia pesquisas sobre relações raciais no Brasil, esperando mostrar um exemplo de harmonia ao mundo do pós-guerra. Pesquisadores como Florestan Fernandes e Roger Bastide encontram o contrário: discriminação persistente.",
+   "porque": "Foi o começo da crítica científica ao mito da democracia racial.",
+   "areas": [
+    "sociologia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "darwin",
+    "curie"
+   ],
+   "id": "cie-dna",
+   "ano": 1953,
+   "data": "1953",
+   "titulo": "A dupla hélice do DNA",
+   "texto": "James Watson e Francis Crick descrevem a estrutura do DNA, usando uma imagem de raio X obtida por Rosalind Franklin e Raymond Gosling, sem que ela soubesse.",
+   "porque": "Explicou como a herança genética é copiada e fundou a biologia molecular; o caso de Franklin é exemplo do apagamento de mulheres na ciência.",
+   "areas": [
+    "ciencias"
+   ],
+   "paises": [
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [
+    "mills"
+   ],
+   "id": "soc-imaginacao",
+   "ano": 1959,
+   "data": "1959",
+   "titulo": "A imaginação sociológica",
+   "texto": "C. Wright Mills publica o livro que liga inquietações pessoais a questões públicas.",
+   "porque": "Tornou-se a introdução mais famosa ao modo sociológico de pensar.",
+   "areas": [
+    "sociologia"
+   ],
+   "paises": [
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [
+    "arendt",
+    "skinner"
+   ],
+   "id": "psi-milgram",
+   "ano": 1961,
+   "data": "1961",
+   "titulo": "O experimento de Milgram",
+   "texto": "Na Universidade Yale, Stanley Milgram mostra que cerca de dois terços dos participantes aplicavam o que acreditavam ser choques elétricos fortíssimos em outra pessoa, só porque um pesquisador mandava.",
+   "porque": "Mostrou o poder da obediência à autoridade, no mesmo ano do julgamento de Eichmann; também gerou regras éticas mais rígidas para pesquisa com pessoas.",
+   "areas": [
+    "psicologia",
+    "politica"
+   ],
+   "paises": [
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan",
+    "furtado"
+   ],
+   "id": "pol-1964",
+   "ano": 1964,
+   "data": "1964",
+   "titulo": "O golpe militar no Brasil",
+   "texto": "Em 31 de março e 1º de abril, militares com apoio civil derrubam o presidente João Goulart. A ditadura dura 21 anos.",
+   "porque": "Inaugurou uma série de ditaduras militares na América do Sul no contexto da Guerra Fria.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "brasil",
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [
+    "sagan"
+   ],
+   "id": "cie-lua",
+   "ano": 1969,
+   "data": "1969",
+   "titulo": "O ser humano na Lua",
+   "texto": "Em 20 de julho, a missão Apollo 11 pousa na Lua, e Neil Armstrong e Buzz Aldrin caminham na superfície.",
+   "porque": "Auge da corrida espacial da Guerra Fria e símbolo do que a ciência e a engenharia podem alcançar.",
+   "areas": [
+    "ciencias",
+    "politica"
+   ],
+   "paises": [
+    "estados-unidos",
+    "russia"
+   ]
+  },
+  {
+   "aulas": [
+    "bourdieu"
+   ],
+   "id": "soc-reproducao",
+   "ano": 1970,
+   "data": "1970",
+   "titulo": "A reprodução",
+   "texto": "Bourdieu e Passeron mostram como a escola francesa transforma desigualdades sociais em desigualdades de desempenho que parecem mérito.",
+   "porque": "Mudou o debate sobre educação e meritocracia no mundo inteiro.",
+   "areas": [
+    "sociologia",
+    "politica"
+   ],
+   "paises": [
+    "franca"
+   ]
+  },
+  {
+   "aulas": [
+    "kahneman"
+   ],
+   "id": "psi-heuristicas",
+   "ano": 1974,
+   "data": "1974",
+   "titulo": "Heurísticas e vieses",
+   "texto": "Tversky e Kahneman publicam na revista Science o artigo sobre os atalhos mentais que levam a erros previsíveis de julgamento.",
+   "porque": "Fundou a economia comportamental e mudou a forma como governos e empresas pensam decisões humanas.",
+   "areas": [
+    "psicologia",
+    "economia"
+   ],
+   "paises": []
+  },
+  {
+   "aulas": [
+    "bobbio"
+   ],
+   "id": "pol-1988",
+   "ano": 1988,
+   "data": "1988",
+   "titulo": "A Constituição Cidadã",
+   "texto": "Em 5 de outubro, é promulgada a Constituição brasileira, depois de mais de um ano de debates com participação popular.",
+   "porque": "Criou o SUS, ampliou direitos sociais e tornou o racismo crime inafiançável; é a constituição mais duradoura da República democrática.",
+   "areas": [
+    "politica",
+    "sociologia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "hayek",
+    "hobsbawm"
+   ],
+   "id": "pol-1989",
+   "ano": 1989,
+   "data": "1989",
+   "titulo": "A queda do Muro de Berlim",
+   "texto": "Em 9 de novembro, alemães orientais atravessam e derrubam o muro que dividia Berlim desde 1961.",
+   "porque": "Símbolo do fim da Guerra Fria e da onda de democratização no Leste Europeu.",
+   "areas": [
+    "politica",
+    "historia",
+    "economia"
+   ],
+   "paises": [
+    "alemanha",
+    "russia"
+   ]
+  },
+  {
+   "aulas": [
+    "sagan"
+   ],
+   "id": "cie-ponto-azul",
+   "ano": 1990,
+   "data": "1990",
+   "titulo": "O pálido ponto azul",
+   "texto": "A pedido de Carl Sagan, a sonda Voyager 1, a cerca de 6 bilhões de quilômetros, fotografa a Terra, que aparece como um ponto de menos de um pixel.",
+   "porque": "Virou símbolo da fragilidade do planeta e da humildade diante do universo.",
+   "areas": [
+    "ciencias",
+    "filosofia"
+   ],
+   "paises": [
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "eco-real",
+   "ano": 1994,
+   "data": "1994",
+   "titulo": "O Plano Real",
+   "texto": "Depois de vários planos fracassados e de uma inflação de mais de 2.000% em 1993, o Brasil cria a URV e depois o real, que estabiliza os preços.",
+   "porque": "Acabou com décadas de inflação alta, que corroía principalmente a renda dos mais pobres.",
+   "areas": [
+    "economia",
+    "politica"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "goffman"
+   ],
+   "id": "psi-reforma",
+   "ano": 2001,
+   "data": "2001",
+   "titulo": "A reforma psiquiátrica no Brasil",
+   "texto": "A Lei 10.216 garante direitos às pessoas com transtornos mentais e redireciona o cuidado dos manicômios para serviços abertos, como os CAPS.",
+   "porque": "Concretizou no Brasil a crítica às instituições totais, como as que Goffman descreveu.",
+   "areas": [
+    "psicologia",
+    "sociologia",
+    "politica"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "keynes",
+    "hayek",
+    "kahneman"
+   ],
+   "id": "eco-2008",
+   "ano": 2008,
+   "data": "2008",
+   "titulo": "A crise financeira global",
+   "texto": "O colapso do mercado de hipotecas americano leva à quebra do banco Lehman Brothers em setembro e a uma crise mundial.",
+   "porque": "A pior crise desde 1929; trouxe de volta as ideias de Keynes e o debate sobre a regulação dos mercados.",
+   "areas": [
+    "economia",
+    "politica"
+   ],
+   "paises": [
+    "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [
+    "florestan",
+    "bourdieu",
+    "rawls"
+   ],
+   "id": "soc-cotas",
+   "ano": 2012,
+   "data": "2012",
+   "titulo": "A Lei de Cotas",
+   "texto": "O Brasil aprova a lei que reserva vagas nas universidades e institutos federais para estudantes de escola pública, com subcotas para pretos, pardos e indígenas e para baixa renda.",
+   "porque": "Uma das maiores políticas de ação afirmativa do mundo; estudos mostram que mudou o perfil dos estudantes das federais.",
+   "areas": [
+    "sociologia",
+    "politica"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "kahneman",
+    "popper",
+    "feynman"
+   ],
+   "id": "psi-replicacao",
+   "ano": 2015,
+   "data": "2015",
+   "titulo": "A crise de replicação",
+   "texto": "Um projeto com 270 pesquisadores tenta repetir 100 estudos publicados de psicologia e confirma os resultados de apenas cerca de 36% deles.",
+   "porque": "Mostrou que muitos achados famosos eram frágeis e levou a práticas mais rigorosas, como registrar o método antes de coletar os dados.",
+   "areas": [
+    "psicologia",
+    "ciencias"
+   ],
+   "paises": []
+  }
+ ]
+}

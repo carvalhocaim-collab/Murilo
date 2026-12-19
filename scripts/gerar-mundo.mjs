@@ -1,0 +1,40 @@
+// Lê conteudo/paises/*.json e conteudo/marcos/*.json e gera src/conteudo/mundo.json.
+// Os cartões de cada país recebem ids estáveis (g.<país>-<n>) para entrar nas revisões.
+// Rode com: npm run conteudo
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
+const ler = (pasta) =>
+  readdirSync(join(raiz, pasta)).filter((f) => f.endsWith('.json')).sort()
+    .map((f) => ({ f, d: JSON.parse(readFileSync(join(raiz, pasta, f), 'utf8')) }));
+
+const aulas = new Set(JSON.parse(readFileSync(join(raiz, 'src/conteudo/aulas.json'), 'utf8')).map((a) => a.id));
+const areas = new Set(JSON.parse(readFileSync(join(raiz, 'src/conteudo/biblioteca.json'), 'utf8')).areas.map((a) => a.id));
+
+const paises = ler('conteudo/paises').map(({ f, d }) => {
+  for (const k of ['id', 'codigo', 'nome', 'continente', 'resumo', 'porque', 'linha', 'conexoes', 'aulas', 'cartoes'])
+    if (d[k] === undefined) throw new Error(`${f}: falta "${k}"`);
+  for (const a of d.aulas) if (!aulas.has(a)) throw new Error(`${f}: aula desconhecida ${a}`);
+  for (const c of d.conexoes) if (!areas.has(c.area)) throw new Error(`${f}: área desconhecida ${c.area}`);
+  d.cartoes = d.cartoes.map((c, i) => ({ id: `g.${d.id}-${i + 1}`, modulo: `pais:${d.id}`, nivel: c.nivel ?? 1, frente: c.frente, verso: c.verso }));
+  return d;
+});
+const idsPaises = new Set(paises.map((p) => p.id));
+
+const marcos = ler('conteudo/marcos').flatMap(({ f, d }) =>
+  d.map((m) => {
+    for (const k of ['id', 'ano', 'data', 'titulo', 'texto', 'porque', 'areas', 'paises'])
+      if (m[k] === undefined) throw new Error(`${f}/${m.id}: falta "${k}"`);
+    for (const a of m.areas) if (!areas.has(a)) throw new Error(`${f}/${m.id}: área ${a}`);
+    for (const a of m.aulas ?? []) if (!aulas.has(a)) throw new Error(`${f}/${m.id}: aula ${a}`);
+    for (const p of m.paises) if (!idsPaises.has(p)) throw new Error(`${f}/${m.id}: país sem página ${p}`);
+    return { aulas: [], ...m };
+  }),
+).sort((a, b) => a.ano - b.ano);
+const ids = marcos.map((m) => m.id);
+if (new Set(ids).size !== ids.length) throw new Error('Marco repetido');
+
+writeFileSync(join(raiz, 'src/conteudo/mundo.json'), JSON.stringify({ paises, marcos }, null, 1) + '\n');
+console.log(`${paises.length} países, ${marcos.length} marcos, ${paises.reduce((s, p) => s + p.cartoes.length, 0)} cartões de países`);

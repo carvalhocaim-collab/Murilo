@@ -1,0 +1,36 @@
+{
+  "id": "russia",
+  "codigo": "643",
+  "nome": "Rússia",
+  "continente": "Europa e Ásia",
+  "resumo": "O maior país do mundo em território, entre a Europa e a Ásia. Foi um império governado por czares, depois o centro da União Soviética, o primeiro Estado socialista, e uma das duas superpotências da Guerra Fria.",
+  "porque": [
+    "A Revolução Russa de 1917 criou o primeiro Estado que se dizia socialista e influenciou movimentos e governos em todo o século XX.",
+    "A União Soviética perdeu cerca de 27 milhões de pessoas na Segunda Guerra e teve papel decisivo na derrota da Alemanha nazista.",
+    "A rivalidade entre EUA e URSS na Guerra Fria (1947–1991) dividiu o mundo, levou à corrida espacial e ao risco de guerra nuclear."
+  ],
+  "linha": [
+    { "ano": "1547", "titulo": "Os czares", "texto": "Ivã IV, o Terrível, é coroado o primeiro czar. O império se expande pela Sibéria até o Pacífico." },
+    { "ano": "1861", "titulo": "Fim da servidão", "texto": "O czar Alexandre II liberta cerca de 23 milhões de servos, camponeses presos à terra dos senhores, mas eles precisam pagar pela terra por décadas." },
+    { "ano": "1917", "titulo": "Revolução Russa", "texto": "Em fevereiro, o czar é derrubado. Em outubro, os bolcheviques, liderados por Lenin, tomam o poder. Segue-se uma guerra civil até 1922, quando nasce a União Soviética." },
+    { "ano": "1928–1953", "titulo": "Stálin", "texto": "Josef Stálin industrializa o país à força, coletiviza a agricultura (o que provoca fomes, como o Holodomor na Ucrânia, 1932–1933) e manda milhões de pessoas para os campos de trabalho forçado, os gulags." },
+    { "ano": "1941–1945", "titulo": "A Grande Guerra Patriótica", "texto": "A Alemanha invade a URSS em 1941. A vitória soviética em Stalingrado (1943) vira o rumo da guerra, e o Exército Vermelho chega a Berlim em 1945." },
+    { "ano": "1957–1961", "titulo": "Corrida espacial", "texto": "A URSS lança o Sputnik (1957), primeiro satélite artificial, e Iúri Gagárin se torna o primeiro ser humano no espaço (1961)." },
+    { "ano": "1962", "titulo": "Crise dos mísseis", "texto": "A instalação de mísseis soviéticos em Cuba deixa o mundo à beira de uma guerra nuclear por treze dias." },
+    { "ano": "1991", "titulo": "Fim da União Soviética", "texto": "Depois das reformas de Mikhail Gorbatchov e da queda dos regimes comunistas do Leste Europeu, a URSS se dissolve em quinze países independentes." }
+  ],
+  "conexoes": [
+    { "area": "psicologia", "texto": "Vigotski criou sua teoria do desenvolvimento nos primeiros anos da União Soviética, e sua obra foi censurada sob Stálin." },
+    { "area": "politica", "texto": "Arendt estudou o stalinismo, junto com o nazismo, como um dos dois casos de totalitarismo." },
+    { "area": "economia", "texto": "A economia planificada soviética foi o grande alvo das críticas de Hayek ao planejamento central." },
+    { "area": "historia", "texto": "Hobsbawm, comunista, chamou o período 1914–1991 de Era dos Extremos, que começa e termina com a história soviética." }
+  ],
+  "aulas": ["vigotski", "arendt", "hayek", "hobsbawm", "marx"],
+  "leia": "Eric Hobsbawm, A era dos extremos, capítulos sobre a revolução e a Guerra Fria (nível 2).",
+  "cartoes": [
+    { "frente": "O que aconteceu na Rússia em outubro de 1917?", "verso": "Os bolcheviques, liderados por Lenin, tomaram o poder." },
+    { "frente": "O que eram os gulags?", "verso": "Campos de trabalho forçado para onde Stálin mandou milhões de pessoas." },
+    { "frente": "Qual a importância de Stalingrado?", "verso": "A vitória soviética em 1943 virou o rumo da Segunda Guerra contra a Alemanha." },
+    { "frente": "Quem foi o primeiro ser humano no espaço?", "verso": "Iúri Gagárin, soviético, em 1961." }
+  ]
+}

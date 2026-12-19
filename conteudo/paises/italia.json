@@ -1,0 +1,36 @@
+{
+  "id": "italia",
+  "codigo": "380",
+  "nome": "Itália",
+  "continente": "Europa",
+  "resumo": "Centro do Império Romano e da Igreja Católica, berço do Renascimento e do primeiro banco moderno. Só se unificou como país em 1861. No século XX, foi o primeiro país a ter um regime fascista, com Mussolini.",
+  "porque": [
+    "O direito romano é a base do sistema jurídico de grande parte do mundo, inclusive do Brasil, e o latim deu origem ao português, ao espanhol, ao francês e ao italiano.",
+    "O Renascimento, nascido em cidades como Florença, recuperou a cultura greco-romana e transformou a arte, a ciência e a ideia de ser humano.",
+    "O fascismo italiano criou um modelo de ditadura nacionalista de massas imitado em vários países, inclusive em movimentos no Brasil."
+  ],
+  "linha": [
+    { "ano": "753 a.C.", "titulo": "Fundação de Roma", "texto": "Data lendária da fundação de Roma. A cidade passa por monarquia, república (a partir de 509 a.C.) e império." },
+    { "ano": "27 a.C.", "titulo": "O Império Romano", "texto": "Otávio Augusto se torna o primeiro imperador. No auge, o império ia da Grã-Bretanha ao Egito e unia o Mediterrâneo sob as mesmas leis e estradas." },
+    { "ano": "476", "titulo": "Queda do Império do Ocidente", "texto": "O último imperador romano do Ocidente é deposto. A data marca, tradicionalmente, o fim da Antiguidade e o início da Idade Média. O Império do Oriente, com capital em Constantinopla, durou até 1453." },
+    { "ano": "Séculos XIV–XVI", "titulo": "O Renascimento", "texto": "Florença, Veneza e Roma vivem uma explosão artística e intelectual, com Leonardo da Vinci, Michelangelo e Maquiavel, financiada por banqueiros como os Médici." },
+    { "ano": "1633", "titulo": "O julgamento de Galileu", "texto": "Em Roma, a Inquisição obriga Galileu a renegar a tese de que a Terra gira em torno do Sol." },
+    { "ano": "1861", "titulo": "Unificação", "texto": "Depois das campanhas de Giuseppe Garibaldi e da diplomacia do Piemonte, o Reino da Itália é proclamado; Roma vira capital em 1871." },
+    { "ano": "1880–1920", "titulo": "A grande emigração", "texto": "Milhões de italianos pobres emigram para as Américas. Mais de um milhão vieram para o Brasil, sobretudo para as fazendas de café de São Paulo." },
+    { "ano": "1922–1943", "titulo": "Fascismo", "texto": "Benito Mussolini chega ao poder em 1922 e cria uma ditadura com partido único, culto ao líder e violência contra opositores. Aliado de Hitler na Segunda Guerra, é derrubado em 1943." }
+  ],
+  "conexoes": [
+    { "area": "politica", "texto": "Maquiavel escreveu O príncipe em Florença; Bobbio pensou a democracia depois de viver o fascismo." },
+    { "area": "ciencias", "texto": "Galileu fundou a física moderna e foi julgado pela Inquisição em Roma." },
+    { "area": "historia", "texto": "Ginzburg estudou o moleiro Menocchio, julgado pela Inquisição no norte da Itália." },
+    { "area": "economia", "texto": "Os bancos de Florença e Veneza criaram técnicas como a contabilidade de partidas dobradas e a letra de câmbio." }
+  ],
+  "aulas": ["maquiavel", "galileu", "ginzburg", "bobbio", "seneca", "epicteto"],
+  "leia": "E. H. Gombrich, Breve história do mundo, capítulos sobre Roma e o Renascimento (nível 1).",
+  "cartoes": [
+    { "frente": "Que data marca, tradicionalmente, o fim do Império Romano do Ocidente?", "verso": "476." },
+    { "frente": "Onde nasceu o Renascimento?", "verso": "Em cidades italianas como Florença, Veneza e Roma, nos séculos XIV a XVI." },
+    { "frente": "O que liga a Itália às fazendas de café de São Paulo?", "verso": "Mais de um milhão de imigrantes italianos vieram para o Brasil entre 1880 e 1920." },
+    { "frente": "Quais as marcas do fascismo de Mussolini?", "verso": "Partido único, culto ao líder, nacionalismo e violência contra opositores (1922–1943)." }
+  ]
+}

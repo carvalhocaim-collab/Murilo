@@ -9,7 +9,10 @@ Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módul
 - **Lição**: pergunta de abertura → texto-base → explicar de memória → fechamento.
 - **Revisões**: cartões com resposta escrita, agendados pelo FSRS (o algoritmo do Anki), com módulos intercalados.
 - **Exercícios** de cada módulo, guardados como versões datadas.
-- **Biblioteca**: 7 áreas, 46 fichas de pensadores, 100 livros em escada do nível 1 ao 5, plano de 12 meses e diálogos do Rascunho. Marque o que quer ler, está lendo ou leu, e anote cada livro.
+- **Biblioteca**: 7 áreas, 46 fichas de pensadores, 100 livros em escada do nível 1 ao 5, plano de 12 meses e diálogos do Rascunho. Marque o que quer ler, está lendo ou leu, e anote cada livro. Cada livro mostra o que ler antes dele.
+- **Aulas**: 53 aulas de pensadores nas 7 áreas, com linha do tempo e cartões que entram nas revisões.
+- **Mundo**: mapa clicável com 26 países (história, por que importam, ligações com as áreas) e 74 momentos marcantes da história de cada área. **Ainda a revisar.**
+- **Modo caderno**: responda os cartões no papel e compare com a referência. O Método explica como estudar com o caderno.
 - **Ajustes**: tema claro ou escuro, tamanho da letra, meta de lembrança, cartões novos por dia, cópia de segurança.
 
 Ficam para as próximas versões: a professora IA (a Coruja), Meu Rascunho e Relações.
@@ -29,7 +32,8 @@ Tudo fica no navegador do aparelho (IndexedDB), sem conta e sem servidor. Celula
 - `conteudo/trilha-de-estudos.md`: a trilha, copiada do documento “Trilha de estudos da Filosofia do Rascunho”.
 - `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
 - `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
-- `npm run conteudo` gera `src/conteudo/trilha.json` e `src/conteudo/biblioteca.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
+- `conteudo/aulas/`, `conteudo/paises/` e `conteudo/marcos/`: aulas, países e momentos históricos, em JSON. **Ainda a revisar.**
+- `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json` e `mundo.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
 
 ## Desenvolvimento
 

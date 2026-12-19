@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { aulaPorId, aulas, NIVEIS, type Aula, type CartaoConteudo } from '../conteudo';
+import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
-import { CartaoEstudo } from '../componentes/CartaoEstudo';
+import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { Escrita } from '../componentes/Escrita';
 import { useEstado } from '../dados/estado';
-import { firme, Rating, type Grade } from '../dados/srs';
+import { firme } from '../dados/srs';
 import { NaoEncontrado } from './Modulo';
+import { ListaMarcos } from './Mundo';
 
 const ano = (n: number) => (n < 0 ? `${-n} a.C.` : `${n}`);
 
@@ -114,22 +115,13 @@ function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean 
 /** Uma aula: abrir com a pergunta, ler, e estudar os cartões que vão para as revisões. */
 export function AulaTela({ id }: { id: string }) {
   const a = aulaPorId.get(id);
-  const { estados, versoes } = useEstado();
-  const [sessao, setSessao] = useState<CartaoConteudo[] | null>(null);
-  const [indice, setIndice] = useState(0);
+  const { versoes } = useEstado();
   const [abriu, setAbriu] = useState(() => !!(a && versoes(`aula:${a.id}`, 'abertura').length));
   if (!a) return <NaoEncontrado />;
 
   const area = areaPorId.get(a.area);
   const lista = aulas.filter((x) => x.area === a.area);
   const pos = lista.indexOf(a);
-  const novos = a.cartoes.filter((c) => !estados.has(c.id));
-  const unicos = sessao ? new Set(sessao.map((c) => c.id)).size : 0;
-
-  function depoisDeResponder(nota: Grade) {
-    if (nota === Rating.Again && sessao) setSessao([...sessao, sessao[indice]]);
-    setIndice((i) => i + 1);
-  }
 
   return (
     <div className="pagina estreita">
@@ -208,6 +200,13 @@ export function AulaTela({ id }: { id: string }) {
             ))}
           </section>
 
+          {marcos.some((m) => m.aulas.includes(a.id)) && (
+            <section aria-labelledby="marcos-aula">
+              <h2 id="marcos-aula" className="titulo-secao">Momentos da história ligados a esta aula</h2>
+              <ListaMarcos lista={marcos.filter((m) => m.aulas.includes(a.id))} />
+            </section>
+          )}
+
           <section className="painel painel-faixa">
             <span className="sobretitulo">Ligação com o Rascunho</span>
             <p className="texto-leitura">{a.ligacao}</p>
@@ -219,68 +218,27 @@ export function AulaTela({ id }: { id: string }) {
 
           <section aria-labelledby="cartoes-aula">
             <h2 id="cartoes-aula" className="titulo-secao">Lembrar sem olhar</h2>
-            {sessao === null ? (
-              <div className="painel">
-                {novos.length > 0 ? (
-                  <>
-                    <p>
-                      {novos.length === a.cartoes.length
-                        ? `Esta aula tem ${a.cartoes.length} cartões.`
-                        : `Faltam ${novos.length} de ${a.cartoes.length} cartões desta aula.`}{' '}
-                      Feche o texto da cabeça e responda de memória. Depois eles voltam nas suas revisões, misturados com
-                      os da trilha.
-                    </p>
-                    <ul className="lista-simples nivel-cartoes">
-                      {[1, 2, 3, 4].map((n) => {
-                        const q = novos.filter((c) => c.nivel === n).length;
-                        return q ? <li key={n}>{q} de {NIVEIS[n - 1].nome.toLowerCase()}</li> : null;
-                      })}
-                    </ul>
-                    <button
-                      type="button"
-                      className="botao"
-                      onClick={() => {
-                        setSessao(novos);
-                        setIndice(0);
-                        document.getElementById('cartoes-aula')?.scrollIntoView();
-                      }}
-                    >
-                      Estudar os cartões desta aula
-                    </button>
-                    <p className="nota-lateral">Eles contam no seu limite de cartões novos por dia.</p>
-                  </>
-                ) : (
-                  <p>Todos os cartões desta aula já estão nas suas revisões.</p>
-                )}
-              </div>
-            ) : indice < sessao.length ? (
-              <>
-                <p className="nota-lateral">
-                  Cartão {indice + 1} de {sessao.length}
-                  {sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}.
-                </p>
-                <CartaoEstudo key={indice} cartao={sessao[indice]} onFeito={depoisDeResponder} />
-              </>
-            ) : (
-              <div className="painel">
-                <p>
-                  Pronto: {unicos} {unicos === 1 ? 'cartão entrou' : 'cartões entraram'} nas suas revisões, todos
-                  acertados ao menos uma vez.
-                </p>
-                {versoes(`aula:${a.id}`, 'abertura')[0] && (
-                  <div className="citacao">
-                    <span className="sobretitulo">Você respondeu antes de ler</span>
-                    <p className="texto-leitura pre">{versoes(`aula:${a.id}`, 'abertura')[0].texto}</p>
-                  </div>
-                )}
-                <Escrita
-                  modulo={`aula:${a.id}`}
-                  tipo="fechamento"
-                  linhas={4}
-                  rotulo={`E agora? Responda de novo: ${a.pergunta}`}
-                />
-              </div>
-            )}
+            <SessaoCartoes
+              id="cartoes-aula"
+              cartoes={a.cartoes}
+              rotuloBotao="Estudar os cartões desta aula"
+              depois={
+                <>
+                  {versoes(`aula:${a.id}`, 'abertura')[0] && (
+                    <div className="citacao">
+                      <span className="sobretitulo">Você respondeu antes de ler</span>
+                      <p className="texto-leitura pre">{versoes(`aula:${a.id}`, 'abertura')[0].texto}</p>
+                    </div>
+                  )}
+                  <Escrita
+                    modulo={`aula:${a.id}`}
+                    tipo="fechamento"
+                    linhas={4}
+                    rotulo={`E agora? Responda de novo: ${a.pergunta}`}
+                  />
+                </>
+              }
+            />
           </section>
         </>
       )}

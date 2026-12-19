@@ -36,9 +36,11 @@ export type Ajustes = {
   retencao: number;
   novosPorDia: number;
   rotina: Rotina | null;
+  /** responder os cartões no caderno de papel em vez de digitar */
+  caderno: boolean;
 };
 
-export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8, rotina: null };
+export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8, rotina: null, caderno: false };
 
 interface Esquema extends DBSchema {
   cartoes: { key: string; value: EstadoCartao };

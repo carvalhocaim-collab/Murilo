@@ -99,7 +99,7 @@ Daniel Kahneman (1934–2024) Nasceu em Tel Aviv e passou a infância na França
 ### Escada de leituras
 | | Nível | Livro | Autor | Edição em português | Por que ler
 | | 1 | Em busca de sentido | Viktor Frankl | Vozes | Relato pessoal curto e um primeiro contato com a psicologia do sentido.
-| | 1 | Rápido e devagar | Daniel Kahneman | Objetiva | Vieses e julgamento, com exemplos que você testa em si mesmo.
+| | 2 | Rápido e devagar | Daniel Kahneman | Objetiva | Vieses e julgamento, com exemplos que você testa em si mesmo. É longo e denso: leia antes a aula de Kahneman no app e comece só pelas partes I e II.
 | | 2 | Psicologia | David Myers | LTC | Manual introdutório de referência, todas as áreas com evidências.
 | | 2 | História da psicologia moderna | Duane e Sydney Schultz | Cengage | O mapa das escolas: estruturalismo, behaviorismo, psicanálise, Gestalt, cognição.
 | | 3 | O mal-estar na civilização | Sigmund Freud | Penguin-Companhia (trad. Paulo César de Souza) | O Freud mais filosófico, sobre cultura e sofrimento.

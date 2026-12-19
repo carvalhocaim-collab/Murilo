@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { lazy, Suspense, type ReactNode } from 'react';
 import { Coruja, Meandro } from './componentes/Templo';
 import { soNaMemoria } from './dados/db';
 import { useEstado } from './dados/estado';
@@ -6,6 +6,9 @@ import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
 import { Ajustes } from './telas/Ajustes';
 import { Aulas, AulaTela } from './telas/Aula';
+import { Marcos, PaisTela } from './telas/Mundo';
+
+const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
 import { Licao } from './telas/Licao';
@@ -20,6 +23,7 @@ const ICONES: Record<string, ReactNode> = {
   estudar: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
+  mundo: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.6 3.5 5.6 3.5 9s-1 6.4-3.5 9c-2.5-2.6-3.5-5.6-3.5-9s1-6.4 3.5-9z" />,
   biblioteca: <path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.8-1 3.2 15.4-3.8 1z" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
 };
@@ -83,6 +87,21 @@ export function App() {
       tela = <AulaTela id={arg} key={arg} />;
       ativa = 'biblioteca';
       break;
+    case 'mundo':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo o mapa…</div>}>
+          <MapaMundo />
+        </Suspense>
+      );
+      break;
+    case 'pais':
+      tela = <PaisTela id={arg} key={arg} />;
+      ativa = 'mundo';
+      break;
+    case 'marcos':
+      tela = <Marcos area={arg} key={arg ?? 'todas'} />;
+      ativa = 'mundo';
+      break;
     case 'metodo':
       tela = <Metodo />;
       break;
@@ -98,6 +117,7 @@ export function App() {
     { id: 'templo', rotulo: 'Templo', href: '#/templo' },
     { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}` },
     { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas },
+    { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca' },
     { id: 'metodo', rotulo: 'Método', href: '#/metodo', soComputador: true },
     { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', soComputador: true },

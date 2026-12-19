@@ -1,0 +1,34 @@
+{
+  "id": "argentina",
+  "codigo": "032",
+  "nome": "Argentina",
+  "continente": "América do Sul",
+  "resumo": "Vizinho e rival histórico do Brasil, a Argentina foi no início do século XX um dos países mais ricos do mundo, graças à exportação de carne e trigo. Desde então viveu ciclos de crescimento e crise, golpes militares e o peronismo, movimento que marca sua política até hoje.",
+  "porque": [
+    "É um caso clássico estudado por economistas: como um país rico em 1910 perdeu posição ao longo do século XX.",
+    "A ditadura de 1976 a 1983 fez milhares de desaparecidos, e o julgamento dos comandantes militares em 1985 é um marco mundial de justiça de transição.",
+    "As Mães da Praça de Maio, que protestavam pelos filhos desaparecidos, viraram símbolo internacional de luta por direitos humanos."
+  ],
+  "linha": [
+    { "ano": "1816", "titulo": "Independência", "texto": "As Províncias Unidas do Rio da Prata declaram independência da Espanha no Congresso de Tucumán." },
+    { "ano": "1864–1870", "titulo": "Guerra do Paraguai", "texto": "Argentina, Brasil e Uruguai (a Tríplice Aliança) lutam contra o Paraguai. A guerra devastou o Paraguai, que perdeu grande parte da população." },
+    { "ano": "1880–1914", "titulo": "O celeiro do mundo", "texto": "Com ferrovias inglesas, navios frigoríficos e milhões de imigrantes europeus, a Argentina exporta carne e trigo e se torna um dos países de renda mais alta do mundo." },
+    { "ano": "1946–1955", "titulo": "Perón", "texto": "Juan Domingo Perón governa com forte apoio dos trabalhadores e de sua mulher, Eva Perón. Amplia direitos trabalhistas e o voto feminino (1947), mas persegue opositores. É derrubado por um golpe em 1955." },
+    { "ano": "1976–1983", "titulo": "A última ditadura", "texto": "Uma junta militar instala o terrorismo de Estado: milhares de pessoas são sequestradas, torturadas e mortas (os desaparecidos). Organizações de direitos humanos estimam cerca de 30 mil." },
+    { "ano": "1982", "titulo": "Guerra das Malvinas", "texto": "A ditadura invade as ilhas Malvinas, ocupadas pelo Reino Unido, e perde a guerra, o que acelera o fim do regime." },
+    { "ano": "1985", "titulo": "O Julgamento das Juntas", "texto": "Já na democracia, os comandantes da ditadura são julgados e condenados por tribunais civis, caso raro na época." },
+    { "ano": "2001", "titulo": "A grande crise", "texto": "Depois de anos de câmbio fixo e dívida alta, a economia entra em colapso, com bloqueio dos depósitos bancários e o maior calote de dívida soberana até então." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "A Argentina é estudada pela Cepal e por Furtado como exemplo dos limites de um modelo baseado em exportar produtos primários." },
+    { "area": "politica", "texto": "O peronismo é um caso central para estudar populismo; a justiça de transição argentina é comparada com a anistia brasileira de 1979." },
+    { "area": "historia", "texto": "A Guerra do Paraguai é o maior conflito armado da história da América do Sul." }
+  ],
+  "aulas": ["furtado"],
+  "cartoes": [
+    { "frente": "Por que a Argentina é um caso estudado por economistas?", "verso": "Foi um dos países mais ricos do mundo por volta de 1910 e perdeu posição ao longo do século XX." },
+    { "frente": "Quem lutou na Guerra do Paraguai?", "verso": "A Tríplice Aliança (Argentina, Brasil e Uruguai) contra o Paraguai, de 1864 a 1870." },
+    { "frente": "O que foram os desaparecidos na Argentina?", "verso": "Pessoas sequestradas, torturadas e mortas pela ditadura de 1976–1983." },
+    { "frente": "O que foi o Julgamento das Juntas (1985)?", "verso": "A condenação dos comandantes da ditadura por tribunais civis, marco da justiça de transição." }
+  ]
+}

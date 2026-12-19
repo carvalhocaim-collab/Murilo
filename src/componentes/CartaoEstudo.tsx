@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { aulaDoCartao, moduloPorId, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
+import { aulaDoCartao, moduloPorId, paisDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
@@ -31,7 +31,8 @@ export function CartaoEstudo({
   onFeito: (nota: Grade) => void;
   mostrarModulo?: boolean;
 }) {
-  const { estados, ajustes, responderCartao } = useEstado();
+  const { estados, ajustes, responderCartao, mudarAjustes } = useEstado();
+  const noCaderno = ajustes.caderno;
   const [resposta, setResposta] = useState('');
   const [conferindo, setConferindo] = useState(false);
   const [confianca, setConfianca] = useState<Confianca | undefined>();
@@ -57,8 +58,16 @@ export function CartaoEstudo({
   }, [conferindo, estados, cartao.id, ajustes.retencao]);
 
   const aula = aulaDoCartao(cartao);
+  const pais = paisDoCartao(cartao);
   const modulo = moduloPorId.get(cartao.modulo);
-  const origem = aula ? `Aula · ${aula.nome}` : modulo ? `Módulo ${modulo.numero} · ${modulo.titulo}` : '';
+  const origem = aula
+    ? `Aula · ${aula.nome}`
+    : pais
+      ? `Mundo · ${pais.nome}`
+      : modulo
+        ? `Módulo ${modulo.numero} · ${modulo.titulo}`
+        : '';
+  const deClaude = !!(aula || pais);
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {
@@ -75,29 +84,40 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        Nível {cartao.nivel} · {nivel.nome}
+        {pais ? 'História e geografia' : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
       </h2>
       {perguntaARevisar(cartao) && (
         <p className="aviso-pequeno">
-          {aula ? 'Aula escrita pelo Claude, ainda a revisar.' : 'Pergunta escrita a partir da trilha, ainda a revisar.'}
+          {deClaude ? 'Escrito pelo Claude, ainda a revisar.' : 'Pergunta escrita a partir da trilha, ainda a revisar.'}
         </p>
       )}
 
       {!conferindo ? (
         <>
-          <label htmlFor={`resp-${cartao.id}`} className="rotulo">
-            Sua resposta, de memória e com suas palavras
-          </label>
-          <textarea
-            id={`resp-${cartao.id}`}
-            ref={campo}
-            rows={5}
-            value={resposta}
-            onChange={(e) => setResposta(e.target.value)}
-          />
+          {noCaderno ? (
+            <p className="caderno-aviso">
+              Escreva a resposta no seu caderno, de memória e com suas palavras. Depois marque a certeza e confira.
+            </p>
+          ) : (
+            <>
+              <label htmlFor={`resp-${cartao.id}`} className="rotulo">
+                Sua resposta, de memória e com suas palavras
+              </label>
+              <textarea
+                id={`resp-${cartao.id}`}
+                ref={campo}
+                rows={5}
+                value={resposta}
+                onChange={(e) => setResposta(e.target.value)}
+              />
+            </>
+          )}
+          <button type="button" className="link-botao" onClick={() => mudarAjustes({ caderno: !noCaderno })}>
+            {noCaderno ? 'Prefiro digitar aqui' : 'Prefiro responder no caderno'}
+          </button>
           <fieldset className="confianca">
             <legend>Quanta certeza você tem?</legend>
             {CONFIANCAS.map((c) => (
@@ -116,7 +136,7 @@ export function CartaoEstudo({
             <button type="button" className="botao" onClick={() => setConferindo(true)}>
               Conferir
             </button>
-            {!resposta.trim() && (
+            {!resposta.trim() && !noCaderno && (
               <button type="button" className="botao-secundario" onClick={() => setConferindo(true)}>
                 Não lembro
               </button>
@@ -131,10 +151,12 @@ export function CartaoEstudo({
               <h3 className="sobretitulo" ref={titulo} tabIndex={-1}>
                 Você escreveu
               </h3>
-              <p className="texto-leitura pre">{resposta.trim() || <em>(sem resposta)</em>}</p>
+              <p className="texto-leitura pre">
+                {noCaderno ? <em>(no caderno: compare com a referência ao lado)</em> : resposta.trim() || <em>(sem resposta)</em>}
+              </p>
             </div>
             <div>
-              <h3 className="sobretitulo">{aula ? 'Referência da aula' : 'Referência da trilha'}</h3>
+              <h3 className="sobretitulo">{aula ? 'Referência da aula' : pais ? 'Referência' : 'Referência da trilha'}</h3>
               <p className="texto-leitura pre">{cartao.verso}</p>
             </div>
           </div>

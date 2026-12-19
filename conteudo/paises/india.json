@@ -1,0 +1,95 @@
+{
+  "id": "india",
+  "codigo": "356",
+  "nome": "Índia",
+  "continente": "Ásia",
+  "resumo": "Berço de uma das civilizações mais antigas (a do vale do Indo), do hinduísmo e do budismo, a Índia foi colônia britânica até 1947, quando se tornou independente por um movimento de massas não violento. Hoje é o país mais populoso do mundo e a maior democracia em número de eleitores.",
+  "porque": [
+    "Os algarismos que usamos, chamados de indo-arábicos, e o zero como número nasceram na Índia e chegaram à Europa por meio dos árabes.",
+    "A independência indiana, liderada por Gandhi com resistência não violenta, inspirou Martin Luther King Jr., Nelson Mandela e movimentos no mundo inteiro.",
+    "Com mais de 1,4 bilhão de habitantes, a Índia passou a China em população em 2023."
+  ],
+  "linha": [
+    {
+      "ano": "c. 2600–1900 a.C.",
+      "titulo": "A civilização do vale do Indo",
+      "texto": "Cidades como Harappa e Mohenjo-Daro, no atual Paquistão e noroeste da Índia, tinham ruas planejadas, esgoto e banheiros, algo raro na época."
+    },
+    {
+      "ano": "c. 500 a.C.",
+      "titulo": "Buda",
+      "texto": "Siddhartha Gautama, o Buda, ensina no norte da Índia o caminho para superar o sofrimento. O budismo se espalha depois pela Ásia."
+    },
+    {
+      "ano": "c. 260 a.C.",
+      "titulo": "Ashoka",
+      "texto": "O imperador Ashoka, arrependido do massacre da guerra de Kalinga, adota o budismo e manda gravar em pedras mensagens de tolerância e não violência."
+    },
+    {
+      "ano": "c. 628",
+      "titulo": "O zero",
+      "texto": "O matemático Brahmagupta escreve regras para operar com o zero como número, inclusive com números negativos."
+    },
+    {
+      "ano": "1757–1858",
+      "titulo": "A Companhia das Índias",
+      "texto": "A Companhia Britânica das Índias Orientais, uma empresa privada, conquista boa parte da Índia. Depois de uma grande revolta em 1857, a Coroa britânica assume o governo direto."
+    },
+    {
+      "ano": "1930",
+      "titulo": "A Marcha do Sal",
+      "texto": "Gandhi caminha cerca de 380 quilômetros até o mar para produzir sal, desafiando o monopólio britânico. Dezenas de milhares de pessoas são presas."
+    },
+    {
+      "ano": "1943",
+      "titulo": "A fome de Bengala",
+      "texto": "Cerca de 3 milhões de pessoas morrem de fome em Bengala, sob governo britânico, mesmo sem uma queda grande na produção de alimentos. Amartya Sen, que viu a fome criança, explicou por quê."
+    },
+    {
+      "ano": "1947",
+      "titulo": "Independência e Partição",
+      "texto": "A Índia britânica é dividida em Índia (maioria hindu) e Paquistão (maioria muçulmana). A partição provoca a migração de cerca de 15 milhões de pessoas e violência que matou centenas de milhares."
+    }
+  ],
+  "conexoes": [
+    {
+      "area": "economia",
+      "texto": "Amartya Sen estudou a fome de Bengala e mostrou que fomes vêm da perda de renda e de direitos, não só da falta de comida."
+    },
+    {
+      "area": "ciencias",
+      "texto": "O zero e o sistema decimal posicional indianos tornaram possível a matemática moderna."
+    },
+    {
+      "area": "politica",
+      "texto": "A resistência não violenta de Gandhi é um caso central para pensar desobediência civil e democracia."
+    },
+    {
+      "area": "filosofia",
+      "texto": "O budismo tem semelhanças com o estoicismo na atenção ao que podemos controlar e ao sofrimento causado pelo desejo."
+    }
+  ],
+  "aulas": [
+    "sen",
+    "epicteto"
+  ],
+  "leia": "Amartya Sen, Desenvolvimento como liberdade, capítulo sobre fomes (nível 3).",
+  "cartoes": [
+    {
+      "frente": "Que contribuição da Índia usamos todo dia na matemática?",
+      "verso": "Os algarismos indo-arábicos e o zero como número."
+    },
+    {
+      "frente": "O que foi a Marcha do Sal (1930)?",
+      "verso": "Caminhada de Gandhi até o mar para produzir sal, desafiando o monopólio britânico com resistência não violenta."
+    },
+    {
+      "frente": "O que foi a Partição de 1947?",
+      "verso": "A divisão da Índia britânica em Índia e Paquistão, com migração de cerca de 15 milhões de pessoas e muita violência."
+    },
+    {
+      "frente": "Quem governou a Índia antes da Coroa britânica assumir em 1858?",
+      "verso": "A Companhia Britânica das Índias Orientais, uma empresa privada."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import dados from './trilha.json';
 import dadosAulas from './aulas.json';
+import dadosMundo from './mundo.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -64,10 +65,49 @@ export const aulas = (dadosAulas as Aula[]).slice().sort((a, b) => a.ano - b.ano
 export const aulaPorId = new Map(aulas.map((a) => [a.id, a]));
 export const cartoesDeAulas = aulas.flatMap((a) => a.cartoes);
 
+export type Pais = {
+  id: string;
+  /** código numérico ISO 3166, o mesmo do mapa */
+  codigo: string;
+  nome: string;
+  continente: string;
+  resumo: string;
+  porque: string[];
+  linha: { ano: string; titulo: string; texto: string }[];
+  conexoes: { area: string; texto: string }[];
+  aulas: string[];
+  leia?: string;
+  cartoes: CartaoConteudo[];
+};
+
+export type Marco = {
+  id: string;
+  /** ano para ordenar (negativo = antes de Cristo) */
+  ano: number;
+  /** como a data aparece, ex.: "1789" ou "c. 3200 a.C." */
+  data: string;
+  titulo: string;
+  texto: string;
+  porque: string;
+  /** a primeira é a área principal; as outras são as que o marco também toca */
+  areas: string[];
+  paises: string[];
+  aulas: string[];
+};
+
+export const paises = (dadosMundo.paises as Pais[]).slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+export const paisPorId = new Map(paises.map((p) => [p.id, p]));
+export const paisPorCodigo = new Map(paises.map((p) => [p.codigo, p]));
+export const marcos = dadosMundo.marcos as Marco[];
+export const cartoesDePaises = paises.flatMap((p) => p.cartoes);
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.');
+export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas, ...cartoesDePaises].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas e dos países. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.');
+/** O país de onde veio um cartão, se ele for de país. */
+export const paisDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
@@ -81,4 +121,5 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 ];
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
-export const perguntaARevisar = (c: CartaoConteudo) => c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c);
+export const perguntaARevisar = (c: CartaoConteudo) =>
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c);

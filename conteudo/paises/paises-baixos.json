@@ -1,0 +1,32 @@
+{
+  "id": "paises-baixos",
+  "codigo": "528",
+  "nome": "Países Baixos",
+  "continente": "Europa",
+  "resumo": "Conhecidos como Holanda, os Países Baixos ganharam boa parte do território ao mar com diques e moinhos. No século XVII, viveram uma “era de ouro” e foram o centro do comércio mundial, com a primeira bolsa de valores moderna e uma tolerância religiosa rara na época.",
+  "porque": [
+    "A Companhia das Índias Orientais (VOC, 1602) foi a primeira grande empresa com ações negociadas em bolsa, e Amsterdã virou o centro financeiro do mundo.",
+    "A tolerância holandesa atraiu pensadores perseguidos em outros países, como Descartes, Spinoza e Locke.",
+    "Os holandeses ocuparam o Nordeste brasileiro (1630–1654) e depois levaram a produção de açúcar ao Caribe."
+  ],
+  "linha": [
+    { "ano": "1568–1648", "titulo": "Guerra dos Oitenta Anos", "texto": "As províncias do norte se revoltam contra o domínio espanhol e formam a República das Províncias Unidas, reconhecida pela Espanha em 1648." },
+    { "ano": "1602", "titulo": "A VOC e a bolsa de Amsterdã", "texto": "É criada a Companhia das Índias Orientais, com ações compradas por milhares de investidores. A bolsa de Amsterdã se torna a primeira bolsa de valores moderna." },
+    { "ano": "1630–1654", "titulo": "O Brasil holandês", "texto": "A Companhia das Índias Ocidentais ocupa Pernambuco. Sob Maurício de Nassau (1637–1644), Recife ganha obras urbanas e recebe artistas e cientistas." },
+    { "ano": "1636–1637", "titulo": "A mania das tulipas", "texto": "O preço de bulbos de tulipa sobe a níveis absurdos e despenca de repente. É citada como uma das primeiras bolhas especulativas, embora historiadores debatam o tamanho real do estrago." },
+    { "ano": "1670", "titulo": "Spinoza", "texto": "O filósofo Baruch Spinoza, expulso da comunidade judaica de Amsterdã, publica o Tratado teológico-político, defendendo a liberdade de pensamento." },
+    { "ano": "Século XVII", "titulo": "Tráfico e colônias", "texto": "Os holandeses também participam do tráfico de escravizados e colonizam a Indonésia, o Suriname e a região do Cabo, na África do Sul." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "Braudel coloca Amsterdã como o centro da economia-mundo no século XVII; a mania das tulipas é estudada em economia comportamental como exemplo de bolha." },
+    { "area": "filosofia", "texto": "Descartes viveu mais de vinte anos nos Países Baixos, e Locke escreveu ali parte de suas obras durante o exílio." },
+    { "area": "historia", "texto": "O Brasil holandês mostra como as guerras europeias se estendiam às colônias." }
+  ],
+  "aulas": ["braudel", "locke"],
+  "cartoes": [
+    { "frente": "Por que a VOC (1602) é um marco da economia?", "verso": "Foi a primeira grande empresa com ações negociadas em bolsa; Amsterdã virou o centro financeiro do mundo." },
+    { "frente": "Quando os holandeses ocuparam Pernambuco?", "verso": "De 1630 a 1654." },
+    { "frente": "O que foi a mania das tulipas?", "verso": "Uma alta absurda e queda súbita dos preços de bulbos de tulipa (1636–1637), citada como uma das primeiras bolhas especulativas." },
+    { "frente": "Por que os Países Baixos atraíram filósofos no século XVII?", "verso": "Pela tolerância religiosa e de pensamento, rara na Europa da época." }
+  ]
+}

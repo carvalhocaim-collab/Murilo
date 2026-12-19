@@ -4,7 +4,7 @@ import { Escrita } from '../componentes/Escrita';
 import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
-import { aulas } from '../conteudo';
+import { aulas, marcos, paises } from '../conteudo';
 import { aulasDaArea, AulasDaFicha } from './Aula';
 
 const ESTADOS: { v: EstadoLeitura; rotulo: string }[] = [
@@ -92,6 +92,7 @@ export function Biblioteca() {
         </section>
       )}
 
+      <div className="grade-destaques">
       <a className="painel painel-faixa destaque-aulas" href="#/aulas">
         <span className="sobretitulo">Aulas dos pensadores</span>
         <strong className="titulo-modulo pequeno">Linha do tempo de todas as áreas</strong>
@@ -100,6 +101,17 @@ export function Biblioteca() {
           argumento passo a passo e as críticas. Os cartões entram nas revisões.
         </span>
       </a>
+      <a className="painel painel-faixa destaque-aulas" href="#/marcos">
+        <span className="sobretitulo">Momentos que marcaram</span>
+        <strong className="titulo-modulo pequeno">A história em {marcos.length} momentos</strong>
+        <span>Fatos e datas que mudaram cada área, ligados aos países, aos pensadores e às outras matérias.</span>
+      </a>
+      <a className="painel painel-faixa destaque-aulas" href="#/mundo">
+        <span className="sobretitulo">Mundo</span>
+        <strong className="titulo-modulo pequeno">Mapa do mundo</strong>
+        <span>Toque num país e leia a história dele: {paises.length} países, e por que cada um importa.</span>
+      </a>
+      </div>
 
       <ul className="grade-areas">
         {areas.map((a) => {
@@ -181,6 +193,15 @@ export function AreaBiblioteca({ id }: { id: string }) {
         </a>
       )}
 
+      {marcos.some((m) => m.areas.includes(a.id)) && (
+        <a className="painel destaque-aulas" href={`#/marcos/${a.id}`}>
+          <span className="sobretitulo">Momentos que marcaram</span>
+          <strong className="titulo-modulo pequeno">
+            A história {a.nome.endsWith('s') ? 'das' : 'da'} {a.nome} em {marcos.filter((m) => m.areas.includes(a.id)).length} momentos
+          </strong>
+        </a>
+      )}
+
       <section aria-labelledby="escada">
         <h2 id="escada" className="titulo-secao">Escada de leituras</h2>
         <p className="nota-lateral">Do mais fácil ao mais difícil. Comece pelo nível 1: ele dá o vocabulário para todo o resto.</p>
@@ -234,6 +255,72 @@ export function AreaBiblioteca({ id }: { id: string }) {
   );
 }
 
+/** Sobrenomes que aparecem no nome do autor, para achar a aula dele. */
+function aulasDoAutor(autor: string) {
+  const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const a = norm(autor);
+  return aulas.filter((x) => {
+    const partes = norm(x.nome).split(/\s+/);
+    return a.includes(partes[partes.length - 1]);
+  });
+}
+
+/** O que fazer antes de abrir um livro: a aula do autor, os degraus de baixo e um teste rápido de nível. */
+function AntesDeLer({ id }: { id: string }) {
+  const { leituras } = useEstado();
+  const l = livroPorId.get(id)!;
+  const doAutor = aulasDoAutor(l.autor);
+  const abaixo = l.area.leituras.filter((x) => x.nivel < l.nivel && leituras.get(x.id)?.estado !== 'lido');
+  return (
+    <section className="painel" aria-labelledby="antes">
+      <h2 id="antes" className="titulo-secao">Antes de ler: está no seu nível?</h2>
+      {doAutor.length > 0 && (
+        <p className="texto-leitura">
+          <strong>Comece pela aula do autor, aqui no app.</strong> Ela dá o contexto, as ideias centrais e as críticas
+          em vinte minutos, e o livro fica bem mais fácil.{' '}
+          {doAutor.map((a) => (
+            <a key={a.id} href={`#/aula/${a.id}`} className="botao-secundario">
+              Aula: {a.nome}
+            </a>
+          ))}
+        </p>
+      )}
+      {abaixo.length > 0 && (
+        <>
+          <p className="texto-leitura">
+            Na escada de {l.area.nome}, este livro está no nível {l.nivel}. Você ainda não marcou como lidos estes dos
+            degraus de baixo:
+          </p>
+          <ul className="lista-simples">
+            {abaixo.slice(0, 4).map((x) => (
+              <li key={x.id}>
+                <a href={`#/livro/${x.id}`}>{x.titulo}</a> · {x.autor} (nível {x.nivel})
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <details className="ficha">
+        <summary>Teste de duas páginas</summary>
+        <ol className="lista">
+          <li>Leia duas páginas seguidas, sem parar para pesquisar.</li>
+          <li>Feche o livro e escreva no caderno, em três linhas, o que o autor disse.</li>
+          <li>Conte as palavras e ideias que você não conseguiria explicar a ninguém.</li>
+          <li>
+            Se conseguiu resumir e travou em poucas coisas, o livro está no seu nível: siga, anotando as dúvidas. Se não
+            conseguiu resumir, ou travou em muitas coisas, não é falta de capacidade: falta um degrau. Faça a aula do
+            autor, leia um livro do nível de baixo e volte depois.
+          </li>
+        </ol>
+        <p className="nota-lateral">
+          É uma regra prática, adaptada da “regra dos cinco dedos” que professores usam para escolher livros, e não um
+          teste científico. O princípio por trás dela é sólido: aprendemos melhor o que se apoia em algo que já sabemos.
+        </p>
+      </details>
+    </section>
+  );
+}
+
 export function LivroTela({ id }: { id: string }) {
   const l = livroPorId.get(id);
   if (!l) return <NaoEncontrado />;
@@ -254,6 +341,7 @@ export function LivroTela({ id }: { id: string }) {
         <SituacaoLivro id={l.id} />
         <p className="nota-lateral">Antes de comprar, confira a edição mais recente e prefira as que têm introdução e notas.</p>
       </section>
+      <AntesDeLer id={l.id} />
       <section className="painel painel-faixa">
         <span className="sobretitulo">Caderno de leitura</span>
         <p className="texto-leitura">

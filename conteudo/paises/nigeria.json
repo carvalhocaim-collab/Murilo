@@ -1,0 +1,34 @@
+{
+  "id": "nigeria",
+  "codigo": "566",
+  "nome": "Nigéria",
+  "continente": "África",
+  "resumo": "O país mais populoso da África, com mais de 200 milhões de habitantes e centenas de povos e línguas, como iorubás, igbos e hauçás. Suas fronteiras foram traçadas pelos britânicos, que juntaram regiões muito diferentes numa só colônia. Ficou independente em 1960.",
+  "porque": [
+    "Muitos africanos trazidos à força para o Brasil, sobretudo para a Bahia no século XIX, vinham da região do atual sudoeste da Nigéria e do Benin, e a cultura iorubá marca até hoje a religião, a culinária e a língua brasileiras.",
+    "As esculturas de bronze e terracota de Ifé e do Benin estão entre as obras de arte mais sofisticadas do mundo.",
+    "É uma das maiores produtoras de petróleo da África e tem uma das indústrias de cinema mais produtivas do mundo, Nollywood."
+  ],
+  "linha": [
+    { "ano": "c. 500 a.C.", "titulo": "Cultura Nok", "texto": "A cultura Nok produz esculturas de terracota e trabalha o ferro, uma das primeiras da África Ocidental a fazê-lo." },
+    { "ano": "Séc. XII–XV", "titulo": "Ifé e o reino do Benin", "texto": "A cidade de Ifé, sagrada para os iorubás, produz cabeças de bronze e terracota naturalistas. O reino do Benin cria as famosas placas de bronze." },
+    { "ano": "Séc. XVI–XIX", "titulo": "O tráfico pela Costa dos Escravos", "texto": "Portos como Lagos e Badagry participam do tráfico atlântico. Milhões de pessoas da região foram levadas para as Américas, muitas para o Brasil." },
+    { "ano": "1897", "titulo": "O saque do Benin", "texto": "Uma expedição britânica destrói a cidade de Benin e leva milhares de bronzes, hoje espalhados por museus europeus. A devolução é debatida até hoje, e algumas peças já foram restituídas." },
+    { "ano": "1914", "titulo": "A colônia unificada", "texto": "Os britânicos juntam o norte, de maioria muçulmana, e o sul, de maioria cristã e animista, numa só colônia, a Nigéria." },
+    { "ano": "1960", "titulo": "Independência", "texto": "A Nigéria se torna independente do Reino Unido em 1º de outubro." },
+    { "ano": "1967–1970", "titulo": "Guerra de Biafra", "texto": "A região igbo do sudeste se separa como Biafra. A guerra e o bloqueio provocam uma fome que matou, segundo estimativas, de 500 mil a 2 milhões de pessoas." }
+  ],
+  "conexoes": [
+    { "area": "sociologia", "texto": "A presença iorubá no Brasil, como no candomblé, é estudada como resistência cultural, tema que Florestan e seus críticos discutem." },
+    { "area": "politica", "texto": "As fronteiras artificiais desenhadas pelos colonizadores europeus são uma causa de conflitos em muitos países africanos." },
+    { "area": "historia", "texto": "O debate sobre a devolução dos bronzes do Benin mostra como a história colonial continua presente nos museus." }
+  ],
+  "aulas": ["florestan"],
+  "leia": "Chinua Achebe, O mundo se despedaça (romance, nível 2).",
+  "cartoes": [
+    { "frente": "Que povo da atual Nigéria marcou fortemente a cultura da Bahia?", "verso": "Os iorubás, presentes na religião (candomblé), na culinária e na língua." },
+    { "frente": "O que foi o saque do Benin (1897)?", "verso": "A destruição da cidade de Benin por britânicos, que levaram milhares de bronzes para museus europeus." },
+    { "frente": "O que os britânicos fizeram em 1914 na Nigéria?", "verso": "Juntaram o norte muçulmano e o sul cristão numa só colônia." },
+    { "frente": "O que foi a Guerra de Biafra?", "verso": "A guerra de separação da região igbo (1967–1970), com uma fome que matou centenas de milhares ou mais." }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cuba",
+  "codigo": "192",
+  "nome": "Cuba",
+  "continente": "América Central e Caribe",
+  "resumo": "A maior ilha do Caribe foi colônia espanhola até 1898, grande produtora de açúcar com trabalho escravizado até 1886. A Revolução de 1959 levou Fidel Castro ao poder e transformou Cuba no único Estado socialista das Américas, no centro da Guerra Fria.",
+  "porque": [
+    "A Crise dos Mísseis de 1962, em Cuba, foi o momento em que o mundo esteve mais perto de uma guerra nuclear.",
+    "A Revolução Cubana inspirou guerrilhas e movimentos de esquerda em toda a América Latina, e o medo dela ajudou a justificar golpes militares, como o de 1964 no Brasil.",
+    "O país tem indicadores de alfabetização e saúde altos para a região, mas é uma ditadura de partido único, com presos políticos e pobreza agravada pelo embargo americano e por falhas da economia planificada."
+  ],
+  "linha": [
+    { "ano": "1886", "titulo": "Fim da escravidão", "texto": "Cuba é, junto com o Brasil (1888), um dos últimos lugares das Américas a abolir a escravidão." },
+    { "ano": "1898", "titulo": "Fim do domínio espanhol", "texto": "Depois de guerras de independência lideradas por figuras como José Martí, os EUA entram na guerra contra a Espanha. Cuba fica independente em 1902, mas sob forte tutela americana." },
+    { "ano": "1959", "titulo": "A Revolução", "texto": "Guerrilheiros liderados por Fidel Castro e Che Guevara derrubam o ditador Fulgencio Batista. O novo governo nacionaliza empresas e se aproxima da União Soviética." },
+    { "ano": "1961–1962", "titulo": "Baía dos Porcos e Crise dos Mísseis", "texto": "Em 1961, uma invasão de exilados apoiada pelos EUA fracassa. Em 1962, a descoberta de mísseis nucleares soviéticos na ilha leva a treze dias de tensão máxima, resolvidos com a retirada dos mísseis." },
+    { "ano": "1991", "titulo": "O “período especial”", "texto": "Com o fim da União Soviética, Cuba perde seu principal parceiro e entra numa crise econômica severa, com falta de alimentos e combustível." }
+  ],
+  "conexoes": [
+    { "area": "politica", "texto": "A Revolução Cubana é central para estudar Guerra Fria, ditaduras de partido único e a política americana na América Latina." },
+    { "area": "economia", "texto": "Cuba é um caso de economia planificada nas Américas, o tipo de sistema criticado por Hayek." },
+    { "area": "sociologia", "texto": "C. Wright Mills visitou Cuba em 1960 e escreveu Listen, Yankee, a favor da revolução." }
+  ],
+  "aulas": ["mills", "hayek"],
+  "cartoes": [
+    { "frente": "O que foi a Crise dos Mísseis (1962)?", "verso": "A descoberta de mísseis nucleares soviéticos em Cuba, que deixou o mundo à beira de uma guerra nuclear por treze dias." },
+    { "frente": "Quem liderou a Revolução Cubana de 1959?", "verso": "Fidel Castro e Che Guevara, contra o ditador Fulgencio Batista." },
+    { "frente": "Quando Cuba aboliu a escravidão?", "verso": "Em 1886, dois anos antes do Brasil." },
+    { "frente": "O que foi o período especial em Cuba?", "verso": "A crise econômica severa depois do fim da União Soviética, em 1991." }
+  ]
+}

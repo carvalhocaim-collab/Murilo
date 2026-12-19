@@ -126,14 +126,14 @@ main:focus { outline: none; }
   .menu-topo { display: none; }
   .marca > span { font-size: 0.8rem; }
   .menu-baixo {
-    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
     background: #0e0b09; border-top: 2px solid var(--terracota);
     padding-bottom: env(safe-area-inset-bottom);
   }
   .menu-baixo a {
     min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-    color: #bfae94; text-decoration: none; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.03em;
+    color: #bfae94; text-decoration: none; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.03em;
   }
   .menu-baixo a[aria-current='page'] { color: #e2825a; font-weight: 600; }
   .icone-menu { position: relative; display: inline-flex; }
@@ -451,3 +451,53 @@ input[type='checkbox'] { accent-color: var(--destaque); width: 18px; height: 18p
 .filtro-areas a[aria-current='page'] { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
 .link-aula { text-decoration: none; color: var(--texto); }
 .link-aula:hover { color: var(--destaque); }
+
+/* ---------- mundo e marcos ---------- */
+.pagina.larga { max-width: 1200px; }
+.grade-destaques { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.filtro-areas button {
+  font: inherit; min-height: 40px; display: inline-flex; align-items: center; padding: 6px 14px; border: 1px solid var(--borda);
+  background: var(--superficie); color: var(--texto); font-size: 0.92rem; font-weight: 600; cursor: pointer;
+}
+.filtro-areas button[aria-pressed='true'] { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
+.mapa-caixa { border: 1px solid var(--borda); background: var(--superficie); }
+.mapa { display: block; width: 100%; height: auto; touch-action: manipulation; }
+.mapa-mar { fill: var(--superficie-2); }
+.pais { fill: var(--pedra); stroke: var(--superficie); stroke-width: 0.5; vector-effect: non-scaling-stroke; transition: fill 0.15s; }
+.pais.com-historia { fill: var(--terracota); cursor: pointer; }
+.pais.estudado { fill: var(--azul); }
+.pais.focado, .pais.com-historia:hover { fill: var(--destaque-forte); }
+.pais:focus-visible { outline: none; stroke: var(--texto); stroke-width: 2; }
+.mapa-legenda { padding: 10px 14px; font-size: 0.9rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border-top: 1px solid var(--borda); }
+.amostra { display: inline-block; width: 14px; height: 14px; background: var(--pedra); vertical-align: -2px; margin-left: 8px; }
+.amostra.com-historia { background: var(--terracota); margin-left: 0; }
+.amostra.estudado { background: var(--azul); }
+.lista-paises { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+.lista-paises h3 { font-family: var(--fonte-rotulo); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--destaque); margin-bottom: 6px; }
+.lista-paises ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.lista-paises a { display: inline-block; padding: 6px 0; font-weight: 600; }
+.marco-historico {
+  position: relative; display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px; padding: 16px;
+  background: var(--superficie); border: 1px solid var(--borda);
+}
+.marco-historico::before {
+  content: ''; position: absolute; left: -26px; top: 24px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--superficie); border: 2px solid var(--terracota);
+}
+.lista-marcos .marco-historico::before { display: none; }
+.lista-marcos { display: flex; flex-direction: column; gap: 12px; }
+.marco-historico h3 { font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; margin-bottom: 6px; }
+.marco-historico .marco-corpo { gap: 8px; }
+.porque-marco { border-left: 3px solid #c9a24a; padding-left: 12px; font-size: 0.97rem; }
+.ligacoes { display: flex; flex-wrap: wrap; gap: 6px; }
+.etiqueta { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 10px; font-size: 0.82rem; font-weight: 600; text-decoration: none; border: 1px solid var(--borda); }
+.etiqueta-area { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
+.etiqueta-pais { color: var(--destaque); background: var(--superficie-2); }
+.etiqueta-aula { color: var(--azul); }
+.conexoes { display: flex; flex-direction: column; gap: 12px; }
+.conexao { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 14px 16px; background: var(--superficie); border: 1px solid var(--borda); }
+@media (max-width: 560px) {
+  .marco-historico { grid-template-columns: 1fr; gap: 4px; }
+}
+.caderno-aviso { border-left: 3px solid var(--azul); padding: 10px 14px; background: var(--superficie-2); font-family: var(--fonte-leitura); }
+.link-botao { font: inherit; font-size: 0.88rem; background: none; border: 0; padding: 8px 0; color: var(--azul); text-decoration: underline; cursor: pointer; align-self: flex-start; min-height: 40px; }

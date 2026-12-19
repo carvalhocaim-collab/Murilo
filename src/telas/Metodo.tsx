@@ -74,6 +74,66 @@ export function Metodo() {
         </p>
       </section>
 
+      <section className="painel" id="caderno">
+        <h2 className="titulo-secao">Estudar com o caderno e fora do app</h2>
+        <p className="texto-leitura">
+          O app não precisa ser o único lugar do estudo. O que importa é o tipo de esforço, não a tela. Estas técnicas
+          funcionam com papel e caneta, e estão em ordem da mais para a menos comprovada.
+        </p>
+        <ol className="lista metodos">
+          <li>
+            <strong>Folha em branco.</strong> Depois de uma aula ou de um capítulo, feche tudo e escreva no caderno tudo o
+            que lembrar. Só depois confira e complete com outra cor. É a prática de recuperação, a técnica com mais
+            evidência (Roediger e Karpicke, 2006). Nos cartões, toque em “Prefiro responder no caderno” para fazer o
+            mesmo aqui.
+          </li>
+          <li>
+            <strong>Revisar se testando, em dias diferentes.</strong> Em vez de reler o caderno, cubra as respostas e
+            tente lembrar. Volte ao mesmo assunto depois de um dia, de uma semana e de um mês (espaçamento).
+          </li>
+          <li>
+            <strong>Explicar com suas palavras.</strong> Escreva como explicaria a ideia para alguém de 12 anos, ou
+            explique em voz alta para outra pessoa. Onde você travar, está o que ainda não entendeu (autoexplicação, e o
+            teste de Feynman).
+          </li>
+          <li>
+            <strong>Misturar assuntos.</strong> Numa sessão, alterne perguntas de áreas ou capítulos diferentes em vez de
+            fazer vinte iguais em sequência. Dá a sensação de ir pior, mas ensina a distinguir ideias parecidas (prática
+            intercalada).
+          </li>
+          <li>
+            <strong>Mapa de conceitos de memória.</strong> Desenhe, sem consultar, como os conceitos de um tema se
+            ligam. Mapas feitos de memória funcionaram melhor que mapas copiados do texto (Blunt e Karpicke, 2014). É um
+            ótimo jeito de ligar uma área à outra, como Marx à Revolução Industrial e a Thompson.
+          </li>
+          <li>
+            <strong>Palavras e imagens juntas.</strong> Linhas do tempo, mapas e esquemas ao lado do texto ajudam a
+            lembrar. Use a linha do tempo e o mapa do app como modelo e faça os seus.
+          </li>
+          <li>
+            <strong>Ler com o caderno aberto.</strong> Antes do capítulo, escreva uma pergunta. Durante, pare a cada
+            seção e anote a ideia principal sem olhar. Depois, em três linhas: a tese, o argumento e uma objeção.
+          </li>
+        </ol>
+        <h3>O que a pesquisa não confirma</h3>
+        <ul className="lista">
+          <li>
+            Reler e grifar dão sensação de domínio, mas rendem pouco sozinhos (Dunlosky e colegas, 2013).
+          </li>
+          <li>
+            Escrever à mão parecia render mais que digitar (Mueller e Oppenheimer, 2014), mas uma repetição do estudo não
+            encontrou diferença clara (Morehead, Dunlosky e Rawson, 2019). O que importa é resumir com suas palavras, e
+            não copiar, seja no papel ou na tela.
+          </li>
+          <li>Métodos de anotação famosos, como o Cornell, ajudam a organizar, mas têm pouca evidência direta.</li>
+          <li>“Estilos de aprendizagem” (visual, auditivo) não têm comprovação: todo mundo aprende melhor testando a memória.</li>
+        </ul>
+        <p className="nota-lateral">
+          Para ir além: Brown, Roediger e McDaniel, Fixe o conhecimento (Make It Stick), um livro de divulgação escrito por
+          pesquisadores da área.
+        </p>
+      </section>
+
       <section className="painel">
         <h2 className="titulo-secao">Bibliografia e fontes confiáveis</h2>
         <Blocos blocos={bibliografia} />

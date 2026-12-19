@@ -1,0 +1,35 @@
+{
+  "id": "japao",
+  "codigo": "392",
+  "nome": "Japão",
+  "continente": "Ásia",
+  "resumo": "Um arquipélago que ficou mais de dois séculos quase fechado ao mundo e, depois de 1868, se modernizou tão rápido que derrotou a Rússia em 1905. Potência imperialista na Ásia, foi o único país atingido por bombas atômicas, em 1945, e depois virou uma das maiores economias do mundo.",
+  "porque": [
+    "A Restauração Meiji (1868) é o caso clássico de um país não ocidental que se industrializou rapidamente por decisão do Estado.",
+    "Hiroshima e Nagasaki são até hoje os únicos ataques com armas nucleares da história.",
+    "O Brasil tem a maior comunidade de origem japonesa fora do Japão, iniciada com o navio Kasato Maru, em 1908."
+  ],
+  "linha": [
+    { "ano": "1603–1868", "titulo": "Xogunato Tokugawa", "texto": "Os xoguns Tokugawa governam um Japão em paz, mas quase fechado: a partir de 1639, só holandeses e chineses podiam comerciar, e apenas em Nagasaki." },
+    { "ano": "1853", "titulo": "Os navios negros", "texto": "O comodoro americano Matthew Perry chega com navios de guerra e força o Japão a abrir seus portos." },
+    { "ano": "1868", "titulo": "Restauração Meiji", "texto": "O poder volta ao imperador. O novo governo acaba com os samurais como classe, cria escola obrigatória, ferrovias, indústrias e um exército moderno, copiando e adaptando modelos ocidentais." },
+    { "ano": "1905", "titulo": "Vitória sobre a Rússia", "texto": "O Japão vence a Guerra Russo-Japonesa, a primeira vitória de um país asiático sobre uma potência europeia na era moderna." },
+    { "ano": "1908", "titulo": "Kasato Maru", "texto": "Chegam a Santos os primeiros 781 imigrantes japoneses, para trabalhar nas fazendas de café." },
+    { "ano": "1937–1945", "titulo": "Guerra e império", "texto": "O Japão invade a China (com o massacre de Nanquim, 1937), ataca Pearl Harbor em 1941 e ocupa boa parte do Sudeste Asiático." },
+    { "ano": "1945", "titulo": "Hiroshima e Nagasaki", "texto": "Em 6 e 9 de agosto, bombas atômicas americanas destroem as duas cidades. O Japão se rende em 15 de agosto." },
+    { "ano": "1950–1990", "titulo": "O milagre econômico", "texto": "Com indústria voltada à exportação, educação forte e Estado coordenando investimentos, o Japão se torna a segunda maior economia do mundo." },
+    { "ano": "2011", "titulo": "Fukushima", "texto": "Um terremoto e um tsunami matam cerca de 18 mil pessoas e provocam o acidente nuclear de Fukushima." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "O modelo japonês de desenvolvimento liderado pelo Estado é comparado ao brasileiro por economistas do desenvolvimento." },
+    { "area": "ciencias", "texto": "Feynman trabalhou no Projeto Manhattan, que produziu as bombas; o debate sobre a responsabilidade dos cientistas nasceu ali." },
+    { "area": "historia", "texto": "A Era Meiji é um caso de tradição inventada: muitos rituais do “Japão tradicional” foram criados no século XIX, como Hobsbawm descreve para a Europa." }
+  ],
+  "aulas": ["feynman", "hobsbawm"],
+  "cartoes": [
+    { "frente": "O que foi a Restauração Meiji (1868)?", "verso": "A volta do poder ao imperador e a modernização acelerada do Japão, com escolas, indústrias e exército modernos." },
+    { "frente": "Por que a vitória japonesa de 1905 foi marcante?", "verso": "Foi a primeira vitória de um país asiático sobre uma potência europeia (a Rússia) na era moderna." },
+    { "frente": "O que foi o Kasato Maru?", "verso": "O navio que trouxe os primeiros imigrantes japoneses ao Brasil, em 1908." },
+    { "frente": "Quando e onde foram lançadas as bombas atômicas?", "verso": "Em Hiroshima (6 de agosto) e Nagasaki (9 de agosto) de 1945." }
+  ]
+}

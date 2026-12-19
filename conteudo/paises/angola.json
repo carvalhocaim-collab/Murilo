@@ -1,0 +1,32 @@
+{
+  "id": "angola",
+  "codigo": "024",
+  "nome": "Angola",
+  "continente": "África",
+  "resumo": "País de língua portuguesa no sudoeste da África, onde existiam os reinos do Congo e do Ndongo. Colônia portuguesa por séculos, foi a principal origem de africanos escravizados levados ao Brasil. Ficou independente em 1975 e viveu uma guerra civil até 2002.",
+  "porque": [
+    "A maior parte dos africanos escravizados trazidos ao Brasil saiu da África Centro-Ocidental, região de Angola e do Congo, segundo o banco de dados Slave Voyages.",
+    "Os povos bantos de Angola deixaram marcas profundas no português do Brasil, em palavras como samba, quitanda, cafuné, moleque e caçula.",
+    "A guerra civil angolana (1975–2002) foi um dos grandes conflitos da Guerra Fria na África, com participação de Cuba, África do Sul, EUA e URSS."
+  ],
+  "linha": [
+    { "ano": "Séc. XIV–XV", "titulo": "Os reinos do Congo e do Ndongo", "texto": "O reino do Congo, com capital em Mbanza Kongo, mantinha comércio e diplomacia com Portugal a partir de 1483. Ao sul ficava o reino do Ndongo, cujo rei tinha o título de ngola, origem do nome Angola." },
+    { "ano": "1576", "titulo": "Fundação de Luanda", "texto": "Os portugueses fundam Luanda, que se torna um dos maiores portos de embarque de escravizados do Atlântico." },
+    { "ano": "1624–1663", "titulo": "Rainha Nzinga", "texto": "Nzinga Mbandi, rainha do Ndongo e de Matamba, resiste aos portugueses por décadas com diplomacia e guerra. É hoje um símbolo nacional angolano." },
+    { "ano": "1648", "titulo": "O Brasil reconquista Luanda", "texto": "Uma expedição saída do Rio de Janeiro, comandada por Salvador Correia de Sá, retoma Luanda dos holandeses, mostrando como Brasil e Angola estavam ligados pelo tráfico." },
+    { "ano": "1961–1975", "titulo": "Guerra de independência", "texto": "Movimentos como o MPLA, a FNLA e a UNITA lutam contra o domínio português. Depois da Revolução dos Cravos em Portugal, Angola se torna independente em 11 de novembro de 1975." },
+    { "ano": "1975–2002", "titulo": "Guerra civil", "texto": "MPLA (apoiado por Cuba e URSS) e UNITA (apoiada por África do Sul e EUA) lutam por quase três décadas. A guerra termina em 2002, com a morte do líder da UNITA, Jonas Savimbi." }
+  ],
+  "conexoes": [
+    { "area": "historia", "texto": "Luiz Felipe de Alencastro, em O trato dos viventes, mostra que Brasil e Angola formavam um único sistema econômico no Atlântico Sul." },
+    { "area": "sociologia", "texto": "A herança banto na cultura brasileira é parte do debate sobre identidade, racismo e a democracia racial." },
+    { "area": "politica", "texto": "A independência angolana está ligada à queda da ditadura em Portugal em 1974." }
+  ],
+  "aulas": ["florestan"],
+  "cartoes": [
+    { "frente": "De onde saiu a maior parte dos africanos escravizados trazidos ao Brasil?", "verso": "Da África Centro-Ocidental, região de Angola e do Congo." },
+    { "frente": "Quem foi a rainha Nzinga?", "verso": "Rainha do Ndongo e de Matamba que resistiu aos portugueses por décadas no século XVII." },
+    { "frente": "Cite três palavras do português do Brasil de origem banto.", "verso": "Samba, quitanda, cafuné (também moleque, caçula)." },
+    { "frente": "Quando Angola ficou independente?", "verso": "Em 11 de novembro de 1975." }
+  ]
+}
