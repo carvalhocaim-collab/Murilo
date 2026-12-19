@@ -592,7 +592,7 @@ input[type='text'] {
 .plano { margin-bottom: 20px; border-top: 4px solid var(--terracota); }
 .plano-topo { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
 .plano-medidor { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; min-width: 140px; }
-.plano-medidor strong { font-family: var(--fonte-titulo); font-size: 2rem; line-height: 1; color: var(--destaque); }
+.plano-medidor strong { font-family: var(--fonte-titulo); font-variant-numeric: lining-nums; font-size: 2rem; line-height: 1; color: var(--destaque); }
 .plano-medidor strong span { font-size: 1.1rem; color: var(--suave); }
 .barra { display: block; width: 140px; height: 8px; border-radius: 99px; background: var(--superficie-2); overflow: hidden; }
 .barra > span { display: block; height: 100%; background: var(--terracota); border-radius: 99px; transition: width 0.4s ease; }
