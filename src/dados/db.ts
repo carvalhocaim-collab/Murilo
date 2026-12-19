@@ -34,8 +34,11 @@ interface Esquema extends DBSchema {
 const NOME = 'centro-de-estudos-do-rascunho';
 let conexao: Promise<IDBPDatabase<Esquema>> | null = null;
 
-export function banco() {
-  conexao ??= openDB<Esquema>(NOME, 1, {
+/** true quando o navegador não deixou guardar dados e o app roda só na memória (nada fica salvo). */
+export let soNaMemoria = false;
+
+function abrir() {
+  return openDB<Esquema>(NOME, 1, {
     upgrade(db) {
       db.createObjectStore('cartoes', { keyPath: 'id' });
       db.createObjectStore('revisoes', { keyPath: 'id', autoIncrement: true }).createIndex('cartao', 'cartao');
@@ -43,6 +46,26 @@ export function banco() {
       db.createObjectStore('ajustes');
     },
   });
+}
+
+async function abrirComReserva() {
+  try {
+    if (typeof indexedDB === 'undefined') throw new Error('sem IndexedDB');
+    return await Promise.race([
+      abrir(),
+      new Promise<never>((_, rej) => setTimeout(() => rej(new Error('IndexedDB não respondeu')), 4000)),
+    ]);
+  } catch {
+    // Navegação privada ou página embutida sem armazenamento: usa um banco na memória.
+    // Substitui indexedDB e as classes IDB* globais por uma versão que só vive na memória.
+    await import('fake-indexeddb/auto');
+    soNaMemoria = true;
+    return abrir();
+  }
+}
+
+export function banco() {
+  conexao ??= abrirComReserva();
   return conexao;
 }
 

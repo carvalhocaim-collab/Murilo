@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Coruja, Meandro } from './componentes/Templo';
+import { soNaMemoria } from './dados/db';
 import { useEstado } from './dados/estado';
 import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
@@ -108,6 +109,11 @@ export function App() {
         <Meandro />
       </header>
       <main id="conteudo" tabIndex={-1}>
+        {soNaMemoria && (
+          <p className="aviso faixa-aviso" role="status">
+            Modo prévia: este navegador não deixou guardar dados, então o que você fizer some ao fechar a página.
+          </p>
+        )}
         {tela}
       </main>
       <nav aria-label="Menu" className="menu-baixo">
