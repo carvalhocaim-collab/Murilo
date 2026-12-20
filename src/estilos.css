@@ -693,7 +693,7 @@ input[type='text'] {
 .pergunta-destaque { font-family: var(--fonte-titulo); font-size: 1.4rem; line-height: 1.25; color: #f1c27d; margin: 0; }
 .checklist-retorno { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .checklist-retorno li { padding: 8px 12px; border-radius: 8px; background: var(--superficie-2); }
-.checklist-retorno li.ok { background: #e3ecd6; color: #2f4a16; }
+.checklist-retorno li.ok { background: color-mix(in srgb, #5e7a3a 22%, var(--campo)); color: var(--texto); }
 .checklist-retorno li.ok span { color: #5e7a3a; font-weight: 700; }
 .checklist-retorno li.falta span { color: var(--destaque); font-weight: 700; }
 .termo-grafico { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; align-items: end; height: 150px; }
@@ -704,7 +704,8 @@ input[type='text'] {
 .termo-mes { font-size: 0.78rem; color: var(--suave); }
 .mapa-areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .area { width: 100%; min-height: 48px; text-align: left; padding: 8px 12px; border-radius: 8px; border: 1px dashed var(--campo-borda); background: var(--campo); color: var(--suave); font: inherit; font-size: 0.9rem; cursor: pointer; }
-.area.conhecida { border-style: solid; border-color: var(--ouro); background: #f3e6c4; color: var(--texto); }
+.area.conhecida { border-style: solid; border-color: var(--ouro); background: color-mix(in srgb, var(--ouro) 20%, var(--campo)); color: var(--texto); }
+.area.conhecida span { color: var(--ouro); }
 .area.aberta { outline: 2px solid var(--destaque); outline-offset: 1px; }
 .pergunta-area { margin: 4px 0 0; padding: 12px; background: var(--superficie-2); border-left: 3px solid var(--destaque); line-height: 1.5; }
 .nota-lateral.bloco { display: block; margin-top: 2px; }
