@@ -4,7 +4,7 @@ import { Escrita } from '../componentes/Escrita';
 import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
-import { aulas, marcos, paises } from '../conteudo';
+import { aulas, marcos, paises, pessoas } from '../conteudo';
 import { aulasDaArea, AulasDaFicha } from './Aula';
 
 const ESTADOS: { v: EstadoLeitura; rotulo: string }[] = [
@@ -110,6 +110,11 @@ export function Biblioteca() {
         <span className="sobretitulo">Mundo</span>
         <strong className="titulo-modulo pequeno">Mapa do mundo</strong>
         <span>Toque num país e leia a história dele: {paises.length} países, e por que cada um importa.</span>
+      </a>
+      <a className="painel painel-faixa destaque-aulas" href="#/personagens">
+        <span className="sobretitulo">Sub-histórias</span>
+        <strong className="titulo-modulo pequeno">Pessoas que mudaram a história</strong>
+        <span>{pessoas.length} vidas por trás dos grandes momentos: quem liderou, quem resistiu, quem foi esquecido.</span>
       </a>
       </div>
 

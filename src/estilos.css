@@ -693,7 +693,7 @@ input[type='text'] {
 .pergunta-destaque { font-family: var(--fonte-titulo); font-size: 1.4rem; line-height: 1.25; color: #f1c27d; margin: 0; }
 .checklist-retorno { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .checklist-retorno li { padding: 8px 12px; border-radius: 8px; background: var(--superficie-2); }
-.checklist-retorno li.ok { background: #e3ecd6; color: #2f4a16; }
+.checklist-retorno li.ok { background: color-mix(in srgb, #5e7a3a 22%, var(--campo)); color: var(--texto); }
 .checklist-retorno li.ok span { color: #5e7a3a; font-weight: 700; }
 .checklist-retorno li.falta span { color: var(--destaque); font-weight: 700; }
 .termo-grafico { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; align-items: end; height: 150px; }
@@ -704,7 +704,8 @@ input[type='text'] {
 .termo-mes { font-size: 0.78rem; color: var(--suave); }
 .mapa-areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .area { width: 100%; min-height: 48px; text-align: left; padding: 8px 12px; border-radius: 8px; border: 1px dashed var(--campo-borda); background: var(--campo); color: var(--suave); font: inherit; font-size: 0.9rem; cursor: pointer; }
-.area.conhecida { border-style: solid; border-color: var(--ouro); background: #f3e6c4; color: var(--texto); }
+.area.conhecida { border-style: solid; border-color: var(--ouro); background: color-mix(in srgb, var(--ouro) 20%, var(--campo)); color: var(--texto); }
+.area.conhecida span { color: var(--ouro); }
 .area.aberta { outline: 2px solid var(--destaque); outline-offset: 1px; }
 .pergunta-area { margin: 4px 0 0; padding: 12px; background: var(--superficie-2); border-left: 3px solid var(--destaque); line-height: 1.5; }
 .nota-lateral.bloco { display: block; margin-top: 2px; }
@@ -782,6 +783,77 @@ input[type='text'] {
   .bolha { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .pensando { animation: none; } }
+
+/* ---------- pessoas da história ---------- */
+.filtro-areas button {
+  font: inherit; min-height: 40px; padding: 6px 14px; border: 1px solid var(--borda); background: var(--superficie);
+  color: var(--texto); font-size: 0.92rem; font-weight: 600; cursor: pointer;
+}
+.filtro-areas button[aria-pressed='true'] { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
+.filtros-pessoas { display: flex; flex-direction: column; gap: 10px; }
+.filtros-pessoas input { max-width: 520px; }
+.grade-pessoas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.cartao-pessoa {
+  height: 100%; display: flex; flex-direction: column; gap: 4px; padding: 16px; text-decoration: none; color: var(--texto);
+  background: var(--superficie); border: 1px solid var(--borda); border-top: 4px solid var(--azul);
+}
+.cartao-pessoa:hover { border-color: var(--terracota); }
+.cartao-pessoa strong { font-family: var(--fonte-titulo); font-size: 1.35rem; line-height: 1.15; }
+.cartao-pessoa > span:last-child { color: var(--suave); line-height: 1.4; }
+.etiqueta-pessoa { border-color: var(--azul); color: var(--azul); }
+.quem-fez { align-items: center; }
+
+/* ---------- ENEM ---------- */
+.link-claro { color: #e2a07f; }
+.grade-enem { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; }
+@media (max-width: 860px) { .grade-enem { grid-template-columns: 1fr; } }
+.placar-enem { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; }
+.placar-enem strong { font-family: var(--fonte-titulo); font-size: 1.8rem; color: var(--destaque); }
+.disciplina-enem { display: flex; flex-direction: column; gap: 12px; }
+.grade-temas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.cartao-tema {
+  height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 16px; text-decoration: none; color: var(--texto);
+  background: var(--superficie); border: 1px solid var(--borda); border-left: 4px solid var(--terracota);
+}
+.cartao-tema:hover { border-color: var(--terracota); }
+.cartao-tema strong { font-family: var(--fonte-titulo); font-size: 1.3rem; line-height: 1.15; }
+.peso { font-size: 0.88rem; color: var(--destaque); font-weight: 600; margin: 0; }
+.aviso-armadilha { border-color: var(--ouro); }
+.linha-check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.linha-check input { width: 20px; height: 20px; accent-color: var(--destaque); }
+.cabeca-questao { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.cronometro { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--suave); }
+.cronometro.passou { color: var(--perigo); }
+.questao-enem { display: flex; flex-direction: column; gap: 16px; }
+.texto-base { margin: 0; padding: 16px 18px; background: var(--superficie); border: 1px solid var(--borda); font-family: var(--fonte-leitura); font-size: 1.04rem; line-height: 1.6; }
+.texto-base p { margin: 0 0 8px; }
+.texto-base cite { font-size: 0.82rem; color: var(--suave); font-style: normal; }
+.enunciado { font-weight: 600; font-size: 1.05rem; line-height: 1.5; margin: 0; }
+.alternativas { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.alternativa {
+  display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; min-height: 48px; cursor: pointer;
+  background: var(--campo); border: 1px solid var(--campo-borda); line-height: 1.45;
+}
+.alternativa input { position: absolute; opacity: 0; pointer-events: none; }
+.alternativa:focus-within { outline: 3px solid var(--azul); outline-offset: 2px; }
+.alternativa .letra {
+  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--suave);
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem;
+}
+.alternativa.marcada { border-color: var(--azul); background: var(--superficie-2); }
+.alternativa.marcada .letra { background: var(--azul); border-color: var(--azul); color: #fff; }
+.alternativa.certa { border-color: #3f7a2a; background: #e6f0dc; color: #1c2a12; }
+.alternativa.certa .letra { background: #3f7a2a; border-color: #3f7a2a; color: #fff; }
+.alternativa.errada { border-color: var(--perigo); background: #f6dedb; color: #3a1210; }
+.alternativa.errada .letra { background: var(--perigo); border-color: var(--perigo); color: #fff; }
+.alternativas:disabled .alternativa { cursor: default; }
+.resultado-questao.acertou { border-top: 5px solid #3f7a2a; }
+.resultado-questao.errou { border-top: 5px solid var(--perigo); }
+.lista-erros { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.lista-erros p { margin: 0; line-height: 1.5; }
+.motivo-erro select { max-width: 320px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.etiqueta-enem { border-color: var(--terracota); color: var(--destaque); background: var(--superficie-2); }
 
 /* ---- Selos de evidência ---- */
 .selo {

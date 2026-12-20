@@ -1,0 +1,514 @@
+[
+ {
+  "id": "q01",
+  "tema": "contemporanea",
+  "texto": "Art. 1º Os homens nascem e permanecem livres e iguais em direitos. As distinções sociais só podem fundar-se na utilidade comum.",
+  "fonte": "Declaração dos Direitos do Homem e do Cidadão, França, 1789.",
+  "enunciado": "Considerando a sociedade francesa da época, o artigo citado se opunha diretamente",
+  "alternativas": [
+   "ao direito de propriedade privada defendido pela burguesia.",
+   "à participação dos camponeses na vida política nacional.",
+   "à existência de um mercado livre para a compra e venda de mercadorias.",
+   "à separação entre os poderes Executivo, Legislativo e Judiciário.",
+   "à divisão da sociedade em ordens com privilégios definidos pelo nascimento."
+  ],
+  "correta": 4,
+  "explicacao": "No Antigo Regime, clero e nobreza tinham privilégios de nascimento (isenção de impostos, cargos). Dizer que as distinções só podem vir da utilidade comum ataca exatamente isso. As outras alternativas citam coisas que a Revolução defendeu, não combateu."
+ },
+ {
+  "id": "q02",
+  "tema": "contemporanea",
+  "texto": "Durante décadas, as duas superpotências evitaram o confronto direto, mas apoiaram lados opostos em guerras na Coreia, no Vietnã, em Angola e no Afeganistão, além de disputarem a corrida espacial.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O contexto descrito caracteriza a Guerra Fria, marcada por",
+  "alternativas": [
+   "conflitos indiretos e disputa de influência entre blocos capitalista e socialista.",
+   "a neutralidade dos países africanos e asiáticos recém-independentes.",
+   "o fim das armas nucleares após a Crise dos Mísseis.",
+   "uma aliança militar entre EUA e URSS contra o nazifascismo.",
+   "a vitória militar dos Estados Unidos sobre a União Soviética em 1962."
+  ],
+  "correta": 0,
+  "explicacao": "A Guerra Fria foi uma disputa entre blocos sem guerra direta entre EUA e URSS. Os conflitos aconteceram por procuração, em outros países. A aliança contra o nazismo foi antes (Segunda Guerra), e a Crise dos Mísseis não acabou com as armas nucleares."
+ },
+ {
+  "id": "q03",
+  "tema": "contemporanea",
+  "texto": "Nas novas fábricas da Inglaterra, homens, mulheres e crianças trabalhavam até 14 horas por dia, no ritmo das máquinas. Em algumas regiões, trabalhadores invadiram oficinas e quebraram teares mecânicos.",
+  "fonte": "Texto escrito para este exercício, com base em relatos do início do século XIX.",
+  "enunciado": "A destruição de máquinas mencionada no texto, conhecida como ludismo, expressava",
+  "alternativas": [
+   "a defesa dos proprietários contra a concorrência estrangeira.",
+   "a luta da nobreza contra a industrialização.",
+   "a resistência de trabalhadores à perda de empregos e às novas condições de trabalho.",
+   "um movimento camponês pela volta da servidão feudal.",
+   "a adesão dos operários ao socialismo científico de Marx."
+  ],
+  "correta": 2,
+  "explicacao": "O ludismo foi uma reação de trabalhadores que viam as máquinas tirar seus empregos e piorar as condições de trabalho. Foi anterior à obra de Marx (o Manifesto é de 1848)."
+ },
+ {
+  "id": "q04",
+  "tema": "brasil-colonia",
+  "texto": "O Brasil, na época colonial, foi organizado para fornecer açúcar, ouro e outros produtos tropicais ao mercado europeu, com base no latifúndio, na monocultura e no trabalho escravo.",
+  "fonte": "Texto escrito para este exercício, com base em Caio Prado Júnior, Formação do Brasil contemporâneo (1942).",
+  "enunciado": "A interpretação apresentada destaca que a economia colonial tinha como característica central",
+  "alternativas": [
+   "a produção voltada para o abastecimento do mercado interno.",
+   "a industrialização incentivada pela Coroa portuguesa.",
+   "a orientação para a exportação, em benefício da metrópole.",
+   "o predomínio da pequena propriedade familiar.",
+   "o uso de trabalho assalariado de imigrantes europeus."
+  ],
+  "correta": 2,
+  "explicacao": "É a ideia do sentido da colonização: produzir para fora, enriquecendo Portugal. O trabalho assalariado de imigrantes e a industrialização são processos bem posteriores."
+ },
+ {
+  "id": "q05",
+  "tema": "brasil-colonia",
+  "texto": "Os quilombos eram comunidades formadas principalmente por africanos e descendentes que fugiam da escravidão. Palmares, em Alagoas, resistiu por quase um século e chegou a reunir milhares de pessoas, que plantavam, comerciavam e se defendiam dos ataques.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "A experiência de Palmares contraria a visão de que os escravizados",
+  "alternativas": [
+   "tinham estratégias diversas de resistência ao sistema escravista.",
+   "se organizavam em comunidades com produção própria.",
+   "aceitavam passivamente a condição imposta pelos senhores.",
+   "mantinham relações comerciais com a população livre.",
+   "enfrentavam expedições militares organizadas pelo governo colonial."
+  ],
+  "correta": 2,
+  "explicacao": "A pergunta pede o que Palmares CONTRARIA. As outras alternativas são confirmadas pelo texto; o que ele desmente é a ideia de passividade."
+ },
+ {
+  "id": "q06",
+  "tema": "brasil-colonia",
+  "texto": "Enquanto a Inconfidência Mineira reuniu poetas, padres, militares e proprietários endividados, a Conjuração Baiana de 1798 envolveu alfaiates, soldados, escravizados e libertos, e defendia o fim da escravidão e a igualdade entre as pessoas.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "A comparação entre os dois movimentos evidencia que",
+  "alternativas": [
+   "ambos foram liderados pela elite colonial e tinham o mesmo programa.",
+   "a Conjuração Baiana tinha um caráter mais popular e propostas sociais mais radicais.",
+   "a Inconfidência Mineira defendia o fim imediato da escravidão.",
+   "a Conjuração Baiana foi inspirada apenas por ideias religiosas.",
+   "os dois movimentos queriam manter o domínio português."
+  ],
+  "correta": 1,
+  "explicacao": "A composição social e as propostas (abolição, igualdade) mostram o caráter popular da Conjuração Baiana, também chamada Revolta dos Alfaiates. A Inconfidência não propunha acabar com a escravidão."
+ },
+ {
+  "id": "q07",
+  "tema": "brasil-imperio",
+  "texto": "Art. 1º É declarada extinta, desde a data desta lei, a escravidão no Brasil. Art. 2º Revogam-se as disposições em contrário.",
+  "fonte": "Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea).",
+  "enunciado": "A brevidade da lei ajuda a entender uma característica do processo de abolição no Brasil, que foi",
+  "alternativas": [
+   "planejado para garantir educação pública aos ex-escravizados.",
+   "seguido de indenização aos senhores de escravizados.",
+   "acompanhado de reforma agrária para os libertos.",
+   "resultado exclusivo da vontade da família imperial.",
+   "realizado sem medidas de integração social da população liberta."
+  ],
+  "correta": 4,
+  "explicacao": "A lei só declarou a escravidão extinta. Não houve terra, escola ou trabalho para os libertos, nem indenização aos senhores. Hoje se destaca também a pressão de abolicionistas e dos próprios escravizados, por isso a ideia de vontade exclusiva da família imperial está errada."
+ },
+ {
+  "id": "q08",
+  "tema": "brasil-imperio",
+  "texto": "Pela Constituição de 1824, só podiam votar os homens com renda mínima anual; para ser eleito, a renda exigida era ainda maior. Escravizados não votavam.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O tipo de voto descrito é chamado de",
+  "alternativas": [
+   "secreto.",
+   "universal.",
+   "censitário.",
+   "feminino.",
+   "facultativo."
+  ],
+  "correta": 2,
+  "explicacao": "Voto censitário é o que depende de renda. O voto universal (para todos os adultos) só se consolidou no Brasil muito depois, e o voto feminino veio em 1932."
+ },
+ {
+  "id": "q09",
+  "tema": "republica-vargas",
+  "texto": "Na Primeira República, o eleitor do interior votava de forma aberta, sob a vigilância do chefe político local, que oferecia favores ou ameaçava quem não obedecesse.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "A prática descrita é conhecida como",
+  "alternativas": [
+   "voto obrigatório, ligado ao Estado Novo.",
+   "sufrágio universal, ligado à democracia direta.",
+   "voto de cabresto, ligado ao coronelismo.",
+   "voto distrital, ligado ao parlamentarismo.",
+   "plebiscito, ligado à soberania popular."
+  ],
+  "correta": 2,
+  "explicacao": "O coronel controlava os votos da sua região, o voto de cabresto, porque o voto era aberto. O voto secreto só veio com o Código Eleitoral de 1932."
+ },
+ {
+  "id": "q10",
+  "tema": "republica-vargas",
+  "texto": "A Consolidação das Leis do Trabalho, de 1943, reuniu direitos como jornada de oito horas, férias remuneradas e carteira de trabalho, ao mesmo tempo que manteve os sindicatos sob controle do Ministério do Trabalho.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "A política trabalhista do governo Vargas combinava",
+  "alternativas": [
+   "ampliação de direitos e controle estatal sobre a organização dos trabalhadores.",
+   "abolição do salário mínimo e incentivo à informalidade.",
+   "extensão imediata dos direitos aos trabalhadores rurais e domésticos.",
+   "apoio às greves e oposição ao empresariado industrial.",
+   "fim dos direitos trabalhistas e liberdade total dos sindicatos."
+  ],
+  "correta": 0,
+  "explicacao": "A Era Vargas deu direitos, mas atrelou os sindicatos ao Estado. Os trabalhadores rurais e as domésticas ficaram de fora da CLT por muito tempo, por isso não houve extensão imediata a eles."
+ },
+ {
+  "id": "q11",
+  "tema": "ditadura",
+  "texto": "Ato Institucional nº 5 (1968): o Presidente da República poderá decretar o recesso do Congresso Nacional […] Fica suspensa a garantia de habeas corpus, nos casos de crimes políticos contra a segurança nacional.",
+  "fonte": "Trecho adaptado do AI-5, de 13 de dezembro de 1968.",
+  "enunciado": "As medidas citadas mostram que o AI-5",
+  "alternativas": [
+   "ampliou o poder do Legislativo sobre o Executivo.",
+   "fortaleceu a proteção dos cidadãos contra prisões arbitrárias.",
+   "concentrou poderes no Executivo e reduziu garantias individuais.",
+   "garantiu a liberdade de imprensa e de expressão.",
+   "restabeleceu as eleições diretas para presidente."
+  ],
+  "correta": 2,
+  "explicacao": "Fechar o Congresso e suspender o habeas corpus concentra poder no presidente e deixa as pessoas sem proteção contra prisões ilegais. Foi o começo dos anos de chumbo."
+ },
+ {
+  "id": "q12",
+  "tema": "ditadura",
+  "texto": "Entre 1968 e 1973 o PIB brasileiro cresceu mais de 10% ao ano. Ao mesmo tempo, a parcela da renda nacional apropriada pelos 10% mais ricos aumentou.",
+  "fonte": "Texto escrito para este exercício, com base em dados históricos do período.",
+  "enunciado": "Os dados indicam que o chamado milagre econômico",
+  "alternativas": [
+   "reduziu de forma significativa a desigualdade de renda.",
+   "foi acompanhado de ampla liberdade política.",
+   "foi um período de recessão e desemprego em massa.",
+   "dependeu exclusivamente do mercado interno, sem endividamento.",
+   "combinou crescimento acelerado com concentração de renda."
+  ],
+  "correta": 4,
+  "explicacao": "Cresceu muito, mas concentrou renda: o bolo cresceu sem ser dividido. Também houve endividamento externo e repressão política."
+ },
+ {
+  "id": "q13",
+  "tema": "antiguidade",
+  "texto": "Em Atenas, no século V a.C., os cidadãos participavam diretamente da assembleia e podiam ser sorteados para cargos públicos. Eram cidadãos apenas os homens adultos, livres e filhos de atenienses.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "Comparada às democracias atuais, a democracia ateniense",
+  "alternativas": [
+   "era representativa, com deputados eleitos pelo povo.",
+   "não admitia a escravidão.",
+   "garantia o voto a todas as pessoas maiores de 16 anos.",
+   "incluía mulheres e estrangeiros residentes.",
+   "era direta, mas excluía a maior parte da população."
+  ],
+  "correta": 4,
+  "explicacao": "Era direta (os cidadãos votavam na assembleia), mas mulheres, estrangeiros e escravizados ficavam de fora, a maior parte dos moradores."
+ },
+ {
+  "id": "q14",
+  "tema": "patrimonio",
+  "texto": "O Iphan registrou como patrimônio cultural imaterial do Brasil bens como o samba de roda do Recôncavo Baiano, o ofício das baianas de acarajé e a arte gráfica Kusiwa dos povos Wajãpi.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O registro desses bens tem como objetivo",
+  "alternativas": [
+   "impedir que essas tradições mudem com o tempo.",
+   "transformar essas práticas em produtos turísticos padronizados.",
+   "substituir a cultura popular pela cultura erudita.",
+   "proteger construções antigas de valor arquitetônico.",
+   "valorizar saberes e práticas de grupos que formam a diversidade cultural brasileira."
+  ],
+  "correta": 4,
+  "explicacao": "Patrimônio imaterial são saberes, festas, ofícios e formas de expressão. O registro valoriza a diversidade, incluindo culturas afro-brasileiras e indígenas, sem congelá-las no tempo."
+ },
+ {
+  "id": "q15",
+  "tema": "urbanizacao",
+  "texto": "Em muitas metrópoles brasileiras, os bairros com melhor infraestrutura concentram a população de maior renda, enquanto a população pobre ocupa periferias distantes ou áreas de risco, como encostas e margens de rios.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O fenômeno descrito é chamado de",
+  "alternativas": [
+   "segregação socioespacial.",
+   "desmetropolização.",
+   "conurbação.",
+   "êxodo urbano.",
+   "verticalização rural."
+  ],
+  "correta": 0,
+  "explicacao": "Segregação socioespacial é a separação dos grupos sociais no espaço da cidade, ligada ao preço da terra e à desigualdade."
+ },
+ {
+  "id": "q16",
+  "tema": "urbanizacao",
+  "texto": "Asfalto e concreto impedem que a água da chuva penetre no solo. Em dias de chuva forte, grande volume de água escorre rapidamente para os rios canalizados, que transbordam.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O texto relaciona as enchentes urbanas principalmente à",
+  "alternativas": [
+   "chuva ácida.",
+   "erosão eólica.",
+   "inversão térmica.",
+   "impermeabilização do solo.",
+   "desertificação."
+  ],
+  "correta": 3,
+  "explicacao": "Com o solo coberto, a água não infiltra e escoa toda de uma vez. A inversão térmica tem a ver com poluição do ar, não com enchentes."
+ },
+ {
+  "id": "q17",
+  "tema": "agraria",
+  "texto": "Segundo o Censo Agropecuário, a agricultura familiar ocupa uma parte pequena da área dos estabelecimentos rurais, mas emprega a maioria das pessoas ocupadas no campo e responde por parcela importante dos alimentos consumidos no país.",
+  "fonte": "Texto escrito para este exercício, com base no Censo Agropecuário do IBGE.",
+  "enunciado": "As informações evidenciam",
+  "alternativas": [
+   "a inexistência de concentração fundiária no Brasil.",
+   "que o agronegócio exportador é o principal empregador do campo.",
+   "a pouca importância da pequena produção para a economia brasileira.",
+   "o contraste entre a concentração de terras e o papel da agricultura familiar no emprego e na alimentação.",
+   "que a reforma agrária já foi concluída no país."
+  ],
+  "correta": 3,
+  "explicacao": "Pouca terra, muita gente trabalhando e muito alimento: é o contraste que mostra a concentração fundiária e a importância da agricultura familiar."
+ },
+ {
+  "id": "q18",
+  "tema": "ambiente",
+  "texto": "O efeito estufa é um fenômeno natural que mantém a temperatura média da Terra adequada à vida. No entanto, desde a Revolução Industrial, a concentração de gás carbônico na atmosfera aumentou muito.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "De acordo com o texto, o aquecimento global atual está associado",
+  "alternativas": [
+   "à diminuição da atividade industrial no mundo.",
+   "ao buraco na camada de ozônio, causado pelo gás carbônico.",
+   "à intensificação do efeito estufa por atividades humanas, como a queima de combustíveis fósseis.",
+   "a mudanças naturais sem relação com as emissões humanas.",
+   "ao fim do efeito estufa natural."
+  ],
+  "correta": 2,
+  "explicacao": "O efeito estufa é natural e necessário. O problema é a intensificação causada pelas emissões, sobretudo da queima de carvão, petróleo e gás e do desmatamento. O buraco na camada de ozônio é outro fenômeno."
+ },
+ {
+  "id": "q19",
+  "tema": "globalizacao",
+  "texto": "Um mesmo celular pode ser projetado nos Estados Unidos, ter componentes produzidos na Coreia do Sul e em Taiwan, ser montado na China com minérios extraídos na África e ser vendido no mundo inteiro.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "A situação descrita exemplifica",
+  "alternativas": [
+   "a fragmentação da produção em cadeias globais, característica da globalização.",
+   "a autossuficiência produtiva dos países.",
+   "o isolamento comercial dos países asiáticos.",
+   "o fim das empresas transnacionais.",
+   "a volta do pacto colonial do século XVI."
+  ],
+  "correta": 0,
+  "explicacao": "As etapas da produção ficam espalhadas por vários países conforme custos e tecnologia. É a cadeia global de valor, típica das empresas transnacionais."
+ },
+ {
+  "id": "q20",
+  "tema": "etica",
+  "texto": "Age apenas segundo uma máxima tal que possas ao mesmo tempo querer que ela se torne lei universal.",
+  "fonte": "KANT, I. Fundamentação da metafísica dos costumes, 1785.",
+  "enunciado": "Para o filósofo, uma ação é moralmente correta quando",
+  "alternativas": [
+   "pode ser seguida por todos sem contradição, por dever.",
+   "segue o costume da sociedade em que a pessoa vive.",
+   "traz vantagens para quem a pratica.",
+   "produz a maior felicidade para o maior número de pessoas.",
+   "é recompensada por uma autoridade religiosa."
+  ],
+  "correta": 0,
+  "explicacao": "É o imperativo categórico: a regra da ação deve poder valer para todos. A maior felicidade para o maior número é o utilitarismo, que julga pelas consequências."
+ },
+ {
+  "id": "q21",
+  "tema": "etica",
+  "texto": "A virtude é uma disposição de caráter que consiste num meio-termo entre dois vícios, um por excesso e outro por falta. A coragem, por exemplo, fica entre a covardia e a temeridade.",
+  "fonte": "Texto escrito para este exercício, com base em Aristóteles, Ética a Nicômaco.",
+  "enunciado": "Para Aristóteles, a pessoa virtuosa",
+  "alternativas": [
+   "evita qualquer tipo de prazer.",
+   "calcula as consequências para maximizar o prazer geral.",
+   "segue regras universais deduzidas pela razão pura.",
+   "busca o justo meio por meio do hábito e da prudência.",
+   "age apenas para obedecer às leis da cidade."
+  ],
+  "correta": 3,
+  "explicacao": "Para Aristóteles a virtude é o meio-termo, aprendido pela prática (hábito) com prudência. Regras universais pela razão é Kant; maximizar o prazer geral é o utilitarismo."
+ },
+ {
+  "id": "q22",
+  "tema": "conhecimento",
+  "texto": "Suponhamos que a mente seja um papel em branco, sem quaisquer ideias. De onde ela as obtém? A isso respondo numa palavra: da experiência.",
+  "fonte": "LOCKE, J. Ensaio sobre o entendimento humano, 1690 (tradução adaptada).",
+  "enunciado": "O trecho expressa a posição filosófica conhecida como",
+  "alternativas": [
+   "idealismo platônico.",
+   "racionalismo.",
+   "ceticismo absoluto.",
+   "existencialismo.",
+   "empirismo."
+  ],
+  "correta": 4,
+  "explicacao": "Empirismo: todo conhecimento vem da experiência. O racionalismo (Descartes) defende ideias inatas e a razão como fonte segura."
+ },
+ {
+  "id": "q23",
+  "tema": "politica-filo",
+  "texto": "Durante o tempo em que os homens vivem sem um poder comum capaz de mantê-los a todos em respeito, eles se encontram naquela condição a que se chama guerra; e uma guerra que é de todos os homens contra todos os homens.",
+  "fonte": "HOBBES, T. Leviatã, 1651 (tradução adaptada).",
+  "enunciado": "Para resolver a situação descrita, o autor defende",
+  "alternativas": [
+   "a abolição de qualquer forma de governo.",
+   "a volta ao estado de natureza.",
+   "a divisão do poder em três esferas independentes.",
+   "o direito do povo de se rebelar sempre que discordar do governo.",
+   "um Estado soberano forte, criado por um pacto, para garantir a paz."
+  ],
+  "correta": 4,
+  "explicacao": "Hobbes propõe que todos transfiram seu poder a um soberano forte (o Leviatã) em troca de segurança. A divisão dos poderes é de Montesquieu; o direito de resistência é de Locke."
+ },
+ {
+  "id": "q24",
+  "tema": "politica-filo",
+  "texto": "O homem nasce livre, e por toda parte encontra-se a ferros.",
+  "fonte": "ROUSSEAU, J.-J. O contrato social, 1762 (tradução adaptada).",
+  "enunciado": "A frase introduz a ideia de que a legitimidade do poder político depende",
+  "alternativas": [
+   "da aprovação da Igreja.",
+   "da herança dinástica do rei.",
+   "da força militar do governante.",
+   "do sucesso econômico do Estado.",
+   "da vontade geral expressa pelo povo soberano."
+  ],
+  "correta": 4,
+  "explicacao": "Para Rousseau, só é legítimo o poder que nasce de um pacto em que o povo é soberano e se guia pela vontade geral."
+ },
+ {
+  "id": "q25",
+  "tema": "filo-contemporanea",
+  "texto": "Ninguém nasce mulher: torna-se mulher.",
+  "fonte": "BEAUVOIR, S. O segundo sexo, 1949.",
+  "enunciado": "A frase sustenta que",
+  "alternativas": [
+   "não existem desigualdades entre homens e mulheres.",
+   "a condição feminina é construída socialmente e historicamente.",
+   "as mulheres devem aceitar o destino definido pela natureza.",
+   "a educação não influencia os comportamentos de gênero.",
+   "as diferenças de papéis entre homens e mulheres são determinadas pela biologia."
+  ],
+  "correta": 1,
+  "explicacao": "Beauvoir separa o fato biológico da condição social: ser mulher, com os papéis e limites impostos, é algo construído pela sociedade."
+ },
+ {
+  "id": "q26",
+  "tema": "cidadania",
+  "texto": "Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza […]",
+  "fonte": "Constituição da República Federativa do Brasil, 1988.",
+  "enunciado": "Mesmo com o princípio da igualdade na lei, o Estado brasileiro adotou ações afirmativas, como a reserva de vagas em universidades. Essa política se justifica porque",
+  "alternativas": [
+   "as desigualdades raciais já desapareceram no Brasil.",
+   "a Constituição proíbe qualquer diferença de tratamento entre pessoas.",
+   "as universidades públicas devem atender apenas estudantes de escolas privadas.",
+   "a igualdade formal na lei não basta para corrigir desigualdades históricas.",
+   "os direitos sociais não estão previstos na Constituição."
+  ],
+  "correta": 3,
+  "explicacao": "É a diferença entre igualdade formal (na lei) e igualdade material (na vida real). Tratar desigualmente os desiguais busca corrigir desvantagens históricas."
+ },
+ {
+  "id": "q27",
+  "tema": "cidadania",
+  "texto": "Em 1955, uma costureira negra se recusou a ceder seu assento a um passageiro branco num ônibus de Montgomery, nos Estados Unidos. Sua prisão levou a um boicote aos ônibus que durou mais de um ano.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "O episódio exemplifica uma forma de ação dos movimentos sociais baseada na",
+  "alternativas": [
+   "defesa da segregação racial.",
+   "desobediência civil e na pressão coletiva não violenta.",
+   "luta armada contra o Estado.",
+   "negociação secreta entre líderes partidários.",
+   "recusa de qualquer participação política."
+  ],
+  "correta": 1,
+  "explicacao": "Rosa Parks desobedeceu a uma lei injusta e a comunidade negra organizou um boicote: desobediência civil e pressão coletiva sem violência, o mesmo método usado por Gandhi."
+ },
+ {
+  "id": "q28",
+  "tema": "trabalho",
+  "texto": "No modelo de produção criado por Henry Ford, cada trabalhador repetia uma única tarefa, na linha de montagem, para produzir em grande quantidade e com custo menor. Já no modelo japonês, a produção é flexível e ocorre conforme a demanda.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "Os modelos descritos são, respectivamente,",
+  "alternativas": [
+   "fordismo e manufatura medieval.",
+   "fordismo e toyotismo.",
+   "feudalismo e capitalismo.",
+   "taylorismo e artesanato.",
+   "toyotismo e fordismo."
+  ],
+  "correta": 1,
+  "explicacao": "Fordismo: linha de montagem e produção em massa. Toyotismo: produção flexível, just in time, sob demanda."
+ },
+ {
+  "id": "q29",
+  "tema": "trabalho",
+  "texto": "O trabalhador se torna tanto mais pobre quanto mais riqueza produz […] O objeto que o trabalho produz se lhe opõe como um ser estranho.",
+  "fonte": "MARX, K. Manuscritos econômico-filosóficos, 1844 (tradução adaptada).",
+  "enunciado": "O conceito expresso no trecho é o de",
+  "alternativas": [
+   "fato social.",
+   "ação social racional.",
+   "mobilidade social.",
+   "solidariedade orgânica.",
+   "alienação do trabalho."
+  ],
+  "correta": 4,
+  "explicacao": "Para Marx, na alienação o trabalhador não se reconhece no que produz, que pertence a outro. Solidariedade orgânica e fato social são de Durkheim; ação social é de Weber."
+ },
+ {
+  "id": "q30",
+  "tema": "cultura",
+  "texto": "Filmes, músicas e programas de televisão são produzidos em série, como mercadorias, seguindo fórmulas de sucesso que padronizam o gosto do público e estimulam o consumo.",
+  "fonte": "Texto escrito para este exercício, com base em Adorno e Horkheimer.",
+  "enunciado": "A crítica apresentada corresponde ao conceito de",
+  "alternativas": [
+   "relativismo cultural.",
+   "patrimônio imaterial.",
+   "democracia racial.",
+   "capital social.",
+   "indústria cultural."
+  ],
+  "correta": 4,
+  "explicacao": "Indústria cultural é o conceito da Escola de Frankfurt para a cultura produzida como mercadoria, que padroniza e entretém."
+ },
+ {
+  "id": "q31",
+  "tema": "desigualdade",
+  "texto": "Na década de 1950, pesquisas patrocinadas pela UNESCO procuravam no Brasil um exemplo de harmonia racial. Os resultados, porém, mostraram preconceito e grande desigualdade entre brancos e negros.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "Os resultados das pesquisas contribuíram para questionar",
+  "alternativas": [
+   "a industrialização do Sudeste.",
+   "o sistema de castas na Índia.",
+   "a imigração europeia no século XIX.",
+   "a existência de escravidão no período colonial.",
+   "o mito da democracia racial."
+  ],
+  "correta": 4,
+  "explicacao": "A ideia de que o Brasil era uma democracia racial foi criticada a partir dessas pesquisas, com sociólogos como Florestan Fernandes."
+ },
+ {
+  "id": "q32",
+  "tema": "globalizacao",
+  "texto": "Na Conferência de Bretton Woods (1944), os países aliados criaram o FMI e o Banco Mundial e definiram o dólar, ligado ao ouro, como moeda de referência internacional.",
+  "fonte": "Texto escrito para este exercício.",
+  "enunciado": "Essas decisões revelam",
+  "alternativas": [
+   "o declínio econômico dos Estados Unidos após a Segunda Guerra.",
+   "o fim do comércio internacional.",
+   "a construção de uma ordem econômica internacional liderada pelos Estados Unidos.",
+   "a criação da União Europeia.",
+   "a adoção do socialismo pelos países ocidentais."
+  ],
+  "correta": 2,
+  "explicacao": "Bretton Woods organizou a economia do pós-guerra em torno do dólar e de instituições que os EUA lideravam."
+ }
+]
