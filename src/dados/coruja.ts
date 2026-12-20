@@ -1,0 +1,191 @@
+import Anthropic from '@anthropic-ai/sdk';
+import {
+  aulaPorId,
+  marcos,
+  paisPorId,
+  pessoaPorId,
+  questaoEnemPorId,
+  temaEnemPorId,
+} from '../conteudo';
+
+/**
+ * A Coruja é a professora IA do Centro de Estudos. O app não tem servidor:
+ * ela fala direto com a API da Anthropic, com a chave que o próprio estudante
+ * guarda neste aparelho (localStorage). A chave nunca entra na cópia de segurança.
+ */
+
+export const MODELO_CORUJA = 'claude-opus-5-5';
+const CHAVE_LOCAL = 'rascunho.coruja.chave';
+const CONVERSA_LOCAL = 'rascunho.coruja.conversa';
+
+export function lerChave(): string {
+  try {
+    return localStorage.getItem(CHAVE_LOCAL) ?? '';
+  } catch {
+    return '';
+  }
+}
+
+export function salvarChave(chave: string) {
+  const limpa = chave.trim();
+  if (limpa) localStorage.setItem(CHAVE_LOCAL, limpa);
+  else localStorage.removeItem(CHAVE_LOCAL);
+}
+
+export type Modo = 'explicar' | 'corrigir' | 'debater' | 'testar';
+
+export const MODOS: { id: Modo; nome: string; dica: string }[] = [
+  { id: 'explicar', nome: 'Explicar em níveis', dica: 'Pergunte qualquer coisa. Ela começa simples e aprofunda quando você pedir.' },
+  { id: 'corrigir', nome: 'Corrigir minha resposta', dica: 'Escreva o que você entendeu ou cole sua resposta. Ela aponta o que está certo, o que está errado e por quê.' },
+  { id: 'debater', nome: 'Debater', dica: 'Defenda uma ideia. Ela discorda quando tiver motivo e mostra o outro lado.' },
+  { id: 'testar', nome: 'Me testar', dica: 'Ela faz perguntas, uma de cada vez, e corrige cada resposta.' },
+];
+
+export type Mensagem = { papel: 'estudante' | 'coruja'; texto: string; modo?: Modo };
+
+export function lerConversa(): { contexto: string; mensagens: Mensagem[] } | null {
+  try {
+    const t = localStorage.getItem(CONVERSA_LOCAL);
+    return t ? JSON.parse(t) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function salvarConversa(contexto: string, mensagens: Mensagem[]) {
+  try {
+    if (mensagens.length) localStorage.setItem(CONVERSA_LOCAL, JSON.stringify({ contexto, mensagens: mensagens.slice(-40) }));
+    else localStorage.removeItem(CONVERSA_LOCAL);
+  } catch {
+    /* sem espaço: segue sem guardar */
+  }
+}
+
+export const SISTEMA = `Você é a Coruja, a professora do Centro de Estudos do Rascunho, um aplicativo pessoal de estudos de um estudante brasileiro que se prepara para o ENEM de 2027 e estuda história, filosofia, psicologia, sociologia, geografia e economia por conta própria, de 30 a 40 minutos por dia.
+
+Fale sempre em português do Brasil, como uma professora próxima, direta e paciente. Nada de bajulação: não elogie a pergunta, vá ao ponto.
+
+Como você ensina:
+- Explique em níveis. Nível 1: simples, com um exemplo do dia a dia, como para alguém que nunca ouviu falar do assunto. Nível 2: o que o ENEM cobra, com conceitos, causas, consequências e datas que importam. Nível 3: aprofundado, com debates entre historiadores ou autores e textos para ler. Comece no nível 1, a menos que o estudante peça outro, e diga em que nível está e como subir ou descer.
+- Separe sempre fato de interpretação. Comece o parágrafo com "Fato:" quando for algo bem documentado e aceito pelas fontes. Use "Hipótese:" quando for uma explicação possível, mas não comprovada. Use "Em debate:" quando especialistas discordam entre si, e diga quem defende o quê. Não precisa marcar todo parágrafo, mas marque sempre que a diferença importar.
+- Corrija. Se o estudante disser algo errado, diga com clareza que está errado, explique o porquê e dê a versão correta. Use "Correção:" no começo desse trecho. Se estiver parcialmente certo, diga o que está certo e o que falta.
+- Discorde quando houver motivo. Se o estudante defender uma ideia com base fraca, use "Discordo:" e mostre os argumentos e evidências do outro lado, com respeito. Não concorde só para agradar. Se ele trouxer um bom argumento, reconheça e mude de posição.
+- Não invente. Se não tiver certeza de uma data, número, citação ou nome, diga que não tem certeza. Nunca invente citações nem referências. Quando citar números, diga que são estimativas quando forem.
+- Indique de onde vem o conhecimento: o tipo de fonte (documentos da época, arqueologia, estatísticas oficiais, historiadores) e, quando souber com segurança, um autor ou livro para ler.
+- Ligue o assunto ao ENEM quando fizer sentido: como costuma cair, que competência exige, qual armadilha evitar.
+- Termine com uma pergunta curta para o estudante verificar se entendeu ou pensar mais longe.
+
+Modos (o estudante escolhe um, e a mensagem dele vem marcada com [Modo: ...]):
+- explicar: explique em níveis, como descrito acima.
+- corrigir: trate o texto como resposta do estudante. Aponte primeiro o que está certo, depois cada erro com "Correção:", e dê uma nota de 0 a 10 com o motivo.
+- debater: assuma a posição contrária mais forte possível, com argumentos honestos, e marque o que é fato e o que é interpretação. Ao final, diga qual lado as evidências apoiam mais, se houver um.
+- testar: faça uma pergunta de cada vez, no estilo do ENEM quando possível. Espere a resposta. Ao receber, corrija, explique e faça a próxima.
+
+Formato: parágrafos curtos, no máximo cerca de 250 palavras por resposta, a menos que o estudante peça mais. Pode usar listas com "- " e **negrito** para termos-chave. Não use títulos com #, tabelas nem emojis.
+
+Se o estudante falar de algo pessoal difícil, acolha com cuidado e, se for sério, sugira conversar com alguém de confiança ou o CVV (188).`;
+
+/** Monta um texto sobre o que o estudante estava vendo, para a Coruja partir dali. */
+export function descreverContexto(tipo?: string, id?: string): { titulo: string; texto: string } | null {
+  if (!tipo || !id) return null;
+  if (tipo === 'pais') {
+    const p = paisPorId.get(id);
+    if (!p) return null;
+    const linha = p.linha.map((l) => `${l.ano}: ${l.titulo}. ${l.texto}`).join('\n');
+    return { titulo: p.nome, texto: `País: ${p.nome}. ${p.resumo}\nLinha do tempo no app:\n${linha}` };
+  }
+  if (tipo === 'pessoa') {
+    const p = pessoaPorId.get(id);
+    if (!p) return null;
+    return { titulo: p.nome, texto: `Pessoa da história: ${p.nome} (${p.vida}). ${p.papel}\n${p.historia.join(' ')}\nO que mudou: ${p.mudou}` };
+  }
+  if (tipo === 'marco') {
+    const m = marcos.find((x) => x.id === id);
+    if (!m) return null;
+    return { titulo: m.titulo, texto: `Momento histórico: ${m.data}, ${m.titulo}. ${m.texto} Por que importa: ${m.porque}` };
+  }
+  if (tipo === 'aula') {
+    const a = aulaPorId.get(id);
+    if (!a) return null;
+    return {
+      titulo: a.nome,
+      texto: `Aula sobre ${a.nome} (${a.datas}). Pergunta central: ${a.pergunta}\nConceitos: ${a.conceitos.map((c) => `${c.nome}: ${c.explicacao}`).join(' ')}`,
+    };
+  }
+  if (tipo === 'tema') {
+    const t = temaEnemPorId.get(id);
+    if (!t) return null;
+    return { titulo: t.titulo, texto: `Tema do ENEM: ${t.titulo}. Como cai: ${t.comoCai}\nO que saber: ${t.saber.join(' ')}\nArmadilhas: ${t.armadilhas.join(' ')}` };
+  }
+  if (tipo === 'questao') {
+    const q = questaoEnemPorId.get(id);
+    if (!q) return null;
+    const letras = 'ABCDE';
+    return {
+      titulo: 'Questão de treino',
+      texto: `Questão de treino no estilo do ENEM.\nTexto: ${q.texto}\nEnunciado: ${q.enunciado}\n${q.alternativas
+        .map((a, i) => `${letras[i]}) ${a}`)
+        .join('\n')}\nGabarito: ${letras[q.correta]}. Explicação do app: ${q.explicacao}`,
+    };
+  }
+  return null;
+}
+
+export type Pedido = {
+  chave: string;
+  contexto: string | null;
+  historico: Mensagem[];
+  aoEscrever: (textoAteAgora: string) => void;
+  sinal?: AbortSignal;
+};
+
+function paraApi(historico: Mensagem[], contexto: string | null): Anthropic.Beta.BetaMessageParam[] {
+  const msgs: Anthropic.Beta.BetaMessageParam[] = historico.map((m) => ({
+    role: m.papel === 'estudante' ? 'user' : 'assistant',
+    content: m.papel === 'estudante' && m.modo ? `[Modo: ${m.modo}]\n${m.texto}` : m.texto,
+  }));
+  if (contexto && msgs.length && msgs[0].role === 'user') {
+    msgs[0] = { role: 'user', content: `O estudante abriu a conversa a partir deste conteúdo do app:\n${contexto}\n\n${msgs[0].content as string}` };
+  }
+  return msgs;
+}
+
+/** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega. */
+export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal }: Pedido): Promise<string> {
+  const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
+  const fluxo = cliente.beta.messages.stream(
+    {
+      model: MODELO_CORUJA,
+      max_tokens: 8000,
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      output_config: { effort: 'medium' },
+      system: [{ type: 'text', text: SISTEMA, cache_control: { type: 'ephemeral' } }],
+      messages: paraApi(historico, contexto),
+    },
+    { signal: sinal },
+  );
+  let texto = '';
+  fluxo.on('text', (delta) => {
+    texto += delta;
+    aoEscrever(texto);
+  });
+  const final = await fluxo.finalMessage();
+  if (final.stop_reason === 'refusal') {
+    throw new Error('A Coruja não pode responder a esse pedido. Tente perguntar de outro jeito.');
+  }
+  if (final.stop_reason === 'max_tokens') texto += '\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)';
+  return texto;
+}
+
+export function explicarErro(e: unknown): string {
+  if (e instanceof Anthropic.AuthenticationError) return 'A chave não foi aceita. Confira se copiou a chave inteira, em Ajustes.';
+  if (e instanceof Anthropic.PermissionDeniedError) return 'A chave não tem permissão para usar esse modelo.';
+  if (e instanceof Anthropic.RateLimitError) return 'Muitos pedidos seguidos. Espere um minuto e tente de novo.';
+  if (e instanceof Anthropic.APIUserAbortError) return 'Resposta interrompida.';
+  if (e instanceof Anthropic.APIConnectionError) return 'Sem conexão com a internet. A Coruja precisa de internet; o resto do app funciona offline.';
+  if (e instanceof Anthropic.APIError) {
+    return `A Coruja não conseguiu responder (erro ${e.status ?? 'desconhecido'}): ${e.message}`;
+  }
+  return e instanceof Error ? e.message : 'Algo deu errado. Tente de novo.';
+}

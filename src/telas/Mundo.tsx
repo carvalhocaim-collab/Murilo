@@ -1,3 +1,5 @@
+import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
+import { AvisoConferido } from '../componentes/AvisoConferido';
 import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, temasDoMarco, type Marco, type Pessoa } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
@@ -59,6 +61,7 @@ export function MarcoCartao({ m, mostrarAreas = true }: { m: Marco; mostrarAreas
             ))}
           </p>
         )}
+        <PerguntarCoruja tipo="marco" id={m.id} />
       </div>
     </article>
   );
@@ -115,7 +118,7 @@ export function Marcos({ area }: { area?: string }) {
           </a>
         ))}
       </nav>
-      <p className="aviso-pequeno">Escrito pelo Claude e conferido com fontes de referência, ainda a revisar.</p>
+      <AvisoConferido />
       <ol className="linha-tempo">
         {lista.map((m, i) => {
           const novaEra = i === 0 || era(lista[i - 1].ano) !== era(m.ano);
@@ -144,7 +147,8 @@ export function PaisTela({ id }: { id: string }) {
         <h1>{p.nome}</h1>
         <p className="subtitulo">{p.resumo}</p>
       </header>
-      <p className="aviso-pequeno">Escrito pelo Claude e conferido com fontes de referência, ainda a revisar.</p>
+      <AvisoConferido />
+      <PerguntarCoruja tipo="pais" id={p.id} texto={`Perguntar à Coruja sobre ${p.nome}`} />
 
       {p.ficha && (
         <dl className="ficha-pais">

@@ -8,6 +8,7 @@ import { Ajustes } from './telas/Ajustes';
 import { Aulas, AulaTela } from './telas/Aula';
 import { Marcos, PaisTela } from './telas/Mundo';
 
+const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
@@ -18,6 +19,7 @@ import { PessoaTela, Relacoes } from './telas/Relacoes';
 import { Personagens, PersonagemTela } from './telas/Personagens';
 import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
+import { Fontes } from './telas/Fontes';
 import { Trilha } from './telas/Trilha';
 
 const ICONES: Record<string, ReactNode> = {
@@ -30,6 +32,7 @@ const ICONES: Record<string, ReactNode> = {
   enem: <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h4M15.5 15.5l1.5 1.5 3-3" />,
   relacoes: <path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 11a3 3 0 1 0 0-6M17.5 14a5.5 5.5 0 0 1 4 6" />,
   biblioteca: <path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.8-1 3.2 15.4-3.8 1z" />,
+  coruja: <path d="M5 5l3 3h8l3-3v9a7 7 0 0 1-14 0zM9.5 12.5h.01M14.5 12.5h.01M11 16l1 1.5 1-1.5" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
 };
 
@@ -132,6 +135,17 @@ export function App() {
       tela = <PessoaTela id={arg} key={arg} />;
       ativa = 'relacoes';
       break;
+    case 'coruja':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
+          <CorujaTela tipo={arg} id={partes[2]} key={partes.join('/')} />
+        </Suspense>
+      );
+      break;
+    case 'fontes':
+      tela = <Fontes />;
+      ativa = 'mundo';
+      break;
     case 'metodo':
       tela = <Metodo />;
       break;
@@ -151,6 +165,7 @@ export function App() {
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes' },
     { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca' },
+    { id: 'coruja', rotulo: 'Coruja', href: '#/coruja', soComputador: true },
     { id: 'metodo', rotulo: 'Método', href: '#/metodo', soComputador: true },
     { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', soComputador: true },
   ];

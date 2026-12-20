@@ -170,6 +170,12 @@ export function Inicio() {
           <span>Os temas que mais caem, ligados ao que você estuda aqui, e questões com cronômetro e caderno de erros.</span>
         </a>
 
+        <a className="painel painel-faixa destaque-coruja" href="#/coruja">
+          <span className="sobretitulo">Professora IA</span>
+          <strong className="titulo-modulo pequeno">Perguntar à Coruja</strong>
+          <span>Ela explica em níveis, corrige suas respostas, discorda quando precisa e separa fato de hipótese.</span>
+        </a>
+
         <section className="painel">
           <span className="sobretitulo">Como funciona</span>
           <p>

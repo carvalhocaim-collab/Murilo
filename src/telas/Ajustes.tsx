@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { PlanoRotina } from '../componentes/PlanoRotina';
+import { lerChave, salvarChave } from '../dados/coruja';
 import { apagarTudo, exportar, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
@@ -53,6 +54,8 @@ export function Ajustes() {
         <span className="sobretitulo">Ajustes</span>
         <h1>Do seu jeito</h1>
       </header>
+
+      <ChaveCoruja />
 
       <section className="painel" id="rotina">
         <h2 className="sobretitulo">Plano de estudo</h2>
@@ -154,5 +157,22 @@ export function Ajustes() {
         </p>
       </section>
     </div>
+  );
+}
+
+function ChaveCoruja() {
+  const [tem, setTem] = useState(() => !!lerChave());
+  return (
+    <section className="painel" id="coruja">
+      <h2 className="sobretitulo">Coruja, a professora IA</h2>
+      {tem ? (
+        <>
+          <p>A chave da Anthropic está guardada neste aparelho. Ela não entra na cópia de segurança.</p>
+          <button type="button" className="botao-perigo" onClick={() => { salvarChave(''); setTem(false); }}>Apagar a chave</button>
+        </>
+      ) : (
+        <p>A Coruja ainda não está ligada. <a href="#/coruja">Ligar a Coruja</a></p>
+      )}
+    </section>
   );
 }

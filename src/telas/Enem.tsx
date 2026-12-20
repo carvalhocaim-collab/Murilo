@@ -1,3 +1,4 @@
+import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   DISCIPLINAS_ENEM, aulaPorId, marcos, paisPorId, pessoaPorId, questaoEnemPorId, questoesEnem, temaEnemPorId, temasEnem,
@@ -163,6 +164,7 @@ export function TemaEnemTela({ id }: { id?: string }) {
         <p className="peso">{t.peso}</p>
         {t.competencia && <p className="nota-lateral">Competência da matriz do ENEM: {t.competencia}</p>}
       </header>
+      <PerguntarCoruja tipo="tema" id={t.id} texto="Estudar este tema com a Coruja" />
       <section className="painel painel-faixa" aria-labelledby="t-como">
         <h2 id="t-como" className="titulo-secao">Como costuma cair</h2>
         <p className="texto-leitura">{t.comoCai}</p>
@@ -332,6 +334,7 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
           <div className={`painel resultado-questao ${escolha === q.correta ? 'acertou' : 'errou'}`} role="status">
             <strong>{escolha === q.correta ? 'Você acertou.' : `Resposta certa: ${LETRAS[q.correta]}.`}</strong>
             <p className="texto-leitura">{q.explicacao}</p>
+            <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
             <a className="link-aula" href={`#/enem/tema/${q.tema}`}>Tema: {temaEnemPorId.get(q.tema)?.titulo}</a>
             <button className="botao" type="button" onClick={proxima}>{i + 1 < lista.length ? 'Próxima questão' : 'Ver resultado'}</button>
           </div>
@@ -443,6 +446,7 @@ export function CadernoErros() {
                   <details>
                     <summary>Ver explicação</summary>
                     <p className="texto-leitura">{q.explicacao}</p>
+            <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
                   </details>
                   <SeletorMotivo idResposta={r.id} inicial={r.motivo} />
                 </li>

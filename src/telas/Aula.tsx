@@ -1,3 +1,4 @@
+import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
@@ -134,6 +135,7 @@ export function AulaTela({ id }: { id: string }) {
         <p className="subtitulo">{a.datas}</p>
       </header>
       <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      <PerguntarCoruja tipo="aula" id={a.id} texto={`Tirar dúvidas sobre ${a.nome} com a Coruja`} />
 
       <section className="painel painel-faixa">
         <span className="sobretitulo">Antes de ler</span>

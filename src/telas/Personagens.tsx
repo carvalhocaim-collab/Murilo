@@ -1,3 +1,5 @@
+import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
+import { AvisoConferido } from '../componentes/AvisoConferido';
 import { useState } from 'react';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { aulaPorId, marcos, paisPorId, pessoaPorId, pessoas } from '../conteudo';
@@ -26,7 +28,7 @@ export function Personagens() {
           cada uma ligada aos momentos e países onde fez diferença.
         </p>
       </header>
-      <p className="aviso-pequeno">Escrito pelo Claude a partir de fontes de referência, ainda a revisar.</p>
+      <AvisoConferido />
       <div className="filtros-pessoas">
         <label className="rotulo" htmlFor="busca-pessoa">Procurar por nome, papel ou país</label>
         <input id="busca-pessoa" type="text" value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Ex.: Haiti, abolição, Gandhi" />
@@ -62,7 +64,8 @@ export function PersonagemTela({ id }: { id?: string }) {
           ))}
         </p>
       </header>
-      <p className="aviso-pequeno">Escrito pelo Claude a partir de fontes de referência, ainda a revisar.</p>
+      <AvisoConferido />
+      <PerguntarCoruja tipo="pessoa" id={p.id} texto={`Perguntar à Coruja sobre ${p.nome}`} />
       <section className="capitulo" aria-label="A história">
         {p.historia.map((t, i) => <p key={i} className="texto-leitura">{t}</p>)}
       </section>

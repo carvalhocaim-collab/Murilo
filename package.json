@@ -11,6 +11,7 @@
     "conteudo": "node scripts/gerar-conteudo.mjs && node scripts/gerar-biblioteca.mjs && node scripts/gerar-aulas.mjs && node scripts/gerar-mundo.mjs && node scripts/gerar-enem.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
     "@fontsource/cinzel": "^5.3.1",
     "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/inter": "^5.3.2",

@@ -48,3 +48,11 @@ npm run build     # versão final em dist/
 ```
 
 Tecnologia: React, TypeScript, Vite, vite-plugin-pwa, ts-fsrs e idb. A cada push na `main`, o GitHub Actions publica o app no GitHub Pages.
+
+## Coruja, a professora IA
+
+Em `#/coruja` (e nos botões "Perguntar à Coruja" de países, pessoas, marcos, aulas e questões do ENEM) a Coruja explica em níveis, corrige respostas, debate e separa **Fato**, **Hipótese** e **Em debate**. O app não tem servidor: ela chama a API da Anthropic direto do navegador (`@anthropic-ai/sdk` com `dangerouslyAllowBrowser`), modelo `claude-opus-5-5`, com a chave que o próprio estudante cola e que fica só no `localStorage` do aparelho (fora da cópia de segurança). O pedido usa `fallbacks: "default"` para que uma recusa do modelo seja refeita no modelo recomendado. O código está em `src/dados/coruja.ts` e `src/telas/CorujaTela.tsx`.
+
+## Revisão de fatos
+
+As 1.027 frases com datas e números de História e Mundo foram conferidas em dezembro de 2026. As correções e as obras usadas ficam em `src/conteudo/revisao.ts` e aparecem no app em `#/fontes`; países, marcos e pessoas mostram o selo "Conferido".
