@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { comecos, erroIA, instrucoes, montarConversa, useIA, type Mensagem, type Sample } from '../dados/ia';
 import type { Pessoa } from '../dados/relacoes';
+import { FonteComSelo, LegendaSelos } from '../componentes/Selo';
 import { guiaDe, tipoDe, type Guia } from '../dados/vinculos';
 
 /** Mostra o texto da IA com parágrafos, listas e títulos simples. Nunca como HTML. */
@@ -182,7 +183,7 @@ export function GuiaVinculo({ p }: { p: Pessoa }) {
           <li key={a.titulo}>
             <strong>{a.titulo}</strong>
             <span>{a.texto}</span>
-            <span className="fonte">{a.fonte}</span>
+            <FonteComSelo titulo={a.titulo} texto={a.fonte} />
             {ia && <Aprofundar ia={ia} p={p} g={g} tema={`${a.titulo}: ${a.texto} (${a.fonte})`} />}
           </li>
         ))}
@@ -193,7 +194,7 @@ export function GuiaVinculo({ p }: { p: Pessoa }) {
           <li key={l.titulo}>
             <strong>{l.autor}, <em>{l.titulo}</em></strong>
             <span>{l.ideia}</span>
-            <span className="fonte">{l.evidencia}</span>
+            <FonteComSelo titulo={l.titulo} texto={l.evidencia} />
             {ia && <Aprofundar ia={ia} p={p} g={g} tema={`o livro ${l.titulo}, de ${l.autor}: ${l.ideia}`} />}
           </li>
         ))}
@@ -203,6 +204,7 @@ export function GuiaVinculo({ p }: { p: Pessoa }) {
         <ul>{g.perguntas.map((q) => <li key={q}>{q}</li>)}</ul>
       </details>
       <p className="nota-lateral">Cuidado: {g.cuidado}</p>
+      <LegendaSelos />
     </section>
   );
 }

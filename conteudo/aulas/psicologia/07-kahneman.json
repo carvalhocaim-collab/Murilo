@@ -14,27 +14,37 @@
     {
       "nome": "Sistema 1 e Sistema 2",
       "explicacao": "O Sistema 1 é rápido, automático, intuitivo e sem esforço; o Sistema 2 é lento, deliberado e exige esforço. O Sistema 2 se acha no comando, mas na maior parte do tempo aceita o que o Sistema 1 sugere.",
-      "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos."
+      "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos.",
+      "selo": "media",
+      "seloNota": "Metáfora útil. Os próprios pesquisadores discutem se são mesmo dois sistemas."
     },
     {
       "nome": "Heurísticas e vieses",
       "explicacao": "Heurísticas são atalhos mentais que funcionam bem quase sempre, mas produzem erros sistemáticos (vieses). Exemplos: disponibilidade (julgar pela facilidade de lembrar), ancoragem (ficar preso a um número inicial) e representatividade.",
-      "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário."
+      "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário.",
+      "selo": "forte",
+      "seloNota": "Ancoragem e disponibilidade se repetem em muitos estudos. Alguns estudos citados no livro de 2011, sobre “priming”, não se repetiram."
     },
     {
       "nome": "Aversão à perda e teoria da perspectiva",
       "explicacao": "Perder dói mais do que ganhar a mesma quantia dá prazer (cerca de duas vezes). E avaliamos resultados como ganhos ou perdas em relação a um ponto de referência, não pelo total.",
-      "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100."
+      "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100.",
+      "selo": "media",
+      "seloNota": "Muito confirmada em escolhas com dinheiro, mas o tamanho do efeito é discutido (Gal e Rucker, 2018)."
     },
     {
       "nome": "Efeito de enquadramento",
       "explicacao": "A mesma informação apresentada de formas diferentes leva a decisões diferentes.",
-      "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma."
+      "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma.",
+      "selo": "forte",
+      "seloNota": "Se repetiu em grandes projetos de replicação (Many Labs, 2014)."
     },
     {
       "nome": "Excesso de confiança e falácia do planejamento",
       "explicacao": "Superestimamos o que sabemos e subestimamos quanto tempo e custo as tarefas exigem.",
-      "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana."
+      "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana.",
+      "selo": "forte",
+      "seloNota": "Muito confirmado: quase todo mundo subestima o tempo das próprias tarefas."
     }
   ],
   "argumento": {

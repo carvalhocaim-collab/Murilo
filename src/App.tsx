@@ -15,6 +15,8 @@ import { Licao } from './telas/Licao';
 import { Metodo } from './telas/Metodo';
 import { Modulo, NaoEncontrado } from './telas/Modulo';
 import { PessoaTela, Relacoes } from './telas/Relacoes';
+import { AulaPsicologia, TrilhaPsicologia } from './telas/RelacoesPsicologia';
+import { MeConhecer } from './telas/MeConhecer';
 import { Revisoes } from './telas/Revisoes';
 import { Trilha } from './telas/Trilha';
 
@@ -105,7 +107,10 @@ export function App() {
       ativa = 'mundo';
       break;
     case 'relacoes':
-      tela = <Relacoes />;
+      tela =
+        arg === 'aprender' ? (partes[2] ? <AulaPsicologia id={partes[2]} key={partes[2]} /> : <TrilhaPsicologia />)
+          : arg === 'eu' ? <MeConhecer />
+            : <Relacoes />;
       break;
     case 'pessoa':
       tela = <PessoaTela id={arg} key={arg} />;

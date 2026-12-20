@@ -14,27 +14,37 @@
     {
       "nome": "Condicionamento operante",
       "explicacao": "Um comportamento se torna mais ou menos provável conforme as consequências que produz. Diferente do condicionamento de Pavlov (respostas reflexas a estímulos), aqui o organismo age e o ambiente responde.",
-      "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes."
+      "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes.",
+      "selo": "forte",
+      "seloNota": "Confirmado em milhares de experimentos com animais e pessoas."
     },
     {
       "nome": "Reforço e punição",
       "explicacao": "Reforço aumenta a frequência de um comportamento: positivo (acrescenta algo bom) ou negativo (retira algo ruim). Punição diminui a frequência. Skinner achava a punição pouco eficaz e cheia de efeitos colaterais.",
-      "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo)."
+      "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo).",
+      "selo": "forte",
+      "seloNota": "Muito confirmado. O reforço costuma funcionar melhor que a punição para ensinar um comportamento novo."
     },
     {
       "nome": "Esquemas de reforço",
       "explicacao": "O momento do reforço importa muito. Reforços intermitentes e imprevisíveis (razão variável) produzem comportamentos muito persistentes.",
-      "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa."
+      "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa.",
+      "selo": "forte",
+      "seloNota": "Confirmado em laboratório; explica bem jogos de azar e notificações de celular."
     },
     {
       "nome": "Modelagem",
       "explicacao": "Comportamentos complexos são ensinados reforçando aproximações sucessivas, passo a passo, até o comportamento final.",
-      "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro."
+      "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro.",
+      "selo": "forte",
+      "seloNota": "Base de técnicas usadas até hoje, em adestramento e em terapias comportamentais."
     },
     {
       "nome": "Behaviorismo radical",
       "explicacao": "Pensamentos e sentimentos existem, mas também são comportamentos, explicados pela história de reforço da pessoa. A ideia de um “eu” autônomo que escolhe livremente seria uma ficção.",
-      "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento."
+      "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento.",
+      "selo": "fraca",
+      "seloNota": "Como explicação de toda a mente, foi superado pela revolução cognitiva (Chomsky, 1959). As técnicas continuam valendo."
     }
   ],
   "argumento": {

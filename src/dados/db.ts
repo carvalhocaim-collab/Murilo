@@ -3,7 +3,8 @@ import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { EstadoCartao, RegistroRevisao } from './srs';
 import type { Pessoa } from './relacoes';
 
-export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura';
+/** 'questionario': respostas do Me conhecer, em JSON. */
+export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario';
 
 /** Cada salvamento é uma nova versão datada; nada é sobrescrito. */
 export type Escrita = {

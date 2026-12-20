@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { aulaDoCartao, moduloPorId, paisDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
+import { MODULO_PSI, NIVEIS_PSI } from '../dados/psicologiaRelacoes';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
@@ -68,8 +69,10 @@ export function CartaoEstudo({
         ? `Módulo ${modulo.numero} · ${modulo.titulo}`
         : cartao.modulo === 'relacoes'
           ? 'Relações'
-          : '';
-  const deClaude = !!(aula || pais || cartao.modulo === 'relacoes');
+          : cartao.modulo === MODULO_PSI
+            ? 'Psicologia das relações'
+            : '';
+  const deClaude = !!(aula || pais || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI);
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {
@@ -86,7 +89,7 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        {pais ? 'História e geografia' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : <>Nível {cartao.nivel} · {nivel.nome}</>}
+        {pais ? 'História e geografia' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
