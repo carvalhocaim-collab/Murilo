@@ -2,14 +2,16 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
-  perguntasParaLembrar, CARTOES_RELACOES, PRECOS, hojeNasRelacoes, ideias, type Preco, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
-  resumoPessoa, sugestoes, ultimaConversa, type Categoria, type Nota, type Pessoa,
+  perguntasParaLembrar, CARTOES_RELACOES, PRECOS, hojeNasRelacoes, ideias, type Preco, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData,
+  resumoPessoa, sugestoes, ultimaConversa, type Categoria, type DataImportante, type Nota, type Pessoa,
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { Meandro } from '../componentes/Templo';
 import { ideiaRetomar } from '../dados/assistente';
 import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
+import { Conselheiro, GuiaVinculo } from './RelacoesIA';
+import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
@@ -57,6 +59,8 @@ export function Relacoes() {
   const { pessoas, salvar } = usePessoas();
   const [nome, setNome] = useState('');
   const [vinculo, setVinculo] = useState('');
+  const [tipo, setTipo] = useState<TipoVinculo>('amizade');
+  const [area, setArea] = useState<TipoVinculo | 'todas'>('todas');
   const [aviso, setAviso] = useState('');
   const arquivo = useRef<HTMLInputElement>(null);
 
@@ -85,17 +89,19 @@ export function Relacoes() {
   const ordenadas = [...pessoas].sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
   const datas = pessoas
     .flatMap((p) => p.datas.map((d) => ({ p, d, dias: proximaData({ ...p, datas: [d] }, hoje)!.dias })))
-    .filter((x) => x.dias <= 30)
-    .sort((a, b) => a.dias - b.dias);
+    .sort((a, b) => a.dias - b.dias)
+    .slice(0, 4);
   const semContato = pessoas
     .map((p) => ({ p, ult: ultimaConversa(p) }))
     .filter((x) => x.ult && diasDesde(x.ult, hoje) >= 21)
     .sort((a, b) => a.ult!.getTime() - b.ult!.getTime());
 
+  const grupos = GUIAS.map((g) => ({ g, lista: ordenadas.filter((p) => tipoDe(p) === g.id) })).filter((x) => x.lista.length);
+
   async function adicionar(e: FormEvent) {
     e.preventDefault();
     if (!nome.trim()) return;
-    const p = await salvar(novaPessoa(nome, vinculo, pessoas!.length));
+    const p = await salvar(novaPessoa(nome, vinculo, pessoas!.length, tipo));
     setNome('');
     setVinculo('');
     location.hash = `#/pessoa/${p.id}`;
@@ -105,10 +111,10 @@ export function Relacoes() {
     <div className="pagina">
       <header className="cabeca-pagina">
         <span className="sobretitulo">Relações</span>
-        <h1>Cuidar das suas amizades</h1>
+        <h1>Cuidar das suas relações</h1>
         <p className="nota-lateral">
-          Uma ficha para cada amigo: o que a pessoa contou, o que você ainda supõe, os favoritos dela e as datas que importam.
-          Antes de uma conversa, o app junta tudo em sugestões.
+          Uma ficha para cada pessoa, separada por área: amor, amizades, mãe e pai, irmãos e o resto da família.
+          Cada área tem a sua abordagem, os seus livros e um conselheiro com IA que conhece a ficha.
         </p>
       </header>
       <AvisoPrivado />
@@ -117,26 +123,45 @@ export function Relacoes() {
         <section className="painel" aria-labelledby="t-pessoas">
           <h2 id="t-pessoas" className="sobretitulo">Pessoas</h2>
           {ordenadas.length === 0 ? (
-            <p>Ainda não há ninguém aqui. Comece pelo amigo com quem você mais conversa.</p>
+            <p>Ainda não há ninguém aqui. Comece por quem você mais quer cuidar agora.</p>
           ) : (
-            <ul className="lista-pessoas">
-              {ordenadas.map((p) => (
-                <li key={p.id}>
-                  <a href={`#/pessoa/${p.id}`} className="linha-pessoa">
-                    <Avatar p={p} />
-                    <span>
-                      <strong>{p.nome}</strong>
-                      <span className="nota-lateral">{[p.vinculo, resumoPessoa(p, hoje)].filter(Boolean).join(' · ')}</span>
-                    </span>
-                  </a>
-                </li>
+            <>
+              <div className="filtros areas" role="group" aria-label="Áreas">
+                <button type="button" className={`filtro${area === 'todas' ? ' ativo' : ''}`} aria-pressed={area === 'todas'} onClick={() => setArea('todas')}>Todas · {ordenadas.length}</button>
+                {grupos.map(({ g, lista }) => (
+                  <button key={g.id} type="button" className={`filtro${area === g.id ? ' ativo' : ''}`} aria-pressed={area === g.id} onClick={() => setArea(g.id)}>
+                    {g.plural} · {lista.length}
+                  </button>
+                ))}
+              </div>
+              {grupos.filter(({ g }) => area === 'todas' || area === g.id).map(({ g, lista }) => (
+                <div key={g.id} className={`area-pessoas area-${g.id}`}>
+                  <h3 className="titulo-pequeno">{g.plural}</h3>
+                  <ul className="lista-pessoas">
+                    {lista.map((p) => (
+                      <li key={p.id}>
+                        <a href={`#/pessoa/${p.id}`} className="linha-pessoa">
+                          <Avatar p={p} />
+                          <span>
+                            <strong>{p.nome}</strong>
+                            <span className="nota-lateral">{[p.vinculo, resumoPessoa(p, hoje)].filter(Boolean).join(' · ')}</span>
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </>
           )}
           <form onSubmit={adicionar} className="form-pessoa">
             <h3 className="titulo-pequeno">Adicionar pessoa</h3>
             <label className="rotulo" htmlFor="nova-nome">Nome ou apelido</label>
             <input id="nova-nome" type="text" value={nome} onChange={(e) => setNome(e.target.value)} autoComplete="off" />
+            <label className="rotulo" htmlFor="nova-tipo">Que relação vocês têm</label>
+            <select id="nova-tipo" value={tipo} onChange={(e) => setTipo(e.target.value as TipoVinculo)}>
+              {GUIAS.map((g) => <option key={g.id} value={g.id}>{g.rotuloNovo}</option>)}
+            </select>
             <label className="rotulo" htmlFor="nova-vinculo">De onde vocês se conhecem (opcional)</label>
             <input id="nova-vinculo" type="text" value={vinculo} onChange={(e) => setVinculo(e.target.value)} placeholder="Escola, trabalho, bairro…" autoComplete="off" />
             <button className="botao" type="submit" disabled={!nome.trim()}>Criar ficha</button>
@@ -155,12 +180,10 @@ export function Relacoes() {
           <section className="painel painel-faixa" aria-labelledby="t-datas">
             <h2 id="t-datas" className="sobretitulo">Próximas datas</h2>
             {datas.length === 0 ? (
-              <p className="nota-lateral">Nenhuma data nos próximos 30 dias. Anote aniversários na ficha de cada pessoa.</p>
+              <p className="nota-lateral">Nenhuma data anotada ainda. Anote aniversários na ficha de cada pessoa.</p>
             ) : (
-              <ul className="lista-simples">
-                {datas.map(({ p, d, dias }) => (
-                  <li key={d.id}><a href={`#/pessoa/${p.id}`}>{p.nome}</a>: {d.titulo}, {quando(dias)}</li>
-                ))}
+              <ul className="cartoes-data">
+                {datas.map(({ p, d, dias }) => <CartaoData key={d.id} d={d} dias={dias} nome={p.nome} href={`#/pessoa/${p.id}`} />)}
               </ul>
             )}
           </section>
@@ -301,60 +324,116 @@ function ListaNotas({ notas, vazio, remover, acao }: {
   );
 }
 
+/** Um cartão de data: dia grande, contagem regressiva e idade que a pessoa vai fazer. */
+function CartaoData({ d, dias, nome, href, apagar }: {
+  d: DataImportante; dias: number; nome?: string; href?: string; apagar?: () => void;
+}) {
+  const [m, dd] = d.dia.split('-').map(Number);
+  const hoje = new Date();
+  const anoAlvo = hoje.getFullYear() + (new Date(hoje.getFullYear(), m - 1, dd) < new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate()) ? 1 : 0);
+  const idade = d.ano && /anivers/i.test(d.titulo) ? anoAlvo - d.ano : null;
+  const perto = dias <= 7;
+  const titulo = nome ? `${nome}: ${d.titulo.toLowerCase()}` : d.titulo;
+  const corpo = (
+    <>
+      <span className="data-dia" aria-hidden="true"><strong>{dd}</strong><span>{MESES[m - 1].slice(0, 3)}</span></span>
+      <span className="data-texto">
+        <strong>{titulo}</strong>
+        <span className="nota-lateral">
+          {dd} de {MESES[m - 1]}{idade ? ` · vai fazer ${idade} anos` : ''}
+        </span>
+      </span>
+      <span className={`data-falta${perto ? ' perto' : ''}`}>{dias === 0 ? 'Hoje!' : dias === 1 ? 'Amanhã' : <><strong>{dias}</strong> dias</>}</span>
+    </>
+  );
+  return (
+    <li className={`cartao-data${perto ? ' perto' : ''}`}>
+      {href ? <a href={href} className="cartao-data-link">{corpo}</a> : corpo}
+      {apagar && <button type="button" className="chip-x" aria-label={`Apagar data: ${d.titulo}`} onClick={apagar}>×</button>}
+    </li>
+  );
+}
+
 function Datas({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa> }) {
-  const [titulo, setTitulo] = useState('Aniversário');
+  const temAniversario = p.datas.some((d) => /anivers/i.test(d.titulo));
+  const [abrir, setAbrir] = useState(false);
+  const [titulo, setTitulo] = useState('');
   const [dia, setDia] = useState(1);
   const [mes, setMes] = useState(1);
+  const [ano, setAno] = useState('');
   const hoje = new Date();
   const ordenadas = useMemo(
     () => p.datas.map((d) => ({ d, dias: proximaData({ ...p, datas: [d] }, hoje)!.dias })).sort((a, b) => a.dias - b.dias),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [p.datas],
   );
+  const sugeridas = (temAniversario ? [] : ['Aniversário']).concat(
+    tipoDe(p) === 'amor' ? ['Dia que começamos', 'Primeiro encontro'] : tipoDe(p) === 'amizade' ? ['Dia que nos conhecemos'] : ['Dia especial'],
+  ).filter((t) => !p.datas.some((d) => d.titulo.toLowerCase() === t.toLowerCase()));
 
   async function adicionar(e: FormEvent) {
     e.preventDefault();
     if (!titulo.trim()) return;
     const diaStr = `${String(mes).padStart(2, '0')}-${String(dia).padStart(2, '0')}`;
-    await salvar({ ...p, datas: [...p.datas, { id: novoId(), titulo: titulo.trim(), dia: diaStr }] });
+    const n = Number(ano);
+    await salvar({ ...p, datas: [...p.datas, { id: novoId(), titulo: titulo.trim(), dia: diaStr, ...(n > 1900 && n <= hoje.getFullYear() ? { ano: n } : {}) }] });
     setTitulo('');
+    setAno('');
+    setAbrir(false);
   }
 
   return (
     <section className="painel" aria-labelledby="t-datas-p">
       <h2 id="t-datas-p" className="sobretitulo">Datas que importam</h2>
+      {ordenadas.length === 0 && <p className="nota-lateral">Nenhuma data ainda. Comece pelo aniversário.</p>}
       {ordenadas.length > 0 && (
-        <ul className="lista-notas">
-          {ordenadas.map(({ d, dias }) => {
-            const [m, dd] = d.dia.split('-').map(Number);
-            return (
-              <li key={d.id}>
-                <span><strong>{d.titulo}</strong>: {dd} de {MESES[m - 1]} ({quando(dias)})</span>
-                <button type="button" className="link-botao discreto" onClick={() => salvar({ ...p, datas: p.datas.filter((x) => x.id !== d.id) })}>Apagar</button>
-              </li>
-            );
-          })}
+        <ul className="cartoes-data">
+          {ordenadas.map(({ d, dias }) => (
+            <CartaoData key={d.id} d={d} dias={dias} apagar={() => {
+              if (window.confirm(`Apagar a data “${d.titulo}”?`)) salvar({ ...p, datas: p.datas.filter((x) => x.id !== d.id) });
+            }} />
+          ))}
         </ul>
       )}
-      <form className="form-data" onSubmit={adicionar}>
-        <div>
-          <label className="rotulo" htmlFor="data-titulo">O quê</label>
-          <input id="data-titulo" type="text" value={titulo} onChange={(e) => setTitulo(e.target.value)} placeholder="Aniversário, formatura, prova…" />
-        </div>
-        <div>
-          <label className="rotulo" htmlFor="data-dia">Dia</label>
-          <select id="data-dia" value={dia} onChange={(e) => setDia(Number(e.target.value))}>
-            {Array.from({ length: 31 }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
-          </select>
-        </div>
-        <div>
-          <label className="rotulo" htmlFor="data-mes">Mês</label>
-          <select id="data-mes" value={mes} onChange={(e) => setMes(Number(e.target.value))}>
-            {MESES.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
-          </select>
-        </div>
-        <button className="botao-secundario" type="submit" disabled={!titulo.trim()}>Adicionar data</button>
-      </form>
+      {!abrir ? (
+        <button className="botao-secundario" type="button" onClick={() => { setTitulo(sugeridas[0] ?? ''); setAbrir(true); }}>+ Adicionar data</button>
+      ) : (
+        <form className="form-data" onSubmit={adicionar}>
+          {sugeridas.length > 0 && (
+            <div className="filtros">
+              {sugeridas.map((t) => (
+                <button key={t} type="button" className={`filtro${titulo === t ? ' ativo' : ''}`} aria-pressed={titulo === t} onClick={() => setTitulo(t)}>{t}</button>
+              ))}
+            </div>
+          )}
+          <div>
+            <label className="rotulo" htmlFor="data-titulo">O quê</label>
+            <input id="data-titulo" type="text" value={titulo} onChange={(e) => setTitulo(e.target.value)} placeholder="Formatura, apresentação, prova…" />
+          </div>
+          <div className="linha-data">
+            <div>
+              <label className="rotulo" htmlFor="data-dia">Dia</label>
+              <select id="data-dia" value={dia} onChange={(e) => setDia(Number(e.target.value))}>
+                {Array.from({ length: 31 }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
+              </select>
+            </div>
+            <div>
+              <label className="rotulo" htmlFor="data-mes">Mês</label>
+              <select id="data-mes" value={mes} onChange={(e) => setMes(Number(e.target.value))}>
+                {MESES.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
+              </select>
+            </div>
+            <div>
+              <label className="rotulo" htmlFor="data-ano">Ano (opcional)</label>
+              <input id="data-ano" type="number" inputMode="numeric" min={1900} max={hoje.getFullYear()} value={ano} onChange={(e) => setAno(e.target.value)} placeholder="2007" />
+            </div>
+          </div>
+          <div className="acoes">
+            <button className="botao" type="submit" disabled={!titulo.trim()}>Guardar data</button>
+            <button className="botao-secundario" type="button" onClick={() => setAbrir(false)}>Cancelar</button>
+          </div>
+        </form>
+      )}
     </section>
   );
 }
@@ -449,18 +528,23 @@ function EditarPessoa({ p, salvar, remover, fechar }: {
 }) {
   const [nome, setNome] = useState(p.nome);
   const [vinculo, setVinculo] = useState(p.vinculo);
+  const [tipo, setTipo] = useState<TipoVinculo>(tipoDe(p));
   return (
     <form
       className="painel"
       onSubmit={async (e) => {
         e.preventDefault();
         if (!nome.trim()) return;
-        await salvar({ ...p, nome: nome.trim(), vinculo: vinculo.trim() });
+        await salvar({ ...p, nome: nome.trim(), vinculo: vinculo.trim(), tipo });
         fechar();
       }}
     >
       <label className="rotulo" htmlFor="ed-nome">Nome ou apelido</label>
       <input id="ed-nome" type="text" value={nome} onChange={(e) => setNome(e.target.value)} />
+      <label className="rotulo" htmlFor="ed-tipo">Que relação vocês têm</label>
+      <select id="ed-tipo" value={tipo} onChange={(e) => setTipo(e.target.value as TipoVinculo)}>
+        {GUIAS.map((g) => <option key={g.id} value={g.id}>{g.rotuloNovo}</option>)}
+      </select>
       <label className="rotulo" htmlFor="ed-vinculo">De onde vocês se conhecem</label>
       <input id="ed-vinculo" type="text" value={vinculo} onChange={(e) => setVinculo(e.target.value)} />
       <div className="acoes">
@@ -716,9 +800,10 @@ function Lembrar({ p }: { p: Pessoa }) {
   );
 }
 
-type Aba = 'ficha' | 'plano' | 'conversas' | 'treino';
+type Aba = 'ficha' | 'guia' | 'plano' | 'conversas' | 'treino';
 const ABAS: { id: Aba; rotulo: string; icone: string }[] = [
   { id: 'ficha', rotulo: 'Ficha', icone: 'M4 4h16v16H4zM8 9h8M8 13h8M8 17h5' },
+  { id: 'guia', rotulo: 'Conselho', icone: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z' },
   { id: 'plano', rotulo: 'Plano', icone: 'M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z' },
   { id: 'conversas', rotulo: 'Conversas', icone: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z' },
   { id: 'treino', rotulo: 'Treino', icone: 'M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18 12h3M16.3 7.7l2.1-2.1M8 21h8M9 17h6a3 3 0 0 0-6 0z' },
@@ -770,6 +855,7 @@ export function PessoaTela({ id }: { id?: string }) {
             {[p.vinculo, ult ? `última conversa ${haQuanto(diasDesde(ult))}` : 'nenhuma conversa registrada'].filter(Boolean).join(' · ')}
           </p>
           <p className="resumo-ficha">
+            <span className="chip-tipo">{guiaDe(tipoDe(p)).nome}</span>
             <span>{p.disse.length + p.acho.length} anotações</span>
             <span>{p.favoritos.length} favoritos</span>
             <span>Plano {progressoPlano(p).feitas}/{progressoPlano(p).total}</span>
@@ -853,6 +939,17 @@ export function PessoaTela({ id }: { id?: string }) {
           <MapaDescobertas p={p} />
           <Datas p={p} salvar={salvar} />
           <Lembrar p={p} />
+        </div>
+      </div>
+      )}
+
+      {aba === 'guia' && (
+      <div className="grade-ficha aba-conteudo">
+        <div className="coluna-ficha">
+          <Conselheiro p={p} />
+        </div>
+        <div className="coluna-ficha">
+          <GuiaVinculo p={p} />
         </div>
       </div>
       )}

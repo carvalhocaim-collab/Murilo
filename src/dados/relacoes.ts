@@ -1,3 +1,4 @@
+import { GUIAS, type TipoVinculo } from './vinculos';
 // Relações: fichas dos amigos. Tudo fica só no aparelho.
 
 /** Algo que a pessoa disse (fato) ou que você supõe (a confirmar). */
@@ -32,6 +33,8 @@ export type Pessoa = {
   nome: string;
   /** de onde vocês se conhecem, em poucas palavras */
   vinculo: string;
+  /** amor, amizade, mãe ou pai, irmãos…: muda a abordagem, os livros e o conselheiro */
+  tipo?: TipoVinculo;
   cor: string;
   /** o que a pessoa disse ou mostrou: fatos */
   disse: Nota[];
@@ -56,10 +59,10 @@ export function novoId() {
     : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
 }
 
-export function novaPessoa(nome: string, vinculo: string, indice: number): Pessoa {
+export function novaPessoa(nome: string, vinculo: string, indice: number, tipo?: TipoVinculo): Pessoa {
   const agora = new Date();
   return {
-    id: novoId(), nome: nome.trim(), vinculo: vinculo.trim(), cor: CORES[indice % CORES.length],
+    id: novoId(), nome: nome.trim(), vinculo: vinculo.trim(), ...(tipo ? { tipo } : {}), cor: CORES[indice % CORES.length],
     disse: [], acho: [], favoritos: [], evitar: [], datas: [], conversas: [],
     criadaEm: agora, atualizadaEm: agora,
   };
@@ -279,6 +282,8 @@ const paraNota = (n: NotaEntrada, agora: Date): Nota =>
     ? { id: novoId(), texto: n.trim(), em: agora }
     : { id: novoId(), texto: String(n.texto).trim(), em: n.em ? new Date(n.em) : agora };
 
+const TIPOS = new Set<unknown>(GUIAS.map((g) => g.id));
+
 /** Lê um arquivo de ficha. Aceita notas como texto simples, para a ficha poder ser escrita à mão. */
 export function lerFicha(texto: string, agora = new Date()): Pessoa {
   const d = JSON.parse(texto, (k, v) => (DATAS_FICHA.has(k) && typeof v === 'string' ? new Date(v) : v));
@@ -289,6 +294,7 @@ export function lerFicha(texto: string, agora = new Date()): Pessoa {
   const cats = new Set<string>(CATEGORIAS.map((c) => c.id));
   const p = novaPessoa(String(e.nome), String(e.vinculo ?? ''), 0);
   if (typeof e.cor === 'string') p.cor = e.cor;
+  if (TIPOS.has(e.tipo)) p.tipo = e.tipo;
   p.disse = lista(e.disse).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.acho = lista(e.acho).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.evitar = lista(e.evitar).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
@@ -317,6 +323,7 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
   return {
     ...atual,
     vinculo: atual.vinculo || nova.vinculo,
+    tipo: atual.tipo ?? nova.tipo,
     disse: junta(atual.disse, nova.disse),
     acho: junta(atual.acho, nova.acho),
     evitar: junta(atual.evitar, nova.evitar),

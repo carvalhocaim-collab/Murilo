@@ -552,10 +552,10 @@ input[type='text'] {
 .chip-x { font: inherit; font-size: 1.1rem; line-height: 1; width: 32px; height: 32px; border: 0; background: none; color: var(--suave); cursor: pointer; border-radius: 50%; }
 .chip-x:hover { background: var(--fundo); color: var(--perigo); }
 .favoritos { display: flex; flex-direction: column; gap: 10px; }
-.form-data { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 10px; align-items: end; }
-.form-data > div:first-child { grid-column: 1 / -1; }
-.form-data .botao-secundario { grid-column: 1 / -1; }
-.form-data select { max-width: none; }
+.form-data { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
+.form-data .filtros { margin: 0; }
+.linha-data { display: grid; grid-template-columns: 0.8fr 1.6fr 1fr; gap: 10px; }
+.form-data select, .form-data input { max-width: none; width: 100%; }
 .lista-sugestoes { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-family: var(--fonte-leitura); font-size: 1.04rem; line-height: 1.5; }
 .perguntas summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; color: #e2825a; }
 .perguntas ul { margin: 6px 0 10px; padding-left: 20px; line-height: 1.5; }
@@ -642,7 +642,7 @@ input[type='text'] {
 /* ---------- Ficha em abas ---------- */
 .abas-ficha {
   position: sticky; top: var(--topo, 0px); z-index: 5;
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
   margin: -24px 0 0; padding: 5px; background: var(--escuro-fundo);
   border-bottom: 3px solid var(--terracota); box-shadow: 0 6px 16px rgba(20, 16, 13, 0.18);
 }
@@ -716,7 +716,7 @@ input[type='text'] {
 @media (max-width: 700px) {
   .abas-ficha { margin-left: -16px; margin-right: -16px; border-radius: 0; }
   .meandro-ficha { width: calc(100% + 32px); margin-left: -16px; }
-  .aba { font-size: 0.72rem; min-height: 52px; }
+  .aba { font-size: 0.68rem; min-height: 52px; padding-left: 2px; padding-right: 2px; }
   .cabeca-pessoa { margin-left: -16px; margin-right: -16px; padding: 18px 16px 20px; gap: 12px; }
   .cabeca-pessoa h1 { font-size: 2rem; }
   .cabeca-pessoa .botoes-nota { width: 100%; justify-content: flex-start; gap: 16px; }
@@ -733,3 +733,52 @@ input[type='text'] {
   .aba-conteudo, .encontro-corpo { animation: none; }
   .botao:active, .botao-secundario:active, .filtro:active, .aba:active, .grau:active, .area:active, .fase:active, .linha-pessoa:active { transform: none; }
 }
+
+/* Datas como cartões */
+.cartoes-data { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.cartao-data { display: flex; align-items: center; gap: 8px; border: 1px solid var(--borda); background: var(--campo); border-radius: 12px; padding: 8px 8px 8px 8px; }
+.cartao-data.perto { border-color: var(--destaque); box-shadow: inset 4px 0 0 var(--destaque); }
+.cartao-data-link { color: inherit; text-decoration: none; }
+.cartao-data-link { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+.cartao-data:not(:has(.cartao-data-link)) { gap: 12px; }
+.data-dia { flex: none; width: 52px; height: 56px; border-radius: 10px; background: var(--escuro-fundo); color: #c9a24a; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; font-variant-numeric: lining-nums; }
+.data-dia strong { font-family: var(--fonte-titulo); font-size: 1.6rem; }
+.data-dia span { font-family: var(--fonte-rotulo); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3px; }
+.data-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.data-texto .nota-lateral { margin: 0; }
+.data-falta { flex: none; text-align: center; font-size: 0.85rem; color: var(--suave); font-variant-numeric: lining-nums; min-width: 56px; }
+.data-falta strong { display: block; font-family: var(--fonte-titulo); font-size: 1.4rem; color: var(--texto); line-height: 1; }
+.data-falta.perto, .data-falta.perto strong { color: var(--destaque); font-weight: 600; }
+
+/* Áreas e tipo de vínculo */
+.filtros.areas { margin: 0 0 12px; }
+.area-pessoas + .area-pessoas { margin-top: 14px; }
+.area-pessoas > .titulo-pequeno { margin: 0 0 4px; padding-bottom: 4px; border-bottom: 1px solid var(--borda); }
+.cabeca-pessoa .resumo-ficha span.chip-tipo { background: var(--terracota); color: #fff; font-weight: 600; }
+
+/* Conselheiro com IA */
+.conselheiro .chat { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+.comecos { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.comecos .filtro { width: 100%; border-radius: 12px; }
+.bolha { max-width: 92%; padding: 10px 14px; border-radius: 14px; line-height: 1.5; }
+.bolha p { margin: 0 0 6px; }
+.bolha p:last-child { margin-bottom: 0; }
+.bolha.minha { align-self: flex-end; background: var(--escuro-fundo); color: var(--escuro-texto); border-bottom-right-radius: 4px; }
+.bolha.dele { align-self: flex-start; background: var(--superficie-2); border: 1px solid var(--borda); border-bottom-left-radius: 4px; }
+.bolha .link-botao { margin-top: 4px; }
+.pensando { color: var(--suave); font-style: italic; animation: pulsar 1.2s ease-in-out infinite; }
+@keyframes pulsar { 50% { opacity: 0.45; } }
+.texto-ia ul { margin: 4px 0 8px; padding-left: 20px; }
+.texto-ia h4 { margin: 10px 0 4px; }
+.texto-ia h4:first-child { margin-top: 0; }
+.form-chat textarea { width: 100%; }
+.aviso-ia { border-left: 3px solid var(--ouro); padding-left: 10px; }
+.aprofundado { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(201, 162, 74, 0.35); }
+.lista-principios li .link-botao { align-self: flex-start; color: #c9a24a; }
+.leitura-ia { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--borda); }
+@media (max-width: 700px) {
+  .linha-data { grid-template-columns: 1fr 1.6fr; }
+  .linha-data > div:last-child { grid-column: 1 / -1; }
+  .bolha { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .pensando { animation: none; } }

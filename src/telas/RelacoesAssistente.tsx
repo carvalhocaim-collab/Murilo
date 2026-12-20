@@ -4,6 +4,8 @@ import {
   prepararEncontro, termometro, type Analise, type Sugerido,
 } from '../dados/assistente';
 import { novoId, type Pessoa } from '../dados/relacoes';
+import { erroIA, pedidoAnalise, sugestoesDoRelato, useIA } from '../dados/ia';
+import { TextoIA } from './RelacoesIA';
 
 type Salvar = (p: Pessoa) => Promise<Pessoa>;
 
@@ -18,13 +20,27 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
   const [sug, setSug] = useState<Sugerido[] | null>(null);
   const [marcadas, setMarcadas] = useState<Set<string>>(new Set());
   const [msg, setMsg] = useState('');
+  const [lendo, setLendo] = useState(false);
+  const ia = useIA();
 
-  function ler(e: FormEvent) {
+  async function ler(e: FormEvent) {
     e.preventDefault();
-    const s = extrairDoRelato(relato);
+    let s = extrairDoRelato(relato);
+    setMsg('');
+    if (ia) {
+      setLendo(true);
+      try {
+        const daIA = await sugestoesDoRelato(ia, p, relato);
+        const vistos = new Set(s.map((x) => x.texto.toLowerCase()));
+        s = [...s, ...daIA.filter((x) => !vistos.has(x.texto.toLowerCase())).map((x) => ({ ...x, id: novoId() } as Sugerido))];
+      } catch (err) {
+        setMsg(`${erroIA(err)} Usei só as regras do aparelho.`);
+      } finally {
+        setLendo(false);
+      }
+    }
     setSug(s);
     setMarcadas(new Set(s.map((x) => x.id)));
-    setMsg('');
   }
 
   async function guardar() {
@@ -46,7 +62,7 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
     <section className="painel painel-faixa" aria-labelledby="t-diario">
       <h2 id="t-diario" className="sobretitulo">Diário: como foi com {p.nome}?</h2>
       <form onSubmit={ler}>
-        <label className="rotulo" htmlFor="diario-texto">Conte do seu jeito. Frases como “ela adora…”, “não gosta de…”, “disse que…” viram sugestões.</label>
+        <label className="rotulo" htmlFor="diario-texto">{ia ? 'Conte do seu jeito. A IA lê o relato e sugere o que guardar; você aprova.' : 'Conte do seu jeito. Frases como “ela adora…”, “não gosta de…”, “disse que…” viram sugestões.'}</label>
         <textarea id="diario-texto" rows={3} value={relato} onChange={(e) => setRelato(e.target.value)} placeholder="Ex.: Hoje a gente jogou Peak. Ela disse que quer voltar pro teatro. Ela não gosta de filme de terror." />
         <fieldset className="termometro-escolha">
           <legend>Quão próximos vocês se sentiram? (opcional)</legend>
@@ -58,7 +74,7 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
           <span className="nota-lateral">1 distante · 5 muito próximos</span>
         </fieldset>
         <div className="acoes">
-          <button className="botao" type="submit" disabled={!relato.trim()}>Ler e sugerir</button>
+          <button className="botao" type="submit" disabled={!relato.trim() || lendo}>{lendo ? 'Lendo…' : ia ? 'Ler com IA e sugerir' : 'Ler e sugerir'}</button>
           {msg && <span className="nota-lateral" role="status">{msg}</span>}
         </div>
       </form>
@@ -99,6 +115,23 @@ export function Analisador({ p }: { p: Pessoa }) {
   const [res, setRes] = useState<Analise | null>(null);
   const [erro, setErro] = useState('');
   const [copiado, setCopiado] = useState(-1);
+  const ia = useIA();
+  const [leitura, setLeitura] = useState('');
+  const [lendo, setLendo] = useState(false);
+
+  async function lerComIA() {
+    if (!ia || !res) return;
+    setLendo(true);
+    setLeitura('');
+    try {
+      const r = await ia(pedidoAnalise(p, texto, eu), { modelTier: 'default', onText: ({ text }) => setLeitura(text) });
+      setLeitura(r.text);
+    } catch (err) {
+      setLeitura(erroIA(err));
+    } finally {
+      setLendo(false);
+    }
+  }
 
   function analisar(e: FormEvent) {
     e.preventDefault();
@@ -108,6 +141,7 @@ export function Analisador({ p }: { p: Pessoa }) {
     const meuNome = eu.trim() || nomes.find((n) => n.toLowerCase() !== p.nome.toLowerCase()) || nomes[0];
     setEu(meuNome);
     setErro('');
+    setLeitura('');
     setRes(analisarConversa(msgs, meuNome));
   }
 
@@ -116,7 +150,10 @@ export function Analisador({ p }: { p: Pessoa }) {
   return (
     <section className="painel" aria-labelledby="t-analisador">
       <h2 id="t-analisador" className="sobretitulo">Analisar uma conversa</h2>
-      <p className="nota-lateral">Cole mensagens do WhatsApp. O texto não é guardado nem enviado: fica só nesta tela.</p>
+      <p className="nota-lateral">
+        Cole mensagens do WhatsApp. O texto não é guardado.{' '}
+        {ia ? 'A análise básica roda no aparelho; a leitura com IA só envia a conversa se você apertar o botão.' : 'Nada é enviado: fica só nesta tela.'}
+      </p>
       <form onSubmit={analisar}>
         <label className="rotulo" htmlFor="conv-colar">Conversa</label>
         <textarea id="conv-colar" rows={4} value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="[19/12, 3:36 AM] Você: Tem o link??" />
@@ -124,7 +161,7 @@ export function Analisador({ p }: { p: Pessoa }) {
         <input id="conv-eu" type="text" value={eu} onChange={(e) => setEu(e.target.value)} placeholder="Ex.: Murilo" autoComplete="off" />
         <div className="acoes">
           <button className="botao" type="submit" disabled={!texto.trim()}>Analisar</button>
-          {texto && <button className="botao-secundario" type="button" onClick={() => { setTexto(''); setRes(null); }}>Limpar</button>}
+          {texto && <button className="botao-secundario" type="button" onClick={() => { setTexto(''); setRes(null); setLeitura(''); }}>Limpar</button>}
         </div>
         {erro && <p className="nota-lateral" role="alert">{erro}</p>}
       </form>
@@ -162,6 +199,14 @@ export function Analisador({ p }: { p: Pessoa }) {
             ))}
           </ul>
           {copiado === -2 && <p className="nota-lateral">Não deu para copiar aqui. Selecione o texto e copie.</p>}
+          {ia && (
+            <div className="leitura-ia">
+              <h3 className="titulo-pequeno">Leitura do conselheiro</h3>
+              {leitura ? <TextoIA texto={leitura} /> : (
+                <button className="botao-secundario" type="button" onClick={lerComIA} disabled={lendo}>{lendo ? 'Lendo…' : 'Pedir uma leitura mais profunda à IA'}</button>
+              )}
+            </div>
+          )}
         </div>
       )}
     </section>
