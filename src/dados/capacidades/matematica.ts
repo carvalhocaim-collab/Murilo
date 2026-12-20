@@ -101,7 +101,7 @@ export const MATEMATICA: Habilidade[] = [
         case 0: { const d = um(r, [3, 4, 5, 6, 8, 10]), n = ent(r, 1, d - 1), k = ent(r, 2, 15); return num(h, `Quanto é ${n}/${d} de ${d * k}?`, n * k, `${d * k} ÷ ${d} = ${k}; ${k} × ${n} = ${n * k}.`); }
         case 1: {
           const d = um(r, [5, 7, 8, 9, 11]), a = ent(r, 1, d - 2), b = ent(r, 1, d - 1 - a);
-          return { ...num(h, `Quanto é ${a}/${d} + ${b}/${d}? (pode responder como fração, por exemplo 3/7)`, (a + b) / d, `Mesmo denominador: some os de cima. ${a} + ${b} = ${a + b}, então ${a + b}/${d}.`), respostaTexto: `${a + b}/${d}` };
+          return { ...num(h, `Quanto é ${a}/${d} + ${b}/${d}? (pode responder como fração, como 2/9)`, (a + b) / d, `Mesmo denominador: some os de cima. ${a} + ${b} = ${a + b}, então ${a + b}/${d}.`), respostaTexto: `${a + b}/${d}` };
         }
         case 2: {
           const [n, d] = um(r, [[1, 2], [2, 3], [3, 4], [3, 5], [2, 5], [5, 6], [4, 7]]), k = ent(r, 2, 5);
