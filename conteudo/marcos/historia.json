@@ -1,14 +1,427 @@
 [
-  { "id": "his-escrita", "ano": -3200, "data": "c. 3200 a.C.", "titulo": "A invenção da escrita", "texto": "Na Mesopotâmia, os sumérios criam a escrita cuneiforme em tabletes de argila. Pouco depois, os egípcios desenvolvem os hieróglifos.", "porque": "Marca, tradicionalmente, o início da História: a partir daí há registros escritos de leis, contas, mitos e acontecimentos.", "areas": ["historia", "economia"], "paises": ["iraque", "egito"], "aulas": [] },
-  { "id": "his-herodoto", "ano": -430, "data": "c. 430 a.C.", "titulo": "Heródoto escreve as Histórias", "texto": "Heródoto reúne relatos de viagem para explicar as guerras entre gregos e persas e preservar a memória dos grandes feitos.", "porque": "Nasce a história como investigação, que compara versões e busca causas.", "areas": ["historia"], "paises": ["grecia", "ira", "egito"], "aulas": ["herodoto", "tucidides"] },
-  { "id": "his-476", "ano": 476, "data": "476", "titulo": "Fim do Império Romano do Ocidente", "texto": "O chefe germânico Odoacro depõe o último imperador do Ocidente, Rômulo Augusto.", "porque": "Data usada tradicionalmente para separar a Antiguidade da Idade Média; o Império do Oriente continuou até 1453.", "areas": ["historia", "politica"], "paises": ["italia"], "aulas": [] },
-  { "id": "his-1453", "ano": 1453, "data": "1453", "titulo": "Queda de Constantinopla", "texto": "O sultão otomano Mehmed II toma Constantinopla, capital do Império Bizantino.", "porque": "Marco do fim da Idade Média; fechou rotas comerciais e incentivou os europeus a buscar caminhos marítimos para a Ásia.", "areas": ["historia", "economia"], "paises": ["turquia"], "aulas": [] },
-  { "id": "his-1492", "ano": 1492, "data": "1492", "titulo": "Colombo chega à América", "texto": "Financiado pelos reis da Espanha, Cristóvão Colombo chega às ilhas do Caribe em 12 de outubro, achando que estava na Ásia.", "porque": "Começa a conquista europeia da América e o intercâmbio colombiano de plantas, animais e doenças, que mudou a alimentação e a população do mundo.", "areas": ["historia", "economia", "ciencias"], "paises": ["espanha", "mexico", "peru"], "aulas": [] },
-  { "id": "his-1500", "ano": 1500, "data": "1500", "titulo": "Cabral chega ao Brasil", "texto": "Em 22 de abril, a frota de Pedro Álvares Cabral chega ao litoral do atual sul da Bahia.", "porque": "Início da colonização portuguesa e do processo que formou o Brasil, com a violência contra os povos indígenas.", "areas": ["historia"], "paises": ["brasil", "portugal"], "aulas": ["sergio-buarque"] },
-  { "id": "his-trafico", "ano": 1550, "data": "Séc. XVI–XIX", "titulo": "O tráfico atlântico", "texto": "Cerca de 12,5 milhões de africanos foram embarcados à força para as Américas, e cerca de 10,7 milhões sobreviveram à travessia, segundo o banco de dados Slave Voyages. Cerca de 4,8 milhões desembarcaram no Brasil.", "porque": "A maior migração forçada da história moldou a economia, a população, a cultura e as desigualdades das Américas e da África.", "areas": ["historia", "economia", "sociologia"], "paises": ["brasil", "angola", "nigeria", "portugal", "reino-unido"], "aulas": ["florestan", "furtado"] },
-  { "id": "his-haiti", "ano": 1804, "data": "1804", "titulo": "Independência do Haiti", "texto": "Depois de uma revolução iniciada em 1791, ex-escravizados declaram a independência de Saint-Domingue, que passa a se chamar Haiti.", "porque": "Primeira república negra e primeiro país a abolir a escravidão de forma permanente; aterrorizou as elites escravistas das Américas.", "areas": ["historia", "politica"], "paises": ["haiti", "franca"], "aulas": ["hobsbawm"] },
-  { "id": "his-1822", "ano": 1822, "data": "1822", "titulo": "Independência do Brasil", "texto": "Em 7 de setembro, D. Pedro proclama a independência. O Brasil vira império e mantém a escravidão e a unidade territorial.", "porque": "Uma independência feita “de cima”, pela própria família real, sem rupturas sociais profundas, o que marcaria a história do país.", "areas": ["historia", "politica"], "paises": ["brasil", "portugal"], "aulas": ["sergio-buarque"] },
-  { "id": "his-1888", "ano": 1888, "data": "1888", "titulo": "A Lei Áurea", "texto": "Em 13 de maio, a princesa Isabel assina a lei que extingue a escravidão no Brasil, depois de décadas de luta abolicionista, fugas e revoltas de escravizados.", "porque": "O Brasil foi o último país das Américas a abolir a escravidão, e o fez sem dar terra, escola ou indenização aos libertos.", "areas": ["historia", "sociologia", "economia"], "paises": ["brasil"], "aulas": ["florestan"] },
-  { "id": "his-1914", "ano": 1914, "data": "1914–1918", "titulo": "A Primeira Guerra Mundial", "texto": "Uma guerra entre as potências europeias, com trincheiras, metralhadoras e gás, mata cerca de 17 milhões de pessoas entre soldados e civis.", "porque": "Destruiu quatro impérios (alemão, austro-húngaro, russo e otomano), abriu caminho para a Revolução Russa e o fascismo, e começou o “breve século XX”.", "areas": ["historia", "politica", "economia"], "paises": ["alemanha", "franca", "reino-unido", "russia", "turquia"], "aulas": ["hobsbawm", "keynes", "bloch"] },
-  { "id": "his-1945", "ano": 1945, "data": "1939–1945", "titulo": "A Segunda Guerra Mundial", "texto": "A guerra mais mortal da história, com cerca de 70 a 85 milhões de mortos, inclui o Holocausto e termina com as bombas atômicas sobre o Japão.", "porque": "Levou à criação da ONU, à Declaração Universal dos Direitos Humanos, à Guerra Fria e à descolonização da Ásia e da África.", "areas": ["historia", "politica"], "paises": ["alemanha", "russia", "estados-unidos", "japao", "reino-unido", "franca", "italia", "china"], "aulas": ["arendt", "frankl", "bloch"] }
+ {
+  "id": "his-escrita",
+  "ano": -3200,
+  "data": "c. 3200 a.C.",
+  "titulo": "A invenção da escrita",
+  "texto": "Na Mesopotâmia, os sumérios criam a escrita cuneiforme em tabletes de argila. Pouco depois, os egípcios desenvolvem os hieróglifos.",
+  "porque": "Marca, tradicionalmente, o início da História: a partir daí há registros escritos de leis, contas, mitos e acontecimentos.",
+  "areas": [
+   "historia",
+   "economia"
+  ],
+  "paises": [
+   "iraque",
+   "egito"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-herodoto",
+  "ano": -430,
+  "data": "c. 430 a.C.",
+  "titulo": "Heródoto escreve as Histórias",
+  "texto": "Heródoto reúne relatos de viagem para explicar as guerras entre gregos e persas e preservar a memória dos grandes feitos.",
+  "porque": "Nasce a história como investigação, que compara versões e busca causas.",
+  "areas": [
+   "historia"
+  ],
+  "paises": [
+   "grecia",
+   "ira",
+   "egito"
+  ],
+  "aulas": [
+   "herodoto",
+   "tucidides"
+  ]
+ },
+ {
+  "id": "his-476",
+  "ano": 476,
+  "data": "476",
+  "titulo": "Fim do Império Romano do Ocidente",
+  "texto": "O chefe germânico Odoacro depõe o último imperador do Ocidente, Rômulo Augusto.",
+  "porque": "Data usada tradicionalmente para separar a Antiguidade da Idade Média; o Império do Oriente continuou até 1453.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "italia"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-1453",
+  "ano": 1453,
+  "data": "1453",
+  "titulo": "Queda de Constantinopla",
+  "texto": "O sultão otomano Mehmed II toma Constantinopla, capital do Império Bizantino.",
+  "porque": "Marco do fim da Idade Média; fechou rotas comerciais e incentivou os europeus a buscar caminhos marítimos para a Ásia.",
+  "areas": [
+   "historia",
+   "economia"
+  ],
+  "paises": [
+   "turquia"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-1492",
+  "ano": 1492,
+  "data": "1492",
+  "titulo": "Colombo chega à América",
+  "texto": "Financiado pelos reis da Espanha, Cristóvão Colombo chega às ilhas do Caribe em 12 de outubro, achando que estava na Ásia.",
+  "porque": "Começa a conquista europeia da América e o intercâmbio colombiano de plantas, animais e doenças, que mudou a alimentação e a população do mundo.",
+  "areas": [
+   "historia",
+   "economia",
+   "ciencias"
+  ],
+  "paises": [
+   "espanha",
+   "mexico",
+   "peru"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-1500",
+  "ano": 1500,
+  "data": "1500",
+  "titulo": "Cabral chega ao Brasil",
+  "texto": "Em 22 de abril, a frota de Pedro Álvares Cabral chega ao litoral do atual sul da Bahia.",
+  "porque": "Início da colonização portuguesa e do processo que formou o Brasil, com a violência contra os povos indígenas.",
+  "areas": [
+   "historia"
+  ],
+  "paises": [
+   "brasil",
+   "portugal"
+  ],
+  "aulas": [
+   "sergio-buarque"
+  ]
+ },
+ {
+  "id": "his-trafico",
+  "ano": 1550,
+  "data": "Séc. XVI–XIX",
+  "titulo": "O tráfico atlântico",
+  "texto": "Cerca de 12,5 milhões de africanos foram embarcados à força para as Américas, e cerca de 10,7 milhões sobreviveram à travessia, segundo o banco de dados Slave Voyages. Cerca de 4,8 milhões desembarcaram no Brasil.",
+  "porque": "A maior migração forçada da história moldou a economia, a população, a cultura e as desigualdades das Américas e da África.",
+  "areas": [
+   "historia",
+   "economia",
+   "sociologia"
+  ],
+  "paises": [
+   "brasil",
+   "angola",
+   "nigeria",
+   "portugal",
+   "reino-unido"
+  ],
+  "aulas": [
+   "florestan",
+   "furtado"
+  ]
+ },
+ {
+  "id": "his-haiti",
+  "ano": 1804,
+  "data": "1804",
+  "titulo": "Independência do Haiti",
+  "texto": "Depois de uma revolução iniciada em 1791, ex-escravizados declaram a independência de Saint-Domingue, que passa a se chamar Haiti.",
+  "porque": "Primeira república negra e primeiro país a abolir a escravidão de forma permanente; aterrorizou as elites escravistas das Américas.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "haiti",
+   "franca"
+  ],
+  "aulas": [
+   "hobsbawm"
+  ]
+ },
+ {
+  "id": "his-1822",
+  "ano": 1822,
+  "data": "1822",
+  "titulo": "Independência do Brasil",
+  "texto": "Em 7 de setembro, D. Pedro proclama a independência. O Brasil vira império e mantém a escravidão e a unidade territorial.",
+  "porque": "Uma independência feita “de cima”, pela própria família real, sem rupturas sociais profundas, o que marcaria a história do país.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "brasil",
+   "portugal"
+  ],
+  "aulas": [
+   "sergio-buarque"
+  ]
+ },
+ {
+  "id": "his-1888",
+  "ano": 1888,
+  "data": "1888",
+  "titulo": "A Lei Áurea",
+  "texto": "Em 13 de maio, a princesa Isabel assina a lei que extingue a escravidão no Brasil, depois de décadas de luta abolicionista, fugas e revoltas de escravizados.",
+  "porque": "O Brasil foi o último país das Américas a abolir a escravidão, e o fez sem dar terra, escola ou indenização aos libertos.",
+  "areas": [
+   "historia",
+   "sociologia",
+   "economia"
+  ],
+  "paises": [
+   "brasil"
+  ],
+  "aulas": [
+   "florestan"
+  ]
+ },
+ {
+  "id": "his-1914",
+  "ano": 1914,
+  "data": "1914–1918",
+  "titulo": "A Primeira Guerra Mundial",
+  "texto": "Uma guerra entre as potências europeias, com trincheiras, metralhadoras e gás, mata cerca de 17 milhões de pessoas entre soldados e civis.",
+  "porque": "Destruiu quatro impérios (alemão, austro-húngaro, russo e otomano), abriu caminho para a Revolução Russa e o fascismo, e começou o “breve século XX”.",
+  "areas": [
+   "historia",
+   "politica",
+   "economia"
+  ],
+  "paises": [
+   "alemanha",
+   "franca",
+   "reino-unido",
+   "russia",
+   "turquia"
+  ],
+  "aulas": [
+   "hobsbawm",
+   "keynes",
+   "bloch"
+  ]
+ },
+ {
+  "id": "his-1945",
+  "ano": 1945,
+  "data": "1939–1945",
+  "titulo": "A Segunda Guerra Mundial",
+  "texto": "A guerra mais mortal da história, com cerca de 70 a 85 milhões de mortos, inclui o Holocausto e termina com as bombas atômicas sobre o Japão.",
+  "porque": "Levou à criação da ONU, à Declaração Universal dos Direitos Humanos, à Guerra Fria e à descolonização da Ásia e da África.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "alemanha",
+   "russia",
+   "estados-unidos",
+   "japao",
+   "reino-unido",
+   "franca",
+   "italia",
+   "china"
+  ],
+  "aulas": [
+   "arendt",
+   "frankl",
+   "bloch"
+  ]
+ },
+ {
+  "id": "his-palmares",
+  "ano": 1695,
+  "data": "1695",
+  "titulo": "A queda de Palmares",
+  "texto": "Depois de quase um século de resistência na serra da Barriga, em Alagoas, o maior quilombo das Américas é destruído por tropas lideradas pelo bandeirante Domingos Jorge Velho. Zumbi é morto em 20 de novembro de 1695.",
+  "porque": "Palmares mostrou que os escravizados resistiam e construíam comunidades próprias. O 20 de novembro virou o Dia da Consciência Negra, feriado nacional desde 2024.",
+  "areas": [
+   "historia",
+   "sociologia"
+  ],
+  "paises": [
+   "brasil",
+   "angola"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-inconfidencia",
+  "ano": 1789,
+  "data": "1789",
+  "titulo": "A Inconfidência Mineira",
+  "texto": "Em Vila Rica, membros da elite mineira e o alferes Tiradentes planejam uma revolta contra a cobrança de impostos sobre o ouro, inspirados na independência dos Estados Unidos. A conspiração é denunciada antes de começar.",
+  "porque": "Foi o primeiro grande movimento a imaginar uma república separada de Portugal. Tiradentes, enforcado em 1792, foi transformado em herói nacional pela República.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "brasil",
+   "portugal"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-canudos",
+  "ano": 1897,
+  "data": "1896–1897",
+  "titulo": "A Guerra de Canudos",
+  "texto": "No sertão da Bahia, milhares de sertanejos pobres seguem o líder religioso Antônio Conselheiro no arraial de Belo Monte. A República envia quatro expedições militares, e o arraial é destruído, com a morte de milhares de pessoas.",
+  "porque": "Expôs a distância entre a República das cidades e o sertão pobre. Euclides da Cunha contou a guerra em Os sertões (1902).",
+  "areas": [
+   "historia",
+   "sociologia"
+  ],
+  "paises": [
+   "brasil"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-mexico-1910",
+  "ano": 1910,
+  "data": "1910",
+  "titulo": "A Revolução Mexicana",
+  "texto": "Começa a revolta contra a ditadura de Porfirio Díaz. Líderes camponeses como Emiliano Zapata e Pancho Villa lutam por terra. A Constituição de 1917 traz reforma agrária e direitos trabalhistas.",
+  "porque": "Foi a primeira grande revolução social do século XX e inspirou movimentos camponeses em toda a América Latina.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "mexico"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-1917",
+  "ano": 1917,
+  "data": "1917",
+  "titulo": "A Revolução Russa",
+  "texto": "Em fevereiro, protestos derrubam o czar Nicolau II. Em outubro, os bolcheviques de Lênin tomam o poder. Depois de uma guerra civil, nasce a União Soviética (1922).",
+  "porque": "Criou o primeiro Estado socialista do mundo e dividiu o século XX entre capitalismo e socialismo, base da Guerra Fria.",
+  "areas": [
+   "historia",
+   "politica",
+   "economia"
+  ],
+  "paises": [
+   "russia"
+  ],
+  "aulas": [
+   "marx"
+  ]
+ },
+ {
+  "id": "his-1930",
+  "ano": 1930,
+  "data": "1930",
+  "titulo": "A Revolução de 1930 e a Era Vargas",
+  "texto": "Um movimento armado liderado por Getúlio Vargas derruba o governo e encerra a Primeira República. Vargas governa até 1945, com o Estado Novo ditatorial a partir de 1937, e cria a CLT (1943).",
+  "porque": "Centralizou o Estado, industrializou o país e criou direitos trabalhistas, mas também perseguiu opositores. É um dos temas que mais caem no ENEM.",
+  "areas": [
+   "historia",
+   "politica",
+   "economia"
+  ],
+  "paises": [
+   "brasil"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-india-1947",
+  "ano": 1947,
+  "data": "1947",
+  "titulo": "A independência da Índia",
+  "texto": "Depois de décadas de luta liderada por Gandhi e pelo Congresso Nacional Indiano, a Índia fica independente do Reino Unido. O território é dividido com o Paquistão, numa partição marcada por massacres e milhões de refugiados.",
+  "porque": "Abriu a onda de descolonização da Ásia e da África e mostrou a força da resistência sem violência.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "india",
+   "reino-unido"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-apartheid",
+  "ano": 1948,
+  "data": "1948",
+  "titulo": "O apartheid na África do Sul",
+  "texto": "O Partido Nacional vence as eleições, só de brancos, e transforma a segregação em lei: classificação racial, bairros separados, proibição de casamentos mistos e passes para os negros.",
+  "porque": "Virou o símbolo do racismo de Estado no século XX. Sua derrubada, com Mandela, mostrou a força da pressão interna e internacional.",
+  "areas": [
+   "historia",
+   "sociologia",
+   "politica"
+  ],
+  "paises": [
+   "africa-do-sul"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-cuba-1959",
+  "ano": 1959,
+  "data": "1959",
+  "titulo": "A Revolução Cubana",
+  "texto": "Guerrilheiros liderados por Fidel Castro e Che Guevara derrubam a ditadura de Fulgencio Batista. O novo governo se aproxima da União Soviética, e em 1962 a Crise dos Mísseis leva o mundo perto de uma guerra nuclear.",
+  "porque": "Levou a Guerra Fria para a América Latina e influenciou golpes e guerrilhas no continente, inclusive no Brasil.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "cuba",
+   "estados-unidos",
+   "russia"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-ai5",
+  "ano": 1968,
+  "data": "1968",
+  "titulo": "O AI-5",
+  "texto": "Em 13 de dezembro de 1968 a ditadura militar decreta o Ato Institucional nº 5: fecha o Congresso, suspende o habeas corpus para crimes políticos e permite cassar mandatos. Começam os anos de chumbo, com censura e tortura.",
+  "porque": "Foi o ato mais duro da ditadura e é presença frequente no ENEM, em questões com músicas e charges da época.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "brasil"
+  ],
+  "aulas": []
+ },
+ {
+  "id": "his-mandela",
+  "ano": 1994,
+  "data": "1994",
+  "titulo": "Mandela é eleito presidente",
+  "texto": "Nas primeiras eleições em que todos os sul-africanos podem votar, Nelson Mandela, preso por 27 anos, é eleito presidente. A Comissão da Verdade e Reconciliação ouve vítimas e agressores do apartheid.",
+  "porque": "Encerrou oficialmente o apartheid e virou modelo de transição negociada e de justiça de transição.",
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "paises": [
+   "africa-do-sul"
+  ],
+  "aulas": []
+ }
 ]

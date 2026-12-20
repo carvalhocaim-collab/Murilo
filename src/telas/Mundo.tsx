@@ -1,4 +1,4 @@
-import { aulaPorId, marcos, paisPorId, paises, type Marco } from '../conteudo';
+import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, type Marco, type Pessoa } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { NaoEncontrado } from './Modulo';
@@ -44,8 +44,32 @@ export function MarcoCartao({ m, mostrarAreas = true }: { m: Marco; mostrarAreas
             </a>
           ))}
         </p>
+        {pessoasDoMarco(m.id).length > 0 && (
+          <p className="ligacoes quem-fez">
+            <span className="nota-lateral">Quem fez parte:</span>
+            {pessoasDoMarco(m.id).map((p) => (
+              <a key={p.id} href={`#/personagem/${p.id}`} className="etiqueta etiqueta-pessoa">{p.nome}</a>
+            ))}
+          </p>
+        )}
       </div>
     </article>
+  );
+}
+
+export function CartoesPessoas({ lista }: { lista: Pessoa[] }) {
+  return (
+    <ul className="grade-pessoas">
+      {lista.map((p) => (
+        <li key={p.id}>
+          <a href={`#/personagem/${p.id}`} className="cartao-pessoa">
+            <span className="sobretitulo">{p.vida}</span>
+            <strong>{p.nome}</strong>
+            <span>{p.papel}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -131,6 +155,7 @@ export function PaisTela({ id }: { id: string }) {
         <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('porque')?.scrollIntoView(); }}>Por que importa</a>
         {p.geografia && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('geografia')?.scrollIntoView(); }}>Geografia</a>}
         {p.capitulos && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('capitulos')?.scrollIntoView(); }}>História em detalhes</a>}
+        {pessoasDoPais(p.id).length > 0 && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('pessoas-pais')?.scrollIntoView(); }}>Pessoas</a>}
         <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('linha')?.scrollIntoView(); }}>Linha do tempo</a>
         {p.livros && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('livros')?.scrollIntoView(); }}>Livros</a>}
         <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('cartoes-pais')?.scrollIntoView(); }}>Cartões</a>
@@ -160,6 +185,13 @@ export function PaisTela({ id }: { id: string }) {
               {c.paragrafos.map((t, j) => <p key={j} className="texto-leitura">{t}</p>)}
             </article>
           ))}
+        </section>
+      )}
+
+      {pessoasDoPais(p.id).length > 0 && (
+        <section aria-labelledby="pessoas-pais">
+          <h2 id="pessoas-pais" className="titulo-secao">Pessoas que mudaram essa história</h2>
+          <CartoesPessoas lista={pessoasDoPais(p.id)} />
         </section>
       )}
 

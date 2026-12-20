@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { aulaDoCartao, moduloPorId, paisDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
+import { aulaDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
@@ -59,15 +59,18 @@ export function CartaoEstudo({
 
   const aula = aulaDoCartao(cartao);
   const pais = paisDoCartao(cartao);
+  const pessoa = pessoaDoCartao(cartao);
   const modulo = moduloPorId.get(cartao.modulo);
   const origem = aula
     ? `Aula · ${aula.nome}`
     : pais
       ? `Mundo · ${pais.nome}`
-      : modulo
+      : pessoa
+        ? `Pessoas da história · ${pessoa.nome}`
+        : modulo
         ? `Módulo ${modulo.numero} · ${modulo.titulo}`
         : '';
-  const deClaude = !!(aula || pais);
+  const deClaude = !!(aula || pais || pessoa);
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {
@@ -84,7 +87,7 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        {pais ? 'História e geografia' : <>Nível {cartao.nivel} · {nivel.nome}</>}
+        {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
@@ -156,7 +159,7 @@ export function CartaoEstudo({
               </p>
             </div>
             <div>
-              <h3 className="sobretitulo">{aula ? 'Referência da aula' : pais ? 'Referência' : 'Referência da trilha'}</h3>
+              <h3 className="sobretitulo">{aula ? 'Referência da aula' : pais || pessoa ? 'Referência' : 'Referência da trilha'}</h3>
               <p className="texto-leitura pre">{cartao.verso}</p>
             </div>
           </div>

@@ -585,3 +585,22 @@ input[type='text'] {
 .nivel-livro.n2 { color: var(--azul); }
 .nivel-livro.n3 { color: var(--destaque); }
 .pagina [id] { scroll-margin-top: 110px; }
+
+/* ---------- pessoas da história ---------- */
+.filtro-areas button {
+  font: inherit; min-height: 40px; padding: 6px 14px; border: 1px solid var(--borda); background: var(--superficie);
+  color: var(--texto); font-size: 0.92rem; font-weight: 600; cursor: pointer;
+}
+.filtro-areas button[aria-pressed='true'] { background: var(--escuro-fundo); color: #c9a24a; border-color: var(--escuro-fundo); }
+.filtros-pessoas { display: flex; flex-direction: column; gap: 10px; }
+.filtros-pessoas input { max-width: 520px; }
+.grade-pessoas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.cartao-pessoa {
+  height: 100%; display: flex; flex-direction: column; gap: 4px; padding: 16px; text-decoration: none; color: var(--texto);
+  background: var(--superficie); border: 1px solid var(--borda); border-top: 4px solid var(--azul);
+}
+.cartao-pessoa:hover { border-color: var(--terracota); }
+.cartao-pessoa strong { font-family: var(--fonte-titulo); font-size: 1.35rem; line-height: 1.15; }
+.cartao-pessoa > span:last-child { color: var(--suave); line-height: 1.4; }
+.etiqueta-pessoa { border-color: var(--azul); color: var(--azul); }
+.quem-fez { align-items: center; }

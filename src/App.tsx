@@ -15,6 +15,7 @@ import { Licao } from './telas/Licao';
 import { Metodo } from './telas/Metodo';
 import { Modulo, NaoEncontrado } from './telas/Modulo';
 import { PessoaTela, Relacoes } from './telas/Relacoes';
+import { Personagens, PersonagemTela } from './telas/Personagens';
 import { Revisoes } from './telas/Revisoes';
 import { Trilha } from './telas/Trilha';
 
@@ -98,6 +99,14 @@ export function App() {
       break;
     case 'pais':
       tela = <PaisTela id={arg} key={arg} />;
+      ativa = 'mundo';
+      break;
+    case 'personagens':
+      tela = <Personagens />;
+      ativa = 'mundo';
+      break;
+    case 'personagem':
+      tela = <PersonagemTela id={arg} key={arg} />;
       ativa = 'mundo';
       break;
     case 'marcos':

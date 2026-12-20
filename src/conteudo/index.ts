@@ -107,13 +107,36 @@ export const paisPorCodigo = new Map(paises.map((p) => [p.codigo, p]));
 export const marcos = dadosMundo.marcos as Marco[];
 export const cartoesDePaises = paises.flatMap((p) => p.cartoes);
 
+/** Uma pessoa que mudou a história: a sub-história de um momento ou de um país. */
+export type Pessoa = {
+  id: string;
+  nome: string;
+  vida: string;
+  paises: string[];
+  areas: string[];
+  papel: string;
+  historia: string[];
+  mudou: string;
+  marcos: string[];
+  aulas: string[];
+  cartoes: CartaoConteudo[];
+};
+export const pessoas = ((dadosMundo as { pessoas: Pessoa[] }).pessoas).slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+export const pessoaPorId = new Map(pessoas.map((p) => [p.id, p]));
+export const pessoasDoMarco = (id: string) => pessoas.filter((p) => p.marcos.includes(id));
+export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.includes(id));
+export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas, ...cartoesDePaises].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas e dos países. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.');
+export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países e das pessoas. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
+/** A pessoa de onde veio um cartão, se ele for de uma pessoa da história. */
+export const pessoaDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('pessoa:') ? pessoaPorId.get(c.modulo.slice(7)) : undefined;
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
@@ -128,4 +151,4 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
-  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c);
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c);

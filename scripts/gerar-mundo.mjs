@@ -50,6 +50,23 @@ const marcos = ler('conteudo/marcos').flatMap(({ f, d }) =>
 ).sort((a, b) => a.ano - b.ano);
 const ids = marcos.map((m) => m.id);
 if (new Set(ids).size !== ids.length) throw new Error('Marco repetido');
+const idsMarcos = new Set(ids);
 
-writeFileSync(join(raiz, 'src/conteudo/mundo.json'), JSON.stringify({ paises, marcos }, null, 1) + '\n');
-console.log(`${paises.length} países, ${marcos.length} marcos, ${paises.reduce((s, p) => s + p.cartoes.length, 0)} cartões de países`);
+// Pessoas que mudaram a história: as sub-histórias de cada momento.
+const pessoas = ler('conteudo/pessoas').flatMap(({ f, d }) =>
+  d.map((p) => {
+    for (const k of ['id', 'nome', 'vida', 'paises', 'areas', 'papel', 'historia', 'mudou', 'marcos', 'aulas', 'cartoes'])
+      if (p[k] === undefined) throw new Error(`${f}/${p.id}: falta "${k}"`);
+    for (const x of p.paises) if (!idsPaises.has(x)) throw new Error(`${f}/${p.id}: país ${x}`);
+    for (const x of p.areas) if (!areas.has(x)) throw new Error(`${f}/${p.id}: área ${x}`);
+    for (const x of p.marcos) if (!idsMarcos.has(x)) throw new Error(`${f}/${p.id}: marco ${x}`);
+    for (const x of p.aulas) if (!aulas.has(x)) throw new Error(`${f}/${p.id}: aula ${x}`);
+    p.cartoes = p.cartoes.map((c, i) => ({ id: `h.${p.id}-${i + 1}`, modulo: `pessoa:${p.id}`, nivel: 1, frente: c.frente, verso: c.verso }));
+    return p;
+  }),
+);
+const idsPessoas = pessoas.map((p) => p.id);
+if (new Set(idsPessoas).size !== idsPessoas.length) throw new Error('Pessoa repetida');
+
+writeFileSync(join(raiz, 'src/conteudo/mundo.json'), JSON.stringify({ paises, marcos, pessoas }, null, 1) + '\n');
+console.log(`${paises.length} países, ${marcos.length} marcos, ${pessoas.length} pessoas, ${paises.reduce((s, p) => s + p.cartoes.length, 0)} cartões de países`);

@@ -149,7 +149,8 @@ export function MapaMundo() {
         <h2 id="todos-paises" className="titulo-secao">Todos os países com história</h2>
         <p className="nota-lateral">
           Países pequenos são difíceis de tocar no mapa. Por aqui você chega a todos. Veja também a{' '}
-          <a href="#/marcos">história em {marcos.length} momentos marcantes</a>.
+          <a href="#/marcos">história em {marcos.length} momentos marcantes</a> e as{' '}
+          <a href="#/personagens">pessoas que mudaram a história</a>.
         </p>
         <ListaPaises />
       </section>
