@@ -31,6 +31,20 @@ export type EstadoLeitura = 'quero' | 'lendo' | 'lido';
 /** Situação de um livro da Biblioteca. As anotações ficam em escritas (tipo 'leitura'). */
 export type Leitura = { id: string; estado: EstadoLeitura; em: Date };
 
+/** Por que errou uma questão do ENEM: ajuda a decidir o que treinar. */
+export type MotivoErro = 'conteudo' | 'leitura' | 'interpretacao' | 'tempo' | 'chute';
+
+/** Uma resposta a uma questão de treino do ENEM. */
+export type RespostaEnem = {
+  id?: number;
+  questao: string;
+  escolha: number;
+  certa: boolean;
+  segundos: number;
+  em: Date;
+  motivo?: MotivoErro;
+};
+
 export type Ajustes = {
   tema: 'auto' | 'claro' | 'escuro';
   escala: number;
@@ -50,6 +64,7 @@ interface Esquema extends DBSchema {
   ajustes: { key: string; value: Ajustes };
   leituras: { key: string; value: Leitura };
   pessoas: { key: string; value: Pessoa };
+  enem: { key: number; value: RespostaEnem; indexes: { questao: string } };
 }
 
 const NOME = 'centro-de-estudos-do-rascunho';
@@ -59,7 +74,7 @@ let conexao: Promise<IDBPDatabase<Esquema>> | null = null;
 export let soNaMemoria = false;
 
 function abrir() {
-  return openDB<Esquema>(NOME, 3, {
+  return openDB<Esquema>(NOME, 4, {
     upgrade(db, versaoAntiga) {
       if (versaoAntiga < 1) {
         db.createObjectStore('cartoes', { keyPath: 'id' });
@@ -69,6 +84,7 @@ function abrir() {
       }
       if (versaoAntiga < 2) db.createObjectStore('leituras', { keyPath: 'id' });
       if (versaoAntiga < 3) db.createObjectStore('pessoas', { keyPath: 'id' });
+      if (versaoAntiga < 4) db.createObjectStore('enem', { keyPath: 'id', autoIncrement: true }).createIndex('questao', 'questao');
     },
   });
 }
@@ -136,6 +152,20 @@ export async function apagarPessoa(id: string) {
   await (await banco()).delete('pessoas', id);
 }
 
+export async function carregarRespostasEnem() {
+  return (await banco()).getAll('enem');
+}
+
+export async function salvarRespostaEnem(r: RespostaEnem) {
+  return (await banco()).add('enem', r);
+}
+
+export async function mudarMotivoEnem(id: number, motivo: MotivoErro) {
+  const db = await banco();
+  const r = await db.get('enem', id);
+  if (r) await db.put('enem', { ...r, motivo });
+}
+
 export async function salvarAjustes(a: Ajustes) {
   await (await banco()).put('ajustes', a, 'ajustes');
 }
@@ -147,7 +177,8 @@ export const VERSAO_COPIA = 1;
 export async function exportar() {
   const dados = await carregarTudo();
   const pessoas = await carregarPessoas();
-  return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', versao: VERSAO_COPIA, exportadoEm: new Date(), ...dados, pessoas }, null, 1);
+  const enem = await carregarRespostasEnem();
+  return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', versao: VERSAO_COPIA, exportadoEm: new Date(), ...dados, pessoas, enem }, null, 1);
 }
 
 const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm', 'criadaEm', 'atualizadaEm']);
@@ -159,8 +190,9 @@ export function lerCopia(texto: string) {
     throw new Error('A cópia está incompleta.');
   d.leituras ??= []; // cópias antigas não têm leituras
   d.pessoas ??= []; // nem pessoas
+  d.enem ??= []; // nem respostas do ENEM
   return d as {
-    cartoes: EstadoCartao[]; revisoes: RegistroRevisao[]; escritas: Escrita[]; leituras: Leitura[]; pessoas: Pessoa[]; ajustes: Ajustes; exportadoEm: Date;
+    cartoes: EstadoCartao[]; revisoes: RegistroRevisao[]; escritas: Escrita[]; leituras: Leitura[]; pessoas: Pessoa[]; enem: RespostaEnem[]; ajustes: Ajustes; exportadoEm: Date;
   };
 }
 
@@ -168,8 +200,9 @@ export function lerCopia(texto: string) {
 export async function importar(texto: string) {
   const d = lerCopia(texto);
   const db = await banco();
-  const tx = db.transaction(['cartoes', 'revisoes', 'escritas', 'ajustes', 'leituras', 'pessoas'], 'readwrite');
+  const tx = db.transaction(['cartoes', 'revisoes', 'escritas', 'ajustes', 'leituras', 'pessoas', 'enem'], 'readwrite');
   await Promise.all([
+    tx.objectStore('enem').clear(),
     tx.objectStore('pessoas').clear(),
     tx.objectStore('cartoes').clear(),
     tx.objectStore('revisoes').clear(),
@@ -178,6 +211,7 @@ export async function importar(texto: string) {
   ]);
   for (const l of d.leituras) await tx.objectStore('leituras').put(l);
   for (const p of d.pessoas) await tx.objectStore('pessoas').put(p);
+  for (const r of d.enem) await tx.objectStore('enem').put(r);
   for (const c of d.cartoes) await tx.objectStore('cartoes').put(c);
   for (const r of d.revisoes) await tx.objectStore('revisoes').put(r);
   for (const e of d.escritas) await tx.objectStore('escritas').put(e);
@@ -187,7 +221,7 @@ export async function importar(texto: string) {
 
 export async function apagarTudo() {
   const db = await banco();
-  const lojas = ['cartoes', 'revisoes', 'escritas', 'ajustes', 'leituras', 'pessoas'] as const;
+  const lojas = ['cartoes', 'revisoes', 'escritas', 'ajustes', 'leituras', 'pessoas', 'enem'] as const;
   const tx = db.transaction([...lojas], 'readwrite');
   await Promise.all(lojas.map((s) => tx.objectStore(s).clear()));
   await tx.done;

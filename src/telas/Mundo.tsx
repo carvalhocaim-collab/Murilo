@@ -1,4 +1,4 @@
-import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, type Marco, type Pessoa } from '../conteudo';
+import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, temasDoMarco, type Marco, type Pessoa } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { NaoEncontrado } from './Modulo';
@@ -44,6 +44,13 @@ export function MarcoCartao({ m, mostrarAreas = true }: { m: Marco; mostrarAreas
             </a>
           ))}
         </p>
+        {temasDoMarco(m.id).length > 0 && (
+          <p className="ligacoes">
+            {temasDoMarco(m.id).map((t) => (
+              <a key={t.id} href={`#/enem/tema/${t.id}`} className="etiqueta etiqueta-enem">Cai no ENEM: {t.titulo}</a>
+            ))}
+          </p>
+        )}
         {pessoasDoMarco(m.id).length > 0 && (
           <p className="ligacoes quem-fez">
             <span className="nota-lateral">Quem fez parte:</span>

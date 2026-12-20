@@ -1,6 +1,7 @@
 import dados from './trilha.json';
 import dadosAulas from './aulas.json';
 import dadosMundo from './mundo.json';
+import dadosEnem from './enem.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -152,3 +153,40 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
   c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c);
+
+// ---- ENEM ----
+
+export type DisciplinaEnem = 'historia' | 'geografia' | 'filosofia' | 'sociologia';
+export const DISCIPLINAS_ENEM: { id: DisciplinaEnem; nome: string }[] = [
+  { id: 'historia', nome: 'História' },
+  { id: 'geografia', nome: 'Geografia' },
+  { id: 'filosofia', nome: 'Filosofia' },
+  { id: 'sociologia', nome: 'Sociologia' },
+];
+export type TemaEnem = {
+  id: string;
+  disciplina: DisciplinaEnem;
+  titulo: string;
+  peso: string;
+  competencia: string;
+  comoCai: string;
+  saber: string[];
+  armadilhas: string[];
+  ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[] };
+};
+export type QuestaoEnem = {
+  id: string;
+  tema: string;
+  texto: string;
+  fonte: string;
+  enunciado: string;
+  alternativas: string[];
+  correta: number;
+  explicacao: string;
+};
+export const temasEnem = dadosEnem.temas as TemaEnem[];
+export const temaEnemPorId = new Map(temasEnem.map((t) => [t.id, t]));
+export const questoesEnem = dadosEnem.questoes as QuestaoEnem[];
+export const questaoEnemPorId = new Map(questoesEnem.map((q) => [q.id, q]));
+/** Temas do ENEM que usam um momento, para marcar "cai no ENEM". */
+export const temasDoMarco = (id: string) => temasEnem.filter((t) => t.ligacoes.marcos.includes(id));
