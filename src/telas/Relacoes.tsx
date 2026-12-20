@@ -7,6 +7,9 @@ import {
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
+import { Meandro } from '../componentes/Templo';
+import { ideiaRetomar } from '../dados/assistente';
+import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
@@ -640,7 +643,10 @@ export function HojeRelacoes() {
           {itens.map((i, k) => (
             <li key={k}>
               <span className={`etiqueta-hoje ${i.tipo}`}>{rotulo[i.tipo]}</span>
-              <a href={`#/pessoa/${i.pessoa.id}`}>{i.texto}</a>
+              <span>
+                <a href={`#/pessoa/${i.pessoa.id}`}>{i.texto}</a>
+                {i.tipo === 'contato' && <span className="nota-lateral bloco">{ideiaRetomar(i.pessoa).texto}</span>}
+              </span>
             </li>
           ))}
         </ul>
@@ -710,9 +716,37 @@ function Lembrar({ p }: { p: Pessoa }) {
   );
 }
 
+type Aba = 'ficha' | 'plano' | 'conversas' | 'treino';
+const ABAS: { id: Aba; rotulo: string; icone: string }[] = [
+  { id: 'ficha', rotulo: 'Ficha', icone: 'M4 4h16v16H4zM8 9h8M8 13h8M8 17h5' },
+  { id: 'plano', rotulo: 'Plano', icone: 'M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z' },
+  { id: 'conversas', rotulo: 'Conversas', icone: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z' },
+  { id: 'treino', rotulo: 'Treino', icone: 'M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18 12h3M16.3 7.7l2.1-2.1M8 21h8M9 17h6a3 3 0 0 0-6 0z' },
+];
+
 export function PessoaTela({ id }: { id?: string }) {
   const { pessoas, salvar, remover } = usePessoas();
   const [editando, setEditando] = useState(false);
+  const [aba, setAba] = useState<Aba>(() => {
+    try { return (sessionStorage.getItem('aba-ficha') as Aba) || 'ficha'; } catch { return 'ficha'; }
+  });
+  useEffect(() => {
+    const topo = document.querySelector<HTMLElement>('.topo');
+    const medir = () => document.documentElement.style.setProperty('--topo', `${topo?.offsetHeight ?? 0}px`);
+    medir();
+    addEventListener('resize', medir);
+    return () => removeEventListener('resize', medir);
+  }, []);
+  function trocarAba(a: Aba) {
+    setAba(a);
+    const ancora = document.querySelector('.cabeca-pessoa');
+    const topo = document.querySelector<HTMLElement>('.topo')?.offsetHeight ?? 0;
+    if (ancora) {
+      const y = ancora.getBoundingClientRect().bottom + scrollY - topo;
+      if (scrollY > y) scrollTo({ top: y });
+    }
+    try { sessionStorage.setItem('aba-ficha', a); } catch { /* sem armazenamento */ }
+  }
   if (!pessoas) return <div className="carregando" role="status">Abrindo a ficha…</div>;
   const p = pessoas.find((x) => x.id === id);
   if (!p) return <NaoEncontrado />;
@@ -735,6 +769,11 @@ export function PessoaTela({ id }: { id?: string }) {
           <p className="nota-lateral">
             {[p.vinculo, ult ? `última conversa ${haQuanto(diasDesde(ult))}` : 'nenhuma conversa registrada'].filter(Boolean).join(' · ')}
           </p>
+          <p className="resumo-ficha">
+            <span>{p.disse.length + p.acho.length} anotações</span>
+            <span>{p.favoritos.length} favoritos</span>
+            <span>Plano {progressoPlano(p).feitas}/{progressoPlano(p).total}</span>
+          </p>
         </div>
         {!editando && (
           <span className="botoes-nota">
@@ -743,10 +782,19 @@ export function PessoaTela({ id }: { id?: string }) {
           </span>
         )}
       </header>
+      <Meandro className="meandro-ficha" />
       {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
-      <PlanoAproximacao p={p} salvar={salvar} />
+      <nav className="abas-ficha" role="tablist" aria-label="Partes da ficha">
+        {ABAS.map((a) => (
+          <button key={a.id} type="button" role="tab" aria-selected={aba === a.id} className={`aba${aba === a.id ? ' ativa' : ''}`} onClick={() => trocarAba(a.id)}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={a.icone} /></svg>
+            <span>{a.rotulo}</span>
+          </button>
+        ))}
+      </nav>
 
-      <div className="grade-ficha">
+      {aba === 'ficha' && (
+      <div className="grade-ficha aba-conteudo">
         <div className="coluna-ficha">
           <AnotarRapido p={p} salvar={salvar} />
           <div className="duas-colunas">
@@ -800,16 +848,49 @@ export function PessoaTela({ id }: { id?: string }) {
               <ul>{DESCOBRIR_EVITAR.cuidados.map((q) => <li key={q}>{q}</li>)}</ul>
             </details>
           </section>
-          <Ideias p={p} />
-          <Lembrar p={p} />
-          <Datas p={p} salvar={salvar} />
         </div>
         <div className="coluna-ficha">
+          <MapaDescobertas p={p} />
+          <Datas p={p} salvar={salvar} />
+          <Lembrar p={p} />
+        </div>
+      </div>
+      )}
+
+      {aba === 'plano' && (
+      <div className="aba-conteudo">
+        <PlanoAproximacao p={p} salvar={salvar} />
+        <div className="grade-ficha">
+          <div className="coluna-ficha"><Ideias p={p} /></div>
+          <div className="coluna-ficha"><Canais /></div>
+        </div>
+      </div>
+      )}
+
+      {aba === 'conversas' && (
+      <div className="grade-ficha aba-conteudo">
+        <div className="coluna-ficha">
+          <Diario p={p} salvar={salvar} />
+          <Analisador p={p} />
+        </div>
+        <div className="coluna-ficha">
+          <PrepararEncontro p={p} />
+          <Termometro p={p} />
           <Conversas p={p} salvar={salvar} />
-          <Canais />
+        </div>
+      </div>
+      )}
+
+      {aba === 'treino' && (
+      <div className="grade-ficha aba-conteudo">
+        <div className="coluna-ficha">
+          <TreinoDificil />
+        </div>
+        <div className="coluna-ficha">
           <Principios />
         </div>
       </div>
+      )}
     </div>
   );
 }

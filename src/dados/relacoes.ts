@@ -23,7 +23,7 @@ export type Favorito = { id: string; categoria: Categoria; texto: string; em: Da
 export type DataImportante = { id: string; titulo: string; dia: string; ano?: number };
 
 /** Uma conversa: o plano antes e o que você aprendeu depois. */
-export type Conversa = { id: string; em: Date; plano: string; reflexao: string };
+export type Conversa = { id: string; em: Date; plano: string; reflexao: string; /** de 1 (distante) a 5 (muito próximo) */ proximidade?: number };
 
 export type MissaoFeita = { id: string; em: Date; nota?: string };
 
