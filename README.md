@@ -12,6 +12,8 @@ Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módul
 - **Biblioteca**: 7 áreas, 46 fichas de pensadores, 100 livros em escada do nível 1 ao 5, plano de 12 meses e diálogos do Rascunho. Marque o que quer ler, está lendo ou leu, e anote cada livro. Cada livro mostra o que ler antes dele.
 - **Aulas**: 53 aulas de pensadores nas 7 áreas, com linha do tempo e cartões que entram nas revisões.
 - **Mundo**: mapa clicável com 26 países. Cada país tem ficha, geografia, a história em capítulos, linha do tempo, ligações com as áreas e livros do mais fácil ao mais difícil. Mais 74 momentos marcantes da história de cada área. **Ainda a revisar.**
+- **Pessoas da história**: 33 pessoas que mudaram os grandes momentos (as sub-histórias), ligadas aos momentos, países e aulas, com cartões.
+- **ENEM**: os 19 temas de Ciências Humanas que mais caem, com o que saber, armadilhas e ligações com o resto do app; 32 questões no estilo do ENEM (escritas para treino, não oficiais), com cronômetro e caderno de erros.
 - **Relações**: uma ficha para cada amigo, que separa o que a pessoa disse do que você supõe, com favoritos, coisas a evitar, datas que importam e sugestões para a próxima conversa. Fica só no aparelho.
 - **Modo caderno**: responda os cartões no papel e compare com a referência. O Método explica como estudar com o caderno.
 - **Ajustes**: tema claro ou escuro, tamanho da letra, meta de lembrança, cartões novos por dia, cópia de segurança.
@@ -33,8 +35,8 @@ Tudo fica no navegador do aparelho (IndexedDB), sem conta e sem servidor. Celula
 - `conteudo/trilha-de-estudos.md`: a trilha, copiada do documento “Trilha de estudos da Filosofia do Rascunho”.
 - `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
 - `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
-- `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/` e `conteudo/marcos/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
-- `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json` e `mundo.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
+- `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/`, `conteudo/marcos/`, `conteudo/pessoas/` e `conteudo/enem/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
+- `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json`, `mundo.json` e `enem.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
 
 ## Desenvolvimento
 

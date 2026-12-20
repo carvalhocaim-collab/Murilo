@@ -5830,6 +5830,23 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-palmares",
+   "ano": 1695,
+   "data": "1695",
+   "titulo": "A queda de Palmares",
+   "texto": "Depois de quase um século de resistência na serra da Barriga, em Alagoas, o maior quilombo das Américas é destruído por tropas lideradas pelo bandeirante Domingos Jorge Velho. Zumbi é morto em 20 de novembro de 1695.",
+   "porque": "Palmares mostrou que os escravizados resistiam e construíam comunidades próprias. O 20 de novembro virou o Dia da Consciência Negra, feriado nacional desde 2024.",
+   "areas": [
+    "historia",
+    "sociologia"
+   ],
+   "paises": [
+    "brasil",
+    "angola"
+   ]
+  },
+  {
    "aulas": [
     "thompson",
     "marx",
@@ -5904,6 +5921,23 @@
    ],
    "paises": [
     "alemanha"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-inconfidencia",
+   "ano": 1789,
+   "data": "1789",
+   "titulo": "A Inconfidência Mineira",
+   "texto": "Em Vila Rica, membros da elite mineira e o alferes Tiradentes planejam uma revolta contra a cobrança de impostos sobre o ouro, inspirados na independência dos Estados Unidos. A conspiração é denunciada antes de começar.",
+   "porque": "Foi o primeiro grande movimento a imaginar uma república separada de Portugal. Tiradentes, enforcado em 1792, foi transformado em herói nacional pela República.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "brasil",
+    "portugal"
    ]
   },
   {
@@ -6097,6 +6131,22 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-canudos",
+   "ano": 1897,
+   "data": "1896–1897",
+   "titulo": "A Guerra de Canudos",
+   "texto": "No sertão da Bahia, milhares de sertanejos pobres seguem o líder religioso Antônio Conselheiro no arraial de Belo Monte. A República envia quatro expedições militares, e o arraial é destruído, com a morte de milhares de pessoas.",
+   "porque": "Expôs a distância entre a República das cidades e o sertão pobre. Euclides da Cunha contou a guerra em Os sertões (1902).",
+   "areas": [
+    "historia",
+    "sociologia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
    "aulas": [
     "durkheim"
    ],
@@ -6184,6 +6234,22 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-mexico-1910",
+   "ano": 1910,
+   "data": "1910",
+   "titulo": "A Revolução Mexicana",
+   "texto": "Começa a revolta contra a ditadura de Porfirio Díaz. Líderes camponeses como Emiliano Zapata e Pancho Villa lutam por terra. A Constituição de 1917 traz reforma agrária e direitos trabalhistas.",
+   "porque": "Foi a primeira grande revolução social do século XX e inspirou movimentos camponeses em toda a América Latina.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "mexico"
+   ]
+  },
+  {
    "aulas": [
     "hobsbawm",
     "keynes",
@@ -6206,6 +6272,25 @@
     "reino-unido",
     "russia",
     "turquia"
+   ]
+  },
+  {
+   "aulas": [
+    "marx"
+   ],
+   "id": "his-1917",
+   "ano": 1917,
+   "data": "1917",
+   "titulo": "A Revolução Russa",
+   "texto": "Em fevereiro, protestos derrubam o czar Nicolau II. Em outubro, os bolcheviques de Lênin tomam o poder. Depois de uma guerra civil, nasce a União Soviética (1922).",
+   "porque": "Criou o primeiro Estado socialista do mundo e dividiu o século XX entre capitalismo e socialismo, base da Guerra Fria.",
+   "areas": [
+    "historia",
+    "politica",
+    "economia"
+   ],
+   "paises": [
+    "russia"
    ]
   },
   {
@@ -6262,6 +6347,23 @@
     "estados-unidos",
     "brasil",
     "alemanha"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-1930",
+   "ano": 1930,
+   "data": "1930",
+   "titulo": "A Revolução de 1930 e a Era Vargas",
+   "texto": "Um movimento armado liderado por Getúlio Vargas derruba o governo e encerra a Primeira República. Vargas governa até 1945, com o Estado Novo ditatorial a partir de 1937, e cria a CLT (1943).",
+   "porque": "Centralizou o Estado, industrializou o país e criou direitos trabalhistas, mas também perseguiu opositores. É um dos temas que mais caem no ENEM.",
+   "areas": [
+    "historia",
+    "politica",
+    "economia"
+   ],
+   "paises": [
+    "brasil"
    ]
   },
   {
@@ -6422,6 +6524,40 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-india-1947",
+   "ano": 1947,
+   "data": "1947",
+   "titulo": "A independência da Índia",
+   "texto": "Depois de décadas de luta liderada por Gandhi e pelo Congresso Nacional Indiano, a Índia fica independente do Reino Unido. O território é dividido com o Paquistão, numa partição marcada por massacres e milhões de refugiados.",
+   "porque": "Abriu a onda de descolonização da Ásia e da África e mostrou a força da resistência sem violência.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "india",
+    "reino-unido"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-apartheid",
+   "ano": 1948,
+   "data": "1948",
+   "titulo": "O apartheid na África do Sul",
+   "texto": "O Partido Nacional vence as eleições, só de brancos, e transforma a segregação em lei: classificação racial, bairros separados, proibição de casamentos mistos e passes para os negros.",
+   "porque": "Virou o símbolo do racismo de Estado no século XX. Sua derrubada, com Mandela, mostrou a força da pressão interna e internacional.",
+   "areas": [
+    "historia",
+    "sociologia",
+    "politica"
+   ],
+   "paises": [
+    "africa-do-sul"
+   ]
+  },
+  {
    "aulas": [
     "bobbio",
     "arendt"
@@ -6511,6 +6647,24 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-cuba-1959",
+   "ano": 1959,
+   "data": "1959",
+   "titulo": "A Revolução Cubana",
+   "texto": "Guerrilheiros liderados por Fidel Castro e Che Guevara derrubam a ditadura de Fulgencio Batista. O novo governo se aproxima da União Soviética, e em 1962 a Crise dos Mísseis leva o mundo perto de uma guerra nuclear.",
+   "porque": "Levou a Guerra Fria para a América Latina e influenciou golpes e guerrilhas no continente, inclusive no Brasil.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "cuba",
+    "estados-unidos",
+    "russia"
+   ]
+  },
+  {
    "aulas": [
     "mills"
    ],
@@ -6564,6 +6718,22 @@
    "paises": [
     "brasil",
     "estados-unidos"
+   ]
+  },
+  {
+   "aulas": [],
+   "id": "his-ai5",
+   "ano": 1968,
+   "data": "1968",
+   "titulo": "O AI-5",
+   "texto": "Em 13 de dezembro de 1968 a ditadura militar decreta o Ato Institucional nº 5: fecha o Congresso, suspende o habeas corpus para crimes políticos e permite cassar mandatos. Começam os anos de chumbo, com censura e tortura.",
+   "porque": "Foi o ato mais duro da ditadura e é presença frequente no ENEM, em questões com músicas e charges da época.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "brasil"
    ]
   },
   {
@@ -6693,6 +6863,22 @@
    ]
   },
   {
+   "aulas": [],
+   "id": "his-mandela",
+   "ano": 1994,
+   "data": "1994",
+   "titulo": "Mandela é eleito presidente",
+   "texto": "Nas primeiras eleições em que todos os sul-africanos podem votar, Nelson Mandela, preso por 27 anos, é eleito presidente. A Comissão da Verdade e Reconciliação ouve vítimas e agressores do apartheid.",
+   "porque": "Encerrou oficialmente o apartheid e virou modelo de transição negociada e de justiça de transição.",
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "paises": [
+    "africa-do-sul"
+   ]
+  },
+  {
    "aulas": [
     "goffman"
    ],
@@ -6768,6 +6954,1129 @@
     "ciencias"
    ],
    "paises": []
+  }
+ ],
+ "pessoas": [
+  {
+   "id": "zumbi",
+   "nome": "Zumbi dos Palmares",
+   "vida": "c. 1655–1695",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "sociologia"
+   ],
+   "papel": "Último líder do quilombo dos Palmares",
+   "historia": [
+    "Sabe-se pouco com certeza sobre a juventude de Zumbi. Uma versão muito repetida diz que nasceu livre em Palmares, foi capturado bebê e criado por um padre, que lhe ensinou português e latim, e que voltou ao quilombo por volta dos 15 anos; mas os documentos dessa versão são contestados pelos historiadores.",
+    "Em 1678 o líder Ganga Zumba aceitou um acordo com o governo de Pernambuco que dava liberdade aos nascidos em Palmares em troca de submissão e da devolução de fugitivos. Zumbi recusou o acordo, que não libertava todos, e assumiu a liderança, resistindo a ataques por mais de 15 anos.",
+    "Em 1694 a capital de Palmares, o Macaco, caiu diante das tropas do bandeirante Domingos Jorge Velho. Zumbi foi traído, morto em 20 de novembro de 1695, e teve a cabeça exposta em praça pública no Recife para provar que não era imortal."
+   ],
+   "mudou": "Virou o maior símbolo da resistência negra no Brasil. O movimento negro escolheu o dia da sua morte como Dia da Consciência Negra.",
+   "marcos": [
+    "his-palmares"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.zumbi-1",
+     "modulo": "pessoa:zumbi",
+     "nivel": 1,
+     "frente": "Por que Zumbi recusou o acordo de 1678?",
+     "verso": "Porque libertava só os nascidos em Palmares e exigia devolver os fugitivos; ele queria liberdade para todos."
+    },
+    {
+     "id": "h.zumbi-2",
+     "modulo": "pessoa:zumbi",
+     "nivel": 1,
+     "frente": "O que se lembra no 20 de novembro?",
+     "verso": "A morte de Zumbi (1695); é o Dia da Consciência Negra."
+    }
+   ]
+  },
+  {
+   "id": "tiradentes",
+   "nome": "Tiradentes (Joaquim José da Silva Xavier)",
+   "vida": "1746–1792",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Alferes e o único condenado à morte da Inconfidência Mineira",
+   "historia": [
+    "Joaquim José trabalhou como tropeiro, minerador e dentista prático, de onde vem o apelido, antes de entrar para a tropa de Minas como alferes, um posto baixo de oficial.",
+    "Ele se juntou a membros da elite de Vila Rica, como poetas, padres e fazendeiros endividados, que planejavam uma revolta contra a derrama, a cobrança forçada de impostos atrasados sobre o ouro. O plano foi denunciado por Joaquim Silvério dos Reis em troca do perdão de suas dívidas.",
+    "Os conspiradores ricos foram condenados ao exílio na África. Tiradentes, de posição social mais baixa, assumiu a culpa e foi enforcado no Rio de Janeiro em 21 de abril de 1792; seu corpo foi esquartejado e exposto pelo caminho até Minas."
+   ],
+   "mudou": "Quase esquecido no Império, foi transformado em herói nacional pela República, que precisava de um símbolo. Por isso 21 de abril é feriado e sua imagem ganhou barba e túnica parecidas com as de Cristo.",
+   "marcos": [
+    "his-inconfidencia"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.tiradentes-1",
+     "modulo": "pessoa:tiradentes",
+     "nivel": 1,
+     "frente": "Por que só Tiradentes foi executado na Inconfidência?",
+     "verso": "Era de posição social mais baixa e assumiu a culpa; os ricos tiveram a pena trocada por exílio."
+    },
+    {
+     "id": "h.tiradentes-2",
+     "modulo": "pessoa:tiradentes",
+     "nivel": 1,
+     "frente": "Por que Tiradentes virou herói só na República?",
+     "verso": "A República precisava de símbolos próprios e de um mártir contra a monarquia portuguesa."
+    }
+   ]
+  },
+  {
+   "id": "leopoldina",
+   "nome": "Maria Leopoldina",
+   "vida": "1797–1826",
+   "paises": [
+    "brasil",
+    "portugal"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Imperatriz que presidiu a decisão da independência",
+   "historia": [
+    "Arquiduquesa austríaca, culta e interessada em ciências naturais, Leopoldina casou com D. Pedro em 1817 e chegou ao Rio trazendo cientistas e artistas.",
+    "Em 2 de setembro de 1822, com D. Pedro viajando para São Paulo, ela presidiu como regente o Conselho de Estado que decidiu romper com Portugal, e enviou a ele cartas recomendando a separação. Dias depois veio o Grito do Ipiranga.",
+    "Usou suas ligações com as cortes europeias para buscar o reconhecimento do novo país. Morreu jovem, em 1826, depois de anos de humilhações pelo caso do marido com a Marquesa de Santos."
+   ],
+   "mudou": "Mostra que a independência não foi um gesto de um homem só: foi decidida num conselho, com articulação política dentro e fora do país.",
+   "marcos": [
+    "his-1822"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.leopoldina-1",
+     "modulo": "pessoa:leopoldina",
+     "nivel": 1,
+     "frente": "Qual foi o papel de Leopoldina na independência?",
+     "verso": "Como regente, presidiu o Conselho de Estado de 2/9/1822 que decidiu a separação e escreveu a D. Pedro recomendando romper com Portugal."
+    }
+   ]
+  },
+  {
+   "id": "jose-bonifacio",
+   "nome": "José Bonifácio de Andrada e Silva",
+   "vida": "1763–1838",
+   "paises": [
+    "brasil",
+    "portugal"
+   ],
+   "areas": [
+    "historia",
+    "politica",
+    "ciencias"
+   ],
+   "papel": "Ministro e principal articulador político da independência",
+   "historia": [
+    "Nascido em Santos, estudou em Coimbra e viveu mais de 30 anos na Europa como cientista; era mineralogista respeitado e descobriu minerais novos.",
+    "De volta ao Brasil, tornou-se ministro de D. Pedro em 1822 e defendeu uma independência sob a monarquia, para manter o território unido e evitar a fragmentação que acontecia na América espanhola.",
+    "Também propôs, ainda nos anos 1820, o fim gradual do tráfico e da escravidão e a integração dos indígenas, ideias rejeitadas pela elite. Brigou com o imperador e foi exilado."
+   ],
+   "mudou": "Ajudou a garantir que o Brasil se tornasse um país só, sob a monarquia. É chamado de Patriarca da Independência.",
+   "marcos": [
+    "his-1822"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.jose-bonifacio-1",
+     "modulo": "pessoa:jose-bonifacio",
+     "nivel": 1,
+     "frente": "Por que José Bonifácio defendia a monarquia na independência?",
+     "verso": "Para manter o território unido e evitar a fragmentação que ocorria na América espanhola."
+    }
+   ]
+  },
+  {
+   "id": "luis-gama",
+   "nome": "Luís Gama",
+   "vida": "1830–1882",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "sociologia",
+    "politica"
+   ],
+   "papel": "Ex-escravizado que libertou centenas de pessoas nos tribunais",
+   "historia": [
+    "Filho de uma africana livre, Luísa Mahin, e de um fidalgo português, nasceu livre em Salvador. Aos 10 anos foi vendido ilegalmente pelo próprio pai como escravizado e levado para São Paulo.",
+    "Aprendeu a ler aos 17 anos, provou que era livre e fugiu. Trabalhou como escrivão de polícia, jornalista e poeta satírico, e estudou direito por conta própria, sem poder frequentar a faculdade.",
+    "Como advogado sem diploma (rábula), usou a lei de 1831, que proibia o tráfico, para provar na Justiça que africanos trazidos depois dela eram livres. Segundo ele próprio, libertou mais de 500 pessoas. Em 2015 a OAB o reconheceu como advogado."
+   ],
+   "mudou": "Mostrou que a abolição também foi conquistada por pessoas negras, usando as leis do próprio Estado escravista contra ele.",
+   "marcos": [
+    "his-1888"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.luis-gama-1",
+     "modulo": "pessoa:luis-gama",
+     "nivel": 1,
+     "frente": "Que lei Luís Gama usava nos tribunais?",
+     "verso": "A lei de 1831 que proibia o tráfico: africanos trazidos depois dela estavam escravizados ilegalmente."
+    }
+   ]
+  },
+  {
+   "id": "andre-reboucas",
+   "nome": "André Rebouças",
+   "vida": "1838–1898",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "economia"
+   ],
+   "papel": "Engenheiro negro e abolicionista",
+   "historia": [
+    "Filho de um advogado e conselheiro do Império, neto de uma ex-escravizada, formou-se engenheiro e construiu docas e obras de abastecimento de água no Rio de Janeiro.",
+    "Foi um dos organizadores do movimento abolicionista e defendia algo além da Lei Áurea: uma democracia rural, com terra para os libertos e imposto sobre terras improdutivas.",
+    "Amigo de D. Pedro II, acompanhou a família imperial no exílio depois da República e morreu na ilha da Madeira em 1898."
+   ],
+   "mudou": "Sua proposta de reforma agrária para os libertos não foi adotada, e a falta dela ajuda a explicar a desigualdade racial do pós-abolição.",
+   "marcos": [
+    "his-1888"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.andre-reboucas-1",
+     "modulo": "pessoa:andre-reboucas",
+     "nivel": 1,
+     "frente": "O que André Rebouças propunha além da abolição?",
+     "verso": "Terra para os libertos (democracia rural) e imposto sobre terras improdutivas."
+    }
+   ]
+  },
+  {
+   "id": "joaquim-nabuco",
+   "nome": "Joaquim Nabuco",
+   "vida": "1849–1910",
+   "paises": [
+    "brasil",
+    "estados-unidos"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Deputado e escritor do abolicionismo",
+   "historia": [
+    "Filho de uma família da elite pernambucana, foi criado até os 8 anos num engenho e contou depois que a cena de um escravizado que pediu para ser comprado por sua madrinha o marcou para sempre.",
+    "Como deputado, fundou a Sociedade Brasileira contra a Escravidão (1880) e escreveu O abolicionismo (1883), em que dizia que a escravidão continuaria marcando o país mesmo depois de acabar.",
+    "Monarquista, depois da República foi diplomata e o primeiro embaixador do Brasil nos Estados Unidos."
+   ],
+   "mudou": "Deu à causa abolicionista argumentos e voz no Parlamento e na imprensa.",
+   "marcos": [
+    "his-1888"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.joaquim-nabuco-1",
+     "modulo": "pessoa:joaquim-nabuco",
+     "nivel": 1,
+     "frente": "Qual a ideia central de O abolicionismo (1883)?",
+     "verso": "Que a escravidão deixaria marcas no país muito depois de abolida, e por isso era preciso mais que uma lei."
+    }
+   ]
+  },
+  {
+   "id": "princesa-isabel",
+   "nome": "Princesa Isabel",
+   "vida": "1846–1921",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Regente que assinou a Lei Áurea",
+   "historia": [
+    "Filha e herdeira de D. Pedro II, assumiu a regência três vezes enquanto o pai viajava. Em 1871 assinou a Lei do Ventre Livre.",
+    "Em 13 de maio de 1888 assinou a Lei Áurea, de apenas dois artigos, que extinguia a escravidão sem indenização aos senhores e sem medidas para os libertos.",
+    "A abolição sem indenização afastou os fazendeiros da monarquia, e no ano seguinte a República foi proclamada. Isabel morreu no exílio, na França."
+   ],
+   "mudou": "Durante muito tempo a abolição foi contada como um presente da princesa. Hoje a história destaca também a luta dos escravizados, as fugas em massa e o movimento abolicionista, que forçaram a lei.",
+   "marcos": [
+    "his-1888"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.princesa-isabel-1",
+     "modulo": "pessoa:princesa-isabel",
+     "nivel": 1,
+     "frente": "Por que se critica a ideia de abolição como presente da princesa?",
+     "verso": "Porque apaga a resistência dos escravizados, as fugas em massa e a pressão do movimento abolicionista."
+    }
+   ]
+  },
+  {
+   "id": "antonio-conselheiro",
+   "nome": "Antônio Conselheiro",
+   "vida": "1830–1897",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "sociologia"
+   ],
+   "papel": "Líder religioso do arraial de Canudos",
+   "historia": [
+    "Antônio Vicente Mendes Maciel nasceu no Ceará e, depois de perdas pessoais, passou décadas andando pelo sertão como beato, reformando igrejas e cemitérios e pregando.",
+    "Em 1893 fundou o arraial de Belo Monte, em Canudos, na Bahia, que chegou a ter talvez 20 a 25 mil moradores, sertanejos pobres que viviam do trabalho em comum. Criticava a República, o casamento civil e os novos impostos.",
+    "Os jornais e o governo o apresentaram como um monarquista perigoso. Depois de três expedições derrotadas, a quarta destruiu o arraial em outubro de 1897. Conselheiro morreu pouco antes do fim."
+   ],
+   "mudou": "Canudos virou símbolo da violência do Estado contra os pobres do sertão e da incompreensão entre o litoral e o interior.",
+   "marcos": [
+    "his-canudos"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.antonio-conselheiro-1",
+     "modulo": "pessoa:antonio-conselheiro",
+     "nivel": 1,
+     "frente": "Como a República retratou Canudos?",
+     "verso": "Como um foco monarquista perigoso, o que justificou a destruição do arraial de sertanejos pobres."
+    }
+   ]
+  },
+  {
+   "id": "getulio-vargas",
+   "nome": "Getúlio Vargas",
+   "vida": "1882–1954",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "politica",
+    "economia"
+   ],
+   "papel": "Presidente por 19 anos, entre ditadura e voto",
+   "historia": [
+    "Gaúcho, foi ministro da Fazenda e governador do Rio Grande do Sul. Derrotado na eleição de 1930, liderou o movimento armado que tomou o poder.",
+    "No governo provisório e constitucional (1930–1937) criou o Ministério do Trabalho, o voto secreto e feminino e enfrentou a Revolução Constitucionalista de São Paulo (1932). Em 1937 deu um golpe e instalou o Estado Novo, com censura, polícia política e propaganda.",
+    "Criou a CLT (1943), a Companhia Siderúrgica Nacional e o salário mínimo, e mandou tropas para a Segunda Guerra contra o Eixo. Deposto em 1945, voltou eleito em 1951, criou a Petrobras e se matou em 24 de agosto de 1954, deixando uma carta-testamento."
+   ],
+   "mudou": "Moldou o Estado brasileiro moderno e a relação entre governo e trabalhadores, mas também deixou o modelo do líder que concede direitos de cima para baixo, o populismo.",
+   "marcos": [
+    "his-1930"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.getulio-vargas-1",
+     "modulo": "pessoa:getulio-vargas",
+     "nivel": 1,
+     "frente": "Cite três criações da Era Vargas.",
+     "verso": "CLT, salário mínimo, voto secreto e feminino, CSN, Petrobras (qualquer três)."
+    },
+    {
+     "id": "h.getulio-vargas-2",
+     "modulo": "pessoa:getulio-vargas",
+     "nivel": 1,
+     "frente": "O que foi o Estado Novo?",
+     "verso": "A ditadura de Vargas de 1937 a 1945, com censura, polícia política e propaganda."
+    }
+   ]
+  },
+  {
+   "id": "vladimir-herzog",
+   "nome": "Vladimir Herzog",
+   "vida": "1937–1975",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Jornalista morto pela ditadura",
+   "historia": [
+    "Nascido na Iugoslávia, numa família judia que fugiu do nazismo, chegou criança ao Brasil. Era diretor de jornalismo da TV Cultura, em São Paulo.",
+    "Em outubro de 1975 se apresentou voluntariamente ao DOI-Codi para prestar depoimento e foi morto sob tortura. Os militares divulgaram uma foto falsa de suicídio.",
+    "Um culto ecumênico na Catedral da Sé reuniu milhares de pessoas, um dos primeiros grandes atos públicos contra a ditadura. Em 1978 a Justiça responsabilizou a União pela morte, e em 2013 o atestado de óbito foi corrigido."
+   ],
+   "mudou": "Sua morte desgastou a ditadura e fortaleceu a luta pela redemocratização e pela verdade sobre os crimes do regime.",
+   "marcos": [
+    "his-ai5"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.vladimir-herzog-1",
+     "modulo": "pessoa:vladimir-herzog",
+     "nivel": 1,
+     "frente": "Por que a morte de Herzog foi um marco contra a ditadura?",
+     "verso": "A farsa do suicídio foi desmentida e o culto na Sé virou um grande ato público contra o regime."
+    }
+   ]
+  },
+  {
+   "id": "ulysses-guimaraes",
+   "nome": "Ulysses Guimarães",
+   "vida": "1916–1992",
+   "paises": [
+    "brasil"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Presidente da Assembleia Constituinte de 1988",
+   "historia": [
+    "Deputado por décadas, liderou o MDB, partido de oposição permitido pela ditadura. Em 1973 lançou uma anticandidatura à presidência para denunciar a eleição indireta.",
+    "Foi uma das principais vozes da campanha das Diretas Já (1984), apelidado de Senhor Diretas.",
+    "Presidiu a Assembleia Constituinte. Ao promulgar a Constituição, em 5 de outubro de 1988, disse ter ódio e nojo à ditadura e a chamou de Constituição Cidadã. Morreu num acidente de helicóptero em 1992."
+   ],
+   "mudou": "Seu nome ficou ligado à Constituição que ampliou direitos e criou o SUS.",
+   "marcos": [
+    "pol-1988"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.ulysses-guimaraes-1",
+     "modulo": "pessoa:ulysses-guimaraes",
+     "nivel": 1,
+     "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+     "verso": "Porque ampliou direitos sociais, civis e políticos depois da ditadura; o nome foi dado por Ulysses Guimarães."
+    }
+   ]
+  },
+  {
+   "id": "malinche",
+   "nome": "Malinche (Malintzin, Doña Marina)",
+   "vida": "c. 1500–c. 1529",
+   "paises": [
+    "mexico",
+    "espanha"
+   ],
+   "areas": [
+    "historia"
+   ],
+   "papel": "Tradutora indígena de Hernán Cortés",
+   "historia": [
+    "Nascida numa família nobre de língua náuatle, foi vendida ou entregue como escravizada a povos maias quando criança, e por isso falava as duas línguas. Em 1519 foi dada a Cortés junto com outras 19 mulheres.",
+    "Com um espanhol que falava maia, formou uma cadeia de tradução e logo aprendeu o espanhol. Foi a voz de Cortés nas negociações com Moctezuma e com os povos aliados, e alertou os espanhóis sobre planos de ataque.",
+    "Teve um filho com Cortés, Martín, considerado um dos primeiros mestiços do México."
+   ],
+   "mudou": "Sem a tradução e a leitura política de Malinche, as alianças que derrubaram os astecas seriam muito mais difíceis. No México, malinchismo virou sinônimo de traição, mas hoje muitos a veem como uma mulher escravizada que sobreviveu como pôde.",
+   "marcos": [
+    "his-1492"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.malinche-1",
+     "modulo": "pessoa:malinche",
+     "nivel": 1,
+     "frente": "Por que Malinche foi decisiva na conquista do México?",
+     "verso": "Como tradutora e conselheira, tornou possíveis as negociações e as alianças com povos inimigos dos astecas."
+    }
+   ]
+  },
+  {
+   "id": "las-casas",
+   "nome": "Bartolomé de las Casas",
+   "vida": "1484–1566",
+   "paises": [
+    "espanha",
+    "mexico",
+    "cuba"
+   ],
+   "areas": [
+    "historia",
+    "filosofia",
+    "politica"
+   ],
+   "papel": "Frade que denunciou a violência da conquista",
+   "historia": [
+    "Chegou à América em 1502 e foi dono de terras e de indígenas em regime de encomienda em Cuba. Em 1514 mudou de ideia, renunciou a eles e passou a denunciar o tratamento dado aos povos indígenas.",
+    "Escreveu a Brevíssima relação da destruição das Índias (1552) e defendeu, no debate de Valladolid (1550–1551), que os indígenas eram seres humanos plenos, com direito à liberdade e às suas terras.",
+    "Num primeiro momento chegou a sugerir trazer africanos para poupar os indígenas, algo de que depois se arrependeu por escrito."
+   ],
+   "mudou": "Influenciou as Leis Novas de 1542, que tentaram limitar a escravização de indígenas, e é visto como um precursor dos direitos humanos.",
+   "marcos": [
+    "his-1492",
+    "eco-potosi"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.las-casas-1",
+     "modulo": "pessoa:las-casas",
+     "nivel": 1,
+     "frente": "O que Las Casas defendeu no debate de Valladolid?",
+     "verso": "Que os indígenas eram humanos plenos, com direito à liberdade, e não podiam ser escravizados ou conquistados pela força."
+    }
+   ]
+  },
+  {
+   "id": "atahualpa",
+   "nome": "Atahualpa",
+   "vida": "c. 1502–1533",
+   "paises": [
+    "peru"
+   ],
+   "areas": [
+    "historia"
+   ],
+   "papel": "Último imperador inca independente",
+   "historia": [
+    "Filho do imperador Huayna Cápac, que morreu por volta de 1527, provavelmente de varíola, antes mesmo de os espanhóis chegarem ao Peru. A sucessão virou uma guerra civil entre Atahualpa e seu irmão Huáscar, que Atahualpa venceu.",
+    "Em novembro de 1532, em Cajamarca, Francisco Pizarro e cerca de 170 espanhóis o capturaram numa emboscada, matando milhares de acompanhantes desarmados.",
+    "Atahualpa ofereceu encher um quarto de ouro e dois de prata como resgate. Os espanhóis receberam o tesouro e mesmo assim o executaram em julho de 1533."
+   ],
+   "mudou": "A guerra civil e as epidemias explicam como poucos espanhóis derrubaram o maior império das Américas.",
+   "marcos": [
+    "his-1492"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.atahualpa-1",
+     "modulo": "pessoa:atahualpa",
+     "nivel": 1,
+     "frente": "Que fatores ajudam a explicar a queda dos incas?",
+     "verso": "A guerra civil entre Atahualpa e Huáscar, as epidemias e a captura do imperador em Cajamarca."
+    }
+   ]
+  },
+  {
+   "id": "njinga",
+   "nome": "Njinga Mbandi",
+   "vida": "c. 1582–1663",
+   "paises": [
+    "angola",
+    "portugal",
+    "paises-baixos"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Rainha de Ndongo e Matamba que enfrentou os portugueses",
+   "historia": [
+    "Em 1622 foi a Luanda negociar com o governador português. Conta-se que, como não lhe ofereceram cadeira, usou uma serva como assento para ficar na mesma altura do governador.",
+    "Batizou-se como Ana de Sousa para fortalecer a negociação, mas quando os portugueses não cumpriram o acordo, voltou à guerra. Tornou-se rainha, conquistou o reino de Matamba e se aliou aos holandeses quando eles tomaram Luanda (1641–1648).",
+    "Lutou e negociou por décadas, controlando rotas do comércio, inclusive de cativos, e assinou a paz com Portugal em 1656."
+   ],
+   "mudou": "É símbolo da resistência africana ao colonialismo e heroína nacional de Angola. Sua história também mostra que líderes africanos participavam do jogo político e comercial do Atlântico, inclusive do tráfico.",
+   "marcos": [
+    "his-trafico"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.njinga-1",
+     "modulo": "pessoa:njinga",
+     "nivel": 1,
+     "frente": "Quem foi Njinga Mbandi?",
+     "verso": "Rainha de Ndongo e Matamba (atual Angola) que resistiu e negociou com os portugueses no século XVII."
+    }
+   ]
+  },
+  {
+   "id": "toussaint",
+   "nome": "Toussaint Louverture",
+   "vida": "c. 1743–1803",
+   "paises": [
+    "haiti",
+    "franca"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Principal líder da Revolução Haitiana",
+   "historia": [
+    "Nascido escravizado em Saint-Domingue, foi libertado por volta de 1776, sabia ler e chegou a ter terras. Quando a revolta começou, em 1791, juntou-se aos rebeldes e se destacou como estrategista.",
+    "Depois que a França aboliu a escravidão (1794), lutou ao lado dela e derrotou tropas espanholas e britânicas. Em 1801 publicou uma constituição que o fazia governador vitalício e proibia a escravidão para sempre.",
+    "Napoleão enviou um exército para retomar a colônia. Toussaint foi preso em 1802 com uma promessa falsa de negociação e morreu numa prisão gelada no Jura, na França, em 1803."
+   ],
+   "mudou": "Provou que ex-escravizados podiam vencer exércitos europeus e governar. Ao ser preso, teria dito que os franceses tinham cortado só o tronco da árvore da liberdade, que tinha raízes fundas.",
+   "marcos": [
+    "his-haiti",
+    "pol-1789"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.toussaint-1",
+     "modulo": "pessoa:toussaint",
+     "nivel": 1,
+     "frente": "Quem foi Toussaint Louverture?",
+     "verso": "Ex-escravizado que liderou a Revolução Haitiana, derrotou espanhóis e britânicos e foi preso por Napoleão."
+    }
+   ]
+  },
+  {
+   "id": "dessalines",
+   "nome": "Jean-Jacques Dessalines",
+   "vida": "1758–1806",
+   "paises": [
+    "haiti",
+    "franca"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "General que proclamou a independência do Haiti",
+   "historia": [
+    "Nascido escravizado, foi um dos principais generais de Toussaint. Depois da prisão de Toussaint, liderou a guerra final contra o exército de Napoleão, enfraquecido pela febre amarela, e venceu a batalha de Vertières em novembro de 1803.",
+    "Em 1º de janeiro de 1804 proclamou a independência e deu ao país o nome indígena de Haiti. Em 1804 ordenou o massacre da maior parte dos franceses brancos que ficaram na ilha.",
+    "Coroou-se imperador e foi assassinado em 1806 por opositores dentro do próprio governo."
+   ],
+   "mudou": "Fundou o primeiro país das Américas a abolir a escravidão para sempre e o primeiro governado por ex-escravizados.",
+   "marcos": [
+    "his-haiti"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.dessalines-1",
+     "modulo": "pessoa:dessalines",
+     "nivel": 1,
+     "frente": "O que Dessalines proclamou em 1/1/1804?",
+     "verso": "A independência do Haiti, primeiro país das Américas a abolir de vez a escravidão."
+    }
+   ]
+  },
+  {
+   "id": "robespierre",
+   "nome": "Maximilien de Robespierre",
+   "vida": "1758–1794",
+   "paises": [
+    "franca"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Líder jacobino no período do Terror",
+   "historia": [
+    "Advogado de Arras, foi eleito para os Estados Gerais em 1789. Defendia o voto de todos os homens, era contra a pena de morte no início e ganhou o apelido de Incorruptível.",
+    "Líder dos jacobinos, entrou no Comitê de Salvação Pública em 1793, quando a França estava em guerra com a Europa e em guerra civil. O comitê controlou preços, criou o recrutamento em massa e aplicou o Terror: cerca de 17 mil execuções oficiais e muitas outras mortes sem julgamento.",
+    "Em julho de 1794 (9 Termidor) foi derrubado pelos colegas, que temiam ser os próximos, e guilhotinado no dia seguinte."
+   ],
+   "mudou": "Virou o exemplo clássico do dilema entre defender uma revolução e destruir a liberdade em nome dela.",
+   "marcos": [
+    "pol-1789"
+   ],
+   "aulas": [
+    "rousseau"
+   ],
+   "cartoes": [
+    {
+     "id": "h.robespierre-1",
+     "modulo": "pessoa:robespierre",
+     "nivel": 1,
+     "frente": "O que foi o Terror na Revolução Francesa?",
+     "verso": "O período de 1793–1794 em que o governo jacobino executou milhares de supostos inimigos da revolução."
+    }
+   ]
+  },
+  {
+   "id": "olympe-de-gouges",
+   "nome": "Olympe de Gouges",
+   "vida": "1748–1793",
+   "paises": [
+    "franca"
+   ],
+   "areas": [
+    "politica",
+    "filosofia",
+    "historia"
+   ],
+   "papel": "Autora da Declaração dos Direitos da Mulher e da Cidadã",
+   "historia": [
+    "Filha de um açougueiro do sul da França, ficou viúva jovem, mudou-se para Paris e virou dramaturga. Escreveu peças contra a escravidão nas colônias.",
+    "Em 1791, percebendo que a Declaração de 1789 deixava as mulheres de fora, publicou a Declaração dos Direitos da Mulher e da Cidadã. Seu artigo mais citado diz que, se a mulher tem o direito de subir ao cadafalso, deve ter também o de subir à tribuna.",
+    "Criticou Robespierre e os jacobinos e foi guilhotinada em novembro de 1793."
+   ],
+   "mudou": "É uma das pioneiras do feminismo. Mostra que os direitos universais de 1789 não eram tão universais.",
+   "marcos": [
+    "pol-1789"
+   ],
+   "aulas": [
+    "beauvoir"
+   ],
+   "cartoes": [
+    {
+     "id": "h.olympe-de-gouges-1",
+     "modulo": "pessoa:olympe-de-gouges",
+     "nivel": 1,
+     "frente": "O que Olympe de Gouges denunciou em 1791?",
+     "verso": "Que a Declaração de 1789 excluía as mulheres; ela escreveu a Declaração dos Direitos da Mulher e da Cidadã."
+    }
+   ]
+  },
+  {
+   "id": "jefferson",
+   "nome": "Thomas Jefferson",
+   "vida": "1743–1826",
+   "paises": [
+    "estados-unidos"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Autor da Declaração de Independência dos EUA",
+   "historia": [
+    "Fazendeiro da Virgínia, advogado e leitor de Locke e dos iluministas, redigiu aos 33 anos a Declaração de Independência (1776), com a frase de que todos os homens são criados iguais.",
+    "Foi o terceiro presidente (1801–1809), comprou a Louisiana da França e fundou a Universidade da Virgínia. Defendia a separação entre Igreja e Estado.",
+    "Foi dono de mais de 600 pessoas escravizadas ao longo da vida e teve filhos com Sally Hemings, uma delas, o que hoje é aceito pela maioria dos historiadores com base em DNA e documentos."
+   ],
+   "mudou": "Suas palavras inspiraram revoluções e movimentos por direitos, inclusive o de quem ele escravizava. É o exemplo de como ideias universais conviveram com a escravidão.",
+   "marcos": [
+    "pol-1776"
+   ],
+   "aulas": [
+    "locke"
+   ],
+   "cartoes": [
+    {
+     "id": "h.jefferson-1",
+     "modulo": "pessoa:jefferson",
+     "nivel": 1,
+     "frente": "Que contradição marca Thomas Jefferson?",
+     "verso": "Escreveu que todos os homens são criados iguais e foi dono de centenas de escravizados."
+    }
+   ]
+  },
+  {
+   "id": "lenin",
+   "nome": "Vladimir Lênin",
+   "vida": "1870–1924",
+   "paises": [
+    "russia",
+    "alemanha"
+   ],
+   "areas": [
+    "politica",
+    "historia",
+    "economia"
+   ],
+   "papel": "Líder bolchevique da Revolução de Outubro",
+   "historia": [
+    "Seu irmão mais velho foi enforcado em 1887 por planejar matar o czar. Lênin virou marxista, foi exilado na Sibéria e viveu anos fora da Rússia, defendendo um partido de revolucionários profissionais.",
+    "Em abril de 1917 voltou à Rússia num trem autorizado pela Alemanha, que queria tirar a Rússia da guerra, e pregou paz, terra e pão e todo o poder aos sovietes. Em outubro os bolcheviques tomaram o poder.",
+    "Retirou a Rússia da guerra, venceu a guerra civil com o Exército Vermelho e uma polícia política, a Tcheka, e depois recuou parcialmente para o mercado com a Nova Política Econômica (1921). Morreu em 1924 depois de derrames."
+   ],
+   "mudou": "Transformou o marxismo em governo e criou o modelo de partido único que se espalhou no século XX.",
+   "marcos": [
+    "his-1917"
+   ],
+   "aulas": [
+    "marx"
+   ],
+   "cartoes": [
+    {
+     "id": "h.lenin-1",
+     "modulo": "pessoa:lenin",
+     "nivel": 1,
+     "frente": "Qual era o lema de Lênin em 1917?",
+     "verso": "Paz, terra e pão; todo o poder aos sovietes."
+    }
+   ]
+  },
+  {
+   "id": "zapata",
+   "nome": "Emiliano Zapata",
+   "vida": "1879–1919",
+   "paises": [
+    "mexico"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Líder camponês da Revolução Mexicana",
+   "historia": [
+    "Camponês de Morelos, região de grandes fazendas de açúcar que tomavam as terras das comunidades indígenas e mestiças.",
+    "Entrou na revolução em 1910 e, em 1911, lançou o Plano de Ayala, que exigia devolver as terras às comunidades. Seu lema ficou conhecido como terra e liberdade.",
+    "Lutou contra vários governos que não fizeram a reforma agrária e foi morto numa emboscada em 1919."
+   ],
+   "mudou": "A Constituição de 1917 incorporou a reforma agrária. Seu nome inspirou movimentos camponeses e o zapatismo de Chiapas nos anos 1990.",
+   "marcos": [
+    "his-mexico-1910"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.zapata-1",
+     "modulo": "pessoa:zapata",
+     "nivel": 1,
+     "frente": "O que exigia o Plano de Ayala, de Zapata?",
+     "verso": "A devolução das terras às comunidades camponesas: reforma agrária."
+    }
+   ]
+  },
+  {
+   "id": "gandhi",
+   "nome": "Mohandas Gandhi",
+   "vida": "1869–1948",
+   "paises": [
+    "india",
+    "africa-do-sul",
+    "reino-unido"
+   ],
+   "areas": [
+    "politica",
+    "historia",
+    "filosofia"
+   ],
+   "papel": "Líder da independência indiana pela resistência sem violência",
+   "historia": [
+    "Estudou direito em Londres e foi trabalhar na África do Sul, onde em 1893 foi expulso de um vagão de primeira classe por ser indiano. Ali passou mais de 20 anos organizando a comunidade indiana contra leis racistas e criou o método da satyagraha, a força da verdade: desobedecer leis injustas sem violência e aceitar a punição.",
+    "Na Índia, a partir de 1920, liderou boicotes a produtos britânicos, defendeu a fiação caseira e, em 1930, a Marcha do Sal, de cerca de 380 km até o mar. Foi preso várias vezes.",
+    "Lutou contra a intocabilidade e pela união de hindus e muçulmanos, mas não conseguiu evitar a Partição. Foi assassinado em janeiro de 1948 por um nacionalista hindu."
+   ],
+   "mudou": "Seu método inspirou Martin Luther King, Mandela e movimentos pelo mundo. Também é criticado, por exemplo, por posições sobre castas e por declarações racistas contra africanos na juventude.",
+   "marcos": [
+    "his-india-1947"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.gandhi-1",
+     "modulo": "pessoa:gandhi",
+     "nivel": 1,
+     "frente": "O que era a satyagraha de Gandhi?",
+     "verso": "Desobedecer leis injustas sem violência e aceitar a punição, para expor a injustiça."
+    },
+    {
+     "id": "h.gandhi-2",
+     "modulo": "pessoa:gandhi",
+     "nivel": 1,
+     "frente": "O que foi a Marcha do Sal (1930)?",
+     "verso": "Caminhada até o mar para produzir sal, desafiando o monopólio britânico."
+    }
+   ]
+  },
+  {
+   "id": "ambedkar",
+   "nome": "B. R. Ambedkar",
+   "vida": "1891–1956",
+   "paises": [
+    "india"
+   ],
+   "areas": [
+    "politica",
+    "sociologia",
+    "economia"
+   ],
+   "papel": "Dalit que liderou a escrita da Constituição indiana",
+   "historia": [
+    "Nasceu numa casta considerada intocável. Na escola tinha de sentar no chão, separado, e não podia beber da mesma água que os colegas.",
+    "Mesmo assim fez doutorados em economia na Universidade Columbia e na London School of Economics, raros para qualquer indiano da época. Tornou-se o grande líder dos dalits e discordou de Gandhi, que queria reformar o hinduísmo por dentro, enquanto Ambedkar defendia acabar com o sistema de castas.",
+    "Presidiu o comitê que redigiu a Constituição de 1950, que aboliu a intocabilidade e criou reservas de vagas para grupos discriminados. Pouco antes de morrer, converteu-se ao budismo com centenas de milhares de seguidores."
+   ],
+   "mudou": "As cotas indianas para castas discriminadas, das mais antigas do mundo, são parte do debate sobre ações afirmativas, inclusive as cotas no Brasil.",
+   "marcos": [
+    "his-india-1947",
+    "soc-cotas"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.ambedkar-1",
+     "modulo": "pessoa:ambedkar",
+     "nivel": 1,
+     "frente": "Quem foi Ambedkar?",
+     "verso": "Líder dalit e economista que presidiu a redação da Constituição indiana, que aboliu a intocabilidade e criou cotas."
+    }
+   ]
+  },
+  {
+   "id": "mandela",
+   "nome": "Nelson Mandela",
+   "vida": "1918–2013",
+   "paises": [
+    "africa-do-sul"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Líder contra o apartheid e primeiro presidente eleito por todos",
+   "historia": [
+    "Advogado, abriu com Oliver Tambo o primeiro escritório de advocacia negro de Joanesburgo e virou líder do ANC. Depois do massacre de Sharpeville (1960) e da proibição do ANC, ajudou a criar o braço armado do movimento.",
+    "Foi condenado à prisão perpétua em 1964 e passou 27 anos preso, 18 deles na ilha de Robben, quebrando pedras. Recusou ofertas de libertação condicional que exigiam renunciar à luta.",
+    "Libertado em 1990, negociou com De Klerk o fim do apartheid, ganhou o Nobel da Paz (1993) e foi eleito presidente em 1994. Governou um só mandato e apostou na reconciliação."
+   ],
+   "mudou": "Virou símbolo mundial de luta contra o racismo e de transição pacífica. Até 2008 ainda constava numa lista de vigilância de terrorismo dos EUA, o que mostra como heróis e inimigos mudam com o tempo.",
+   "marcos": [
+    "his-apartheid",
+    "his-mandela"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.mandela-1",
+     "modulo": "pessoa:mandela",
+     "nivel": 1,
+     "frente": "Quanto tempo Mandela ficou preso e quando foi eleito?",
+     "verso": "27 anos (1962–1990); eleito presidente em 1994."
+    }
+   ]
+  },
+  {
+   "id": "tutu",
+   "nome": "Desmond Tutu",
+   "vida": "1931–2021",
+   "paises": [
+    "africa-do-sul"
+   ],
+   "areas": [
+    "politica",
+    "filosofia"
+   ],
+   "papel": "Arcebispo que presidiu a Comissão da Verdade e Reconciliação",
+   "historia": [
+    "Professor e depois padre anglicano, tornou-se o primeiro negro a ser arcebispo da Cidade do Cabo. Defendeu sanções internacionais contra o apartheid e ganhou o Nobel da Paz em 1984.",
+    "Presidiu a Comissão da Verdade e Reconciliação (1996–1998), que ouviu milhares de vítimas e ofereceu anistia a quem confessasse crimes políticos por completo. Muitas sessões foram transmitidas ao vivo.",
+    "Popularizou a ideia africana de ubuntu: eu sou porque nós somos. Depois do apartheid, criticou também a corrupção do ANC."
+   ],
+   "mudou": "O modelo da comissão inspirou a justiça de transição em vários países, inclusive a Comissão Nacional da Verdade no Brasil (2012–2014).",
+   "marcos": [
+    "his-mandela"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.tutu-1",
+     "modulo": "pessoa:tutu",
+     "nivel": 1,
+     "frente": "O que fazia a Comissão da Verdade e Reconciliação?",
+     "verso": "Ouvia vítimas do apartheid e oferecia anistia a quem confessasse crimes políticos por completo."
+    }
+   ]
+  },
+  {
+   "id": "hitler",
+   "nome": "Adolf Hitler",
+   "vida": "1889–1945",
+   "paises": [
+    "alemanha"
+   ],
+   "areas": [
+    "historia",
+    "politica"
+   ],
+   "papel": "Ditador nazista responsável pela guerra e pelo Holocausto",
+   "historia": [
+    "Nascido na Áustria, foi soldado na Primeira Guerra e entrou num pequeno partido de extrema direita em Munique, que transformou no Partido Nazista. Depois de um golpe fracassado em 1923, escreveu na prisão Minha luta, com suas ideias racistas e antissemitas.",
+    "A crise de 1929 fez o partido crescer. Em 1933 foi nomeado chanceler por políticos conservadores que achavam que poderiam controlá-lo. Em meses, usou o incêndio do Reichstag e uma lei de plenos poderes para acabar com a democracia.",
+    "Invadiu a Polônia em 1939 e ordenou o assassinato sistemático dos judeus da Europa. Matou-se em Berlim em abril de 1945."
+   ],
+   "mudou": "Seu regime causou a guerra mais mortal da história e o Holocausto. Estudar como ele chegou ao poder legalmente é estudar como democracias podem morrer.",
+   "marcos": [
+    "pol-1933",
+    "his-1945"
+   ],
+   "aulas": [
+    "arendt"
+   ],
+   "cartoes": [
+    {
+     "id": "h.hitler-1",
+     "modulo": "pessoa:hitler",
+     "nivel": 1,
+     "frente": "Como Hitler chegou ao poder em 1933?",
+     "verso": "Foi nomeado chanceler legalmente, por acordo com conservadores, e em meses destruiu a democracia por dentro."
+    }
+   ]
+  },
+  {
+   "id": "fidel",
+   "nome": "Fidel Castro",
+   "vida": "1926–2016",
+   "paises": [
+    "cuba",
+    "estados-unidos",
+    "russia"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Líder da Revolução Cubana",
+   "historia": [
+    "Filho de um rico fazendeiro, advogado, atacou o quartel Moncada em 1953 contra a ditadura de Batista. No julgamento, fez o discurso que terminava com a frase a história me absolverá.",
+    "Do exílio no México, voltou em 1956 com 82 homens, incluindo Che Guevara. Poucos sobreviveram ao desembarque, mas a guerrilha cresceu na Sierra Maestra e tomou o poder em janeiro de 1959.",
+    "Aliou-se à URSS, enfrentou a invasão da Baía dos Porcos e a Crise dos Mísseis e governou até 2008 com partido único. Ampliou saúde e educação, mas reprimiu opositores e viu centenas de milhares de cubanos emigrarem."
+   ],
+   "mudou": "Fez de uma pequena ilha um ator da Guerra Fria e inspirou e assustou a América Latina. A reação a Cuba ajudou a justificar golpes, como o de 1964 no Brasil.",
+   "marcos": [
+    "his-cuba-1959"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.fidel-1",
+     "modulo": "pessoa:fidel",
+     "nivel": 1,
+     "frente": "Por que a Revolução Cubana importou para o Brasil?",
+     "verso": "O medo de outra Cuba foi usado para justificar golpes e ditaduras na América Latina, como o de 1964."
+    }
+   ]
+  },
+  {
+   "id": "rosalind-franklin",
+   "nome": "Rosalind Franklin",
+   "vida": "1920–1958",
+   "paises": [
+    "reino-unido"
+   ],
+   "areas": [
+    "ciencias"
+   ],
+   "papel": "Cientista cuja imagem revelou a forma do DNA",
+   "historia": [
+    "Química britânica especialista em difração de raios X, técnica que permite deduzir a estrutura de moléculas a partir do padrão que os raios formam ao atravessá-las.",
+    "No King's College de Londres, em 1952, sua equipe obteve a Foto 51, a imagem mais nítida do DNA até então, que mostrava uma estrutura em hélice. Sem ela saber, a foto e seus dados foram mostrados a James Watson e Francis Crick, que publicaram o modelo da dupla hélice em 1953.",
+    "Depois pesquisou vírus, com trabalhos importantes. Morreu de câncer aos 37 anos, em 1958. O Nobel de 1962 foi para Watson, Crick e Wilkins; o prêmio não é dado a pessoas mortas."
+   ],
+   "mudou": "Seu caso virou o exemplo mais citado de como as contribuições de mulheres na ciência foram apagadas.",
+   "marcos": [
+    "cie-dna"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.rosalind-franklin-1",
+     "modulo": "pessoa:rosalind-franklin",
+     "nivel": 1,
+     "frente": "Qual foi a contribuição de Rosalind Franklin para o DNA?",
+     "verso": "Obteve a Foto 51 e dados de raios X que mostravam a hélice, usados por Watson e Crick sem que ela soubesse."
+    }
+   ]
+  },
+  {
+   "id": "gorbachev",
+   "nome": "Mikhail Gorbachev",
+   "vida": "1931–2022",
+   "paises": [
+    "russia",
+    "alemanha"
+   ],
+   "areas": [
+    "politica",
+    "historia",
+    "economia"
+   ],
+   "papel": "Último líder da União Soviética",
+   "historia": [
+    "Filho de camponeses, chegou ao topo do Partido Comunista em 1985, com 54 anos, quando a economia soviética estava estagnada e a guerra no Afeganistão se arrastava.",
+    "Lançou a glasnost, a abertura com menos censura, e a perestroika, a reestruturação da economia. Assinou com os EUA tratados de redução de armas nucleares.",
+    "Em 1989 não enviou tanques quando os países do Leste Europeu derrubaram seus regimes comunistas e o Muro de Berlim caiu. Sobreviveu a uma tentativa de golpe em 1991 e renunciou em dezembro, quando a URSS deixou de existir. Ganhou o Nobel da Paz em 1990."
+   ],
+   "mudou": "Encerrou a Guerra Fria sem guerra entre as superpotências. No Ocidente é celebrado; na Rússia, muitos o culpam pelo fim do império e pela crise dos anos 1990.",
+   "marcos": [
+    "pol-1989"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.gorbachev-1",
+     "modulo": "pessoa:gorbachev",
+     "nivel": 1,
+     "frente": "O que eram a glasnost e a perestroika?",
+     "verso": "Abertura política (menos censura) e reestruturação econômica, as reformas de Gorbachev nos anos 1980."
+    }
+   ]
+  },
+  {
+   "id": "rosa-parks",
+   "nome": "Rosa Parks",
+   "vida": "1913–2005",
+   "paises": [
+    "estados-unidos"
+   ],
+   "areas": [
+    "politica",
+    "sociologia",
+    "historia"
+   ],
+   "papel": "Ativista que se recusou a ceder o lugar no ônibus",
+   "historia": [
+    "Costureira em Montgomery, no Alabama, era também secretária da seção local da NAACP, a principal organização pelos direitos dos negros, e já militava havia anos.",
+    "Em 1º de dezembro de 1955 se recusou a ceder seu lugar no ônibus a um passageiro branco e foi presa. Não foi um gesto de cansaço espontâneo, como se conta às vezes, mas um ato consciente de alguém preparado.",
+    "A prisão desencadeou o boicote aos ônibus de Montgomery, que durou 381 dias e revelou o jovem pastor Martin Luther King Jr. Em 1956 a Suprema Corte declarou a segregação nos ônibus inconstitucional."
+   ],
+   "mudou": "O boicote foi um dos começos do movimento pelos direitos civis, que derrubou a segregação legal nos EUA em 1964–1965.",
+   "marcos": [],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.rosa-parks-1",
+     "modulo": "pessoa:rosa-parks",
+     "nivel": 1,
+     "frente": "Por que o gesto de Rosa Parks não foi só cansaço?",
+     "verso": "Ela era militante experiente da NAACP; o ato foi consciente e organizou o boicote de 381 dias."
+    }
+   ]
+  },
+  {
+   "id": "bolivar",
+   "nome": "Simón Bolívar",
+   "vida": "1783–1830",
+   "paises": [
+    "peru",
+    "espanha"
+   ],
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "papel": "Libertador de boa parte da América do Sul espanhola",
+   "historia": [
+    "Nasceu em Caracas, numa família rica de origem espanhola. Viajou à Europa, viu Napoleão e jurou em Roma libertar a América.",
+    "Liderou guerras de independência por quase 20 anos, com derrotas e exílios. Libertou o que hoje são Venezuela, Colômbia, Equador, Panamá, Peru e Bolívia, que ganhou seu nome.",
+    "Sonhava com uma grande confederação americana, a Grã-Colômbia, mas ela se desfez em brigas regionais. Morreu doente e desiludido em 1830."
+   ],
+   "mudou": "É herói em vários países e símbolo da união latino-americana. A fragmentação da América espanhola, em contraste com a unidade do Brasil, é tema comum de comparação.",
+   "marcos": [
+    "his-1822"
+   ],
+   "aulas": [],
+   "cartoes": [
+    {
+     "id": "h.bolivar-1",
+     "modulo": "pessoa:bolivar",
+     "nivel": 1,
+     "frente": "Por que a América espanhola se dividiu e o Brasil não?",
+     "verso": "Entre outros fatores, a monarquia e a elite unidas em torno do Rio no Brasil, enquanto as regiões espanholas tinham elites rivais; o projeto de Bolívar fracassou."
+    }
+   ]
   }
  ]
 }

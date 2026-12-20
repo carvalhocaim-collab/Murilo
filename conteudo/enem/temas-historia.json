@@ -1,0 +1,267 @@
+[
+ {
+  "id": "contemporanea",
+  "disciplina": "historia",
+  "titulo": "Idade Contemporânea: revoluções, guerras e Guerra Fria",
+  "peso": "Tema mais frequente de História: cerca de 15% das questões (2009–2023)",
+  "competencia": "C3: instituições e processos políticos",
+  "comoCai": "Traz um documento da época (declaração, cartaz, discurso, charge) e pede que você relacione com o contexto: por que aquilo foi escrito, que ideia defendia, que grupo se beneficiava.",
+  "saber": [
+   "Revolução Francesa: fim dos privilégios, Declaração de 1789, as fases (monarquia constitucional, república jacobina, Napoleão) e o legado dos direitos.",
+   "Revolução Industrial: fábrica, trabalho assalariado, urbanização, ludismo e movimento operário.",
+   "Imperialismo do século XIX e partilha da África (Conferência de Berlim, 1884–1885).",
+   "Primeira Guerra (1914–1918), Revolução Russa (1917), crise de 1929, nazifascismo e Segunda Guerra (1939–1945), incluindo o Holocausto.",
+   "Guerra Fria: bipolaridade EUA × URSS, corrida armamentista e espacial, Cuba, descolonização da Ásia e da África e queda do Muro (1989)."
+  ],
+  "armadilhas": [
+   "Confundir liberalismo político (direitos, constituição) com liberalismo econômico (mercado livre).",
+   "Achar que a Guerra Fria foi guerra direta entre EUA e URSS: os conflitos foram indiretos, em outros países."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "pol-1789",
+    "soc-industrial",
+    "his-1914",
+    "his-1917",
+    "eco-1929",
+    "pol-1933",
+    "his-1945",
+    "his-cuba-1959",
+    "pol-1989"
+   ],
+   "pessoas": [
+    "robespierre",
+    "olympe-de-gouges",
+    "lenin",
+    "hitler",
+    "fidel",
+    "gorbachev"
+   ],
+   "paises": [
+    "franca",
+    "reino-unido",
+    "alemanha",
+    "russia"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "brasil-colonia",
+  "disciplina": "historia",
+  "titulo": "Brasil Colônia: açúcar, ouro e escravidão",
+  "peso": "Um dos temas mais cobrados: Brasil colonial é o 2º assunto de Humanas (45 questões, 2009–2024)",
+  "competencia": "C1 e C4: memória, cultura e trabalho",
+  "comoCai": "Costuma partir de um relato de viajante, uma pintura ou um trecho de cronista e pede que você identifique a lógica da colonização: produzir para fora, com trabalho escravizado.",
+  "saber": [
+   "Pacto colonial (exclusivo metropolitano): a colônia produzia para enriquecer a metrópole.",
+   "Economia açucareira no Nordeste: engenho, latifúndio, monocultura e escravidão africana (plantation).",
+   "Escravidão indígena e africana, jesuítas e catequese, resistência: quilombos (Palmares), fugas, revoltas.",
+   "Mineração no século XVIII: interiorização, Vila Rica, quinto e derrama, mudança da capital para o Rio (1763).",
+   "Revoltas coloniais: Inconfidência Mineira (1789, elite, inspiração nos EUA) e Conjuração Baiana (1798, camadas populares, inspiração no Haiti e na França)."
+  ],
+  "armadilhas": [
+   "Tratar indígenas e africanos só como vítimas passivas: o ENEM valoriza a resistência e as culturas desses povos.",
+   "Confundir Inconfidência Mineira (elite) com Conjuração Baiana (alfaiates, escravizados e libertos)."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-1500",
+    "his-trafico",
+    "his-palmares",
+    "his-inconfidencia"
+   ],
+   "pessoas": [
+    "zumbi",
+    "tiradentes",
+    "njinga"
+   ],
+   "paises": [
+    "brasil",
+    "portugal",
+    "angola"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "brasil-imperio",
+  "disciplina": "historia",
+  "titulo": "Brasil Império e a abolição",
+  "peso": "Cerca de 11% das questões de História (2009–2023)",
+  "competencia": "C3 e C5: política e cidadania",
+  "comoCai": "Usa leis, anúncios de jornal de escravizados fugidos, charges da época e textos abolicionistas. Pergunta sobre a estrutura social e sobre como a abolição aconteceu.",
+  "saber": [
+   "Independência (1822) mantendo monarquia, escravidão e latifúndio; Constituição de 1824 e o poder moderador; voto censitário.",
+   "Período regencial e revoltas (Cabanagem, Farroupilha, Malês, Balaiada, Sabinada).",
+   "Café no Sudeste, Lei de Terras (1850) que dificultou o acesso à terra, fim do tráfico (Lei Eusébio de Queirós, 1850).",
+   "Abolição gradual: Ventre Livre (1871), Sexagenários (1885), Lei Áurea (1888), sem indenização e sem política para os libertos.",
+   "Imigração europeia e política de branqueamento; Guerra do Paraguai (1864–1870)."
+  ],
+  "armadilhas": [
+   "Achar que a Lei Áurea resolveu a desigualdade: o ENEM cobra a ausência de inclusão dos libertos.",
+   "Esquecer que a Lei de Terras (1850) e o fim do tráfico (1850) são do mesmo ano e se relacionam."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-1822",
+    "his-1888"
+   ],
+   "pessoas": [
+    "leopoldina",
+    "jose-bonifacio",
+    "luis-gama",
+    "andre-reboucas",
+    "joaquim-nabuco",
+    "princesa-isabel"
+   ],
+   "paises": [
+    "brasil",
+    "portugal"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "republica-vargas",
+  "disciplina": "historia",
+  "titulo": "Primeira República e Era Vargas",
+  "peso": "Primeira República: cerca de 6% das questões de História; a Era Vargas é presença constante",
+  "competencia": "C3 e C4: política e trabalho",
+  "comoCai": "Pede para comparar períodos: como era o voto (de cabresto, aberto), quem mandava (oligarquias) e o que mudou com Vargas (leis trabalhistas, centralização, propaganda).",
+  "saber": [
+   "Primeira República (1889–1930): coronelismo, voto de cabresto, política do café com leite, política dos governadores.",
+   "Movimentos sociais: Canudos, Contestado, Revolta da Vacina (1904), Revolta da Chibata (1910), greves operárias (1917).",
+   "Revolução de 1930, Constituição de 1934, voto feminino (1932), Estado Novo (1937–1945).",
+   "Trabalhismo: CLT (1943), salário mínimo, sindicatos ligados ao Estado; populismo.",
+   "Nacionalismo econômico: CSN, Petrobras (1953)."
+  ],
+  "armadilhas": [
+   "Ver Vargas só como herói ou só como ditador: o ENEM cobra as duas faces.",
+   "Confundir coronelismo (Primeira República) com clientelismo em geral."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-canudos",
+    "his-1930"
+   ],
+   "pessoas": [
+    "antonio-conselheiro",
+    "getulio-vargas"
+   ],
+   "paises": [
+    "brasil"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "ditadura",
+  "disciplina": "historia",
+  "titulo": "Ditadura militar e redemocratização",
+  "peso": "Tema muito frequente, com músicas de protesto, charges e trechos de atos institucionais",
+  "competencia": "C5: cidadania e democracia",
+  "comoCai": "Usa letras de música (Chico Buarque, Geraldo Vandré), charges, manchetes censuradas e trechos dos AIs. Pede que você reconheça censura, repressão e as formas de resistência.",
+  "saber": [
+   "Golpe de 1964 no contexto da Guerra Fria, com apoio de setores civis e dos EUA.",
+   "Atos Institucionais, em especial o AI-5 (1968): fechamento do Congresso, censura, suspensão do habeas corpus.",
+   "Milagre econômico (1968–1973): crescimento com concentração de renda e endividamento.",
+   "Resistência: movimento estudantil, artistas, guerrilha, Igreja, novo sindicalismo do ABC.",
+   "Abertura lenta: Lei da Anistia (1979), Diretas Já (1984), Constituição de 1988, Comissão Nacional da Verdade (2012–2014)."
+  ],
+  "armadilhas": [
+   "Dizer que o milagre econômico distribuiu renda: ele concentrou.",
+   "Esquecer que a Lei da Anistia também beneficiou agentes do Estado acusados de tortura."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "pol-1964",
+    "his-ai5",
+    "pol-1988"
+   ],
+   "pessoas": [
+    "vladimir-herzog",
+    "ulysses-guimaraes"
+   ],
+   "paises": [
+    "brasil",
+    "estados-unidos"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "antiguidade",
+  "disciplina": "historia",
+  "titulo": "Antiguidade: Grécia, Roma e cidadania",
+  "peso": "Cerca de 6% das questões de História",
+  "competencia": "C3: instituições políticas",
+  "comoCai": "Compara a cidadania e a democracia antigas com as de hoje. Costuma trazer um trecho de Aristóteles, Tucídides ou de leis romanas.",
+  "saber": [
+   "Pólis grega e democracia direta em Atenas: quem era cidadão (homens livres, adultos, nascidos de atenienses) e quem não era (mulheres, estrangeiros, escravizados).",
+   "Esparta como sociedade militar.",
+   "Roma: República (Senado, patrícios e plebeus, tribunos da plebe), Império e direito romano.",
+   "Escravidão na Antiguidade como base econômica.",
+   "Mesopotâmia e Egito: escrita, Estado, leis (Código de Hamurábi)."
+  ],
+  "armadilhas": [
+   "Achar que a democracia ateniense era para todos.",
+   "Confundir República romana (Senado e magistrados) com democracia."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-escrita",
+    "pol-hamurabi",
+    "pol-democracia",
+    "fil-socrates",
+    "his-476"
+   ],
+   "pessoas": [],
+   "paises": [
+    "grecia",
+    "italia",
+    "egito",
+    "iraque"
+   ],
+   "aulas": [
+    "aristoteles",
+    "tucidides",
+    "herodoto"
+   ]
+  }
+ },
+ {
+  "id": "patrimonio",
+  "disciplina": "historia",
+  "titulo": "Patrimônio, memória e identidade cultural",
+  "peso": "Patrimônio e memória: cerca de 9% das questões de História; identidade cultural, cerca de 7%",
+  "competencia": "C1: memória e identidade",
+  "comoCai": "Muito ligado a textos e imagens: uma festa popular, um monumento, um quilombo reconhecido, uma lei de patrimônio imaterial. Pede que você entenda memória como disputa: quem é lembrado e quem é esquecido.",
+  "saber": [
+   "Patrimônio material (prédios, sítios) e imaterial (saberes, festas, como o samba de roda e o ofício das baianas de acarajé), protegidos pelo Iphan.",
+   "Culturas indígenas e afro-brasileiras; Lei 10.639/2003 (ensino de história e cultura afro-brasileira) e 11.645/2008 (indígena).",
+   "Comunidades quilombolas e o direito à terra (Constituição de 1988).",
+   "Memória como construção: heróis nacionais (Tiradentes), monumentos, datas comemorativas.",
+   "Diversidade cultural e combate ao etnocentrismo."
+  ],
+  "armadilhas": [
+   "Ver cultura popular como menos importante que a erudita: o ENEM valoriza a diversidade.",
+   "Confundir patrimônio imaterial com folclore parado no tempo: as tradições mudam."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-palmares"
+   ],
+   "pessoas": [
+    "zumbi",
+    "tiradentes"
+   ],
+   "paises": [
+    "brasil",
+    "nigeria",
+    "angola"
+   ],
+   "aulas": []
+  }
+ }
+]

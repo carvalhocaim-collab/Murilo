@@ -2,6 +2,7 @@ import dados from './trilha.json';
 import dadosAulas from './aulas.json';
 import dadosMundo from './mundo.json';
 import { CARTOES_RELACOES } from '../dados/relacoes';
+import dadosEnem from './enem.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -108,13 +109,36 @@ export const paisPorCodigo = new Map(paises.map((p) => [p.codigo, p]));
 export const marcos = dadosMundo.marcos as Marco[];
 export const cartoesDePaises = paises.flatMap((p) => p.cartoes);
 
+/** Uma pessoa que mudou a história: a sub-história de um momento ou de um país. */
+export type Pessoa = {
+  id: string;
+  nome: string;
+  vida: string;
+  paises: string[];
+  areas: string[];
+  papel: string;
+  historia: string[];
+  mudou: string;
+  marcos: string[];
+  aulas: string[];
+  cartoes: CartaoConteudo[];
+};
+export const pessoas = ((dadosMundo as { pessoas: Pessoa[] }).pessoas).slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+export const pessoaPorId = new Map(pessoas.map((p) => [p.id, p]));
+export const pessoasDoMarco = (id: string) => pessoas.filter((p) => p.marcos.includes(id));
+export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.includes(id));
+export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...CARTOES_RELACOES].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas e dos países. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('r.');
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas e de Relações. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
+/** A pessoa de onde veio um cartão, se ele for de uma pessoa da história. */
+export const pessoaDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('pessoa:') ? pessoaPorId.get(c.modulo.slice(7)) : undefined;
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
@@ -129,4 +153,41 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
-  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c);
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c);
+
+// ---- ENEM ----
+
+export type DisciplinaEnem = 'historia' | 'geografia' | 'filosofia' | 'sociologia';
+export const DISCIPLINAS_ENEM: { id: DisciplinaEnem; nome: string }[] = [
+  { id: 'historia', nome: 'História' },
+  { id: 'geografia', nome: 'Geografia' },
+  { id: 'filosofia', nome: 'Filosofia' },
+  { id: 'sociologia', nome: 'Sociologia' },
+];
+export type TemaEnem = {
+  id: string;
+  disciplina: DisciplinaEnem;
+  titulo: string;
+  peso: string;
+  competencia: string;
+  comoCai: string;
+  saber: string[];
+  armadilhas: string[];
+  ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[] };
+};
+export type QuestaoEnem = {
+  id: string;
+  tema: string;
+  texto: string;
+  fonte: string;
+  enunciado: string;
+  alternativas: string[];
+  correta: number;
+  explicacao: string;
+};
+export const temasEnem = dadosEnem.temas as TemaEnem[];
+export const temaEnemPorId = new Map(temasEnem.map((t) => [t.id, t]));
+export const questoesEnem = dadosEnem.questoes as QuestaoEnem[];
+export const questaoEnemPorId = new Map(questoesEnem.map((q) => [q.id, q]));
+/** Temas do ENEM que usam um momento, para marcar "cai no ENEM". */
+export const temasDoMarco = (id: string) => temasEnem.filter((t) => t.ligacoes.marcos.includes(id));

@@ -1,0 +1,1198 @@
+{
+ "temas": [
+  {
+   "id": "contemporanea",
+   "disciplina": "historia",
+   "titulo": "Idade Contemporânea: revoluções, guerras e Guerra Fria",
+   "peso": "Tema mais frequente de História: cerca de 15% das questões (2009–2023)",
+   "competencia": "C3: instituições e processos políticos",
+   "comoCai": "Traz um documento da época (declaração, cartaz, discurso, charge) e pede que você relacione com o contexto: por que aquilo foi escrito, que ideia defendia, que grupo se beneficiava.",
+   "saber": [
+    "Revolução Francesa: fim dos privilégios, Declaração de 1789, as fases (monarquia constitucional, república jacobina, Napoleão) e o legado dos direitos.",
+    "Revolução Industrial: fábrica, trabalho assalariado, urbanização, ludismo e movimento operário.",
+    "Imperialismo do século XIX e partilha da África (Conferência de Berlim, 1884–1885).",
+    "Primeira Guerra (1914–1918), Revolução Russa (1917), crise de 1929, nazifascismo e Segunda Guerra (1939–1945), incluindo o Holocausto.",
+    "Guerra Fria: bipolaridade EUA × URSS, corrida armamentista e espacial, Cuba, descolonização da Ásia e da África e queda do Muro (1989)."
+   ],
+   "armadilhas": [
+    "Confundir liberalismo político (direitos, constituição) com liberalismo econômico (mercado livre).",
+    "Achar que a Guerra Fria foi guerra direta entre EUA e URSS: os conflitos foram indiretos, em outros países."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "pol-1789",
+     "soc-industrial",
+     "his-1914",
+     "his-1917",
+     "eco-1929",
+     "pol-1933",
+     "his-1945",
+     "his-cuba-1959",
+     "pol-1989"
+    ],
+    "pessoas": [
+     "robespierre",
+     "olympe-de-gouges",
+     "lenin",
+     "hitler",
+     "fidel",
+     "gorbachev"
+    ],
+    "paises": [
+     "franca",
+     "reino-unido",
+     "alemanha",
+     "russia"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "brasil-colonia",
+   "disciplina": "historia",
+   "titulo": "Brasil Colônia: açúcar, ouro e escravidão",
+   "peso": "Um dos temas mais cobrados: Brasil colonial é o 2º assunto de Humanas (45 questões, 2009–2024)",
+   "competencia": "C1 e C4: memória, cultura e trabalho",
+   "comoCai": "Costuma partir de um relato de viajante, uma pintura ou um trecho de cronista e pede que você identifique a lógica da colonização: produzir para fora, com trabalho escravizado.",
+   "saber": [
+    "Pacto colonial (exclusivo metropolitano): a colônia produzia para enriquecer a metrópole.",
+    "Economia açucareira no Nordeste: engenho, latifúndio, monocultura e escravidão africana (plantation).",
+    "Escravidão indígena e africana, jesuítas e catequese, resistência: quilombos (Palmares), fugas, revoltas.",
+    "Mineração no século XVIII: interiorização, Vila Rica, quinto e derrama, mudança da capital para o Rio (1763).",
+    "Revoltas coloniais: Inconfidência Mineira (1789, elite, inspiração nos EUA) e Conjuração Baiana (1798, camadas populares, inspiração no Haiti e na França)."
+   ],
+   "armadilhas": [
+    "Tratar indígenas e africanos só como vítimas passivas: o ENEM valoriza a resistência e as culturas desses povos.",
+    "Confundir Inconfidência Mineira (elite) com Conjuração Baiana (alfaiates, escravizados e libertos)."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "his-1500",
+     "his-trafico",
+     "his-palmares",
+     "his-inconfidencia"
+    ],
+    "pessoas": [
+     "zumbi",
+     "tiradentes",
+     "njinga"
+    ],
+    "paises": [
+     "brasil",
+     "portugal",
+     "angola"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "brasil-imperio",
+   "disciplina": "historia",
+   "titulo": "Brasil Império e a abolição",
+   "peso": "Cerca de 11% das questões de História (2009–2023)",
+   "competencia": "C3 e C5: política e cidadania",
+   "comoCai": "Usa leis, anúncios de jornal de escravizados fugidos, charges da época e textos abolicionistas. Pergunta sobre a estrutura social e sobre como a abolição aconteceu.",
+   "saber": [
+    "Independência (1822) mantendo monarquia, escravidão e latifúndio; Constituição de 1824 e o poder moderador; voto censitário.",
+    "Período regencial e revoltas (Cabanagem, Farroupilha, Malês, Balaiada, Sabinada).",
+    "Café no Sudeste, Lei de Terras (1850) que dificultou o acesso à terra, fim do tráfico (Lei Eusébio de Queirós, 1850).",
+    "Abolição gradual: Ventre Livre (1871), Sexagenários (1885), Lei Áurea (1888), sem indenização e sem política para os libertos.",
+    "Imigração europeia e política de branqueamento; Guerra do Paraguai (1864–1870)."
+   ],
+   "armadilhas": [
+    "Achar que a Lei Áurea resolveu a desigualdade: o ENEM cobra a ausência de inclusão dos libertos.",
+    "Esquecer que a Lei de Terras (1850) e o fim do tráfico (1850) são do mesmo ano e se relacionam."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "his-1822",
+     "his-1888"
+    ],
+    "pessoas": [
+     "leopoldina",
+     "jose-bonifacio",
+     "luis-gama",
+     "andre-reboucas",
+     "joaquim-nabuco",
+     "princesa-isabel"
+    ],
+    "paises": [
+     "brasil",
+     "portugal"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "republica-vargas",
+   "disciplina": "historia",
+   "titulo": "Primeira República e Era Vargas",
+   "peso": "Primeira República: cerca de 6% das questões de História; a Era Vargas é presença constante",
+   "competencia": "C3 e C4: política e trabalho",
+   "comoCai": "Pede para comparar períodos: como era o voto (de cabresto, aberto), quem mandava (oligarquias) e o que mudou com Vargas (leis trabalhistas, centralização, propaganda).",
+   "saber": [
+    "Primeira República (1889–1930): coronelismo, voto de cabresto, política do café com leite, política dos governadores.",
+    "Movimentos sociais: Canudos, Contestado, Revolta da Vacina (1904), Revolta da Chibata (1910), greves operárias (1917).",
+    "Revolução de 1930, Constituição de 1934, voto feminino (1932), Estado Novo (1937–1945).",
+    "Trabalhismo: CLT (1943), salário mínimo, sindicatos ligados ao Estado; populismo.",
+    "Nacionalismo econômico: CSN, Petrobras (1953)."
+   ],
+   "armadilhas": [
+    "Ver Vargas só como herói ou só como ditador: o ENEM cobra as duas faces.",
+    "Confundir coronelismo (Primeira República) com clientelismo em geral."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "his-canudos",
+     "his-1930"
+    ],
+    "pessoas": [
+     "antonio-conselheiro",
+     "getulio-vargas"
+    ],
+    "paises": [
+     "brasil"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "ditadura",
+   "disciplina": "historia",
+   "titulo": "Ditadura militar e redemocratização",
+   "peso": "Tema muito frequente, com músicas de protesto, charges e trechos de atos institucionais",
+   "competencia": "C5: cidadania e democracia",
+   "comoCai": "Usa letras de música (Chico Buarque, Geraldo Vandré), charges, manchetes censuradas e trechos dos AIs. Pede que você reconheça censura, repressão e as formas de resistência.",
+   "saber": [
+    "Golpe de 1964 no contexto da Guerra Fria, com apoio de setores civis e dos EUA.",
+    "Atos Institucionais, em especial o AI-5 (1968): fechamento do Congresso, censura, suspensão do habeas corpus.",
+    "Milagre econômico (1968–1973): crescimento com concentração de renda e endividamento.",
+    "Resistência: movimento estudantil, artistas, guerrilha, Igreja, novo sindicalismo do ABC.",
+    "Abertura lenta: Lei da Anistia (1979), Diretas Já (1984), Constituição de 1988, Comissão Nacional da Verdade (2012–2014)."
+   ],
+   "armadilhas": [
+    "Dizer que o milagre econômico distribuiu renda: ele concentrou.",
+    "Esquecer que a Lei da Anistia também beneficiou agentes do Estado acusados de tortura."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "pol-1964",
+     "his-ai5",
+     "pol-1988"
+    ],
+    "pessoas": [
+     "vladimir-herzog",
+     "ulysses-guimaraes"
+    ],
+    "paises": [
+     "brasil",
+     "estados-unidos"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "antiguidade",
+   "disciplina": "historia",
+   "titulo": "Antiguidade: Grécia, Roma e cidadania",
+   "peso": "Cerca de 6% das questões de História",
+   "competencia": "C3: instituições políticas",
+   "comoCai": "Compara a cidadania e a democracia antigas com as de hoje. Costuma trazer um trecho de Aristóteles, Tucídides ou de leis romanas.",
+   "saber": [
+    "Pólis grega e democracia direta em Atenas: quem era cidadão (homens livres, adultos, nascidos de atenienses) e quem não era (mulheres, estrangeiros, escravizados).",
+    "Esparta como sociedade militar.",
+    "Roma: República (Senado, patrícios e plebeus, tribunos da plebe), Império e direito romano.",
+    "Escravidão na Antiguidade como base econômica.",
+    "Mesopotâmia e Egito: escrita, Estado, leis (Código de Hamurábi)."
+   ],
+   "armadilhas": [
+    "Achar que a democracia ateniense era para todos.",
+    "Confundir República romana (Senado e magistrados) com democracia."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "his-escrita",
+     "pol-hamurabi",
+     "pol-democracia",
+     "fil-socrates",
+     "his-476"
+    ],
+    "pessoas": [],
+    "paises": [
+     "grecia",
+     "italia",
+     "egito",
+     "iraque"
+    ],
+    "aulas": [
+     "aristoteles",
+     "tucidides",
+     "herodoto"
+    ]
+   }
+  },
+  {
+   "id": "patrimonio",
+   "disciplina": "historia",
+   "titulo": "Patrimônio, memória e identidade cultural",
+   "peso": "Patrimônio e memória: cerca de 9% das questões de História; identidade cultural, cerca de 7%",
+   "competencia": "C1: memória e identidade",
+   "comoCai": "Muito ligado a textos e imagens: uma festa popular, um monumento, um quilombo reconhecido, uma lei de patrimônio imaterial. Pede que você entenda memória como disputa: quem é lembrado e quem é esquecido.",
+   "saber": [
+    "Patrimônio material (prédios, sítios) e imaterial (saberes, festas, como o samba de roda e o ofício das baianas de acarajé), protegidos pelo Iphan.",
+    "Culturas indígenas e afro-brasileiras; Lei 10.639/2003 (ensino de história e cultura afro-brasileira) e 11.645/2008 (indígena).",
+    "Comunidades quilombolas e o direito à terra (Constituição de 1988).",
+    "Memória como construção: heróis nacionais (Tiradentes), monumentos, datas comemorativas.",
+    "Diversidade cultural e combate ao etnocentrismo."
+   ],
+   "armadilhas": [
+    "Ver cultura popular como menos importante que a erudita: o ENEM valoriza a diversidade.",
+    "Confundir patrimônio imaterial com folclore parado no tempo: as tradições mudam."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "his-palmares"
+    ],
+    "pessoas": [
+     "zumbi",
+     "tiradentes"
+    ],
+    "paises": [
+     "brasil",
+     "nigeria",
+     "angola"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "urbanizacao",
+   "disciplina": "geografia",
+   "titulo": "Urbanização e problemas urbanos",
+   "peso": "Geografia urbana é o tema mais cobrado de Geografia em levantamentos recentes (33 questões, 2009–2024)",
+   "competencia": "C2 e C6: espaço geográfico e ambiente",
+   "comoCai": "Mostra uma foto, um mapa ou um gráfico de uma cidade e pergunta sobre segregação, mobilidade, moradia ou impacto ambiental.",
+   "saber": [
+    "Urbanização brasileira rápida e tardia, a partir dos anos 1950, puxada pelo êxodo rural e pela industrialização.",
+    "Metropolização, conurbação, megacidades e rede urbana.",
+    "Segregação socioespacial: favelas, periferias, condomínios fechados, gentrificação.",
+    "Problemas urbanos: enchentes e impermeabilização do solo, ilhas de calor, mobilidade, déficit habitacional.",
+    "Direito à cidade e Estatuto da Cidade (2001), função social da propriedade."
+   ],
+   "armadilhas": [
+    "Achar que favela é só falta de planejamento: o ENEM cobra a relação com desigualdade e preço da terra.",
+    "Confundir conurbação (cidades que se juntam) com metrópole."
+   ],
+   "ligacoes": {
+    "marcos": [],
+    "pessoas": [],
+    "paises": [
+     "brasil",
+     "mexico",
+     "nigeria",
+     "india"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "agraria",
+   "disciplina": "geografia",
+   "titulo": "Espaço agrário e questão da terra",
+   "peso": "Geografia agrária foi o tema mais cobrado de Geografia de 2009 a 2016 (cerca de 19%)",
+   "competencia": "C2 e C4: espaço e trabalho",
+   "comoCai": "Relaciona estrutura fundiária, agronegócio, agricultura familiar, conflitos no campo e meio ambiente, muitas vezes com gráficos ou dados do IBGE.",
+   "saber": [
+    "Concentração de terras no Brasil desde as sesmarias e a Lei de Terras (1850).",
+    "Agronegócio exportador (soja, milho, carne) e modernização conservadora: máquinas e química sem mudar a estrutura fundiária.",
+    "Agricultura familiar, que produz grande parte dos alimentos do mercado interno.",
+    "Movimentos sociais do campo (MST), reforma agrária, conflitos e violência no campo.",
+    "Revolução Verde, transgênicos, agrotóxicos e expansão da fronteira agrícola sobre o Cerrado e a Amazônia."
+   ],
+   "armadilhas": [
+    "Tratar agronegócio e agricultura familiar como a mesma coisa.",
+    "Esquecer a origem histórica da concentração de terras (sesmarias, Lei de Terras)."
+   ],
+   "ligacoes": {
+    "marcos": [],
+    "pessoas": [
+     "zapata",
+     "andre-reboucas"
+    ],
+    "paises": [
+     "brasil",
+     "mexico",
+     "india"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "ambiente",
+   "disciplina": "geografia",
+   "titulo": "Meio ambiente e sociedade",
+   "peso": "Cerca de 17% das questões de Geografia (2009–2016)",
+   "competencia": "C6: natureza e sociedade",
+   "comoCai": "Pede para relacionar um problema ambiental às atividades humanas e às desigualdades: quem polui, quem sofre o impacto.",
+   "saber": [
+    "Biomas brasileiros e suas ameaças: desmatamento da Amazônia e do Cerrado, Mata Atlântica reduzida.",
+    "Mudanças climáticas, efeito estufa (natural) × aquecimento global (intensificado), acordos (Kyoto, Paris).",
+    "Recursos hídricos, crise hídrica, bacias hidrográficas e conflitos pela água.",
+    "Matriz energética: hidrelétricas, combustíveis fósseis, eólica e solar, impactos de cada uma.",
+    "Desenvolvimento sustentável, justiça ambiental, povos tradicionais como protetores das florestas."
+   ],
+   "armadilhas": [
+    "Confundir efeito estufa (fenômeno natural necessário) com o aquecimento global causado pelas emissões humanas.",
+    "Achar que hidrelétrica não tem impacto ambiental."
+   ],
+   "ligacoes": {
+    "marcos": [],
+    "pessoas": [],
+    "paises": [
+     "brasil",
+     "china",
+     "egito",
+     "iraque"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "globalizacao",
+   "disciplina": "geografia",
+   "titulo": "Globalização, economia e geopolítica",
+   "peso": "Cerca de 14% das questões de Geografia (2009–2016)",
+   "competencia": "C2 e C4",
+   "comoCai": "Cobra fluxos de mercadorias, capitais, pessoas e informação, a divisão internacional do trabalho e blocos econômicos, às vezes com mapas.",
+   "saber": [
+    "Revoluções técnicas e meio técnico-científico-informacional (Milton Santos).",
+    "Divisão internacional do trabalho: países centrais e periféricos, exportação de matérias-primas × tecnologia.",
+    "Empresas transnacionais, blocos econômicos (União Europeia, Mercosul), BRICS.",
+    "Migrações internacionais e refugiados.",
+    "Ordem mundial: da bipolaridade da Guerra Fria ao mundo multipolar e à ascensão da China."
+   ],
+   "armadilhas": [
+    "Achar que a globalização é igual para todos: ela aprofunda desigualdades entre e dentro dos países.",
+    "Confundir bloco econômico com aliança militar."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "eco-bretton",
+     "eco-2008",
+     "eco-cepal",
+     "pol-1989"
+    ],
+    "pessoas": [],
+    "paises": [
+     "china",
+     "estados-unidos",
+     "india",
+     "alemanha"
+    ],
+    "aulas": [
+     "furtado"
+    ]
+   }
+  },
+  {
+   "id": "etica",
+   "disciplina": "filosofia",
+   "titulo": "Ética e justiça",
+   "peso": "O tema mais cobrado de Filosofia (cerca de 21%, 2009–2016)",
+   "competencia": "C5: cidadania e ética",
+   "comoCai": "Traz um trecho de um filósofo sobre o que é agir bem ou o que é justo e pede que você identifique a tese. Os autores mais vistos são Aristóteles, Kant, os utilitaristas e os contemporâneos.",
+   "saber": [
+    "Aristóteles: ética das virtudes, o justo meio e a felicidade (eudaimonia) como fim.",
+    "Kant: dever, autonomia e imperativo categórico (agir de modo que sua regra possa valer para todos; tratar as pessoas como fim, nunca só como meio).",
+    "Utilitarismo (Bentham, Mill): a ação certa é a que produz mais felicidade para mais pessoas.",
+    "Estoicos e epicuristas: viver de acordo com a razão, controlar o que depende de nós; prazer como ausência de dor.",
+    "Justiça: Platão (cada um faz o que lhe cabe), Rawls (véu da ignorância)."
+   ],
+   "armadilhas": [
+    "Confundir a ética de Kant (intenção e dever) com o utilitarismo (consequências).",
+    "Achar que o epicurismo defende prazeres exagerados: defende a moderação."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "fil-estoa",
+     "fil-esclarecimento"
+    ],
+    "pessoas": [],
+    "paises": [],
+    "aulas": [
+     "aristoteles",
+     "kant",
+     "epicteto",
+     "seneca",
+     "rawls",
+     "platao"
+    ]
+   }
+  },
+  {
+   "id": "conhecimento",
+   "disciplina": "filosofia",
+   "titulo": "Teoria do conhecimento",
+   "peso": "Cerca de 15% das questões de Filosofia (2009–2016)",
+   "competencia": "C1",
+   "comoCai": "Pede para reconhecer de onde vem o conhecimento segundo cada autor: razão ou experiência.",
+   "saber": [
+    "Platão: o mundo das ideias e a alegoria da caverna.",
+    "Racionalismo de Descartes: dúvida metódica e penso, logo existo.",
+    "Empirismo de Locke e Hume: a mente como folha em branco; o hábito por trás da causalidade.",
+    "Kant: síntese entre razão e experiência.",
+    "Ciência: método científico, Bacon, Popper (falseabilidade) e Kuhn (paradigmas)."
+   ],
+   "armadilhas": [
+    "Trocar racionalismo (razão) com empirismo (experiência).",
+    "Achar que Popper dizia que a ciência prova teorias: para ele, ela tenta refutá-las."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "fil-descartes",
+     "fil-academia"
+    ],
+    "pessoas": [],
+    "paises": [],
+    "aulas": [
+     "platao",
+     "hume",
+     "kant",
+     "popper",
+     "kuhn"
+    ]
+   }
+  },
+  {
+   "id": "politica-filo",
+   "disciplina": "filosofia",
+   "titulo": "Filosofia política e contratualistas",
+   "peso": "Filosofia política é o tema mais cobrado de Filosofia em levantamentos recentes (20 questões, 2009–2024)",
+   "competencia": "C3 e C5",
+   "comoCai": "Compara Hobbes, Locke e Rousseau sobre o estado de natureza e o contrato social, ou traz Maquiavel sobre o poder.",
+   "saber": [
+    "Maquiavel: separação entre política e moral, virtù e fortuna.",
+    "Hobbes: estado de natureza como guerra de todos contra todos; Estado forte (Leviatã) para garantir a paz.",
+    "Locke: direitos naturais (vida, liberdade, propriedade), governo limitado, direito de resistência.",
+    "Rousseau: o ser humano nasce bom, a sociedade o corrompe; vontade geral e soberania popular.",
+    "Montesquieu: separação dos três poderes."
+   ],
+   "armadilhas": [
+    "Misturar o estado de natureza de Hobbes (guerra) com o de Locke (direitos já existentes).",
+    "Achar que Maquiavel recomendava a maldade: ele descrevia como o poder funciona."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "pol-principe",
+     "pol-leviata",
+     "pol-1789"
+    ],
+    "pessoas": [
+     "jefferson"
+    ],
+    "paises": [],
+    "aulas": [
+     "maquiavel",
+     "hobbes",
+     "locke",
+     "rousseau",
+     "tocqueville"
+    ]
+   }
+  },
+  {
+   "id": "filo-contemporanea",
+   "disciplina": "filosofia",
+   "titulo": "Filosofia contemporânea",
+   "peso": "Cerca de 13% das questões de Filosofia (2009–2016)",
+   "competencia": "C1 e C5",
+   "comoCai": "Traz pensadores dos séculos XIX e XX sobre liberdade, existência, poder e técnica.",
+   "saber": [
+    "Nietzsche: crítica da moral e morte de Deus.",
+    "Existencialismo: Sartre (a existência precede a essência), Simone de Beauvoir (ninguém nasce mulher, torna-se).",
+    "Hannah Arendt: banalidade do mal e totalitarismo.",
+    "Escola de Frankfurt: indústria cultural e razão instrumental (Adorno e Horkheimer).",
+    "Foucault: poder disciplinar e vigilância."
+   ],
+   "armadilhas": [
+    "Confundir existencialismo com pessimismo: ele fala de liberdade e responsabilidade.",
+    "Achar que a banalidade do mal quer dizer que o mal é pequeno."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "fil-deus-morto",
+     "fil-segundo-sexo",
+     "fil-sisifo"
+    ],
+    "pessoas": [],
+    "paises": [],
+    "aulas": [
+     "nietzsche",
+     "camus",
+     "beauvoir",
+     "arendt"
+    ]
+   }
+  },
+  {
+   "id": "cidadania",
+   "disciplina": "sociologia",
+   "titulo": "Cidadania, direitos e movimentos sociais",
+   "peso": "O tema mais cobrado de toda Ciências Humanas em levantamentos recentes (47 questões, 2009–2024)",
+   "competencia": "C5: cidadania e democracia",
+   "comoCai": "Pede para reconhecer direitos, quem luta por eles e como foram conquistados: movimentos negro, feminista, indígena, LGBT+, operário, sem-terra.",
+   "saber": [
+    "Os três tipos de direitos de T. H. Marshall (civis, políticos e sociais) e o caso brasileiro, em que os sociais vieram antes (José Murilo de Carvalho).",
+    "Constituição de 1988: direitos fundamentais, SUS, reconhecimento das terras indígenas e quilombolas.",
+    "Movimentos sociais: o que são, como agem (protesto, pressão, ação coletiva).",
+    "Ações afirmativas e Lei de Cotas (2012).",
+    "Declaração Universal dos Direitos Humanos (1948)."
+   ],
+   "armadilhas": [
+    "Achar que direitos são dados de cima: o ENEM destaca a conquista pela mobilização.",
+    "Confundir igualdade formal (na lei) com igualdade real."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "pol-1988",
+     "pol-1948",
+     "soc-cotas",
+     "his-1888",
+     "his-mandela"
+    ],
+    "pessoas": [
+     "luis-gama",
+     "rosa-parks",
+     "mandela",
+     "ambedkar",
+     "olympe-de-gouges"
+    ],
+    "paises": [
+     "brasil",
+     "africa-do-sul",
+     "estados-unidos"
+    ],
+    "aulas": []
+   }
+  },
+  {
+   "id": "trabalho",
+   "disciplina": "sociologia",
+   "titulo": "Mundo do trabalho",
+   "peso": "O tema mais cobrado de Sociologia de 2009 a 2016 (cerca de 25%)",
+   "competencia": "C4: trabalho e técnicas",
+   "comoCai": "Compara formas de organizar o trabalho e cobra os clássicos: Marx (exploração e alienação), Durkheim (divisão do trabalho), Weber (racionalização).",
+   "saber": [
+    "Marx: mais-valia, alienação, luta de classes.",
+    "Durkheim: divisão do trabalho social, solidariedade mecânica e orgânica.",
+    "Taylorismo, fordismo (produção em massa) e toyotismo (produção flexível, just in time).",
+    "Precarização, terceirização, informalidade e trabalho por aplicativos (uberização).",
+    "Trabalho escravo contemporâneo e trabalho infantil."
+   ],
+   "armadilhas": [
+    "Confundir fordismo (estoques, massa) com toyotismo (flexível, sob demanda).",
+    "Achar que alienação em Marx é só desinteresse: é o trabalhador separado do produto e do processo."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "soc-industrial",
+     "soc-manifesto",
+     "eco-capital",
+     "soc-etica"
+    ],
+    "pessoas": [
+     "getulio-vargas"
+    ],
+    "paises": [],
+    "aulas": [
+     "marx",
+     "durkheim",
+     "weber"
+    ]
+   }
+  },
+  {
+   "id": "cultura",
+   "disciplina": "sociologia",
+   "titulo": "Cultura, indústria cultural e meios de comunicação",
+   "peso": "Cerca de 23% das questões de Sociologia somando cultura e mídia (2009–2016)",
+   "competencia": "C1",
+   "comoCai": "Usa propagandas, posts e letras de música para perguntar sobre consumo, padronização e o poder da mídia e das redes.",
+   "saber": [
+    "Indústria cultural (Adorno e Horkheimer): cultura feita como mercadoria, que padroniza e entretém.",
+    "Etnocentrismo × relativismo cultural; diversidade cultural.",
+    "Meios de comunicação, cultura de massa, fake news e bolhas nas redes.",
+    "Consumo e sociedade de consumo, publicidade.",
+    "Bourdieu: capital cultural e distinção."
+   ],
+   "armadilhas": [
+    "Achar que relativismo cultural significa aceitar qualquer violação de direitos.",
+    "Confundir cultura de massa com cultura popular."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "soc-reproducao"
+    ],
+    "pessoas": [],
+    "paises": [],
+    "aulas": [
+     "bourdieu"
+    ]
+   }
+  },
+  {
+   "id": "desigualdade",
+   "disciplina": "sociologia",
+   "titulo": "Desigualdade, raça e estratificação",
+   "peso": "Tema transversal, cobrado junto com cidadania e ideologia",
+   "competencia": "C5",
+   "comoCai": "Traz dados sobre renda, cor e gênero e pede que você explique a desigualdade como algo social e histórico, não natural.",
+   "saber": [
+    "Estratificação: classe, estamento e casta.",
+    "Mito da democracia racial (crítica a Gilberto Freyre por Florestan Fernandes e pela pesquisa da UNESCO).",
+    "Racismo estrutural: desigualdades que se reproduzem mesmo sem intenção individual.",
+    "Desigualdade de gênero no trabalho e na política.",
+    "Mobilidade social e o papel da escola (Bourdieu)."
+   ],
+   "armadilhas": [
+    "Explicar a desigualdade por mérito individual sem considerar a história.",
+    "Achar que a mistura racial no Brasil eliminou o racismo."
+   ],
+   "ligacoes": {
+    "marcos": [
+     "soc-casa-grande",
+     "soc-unesco",
+     "soc-cotas",
+     "his-apartheid"
+    ],
+    "pessoas": [
+     "ambedkar",
+     "andre-reboucas"
+    ],
+    "paises": [
+     "brasil",
+     "africa-do-sul",
+     "india"
+    ],
+    "aulas": [
+     "florestan",
+     "bourdieu"
+    ]
+   }
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "tema": "contemporanea",
+   "texto": "Art. 1º Os homens nascem e permanecem livres e iguais em direitos. As distinções sociais só podem fundar-se na utilidade comum.",
+   "fonte": "Declaração dos Direitos do Homem e do Cidadão, França, 1789.",
+   "enunciado": "Considerando a sociedade francesa da época, o artigo citado se opunha diretamente",
+   "alternativas": [
+    "ao direito de propriedade privada defendido pela burguesia.",
+    "à participação dos camponeses na vida política nacional.",
+    "à existência de um mercado livre para a compra e venda de mercadorias.",
+    "à separação entre os poderes Executivo, Legislativo e Judiciário.",
+    "à divisão da sociedade em ordens com privilégios definidos pelo nascimento."
+   ],
+   "correta": 4,
+   "explicacao": "No Antigo Regime, clero e nobreza tinham privilégios de nascimento (isenção de impostos, cargos). Dizer que as distinções só podem vir da utilidade comum ataca exatamente isso. As outras alternativas citam coisas que a Revolução defendeu, não combateu."
+  },
+  {
+   "id": "q02",
+   "tema": "contemporanea",
+   "texto": "Durante décadas, as duas superpotências evitaram o confronto direto, mas apoiaram lados opostos em guerras na Coreia, no Vietnã, em Angola e no Afeganistão, além de disputarem a corrida espacial.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O contexto descrito caracteriza a Guerra Fria, marcada por",
+   "alternativas": [
+    "conflitos indiretos e disputa de influência entre blocos capitalista e socialista.",
+    "a neutralidade dos países africanos e asiáticos recém-independentes.",
+    "o fim das armas nucleares após a Crise dos Mísseis.",
+    "uma aliança militar entre EUA e URSS contra o nazifascismo.",
+    "a vitória militar dos Estados Unidos sobre a União Soviética em 1962."
+   ],
+   "correta": 0,
+   "explicacao": "A Guerra Fria foi uma disputa entre blocos sem guerra direta entre EUA e URSS. Os conflitos aconteceram por procuração, em outros países. A aliança contra o nazismo foi antes (Segunda Guerra), e a Crise dos Mísseis não acabou com as armas nucleares."
+  },
+  {
+   "id": "q03",
+   "tema": "contemporanea",
+   "texto": "Nas novas fábricas da Inglaterra, homens, mulheres e crianças trabalhavam até 14 horas por dia, no ritmo das máquinas. Em algumas regiões, trabalhadores invadiram oficinas e quebraram teares mecânicos.",
+   "fonte": "Texto escrito para este exercício, com base em relatos do início do século XIX.",
+   "enunciado": "A destruição de máquinas mencionada no texto, conhecida como ludismo, expressava",
+   "alternativas": [
+    "a defesa dos proprietários contra a concorrência estrangeira.",
+    "a luta da nobreza contra a industrialização.",
+    "a resistência de trabalhadores à perda de empregos e às novas condições de trabalho.",
+    "um movimento camponês pela volta da servidão feudal.",
+    "a adesão dos operários ao socialismo científico de Marx."
+   ],
+   "correta": 2,
+   "explicacao": "O ludismo foi uma reação de trabalhadores que viam as máquinas tirar seus empregos e piorar as condições de trabalho. Foi anterior à obra de Marx (o Manifesto é de 1848)."
+  },
+  {
+   "id": "q04",
+   "tema": "brasil-colonia",
+   "texto": "O Brasil, na época colonial, foi organizado para fornecer açúcar, ouro e outros produtos tropicais ao mercado europeu, com base no latifúndio, na monocultura e no trabalho escravo.",
+   "fonte": "Texto escrito para este exercício, com base em Caio Prado Júnior, Formação do Brasil contemporâneo (1942).",
+   "enunciado": "A interpretação apresentada destaca que a economia colonial tinha como característica central",
+   "alternativas": [
+    "a produção voltada para o abastecimento do mercado interno.",
+    "a industrialização incentivada pela Coroa portuguesa.",
+    "a orientação para a exportação, em benefício da metrópole.",
+    "o predomínio da pequena propriedade familiar.",
+    "o uso de trabalho assalariado de imigrantes europeus."
+   ],
+   "correta": 2,
+   "explicacao": "É a ideia do sentido da colonização: produzir para fora, enriquecendo Portugal. O trabalho assalariado de imigrantes e a industrialização são processos bem posteriores."
+  },
+  {
+   "id": "q05",
+   "tema": "brasil-colonia",
+   "texto": "Os quilombos eram comunidades formadas principalmente por africanos e descendentes que fugiam da escravidão. Palmares, em Alagoas, resistiu por quase um século e chegou a reunir milhares de pessoas, que plantavam, comerciavam e se defendiam dos ataques.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "A experiência de Palmares contraria a visão de que os escravizados",
+   "alternativas": [
+    "tinham estratégias diversas de resistência ao sistema escravista.",
+    "se organizavam em comunidades com produção própria.",
+    "aceitavam passivamente a condição imposta pelos senhores.",
+    "mantinham relações comerciais com a população livre.",
+    "enfrentavam expedições militares organizadas pelo governo colonial."
+   ],
+   "correta": 2,
+   "explicacao": "A pergunta pede o que Palmares CONTRARIA. As outras alternativas são confirmadas pelo texto; o que ele desmente é a ideia de passividade."
+  },
+  {
+   "id": "q06",
+   "tema": "brasil-colonia",
+   "texto": "Enquanto a Inconfidência Mineira reuniu poetas, padres, militares e proprietários endividados, a Conjuração Baiana de 1798 envolveu alfaiates, soldados, escravizados e libertos, e defendia o fim da escravidão e a igualdade entre as pessoas.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "A comparação entre os dois movimentos evidencia que",
+   "alternativas": [
+    "ambos foram liderados pela elite colonial e tinham o mesmo programa.",
+    "a Conjuração Baiana tinha um caráter mais popular e propostas sociais mais radicais.",
+    "a Inconfidência Mineira defendia o fim imediato da escravidão.",
+    "a Conjuração Baiana foi inspirada apenas por ideias religiosas.",
+    "os dois movimentos queriam manter o domínio português."
+   ],
+   "correta": 1,
+   "explicacao": "A composição social e as propostas (abolição, igualdade) mostram o caráter popular da Conjuração Baiana, também chamada Revolta dos Alfaiates. A Inconfidência não propunha acabar com a escravidão."
+  },
+  {
+   "id": "q07",
+   "tema": "brasil-imperio",
+   "texto": "Art. 1º É declarada extinta, desde a data desta lei, a escravidão no Brasil. Art. 2º Revogam-se as disposições em contrário.",
+   "fonte": "Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea).",
+   "enunciado": "A brevidade da lei ajuda a entender uma característica do processo de abolição no Brasil, que foi",
+   "alternativas": [
+    "planejado para garantir educação pública aos ex-escravizados.",
+    "seguido de indenização aos senhores de escravizados.",
+    "acompanhado de reforma agrária para os libertos.",
+    "resultado exclusivo da vontade da família imperial.",
+    "realizado sem medidas de integração social da população liberta."
+   ],
+   "correta": 4,
+   "explicacao": "A lei só declarou a escravidão extinta. Não houve terra, escola ou trabalho para os libertos, nem indenização aos senhores. Hoje se destaca também a pressão de abolicionistas e dos próprios escravizados, por isso a ideia de vontade exclusiva da família imperial está errada."
+  },
+  {
+   "id": "q08",
+   "tema": "brasil-imperio",
+   "texto": "Pela Constituição de 1824, só podiam votar os homens com renda mínima anual; para ser eleito, a renda exigida era ainda maior. Escravizados não votavam.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O tipo de voto descrito é chamado de",
+   "alternativas": [
+    "secreto.",
+    "universal.",
+    "censitário.",
+    "feminino.",
+    "facultativo."
+   ],
+   "correta": 2,
+   "explicacao": "Voto censitário é o que depende de renda. O voto universal (para todos os adultos) só se consolidou no Brasil muito depois, e o voto feminino veio em 1932."
+  },
+  {
+   "id": "q09",
+   "tema": "republica-vargas",
+   "texto": "Na Primeira República, o eleitor do interior votava de forma aberta, sob a vigilância do chefe político local, que oferecia favores ou ameaçava quem não obedecesse.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "A prática descrita é conhecida como",
+   "alternativas": [
+    "voto obrigatório, ligado ao Estado Novo.",
+    "sufrágio universal, ligado à democracia direta.",
+    "voto de cabresto, ligado ao coronelismo.",
+    "voto distrital, ligado ao parlamentarismo.",
+    "plebiscito, ligado à soberania popular."
+   ],
+   "correta": 2,
+   "explicacao": "O coronel controlava os votos da sua região, o voto de cabresto, porque o voto era aberto. O voto secreto só veio com o Código Eleitoral de 1932."
+  },
+  {
+   "id": "q10",
+   "tema": "republica-vargas",
+   "texto": "A Consolidação das Leis do Trabalho, de 1943, reuniu direitos como jornada de oito horas, férias remuneradas e carteira de trabalho, ao mesmo tempo que manteve os sindicatos sob controle do Ministério do Trabalho.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "A política trabalhista do governo Vargas combinava",
+   "alternativas": [
+    "ampliação de direitos e controle estatal sobre a organização dos trabalhadores.",
+    "abolição do salário mínimo e incentivo à informalidade.",
+    "extensão imediata dos direitos aos trabalhadores rurais e domésticos.",
+    "apoio às greves e oposição ao empresariado industrial.",
+    "fim dos direitos trabalhistas e liberdade total dos sindicatos."
+   ],
+   "correta": 0,
+   "explicacao": "A Era Vargas deu direitos, mas atrelou os sindicatos ao Estado. Os trabalhadores rurais e as domésticas ficaram de fora da CLT por muito tempo, por isso não houve extensão imediata a eles."
+  },
+  {
+   "id": "q11",
+   "tema": "ditadura",
+   "texto": "Ato Institucional nº 5 (1968): o Presidente da República poderá decretar o recesso do Congresso Nacional […] Fica suspensa a garantia de habeas corpus, nos casos de crimes políticos contra a segurança nacional.",
+   "fonte": "Trecho adaptado do AI-5, de 13 de dezembro de 1968.",
+   "enunciado": "As medidas citadas mostram que o AI-5",
+   "alternativas": [
+    "ampliou o poder do Legislativo sobre o Executivo.",
+    "fortaleceu a proteção dos cidadãos contra prisões arbitrárias.",
+    "concentrou poderes no Executivo e reduziu garantias individuais.",
+    "garantiu a liberdade de imprensa e de expressão.",
+    "restabeleceu as eleições diretas para presidente."
+   ],
+   "correta": 2,
+   "explicacao": "Fechar o Congresso e suspender o habeas corpus concentra poder no presidente e deixa as pessoas sem proteção contra prisões ilegais. Foi o começo dos anos de chumbo."
+  },
+  {
+   "id": "q12",
+   "tema": "ditadura",
+   "texto": "Entre 1968 e 1973 o PIB brasileiro cresceu mais de 10% ao ano. Ao mesmo tempo, a parcela da renda nacional apropriada pelos 10% mais ricos aumentou.",
+   "fonte": "Texto escrito para este exercício, com base em dados históricos do período.",
+   "enunciado": "Os dados indicam que o chamado milagre econômico",
+   "alternativas": [
+    "reduziu de forma significativa a desigualdade de renda.",
+    "foi acompanhado de ampla liberdade política.",
+    "foi um período de recessão e desemprego em massa.",
+    "dependeu exclusivamente do mercado interno, sem endividamento.",
+    "combinou crescimento acelerado com concentração de renda."
+   ],
+   "correta": 4,
+   "explicacao": "Cresceu muito, mas concentrou renda: o bolo cresceu sem ser dividido. Também houve endividamento externo e repressão política."
+  },
+  {
+   "id": "q13",
+   "tema": "antiguidade",
+   "texto": "Em Atenas, no século V a.C., os cidadãos participavam diretamente da assembleia e podiam ser sorteados para cargos públicos. Eram cidadãos apenas os homens adultos, livres e filhos de atenienses.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "Comparada às democracias atuais, a democracia ateniense",
+   "alternativas": [
+    "era representativa, com deputados eleitos pelo povo.",
+    "não admitia a escravidão.",
+    "garantia o voto a todas as pessoas maiores de 16 anos.",
+    "incluía mulheres e estrangeiros residentes.",
+    "era direta, mas excluía a maior parte da população."
+   ],
+   "correta": 4,
+   "explicacao": "Era direta (os cidadãos votavam na assembleia), mas mulheres, estrangeiros e escravizados ficavam de fora, a maior parte dos moradores."
+  },
+  {
+   "id": "q14",
+   "tema": "patrimonio",
+   "texto": "O Iphan registrou como patrimônio cultural imaterial do Brasil bens como o samba de roda do Recôncavo Baiano, o ofício das baianas de acarajé e a arte gráfica Kusiwa dos povos Wajãpi.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O registro desses bens tem como objetivo",
+   "alternativas": [
+    "impedir que essas tradições mudem com o tempo.",
+    "transformar essas práticas em produtos turísticos padronizados.",
+    "substituir a cultura popular pela cultura erudita.",
+    "proteger construções antigas de valor arquitetônico.",
+    "valorizar saberes e práticas de grupos que formam a diversidade cultural brasileira."
+   ],
+   "correta": 4,
+   "explicacao": "Patrimônio imaterial são saberes, festas, ofícios e formas de expressão. O registro valoriza a diversidade, incluindo culturas afro-brasileiras e indígenas, sem congelá-las no tempo."
+  },
+  {
+   "id": "q15",
+   "tema": "urbanizacao",
+   "texto": "Em muitas metrópoles brasileiras, os bairros com melhor infraestrutura concentram a população de maior renda, enquanto a população pobre ocupa periferias distantes ou áreas de risco, como encostas e margens de rios.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O fenômeno descrito é chamado de",
+   "alternativas": [
+    "segregação socioespacial.",
+    "desmetropolização.",
+    "conurbação.",
+    "êxodo urbano.",
+    "verticalização rural."
+   ],
+   "correta": 0,
+   "explicacao": "Segregação socioespacial é a separação dos grupos sociais no espaço da cidade, ligada ao preço da terra e à desigualdade."
+  },
+  {
+   "id": "q16",
+   "tema": "urbanizacao",
+   "texto": "Asfalto e concreto impedem que a água da chuva penetre no solo. Em dias de chuva forte, grande volume de água escorre rapidamente para os rios canalizados, que transbordam.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O texto relaciona as enchentes urbanas principalmente à",
+   "alternativas": [
+    "chuva ácida.",
+    "erosão eólica.",
+    "inversão térmica.",
+    "impermeabilização do solo.",
+    "desertificação."
+   ],
+   "correta": 3,
+   "explicacao": "Com o solo coberto, a água não infiltra e escoa toda de uma vez. A inversão térmica tem a ver com poluição do ar, não com enchentes."
+  },
+  {
+   "id": "q17",
+   "tema": "agraria",
+   "texto": "Segundo o Censo Agropecuário, a agricultura familiar ocupa uma parte pequena da área dos estabelecimentos rurais, mas emprega a maioria das pessoas ocupadas no campo e responde por parcela importante dos alimentos consumidos no país.",
+   "fonte": "Texto escrito para este exercício, com base no Censo Agropecuário do IBGE.",
+   "enunciado": "As informações evidenciam",
+   "alternativas": [
+    "a inexistência de concentração fundiária no Brasil.",
+    "que o agronegócio exportador é o principal empregador do campo.",
+    "a pouca importância da pequena produção para a economia brasileira.",
+    "o contraste entre a concentração de terras e o papel da agricultura familiar no emprego e na alimentação.",
+    "que a reforma agrária já foi concluída no país."
+   ],
+   "correta": 3,
+   "explicacao": "Pouca terra, muita gente trabalhando e muito alimento: é o contraste que mostra a concentração fundiária e a importância da agricultura familiar."
+  },
+  {
+   "id": "q18",
+   "tema": "ambiente",
+   "texto": "O efeito estufa é um fenômeno natural que mantém a temperatura média da Terra adequada à vida. No entanto, desde a Revolução Industrial, a concentração de gás carbônico na atmosfera aumentou muito.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "De acordo com o texto, o aquecimento global atual está associado",
+   "alternativas": [
+    "à diminuição da atividade industrial no mundo.",
+    "ao buraco na camada de ozônio, causado pelo gás carbônico.",
+    "à intensificação do efeito estufa por atividades humanas, como a queima de combustíveis fósseis.",
+    "a mudanças naturais sem relação com as emissões humanas.",
+    "ao fim do efeito estufa natural."
+   ],
+   "correta": 2,
+   "explicacao": "O efeito estufa é natural e necessário. O problema é a intensificação causada pelas emissões, sobretudo da queima de carvão, petróleo e gás e do desmatamento. O buraco na camada de ozônio é outro fenômeno."
+  },
+  {
+   "id": "q19",
+   "tema": "globalizacao",
+   "texto": "Um mesmo celular pode ser projetado nos Estados Unidos, ter componentes produzidos na Coreia do Sul e em Taiwan, ser montado na China com minérios extraídos na África e ser vendido no mundo inteiro.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "A situação descrita exemplifica",
+   "alternativas": [
+    "a fragmentação da produção em cadeias globais, característica da globalização.",
+    "a autossuficiência produtiva dos países.",
+    "o isolamento comercial dos países asiáticos.",
+    "o fim das empresas transnacionais.",
+    "a volta do pacto colonial do século XVI."
+   ],
+   "correta": 0,
+   "explicacao": "As etapas da produção ficam espalhadas por vários países conforme custos e tecnologia. É a cadeia global de valor, típica das empresas transnacionais."
+  },
+  {
+   "id": "q20",
+   "tema": "etica",
+   "texto": "Age apenas segundo uma máxima tal que possas ao mesmo tempo querer que ela se torne lei universal.",
+   "fonte": "KANT, I. Fundamentação da metafísica dos costumes, 1785.",
+   "enunciado": "Para o filósofo, uma ação é moralmente correta quando",
+   "alternativas": [
+    "pode ser seguida por todos sem contradição, por dever.",
+    "segue o costume da sociedade em que a pessoa vive.",
+    "traz vantagens para quem a pratica.",
+    "produz a maior felicidade para o maior número de pessoas.",
+    "é recompensada por uma autoridade religiosa."
+   ],
+   "correta": 0,
+   "explicacao": "É o imperativo categórico: a regra da ação deve poder valer para todos. A maior felicidade para o maior número é o utilitarismo, que julga pelas consequências."
+  },
+  {
+   "id": "q21",
+   "tema": "etica",
+   "texto": "A virtude é uma disposição de caráter que consiste num meio-termo entre dois vícios, um por excesso e outro por falta. A coragem, por exemplo, fica entre a covardia e a temeridade.",
+   "fonte": "Texto escrito para este exercício, com base em Aristóteles, Ética a Nicômaco.",
+   "enunciado": "Para Aristóteles, a pessoa virtuosa",
+   "alternativas": [
+    "evita qualquer tipo de prazer.",
+    "calcula as consequências para maximizar o prazer geral.",
+    "segue regras universais deduzidas pela razão pura.",
+    "busca o justo meio por meio do hábito e da prudência.",
+    "age apenas para obedecer às leis da cidade."
+   ],
+   "correta": 3,
+   "explicacao": "Para Aristóteles a virtude é o meio-termo, aprendido pela prática (hábito) com prudência. Regras universais pela razão é Kant; maximizar o prazer geral é o utilitarismo."
+  },
+  {
+   "id": "q22",
+   "tema": "conhecimento",
+   "texto": "Suponhamos que a mente seja um papel em branco, sem quaisquer ideias. De onde ela as obtém? A isso respondo numa palavra: da experiência.",
+   "fonte": "LOCKE, J. Ensaio sobre o entendimento humano, 1690 (tradução adaptada).",
+   "enunciado": "O trecho expressa a posição filosófica conhecida como",
+   "alternativas": [
+    "idealismo platônico.",
+    "racionalismo.",
+    "ceticismo absoluto.",
+    "existencialismo.",
+    "empirismo."
+   ],
+   "correta": 4,
+   "explicacao": "Empirismo: todo conhecimento vem da experiência. O racionalismo (Descartes) defende ideias inatas e a razão como fonte segura."
+  },
+  {
+   "id": "q23",
+   "tema": "politica-filo",
+   "texto": "Durante o tempo em que os homens vivem sem um poder comum capaz de mantê-los a todos em respeito, eles se encontram naquela condição a que se chama guerra; e uma guerra que é de todos os homens contra todos os homens.",
+   "fonte": "HOBBES, T. Leviatã, 1651 (tradução adaptada).",
+   "enunciado": "Para resolver a situação descrita, o autor defende",
+   "alternativas": [
+    "a abolição de qualquer forma de governo.",
+    "a volta ao estado de natureza.",
+    "a divisão do poder em três esferas independentes.",
+    "o direito do povo de se rebelar sempre que discordar do governo.",
+    "um Estado soberano forte, criado por um pacto, para garantir a paz."
+   ],
+   "correta": 4,
+   "explicacao": "Hobbes propõe que todos transfiram seu poder a um soberano forte (o Leviatã) em troca de segurança. A divisão dos poderes é de Montesquieu; o direito de resistência é de Locke."
+  },
+  {
+   "id": "q24",
+   "tema": "politica-filo",
+   "texto": "O homem nasce livre, e por toda parte encontra-se a ferros.",
+   "fonte": "ROUSSEAU, J.-J. O contrato social, 1762 (tradução adaptada).",
+   "enunciado": "A frase introduz a ideia de que a legitimidade do poder político depende",
+   "alternativas": [
+    "da aprovação da Igreja.",
+    "da herança dinástica do rei.",
+    "da força militar do governante.",
+    "do sucesso econômico do Estado.",
+    "da vontade geral expressa pelo povo soberano."
+   ],
+   "correta": 4,
+   "explicacao": "Para Rousseau, só é legítimo o poder que nasce de um pacto em que o povo é soberano e se guia pela vontade geral."
+  },
+  {
+   "id": "q25",
+   "tema": "filo-contemporanea",
+   "texto": "Ninguém nasce mulher: torna-se mulher.",
+   "fonte": "BEAUVOIR, S. O segundo sexo, 1949.",
+   "enunciado": "A frase sustenta que",
+   "alternativas": [
+    "não existem desigualdades entre homens e mulheres.",
+    "a condição feminina é construída socialmente e historicamente.",
+    "as mulheres devem aceitar o destino definido pela natureza.",
+    "a educação não influencia os comportamentos de gênero.",
+    "as diferenças de papéis entre homens e mulheres são determinadas pela biologia."
+   ],
+   "correta": 1,
+   "explicacao": "Beauvoir separa o fato biológico da condição social: ser mulher, com os papéis e limites impostos, é algo construído pela sociedade."
+  },
+  {
+   "id": "q26",
+   "tema": "cidadania",
+   "texto": "Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza […]",
+   "fonte": "Constituição da República Federativa do Brasil, 1988.",
+   "enunciado": "Mesmo com o princípio da igualdade na lei, o Estado brasileiro adotou ações afirmativas, como a reserva de vagas em universidades. Essa política se justifica porque",
+   "alternativas": [
+    "as desigualdades raciais já desapareceram no Brasil.",
+    "a Constituição proíbe qualquer diferença de tratamento entre pessoas.",
+    "as universidades públicas devem atender apenas estudantes de escolas privadas.",
+    "a igualdade formal na lei não basta para corrigir desigualdades históricas.",
+    "os direitos sociais não estão previstos na Constituição."
+   ],
+   "correta": 3,
+   "explicacao": "É a diferença entre igualdade formal (na lei) e igualdade material (na vida real). Tratar desigualmente os desiguais busca corrigir desvantagens históricas."
+  },
+  {
+   "id": "q27",
+   "tema": "cidadania",
+   "texto": "Em 1955, uma costureira negra se recusou a ceder seu assento a um passageiro branco num ônibus de Montgomery, nos Estados Unidos. Sua prisão levou a um boicote aos ônibus que durou mais de um ano.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "O episódio exemplifica uma forma de ação dos movimentos sociais baseada na",
+   "alternativas": [
+    "defesa da segregação racial.",
+    "desobediência civil e na pressão coletiva não violenta.",
+    "luta armada contra o Estado.",
+    "negociação secreta entre líderes partidários.",
+    "recusa de qualquer participação política."
+   ],
+   "correta": 1,
+   "explicacao": "Rosa Parks desobedeceu a uma lei injusta e a comunidade negra organizou um boicote: desobediência civil e pressão coletiva sem violência, o mesmo método usado por Gandhi."
+  },
+  {
+   "id": "q28",
+   "tema": "trabalho",
+   "texto": "No modelo de produção criado por Henry Ford, cada trabalhador repetia uma única tarefa, na linha de montagem, para produzir em grande quantidade e com custo menor. Já no modelo japonês, a produção é flexível e ocorre conforme a demanda.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "Os modelos descritos são, respectivamente,",
+   "alternativas": [
+    "fordismo e manufatura medieval.",
+    "fordismo e toyotismo.",
+    "feudalismo e capitalismo.",
+    "taylorismo e artesanato.",
+    "toyotismo e fordismo."
+   ],
+   "correta": 1,
+   "explicacao": "Fordismo: linha de montagem e produção em massa. Toyotismo: produção flexível, just in time, sob demanda."
+  },
+  {
+   "id": "q29",
+   "tema": "trabalho",
+   "texto": "O trabalhador se torna tanto mais pobre quanto mais riqueza produz […] O objeto que o trabalho produz se lhe opõe como um ser estranho.",
+   "fonte": "MARX, K. Manuscritos econômico-filosóficos, 1844 (tradução adaptada).",
+   "enunciado": "O conceito expresso no trecho é o de",
+   "alternativas": [
+    "fato social.",
+    "ação social racional.",
+    "mobilidade social.",
+    "solidariedade orgânica.",
+    "alienação do trabalho."
+   ],
+   "correta": 4,
+   "explicacao": "Para Marx, na alienação o trabalhador não se reconhece no que produz, que pertence a outro. Solidariedade orgânica e fato social são de Durkheim; ação social é de Weber."
+  },
+  {
+   "id": "q30",
+   "tema": "cultura",
+   "texto": "Filmes, músicas e programas de televisão são produzidos em série, como mercadorias, seguindo fórmulas de sucesso que padronizam o gosto do público e estimulam o consumo.",
+   "fonte": "Texto escrito para este exercício, com base em Adorno e Horkheimer.",
+   "enunciado": "A crítica apresentada corresponde ao conceito de",
+   "alternativas": [
+    "relativismo cultural.",
+    "patrimônio imaterial.",
+    "democracia racial.",
+    "capital social.",
+    "indústria cultural."
+   ],
+   "correta": 4,
+   "explicacao": "Indústria cultural é o conceito da Escola de Frankfurt para a cultura produzida como mercadoria, que padroniza e entretém."
+  },
+  {
+   "id": "q31",
+   "tema": "desigualdade",
+   "texto": "Na década de 1950, pesquisas patrocinadas pela UNESCO procuravam no Brasil um exemplo de harmonia racial. Os resultados, porém, mostraram preconceito e grande desigualdade entre brancos e negros.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "Os resultados das pesquisas contribuíram para questionar",
+   "alternativas": [
+    "a industrialização do Sudeste.",
+    "o sistema de castas na Índia.",
+    "a imigração europeia no século XIX.",
+    "a existência de escravidão no período colonial.",
+    "o mito da democracia racial."
+   ],
+   "correta": 4,
+   "explicacao": "A ideia de que o Brasil era uma democracia racial foi criticada a partir dessas pesquisas, com sociólogos como Florestan Fernandes."
+  },
+  {
+   "id": "q32",
+   "tema": "globalizacao",
+   "texto": "Na Conferência de Bretton Woods (1944), os países aliados criaram o FMI e o Banco Mundial e definiram o dólar, ligado ao ouro, como moeda de referência internacional.",
+   "fonte": "Texto escrito para este exercício.",
+   "enunciado": "Essas decisões revelam",
+   "alternativas": [
+    "o declínio econômico dos Estados Unidos após a Segunda Guerra.",
+    "o fim do comércio internacional.",
+    "a construção de uma ordem econômica internacional liderada pelos Estados Unidos.",
+    "a criação da União Europeia.",
+    "a adoção do socialismo pelos países ocidentais."
+   ],
+   "correta": 2,
+   "explicacao": "Bretton Woods organizou a economia do pós-guerra em torno do dólar e de instituições que os EUA lideravam."
+  }
+ ]
+}

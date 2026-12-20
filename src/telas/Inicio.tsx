@@ -91,7 +91,8 @@ export function Inicio() {
               ))}
             </ol>
             <p className="nota-lateral">
-              Módulo {atual.numero} · {nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'}
+              Módulo {atual.numero} · {nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'} ·{' '}
+              <a href="#/templo" className="link-claro">ver o templo inteiro</a>
             </p>
           </div>
           <Templo situacao={sit} rotulo={`Templo do módulo ${atual.numero}`} />
@@ -165,6 +166,12 @@ export function Inicio() {
             {firmes} de {cartoes.length} cartões da trilha firmes · {estudadosTrilha} estudados
           </p>
         </section>
+
+        <a className="painel painel-faixa destaque-aulas" href="#/enem">
+          <span className="sobretitulo">ENEM · Ciências Humanas</span>
+          <strong className="titulo-modulo pequeno">Treinar para a prova</strong>
+          <span>Os temas que mais caem, ligados ao que você estuda aqui, e questões com cronômetro e caderno de erros.</span>
+        </a>
 
         <section className="painel">
           <span className="sobretitulo">Como funciona</span>
