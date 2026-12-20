@@ -2,10 +2,11 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
-  perguntasParaLembrar, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
+  perguntasParaLembrar, CARTOES_RELACOES, PRECOS, hojeNasRelacoes, ideias, type Preco, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData, quando,
   resumoPessoa, sugestoes, ultimaConversa, type Categoria, type Nota, type Pessoa,
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
+import { SessaoCartoes } from '../componentes/SessaoCartoes';
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
@@ -171,6 +172,16 @@ export function Relacoes() {
             </section>
           )}
           <Principios />
+          <section className="painel" aria-labelledby="t-treino">
+            <h2 id="t-treino" className="sobretitulo">Treinar até virar hábito</h2>
+            <SessaoCartoes
+              id="t-treino"
+              cartoes={CARTOES_RELACOES}
+              mostrarNiveis={false}
+              rotuloBotao="Estudar os cartões de Relações"
+            />
+            <p className="nota-lateral">Depois de estudados, eles voltam nas suas Revisões, como os cartões das aulas.</p>
+          </section>
         </div>
       </div>
     </div>
@@ -605,6 +616,80 @@ function Canais() {
   );
 }
 
+/** Cartão do Início: o que fazer hoje pelas suas relações. */
+export function HojeRelacoes() {
+  const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
+  useEffect(() => {
+    let vivo = true;
+    carregarPessoas().then((p) => vivo && setPessoas(p)).catch(() => vivo && setPessoas([]));
+    return () => { vivo = false; };
+  }, []);
+  if (!pessoas) return null;
+  const itens = hojeNasRelacoes(pessoas);
+  const rotulo = { data: 'Data', missao: 'Missão', contato: 'Contato' } as const;
+  return (
+    <section className="painel painel-faixa hoje-relacoes" aria-labelledby="hoje-rel">
+      <span className="sobretitulo" id="hoje-rel">Hoje nas Relações</span>
+      {itens.length === 0 ? (
+        <p className="nota-lateral">
+          {pessoas.length ? 'Nada pendente. Uma mensagem de “lembrei de você” nunca é demais.' : 'Crie a ficha de um amigo para receber lembretes aqui.'}{' '}
+          <a href="#/relacoes">Abrir Relações</a>
+        </p>
+      ) : (
+        <ul className="lista-hoje">
+          {itens.map((i, k) => (
+            <li key={k}>
+              <span className={`etiqueta-hoje ${i.tipo}`}>{rotulo[i.tipo]}</span>
+              <a href={`#/pessoa/${i.pessoa.id}`}>{i.texto}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
+function Ideias({ p }: { p: Pessoa }) {
+  const [preco, setPreco] = useState<Preco>(1);
+  const [tipo, setTipo] = useState<'todos' | 'presente' | 'programa'>('todos');
+  const lista = ideias(p).filter((i) => i.preco <= preco && (tipo === 'todos' || i.tipo === tipo));
+  return (
+    <section className="painel" aria-labelledby="t-ideias">
+      <h2 id="t-ideias" className="sobretitulo">Ideias de presente e programa</h2>
+      <p className="nota-lateral">Montadas a partir dos favoritos. O gesto vale mais que o preço (Flynn e Adams, 2009).</p>
+      <div className="filtros" role="group" aria-label="Até quanto gastar">
+        {PRECOS.map((x) => (
+          <button key={x.id} type="button" className={`filtro${preco === x.id ? ' ativo' : ''}`} aria-pressed={preco === x.id} onClick={() => setPreco(x.id)}>
+            {x.rotulo}
+          </button>
+        ))}
+      </div>
+      <div className="filtros" role="group" aria-label="Tipo de ideia">
+        {(['todos', 'presente', 'programa'] as const).map((t) => (
+          <button key={t} type="button" className={`filtro${tipo === t ? ' ativo' : ''}`} aria-pressed={tipo === t} onClick={() => setTipo(t)}>
+            {t === 'todos' ? 'Tudo' : t === 'presente' ? 'Presentes' : 'Programas'}
+          </button>
+        ))}
+      </div>
+      {lista.length === 0 ? (
+        <p className="nota-lateral">Nenhuma ideia com esse filtro. Anote mais favoritos para ter mais ideias.</p>
+      ) : (
+        <ul className="lista-ideias">
+          {lista.map((i) => (
+            <li key={i.texto}>
+              <span className="ideia-tipo">{i.tipo === 'presente' ? 'Presente' : 'Programa'} · {PRECOS[i.preco].rotulo.toLowerCase()}</span>
+              <span>{i.texto}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {p.evitar.length > 0 && (
+        <p className="nota-lateral aviso-evitar"><strong>Lembre de evitar:</strong> {p.evitar.map((n) => n.texto).join('; ')}.</p>
+      )}
+    </section>
+  );
+}
+
 function baixarFicha(p: Pessoa) {
   const url = URL.createObjectURL(new Blob([exportarFicha(p)], { type: 'application/json' }));
   const a = document.createElement('a');
@@ -715,6 +800,7 @@ export function PessoaTela({ id }: { id?: string }) {
               <ul>{DESCOBRIR_EVITAR.cuidados.map((q) => <li key={q}>{q}</li>)}</ul>
             </details>
           </section>
+          <Ideias p={p} />
           <Lembrar p={p} />
           <Datas p={p} salvar={salvar} />
         </div>

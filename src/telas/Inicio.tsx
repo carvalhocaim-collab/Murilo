@@ -3,6 +3,7 @@ import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Templo } from '../componentes/Templo';
 import { areaPorId } from '../conteudo/biblioteca';
 import { aulaSugerida } from './Aula';
+import { HojeRelacoes } from './Relacoes';
 import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
 import {
@@ -125,6 +126,8 @@ export function Inicio() {
             </span>
           </section>
         )}
+
+        <HojeRelacoes />
 
         <section className="painel" aria-labelledby="semanas">
           <span className="sobretitulo" id="semanas">

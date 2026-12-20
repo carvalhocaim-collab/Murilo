@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { diasAte, exportarFicha, iniciais, juntarFichas, lerFicha, novaPessoa, novoId, perguntasParaLembrar, progressoPlano, textoMissao, FASES, resumoPessoa, sugestoes } from '../src/dados/relacoes';
+import { diasAte, exportarFicha, iniciais, juntarFichas, lerFicha, novaPessoa, novoId, perguntasParaLembrar, progressoPlano, hojeNasRelacoes, ideias, CARTOES_RELACOES, textoMissao, FASES, resumoPessoa, sugestoes } from '../src/dados/relacoes';
 import { lerCopia } from '../src/dados/db';
 
 describe('relações', () => {
@@ -92,5 +92,32 @@ describe('relações', () => {
     const prog = progressoPlano(p);
     expect(prog.feitas).toBe(3);
     expect(prog.atual.id).toBe('escutar');
+  });
+
+  it('monta o cartão de hoje com data, missão e contato', () => {
+    const a = novaPessoa('Ana', '', 0);
+    a.datas.push({ id: novoId(), titulo: 'Aniversário', dia: '12-22' });
+    a.conversas.push({ id: novoId(), em: new Date(2026, 10, 1), plano: 'oi', reflexao: '' });
+    const itens = hojeNasRelacoes([a], hoje);
+    expect(itens.map((i) => i.tipo)).toEqual(['data', 'missao', 'contato']);
+    expect(itens[0].texto).toBe('Aniversário de Ana em 3 dias');
+    expect(hojeNasRelacoes([], hoje)).toEqual([]);
+  });
+
+  it('sugere presentes e programas a partir dos favoritos', () => {
+    const p = novaPessoa('Bia', '', 0);
+    p.favoritos.push({ id: novoId(), categoria: 'jogo', texto: 'RPG', em: hoje }, { id: novoId(), categoria: 'outro', texto: 'Cor favorita: lilás', em: hoje });
+    const l = ideias(p);
+    expect(l.some((i) => i.texto.includes('RPG') && i.tipo === 'programa' && i.preco === 0)).toBe(true);
+    expect(l.some((i) => i.texto.includes('lilás'))).toBe(true);
+    expect(l.some((i) => i.texto.includes('Bia'))).toBe(true);
+  });
+
+  it('cartões de relações têm ids únicos e entram nas revisões', async () => {
+    const ids = CARTOES_RELACOES.map((c) => c.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    const { cartaoPorId, ehCartaoDaTrilha } = await import('../src/conteudo');
+    expect(cartaoPorId.get('r.voz')?.modulo).toBe('relacoes');
+    expect(ehCartaoDaTrilha('r.voz')).toBe(false);
   });
 });

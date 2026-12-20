@@ -409,7 +409,7 @@ export const TOTAL_MISSOES = FASES.reduce((n, f) => n + f.missoes.length, 0);
 export function textoMissao(m: Missao, p: Pessoa) {
   const ordem: Categoria[] = ['filme', 'jogo', 'assunto', 'musica', 'esporte', 'lugar'];
   const favs = ordem.flatMap((c) => p.favoritos.filter((f) => f.categoria === c));
-  const fav = favs.length ? favs[(m.id.length + favs.length) % favs.length].texto.replace(/\s*\(.*\)$/, '') : 'algo que a pessoa curte';
+  const fav = favs.length ? favs[(m.id.length + favs.length) % favs.length].texto.replace(/\s*\([^)]*\)/g, '') : 'algo que a pessoa curte';
   return m.texto.replaceAll('{nome}', p.nome).replaceAll('{fav}', fav);
 }
 
@@ -419,3 +419,112 @@ export function progressoPlano(p: Pessoa) {
   const atual = fases.find((x) => x.feitas < x.fase.missoes.length)?.fase ?? FASES[FASES.length - 1];
   return { feitas: feitas.size, total: TOTAL_MISSOES, fases, atual };
 }
+
+// ---- Hoje nas Relações (cartão do Início) ----
+
+export type ItemHoje = { pessoa: Pessoa; texto: string; tipo: 'data' | 'missao' | 'contato' };
+
+/** Até três lembretes para hoje: datas próximas, a próxima missão do plano e quem está sem contato. */
+export function hojeNasRelacoes(pessoas: Pessoa[], hoje = new Date()): ItemHoje[] {
+  const itens: ItemHoje[] = [];
+  const datas = pessoas
+    .map((p) => ({ p, prox: proximaData(p, hoje) }))
+    .filter((x) => x.prox && x.prox.dias <= 14)
+    .sort((a, b) => a.prox!.dias - b.prox!.dias);
+  for (const { p, prox } of datas.slice(0, 2)) itens.push({ pessoa: p, tipo: 'data', texto: `${prox!.data.titulo} de ${p.nome} ${quando(prox!.dias)}` });
+
+  // a missão de quem está com o plano mais adiantado, sem terminar; senão, de quem foi anotado por último
+  const emAndamento = pessoas
+    .map((p) => ({ p, prog: progressoPlano(p) }))
+    .filter((x) => x.prog.feitas < x.prog.total)
+    .sort((a, b) => b.prog.feitas - a.prog.feitas || b.p.atualizadaEm.getTime() - a.p.atualizadaEm.getTime());
+  const alvo = emAndamento[0];
+  if (alvo) {
+    const feitas = new Set((alvo.p.missoes ?? []).map((m) => m.id));
+    const m = alvo.prog.atual.missoes.find((x) => !feitas.has(x.id));
+    if (m) itens.push({ pessoa: alvo.p, tipo: 'missao', texto: `${alvo.p.nome}: ${textoMissao(m, alvo.p)}` });
+  }
+  const sem = pessoas
+    .map((p) => ({ p, ult: ultimaConversa(p) }))
+    .filter((x) => x.ult && diasDesde(x.ult, hoje) >= 21)
+    .sort((a, b) => a.ult!.getTime() - b.ult!.getTime())[0];
+  if (sem) itens.push({ pessoa: sem.p, tipo: 'contato', texto: `Faz ${diasDesde(sem.ult!, hoje)} dias que você não registra conversa com ${sem.p.nome}` });
+  return itens.slice(0, 3);
+}
+
+// ---- Ideias de presente e programa ----
+
+export type Preco = 0 | 1 | 2;
+export const PRECOS: { id: Preco; rotulo: string }[] = [
+  { id: 0, rotulo: 'De graça' },
+  { id: 1, rotulo: 'Barato' },
+  { id: 2, rotulo: 'Pode gastar um pouco' },
+];
+export type Ideia = { texto: string; tipo: 'presente' | 'programa'; preco: Preco; de?: string };
+
+const limpar = (t: string) => t.replace(/\s*\([^)]*\)/g, '').replace(/^(gosta de|cor favorita:)\s*/i, '').trim();
+
+/** Ideias montadas a partir dos favoritos. Regras simples: cada tipo de favorito sugere alguns jeitos de usar. */
+export function ideias(p: Pessoa): Ideia[] {
+  const out: Ideia[] = [];
+  const add = (texto: string, tipo: Ideia['tipo'], preco: Preco, de?: string) => {
+    if (!out.some((i) => i.texto === texto)) out.push({ texto, tipo, preco, de });
+  };
+  for (const f of p.favoritos) {
+    const x = limpar(f.texto);
+    if (/em geral/i.test(x)) continue;
+    switch (f.categoria) {
+      case 'filme':
+        add(`Sessão de ${x} juntos, com pipoca`, 'programa', 0, x);
+        add(`Um chaveiro, adesivo ou pôster de ${x}`, 'presente', 1, x);
+        break;
+      case 'jogo':
+        add(`Uma noite de ${x} juntos, marcada com dia e hora`, 'programa', 0, x);
+        add(`Um item ou skin de ${x} que a pessoa queira`, 'presente', 2, x);
+        break;
+      case 'hobby':
+        add(`Fazer ${x.toLowerCase()} juntos uma tarde`, 'programa', 0, x);
+        add(`Material para ${x.toLowerCase()}`, 'presente', 1, x);
+        break;
+      case 'assunto':
+        add(`Um vídeo ou episódio sobre ${x} para assistirem e conversarem depois`, 'programa', 0, x);
+        add(`Um livro sobre ${x}`, 'presente', 2, x);
+        break;
+      case 'musica':
+        add(`Uma playlist feita por você com ${x}`, 'presente', 0, x);
+        break;
+      case 'comida':
+        add(`${x} num dia comum, sem motivo`, 'presente', 1, x);
+        break;
+      case 'lugar':
+        add(`Um passeio a ${x}`, 'programa', 1, x);
+        break;
+      case 'presente':
+        add(x, 'presente', 2, 'ideia anotada');
+        break;
+      case 'outro':
+        if (/cor/i.test(f.texto)) add(`Um cartão ou embrulho em ${x.toLowerCase()}`, 'presente', 0, x);
+        break;
+    }
+  }
+  add(`Uma carta à mão dizendo o que ${p.nome} significa para você, com exemplos`, 'presente', 0);
+  add('Uma foto de vocês impressa, com uma frase atrás', 'presente', 1);
+  return out;
+}
+
+// ---- Cartões de treino (entram nas revisões) ----
+
+export const CARTOES_RELACOES = [
+  { id: 'r.perguntar', frente: 'Para saber o que alguém pensa ou sente, o que funciona melhor: imaginar ou perguntar?', verso: 'Perguntar e ouvir. Imaginar o ponto de vista do outro quase não melhora o acerto (Eyal, Steffel e Epley, 2018).' },
+  { id: 'r.continuacao', frente: 'Que tipo de pergunta mais aumenta a simpatia numa conversa?', verso: 'A pergunta de continuação: a que segue o que a pessoa acabou de dizer (Huang e colegas, 2017).' },
+  { id: 'r.boa-noticia', frente: 'Alguém te conta uma boa notícia. Que resposta aproxima mais?', verso: 'Interesse ativo: perguntar detalhes e mostrar alegria. Um “legal” seco afasta (Gable e colegas, 2004).' },
+  { id: 'r.chamado', frente: 'O que é um “chamado” numa relação, e o que fazer com ele?', verso: 'Um pedido de atenção, como um “olha isso” ou um meme. Responder com interesse aproxima; ignorar afasta (Driver e Gottman, 2004).' },
+  { id: 'r.lembrei', frente: 'Quem recebe um “lembrei de você” gosta mais ou menos do que quem manda imagina?', verso: 'Mais. Subestimamos o efeito de procurar alguém, ainda mais de surpresa (Liu e colegas, 2022).' },
+  { id: 'r.elogio', frente: 'Por que elogiamos menos do que deveríamos?', verso: 'Subestimamos o quanto o elogio alegra e superestimamos o constrangimento (Zhao e Epley, 2021).' },
+  { id: 'r.horas', frente: 'Quanto tempo junto leva, mais ou menos, para virar amigo próximo?', verso: 'Mais de 200 horas, segundo Hall (2019). Conversar e se divertir contam mais que só estar no mesmo lugar.' },
+  { id: 'r.voz', frente: 'Texto, áudio, vídeo ou pessoalmente: qual aproxima mais?', verso: 'Pessoalmente, depois vídeo, depois áudio, por último texto (Sherman, Michikyan e Greenfield, 2013).' },
+  { id: 'r.ligacao', frente: 'Uma ligação costuma ser mais ou menos estranha do que tememos?', verso: 'Menos. E a voz cria mais ligação que o texto (Kumar e Epley, 2021).' },
+  { id: 'r.presente', frente: 'O preço do presente importa tanto quanto quem dá imagina?', verso: 'Não. Quem dá acha que caro gera mais gratidão; quem recebe quase não liga para o preço (Flynn e Adams, 2009).' },
+  { id: 'r.elogio-abstrato', frente: 'Como elogiar alguém com autoestima baixa para o elogio “colar”?', verso: 'Dizer por que aquilo importa para você e o que significa, não só o elogio solto (Marigold, Holmes e Ross, 2007).' },
+  { id: 'r.abrir', frente: 'Como a proximidade cresce numa conversa, segundo Aron (1997)?', verso: 'Quando os dois se abrem aos poucos, das perguntas leves às mais pessoais, e ambos respondem.' },
+].map((c) => ({ ...c, modulo: 'relacoes', nivel: 1 as const }));

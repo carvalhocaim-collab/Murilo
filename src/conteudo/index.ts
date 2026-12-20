@@ -1,6 +1,7 @@
 import dados from './trilha.json';
 import dadosAulas from './aulas.json';
 import dadosMundo from './mundo.json';
+import { CARTOES_RELACOES } from '../dados/relacoes';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -108,9 +109,9 @@ export const marcos = dadosMundo.marcos as Marco[];
 export const cartoesDePaises = paises.flatMap((p) => p.cartoes);
 
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map([...cartoes, ...cartoesDeAulas, ...cartoesDePaises].map((c) => [c.id, c]));
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...CARTOES_RELACOES].map((c) => [c.id, c]));
 /** Cartões da trilha (os que erguem o templo), sem os das aulas e dos países. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.');
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('r.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;

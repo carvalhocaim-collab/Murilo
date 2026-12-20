@@ -66,8 +66,10 @@ export function CartaoEstudo({
       ? `Mundo · ${pais.nome}`
       : modulo
         ? `Módulo ${modulo.numero} · ${modulo.titulo}`
-        : '';
-  const deClaude = !!(aula || pais);
+        : cartao.modulo === 'relacoes'
+          ? 'Relações'
+          : '';
+  const deClaude = !!(aula || pais || cartao.modulo === 'relacoes');
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {
@@ -84,7 +86,7 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        {pais ? 'História e geografia' : <>Nível {cartao.nivel} · {nivel.nome}</>}
+        {pais ? 'História e geografia' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
