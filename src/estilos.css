@@ -930,3 +930,36 @@ input[type='text'] {
 .mapa-ponto { fill: var(--destaque); stroke: var(--superficie); stroke-width: 2; }
 .mapa-rotulo { fill: var(--texto); font-size: 13px; font-weight: 600; font-family: var(--fonte-texto); }
 .leitura-apego .nota-lateral { font-size: 0.8rem; }
+
+/* ---- Mapa de capacidades ---- */
+.grade-capacidades { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 860px) { .grade-capacidades { grid-template-columns: 1fr; } }
+.area-cap { display: flex; flex-direction: column; gap: 8px; }
+.area-cap .titulo-secao { margin: 0; }
+.degraus-cap { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px; }
+.degrau-cap { display: flex; gap: 12px; align-items: flex-start; padding: 10px; border-radius: 10px; text-decoration: none; color: var(--texto); border: 1px solid var(--borda); background: var(--campo); }
+.degrau-cap:hover { border-color: var(--destaque); }
+.degrau-cap-numero { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--superficie-2); font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.1rem; }
+.degrau-cap-corpo { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.barra-cap { display: block; height: 8px; border-radius: 99px; background: var(--superficie-2); overflow: hidden; }
+.barra-cap > span { display: block; height: 100%; border-radius: 99px; background: var(--suave); }
+.situacao-comecando > span { background: var(--perigo); }
+.situacao-progredindo > span { background: var(--ouro); }
+.situacao-firme > span { background: #3f6b2a; }
+:root[data-tema='escuro'] .situacao-firme > span { background: #7fb35c; }
+@media (prefers-color-scheme: dark) { :root[data-tema='auto'] .situacao-firme > span { background: #7fb35c; } }
+.lista-evolucao { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px; }
+.lista-evolucao li { display: grid; grid-template-columns: 110px 1fr 70px; gap: 10px; align-items: center; font-size: 0.9rem; }
+.questao-cap { display: flex; flex-direction: column; gap: 12px; }
+.questao-cap progress { width: 100%; height: 6px; accent-color: var(--destaque); }
+.campo-numero { font-size: 1.4rem; padding: 10px 14px; max-width: 260px; border-radius: 10px; border: 1px solid var(--campo-borda); background: var(--campo); color: var(--texto); }
+.opcoes-cap { display: flex; flex-direction: column; gap: 8px; }
+.opcao-cap { text-align: left; min-height: 48px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--campo-borda); background: var(--campo); color: var(--texto); font: inherit; font-size: 1.05rem; cursor: pointer; }
+.opcao-cap.marcada { border-color: var(--destaque); box-shadow: inset 0 0 0 2px var(--destaque); }
+.opcao-cap.certa { border-color: #3f6b2a; box-shadow: inset 0 0 0 2px #3f6b2a; }
+.opcao-cap:disabled { cursor: default; }
+.retorno-cap { padding: 10px 14px; border-radius: 10px; line-height: 1.45; }
+.retorno-cap.acertou { background: rgb(63 107 42 / 0.15); border: 1px solid #3f6b2a; }
+.retorno-cap.errou { background: rgb(163 38 27 / 0.12); border: 1px solid var(--perigo); }
+.resultado-cap { display: flex; flex-direction: column; gap: 10px; }
+.erros-cap .nota-lateral { font-size: 0.85rem; }
