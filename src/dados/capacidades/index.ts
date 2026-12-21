@@ -4,17 +4,33 @@
 import type { CartaoConteudo } from '../../conteudo';
 import { MATEMATICA, lerNumero } from './matematica';
 import { PORTUGUES, QUESTOES_PORTUGUES } from './portugues';
+import { PORTUGUES_ENEM, QUESTOES_PORTUGUES_ENEM } from './portuguesEnem';
+import { MATEMATICA_ENEM } from './matematicaEnem';
+import { ESTUDO, QUESTOES_ESTUDO } from './estudo';
 import type { Habilidade, Questao, Rng } from './tipos';
 
 export type { Habilidade, Questao, Rng } from './tipos';
 export { lerNumero };
 
-export type AreaCap = { id: 'matematica' | 'portugues'; indice: number; nome: string; resumo: string; habilidades: Habilidade[] };
+export type AreaCap = {
+  id: 'matematica' | 'portugues' | 'estudo' | 'matematica-enem' | 'portugues-enem';
+  /** onde fica guardado (não muda) */
+  indice: number;
+  /** a matéria a que pertence: matematica, portugues ou estudo */
+  materia: 'matematica' | 'portugues' | 'estudo';
+  nome: string;
+  resumo: string;
+  habilidades: Habilidade[];
+};
 
 export const AREAS_CAP: AreaCap[] = [
-  { id: 'matematica', indice: 0, nome: 'Matemática básica', resumo: 'Das quatro operações às equações do 1º grau, em oito degraus.', habilidades: MATEMATICA },
-  { id: 'portugues', indice: 1, nome: 'Português: ortografia', resumo: 'Acento, letras que confundem, porquês, palavras parecidas e crase.', habilidades: PORTUGUES },
+  { id: 'matematica', indice: 0, materia: 'matematica', nome: 'Matemática básica', resumo: 'Das quatro operações às equações do 1º grau, em oito degraus.', habilidades: MATEMATICA },
+  { id: 'matematica-enem', indice: 3, materia: 'matematica', nome: 'Matemática do ENEM', resumo: 'Estatística, probabilidade, geometria, escalas, funções e juros: o que mais cai na prova.', habilidades: MATEMATICA_ENEM },
+  { id: 'portugues', indice: 1, materia: 'portugues', nome: 'Português: ortografia', resumo: 'Acento, letras que confundem, porquês, palavras parecidas e crase.', habilidades: PORTUGUES },
+  { id: 'portugues-enem', indice: 4, materia: 'portugues', nome: 'Português do ENEM: leitura e linguagem', resumo: 'Inferência, gêneros, funções e figuras de linguagem, variação, coesão, concordância e literatura.', habilidades: PORTUGUES_ENEM },
+  { id: 'estudo', indice: 2, materia: 'estudo', nome: 'Como estudar', resumo: 'Estudar do jeito que funciona, ler texto difícil, achar a ideia principal, resumir, argumentar e escrever um parágrafo.', habilidades: ESTUDO },
 ];
+export const areasDaMateria = (materia: string) => AREAS_CAP.filter((a) => a.materia === materia);
 
 export const MODULO_CAP = 'capacidades';
 export const areaCapPorId = new Map(AREAS_CAP.map((a) => [a.id, a]));
@@ -136,7 +152,7 @@ export function evolucao(area: AreaCap, sessoes: SessaoDatada[]) {
 // ---- Erros de português viram cartões nas revisões ----
 
 export const prefixoCartaoCap = 'c.';
-export const CARTOES_CAP: CartaoConteudo[] = QUESTOES_PORTUGUES.map((q) => ({
+export const CARTOES_CAP: CartaoConteudo[] = [...QUESTOES_PORTUGUES, ...QUESTOES_PORTUGUES_ENEM, ...QUESTOES_ESTUDO].map((q) => ({
   id: `c.${q.id}`,
   modulo: MODULO_CAP,
   nivel: 1,
@@ -158,6 +174,17 @@ export function planoDoDia(area: AreaCap, mapa: Estimativa[], r: Rng) {
   const anteriores = area.habilidades.slice(0, i);
   const revisao = anteriores.length ? anteriores[Math.floor(r() * anteriores.length)] : undefined;
   return { atual, revisao };
+}
+
+/**
+ * As áreas do treino do dia: uma de matemática e uma de português. Em cada matéria, a primeira área
+ * que ainda tem degrau por firmar (o básico antes do ENEM).
+ */
+export function areasDoDia<T extends { area: AreaCap; mapa: Estimativa[] }>(todas: T[]): T[] {
+  return (['matematica', 'portugues'] as const).map((m) => {
+    const da = todas.filter((x) => x.area.materia === m);
+    return da.find((x) => proximoDegrau(x.area, x.mapa)) ?? da[da.length - 1];
+  });
 }
 
 /**

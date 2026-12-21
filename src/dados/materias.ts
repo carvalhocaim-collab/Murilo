@@ -14,8 +14,8 @@ export type Materia = {
   tipo: TipoMateria;
   /** frase curta do que se aprende */
   resumo: string;
-  /** índice da área em Capacidades, para as matérias de capacidade */
-  indiceCap?: number;
+  /** índices das áreas em Capacidades, para as matérias de capacidade */
+  indicesCap?: number[];
   /** entra no rodízio da lição do dia */
   rodizio: boolean;
 };
@@ -28,9 +28,9 @@ export const MATERIAS: Materia[] = [
   { id: 'economia', nome: 'Economia', tipo: 'aulas', rodizio: true, resumo: 'Mercado, trabalho, dinheiro, desenvolvimento e escolhas.' },
   { id: 'ciencias', nome: 'Ciências', tipo: 'aulas', rodizio: true, resumo: 'Como a ciência descobre, testa e se corrige.' },
   { id: 'filosofia', nome: 'Filosofia', tipo: 'aulas', rodizio: true, resumo: 'As grandes perguntas e os argumentos que a tradição deu a elas.' },
-  { id: 'matematica', nome: 'Matemática', tipo: 'capacidade', indiceCap: 0, rodizio: false, resumo: 'Do básico à matemática do ENEM, em degraus curtos com exercícios.' },
-  { id: 'portugues', nome: 'Português', tipo: 'capacidade', indiceCap: 1, rodizio: false, resumo: 'Ortografia, leitura e interpretação, linguagem e gramática que caem na prova.' },
-  { id: 'estudo', nome: 'Como estudar', tipo: 'capacidade', indiceCap: 2, rodizio: false, resumo: 'Ler texto difícil, resumir, argumentar e escrever um parágrafo. Serve para todas as outras.' },
+  { id: 'matematica', nome: 'Matemática', tipo: 'capacidade', indicesCap: [0, 3], rodizio: false, resumo: 'Do básico à matemática do ENEM, em degraus curtos com exercícios.' },
+  { id: 'portugues', nome: 'Português', tipo: 'capacidade', indicesCap: [1, 4], rodizio: false, resumo: 'Ortografia, leitura e interpretação, linguagem e gramática que caem na prova.' },
+  { id: 'estudo', nome: 'Como estudar', tipo: 'capacidade', indicesCap: [2], rodizio: false, resumo: 'Ler texto difícil, resumir, argumentar e escrever um parágrafo. Serve para todas as outras.' },
   { id: 'rascunho', nome: 'Filosofia do Rascunho', tipo: 'rascunho', rodizio: true, resumo: 'A sua filosofia: os módulos do Templo e a área do Rascunho.' },
 ];
 export const materiaPorId = new Map(MATERIAS.map((m) => [m.id, m]));
@@ -53,7 +53,7 @@ export function materiaDoCartao(id: string): string | undefined {
 }
 
 const MODULOS_RASCUNHO_ESCRITA = new Set(['rascunho', 'decisao']);
-const INDICE_CAP = new Map(MATERIAS.filter((m) => m.indiceCap !== undefined).map((m) => [m.indiceCap!, m.id]));
+const INDICE_CAP = new Map(MATERIAS.flatMap((m) => (m.indicesCap ?? []).map((i) => [i, m.id] as const)));
 
 /** A que matéria pertence um texto salvo. */
 export function materiaDaEscrita(e: Escrita): string | undefined {

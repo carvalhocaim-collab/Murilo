@@ -29,14 +29,13 @@ function NivelAulas({ id }: { id: string }) {
   return <>{n === 0 ? 'Escada: começando' : `Degrau ${n} de 5 · ${NIVEIS[n - 1].nome}`}</>;
 }
 
-function NivelCap({ indice }: { indice: number }) {
-  const area = AREAS_CAP.find((a) => a.indice === indice);
-  if (!area) return <>Em breve</>;
-  return <NivelCapArea area={area} />;
+function NivelCap({ indices }: { indices: number[] }) {
+  const areas = AREAS_CAP.filter((a) => indices.includes(a.indice));
+  return <>{areas.map((a, i) => <NivelCapArea key={a.id} area={a} primeiro={i === 0} />)} degraus firmes</>;
 }
-function NivelCapArea({ area }: { area: (typeof AREAS_CAP)[number] }) {
+function NivelCapArea({ area, primeiro }: { area: (typeof AREAS_CAP)[number]; primeiro: boolean }) {
   const { firmes, total } = useFirmesCap(area);
-  return <>{firmes} de {total} degraus firmes</>;
+  return <>{primeiro ? '' : ' + '}{firmes}/{total}</>;
 }
 
 function NivelRascunho() {
@@ -48,7 +47,7 @@ function NivelRascunho() {
 
 export function NivelMateria({ m }: { m: Materia }) {
   if (m.tipo === 'aulas') return <NivelAulas id={m.id} />;
-  if (m.tipo === 'capacidade') return <NivelCap indice={m.indiceCap!} />;
+  if (m.tipo === 'capacidade') return <NivelCap indices={m.indicesCap!} />;
   return <NivelRascunho />;
 }
 
@@ -218,11 +217,11 @@ function MateriaAulas({ m }: { m: Materia }) {
 }
 
 function MateriaCap({ m }: { m: Materia }) {
-  const area = AREAS_CAP.find((a) => a.indice === m.indiceCap);
+  const areas = AREAS_CAP.filter((a) => m.indicesCap!.includes(a.indice));
   return (
     <>
-      <p className="acoes"><a className="botao" href="#/capacidades/hoje">Fazer o treino do dia (5 min)</a></p>
-      {area ? <PainelArea area={area} /> : <p className="nota-lateral">Esta trilha chega em breve.</p>}
+      {m.id !== 'estudo' && <p className="acoes"><a className="botao" href="#/capacidades/hoje">Fazer o treino do dia (5 min)</a></p>}
+      <div className="grade-capacidades">{areas.map((a) => <PainelArea key={a.id} area={a} />)}</div>
       {m.id === 'portugues' && (
         <section className="painel">
           <h2 className="titulo-secao">Escrever</h2>

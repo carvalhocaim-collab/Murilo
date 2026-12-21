@@ -2,7 +2,7 @@ import { useMemo, useRef, useState, type FormEvent } from 'react';
 import { useEstado } from '../dados/estado';
 import { Rating } from '../dados/srs';
 import {
-  AREAS_CAP, MODULO_CAP, areaDaHabilidade, diasSeguidos, montarDiario, planoDoDia, treinouHoje, POR_HABILIDADE_NO_TESTE, SITUACOES, TAMANHO_TREINO, areaCapPorId, cartaoDaQuestao, confere, evolucao,
+  AREAS_CAP, MODULO_CAP, areaDaHabilidade, areasDoDia, diasSeguidos, montarDiario, planoDoDia, treinouHoje, POR_HABILIDADE_NO_TESTE, SITUACOES, TAMANHO_TREINO, areaCapPorId, cartaoDaQuestao, confere, evolucao,
   lerSessao, mapaDaArea, montarTeste, proximoDegrau, questoesDe, sorteio,
   type AreaCap, type Estimativa, type Habilidade, type Questao, type Resposta, type SessaoDatada,
 } from '../dados/capacidades';
@@ -358,13 +358,13 @@ export function TreinoDoDia() {
   const [rodada, setRodada] = useState(0);
   const datas = useTreinosDoDia();
   const sequencia = diasSeguidos(datas);
-  const areas = AREAS_CAP.map((area) => {
+  const areas = areasDoDia(AREAS_CAP.map((area) => {
     const sessoes = versoes(MODULO_CAP, 'questionario', area.indice)
       .map((e) => ({ em: e.em, s: lerSessao(e.texto) }))
       .filter((x) => x.s)
       .map((x) => ({ ...x.s!, em: x.em }));
     return { area, mapa: mapaDaArea(area, sessoes) };
-  });
+  }));
   const semente = useMemo(() => Date.now(), [rodada]); // eslint-disable-line react-hooks/exhaustive-deps
   const planos = areas.map(({ area, mapa }) => ({ area, ...planoDoDia(area, mapa, sorteio(semente)) }));
   return (
