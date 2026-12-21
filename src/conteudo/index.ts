@@ -5,6 +5,7 @@ import { CARTOES_RELACOES } from '../dados/relacoes';
 import type { Selo } from '../dados/evidencia';
 import { CARTOES_PSI, MODULO_PSI } from '../dados/psicologiaRelacoes';
 import { CARTOES_CAP, MODULO_CAP } from '../dados/capacidades';
+import { CARTOES_LINGUAS, ehFraseMinha } from '../dados/linguas';
 import dadosEnem from './enem.json';
 
 export type Rotulado = { rotulo: string; texto: string };
@@ -134,9 +135,9 @@ export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.incl
 export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
 
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_PSI, ...CARTOES_CAP].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas e de Relações. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.') && !id.startsWith('c.');
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Relações, de Capacidades e de Línguas. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
@@ -157,7 +158,7 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
-  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP;
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP || (c.modulo.startsWith('lingua:') && !ehFraseMinha(c.id));
 
 // ---- ENEM ----
 

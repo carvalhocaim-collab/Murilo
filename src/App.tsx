@@ -1,6 +1,8 @@
-import { lazy, Suspense, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Coruja, Meandro } from './componentes/Templo';
+import { cartaoPorId } from './conteudo';
 import { soNaMemoria } from './dados/db';
+import { registrarFrasesMinhas } from './dados/linguas';
 import { useEstado } from './dados/estado';
 import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
@@ -10,6 +12,7 @@ import { Marcos, PaisTela } from './telas/Mundo';
 
 const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
+const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
@@ -34,12 +37,15 @@ const ICONES: Record<string, ReactNode> = {
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
   mundo: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.6 3.5 5.6 3.5 9s-1 6.4-3.5 9c-2.5-2.6-3.5-5.6-3.5-9s1-6.4 3.5-9z" />,
+  linguas: <path d="M4 5h16v11H10l-5 4v-4H4zM9 13l3-6 3 6M10 11h4" />,
   enem: <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h4M15.5 15.5l1.5 1.5 3-3" />,
   relacoes: <path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 11a3 3 0 1 0 0-6M17.5 14a5.5 5.5 0 0 1 4 6" />,
   rascunho: <path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4M4 20l3-1" />,
   biblioteca: <path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.8-1 3.2 15.4-3.8 1z" />,
   coruja: <path d="M5 5l3 3h8l3-3v9a7 7 0 0 1-14 0zM9.5 12.5h.01M14.5 12.5h.01M11 16l1 1.5 1-1.5" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
+  mais: <path d="M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z" />,
+  capacidades: <path d="M4 19h16M6 16l4-5 3 3 5-7M15 7h3v3" />,
 };
 
 function Icone({ nome }: { nome: string }) {
@@ -51,8 +57,10 @@ function Icone({ nome }: { nome: string }) {
 }
 
 export function App() {
-  const { pronto, estados, exerciciosFeitos } = useEstado();
+  const { pronto, estados, exerciciosFeitos, escritas } = useEstado();
   const partes = useRota();
+  // As frases que você guardou em Línguas viram cartões: entram no mapa antes de qualquer tela abrir.
+  useMemo(() => registrarFrasesMinhas(escritas, cartaoPorId), [escritas]);
 
   if (!pronto) {
     return (
@@ -123,6 +131,13 @@ export function App() {
       else tela = <NaoEncontrado />;
       break;
     }
+    case 'linguas':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo Línguas…</div>}>
+          <Linguas partes={partes} />
+        </Suspense>
+      );
+      break;
     case 'personagens':
       tela = <Personagens />;
       ativa = 'mundo';
@@ -179,19 +194,22 @@ export function App() {
       tela = <NaoEncontrado />;
   }
 
-  const itens = [
-    { id: 'inicio', rotulo: 'Início', href: '#/' },
-    { id: 'templo', rotulo: 'Templo', href: '#/templo', soComputador: true },
-    { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}` },
-    { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas },
+  // Principais: sempre à vista. Os outros ficam em "Mais" (gaveta no celular, lista no computador).
+  const itens: ItemMenu[] = [
+    { id: 'inicio', rotulo: 'Início', href: '#/', principal: true },
+    { id: 'templo', rotulo: 'Templo', href: '#/templo', principal: true },
+    { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}`, principal: true },
+    { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas, principal: true },
+    { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', computador: true },
+    { id: 'rascunho', rotulo: 'Rascunho', href: '#/rascunho', computador: true },
+    { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca', computador: true },
     { id: 'enem', rotulo: 'ENEM', href: '#/enem' },
+    { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
-    { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes' },
-    { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca' },
-    { id: 'rascunho', rotulo: 'Rascunho', href: '#/rascunho', soComputador: true },
-    { id: 'coruja', rotulo: 'Coruja', href: '#/coruja', soComputador: true },
-    { id: 'metodo', rotulo: 'Método', href: '#/metodo', soComputador: true },
-    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', soComputador: true },
+    { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
+    { id: 'capacidades', rotulo: 'Capacidades', href: '#/capacidades' },
+    { id: 'metodo', rotulo: 'Método', href: '#/metodo' },
+    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
   ];
 
   return (
@@ -208,16 +226,16 @@ export function App() {
             </span>
           </a>
           <nav aria-label="Menu principal" className="menu-topo">
-            {itens.map((i) => (
-              <a key={i.id} href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
-                {i.rotulo}
-                {!!i.contador && <span className="contador" aria-label={`, ${i.contador} vencidas`}>{i.contador}</span>}
-              </a>
-            ))}
+            {itens
+              .filter((i) => i.principal || i.computador)
+              .map((i) => (
+                <a key={i.id} href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
+                  {i.rotulo}
+                  {!!i.contador && <span className="contador" aria-label={`, ${i.contador} vencidas`}>{i.contador}</span>}
+                </a>
+              ))}
+            <MenuMais itens={itens.filter((i) => !i.principal && !i.computador)} ativa={ativa} lugar="topo" />
           </nav>
-          <a href="#/ajustes" className="engrenagem" aria-label="Ajustes">
-            <Icone nome="ajustes" />
-          </a>
         </div>
         <Meandro />
       </header>
@@ -231,7 +249,7 @@ export function App() {
       </main>
       <nav aria-label="Menu" className="menu-baixo">
         {itens
-          .filter((i) => !i.soComputador)
+          .filter((i) => i.principal)
           .map((i) => (
             <a key={i.id} href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
               <span className="icone-menu">
@@ -241,7 +259,77 @@ export function App() {
               {i.rotulo}
             </a>
           ))}
+        <MenuMais itens={itens.filter((i) => !i.principal)} ativa={ativa} lugar="baixo" />
       </nav>
     </>
+  );
+}
+
+type ItemMenu = { id: string; rotulo: string; href: string; contador?: number; principal?: boolean; computador?: boolean };
+
+/** Botão "Mais": abre a gaveta (celular) ou a lista (computador) com as outras áreas. */
+function MenuMais({ itens, ativa, lugar }: { itens: ItemMenu[]; ativa: string; lugar: 'topo' | 'baixo' }) {
+  const [aberto, setAberto] = useState(false);
+  const botao = useRef<HTMLButtonElement>(null);
+  const painel = useRef<HTMLDivElement>(null);
+  const dentro = itens.some((i) => i.id === ativa);
+
+  useEffect(() => {
+    const fechar = () => setAberto(false);
+    window.addEventListener('hashchange', fechar);
+    return () => window.removeEventListener('hashchange', fechar);
+  }, []);
+  useEffect(() => {
+    if (aberto) painel.current?.querySelector('a')?.focus();
+  }, [aberto]);
+
+  const idPainel = `mais-${lugar}`;
+  return (
+    <div className={`mais mais-${lugar}`}>
+      <button
+        ref={botao}
+        type="button"
+        className="mais-botao"
+        aria-expanded={aberto}
+        aria-controls={idPainel}
+        aria-current={dentro ? 'page' : undefined}
+        onClick={() => setAberto((a) => !a)}
+      >
+        {lugar === 'baixo' && (
+          <span className="icone-menu">
+            <Icone nome="mais" />
+          </span>
+        )}
+        Mais
+      </button>
+      {aberto && (
+        <>
+          {lugar === 'baixo' && <div className="mais-veu" aria-hidden="true" onClick={() => setAberto(false)} />}
+          <div
+            id={idPainel}
+            ref={painel}
+            className="mais-painel"
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') {
+                setAberto(false);
+                botao.current?.focus();
+              }
+            }}
+          >
+            {lugar === 'baixo' && <span className="sobretitulo">Todas as áreas</span>}
+            <ul>
+              {itens.map((i) => (
+                <li key={i.id}>
+                  <a href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
+                    <Icone nome={i.id} />
+                    {i.rotulo}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </>
+      )}
+    </div>
   );
 }

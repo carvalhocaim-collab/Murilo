@@ -26,7 +26,7 @@ export function Trilha() {
                 const iniciado = sit.some((s) => s.introduzidos > 0);
                 return (
                   <li key={m.id}>
-                    <a className="cartao-modulo" href={`#/modulo/${m.id}`}>
+                    <a className={iniciado ? 'cartao-modulo erguendo' : 'cartao-modulo'} href={`#/modulo/${m.id}`}>
                       <Templo situacao={sit} compacto />
                       <span className="sobretitulo">
                         Módulo {m.numero} · Livro {m.livro}
@@ -34,7 +34,14 @@ export function Trilha() {
                       <strong className="titulo-modulo pequeno">{m.titulo}</strong>
                       <span className="pergunta-curta">{m.perguntaCurta}</span>
                       <span className="nota-lateral">
-                        {n > 0 ? `Erguido até: ${NIVEIS[n - 1].nome}` : iniciado ? 'Em construção' : 'Não iniciado'}
+                        {n > 0 ? `Erguido até: ${NIVEIS[n - 1].nome}` : iniciado ? 'Em construção' : 'Não iniciado'} · {n} de 5 partes
+                      </span>
+                      <span className="niveis-mini" aria-hidden="true">
+                        {sit.map((s) => (
+                          <span key={s.nivel} className={s.liberado ? '' : 'fechado'}>
+                            {s.liberado && <i style={{ width: `${Math.round(s.progresso * 100)}%` }} />}
+                          </span>
+                        ))}
                       </span>
                     </a>
                   </li>

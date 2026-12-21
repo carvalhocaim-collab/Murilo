@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { AvisoConferido } from '../componentes/AvisoConferido';
 import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, temasDoMarco, type Marco, type Pessoa } from '../conteudo';
@@ -293,22 +294,36 @@ export function PaisTela({ id }: { id: string }) {
 /** Lista dos países com página, por continente: alternativa ao mapa e atalho no celular. */
 export function ListaPaises() {
   const continentes = [...new Set(paises.map((p) => p.continente))].sort((a, b) => a.localeCompare(b, 'pt'));
+  const [filtro, setFiltro] = useState<string | null>(null);
+  const lista = continentes.filter((c) => !filtro || c === filtro);
   return (
-    <div className="lista-paises">
-      {continentes.map((c) => (
-        <div key={c}>
-          <h3>{c}</h3>
-          <ul>
-            {paises
-              .filter((p) => p.continente === c)
-              .map((p) => (
-                <li key={p.id}>
-                  <a href={`#/pais/${p.id}`}>{p.nome}</a>
-                </li>
-              ))}
-          </ul>
-        </div>
-      ))}
+    <div className="lista-paises-caixa">
+      <nav className="filtro-areas" aria-label="Filtrar por continente">
+        <button type="button" aria-pressed={filtro === null} onClick={() => setFiltro(null)}>
+          Todos
+        </button>
+        {continentes.map((c) => (
+          <button key={c} type="button" aria-pressed={filtro === c} onClick={() => setFiltro(c)}>
+            {c}
+          </button>
+        ))}
+      </nav>
+      <div className="lista-paises">
+        {lista.map((c) => (
+          <div key={c}>
+            <h3>{c}</h3>
+            <ul>
+              {paises
+                .filter((p) => p.continente === c)
+                .map((p) => (
+                  <li key={p.id}>
+                    <a href={`#/pais/${p.id}`}>{p.nome}</a>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

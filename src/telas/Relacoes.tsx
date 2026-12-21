@@ -8,7 +8,7 @@ import {
 import { NaoEncontrado } from './Modulo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { FonteComSelo, LegendaSelos } from '../componentes/Selo';
-import { Meandro } from '../componentes/Templo';
+import { Meandro, Vazio } from '../componentes/Templo';
 import { ideiaRetomar } from '../dados/assistente';
 import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
 import { Conselheiro, GuiaVinculo } from './RelacoesIA';
@@ -138,7 +138,9 @@ export function Relacoes() {
         <section className="painel" aria-labelledby="t-pessoas">
           <h2 id="t-pessoas" className="sobretitulo">Pessoas</h2>
           {ordenadas.length === 0 ? (
-            <p>Ainda não há ninguém aqui. Comece por quem você mais quer cuidar agora.</p>
+            <Vazio desenho="coluna" titulo="Ninguém por aqui ainda">
+              <p className="nota-lateral">Comece por quem você mais quer cuidar agora: preencha o nome logo abaixo.</p>
+            </Vazio>
           ) : (
             <>
               <div className="filtros areas" role="group" aria-label="Áreas">

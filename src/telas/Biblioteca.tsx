@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { areaPorId, areas, comecarSemana, dialogos, introBiblioteca, livroPorId, planoAnual, type Livro } from '../conteudo/biblioteca';
 import { NIVEIS } from '../conteudo';
 import { Escrita } from '../componentes/Escrita';
@@ -5,7 +6,7 @@ import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
 import { aulas, marcos, paises, pessoas } from '../conteudo';
-import { aulasDaArea, AulasDaFicha } from './Aula';
+import { aulaSugerida, aulasDaArea, AulasDaFicha } from './Aula';
 import { Templo } from '../componentes/Templo';
 import { COMO_SUBIR, ESCRITA_AUTORIA, ESCRITA_CRITICA, aulasDe, degrauAtual, escadaDaArea, moduloDaArea } from '../dados/escada';
 
@@ -148,7 +149,9 @@ function LinhaLivro({ l }: { l: Livro }) {
 }
 
 export function Biblioteca() {
-  const { leituras } = useEstado();
+  const { leituras, estados } = useEstado();
+  const sugestao = aulaSugerida((id) => estados.has(id));
+  const [aba, setAba] = useState<'areas' | 'plano' | 'dialogos' | 'como'>('areas');
   const lendo = [...leituras.values()].filter((l) => l.estado === 'lendo').map((l) => livroPorId.get(l.id)).filter(Boolean);
   return (
     <div className="pagina">
@@ -158,6 +161,30 @@ export function Biblioteca() {
         <p className="subtitulo">{introBiblioteca[0]}</p>
       </header>
 
+      <nav className="filtro-areas abas-biblioteca" aria-label="Partes da Biblioteca">
+        {([
+          ['areas', 'Áreas e aulas'],
+          ['plano', 'Plano de 12 meses'],
+          ['dialogos', 'Diálogos do Rascunho'],
+          ['como', 'Como usar'],
+        ] as const).map(([id, nome]) => (
+          <button key={id} type="button" aria-pressed={aba === id} onClick={() => setAba(id)}>
+            {nome}
+          </button>
+        ))}
+      </nav>
+
+      {aba === 'areas' && (
+        <>
+      {sugestao && (
+        <a className="painel painel-escuro aula-sugerida" href={`#/aula/${sugestao.aula.id}`}>
+          <span className="sobretitulo">
+            {sugestao.continuar ? 'Continuar a aula' : 'Próxima aula'} · {areaPorId.get(sugestao.aula.area)?.nome}
+          </span>
+          <strong className="titulo-modulo pequeno">{sugestao.aula.nome}</strong>
+          <span className="marco-pergunta">{sugestao.aula.pergunta}</span>
+        </a>
+      )}
       {lendo.length > 0 && (
         <section className="painel painel-faixa">
           <span className="sobretitulo">Lendo agora</span>
@@ -220,6 +247,9 @@ export function Biblioteca() {
         <ul className="lista">{comecarSemana.map((t, i) => <li key={i}>{t}</li>)}</ul>
       </section>
 
+        </>
+      )}
+      {aba === 'plano' && (
       <section className="painel">
         <h2 className="titulo-secao">Plano de 12 meses</h2>
         <p className="nota-lateral">Níveis 1 a 3 das sete áreas em um ano, com 30 a 45 minutos de leitura por dia.</p>
@@ -234,7 +264,8 @@ export function Biblioteca() {
           ))}
         </ol>
       </section>
-
+      )}
+      {aba === 'dialogos' && (
       <section className="painel">
         <h2 className="titulo-secao">Diálogos do Rascunho</h2>
         <p className="nota-lateral">Cada conceito seu ao lado dos pensadores com quem ele precisa conversar.</p>
@@ -249,11 +280,13 @@ export function Biblioteca() {
           ))}
         </dl>
       </section>
-
+      )}
+      {aba === 'como' && (
       <section className="painel">
         <h2 className="titulo-secao">Como usar a Biblioteca</h2>
         <Blocos linhas={introBiblioteca.slice(1)} />
       </section>
+      )}
     </div>
   );
 }
