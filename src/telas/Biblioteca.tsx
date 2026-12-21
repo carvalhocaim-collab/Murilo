@@ -6,7 +6,7 @@ import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
 import { aulas, marcos, paises, pessoas } from '../conteudo';
-import { aulasDaArea, AulasDaFicha } from './Aula';
+import { aulaSugerida, aulasDaArea, AulasDaFicha } from './Aula';
 import { Templo } from '../componentes/Templo';
 import { COMO_SUBIR, ESCRITA_AUTORIA, ESCRITA_CRITICA, aulasDe, degrauAtual, escadaDaArea, moduloDaArea } from '../dados/escada';
 
@@ -149,7 +149,8 @@ function LinhaLivro({ l }: { l: Livro }) {
 }
 
 export function Biblioteca() {
-  const { leituras } = useEstado();
+  const { leituras, estados } = useEstado();
+  const sugestao = aulaSugerida((id) => estados.has(id));
   const [aba, setAba] = useState<'areas' | 'plano' | 'dialogos' | 'como'>('areas');
   const lendo = [...leituras.values()].filter((l) => l.estado === 'lendo').map((l) => livroPorId.get(l.id)).filter(Boolean);
   return (
@@ -175,6 +176,15 @@ export function Biblioteca() {
 
       {aba === 'areas' && (
         <>
+      {sugestao && (
+        <a className="painel painel-escuro aula-sugerida" href={`#/aula/${sugestao.aula.id}`}>
+          <span className="sobretitulo">
+            {sugestao.continuar ? 'Continuar a aula' : 'Próxima aula'} · {areaPorId.get(sugestao.aula.area)?.nome}
+          </span>
+          <strong className="titulo-modulo pequeno">{sugestao.aula.nome}</strong>
+          <span className="marco-pergunta">{sugestao.aula.pergunta}</span>
+        </a>
+      )}
       {lendo.length > 0 && (
         <section className="painel painel-faixa">
           <span className="sobretitulo">Lendo agora</span>

@@ -1,6 +1,8 @@
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Coruja, Meandro } from './componentes/Templo';
+import { cartaoPorId } from './conteudo';
 import { soNaMemoria } from './dados/db';
+import { registrarFrasesMinhas } from './dados/linguas';
 import { useEstado } from './dados/estado';
 import { filaRevisoes, moduloAtual } from './dados/srs';
 import { useRota } from './rota';
@@ -10,6 +12,7 @@ import { Marcos, PaisTela } from './telas/Mundo';
 
 const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
+const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { Inicio } from './telas/Inicio';
@@ -34,6 +37,7 @@ const ICONES: Record<string, ReactNode> = {
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
   mundo: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.6 3.5 5.6 3.5 9s-1 6.4-3.5 9c-2.5-2.6-3.5-5.6-3.5-9s1-6.4 3.5-9z" />,
+  linguas: <path d="M4 5h16v11H10l-5 4v-4H4zM9 13l3-6 3 6M10 11h4" />,
   enem: <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h4M15.5 15.5l1.5 1.5 3-3" />,
   relacoes: <path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 11a3 3 0 1 0 0-6M17.5 14a5.5 5.5 0 0 1 4 6" />,
   rascunho: <path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4M4 20l3-1" />,
@@ -53,8 +57,10 @@ function Icone({ nome }: { nome: string }) {
 }
 
 export function App() {
-  const { pronto, estados, exerciciosFeitos } = useEstado();
+  const { pronto, estados, exerciciosFeitos, escritas } = useEstado();
   const partes = useRota();
+  // As frases que você guardou em Línguas viram cartões: entram no mapa antes de qualquer tela abrir.
+  useMemo(() => registrarFrasesMinhas(escritas, cartaoPorId), [escritas]);
 
   if (!pronto) {
     return (
@@ -125,6 +131,13 @@ export function App() {
       else tela = <NaoEncontrado />;
       break;
     }
+    case 'linguas':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo Línguas…</div>}>
+          <Linguas partes={partes} />
+        </Suspense>
+      );
+      break;
     case 'personagens':
       tela = <Personagens />;
       ativa = 'mundo';
@@ -191,6 +204,7 @@ export function App() {
     { id: 'rascunho', rotulo: 'Rascunho', href: '#/rascunho', computador: true },
     { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca', computador: true },
     { id: 'enem', rotulo: 'ENEM', href: '#/enem' },
+    { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
     { id: 'capacidades', rotulo: 'Capacidades', href: '#/capacidades' },

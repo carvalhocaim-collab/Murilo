@@ -1347,3 +1347,55 @@ input[type='text'] {
   .licao-lado { position: static; }
   .licao-lado .painel-escuro { display: none; }
 }
+
+/* ================= Simplificação (dez/2026, 2ª rodada) ================= */
+
+/* O friso grego fica só no topo do app: os cartões perdem as bordas de meandro. */
+.painel-faixa::before { display: none; }
+.titulo-secao.ornado::after, .titulo-etapa::after { display: none; }
+.sobretitulo::before { content: none; }
+
+/* Rótulos em letra normal, sem maiúsculas espaçadas: lê-se de uma vez. */
+.sobretitulo, .titulo-etapa span, .plano-meses .mes, .lista-paises h3, .ficha-pais dt {
+  font-family: var(--fonte-texto); text-transform: none; letter-spacing: 0.01em; font-size: 0.85rem; font-weight: 600;
+}
+
+/* Início: templo, saudação, sessão de hoje e Relações. */
+.pagina-inicio { max-width: 760px; gap: 20px; }
+.pagina > section.cena, .cena {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
+  grid-template-columns: none; padding: 18px 20px 22px; border-bottom-width: 4px;
+}
+.cena-templo { order: 0; padding-top: 52px; width: 100%; max-width: 300px; }
+.cena-templo .templo { max-width: 260px; }
+.sol { top: 6px; left: 78%; width: 76px; height: 76px; opacity: 0.85; }
+.cena-texto { gap: 6px; align-items: center; }
+.cena h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); }
+.cena h1 em { font-size: 0.68em; }
+.cena .cena-legenda { margin: 0; font-size: 0.88rem; }
+.cena .cena-legenda strong { color: var(--escuro-texto); }
+
+.sessao { gap: 16px; }
+.sessao-cabeca { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.sessao-cabeca .titulo-secao { margin: 0; font-size: 1.7rem; }
+.botao-grande {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none;
+  align-self: stretch; min-height: 60px; padding: 12px 20px; font-size: 1.15rem; font-weight: 700; border-radius: 10px;
+}
+.botao-grande:hover { color: var(--sobre-destaque); filter: brightness(1.06); }
+.botao-detalhe { font-size: 0.82rem; font-weight: 500; opacity: 0.85; }
+
+.aviso-copia {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0;
+  font-size: 0.85rem; color: var(--suave); border: 0; padding: 0;
+}
+.aviso-copia .link-botao { min-height: 32px; padding: 4px 0; font-size: 0.85rem; }
+
+/* Revisões: placar e semanas lado a lado no computador. */
+.grade-progresso { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+@media (max-width: 760px) { .grade-progresso { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .pagina > section.cena, .cena { padding: 14px 18px 18px; }
+  .cena-templo { padding-top: 46px; }
+  .cena-templo .templo { max-width: 220px; }
+}

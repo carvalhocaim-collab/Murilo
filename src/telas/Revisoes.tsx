@@ -6,6 +6,7 @@ import { filaRevisoes, Rating, type Grade } from '../dados/srs';
 import { cartoesEscapando, enemVencidas } from '../dados/esquecendo';
 import { carregarRespostasEnem } from '../dados/db';
 import { Vazio } from '../componentes/Templo';
+import { Progresso } from '../componentes/Progresso';
 
 const MAX_REFORCO = 15;
 
@@ -126,6 +127,7 @@ export function Revisoes() {
           )}
         </section>
       )}
+      {!atual && <Progresso />}
     </div>
   );
 }
