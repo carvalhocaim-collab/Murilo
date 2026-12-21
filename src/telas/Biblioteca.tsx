@@ -24,7 +24,7 @@ function GrauDaArea({ area }: { area: string }) {
   return <span className="nota-lateral">Escada: {n === 0 ? 'começando' : `degrau ${n} de 5 · ${NIVEIS[n - 1].nome}`}</span>;
 }
 
-function EscadaArea({ area, nome }: { area: string; nome: string }) {
+export function EscadaArea({ area, nome }: { area: string; nome: string }) {
   const sit = useEscadaDaArea(area);
   const lista = aulasDe(area);
   const atual = degrauAtual(sit);

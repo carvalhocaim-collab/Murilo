@@ -1399,3 +1399,24 @@ input[type='text'] {
   .cena-templo { padding-top: 46px; }
   .cena-templo .templo { max-width: 220px; }
 }
+
+/* Matérias: cartões, semana e trilha */
+.grade-materias { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 10px; }
+.cartao-materia {
+  height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; text-decoration: none; color: var(--texto);
+  background: var(--superficie); border: 1px solid var(--borda);
+}
+.cartao-materia:hover { border-color: var(--terracota); color: var(--texto); }
+.cartao-materia.materia-hoje { border-color: var(--terracota); box-shadow: inset 4px 0 0 var(--terracota); }
+.linha-semana { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.semana-materia { display: inline-flex; gap: 4px; }
+.semana-materia span { width: 9px; height: 9px; border-radius: 50%; background: var(--pedra); }
+.semana-materia span.on { background: var(--terracota); }
+.alerta-texto { color: var(--perigo); }
+.inicio-materias { margin: 24px 0; }
+.trilha-materia { list-style: none; margin: 10px 0 24px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.aula-trilha { display: grid; grid-template-columns: 32px 1fr auto; gap: 10px; align-items: center; padding: 10px 12px; background: var(--superficie); border: 1px solid var(--borda); }
+.aula-trilha .num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--borda); font-size: .85rem; }
+.aula-trilha.aula-feita .num { background: var(--terracota); color: #fff; border-color: var(--terracota); }
+.aula-trilha.aula-comecada .num { border-color: var(--terracota); color: var(--terracota); }
+.aula-trilha a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--texto); }

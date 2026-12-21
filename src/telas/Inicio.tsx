@@ -4,11 +4,15 @@ import { HojeRelacoes } from './Relacoes';
 import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
 import {
-  diasPorSemana, filaRevisoes, State, inicioDoDia, introduzidosHoje, moduloAtual, nivelAtual, situacaoModulo,
+  diasPorSemana, filaRevisoes, State, inicioDoDia, moduloAtual, nivelAtual, situacaoModulo,
 } from '../dados/srs';
 import { AvisoCopia } from '../componentes/AvisoCopia';
 import { useTreinosDoDia } from './Capacidades';
 import { treinouHoje } from '../dados/capacidades';
+import { MATERIAS, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
+import { degrauAtual } from '../dados/escada';
+import { AvisoEsquecidas, CartaoMateria, useAtividade } from './Materias';
+import { useEscadaDaArea } from './Biblioteca';
 
 export function Inicio() {
   const { estados, revisoes, escritas, exerciciosFeitos, ajustes } = useEstado();
@@ -22,33 +26,37 @@ export function Inicio() {
   const rotina = ajustes.rotina;
   const minutos = rotina?.minutos ?? 35;
 
-  // Sessão de hoje: revisões primeiro, depois a trilha, depois a escrita.
+  // Sessão de hoje: revisões, a aula da matéria do dia (em rodízio), a escrita e o treino de matemática e português.
   const revisouHoje = revisoes.some((r) => r.em.getTime() >= hoje && r.estadoAntes !== State.New);
-  const novosHoje = introduzidosHoje(estados, agora);
-  const escreveuHoje = escritas.some((e) => e.em.getTime() >= hoje && e.tipo === 'exercicio');
   const minRevisoes = Math.min(Math.round(minutos * 0.4), Math.max(vencidas ? 2 : 0, Math.ceil(vencidas * 0.75)));
-  const minLicao = Math.round((minutos - minRevisoes) * 0.7);
-  const minEscrita = minutos - minRevisoes - minLicao;
+  const minLicao = Math.round((minutos - minRevisoes - 5) * 0.7);
+  const minEscrita = Math.max(3, minutos - minRevisoes - minLicao - 5);
+  const atv = useAtividade();
+  const doDia = materiaDoDia(atv, agora);
+  const estudouDoDiaHoje = diasSem(atv.get(doDia.id), agora) === 0;
+  const aula = doDia.tipo === 'aulas' ? proximaAula(doDia.id, estados) : undefined;
+  const escadaDoDia = useEscadaDaArea(doDia.tipo === 'aulas' ? doDia.id : 'psicologia');
+  const escreveuHoje = escritas.some((e) => e.em.getTime() >= hoje && materiaDaEscrita(e) === doDia.id && e.tipo !== 'abertura' && e.tipo !== 'questionario');
+  const licao =
+    doDia.tipo === 'rascunho'
+      ? { href: `#/estudar/${atual.id}`, titulo: `Rascunho: ${atual.titulo}`, detalhe: `Módulo ${atual.numero} · pergunta, texto e cartões novos` }
+      : aula
+        ? { href: `#/aula/${aula.id}`, titulo: `${doDia.nome}: ${aula.nome}`, detalhe: 'A aula de hoje · pergunta, ideias, críticas e cartões' }
+        : { href: `#/materia/${doDia.id}`, titulo: `${doDia.nome}: subir a escada`, detalhe: 'Todas as aulas estudadas · o próximo degrau' };
   const passos = [
     {
       feito: vencidas === 0 && revisouHoje,
       href: '#/revisoes',
       titulo: 'Revisões',
-      detalhe: vencidas ? `${vencidas} ${vencidas === 1 ? 'cartão vencido' : 'cartões vencidos'}, sem consultar` : 'Nada vencido agora',
+      detalhe: vencidas ? `${vencidas} ${vencidas === 1 ? 'cartão vencido' : 'cartões vencidos'}, de todas as matérias` : 'Nada vencido agora',
       tempo: vencidas ? `${minRevisoes} min` : '',
     },
-    {
-      feito: novosHoje > 0,
-      href: `#/estudar/${atual.id}`,
-      titulo: `Lição: ${atual.titulo}`,
-      detalhe: `Módulo ${atual.numero} · pergunta, texto e cartões novos`,
-      tempo: `${minLicao} min`,
-    },
+    { feito: estudouDoDiaHoje, ...licao, tempo: `${minLicao} min` },
     {
       feito: escreveuHoje,
-      href: `#/modulo/${atual.id}#exercicios`,
+      href: doDia.tipo === 'rascunho' ? `#/modulo/${atual.id}#exercicios` : aula ? `#/aula/${aula.id}` : `#/materia/${doDia.id}`,
       titulo: 'Escrita',
-      detalhe: 'Um exercício do módulo, mesmo que só um parágrafo',
+      detalhe: doDia.tipo === 'rascunho' ? 'Um exercício do módulo, mesmo que só um parágrafo' : 'Feche a aula respondendo de novo à pergunta, com suas palavras',
       tempo: `${minEscrita} min`,
     },
   ];
@@ -74,19 +82,21 @@ export function Inicio() {
   return (
     <div className="pagina pagina-inicio">
       <section className="cena" aria-labelledby="saudacao">
-        <a className="cena-templo" href="#/templo" aria-label={`Templo do módulo ${atual.numero}: ver o templo inteiro`}>
+        <a className="cena-templo" href={`#/materia/${doDia.id}`} aria-label={`${doDia.nome}: ver a matéria de hoje`}>
           <span className="sol" aria-hidden="true" />
-          <Templo situacao={sit} rotulo={`Templo do módulo ${atual.numero}`} />
+          <Templo situacao={doDia.tipo === 'aulas' ? escadaDoDia : sit} rotulo={`Templo de ${doDia.nome}`} />
           <svg className="lama" viewBox="0 0 320 30" preserveAspectRatio="none" aria-hidden="true">
             <path d="M0 12C30 4 60 18 100 10S170 2 210 12S280 20 320 8V30H0Z" />
           </svg>
         </a>
         <div className="cena-texto">
           <h1 id="saudacao">
-            {comecando ? <>Bem-vindo ao <em>Centro de Estudos</em></> : <>{saudacao}. <em>Vamos erguer o templo.</em></>}
+            {comecando ? <>Bem-vindo ao <em>Centro de Estudos</em></> : <>{saudacao}. <em>Hoje é dia de {doDia.nome}.</em></>}
           </h1>
           <p className="cena-legenda">
-            Módulo {atual.numero} · {nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'}
+            {doDia.tipo === 'aulas'
+              ? (degrauAtual(escadaDoDia) > 0 ? `${doDia.nome}: degrau ${degrauAtual(escadaDoDia)} de 5` : `${doDia.nome}: começando a escada`)
+              : `Módulo ${atual.numero} · ${nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'}`}
             {' · '}
             <strong>{esta.dias} de {meta}</strong> dias de estudo esta semana
           </p>
@@ -120,6 +130,17 @@ export function Inicio() {
         <p className="nota-lateral">
           {rotina ? <>{frasePlano(rotina)} · <a href="#/ajustes">mudar o plano</a></> : <>Um horário fixo ajuda a começar. <a href="#/ajustes">Montar meu plano</a></>}
         </p>
+      </section>
+
+      <section aria-labelledby="t-materias" className="inicio-materias">
+        <div className="sessao-cabeca">
+          <h2 id="t-materias" className="titulo-secao">Suas matérias</h2>
+          <a className="nota-lateral" href="#/materias">ver todas</a>
+        </div>
+        <AvisoEsquecidas atv={atv} />
+        <ul className="grade-materias">
+          {MATERIAS.map((m) => <li key={m.id}><CartaoMateria m={m} atv={atv} hoje={m.id === doDia.id} /></li>)}
+        </ul>
       </section>
 
       <HojeRelacoes />

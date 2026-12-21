@@ -52,7 +52,13 @@ function Barra({ e }: { e: Estimativa }) {
   );
 }
 
-function PainelArea({ area }: { area: AreaCap }) {
+/** Degraus firmes de uma área de capacidades, para o painel de matérias. */
+export function useFirmesCap(area: AreaCap) {
+  const mapa = mapaDaArea(area, useSessoes(area));
+  return { firmes: mapa.filter((e) => e.situacao === 'firme').length, total: area.habilidades.length };
+}
+
+export function PainelArea({ area }: { area: AreaCap }) {
   const sessoes = useSessoes(area);
   const mapa = mapaDaArea(area, sessoes);
   const testes = evolucao(area, sessoes);
