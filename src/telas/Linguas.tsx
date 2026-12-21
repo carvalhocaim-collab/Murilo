@@ -1,18 +1,17 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { cartaoPorId, type CartaoConteudo } from '../conteudo';
-import { CartaoEstudo } from '../componentes/CartaoEstudo';
 import { BotaoOuvir } from '../componentes/Ouvir';
 import { useEstado } from '../dados/estado';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
   CONSIGO, FRASES_RU, INDICE_FRASE, INDICE_INPUT, INDICE_NIVEL, LINGUAS, MARCOS_HORAS, MODULO_LINGUAS, SITUACOES_CONVERSA, TEXTOS, TIPOS_INPUT, TRILHA_VIDEOS,
-  alfabetoCompleto, buscaYoutube, comecoDaLingua, embutirYoutube, falaDoCartao, frasesDe, frasesMinhas, idDoYoutube, linguaPorId, mesDeEstudo,
+  ETAPAS, alfabetoCompleto, etapaAtual, licaoFeita, licoesDe, pronunciaDe, resultadosPronuncia, situacaoEtapas, ultimoPorTopico, buscaYoutube, comecoDaLingua, embutirYoutube, frasesDe, frasesMinhas, idDoYoutube, linguaPorId, mesDeEstudo,
   minutosPorSemana, montarConversaLingua, nivelEstimado, planoDoDia, proximoTeste, registrarFrasesMinhas, registrosInput, resumoFrases, resumoInput,
   revisoesHoje, separarCorrecao, sessaoDoDia, testesNivel,
   type FraseMinha, type IdLingua, type Lingua, type RegistroInput, type RespostaConsigo, type TesteNivel, type TipoInput,
 } from '../dados/linguas';
-import { Rating, type Grade } from '../dados/srs';
 import { NaoEncontrado } from './Modulo';
+import { Etapas, Gramatica, Metodo, Pronuncia, SessaoLingua } from './LinguasCurso';
 import './linguas.css';
 import { TextoIA } from './RelacoesIA';
 
@@ -46,9 +45,14 @@ export function Linguas({ partes }: { partes: string[] }) {
             : secao === 'videos' ? <Videos l={l} />
               : secao === 'leitura' ? (extra ? <Leitura l={l} id={extra} key={extra} /> : <Leituras l={l} />)
                 : secao === 'nivel' ? <Nivel l={l} />
+                  : secao === 'etapas' ? <Etapas l={l} />
+                  : secao === 'gramatica' ? <Gramatica l={l} id={extra} key={extra ?? 'todas'} />
+                  : secao === 'pronuncia' ? <Pronuncia l={l} id={extra} key={extra ?? 'todos'} />
+                  : secao === 'metodo' ? <Metodo l={l} />
                   : <NaoEncontrado />;
   const abas = [
-    ['', 'Hoje'], ['frases', 'Frases'], ['input', 'Horas de input'], ['conversa', 'Conversa'], ['videos', 'Vídeos'], ['leitura', 'Leitura'], ['nivel', 'Nível'],
+    ['', 'Hoje'], ['etapas', 'Etapas'], ['frases', 'Frases'], ['gramatica', 'Gramática'], ['pronuncia', 'Pronúncia'], ['input', 'Horas de input'],
+    ['conversa', 'Conversa'], ['videos', 'Vídeos'], ['leitura', 'Leitura'], ['nivel', 'Nível'], ['metodo', 'Por que funciona'],
   ];
   return (
     <div className="pagina linguas">
@@ -57,7 +61,7 @@ export function Linguas({ partes }: { partes: string[] }) {
         <span className="sobretitulo">Línguas</span>
         <h1>{l.nome}</h1>
       </header>
-      <nav className="filtro-areas abas-linguas" aria-label={`Partes de ${l.nome}`}>
+      <nav className="filtro-areas abas-linguas" aria-label={`Partes de ${l.nome}`} ref={(n) => n?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })}>
         {abas.map(([s, rotulo]) => (
           <a key={s} href={`#/linguas/${l.id}${s ? `/${s}` : ''}`} aria-current={(secao ?? '') === s ? 'page' : undefined}>{rotulo}</a>
         ))}
@@ -162,6 +166,7 @@ function Hoje({ l }: { l: Lingua }) {
           {l.id === 'en' && mes >= 3 && ' Nesta fase, some uma conversa de 30 minutos por semana (troca de idiomas ou professor).'}
         </p>
       </section>
+      <ProximoPasso l={l} />
       {prox.vencido && (
         <section className="painel">
           <p>
@@ -182,66 +187,59 @@ function Hoje({ l }: { l: Lingua }) {
   );
 }
 
+/** A etapa em que você está e o próximo passo dela: a lição ou o som que falta. */
+function ProximoPasso({ l }: { l: Lingua }) {
+  const { estados, escritas } = useEstado();
+  const sit = situacaoEtapas(l.id, estados, escritas, new Date());
+  const n = etapaAtual(sit);
+  const e = ETAPAS[l.id].find((x) => x.numero === n)!;
+  const licao = licoesDe(l.id).find((x) => x.etapa <= n && !licaoFeita(x, estados));
+  const feitos = ultimoPorTopico(resultadosPronuncia(escritas, l.id));
+  const som = pronunciaDe(l.id).find((t) => t.etapa <= n && t.pares && (feitos.get(t.id)?.acertos ?? 0) < (feitos.get(t.id)?.total ?? 1) * 0.8);
+  return (
+    <section className="painel">
+      <span className="sobretitulo">Etapa {n} de {ETAPAS[l.id].length} · {e.nivel}</span>
+      <h2 className="titulo-secao">{e.nome}</h2>
+      <p>{e.objetivo}</p>
+      <ul className="grade-atalhos">
+        {licao && <li><a href={`#/linguas/${l.id}/gramatica/${licao.id}`}><strong>Próxima lição</strong><span>{licao.titulo}</span></a></li>}
+        {som && <li><a href={`#/linguas/${l.id}/pronuncia/${som.id}`}><strong>Treinar o som</strong><span>{som.titulo}</span></a></li>}
+        {l.id === 'ru' && n === 1 && <li><a href="#/linguas/ru/pronuncia/tonica"><strong>Sílaba tônica</strong><span>Toque na sílaba forte</span></a></li>}
+        <li><a href={`#/linguas/${l.id}/etapas`}><strong>Ver todas as etapas</strong><span>O que vem depois, do zero ao B2</span></a></li>
+      </ul>
+    </section>
+  );
+}
+
 // ---- Frases: revisão espaçada com áudio ----
 
 function Frases({ l }: { l: Lingua }) {
   const { estados, escritas } = useEstado();
   const cartoes = useCartoesDaLingua(l.id);
-  const [sessao, setSessao] = useState<string[] | null>(null);
-  const [novos, setNovos] = useState<Set<string>>(new Set());
-  const [indice, setIndice] = useState(0);
-  const [apresentado, setApresentado] = useState(false);
+  const [sessao, setSessao] = useState<{ ids: string[]; novos: Set<string> } | null>(null);
+  const [terminou, setTerminou] = useState(false);
   const agora = new Date();
   const s = sessaoDoDia(l.id, estados, cartoes, agora, l.novosPorDia);
   const r = resumoFrases(l.id, estados, cartoes);
   const minhas = frasesMinhas(escritas).filter((f) => f.lingua === l.id);
-  const atual = sessao?.[indice] ? cartaoPorId.get(sessao[indice]) : undefined;
 
   function comecar() {
-    const ids = [...s.revisar, ...s.novos].map((c) => c.id);
-    setNovos(new Set(s.novos.map((c) => c.id)));
-    setSessao(ids);
-    setIndice(0);
-    setApresentado(false);
-  }
-  function depois(nota: Grade) {
-    if (nota === Rating.Again && sessao) setSessao([...sessao, sessao[indice]]);
-    setIndice((i) => i + 1);
-    setApresentado(false);
+    setSessao({ ids: [...s.revisar, ...s.novos].map((c) => c.id), novos: new Set(s.novos.map((c) => c.id)) });
+    setTerminou(false);
   }
 
-  if (sessao && atual) {
-    const ehNovo = novos.has(atual.id) && !estados.has(atual.id);
-    const fala = falaDoCartao(atual.id);
-    return (
-      <section className="sessao-lingua">
-        <p className="nota-lateral">{indice + 1} de {sessao.length}{ehNovo && ' · frase nova'}</p>
-        {ehNovo && !apresentado ? (
-          <div className="painel painel-faixa apresentacao">
-            <span className="sobretitulo">Frase nova: primeiro ouça e leia</span>
-            <h2 className="cartao-frente">{atual.frente}</h2>
-            <p className="texto-leitura pre frase-alvo" lang={l.id}>{atual.verso}</p>
-            {fala && <BotaoOuvir texto={fala} lang={l.voz} />}
-            <p className="nota-lateral">Repita em voz alta duas ou três vezes. Depois tente lembrar sem olhar.</p>
-            <button type="button" className="botao" onClick={() => setApresentado(true)}>Agora tentar de memória</button>
-          </div>
-        ) : (
-          <CartaoEstudo key={`${indice}-${atual.id}`} cartao={atual} onFeito={depois} />
-        )}
-      </section>
-    );
-  }
+  if (sessao) return <SessaoLingua l={l} ids={sessao.ids} novos={sessao.novos} aoTerminar={() => { setSessao(null); setTerminou(true); }} />;
 
   return (
     <>
       <section className="painel">
-        {sessao ? <p>Sessão concluída. As frases voltam quando estiverem perto de serem esquecidas.</p> : null}
+        {terminou ? <p>Sessão concluída. As frases voltam quando estiverem perto de serem esquecidas.</p> : null}
         <p>
           {s.revisar.length + s.novos.length === 0
             ? 'Nada para hoje. Volte amanhã: espaçar as revisões é o que fixa a memória.'
             : `Hoje: ${s.revisar.length} para revisar e ${s.novos.length} ${s.novos.length === 1 ? 'nova' : 'novas'}.`}
         </p>
-        {s.revisar.length + s.novos.length > 0 && <button type="button" className="botao" onClick={comecar}>{sessao ? 'Continuar' : 'Começar'}</button>}
+        {s.revisar.length + s.novos.length > 0 && <button type="button" className="botao" onClick={comecar}>{terminou ? 'Continuar' : 'Começar'}</button>}
         <p className="nota-lateral">
           {r.vistas} de {r.total} frases já vistas, {r.firmes} firmes (lembradas com memória de duas semanas ou mais). Elas também aparecem nas Revisões gerais, misturadas com as outras matérias.
         </p>
