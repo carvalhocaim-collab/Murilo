@@ -3,6 +3,7 @@ import { Coruja } from '../componentes/Templo';
 import {
   descreverContexto,
   explicarErro,
+  iaDoClaude,
   lerChave,
   lerConversa,
   MODOS,
@@ -80,6 +81,16 @@ export function CorujaTela({ tipo, id }: { tipo?: string; id?: string }) {
   const ctx = descreverContexto(tipo, id);
   const chaveContexto = ctx ? `${tipo}/${id}` : '';
   const [chave, setChave] = useState(lerChave);
+  // Dentro do Claude (prévia) a Coruja funciona sem chave.
+  const [noClaude, setNoClaude] = useState<boolean | undefined>(undefined);
+  useEffect(() => {
+    let vivo = true;
+    const t = setTimeout(() => iaDoClaude().then((ia) => vivo && setNoClaude(!!ia)), (globalThis as { claude?: unknown }).claude ? 0 : 1200);
+    return () => {
+      vivo = false;
+      clearTimeout(t);
+    };
+  }, []);
   const [modo, setModo] = useState<Modo>('explicar');
   const [mensagens, setMensagens] = useState<Mensagem[]>(() => {
     const salva = lerConversa();
@@ -130,7 +141,8 @@ export function CorujaTela({ tipo, id }: { tipo?: string; id?: string }) {
     }
   }
 
-  if (!chave) return <ConfigurarCoruja aoSalvar={(c) => { salvarChave(c); setChave(lerChave()); }} />;
+  if (!chave && noClaude === undefined) return <div className="carregando" role="status">Chamando a Coruja…</div>;
+  if (!chave && !noClaude) return <ConfigurarCoruja aoSalvar={(c) => { salvarChave(c); setChave(lerChave()); }} />;
 
   const modoAtual = MODOS.find((m) => m.id === modo)!;
   return (

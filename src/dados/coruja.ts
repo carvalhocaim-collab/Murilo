@@ -150,8 +150,38 @@ function paraApi(historico: Mensagem[], contexto: string | null): Anthropic.Beta
   return msgs;
 }
 
+type Amostra = (
+  input: { role: 'user' | 'assistant'; content: string }[],
+  opts?: { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; signal?: AbortSignal },
+) => Promise<{ text: string; truncated?: boolean }>;
+
+let amostra: Promise<Amostra | null> | null = null;
+/**
+ * Quando o app abre dentro do Claude (a prévia), a Coruja pode usar a IA de lá,
+ * sem chave. Fora dele, responde null e o app pede a chave da Anthropic.
+ */
+export function iaDoClaude(): Promise<Amostra | null> {
+  if (amostra) return amostra;
+  const c = (globalThis as { claude?: { use?: (nome: string) => Promise<unknown> } }).claude;
+  if (!c?.use) return Promise.resolve(null);
+  amostra = c.use('sample').then((s) => (s as Amostra) ?? null, () => null);
+  return amostra;
+}
+
+async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal }: Omit<Pedido, 'chave'>) {
+  const msgs = paraApi(historico, contexto).map((m) => ({ role: m.role === 'assistant' ? ('assistant' as const) : ('user' as const), content: m.content as string }));
+  msgs[0] = { role: 'user', content: `${SISTEMA}\n\n---\n\n${msgs[0].content}` };
+  const r = await ia(msgs, { modelTier: 'default', signal: sinal, onText: ({ text }) => aoEscrever(text) });
+  return r.truncated ? `${r.text}\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)` : r.text;
+}
+
 /** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega. */
 export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal }: Pedido): Promise<string> {
+  if (!chave) {
+    const ia = await iaDoClaude();
+    if (!ia) throw new Error('A Coruja precisa de uma chave da Anthropic. Cole a sua em Ajustes.');
+    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal });
+  }
   const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
   const fluxo = cliente.beta.messages.stream(
     {
@@ -182,7 +212,7 @@ export function explicarErro(e: unknown): string {
   if (e instanceof Anthropic.AuthenticationError) return 'A chave não foi aceita. Confira se copiou a chave inteira, em Ajustes.';
   if (e instanceof Anthropic.PermissionDeniedError) return 'A chave não tem permissão para usar esse modelo.';
   if (e instanceof Anthropic.RateLimitError) return 'Muitos pedidos seguidos. Espere um minuto e tente de novo.';
-  if (e instanceof Anthropic.APIUserAbortError) return 'Resposta interrompida.';
+  if (e instanceof Anthropic.APIUserAbortError || (e as { name?: string })?.name === 'AbortError') return 'Resposta interrompida.';
   if (e instanceof Anthropic.APIConnectionError) return 'Sem conexão com a internet. A Coruja precisa de internet; o resto do app funciona offline.';
   if (e instanceof Anthropic.APIError) {
     return `A Coruja não conseguiu responder (erro ${e.status ?? 'desconhecido'}): ${e.message}`;
