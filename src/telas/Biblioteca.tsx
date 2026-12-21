@@ -6,6 +6,85 @@ import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
 import { aulas, marcos, paises, pessoas } from '../conteudo';
 import { aulasDaArea, AulasDaFicha } from './Aula';
+import { Templo } from '../componentes/Templo';
+import { COMO_SUBIR, ESCRITA_AUTORIA, ESCRITA_CRITICA, aulasDe, degrauAtual, escadaDaArea, moduloDaArea } from '../dados/escada';
+
+/** A escada de 5 níveis de uma área, calculada com os cartões e os textos já guardados. */
+export function useEscadaDaArea(area: string) {
+  const { estados, versoes } = useEstado();
+  return escadaDaArea(area, {
+    estados,
+    temTexto: (m, t, i = 0) => versoes(m, t, i).some((v) => v.texto.trim().length > 0),
+  });
+}
+
+function GrauDaArea({ area }: { area: string }) {
+  const n = degrauAtual(useEscadaDaArea(area));
+  return <span className="nota-lateral">Escada: {n === 0 ? 'começando' : `degrau ${n} de 5 · ${NIVEIS[n - 1].nome}`}</span>;
+}
+
+function EscadaArea({ area, nome }: { area: string; nome: string }) {
+  const sit = useEscadaDaArea(area);
+  const lista = aulasDe(area);
+  const atual = degrauAtual(sit);
+  const proximo = sit.find((s) => !s.erguido);
+  const m = moduloDaArea(area);
+  if (!lista.length) return null;
+  return (
+    <section className="escada-area" aria-labelledby="escada-area">
+      <div className="painel painel-escuro templo-detalhe">
+        <Templo situacao={sit} rotulo={`Templo de ${nome}`} />
+        <div>
+          <h2 id="escada-area" className="sobretitulo">Sua escada em {nome}</h2>
+          <p className="claro">
+            {atual === 0 ? 'Você está no começo.' : `Você está no degrau ${atual} de 5: ${NIVEIS[atual - 1].nome}.`}
+          </p>
+          <ol className="lista-niveis">
+            {sit.map((s) => (
+              <li key={s.nivel} className={s.erguido ? 'erguido' : s.liberado ? 'liberado' : 'fechado'}>
+                <strong>{s.nivel} · {NIVEIS[s.nivel - 1].nome}</strong>
+                <span className="nota-lateral">
+                  {!s.liberado
+                    ? 'Abre quando você começar tudo do degrau anterior.'
+                    : s.nivel === 1 || s.nivel === 3
+                      ? `${s.firmes} de ${s.total} cartões firmes · ${s.introduzidos} estudados`
+                      : s.nivel === 2
+                        ? `${s.firmes} de ${s.total} aulas fechadas`
+                        : s.erguido ? 'Texto escrito' : 'Falta escrever'}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+      {proximo && (
+        <div className="painel">
+          <span className="sobretitulo">Próximo passo · {proximo.nivel} {NIVEIS[proximo.nivel - 1].nome}</span>
+          <p className="texto-leitura">{COMO_SUBIR[proximo.nivel]}</p>
+          {!proximo.liberado ? (
+            <p className="nota-lateral">Primeiro termine de começar o degrau anterior.</p>
+          ) : proximo.nivel <= 3 ? (
+            <a className="botao" href={`#/aulas/${area}`}>Abrir as aulas de {nome}</a>
+          ) : (
+            <>
+              <Escrita
+                modulo={m}
+                tipo="exercicio"
+                indice={proximo.nivel === 4 ? ESCRITA_CRITICA : ESCRITA_AUTORIA}
+                linhas={10}
+                rotulo={proximo.nivel === 4 ? 'Sua crítica' : 'Sua posição'}
+              />
+              <a className="botao-secundario" href="#/coruja">Pedir para a Coruja comentar</a>
+            </>
+          )}
+        </div>
+      )}
+      {!proximo && (
+        <p className="nota-lateral">Os cinco degraus estão de pé. Continue nas revisões para eles não caírem, e reescreva sua posição quando ela mudar.</p>
+      )}
+    </section>
+  );
+}
 
 const ESTADOS: { v: EstadoLeitura; rotulo: string }[] = [
   { v: 'quero', rotulo: 'Quero ler' },
@@ -129,6 +208,7 @@ export function Biblioteca() {
                 <span className="nota-lateral">
                   {a.pensadores.length} fichas de pensadores · {a.leituras.length} livros · {lidos} lidos
                 </span>
+                <GrauDaArea area={a.id} />
               </a>
             </li>
           );
@@ -206,6 +286,8 @@ export function AreaBiblioteca({ id }: { id: string }) {
           </strong>
         </a>
       )}
+
+      <EscadaArea area={a.id} nome={a.nome} />
 
       <section aria-labelledby="escada">
         <h2 id="escada" className="titulo-secao">Escada de leituras</h2>

@@ -1036,3 +1036,7 @@ input[type='text'] {
 .auto-comp { padding: 10px 0; border-bottom: 1px solid var(--borda); }
 .auto-comp ul { margin: 6px 0; }
 .competencia ul { margin: 4px 0 10px; }
+
+/* Escada de 5 níveis de cada área */
+.escada-area { display: grid; gap: 1rem; margin: 1.5rem 0 2rem; }
+.escada-area .painel .botao, .escada-area .painel .botao-secundario { display: inline-block; margin-top: .5rem; }
