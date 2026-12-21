@@ -14,22 +14,30 @@
     {
       "nome": "Origem social das funções mentais",
       "explicacao": "Toda função mental superior (atenção voluntária, memória lógica, raciocínio) aparece duas vezes: primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica).",
-      "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”."
+      "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”.",
+      "selo": "media",
+      "seloNota": "Muitos estudos mostram o papel da interação no desenvolvimento, mas a tese forte é difícil de testar."
     },
     {
       "nome": "Zona de desenvolvimento proximal",
       "explicacao": "A distância entre o que a criança faz sozinha (desenvolvimento real) e o que consegue fazer com a ajuda de alguém mais experiente (desenvolvimento potencial). O bom ensino atua nessa zona, um pouco à frente do desenvolvimento.",
-      "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá."
+      "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá.",
+      "selo": "media",
+      "seloNota": "Ideia muito influente. Estudos sobre ajuda graduada (andaime) apoiam, mas o conceito é amplo."
     },
     {
       "nome": "Mediação e instrumentos",
       "explicacao": "A relação humana com o mundo é mediada por instrumentos (ferramentas) e signos (linguagem, números, mapas), criados pela cultura. Os signos transformam o próprio pensamento.",
-      "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória."
+      "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória.",
+      "selo": "media",
+      "seloNota": "Bem aceito como modo de pensar; apoiado por estudos sobre linguagem e cultura."
     },
     {
       "nome": "Pensamento e linguagem",
       "explicacao": "Pensamento e linguagem têm origens diferentes, mas se encontram por volta dos dois anos. A fala egocêntrica da criança (falar sozinha) vira fala interior e passa a organizar o pensamento.",
-      "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça."
+      "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça.",
+      "selo": "media",
+      "seloNota": "Estudos sobre a fala privada das crianças (falar sozinho para se guiar) apoiam a ideia."
     }
   ],
   "argumento": {

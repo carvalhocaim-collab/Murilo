@@ -4268,27 +4268,37 @@
    {
     "nome": "Fluxo de consciência",
     "explicacao": "A consciência não é feita de pedaços separados, como elos de uma corrente, mas é um rio ou fluxo contínuo, sempre mudando, pessoal e seletivo.",
-    "exemplo": "Enquanto lê isto, você também sente o corpo, ouve sons e lembra de outras coisas, tudo misturado num fluxo."
+    "exemplo": "Enquanto lê isto, você também sente o corpo, ouve sons e lembra de outras coisas, tudo misturado num fluxo.",
+    "selo": "reflexao",
+    "seloNota": "Descrição feita por introspecção. Ajuda a pensar, mas não é uma hipótese testada."
    },
    {
     "nome": "Hábito",
     "explicacao": "O hábito é “o enorme volante da sociedade”: torna as ações automáticas, poupa esforço e define o caráter. Por isso é preciso tornar automáticas, o quanto antes, o maior número possível de ações úteis.",
-    "exemplo": "Estudar sempre no mesmo horário até que sentar para estudar não exija mais decisão."
+    "exemplo": "Estudar sempre no mesmo horário até que sentar para estudar não exija mais decisão.",
+    "selo": "forte",
+    "seloNota": "Pesquisas recentes confirmam: boa parte do que fazemos no dia a dia é hábito, disparado pelo contexto (Wood e Neal, 2007)."
    },
    {
     "nome": "Teoria James-Lange da emoção",
     "explicacao": "Normalmente achamos que vemos o urso, sentimos medo e corremos. James inverte: percebemos o urso, o corpo reage (coração acelera, corremos), e a emoção é a sensação dessas mudanças corporais.",
-    "exemplo": "“Não choramos porque estamos tristes; ficamos tristes porque choramos” (formulação simplificada da ideia)."
+    "exemplo": "“Não choramos porque estamos tristes; ficamos tristes porque choramos” (formulação simplificada da ideia).",
+    "selo": "media",
+    "seloNota": "O corpo influencia a emoção, mas pouco. Hoje se vê a emoção como corpo e interpretação juntos (por exemplo, Schachter e Singer; Barrett)."
    },
    {
     "nome": "Pragmatismo",
     "explicacao": "O significado e a verdade de uma ideia se medem pelas suas consequências práticas na experiência: que diferença faz, na vida, ela ser verdadeira?",
-    "exemplo": "Duas teorias que não mudam nada no que esperamos observar são, na prática, a mesma teoria."
+    "exemplo": "Duas teorias que não mudam nada no que esperamos observar são, na prática, a mesma teoria.",
+    "selo": "reflexao",
+    "seloNota": "Posição filosófica sobre a verdade, não pesquisa."
    },
    {
     "nome": "Atenção",
     "explicacao": "“Minha experiência é aquilo a que concordo em prestar atenção.” A atenção seleciona o que entra na consciência e, por isso, molda a vida.",
-    "exemplo": "Duas pessoas no mesmo passeio voltam com lembranças diferentes conforme o que olharam."
+    "exemplo": "Duas pessoas no mesmo passeio voltam com lembranças diferentes conforme o que olharam.",
+    "selo": "forte",
+    "seloNota": "A atenção seletiva e limitada é um dos achados mais sólidos da psicologia cognitiva."
    }
   ],
   "argumento": {
@@ -4380,27 +4390,37 @@
    {
     "nome": "Inconsciente",
     "explicacao": "Boa parte da vida mental é inconsciente: desejos, medos e lembranças que não acessamos diretamente, mas que influenciam o que fazemos, sentimos e sonhamos. O eu “não é senhor em sua própria casa”.",
-    "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado."
+    "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado.",
+    "selo": "media",
+    "seloNota": "Que boa parte da mente funciona sem consciência é aceito hoje. O inconsciente de Freud, cheio de desejos recalcados, não tem o mesmo apoio."
    },
    {
     "nome": "Id, ego e superego",
     "explicacao": "O id é a parte mais primitiva, de impulsos que buscam prazer imediato; o superego é a consciência moral, formada pelas proibições dos pais e da sociedade; o ego tenta conciliar os dois com a realidade.",
-    "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego)."
+    "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego).",
+    "selo": "fraca",
+    "seloNota": "Metáfora útil para conversar, mas não pode ser testada como teoria."
    },
    {
     "nome": "Recalque e mecanismos de defesa",
     "explicacao": "O recalque (repressão) afasta da consciência ideias e desejos insuportáveis. Há outros mecanismos de defesa, como a projeção (atribuir aos outros o que é seu) e a racionalização.",
-    "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção)."
+    "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção).",
+    "selo": "fraca",
+    "seloNota": "Alguns mecanismos, como a racionalização, aparecem em estudos. O recalque de lembranças traumáticas é muito discutido e pouco confirmado."
    },
    {
     "nome": "Sonhos e atos falhos",
     "explicacao": "Os sonhos são “a via régia para o inconsciente”: realizam desejos de forma disfarçada. Esquecimentos, lapsos e trocas de palavras (atos falhos) também revelam o inconsciente.",
-    "exemplo": "Trocar o nome do namorado atual pelo do ex."
+    "exemplo": "Trocar o nome do namorado atual pelo do ex.",
+    "selo": "fraca",
+    "seloNota": "Não há boa evidência de que sonhos realizem desejos disfarçados, nem de que lapsos revelem desejos escondidos."
    },
    {
     "nome": "Mal-estar na civilização",
     "explicacao": "A civilização exige que os indivíduos renunciem a parte de seus impulsos sexuais e agressivos. Isso torna possível a vida em comum, mas produz sofrimento e culpa.",
-    "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico."
+    "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico.",
+    "selo": "reflexao",
+    "seloNota": "Ensaio sobre cultura e sociedade, não pesquisa."
    }
   ],
   "argumento": {
@@ -4492,27 +4512,37 @@
    {
     "nome": "Condicionamento operante",
     "explicacao": "Um comportamento se torna mais ou menos provável conforme as consequências que produz. Diferente do condicionamento de Pavlov (respostas reflexas a estímulos), aqui o organismo age e o ambiente responde.",
-    "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes."
+    "exemplo": "Um rato aperta uma alavanca por acaso, recebe comida e passa a apertar mais vezes.",
+    "selo": "forte",
+    "seloNota": "Confirmado em milhares de experimentos com animais e pessoas."
    },
    {
     "nome": "Reforço e punição",
     "explicacao": "Reforço aumenta a frequência de um comportamento: positivo (acrescenta algo bom) ou negativo (retira algo ruim). Punição diminui a frequência. Skinner achava a punição pouco eficaz e cheia de efeitos colaterais.",
-    "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo)."
+    "exemplo": "Elogio por estudar (reforço positivo); parar de ouvir cobrança dos pais ao arrumar o quarto (reforço negativo).",
+    "selo": "forte",
+    "seloNota": "Muito confirmado. O reforço costuma funcionar melhor que a punição para ensinar um comportamento novo."
    },
    {
     "nome": "Esquemas de reforço",
     "explicacao": "O momento do reforço importa muito. Reforços intermitentes e imprevisíveis (razão variável) produzem comportamentos muito persistentes.",
-    "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa."
+    "exemplo": "Máquinas caça-níqueis e notificações de redes sociais funcionam assim: você nunca sabe quando vem a recompensa.",
+    "selo": "forte",
+    "seloNota": "Confirmado em laboratório; explica bem jogos de azar e notificações de celular."
    },
    {
     "nome": "Modelagem",
     "explicacao": "Comportamentos complexos são ensinados reforçando aproximações sucessivas, passo a passo, até o comportamento final.",
-    "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro."
+    "exemplo": "Ensinar a escrever uma redação reforçando primeiro frases claras, depois parágrafos, depois o texto inteiro.",
+    "selo": "forte",
+    "seloNota": "Base de técnicas usadas até hoje, em adestramento e em terapias comportamentais."
    },
    {
     "nome": "Behaviorismo radical",
     "explicacao": "Pensamentos e sentimentos existem, mas também são comportamentos, explicados pela história de reforço da pessoa. A ideia de um “eu” autônomo que escolhe livremente seria uma ficção.",
-    "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento."
+    "exemplo": "Em vez de dizer que alguém é preguiçoso, perguntar que consequências mantêm aquele comportamento.",
+    "selo": "fraca",
+    "seloNota": "Como explicação de toda a mente, foi superado pela revolução cognitiva (Chomsky, 1959). As técnicas continuam valendo."
    }
   ],
   "argumento": {
@@ -4604,22 +4634,30 @@
    {
     "nome": "Construtivismo",
     "explicacao": "O conhecimento não é simplesmente transmitido de fora para dentro nem nasce pronto: é construído pela criança ao agir sobre o mundo e reorganizar suas ideias.",
-    "exemplo": "Uma criança aprende o que é “pesado” pegando e derrubando objetos, não só ouvindo a palavra."
+    "exemplo": "Uma criança aprende o que é “pesado” pegando e derrubando objetos, não só ouvindo a palavra.",
+    "selo": "forte",
+    "seloNota": "Que a criança constrói o conhecimento ativamente é bem aceito."
    },
    {
     "nome": "Assimilação, acomodação e equilibração",
     "explicacao": "Assimilar é encaixar algo novo nos esquemas que já temos; acomodar é mudar os esquemas quando o novo não cabe. A equilibração é o processo que busca um novo equilíbrio entre os dois.",
-    "exemplo": "A criança chama toda ave de “piu-piu” (assimilação) até ver um pato e criar uma nova categoria (acomodação)."
+    "exemplo": "A criança chama toda ave de “piu-piu” (assimilação) até ver um pato e criar uma nova categoria (acomodação).",
+    "selo": "media",
+    "seloNota": "Bom vocabulário para descrever o aprender, mas difícil de testar diretamente."
    },
    {
     "nome": "Os quatro estágios",
     "explicacao": "Sensório-motor (0 a 2 anos), pré-operatório (2 a 7), operatório concreto (7 a 11) e operatório formal (a partir de 11 ou 12). Cada um tem uma forma própria de pensar, e a ordem é a mesma para todos, embora as idades variem.",
-    "exemplo": "Só no operatório formal um adolescente consegue raciocinar sobre hipóteses abstratas, como “e se a gravidade não existisse?”."
+    "exemplo": "Só no operatório formal um adolescente consegue raciocinar sobre hipóteses abstratas, como “e se a gravidade não existisse?”.",
+    "selo": "media",
+    "seloNota": "A ordem geral se confirma, mas crianças mostram habilidades bem antes do que Piaget previa, e o desenvolvimento é menos em degraus."
    },
    {
     "nome": "Conservação",
     "explicacao": "Antes dos 7 anos, mais ou menos, a criança acha que a quantidade muda quando muda a aparência. Compreender que a quantidade se conserva é sinal do pensamento operatório concreto.",
-    "exemplo": "A mesma água passada de um copo largo para um fino e alto parece “mais” para uma criança de 5 anos."
+    "exemplo": "A mesma água passada de um copo largo para um fino e alto parece “mais” para uma criança de 5 anos.",
+    "selo": "forte",
+    "seloNota": "O fenômeno se repete em muitos países. A idade muda conforme o jeito de perguntar."
    }
   ],
   "argumento": {
@@ -4704,22 +4742,30 @@
    {
     "nome": "Origem social das funções mentais",
     "explicacao": "Toda função mental superior (atenção voluntária, memória lógica, raciocínio) aparece duas vezes: primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica).",
-    "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”."
+    "exemplo": "A criança primeiro conta nos dedos com um adulto; depois passa a contar sozinha, “de cabeça”.",
+    "selo": "media",
+    "seloNota": "Muitos estudos mostram o papel da interação no desenvolvimento, mas a tese forte é difícil de testar."
    },
    {
     "nome": "Zona de desenvolvimento proximal",
     "explicacao": "A distância entre o que a criança faz sozinha (desenvolvimento real) e o que consegue fazer com a ajuda de alguém mais experiente (desenvolvimento potencial). O bom ensino atua nessa zona, um pouco à frente do desenvolvimento.",
-    "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá."
+    "exemplo": "Resolver um problema de matemática com dicas de um colega que não conseguiria resolver sozinho, mas logo conseguirá.",
+    "selo": "media",
+    "seloNota": "Ideia muito influente. Estudos sobre ajuda graduada (andaime) apoiam, mas o conceito é amplo."
    },
    {
     "nome": "Mediação e instrumentos",
     "explicacao": "A relação humana com o mundo é mediada por instrumentos (ferramentas) e signos (linguagem, números, mapas), criados pela cultura. Os signos transformam o próprio pensamento.",
-    "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória."
+    "exemplo": "Dar um nó no lenço para lembrar algo: um signo externo usado para controlar a própria memória.",
+    "selo": "media",
+    "seloNota": "Bem aceito como modo de pensar; apoiado por estudos sobre linguagem e cultura."
    },
    {
     "nome": "Pensamento e linguagem",
     "explicacao": "Pensamento e linguagem têm origens diferentes, mas se encontram por volta dos dois anos. A fala egocêntrica da criança (falar sozinha) vira fala interior e passa a organizar o pensamento.",
-    "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça."
+    "exemplo": "A criança que diz em voz alta “agora a peça azul vai aqui” enquanto monta um quebra-cabeça.",
+    "selo": "media",
+    "seloNota": "Estudos sobre a fala privada das crianças (falar sozinho para se guiar) apoiam a ideia."
    }
   ],
   "argumento": {
@@ -4811,22 +4857,30 @@
    {
     "nome": "Vontade de sentido",
     "explicacao": "A motivação mais básica do ser humano não seria o prazer (Freud) nem o poder (Adler), mas a busca de sentido para a própria vida.",
-    "exemplo": "Pessoas que aguentam trabalhos difíceis porque sabem para quem ou para que estão fazendo aquilo."
+    "exemplo": "Pessoas que aguentam trabalhos difíceis porque sabem para quem ou para que estão fazendo aquilo.",
+    "selo": "media",
+    "seloNota": "Ter sentido na vida está ligado a mais bem-estar em muitos estudos (Steger), mas são correlações."
    },
    {
     "nome": "A última das liberdades",
     "explicacao": "Mesmo nas piores condições, resta a liberdade de escolher a atitude diante do que acontece. “Tudo pode ser tirado de uma pessoa, exceto uma coisa: a última das liberdades humanas.”",
-    "exemplo": "Prisioneiros que dividiam seu último pedaço de pão com outros nos campos."
+    "exemplo": "Prisioneiros que dividiam seu último pedaço de pão com outros nos campos.",
+    "selo": "reflexao",
+    "seloNota": "Tese filosófica e testemunho pessoal, não pesquisa."
    },
    {
     "nome": "Três caminhos para o sentido",
     "explicacao": "O sentido pode ser encontrado criando uma obra ou fazendo algo (valores criativos), vivendo algo ou amando alguém (valores vivenciais) e assumindo uma atitude diante do sofrimento inevitável (valores de atitude).",
-    "exemplo": "No campo, Frankl se mantinha conversando mentalmente com a esposa e imaginando-se dando palestras sobre o que vivia."
+    "exemplo": "No campo, Frankl se mantinha conversando mentalmente com a esposa e imaginando-se dando palestras sobre o que vivia.",
+    "selo": "reflexao",
+    "seloNota": "Proposta filosófica e clínica, pouco testada."
    },
    {
     "nome": "Vazio existencial",
     "explicacao": "A sensação de falta de sentido, comum nas sociedades de abundância, que se manifesta em tédio, apatia e às vezes em vícios e agressividade.",
-    "exemplo": "Ter tudo e não saber para que acordar."
+    "exemplo": "Ter tudo e não saber para que acordar.",
+    "selo": "fraca",
+    "seloNota": "Descrição clínica; há poucos estudos sobre ela."
    }
   ],
   "argumento": {
@@ -4918,27 +4972,37 @@
    {
     "nome": "Sistema 1 e Sistema 2",
     "explicacao": "O Sistema 1 é rápido, automático, intuitivo e sem esforço; o Sistema 2 é lento, deliberado e exige esforço. O Sistema 2 se acha no comando, mas na maior parte do tempo aceita o que o Sistema 1 sugere.",
-    "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos."
+    "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos.",
+    "selo": "media",
+    "seloNota": "Metáfora útil. Os próprios pesquisadores discutem se são mesmo dois sistemas."
    },
    {
     "nome": "Heurísticas e vieses",
     "explicacao": "Heurísticas são atalhos mentais que funcionam bem quase sempre, mas produzem erros sistemáticos (vieses). Exemplos: disponibilidade (julgar pela facilidade de lembrar), ancoragem (ficar preso a um número inicial) e representatividade.",
-    "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário."
+    "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário.",
+    "selo": "forte",
+    "seloNota": "Ancoragem e disponibilidade se repetem em muitos estudos. Alguns estudos citados no livro de 2011, sobre “priming”, não se repetiram."
    },
    {
     "nome": "Aversão à perda e teoria da perspectiva",
     "explicacao": "Perder dói mais do que ganhar a mesma quantia dá prazer (cerca de duas vezes). E avaliamos resultados como ganhos ou perdas em relação a um ponto de referência, não pelo total.",
-    "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100."
+    "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100.",
+    "selo": "media",
+    "seloNota": "Muito confirmada em escolhas com dinheiro, mas o tamanho do efeito é discutido (Gal e Rucker, 2018)."
    },
    {
     "nome": "Efeito de enquadramento",
     "explicacao": "A mesma informação apresentada de formas diferentes leva a decisões diferentes.",
-    "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma."
+    "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma.",
+    "selo": "forte",
+    "seloNota": "Se repetiu em grandes projetos de replicação (Many Labs, 2014)."
    },
    {
     "nome": "Excesso de confiança e falácia do planejamento",
     "explicacao": "Superestimamos o que sabemos e subestimamos quanto tempo e custo as tarefas exigem.",
-    "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana."
+    "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana.",
+    "selo": "forte",
+    "seloNota": "Muito confirmado: quase todo mundo subestima o tempo das próprias tarefas."
    }
   ],
   "argumento": {

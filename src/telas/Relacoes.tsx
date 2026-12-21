@@ -7,6 +7,7 @@ import {
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
+import { FonteComSelo, LegendaSelos } from '../componentes/Selo';
 import { Meandro } from '../componentes/Templo';
 import { ideiaRetomar } from '../dados/assistente';
 import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
@@ -119,6 +120,19 @@ export function Relacoes() {
       </header>
       <AvisoPrivado />
 
+      <nav className="atalhos-psi" aria-label="Aprender sobre relações">
+        <a href="#/relacoes/aprender" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Aprender</span>
+          <strong>Psicologia das relações</strong>
+          <span>Personalidade, apego, infância, conflito e mitos, em cinco níveis.</span>
+        </a>
+        <a href="#/relacoes/eu" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Me conhecer</span>
+          <strong>Seu jeito nas relações</strong>
+          <span>Questionários de personalidade e de apego, para refazer com o tempo.</span>
+        </a>
+      </nav>
+
       <div className="grade-relacoes">
         <section className="painel" aria-labelledby="t-pessoas">
           <h2 id="t-pessoas" className="sobretitulo">Pessoas</h2>
@@ -223,7 +237,7 @@ function Principios() {
           <li key={p.titulo}>
             <strong>{p.titulo}</strong>
             <span>{p.texto}</span>
-            <span className="fonte">{p.fonte}</span>
+            <FonteComSelo titulo={p.titulo} texto={p.fonte} />
           </li>
         ))}
       </ul>
@@ -234,7 +248,7 @@ function Principios() {
             <li key={l.titulo}>
               <strong>{l.autor}, <em>{l.titulo}</em></strong>
               <span>{l.ideia}</span>
-              <span className="fonte">{l.evidencia}</span>
+              <FonteComSelo titulo={l.titulo} texto={l.evidencia} />
             </li>
           ))}
         </ul>
@@ -242,6 +256,7 @@ function Principios() {
       <p className="nota-lateral">
         Pouca evidência: “linguagens do amor” e tipos como o MBTI não servem para rotular ninguém. Aqui você anota o que a pessoa mostra, e pergunta o resto.
       </p>
+      <LegendaSelos />
     </section>
   );
 }
