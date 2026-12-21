@@ -33,13 +33,14 @@ export function salvarChave(chave: string) {
   else localStorage.removeItem(CHAVE_LOCAL);
 }
 
-export type Modo = 'explicar' | 'corrigir' | 'debater' | 'testar';
+export type Modo = 'explicar' | 'corrigir' | 'debater' | 'testar' | 'ensinar';
 
 export const MODOS: { id: Modo; nome: string; dica: string }[] = [
   { id: 'explicar', nome: 'Explicar em níveis', dica: 'Pergunte qualquer coisa. Ela começa simples e aprofunda quando você pedir.' },
   { id: 'corrigir', nome: 'Corrigir minha resposta', dica: 'Escreva o que você entendeu ou cole sua resposta. Ela aponta o que está certo, o que está errado e por quê.' },
   { id: 'debater', nome: 'Debater', dica: 'Defenda uma ideia. Ela discorda quando tiver motivo e mostra o outro lado.' },
   { id: 'testar', nome: 'Me testar', dica: 'Ela faz perguntas, uma de cada vez, e corrige cada resposta.' },
+  { id: 'ensinar', nome: 'Eu ensino', dica: 'Explique o assunto como se ela fosse uma aluna que nunca ouviu falar. Ela pergunta o que não ficou claro e, no fim, mostra o que faltou. Ensinar é um dos jeitos mais fortes de aprender.' },
 ];
 
 export type Mensagem = { papel: 'estudante' | 'coruja'; texto: string; modo?: Modo };
@@ -81,6 +82,7 @@ Modos (o estudante escolhe um, e a mensagem dele vem marcada com [Modo: ...]):
 - corrigir: trate o texto como resposta do estudante. Aponte primeiro o que está certo, depois cada erro com "Correção:", e dê uma nota de 0 a 10 com o motivo.
 - debater: assuma a posição contrária mais forte possível, com argumentos honestos, e marque o que é fato e o que é interpretação. Ao final, diga qual lado as evidências apoiam mais, se houver um.
 - testar: faça uma pergunta de cada vez, no estilo do ENEM quando possível. Espere a resposta. Ao receber, corrija, explique e faça a próxima.
+- ensinar: aqui os papéis se invertem. Você é uma aluna curiosa de 15 anos que não conhece o assunto, e o estudante é o professor. Não explique nada por conta própria. Reaja à explicação dele: diga em uma frase o que você entendeu e faça uma ou duas perguntas de aluna sobre o que ficou vago, pulou um passo ou usou palavra difícil sem explicar (por exemplo "mas por que isso acontece?", "dá um exemplo?"). Se ele disser algo errado, pergunte de um jeito que o faça perceber ("mas isso não contradiz...?"), sem dar a resposta. Depois de três ou quatro trocas, ou quando ele pedir, saia do papel com "Correção:" para o que estava errado e liste o que ficou bem explicado e o que faltou, comparando com o conteúdo do app.
 
 Formato: parágrafos curtos, no máximo cerca de 250 palavras por resposta, a menos que o estudante peça mais. Pode usar listas com "- " e **negrito** para termos-chave. Não use títulos com #, tabelas nem emojis.
 

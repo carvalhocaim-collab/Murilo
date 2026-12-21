@@ -127,12 +127,12 @@ export function proximosNovos(m: Modulo, estados: Estados, exerciciosFeitos: num
  * Fila de revisões: os cartões vencidos, com módulos intercalados
  * (nunca dois cartões seguidos do mesmo módulo quando dá para evitar).
  */
-export function filaRevisoes(estados: Estados, agora: Date): EstadoCartao[] {
+export function filaRevisoes(estados: Estados, agora: Date, grupo: (id: string) => string = (id) => id.split('-')[0]): EstadoCartao[] {
   const vencidos = [...estados.values()].filter((e) => vencido(e, agora));
   vencidos.sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
   const porModulo = new Map<string, EstadoCartao[]>();
   for (const e of vencidos) {
-    const mod = e.id.split('-')[0];
+    const mod = grupo(e.id);
     porModulo.set(mod, [...(porModulo.get(mod) ?? []), e]);
   }
   const fila: EstadoCartao[] = [];
@@ -203,6 +203,32 @@ export function diasPorSemana(datas: Date[], agora: Date, semanas = 4): { inicio
     out.push({ inicio, dias });
   }
   return out;
+}
+
+/**
+ * Calibração: para cada nível de certeza marcado antes de conferir, quantas vezes você lembrou.
+ * Bem calibrado: "chute" acerta pouco, "tenho certeza" acerta quase sempre.
+ */
+export function calibracao(registros: RegistroRevisao[], agora: Date, dias = 60) {
+  const desde = agora.getTime() - dias * 864e5;
+  return ([1, 2, 3] as Confianca[]).map((nivel) => {
+    const rs = registros.filter((r) => r.confianca === nivel && r.em.getTime() >= desde);
+    const lembrou = rs.filter((r) => r.nota !== Rating.Again).length;
+    return { nivel, total: rs.length, lembrou, taxa: rs.length ? lembrou / rs.length : null };
+  });
+}
+
+/** Uma frase sobre a calibração, só quando há respostas suficientes para dizer algo. */
+export function leituraCalibracao(c: ReturnType<typeof calibracao>): string | null {
+  const [chute, acho, certeza] = c;
+  if (c.reduce((s, x) => s + x.total, 0) < 20) return null;
+  if (certeza.total >= 8 && certeza.taxa !== null && certeza.taxa < 0.8)
+    return `Quando marca “tenho certeza”, você erra ${Math.round((1 - certeza.taxa) * 100)}% das vezes. É excesso de confiança: antes de marcar certeza, tente explicar a resposta em voz alta.`;
+  if (chute.total >= 8 && chute.taxa !== null && chute.taxa > 0.6)
+    return `Quando marca “chute”, você acerta ${Math.round(chute.taxa * 100)}%. Você sabe mais do que pensa: pode confiar um pouco mais em você.`;
+  if (acho.taxa !== null && certeza.taxa !== null && certeza.taxa >= acho.taxa)
+    return 'Sua certeza acompanha o seu acerto. Isso é estar bem calibrado, e ajuda a saber o que revisar.';
+  return null;
 }
 
 /** Erros cometidos com certeza: onde mais vale revisar. */

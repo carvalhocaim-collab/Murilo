@@ -8,6 +8,7 @@ import {
 import { apagarTudo, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
+import { MINUTOS_ATE_PAUSA, pausasDesligadas, religarPausas } from '../componentes/Pausas';
 
 export function Ajustes() {
   const { ajustes, mudarAjustes, recarregar, estados, escritas } = useEstado();
@@ -143,6 +144,8 @@ export function Ajustes() {
         <p className="nota-lateral">Cada cartão novo gera algumas revisões nas semanas seguintes.</p>
       </section>
 
+      <LembretePausaAjuste />
+
       <section className="painel">
         <h2 className="sobretitulo">Seus dados</h2>
         <p>
@@ -223,6 +226,27 @@ function ChaveCoruja() {
       ) : (
         <p>A Coruja ainda não está ligada. <a href="#/coruja">Ligar a Coruja</a></p>
       )}
+    </section>
+  );
+}
+
+function LembretePausaAjuste() {
+  const [ligado, setLigado] = useState(() => !pausasDesligadas());
+  return (
+    <section className="painel">
+      <h2 className="sobretitulo">Pausas</h2>
+      <label className="linha-check">
+        <input
+          type="checkbox"
+          checked={ligado}
+          onChange={(e) => {
+            if (e.target.checked) religarPausas();
+            else localStorage.setItem('pausas-desligadas', '1');
+            setLigado(e.target.checked);
+          }}
+        />
+        Sugerir uma pausa de 5 minutos depois de {MINUTOS_ATE_PAUSA} minutos seguidos de estudo
+      </label>
     </section>
   );
 }

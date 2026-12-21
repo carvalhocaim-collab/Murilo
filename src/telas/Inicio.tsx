@@ -7,6 +7,7 @@ import {
   diasPorSemana, filaRevisoes, State, inicioDoDia, moduloAtual, nivelAtual, situacaoModulo,
 } from '../dados/srs';
 import { AvisoCopia } from '../componentes/AvisoCopia';
+import { AntesDeDormir } from '../componentes/Pausas';
 import { useTreinosDoDia } from './Capacidades';
 import { treinouHoje } from '../dados/capacidades';
 import { MATERIAS, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
@@ -131,6 +132,8 @@ export function Inicio() {
           {rotina ? <>{frasePlano(rotina)} · <a href="#/ajustes">mudar o plano</a></> : <>Um horário fixo ajuda a começar. <a href="#/ajustes">Montar meu plano</a></>}
         </p>
       </section>
+
+      <AntesDeDormir vencidas={vencidas} />
 
       <section aria-labelledby="t-materias" className="inicio-materias">
         <div className="sessao-cabeca">

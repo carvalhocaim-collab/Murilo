@@ -211,6 +211,7 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
   const [lista, setLista] = useState<QuestaoEnem[] | null>(null);
   const [quantas, setQuantas] = useState(5);
   const [cronometro, setCronometro] = useState(true);
+  const [prova, setProva] = useState(false);
 
   const base = useMemo(() => {
     if (tema) return questoesEnem.filter((q) => q.tema === tema);
@@ -256,9 +257,22 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
             )}
             {direto && <p>{base.length} {base.length === 1 ? 'questão' : 'questões'}.</p>}
             <label className="linha-check">
-              <input type="checkbox" checked={cronometro} onChange={(e) => setCronometro(e.target.checked)} />
+              <input type="checkbox" checked={cronometro || prova} disabled={prova} onChange={(e) => setCronometro(e.target.checked)} />
               Mostrar cronômetro (meta: 3 minutos por questão)
             </label>
+            <label className="linha-check">
+              <input type="checkbox" checked={prova} onChange={(e) => setProva(e.target.checked)} />
+              <span>
+                <strong>Condição de prova</strong>: tempo limite de 3 minutos por questão no total, sem ver a correção até o fim,
+                sem voltar e sem consultar. Treinar como vai ser no dia ajuda o que você sabe a aparecer na hora da prova.
+              </span>
+            </label>
+            {prova && (
+              <p className="nota-lateral">
+                Antes de começar: celular no silencioso, caderno e caneta ao lado, nada aberto além do app. No fim você vê a
+                correção de todas e marca por que errou cada uma.
+              </p>
+            )}
             <p className="nota-lateral">Dica: tenha o caderno ao lado. Anote em uma linha o que o texto-base diz antes de ler as alternativas.</p>
             <button className="botao" type="button" onClick={() => setLista(embaralhar(base).slice(0, direto ? base.length : quantas))}>
               Começar
@@ -268,10 +282,10 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
       </div>
     );
   }
-  return <Rodada lista={lista} titulo={titulo} cronometro={cronometro} />;
+  return <Rodada lista={lista} titulo={prova ? `${titulo} · condição de prova` : titulo} cronometro={cronometro || prova} prova={prova} />;
 }
 
-function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: string; cronometro: boolean }) {
+function Rodada({ lista, titulo, cronometro, prova = false }: { lista: QuestaoEnem[]; titulo: string; cronometro: boolean; prova?: boolean }) {
   const [i, setI] = useState(0);
   const [escolha, setEscolha] = useState<number | null>(null);
   const [conferida, setConferida] = useState(false);
@@ -279,6 +293,7 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
   const [agora, setAgora] = useState(Date.now());
   const inicioQuestao = useRef(Date.now());
   const inicioTotal = useRef(Date.now());
+  const fimTotal = useRef<number | null>(null);
   const topo = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -287,11 +302,26 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
     return () => clearInterval(t);
   }, [cronometro]);
 
-  if (i >= lista.length) return <Resultado feitas={feitas} titulo={titulo} totalSeg={(Date.now() - inicioTotal.current) / 1000} />;
-
-  const q = lista[i];
+  const limite = lista.length * SEGUNDOS_POR_QUESTAO;
   const seg = (agora - inicioQuestao.current) / 1000;
   const segTotal = (agora - inicioTotal.current) / 1000;
+  const esgotou = prova && segTotal >= limite;
+
+  if (i >= lista.length || esgotou) {
+    // Fixa o tempo do fim, para o resultado não mudar enquanto o relógio continua.
+    fimTotal.current ??= Math.min((Date.now() - inicioTotal.current) / 1000, prova ? limite : Infinity);
+    return (
+      <Resultado
+        feitas={feitas}
+        titulo={titulo}
+        totalSeg={fimTotal.current}
+        prova={prova}
+        semResposta={lista.length - feitas.length}
+      />
+    );
+  }
+
+  const q = lista[i];
 
   async function conferir() {
     if (escolha === null) return;
@@ -299,7 +329,9 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
     const certa = escolha === q.correta;
     const idResposta = await salvarRespostaEnem({ questao: q.id, escolha, certa, segundos, em: new Date() });
     setFeitas((f) => [...f, { questao: q, escolha, certa, segundos, idResposta }]);
-    setConferida(true);
+    // Na condição de prova a correção só aparece no fim.
+    if (prova) proxima();
+    else setConferida(true);
   }
 
   function proxima() {
@@ -317,7 +349,7 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
         <span className="sobretitulo">{titulo} · Questão {i + 1} de {lista.length}</span>
         {cronometro && (
           <span className={`cronometro${seg > SEGUNDOS_POR_QUESTAO ? ' passou' : ''}`} role="timer" aria-live="off">
-            {tempo(seg)} nesta · {tempo(segTotal)} no total
+            {prova ? `${tempo(Math.max(0, limite - segTotal))} restantes` : `${tempo(seg)} nesta · ${tempo(segTotal)} no total`}
           </span>
         )}
       </header>
@@ -341,7 +373,9 @@ function Rodada({ lista, titulo, cronometro }: { lista: QuestaoEnem[]; titulo: s
           })}
         </fieldset>
         {!conferida ? (
-          <button className="botao" type="button" disabled={escolha === null} onClick={conferir}>Confirmar resposta</button>
+          <button className="botao" type="button" disabled={escolha === null} onClick={conferir}>
+            {prova ? (i + 1 < lista.length ? 'Confirmar e seguir' : 'Confirmar e terminar') : 'Confirmar resposta'}
+          </button>
         ) : (
           <div className={`painel resultado-questao ${escolha === q.correta ? 'acertou' : 'errou'}`} role="status">
             <strong>{escolha === q.correta ? 'Você acertou.' : `Resposta certa: ${LETRAS[q.correta]}.`}</strong>
@@ -381,10 +415,15 @@ function SeletorMotivo({ idResposta, inicial }: { idResposta?: number; inicial?:
   );
 }
 
-function Resultado({ feitas, titulo, totalSeg }: { feitas: Feita[]; titulo: string; totalSeg: number }) {
+function Resultado({ feitas, titulo, totalSeg, prova = false, semResposta = 0 }: { feitas: Feita[]; titulo: string; totalSeg: number; prova?: boolean; semResposta?: number }) {
   const certas = feitas.filter((f) => f.certa).length;
   const media = feitas.length ? totalSeg / feitas.length : 0;
   const erradas = feitas.filter((f) => !f.certa);
+  const lentas = feitas.filter((f) => f.segundos > SEGUNDOS_POR_QUESTAO);
+  const porDisciplina = DISCIPLINAS_ENEM.map((d) => {
+    const fs = feitas.filter((f) => temaEnemPorId.get(f.questao.tema)?.disciplina === d.id);
+    return { ...d, total: fs.length, certas: fs.filter((f) => f.certa).length };
+  }).filter((d) => d.total > 0);
   return (
     <div className="pagina estreita">
       <header className="cabeca-pagina">
@@ -393,7 +432,32 @@ function Resultado({ feitas, titulo, totalSeg }: { feitas: Feita[]; titulo: stri
         <p className="subtitulo">
           Tempo médio: {tempo(media)} por questão {media <= SEGUNDOS_POR_QUESTAO ? '(dentro da meta de 3 minutos).' : '(acima da meta de 3 minutos; treine o ritmo).'}
         </p>
+        {semResposta > 0 && (
+          <p className="aviso-pequeno">
+            O tempo acabou com {semResposta} {semResposta === 1 ? 'questão sem resposta' : 'questões sem resposta'}. Na prova, deixe as
+            longas para o fim e nunca deixe em branco: marque a mais coerente.
+          </p>
+        )}
       </header>
+      {feitas.length > 0 && (porDisciplina.length > 1 || lentas.length > 0) && (
+        <section className="painel painel-faixa" aria-labelledby="t-analise">
+          <h2 id="t-analise" className="sobretitulo">Análise da rodada</h2>
+          {porDisciplina.length > 1 && (
+            <ul className="lista-simples">
+              {porDisciplina.map((d) => (
+                <li key={d.id}><strong>{d.nome}</strong>: {d.certas} de {d.total}</li>
+              ))}
+            </ul>
+          )}
+          {lentas.length > 0 && (
+            <p>
+              {lentas.length} {lentas.length === 1 ? 'questão passou' : 'questões passaram'} de 3 minutos
+              {lentas.some((f) => !f.certa) && `, e ${lentas.filter((f) => !f.certa).length} delas você errou`}. Questão que trava
+              custa tempo das outras: na prova, pule e volte.
+            </p>
+          )}
+        </section>
+      )}
       {erradas.length > 0 ? (
         <section aria-labelledby="t-erradas">
           <h2 id="t-erradas" className="titulo-secao">O que errou</h2>
@@ -403,6 +467,12 @@ function Resultado({ feitas, titulo, totalSeg }: { feitas: Feita[]; titulo: stri
               <li key={f.questao.id} className="painel">
                 <p><strong>{f.questao.enunciado}</strong></p>
                 <p>Você marcou {LETRAS[f.escolha]}; a certa é {LETRAS[f.questao.correta]}: {f.questao.alternativas[f.questao.correta]}</p>
+                {prova && (
+                  <details>
+                    <summary>Ver explicação</summary>
+                    <p className="texto-leitura">{f.questao.explicacao}</p>
+                  </details>
+                )}
                 <SeletorMotivo idResposta={f.idResposta} />
               </li>
             ))}
