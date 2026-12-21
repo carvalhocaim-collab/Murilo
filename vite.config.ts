@@ -18,6 +18,8 @@ export default defineConfig({
         start_url: './',
         scope: './',
         display: 'standalone',
+        // No Android, o app instalado aparece em "Compartilhar": WhatsApp → Rascunho abre Responder com a Coruja.
+        share_target: { action: './', method: 'GET', params: { title: 'titulo', text: 'texto', url: 'link' } },
         background_color: '#14100D',
         theme_color: '#14100D',
         icons: [

@@ -11,6 +11,8 @@ import { Aulas, AulaTela } from './telas/Aula';
 import { Marcos, PaisTela } from './telas/Mundo';
 
 const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
+const Assistente = lazy(() => import('./telas/Assistente').then((m) => ({ default: m.Assistente })));
+const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default: m.Responder })));
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
@@ -183,6 +185,22 @@ export function App() {
         </Suspense>
       );
       break;
+    case 'assistente':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
+          <Assistente />
+        </Suspense>
+      );
+      ativa = 'coruja';
+      break;
+    case 'responder':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
+          <Responder pessoaId={arg} key={arg ?? 'nova'} />
+        </Suspense>
+      );
+      ativa = 'coruja';
+      break;
     case 'fontes':
       tela = <Fontes />;
       ativa = 'mundo';
@@ -217,6 +235,7 @@ export function App() {
     { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
+    { id: 'assistente', rotulo: 'Super Coruja', href: '#/assistente' },
     { id: 'capacidades', rotulo: 'Capacidades', href: '#/capacidades' },
     { id: 'metodo', rotulo: 'Método', href: '#/metodo' },
     { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
@@ -271,6 +290,11 @@ export function App() {
           ))}
         <MenuMais itens={itens.filter((i) => !i.principal)} ativa={ativa} lugar="baixo" />
       </nav>
+      {ativa !== 'coruja' && (
+        <a href="#/assistente" className="coruja-flutuante" aria-label="Abrir a Super Coruja">
+          <Coruja tamanho={30} />
+        </a>
+      )}
     </>
   );
 }
