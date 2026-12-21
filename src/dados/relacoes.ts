@@ -47,6 +47,10 @@ export type Pessoa = {
   conversas: Conversa[];
   /** missões do plano de aproximação já feitas */
   missoes?: MissaoFeita[];
+  /** diário de gratidão: o que a pessoa fez e você agradece */
+  gratidao?: Nota[];
+  /** limites que você quer combinar com a pessoa */
+  limites?: Nota[];
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -298,6 +302,10 @@ export function lerFicha(texto: string, agora = new Date()): Pessoa {
   p.disse = lista(e.disse).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.acho = lista(e.acho).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.evitar = lista(e.evitar).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+  for (const k of ['gratidao', 'limites'] as const) {
+    const notas = lista(e[k]).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+    if (notas.length) p[k] = notas;
+  }
   p.favoritos = lista(e.favoritos)
     .map((f: { categoria?: string; texto: string; em?: Date }) => ({
       ...paraNota(f, agora),
@@ -327,6 +335,8 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     disse: junta(atual.disse, nova.disse),
     acho: junta(atual.acho, nova.acho),
     evitar: junta(atual.evitar, nova.evitar),
+    gratidao: junta(atual.gratidao ?? [], nova.gratidao ?? []),
+    limites: junta(atual.limites ?? [], nova.limites ?? []),
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
     conversas: [...atual.conversas, ...nova.conversas],
