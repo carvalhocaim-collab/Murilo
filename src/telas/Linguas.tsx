@@ -297,7 +297,7 @@ function GuardarFrase({ l, origem, inicial = '' }: { l: Lingua; origem: string; 
     if (!alvo.trim()) return;
     const f: FraseMinha = { lingua: l.id, alvo: alvo.trim(), pt: pt.trim(), origem: de.trim() };
     await escrever(MODULO_LINGUAS, 'questionario', INDICE_FRASE, JSON.stringify(f));
-    setOk(`Guardada: "${f.alvo}". Ela entra nas suas frases de amanhã em diante, junto com as revisões.`);
+    setOk(`Guardada: "${f.alvo}". Ela entra no seu baralho de frases e depois nas revisões.`);
     setAlvo('');
     setPt('');
   }
