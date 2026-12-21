@@ -1,3 +1,4 @@
+import { enemVencidas } from '../dados/esquecendo';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -208,7 +209,8 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
   const base = useMemo(() => {
     if (tema) return questoesEnem.filter((q) => q.tema === tema);
     if (deErros && respostas) {
-      return [...ultimas(respostas).values()].filter((r) => !r.certa).map((r) => questaoEnemPorId.get(r.questao)!).filter(Boolean);
+      // Só as que voltam hoje: 1 dia depois do erro e, a cada acerto seguido, em 3, 7, 21 e 60 dias.
+      return enemVencidas(respostas, new Date()).map((r) => questaoEnemPorId.get(r.questao)!).filter(Boolean);
     }
     return questoesEnem;
   }, [tema, deErros, respostas]);
@@ -228,7 +230,11 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
           <h1>{titulo}</h1>
         </header>
         {base.length === 0 ? (
-          <p>Nenhuma questão para refazer. Bom sinal!</p>
+          <p>
+            {deErros
+              ? 'Nenhuma questão para refazer hoje. As que você errou voltam 1 dia depois do erro e, a cada acerto seguido, em 3, 7, 21 e 60 dias.'
+              : 'Nenhuma questão aqui.'}
+          </p>
         ) : (
           <section className="painel">
             {!direto && (
@@ -433,7 +439,7 @@ export function CadernoErros() {
               <ul className="lista">{contagem.map((m) => <li key={m.id}><strong>{m.rotulo}</strong>: {m.n}. {m.dica}</li>)}</ul>
             </section>
           )}
-          <a className="botao" href="#/enem/refazer">Refazer os {erros.length} erros</a>
+          <a className="botao" href="#/enem/refazer">Refazer os que voltam hoje</a>
           <ul className="lista-erros">
             {erros.map((r) => {
               const q = questaoEnemPorId.get(r.questao);

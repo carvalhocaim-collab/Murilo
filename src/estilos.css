@@ -1009,3 +1009,8 @@ input[type='text'] {
 .aviso-copia { border-left: 4px solid var(--ouro); margin-bottom: 16px; }
 .aviso-copia .acoes { align-items: center; }
 .copia-automatica { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--borda); }
+
+/* ===== O que está escapando ===== */
+.escapando { margin-top: 18px; }
+.lista-escapando { list-style: none; padding: 0; margin: 0 0 12px; }
+.lista-escapando li { display: flex; flex-direction: column; padding: 8px 0; border-bottom: 1px solid var(--borda); }
