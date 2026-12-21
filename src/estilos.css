@@ -1004,3 +1004,8 @@ input[type='text'] {
 .retorno-cap.errou { background: rgb(163 38 27 / 0.12); border: 1px solid var(--perigo); }
 .resultado-cap { display: flex; flex-direction: column; gap: 10px; }
 .erros-cap .nota-lateral { font-size: 0.85rem; }
+
+/* ===== Cópia de segurança ===== */
+.aviso-copia { border-left: 4px solid var(--ouro); margin-bottom: 16px; }
+.aviso-copia .acoes { align-items: center; }
+.copia-automatica { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--borda); }

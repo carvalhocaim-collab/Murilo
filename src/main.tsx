@@ -12,6 +12,9 @@ import '@fontsource/source-serif-4/latin-600.css';
 import './estilos.css';
 import { App } from './App';
 import { ProvedorEstado } from './dados/estado';
+import { iniciarCopiaAutomatica } from './dados/backup';
+
+iniciarCopiaAutomatica();
 
 createRoot(document.getElementById('raiz')!).render(
   <StrictMode>

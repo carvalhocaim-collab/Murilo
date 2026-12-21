@@ -72,7 +72,7 @@ export function confere(q: Questao, resposta: string | number): boolean {
 // ---- Sessões guardadas e o mapa ----
 
 export type Resposta = { h: string; q: string; ok: boolean };
-export type Sessao = { modo: 'teste' | 'treino'; habilidade?: string; respostas: Resposta[] };
+export type Sessao = { modo: 'teste' | 'treino'; habilidade?: string; /** veio do treino do dia */ diario?: boolean; respostas: Resposta[] };
 export type SessaoDatada = Sessao & { em: Date };
 
 export function lerSessao(texto: string): Sessao | null {
@@ -144,3 +144,53 @@ export const CARTOES_CAP: CartaoConteudo[] = QUESTOES_PORTUGUES.map((q) => ({
   verso: `${q.opcoes![q.resposta]}. ${q.explicacao}`,
 }));
 export const cartaoDaQuestao = (q: Questao) => (habilidadePorId.get(q.habilidade)?.banco ? `c.${q.id}` : null);
+
+// ---- Treino do dia: poucos minutos, as duas áreas misturadas ----
+
+/** Questões por área no treino do dia: 3 do degrau atual e 1 de revisão de um degrau anterior. */
+export const NO_DEGRAU_ATUAL = 3;
+export const DE_REVISAO = 1;
+
+/** Qual degrau cada área treina hoje e qual degrau anterior volta para revisão. */
+export function planoDoDia(area: AreaCap, mapa: Estimativa[], r: Rng) {
+  const atual = proximoDegrau(area, mapa) ?? area.habilidades[area.habilidades.length - 1];
+  const i = area.habilidades.indexOf(atual);
+  const anteriores = area.habilidades.slice(0, i);
+  const revisao = anteriores.length ? anteriores[Math.floor(r() * anteriores.length)] : undefined;
+  return { atual, revisao };
+}
+
+/**
+ * Monta o treino do dia: em cada área, o degrau que ainda não está firme e um degrau anterior,
+ * para não esquecer. As áreas se alternam (prática intercalada).
+ */
+export function montarDiario(areas: { area: AreaCap; mapa: Estimativa[] }[], r: Rng): Questao[] {
+  const blocos = areas.map(({ area, mapa }) => {
+    const { atual, revisao } = planoDoDia(area, mapa, r);
+    const qs = questoesDe(atual, NO_DEGRAU_ATUAL + (revisao ? 0 : DE_REVISAO), r);
+    if (revisao) qs.push(...questoesDe(revisao, DE_REVISAO, r));
+    return embaralhar(qs, r);
+  });
+  const out: Questao[] = [];
+  const maior = Math.max(...blocos.map((b) => b.length));
+  for (let k = 0; k < maior; k++) for (const b of blocos) if (b[k]) out.push(b[k]);
+  return out;
+}
+
+const diaDe = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+
+/** Dias seguidos com treino do dia, contando hoje (ou ontem, se hoje ainda não treinou). */
+export function diasSeguidos(datas: Date[], hoje = new Date()): number {
+  const dias = new Set(datas.map(diaDe));
+  const umDia = 86400000;
+  let d = diaDe(hoje);
+  if (!dias.has(d)) d -= umDia;
+  let n = 0;
+  while (dias.has(d)) {
+    n++;
+    d = diaDe(new Date(d - umDia / 2));
+  }
+  return n;
+}
+
+export const treinouHoje = (datas: Date[], hoje = new Date()) => datas.some((d) => diaDe(d) === diaDe(hoje));

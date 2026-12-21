@@ -18,7 +18,7 @@ import { Modulo, NaoEncontrado } from './telas/Modulo';
 import { PessoaTela, Relacoes } from './telas/Relacoes';
 import { AulaPsicologia, TrilhaPsicologia } from './telas/RelacoesPsicologia';
 import { MeConhecer } from './telas/MeConhecer';
-import { Capacidades, HabilidadeTela, TesteCapacidade } from './telas/Capacidades';
+import { Capacidades, HabilidadeTela, TesteCapacidade, TreinoDoDia } from './telas/Capacidades';
 import { Personagens, PersonagemTela } from './telas/Personagens';
 import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
@@ -133,6 +133,7 @@ export function App() {
       break;
     case 'capacidades':
       tela = !arg ? <Capacidades />
+        : arg === 'hoje' ? <TreinoDoDia key="hoje" />
         : partes[2] === 'teste' ? <TesteCapacidade area={arg} key={`${arg}-teste`} />
           : <HabilidadeTela area={arg} habilidade={partes[2]} key={`${arg}-${partes[2]}`} />;
       break;
