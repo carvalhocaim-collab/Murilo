@@ -1,0 +1,85 @@
+{
+  "id": "desenvolvimento",
+  "nome": "Desenvolvimento, IDH e meio ambiente",
+  "datas": "tema atual",
+  "ano": 1990,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Durante décadas, o sucesso de um país foi medido só pelo PIB, o valor de tudo o que ele produz. Mas um PIB alto pode conviver com pobreza, doença e analfabetismo.",
+    "Em 1990, o economista paquistanês Mahbub ul Haq, com Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
+    "Hoje se discute também o desenvolvimento sustentável: crescer sem destruir as condições de vida das próximas gerações, como definiu o Relatório Brundtland (1987)."
+  ],
+  "pergunta": "O que significa um país se desenvolver?",
+  "conceitos": [
+    {
+      "nome": "PIB e PIB per capita",
+      "explicacao": "PIB é o valor de bens e serviços produzidos num ano. Per capita é esse valor dividido pela população.",
+      "exemplo": "Dois países com o mesmo PIB podem ter PIB per capita muito diferentes."
+    },
+    {
+      "nome": "IDH",
+      "explicacao": "Índice de 0 a 1 que combina renda, educação e saúde (expectativa de vida).",
+      "exemplo": "Noruega e Suíça estão entre os IDHs mais altos; o Brasil fica na faixa de alto desenvolvimento."
+    },
+    {
+      "nome": "Desenvolvimento sustentável",
+      "explicacao": "Atender às necessidades de hoje sem comprometer as gerações futuras.",
+      "exemplo": "Os Objetivos de Desenvolvimento Sustentável (ODS) da ONU para 2030."
+    },
+    {
+      "nome": "Externalidade",
+      "explicacao": "Custo ou benefício que uma atividade gera para quem não participa dela, e que o preço não mostra.",
+      "exemplo": "A poluição de uma fábrica, paga pela saúde dos vizinhos."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que PIB não basta",
+    "passos": [
+      "O PIB mede a produção, não como ela é distribuída.",
+      "Também conta como positivo o que destrói: desmatar e vender madeira aumenta o PIB.",
+      "Não mede saúde, educação, tempo livre ou meio ambiente.",
+      "Por isso surgiram outros índices, como IDH, Gini (desigualdade) e medidas de sustentabilidade."
+    ],
+    "fonte": "PNUD, Relatório de Desenvolvimento Humano; Relatório Brundtland (1987)."
+  },
+  "criticas": [
+    {
+      "quem": "IDH também é simples",
+      "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas."
+    },
+    {
+      "quem": "Crescer ou não crescer?",
+      "texto": "Há quem defenda o “decrescimento” nos países ricos; outros dizem que países pobres ainda precisam crescer para tirar pessoas da pobreza."
+    }
+  ],
+  "ligacao": "Esses índices aparecem toda hora em gráficos do ENEM e em notícias sobre o Brasil.",
+  "leia": "Desenvolvimento como liberdade, de Amartya Sen (Companhia das Letras).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é PIB per capita?",
+      "verso": "O valor produzido no país dividido pela população."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais dimensões o IDH combina?",
+      "verso": "Renda, educação e saúde (expectativa de vida)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é desenvolvimento sustentável?",
+      "verso": "Atender às necessidades de hoje sem comprometer as gerações futuras (Brundtland, 1987)."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é externalidade?",
+      "verso": "Custo ou benefício para terceiros que o preço não mostra, como a poluição."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que o PIB não basta para medir desenvolvimento?",
+      "verso": "Não mede distribuição, saúde, educação nem destruição ambiental."
+    }
+  ]
+}

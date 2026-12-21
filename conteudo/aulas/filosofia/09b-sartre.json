@@ -1,0 +1,85 @@
+{
+  "id": "sartre",
+  "nome": "Jean-Paul Sartre e o existencialismo",
+  "datas": "1905–1980",
+  "ano": 1905,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Viveu a vida toda com Simone de Beauvoir, numa relação aberta e de parceria intelectual.",
+    "Escreveu O ser e o nada (1943), romances como A náusea e peças de teatro. Em 1945 deu a conferência O existencialismo é um humanismo, que virou um manifesto popular.",
+    "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu dezenas de milhares de pessoas em Paris."
+  ],
+  "pergunta": "Se não há uma natureza humana pronta, quem decide quem você é?",
+  "conceitos": [
+    {
+      "nome": "A existência precede a essência",
+      "explicacao": "Primeiro existimos, depois nos definimos pelo que fazemos. Não há um “manual” de quem devemos ser.",
+      "exemplo": "Ninguém nasce corajoso ou covarde: torna-se, pelas escolhas."
+    },
+    {
+      "nome": "Condenados à liberdade",
+      "explicacao": "Somos livres mesmo quando não queremos, porque até não escolher é uma escolha.",
+      "exemplo": "Deixar de decidir sobre o ENEM também é decidir."
+    },
+    {
+      "nome": "Má-fé",
+      "explicacao": "Fingir para si mesmo que não é livre, se escondendo atrás de papéis ou circunstâncias.",
+      "exemplo": "“Não tive escolha, todo mundo faz assim.”"
+    },
+    {
+      "nome": "Responsabilidade",
+      "explicacao": "Ao escolher, escolhemos também uma imagem do que o ser humano deve ser, e respondemos por isso.",
+      "exemplo": "Escolher ser honesto é dizer que vale a pena ser honesto."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que somos responsáveis por tudo o que escolhemos",
+    "passos": [
+      "Se não existe uma natureza humana dada por Deus ou pela biologia que determine o que fazemos,",
+      "então cada pessoa se faz pelos seus atos.",
+      "Logo, não há desculpa que tire de nós a autoria das escolhas.",
+      "Essa liberdade gera angústia, mas também dignidade: somos autores da própria vida."
+    ],
+    "fonte": "Sartre, O existencialismo é um humanismo (1945)."
+  },
+  "criticas": [
+    {
+      "quem": "Liberdade com limites",
+      "texto": "Críticos, inclusive Beauvoir e depois o próprio Sartre, lembraram que pobreza, opressão e história limitam muito as escolhas reais."
+    },
+    {
+      "quem": "Psicologia",
+      "texto": "Pesquisas sobre hábitos e vieses mostram que muito do que fazemos não é escolha consciente, o que complica a ideia de liberdade total."
+    }
+  ],
+  "ligacao": "O existencialismo conversa direto com a pergunta “o que vou fazer da minha vida?”, e dialoga com Camus e Beauvoir, que já estão na sua trilha.",
+  "leia": "O existencialismo é um humanismo, de Jean-Paul Sartre (Vozes), curto e direto.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que significa “a existência precede a essência”?",
+      "verso": "Primeiro existimos; depois nos definimos pelo que fazemos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é estar condenado à liberdade?",
+      "verso": "Não podemos deixar de escolher: até não escolher é escolha."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é má-fé para Sartre?",
+      "verso": "Fingir que não é livre, se escondendo atrás de papéis ou circunstâncias."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que Sartre recusou o Nobel?",
+      "verso": "Disse que um escritor não deve virar instituição."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a principal crítica à liberdade sartriana?",
+      "verso": "Pobreza, opressão e hábitos limitam muito as escolhas reais."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "desigualdade",
+  "nome": "Desigualdade social e racial no Brasil",
+  "datas": "tema atual",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "O Brasil está entre os países mais desiguais do mundo. Segundo dados do IBGE, os 10% mais ricos ficam com cerca de 40% da renda, e o 1% mais rico ganha dezenas de vezes mais que a metade mais pobre.",
+    "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia.",
+    "Sociólogos como Florestan Fernandes, Lélia Gonzalez e Silvio Almeida mostraram que isso não é acaso: vem da escravidão e se reproduz por mecanismos atuais de escola, trabalho, moradia e justiça."
+  ],
+  "pergunta": "Por que a desigualdade no Brasil é tão grande e tão persistente?",
+  "conceitos": [
+    {
+      "nome": "Estratificação",
+      "explicacao": "A divisão da sociedade em camadas com acesso diferente a renda, educação, poder e prestígio.",
+      "exemplo": "Classes sociais medidas por renda, escolaridade e ocupação."
+    },
+    {
+      "nome": "Mobilidade social",
+      "explicacao": "A possibilidade de mudar de camada ao longo da vida ou entre gerações. No Brasil ela é baixa: a origem da família pesa muito.",
+      "exemplo": "Filhos de pais sem escolaridade têm muito menos chance de concluir o ensino superior."
+    },
+    {
+      "nome": "Racismo estrutural",
+      "explicacao": "O racismo não está só em atitudes individuais: está nas regras, instituições e práticas que produzem desvantagem para negros, mesmo sem intenção.",
+      "exemplo": "Abordagens policiais mais frequentes em jovens negros; currículos que apagam a história africana."
+    },
+    {
+      "nome": "Políticas de ação afirmativa",
+      "explicacao": "Medidas que reservam vagas ou dão apoio a grupos historicamente excluídos, para corrigir desigualdades.",
+      "exemplo": "A Lei de Cotas (2012) nas universidades federais."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como a desigualdade se reproduz",
+    "passos": [
+      "Famílias mais ricas investem mais em educação, saúde e contatos.",
+      "Isso dá aos filhos vantagem na escola e no mercado de trabalho.",
+      "Com mais renda, eles moram em lugares com melhor serviço público e mais segurança.",
+      "Sem políticas que interrompam o ciclo (escola pública de qualidade, cotas, transferência de renda), a vantagem passa de geração em geração."
+    ],
+    "fonte": "Pierre Bourdieu, A reprodução; IBGE, Desigualdades sociais por cor ou raça no Brasil (2022)."
+  },
+  "criticas": [
+    {
+      "quem": "Mérito individual",
+      "texto": "Há quem diga que o esforço basta. Sociólogos respondem que o esforço conta, mas parte de pontos de largada muito diferentes."
+    },
+    {
+      "quem": "Classe ou raça?",
+      "texto": "Há debate sobre o peso de cada uma. Estudos mostram que, mesmo com renda e escolaridade iguais, pessoas negras ganham menos, o que indica que raça pesa por si."
+    }
+  ],
+  "ligacao": "Entender a desigualdade ajuda a ler a própria trajetória sem culpa e sem ilusão, e é tema frequente de redação no ENEM.",
+  "leia": "Racismo estrutural, de Silvio Almeida (Jandaíra, coleção Feminismos Plurais).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é estratificação social?",
+      "verso": "A divisão da sociedade em camadas com acesso desigual a renda, educação, poder e prestígio."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é mobilidade social?",
+      "verso": "A chance de mudar de camada social. No Brasil é baixa."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é racismo estrutural?",
+      "verso": "Racismo presente em regras e instituições, que gera desvantagem mesmo sem intenção individual."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que são ações afirmativas?",
+      "verso": "Políticas para grupos historicamente excluídos, como a Lei de Cotas (2012)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que dado mostra que raça pesa por si?",
+      "verso": "Mesmo com renda e escolaridade iguais, pessoas negras ganham menos."
+    }
+  ]
+}

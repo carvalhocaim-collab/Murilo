@@ -1,0 +1,85 @@
+{
+  "id": "utilitarismo",
+  "nome": "Utilitarismo: Bentham e Mill",
+  "datas": "1748–1873",
+  "ano": 1748,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Jeremy Bentham nasceu em Londres em 1748. Defendeu reformas radicais para a época: fim da escravidão, direitos das mulheres, fim da pena por homossexualidade e atenção ao sofrimento dos animais.",
+    "John Stuart Mill, nascido em 1806, foi educado pelo pai, amigo de Bentham, para ser um gênio: aprendeu grego aos 3 anos. Aos 20, teve uma crise depressiva e saiu dela lendo poesia, o que mudou sua visão de felicidade.",
+    "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859) e, com Harriet Taylor, A sujeição das mulheres (1869). Foi deputado e defendeu o voto feminino no Parlamento inglês."
+  ],
+  "pergunta": "Uma ação é certa quando produz mais felicidade?",
+  "conceitos": [
+    {
+      "nome": "Princípio de utilidade",
+      "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas.",
+      "exemplo": "Uma política que melhora a vida de muitos e prejudica pouco."
+    },
+    {
+      "nome": "Consequencialismo",
+      "explicacao": "Julgar ações pelas consequências, e não pelas intenções ou por regras fixas.",
+      "exemplo": "Mentir para salvar uma vida seria certo, se a consequência for melhor."
+    },
+    {
+      "nome": "Prazeres superiores e inferiores",
+      "explicacao": "Mill disse que há prazeres de qualidade maior, como os do pensamento e da arte: “melhor ser um Sócrates insatisfeito do que um tolo satisfeito”.",
+      "exemplo": "Ler um livro difícil versus só rolar a tela."
+    },
+    {
+      "nome": "Princípio do dano",
+      "explicacao": "Em Sobre a liberdade, Mill diz que o Estado só pode limitar a liberdade de alguém para evitar dano a outros.",
+      "exemplo": "Proibir dirigir bêbado, mas não proibir alguém de ter uma opinião impopular."
+    }
+  ],
+  "argumento": {
+    "titulo": "O problema do bonde",
+    "passos": [
+      "Um bonde desgovernado vai matar cinco pessoas.",
+      "Você pode puxar uma alavanca e desviá-lo para outro trilho, onde ele matará uma.",
+      "Pelo cálculo utilitarista, salvar cinco e perder um é melhor.",
+      "Mas muita gente sente que empurrar uma pessoa para parar o bonde seria errado, mesmo com a mesma conta, o que mostra os limites do cálculo."
+    ],
+    "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976), sobre o problema do bonde."
+  },
+  "criticas": [
+    {
+      "quem": "Kant",
+      "texto": "Para Kant, pessoas nunca podem ser usadas só como meio, mesmo para um bem maior. Os direitos não entram na conta."
+    },
+    {
+      "quem": "Medir felicidade",
+      "texto": "Como comparar a felicidade de pessoas diferentes? Críticos dizem que o cálculo é impossível ou ignora a justiça na distribuição."
+    }
+  ],
+  "ligacao": "Utilitarismo e Kant são as duas éticas mais cobradas no ENEM, e aparecem em debates sobre saúde pública e políticas sociais.",
+  "leia": "O utilitarismo, de John Stuart Mill (Iluminuras), ou Justiça, de Michael Sandel (Civilização Brasileira).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que diz o princípio de utilidade?",
+      "verso": "A ação certa produz a maior felicidade para o maior número."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é consequencialismo?",
+      "verso": "Julgar ações pelas consequências."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o princípio do dano de Mill?",
+      "verso": "O Estado só pode limitar a liberdade para evitar dano a outros."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que significa “melhor ser um Sócrates insatisfeito”?",
+      "verso": "Para Mill, há prazeres de qualidade superior."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica kantiana ao utilitarismo?",
+      "verso": "Pessoas não podem ser usadas só como meio, mesmo para um bem maior."
+    }
+  ]
+}

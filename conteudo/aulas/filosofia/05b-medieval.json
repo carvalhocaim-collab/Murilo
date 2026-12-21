@@ -1,0 +1,85 @@
+{
+  "id": "filosofia-medieval",
+  "nome": "Fé e razão: Agostinho e Tomás de Aquino",
+  "datas": "354–1274",
+  "ano": 354,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Agostinho nasceu em 354 em Tagaste, no norte da África (atual Argélia). Depois de uma juventude agitada, converteu-se ao cristianismo e virou bispo de Hipona. Escreveu Confissões e A cidade de Deus, unindo a fé cristã a ideias de Platão.",
+    "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, recém-redescoberto pelos europeus graças a tradutores árabes e judeus, para mostrar que fé e razão não se contradizem.",
+    "A filosofia medieval não foi um período de “trevas”: houve universidades, debates e a transmissão do saber grego por pensadores islâmicos como Avicena e Averróis."
+  ],
+  "pergunta": "Fé e razão podem conviver?",
+  "conceitos": [
+    {
+      "nome": "Crer para compreender",
+      "explicacao": "Para Agostinho, a fé ilumina a razão: é preciso crer para entender as verdades mais altas.",
+      "exemplo": "“Creio para compreender.”"
+    },
+    {
+      "nome": "Livre-arbítrio e o mal",
+      "explicacao": "Agostinho explica o mal como ausência de bem, causado pelo mau uso da liberdade humana, e não por Deus.",
+      "exemplo": "A pessoa escolhe mentir: o mal vem da escolha, não da criação."
+    },
+    {
+      "nome": "Harmonia entre fé e razão",
+      "explicacao": "Para Tomás, a razão chega a algumas verdades sozinha (como a existência de Deus) e a fé completa o que a razão não alcança.",
+      "exemplo": "As cinco vias de Tomás para provar que Deus existe."
+    },
+    {
+      "nome": "Escolástica",
+      "explicacao": "Método das universidades medievais: ler autoridades, levantar objeções e responder com argumentos.",
+      "exemplo": "Cada artigo da Suma começa com as objeções contra a tese."
+    }
+  ],
+  "argumento": {
+    "titulo": "A primeira via de Tomás: o movimento",
+    "passos": [
+      "Vemos que as coisas mudam e se movem.",
+      "Tudo o que se move é movido por outra coisa.",
+      "Não pode haver uma cadeia infinita de motores, senão nada começaria a se mover.",
+      "Logo, existe um primeiro motor que não é movido por nada, e a esse chamamos Deus."
+    ],
+    "fonte": "Tomás de Aquino, Suma teológica, I, questão 2, artigo 3."
+  },
+  "criticas": [
+    {
+      "quem": "E a cadeia infinita?",
+      "texto": "Críticos como Hume e Kant perguntaram por que uma série infinita seria impossível, e por que o primeiro motor teria de ser o Deus cristão."
+    },
+    {
+      "quem": "Idade das trevas?",
+      "texto": "Historiadores rejeitam a ideia de mil anos sem pensamento; o termo veio de autores do Renascimento e do Iluminismo."
+    }
+  ],
+  "ligacao": "A pergunta sobre fé e razão continua em debates sobre religião, ciência e política, e cai no ENEM.",
+  "leia": "Confissões, de Santo Agostinho (Penguin-Companhia), livros I a IX.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que significa “crer para compreender” em Agostinho?",
+      "verso": "A fé ilumina a razão e ajuda a entender verdades mais altas."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como Agostinho explica o mal?",
+      "verso": "Como ausência de bem, causada pelo mau uso do livre-arbítrio."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que defendia Tomás de Aquino sobre fé e razão?",
+      "verso": "Que não se contradizem: a razão vai até um ponto e a fé completa."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que era a escolástica?",
+      "verso": "O método das universidades medievais: autoridades, objeções e respostas."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica à primeira via de Tomás?",
+      "verso": "Por que a cadeia infinita seria impossível, e por que o primeiro motor seria o Deus cristão."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "ditadura-militar",
+  "nome": "Ditadura militar e redemocratização",
+  "datas": "1964–1988",
+  "ano": 1964,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1964, um golpe civil-militar derrubou o presidente João Goulart, que defendia reformas como a agrária. Os militares ficaram no poder por 21 anos.",
+    "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de milhares de indígenas mortos.",
+    "O “milagre econômico” (1968–1973) cresceu a economia, mas concentrou renda e terminou em dívida externa e inflação. A pressão popular (greves do ABC, Anistia em 1979, Diretas Já em 1984) levou à redemocratização e à Constituição de 1988."
+  ],
+  "pergunta": "Como uma ditadura começa, se mantém e termina?",
+  "conceitos": [
+    {
+      "nome": "Golpe civil-militar",
+      "explicacao": "O golpe teve apoio de setores civis: empresários, parte da imprensa, da Igreja e da classe média, além dos EUA, no contexto da Guerra Fria.",
+      "exemplo": "As Marchas da Família com Deus pela Liberdade, em 1964."
+    },
+    {
+      "nome": "AI-5",
+      "explicacao": "Ato de 1968 que fechou o Congresso, suspendeu garantias e permitiu cassar mandatos e censurar.",
+      "exemplo": "Músicas e peças proibidas; jornais publicando receitas no lugar de notícias cortadas."
+    },
+    {
+      "nome": "Milagre econômico",
+      "explicacao": "Crescimento acima de 10% ao ano entre 1968 e 1973, com obras grandes, mas com concentração de renda e endividamento.",
+      "exemplo": "A frase do ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
+    },
+    {
+      "nome": "Abertura lenta, gradual e segura",
+      "explicacao": "A transição foi controlada pelos militares: Anistia (1979), volta dos partidos, eleição indireta de Tancredo Neves (1985).",
+      "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a memória da ditadura ainda é disputada",
+    "passos": [
+      "A transição foi negociada, e a Lei da Anistia impediu julgar os torturadores.",
+      "Sem julgamento, muitos fatos ficaram anos sem reconhecimento oficial.",
+      "A Comissão Nacional da Verdade só concluiu seu relatório em 2014.",
+      "Por isso surgem versões que negam ou relativizam a repressão, e o trabalho com documentos e testemunhos é essencial."
+    ],
+    "fonte": "Relatório da Comissão Nacional da Verdade (2014); Marcos Napolitano, 1964: história do regime militar brasileiro."
+  },
+  "criticas": [
+    {
+      "quem": "Ditadura ou “ditabranda”?",
+      "texto": "Termos que suavizam o regime foram rejeitados por historiadores diante das provas de tortura, censura e mortes."
+    },
+    {
+      "quem": "Crescimento para quem?",
+      "texto": "O milagre aumentou a desigualdade: os mais ricos ganharam parte muito maior da renda nacional nos anos 1970."
+    }
+  ],
+  "ligacao": "A democracia em que você vota foi reconquistada há pouco tempo, com muita luta.",
+  "leia": "1964: história do regime militar brasileiro, de Marcos Napolitano (Contexto).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Por que se diz golpe “civil-militar”?",
+      "verso": "Porque teve apoio de setores civis: empresários, imprensa, parte da Igreja e da classe média."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que fez o AI-5?",
+      "verso": "Fechou o Congresso, suspendeu garantias e ampliou censura e repressão (1968)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi o milagre econômico?",
+      "verso": "Crescimento alto entre 1968 e 1973, com concentração de renda e dívida."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quais marcos da redemocratização?",
+      "verso": "Anistia (1979), Diretas Já (1984), eleição de Tancredo (1985), Constituição de 1988."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a Lei da Anistia é debatida?",
+      "verso": "Porque perdoou também agentes do Estado que torturaram e mataram."
+    }
+  ]
+}

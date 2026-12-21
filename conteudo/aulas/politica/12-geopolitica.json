@@ -1,0 +1,85 @@
+{
+  "id": "geopolitica",
+  "nome": "Geopolítica e globalização",
+  "datas": "de 1945 aos dias de hoje",
+  "ano": 1945,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados.",
+    "Com o fim da URSS em 1991, os EUA ficaram como única superpotência por um tempo. A globalização acelerou: comércio, finanças, informação e empresas passaram a funcionar em escala mundial.",
+    "No século XXI, a China cresceu e passou a disputar influência com os EUA. Blocos como o BRICS (com o Brasil) e o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
+  ],
+  "pergunta": "Quem tem poder no mundo hoje, e como isso afeta o Brasil?",
+  "conceitos": [
+    {
+      "nome": "Ordem bipolar, unipolar e multipolar",
+      "explicacao": "Bipolar: dois polos (Guerra Fria). Unipolar: um polo (EUA nos anos 1990). Multipolar: vários centros de poder, como hoje.",
+      "exemplo": "EUA, China, União Europeia, Rússia, Índia disputando influência."
+    },
+    {
+      "nome": "Globalização",
+      "explicacao": "Integração econômica, cultural e tecnológica do mundo. Gera crescimento e circulação, mas também concentração e desigualdade entre países.",
+      "exemplo": "Um celular projetado nos EUA, montado na China com peças de vários países."
+    },
+    {
+      "nome": "Blocos econômicos",
+      "explicacao": "Acordos entre países para facilitar comércio e coordenar políticas.",
+      "exemplo": "Mercosul (1991), União Europeia, BRICS."
+    },
+    {
+      "nome": "Soft power",
+      "explicacao": "Influência por cultura, valores e prestígio, e não por armas ou dinheiro.",
+      "exemplo": "Filmes, música e universidades americanas; K-pop para a Coreia do Sul."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a globalização tem ganhadores e perdedores",
+    "passos": [
+      "A globalização permite produzir onde é mais barato e vender no mundo todo.",
+      "Países e empresas com tecnologia e capital ganham mais.",
+      "Regiões que dependem de vender matérias-primas ou de indústrias que se mudaram perdem empregos.",
+      "Por isso a globalização é defendida por gerar riqueza e criticada por concentrá-la."
+    ],
+    "fonte": "Milton Santos, Por uma outra globalização (2000)."
+  },
+  "criticas": [
+    {
+      "quem": "Globalização perversa",
+      "texto": "Milton Santos dizia que a globalização é vendida como fábula de um mundo unido, mas na prática aprofunda a desigualdade. Propunha uma globalização a partir dos pobres."
+    },
+    {
+      "quem": "Fim da globalização?",
+      "texto": "Pandemia, guerras e disputas comerciais fizeram países trazerem produção para perto, o que alguns chamam de desglobalização."
+    }
+  ],
+  "ligacao": "Quase toda questão de geografia e atualidades do ENEM passa por globalização e geopolítica.",
+  "leia": "Por uma outra globalização, de Milton Santos (Record).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é ordem multipolar?",
+      "verso": "Um mundo com vários centros de poder, como hoje."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é globalização?",
+      "verso": "A integração econômica, cultural e tecnológica do mundo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é soft power?",
+      "verso": "Influência por cultura, valores e prestígio, não por força."
+    },
+    {
+      "nivel": 2,
+      "frente": "Cite dois blocos de que o Brasil faz parte.",
+      "verso": "Mercosul e BRICS."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Milton Santos à globalização?",
+      "verso": "É vendida como união do mundo, mas aprofunda a desigualdade (globalização perversa)."
+    }
+  ]
+}

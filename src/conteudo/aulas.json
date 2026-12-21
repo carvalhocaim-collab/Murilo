@@ -776,6 +776,486 @@
   "area": "ciencias"
  },
  {
+  "id": "mudanca-climatica",
+  "nome": "Mudança climática",
+  "datas": "de Arrhenius (1896) ao IPCC",
+  "ano": 1896,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra alguns graus. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
+   "Desde 1958, medições no Havaí (curva de Keeling) mostram o CO₂ subindo sem parar, de cerca de 315 para mais de 420 partes por milhão. A causa principal é a queima de carvão, petróleo e gás, além do desmatamento.",
+   "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já está cerca de 1,1 °C mais quente que no período pré-industrial."
+  ],
+  "pergunta": "Como sabemos que o clima está mudando por causa de nós?",
+  "conceitos": [
+   {
+    "nome": "Efeito estufa",
+    "explicacao": "Gases como CO₂ e metano deixam a luz do Sol entrar e seguram parte do calor que a Terra devolveria ao espaço.",
+    "exemplo": "Um carro fechado no sol esquenta por dentro, por um mecanismo parecido."
+   },
+   {
+    "nome": "Aquecimento global",
+    "explicacao": "O aumento da temperatura média do planeta causado pela intensificação do efeito estufa.",
+    "exemplo": "Ondas de calor mais frequentes e mais fortes."
+   },
+   {
+    "nome": "Mitigação e adaptação",
+    "explicacao": "Mitigar é reduzir emissões. Adaptar é preparar a sociedade para os efeitos que já vêm.",
+    "exemplo": "Energia solar e eólica (mitigação); obras contra enchentes (adaptação)."
+   },
+   {
+    "nome": "Desmatamento no Brasil",
+    "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado.",
+    "exemplo": "Queimadas para abrir pasto."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o consenso científico é forte",
+   "passos": [
+    "Física básica, medida em laboratório desde o século XIX, mostra que o CO₂ retém calor.",
+    "Medições mostram o CO₂ e a temperatura subindo juntos desde a Revolução Industrial.",
+    "A “impressão digital” do aquecimento (a alta atmosfera esfriando enquanto a baixa esquenta) é a esperada pelo efeito estufa, não por mudanças no Sol.",
+    "Modelos de décadas atrás previram razoavelmente o aquecimento que veio, o que reforça a explicação."
+   ],
+   "fonte": "IPCC, Sexto Relatório de Avaliação (2021); NASA, Evidence of climate change."
+  },
+  "criticas": [
+   {
+    "quem": "Incerteza não é dúvida",
+    "texto": "Há incerteza sobre quanto e quão rápido o clima vai mudar, mas não sobre a causa principal. Negacionistas confundem as duas coisas."
+   },
+   {
+    "quem": "Justiça climática",
+    "texto": "Quem menos emitiu (países e pessoas pobres) tende a sofrer mais com os efeitos, o que leva a debates sobre quem deve pagar a transição."
+   }
+  ],
+  "ligacao": "Clima e meio ambiente aparecem em quase todo ENEM, em ciências da natureza, geografia e na redação.",
+  "leia": "A Terra inabitável, de David Wallace-Wells (Companhia das Letras), lido junto com os resumos do IPCC.",
+  "cartoes": [
+   {
+    "id": "p.mudanca-climatica-1",
+    "modulo": "aula:mudanca-climatica",
+    "nivel": 1,
+    "frente": "O que é o efeito estufa?",
+    "verso": "Gases que deixam a luz do Sol entrar e retêm parte do calor que a Terra devolveria ao espaço."
+   },
+   {
+    "id": "p.mudanca-climatica-2",
+    "modulo": "aula:mudanca-climatica",
+    "nivel": 1,
+    "frente": "Qual a principal causa do aquecimento global?",
+    "verso": "Queima de combustíveis fósseis, além do desmatamento."
+   },
+   {
+    "id": "p.mudanca-climatica-3",
+    "modulo": "aula:mudanca-climatica",
+    "nivel": 1,
+    "frente": "Diferença entre mitigação e adaptação?",
+    "verso": "Mitigar é reduzir emissões; adaptar é se preparar para os efeitos."
+   },
+   {
+    "id": "p.mudanca-climatica-4",
+    "modulo": "aula:mudanca-climatica",
+    "nivel": 2,
+    "frente": "Qual a maior fonte de emissões no Brasil?",
+    "verso": "O desmatamento, sobretudo na Amazônia e no Cerrado."
+   },
+   {
+    "id": "p.mudanca-climatica-5",
+    "modulo": "aula:mudanca-climatica",
+    "nivel": 4,
+    "frente": "Incerteza climática é dúvida sobre a causa?",
+    "verso": "Não: há incerteza sobre o quanto e o quão rápido, mas não sobre a causa humana."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "genetica",
+  "nome": "Genética e DNA",
+  "datas": "de Mendel (1866) a Rosalind Franklin",
+  "ano": 1866,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Ninguém deu atenção até 1900.",
+   "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita no laboratório de Rosalind Franklin, cujo papel só foi reconhecido muito depois.",
+   "Em 2003, o Projeto Genoma Humano terminou de sequenciar o DNA humano. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
+  ],
+  "pergunta": "Como as características passam de uma geração para outra?",
+  "conceitos": [
+   {
+    "nome": "Gene e DNA",
+    "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele que orientam a produção de proteínas.",
+    "exemplo": "O gene que influencia a cor dos olhos."
+   },
+   {
+    "nome": "Dominante e recessivo",
+    "explicacao": "Um alelo dominante se manifesta mesmo com uma cópia; o recessivo só com duas.",
+    "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo."
+   },
+   {
+    "nome": "Genótipo e fenótipo",
+    "explicacao": "Genótipo é a combinação de genes; fenótipo é o que aparece, resultado dos genes e do ambiente.",
+    "exemplo": "Altura depende de muitos genes e também da alimentação."
+   },
+   {
+    "nome": "Mutação",
+    "explicacao": "Mudança na sequência do DNA. A maioria é neutra; algumas causam doenças; algumas dão vantagem e alimentam a evolução.",
+    "exemplo": "Mutações que deram a alguns humanos adultos a capacidade de digerir leite."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o cruzamento de Mendel dá 3 para 1",
+   "passos": [
+    "Cada pai passa um alelo de cada gene ao filho.",
+    "Se os dois pais são Aa, as combinações possíveis são AA, Aa, aA e aa.",
+    "Três delas têm pelo menos um A dominante e mostram a característica dominante; só aa mostra a recessiva.",
+    "Por isso, em média, 3 em cada 4 filhos mostram a dominante: a proporção 3:1."
+   ],
+   "fonte": "Gregor Mendel, Experimentos sobre híbridos de plantas (1866)."
+  },
+  "criticas": [
+   {
+    "quem": "Genes não são destino",
+    "texto": "A maioria das características (altura, inteligência, doenças comuns) depende de muitos genes e do ambiente. Dizer “é genético” costuma simplificar demais."
+   },
+   {
+    "quem": "Raça não é categoria genética",
+    "texto": "O genoma mostrou que há mais variação dentro de qualquer grupo humano do que entre grupos. Raça é uma construção social, ainda que o racismo tenha efeitos reais."
+   }
+  ],
+  "ligacao": "Genética cai em biologia no ENEM e ajuda a desconfiar de explicações do tipo “é da natureza”.",
+  "leia": "O gene: uma história íntima, de Siddhartha Mukherjee (Companhia das Letras).",
+  "cartoes": [
+   {
+    "id": "p.genetica-1",
+    "modulo": "aula:genetica",
+    "nivel": 1,
+    "frente": "O que é um gene?",
+    "verso": "Trecho do DNA que orienta a produção de uma proteína."
+   },
+   {
+    "id": "p.genetica-2",
+    "modulo": "aula:genetica",
+    "nivel": 1,
+    "frente": "Diferença entre dominante e recessivo?",
+    "verso": "O dominante aparece com uma cópia; o recessivo só com duas."
+   },
+   {
+    "id": "p.genetica-3",
+    "modulo": "aula:genetica",
+    "nivel": 1,
+    "frente": "Diferença entre genótipo e fenótipo?",
+    "verso": "Genótipo é a combinação de genes; fenótipo é o que aparece, influenciado pelo ambiente."
+   },
+   {
+    "id": "p.genetica-4",
+    "modulo": "aula:genetica",
+    "nivel": 2,
+    "frente": "Qual foi o papel de Rosalind Franklin?",
+    "verso": "Sua imagem de raios X do DNA (Foto 51) foi essencial para descobrir a dupla hélice."
+   },
+   {
+    "id": "p.genetica-5",
+    "modulo": "aula:genetica",
+    "nivel": 4,
+    "frente": "Por que raça não é uma categoria genética?",
+    "verso": "Há mais variação genética dentro dos grupos do que entre eles."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "vacinas-saude-publica",
+  "nome": "Vacinas e saúde pública",
+  "datas": "de Jenner (1796) ao SUS",
+  "ano": 1796,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1796, o médico inglês Edward Jenner inoculou material de feridas de varíola bovina num menino e mostrou que ele ficava protegido da varíola humana. A palavra vacina vem de vacca, vaca em latim.",
+   "No Brasil, em 1904, a vacinação obrigatória contra a varíola no Rio, conduzida por Oswaldo Cruz de forma autoritária, provocou a Revolta da Vacina. Em 1980, a varíola foi declarada erradicada do mundo, a primeira doença eliminada pela ação humana.",
+   "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite e já foi referência mundial em vacinação."
+  ],
+  "pergunta": "Como as vacinas funcionam, e por que a vacinação é uma decisão coletiva?",
+  "conceitos": [
+   {
+    "nome": "Imunidade",
+    "explicacao": "O sistema imune aprende a reconhecer um invasor e guarda memória para reagir rápido na próxima vez.",
+    "exemplo": "Quem teve catapora normalmente não pega de novo."
+   },
+   {
+    "nome": "Como a vacina funciona",
+    "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida do micróbio, sem causar a doença, para criar memória imune.",
+    "exemplo": "Vacinas de vírus inativado, de proteína ou de RNA mensageiro."
+   },
+   {
+    "nome": "Imunidade coletiva",
+    "explicacao": "Quando muita gente está vacinada, o micróbio circula menos e protege também quem não pode se vacinar.",
+    "exemplo": "Bebês pequenos e pessoas com imunidade baixa."
+   },
+   {
+    "nome": "Ensaios clínicos",
+    "explicacao": "Testes em fases, com milhares de voluntários e grupos de comparação, antes de uma vacina ser aprovada.",
+    "exemplo": "A fase 3 compara vacinados e não vacinados para medir a eficácia."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a cobertura vacinal importa",
+   "passos": [
+    "Algumas doenças passam de pessoa para pessoa com muita facilidade, como o sarampo.",
+    "Se a cobertura cai abaixo de certo nível, o micróbio volta a circular.",
+    "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado.",
+    "Por isso vacinar-se protege a si e aos outros."
+   ],
+   "fonte": "Ministério da Saúde, Programa Nacional de Imunizações; OMS, Immunization coverage."
+  },
+  "criticas": [
+   {
+    "quem": "Lição da Revolta da Vacina",
+    "texto": "A vacinação forçada e sem explicação gerou revolta. Campanhas que informam e escutam a população funcionam melhor."
+   },
+   {
+    "quem": "Desinformação",
+    "texto": "Boatos como a falsa ligação entre vacina e autismo (de um estudo fraudado, depois retirado) derrubaram a vacinação em vários países."
+   }
+  ],
+  "ligacao": "Saber ler uma pesquisa e reconhecer um boato sobre saúde protege você e sua família.",
+  "leia": "A peste, de Albert Camus, e o site do Programa Nacional de Imunizações.",
+  "cartoes": [
+   {
+    "id": "p.vacinas-saude-publica-1",
+    "modulo": "aula:vacinas-saude-publica",
+    "nivel": 1,
+    "frente": "Quem criou a primeira vacina?",
+    "verso": "Edward Jenner, em 1796, contra a varíola."
+   },
+   {
+    "id": "p.vacinas-saude-publica-2",
+    "modulo": "aula:vacinas-saude-publica",
+    "nivel": 1,
+    "frente": "Como uma vacina funciona?",
+    "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio para criar memória imune."
+   },
+   {
+    "id": "p.vacinas-saude-publica-3",
+    "modulo": "aula:vacinas-saude-publica",
+    "nivel": 1,
+    "frente": "O que é imunidade coletiva?",
+    "verso": "Quando muitos estão vacinados, o micróbio circula menos e protege também os não vacinados."
+   },
+   {
+    "id": "p.vacinas-saude-publica-4",
+    "modulo": "aula:vacinas-saude-publica",
+    "nivel": 2,
+    "frente": "O que foi a Revolta da Vacina?",
+    "verso": "Revolta no Rio em 1904 contra a vacinação obrigatória contra a varíola."
+   },
+   {
+    "id": "p.vacinas-saude-publica-5",
+    "modulo": "aula:vacinas-saude-publica",
+    "nivel": 4,
+    "frente": "Por que o sarampo voltou ao Brasil em 2018?",
+    "verso": "Porque a cobertura vacinal caiu."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "energia",
+  "nome": "Energia e matriz energética",
+  "datas": "tema atual",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Toda atividade humana usa energia: transporte, indústria, comida, celular. A forma como um país produz energia chama-se matriz energética.",
+   "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar.",
+   "Toda fonte tem custos: hidrelétricas alagam áreas e deslocam populações, como em Belo Monte; usinas nucleares geram lixo radioativo; eólicas e solares dependem de vento e sol."
+  ],
+  "pergunta": "De onde vem a energia que usamos, e qual o custo de cada fonte?",
+  "conceitos": [
+   {
+    "nome": "Renovável e não renovável",
+    "explicacao": "Renováveis se repõem na natureza (sol, vento, água, biomassa). Não renováveis se esgotam (petróleo, carvão, gás, urânio).",
+    "exemplo": "Etanol (renovável) e gasolina (não renovável)."
+   },
+   {
+    "nome": "Matriz energética e matriz elétrica",
+    "explicacao": "A energética inclui toda a energia (transporte, indústria). A elétrica é só a eletricidade.",
+    "exemplo": "No Brasil, a matriz elétrica é muito mais renovável que a energética, por causa dos combustíveis nos transportes."
+   },
+   {
+    "nome": "Conservação de energia",
+    "explicacao": "Energia não se cria nem se destrói: se transforma de uma forma em outra.",
+    "exemplo": "Na hidrelétrica, energia potencial da água vira energia cinética e depois elétrica."
+   },
+   {
+    "nome": "Eficiência",
+    "explicacao": "Parte da energia sempre se perde como calor. Usar com eficiência é uma das formas mais baratas de reduzir emissões.",
+    "exemplo": "Lâmpadas de LED gastam bem menos que as incandescentes para a mesma luz."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que não existe energia sem impacto",
+   "passos": [
+    "Toda transformação de energia exige construir algo e ocupar algum espaço.",
+    "Fósseis emitem CO₂; hidrelétricas alagam florestas e terras indígenas; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
+    "Por isso a escolha não é entre fontes “limpas” e “sujas”, mas entre impactos diferentes.",
+    "Um bom plano combina fontes, reduz desperdício e ouve quem é afetado."
+   ],
+   "fonte": "Empresa de Pesquisa Energética, Balanço Energético Nacional."
+  },
+  "criticas": [
+   {
+    "quem": "Belo Monte",
+    "texto": "A usina no Pará gera energia renovável, mas foi criticada por impactos sobre povos indígenas e ribeirinhos e pelo rio Xingu."
+   },
+   {
+    "quem": "Transição justa",
+    "texto": "A troca de fontes fósseis afeta empregos e regiões inteiras; planejar essa transição é tema de debate."
+   }
+  ],
+  "ligacao": "Energia aparece em física, química, geografia e na redação, quase sempre ligada a meio ambiente.",
+  "leia": "Balanço Energético Nacional, resumo da Empresa de Pesquisa Energética (gratuito).",
+  "cartoes": [
+   {
+    "id": "p.energia-1",
+    "modulo": "aula:energia",
+    "nivel": 1,
+    "frente": "Diferença entre fonte renovável e não renovável?",
+    "verso": "Renováveis se repõem na natureza; não renováveis se esgotam."
+   },
+   {
+    "id": "p.energia-2",
+    "modulo": "aula:energia",
+    "nivel": 1,
+    "frente": "Diferença entre matriz energética e elétrica?",
+    "verso": "Energética é toda a energia; elétrica é só a eletricidade."
+   },
+   {
+    "id": "p.energia-3",
+    "modulo": "aula:energia",
+    "nivel": 1,
+    "frente": "O que diz a conservação de energia?",
+    "verso": "Energia não se cria nem se destrói, só se transforma."
+   },
+   {
+    "id": "p.energia-4",
+    "modulo": "aula:energia",
+    "nivel": 2,
+    "frente": "Por que a matriz elétrica brasileira é renovável?",
+    "verso": "Pelas hidrelétricas, além de eólica, solar e biomassa."
+   },
+   {
+    "id": "p.energia-5",
+    "modulo": "aula:energia",
+    "nivel": 4,
+    "frente": "Qual o impacto de uma hidrelétrica?",
+    "verso": "Alaga áreas, desloca populações e afeta rios, como em Belo Monte."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
+  "id": "evidencia",
+  "nome": "Como ler uma pesquisa",
+  "datas": "tema atual",
+  "ano": 1948,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1948, um estudo britânico testou o antibiótico estreptomicina contra a tuberculose sorteando quem recebia o remédio. Foi um dos primeiros ensaios clínicos randomizados, hoje o padrão para testar tratamentos.",
+   "Todos os dias aparecem manchetes como “café faz bem ao coração” ou “celular causa câncer”. Muitas vêm de estudos fracos ou mal interpretados.",
+   "Saber o básico de como a ciência testa ideias ajuda a separar evidência forte de boato, e é uma habilidade cobrada em todo o ENEM."
+  ],
+  "pergunta": "Como saber se uma notícia científica merece confiança?",
+  "conceitos": [
+   {
+    "nome": "Correlação não é causa",
+    "explicacao": "Duas coisas que andam juntas não significam que uma causa a outra. Pode haver um terceiro fator.",
+    "exemplo": "Venda de sorvete e afogamentos sobem juntos no verão: a causa comum é o calor."
+   },
+   {
+    "nome": "Grupo de controle e sorteio",
+    "explicacao": "Para saber se algo funciona, compare com um grupo que não recebeu, escolhido por sorteio para os grupos ficarem parecidos.",
+    "exemplo": "Metade toma o remédio, metade toma placebo, sem saber qual."
+   },
+   {
+    "nome": "Tamanho da amostra",
+    "explicacao": "Estudos com poucas pessoas erram mais por acaso.",
+    "exemplo": "Um estudo com 20 pessoas pesa menos que um com 20 mil."
+   },
+   {
+    "nome": "Revisão por pares e replicação",
+    "explicacao": "Um resultado fica mais confiável quando é revisado por outros cientistas e confirmado por estudos independentes.",
+    "exemplo": "A crise de replicação mostrou que vários resultados famosos não se confirmaram."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que um estudo só não basta",
+   "passos": [
+    "Todo estudo tem erro possível: acaso, amostra pequena, viés dos pesquisadores.",
+    "Revistas tendem a publicar mais os resultados surpreendentes.",
+    "Por isso um resultado isolado pode ser exceção.",
+    "Revisões sistemáticas, que juntam muitos estudos, dão uma visão mais segura do que a manchete de um estudo novo."
+   ],
+   "fonte": "Ben Goldacre, Ciência picareta; Medical Research Council (1948), ensaio da estreptomicina."
+  },
+  "criticas": [
+   {
+    "quem": "Ciência muda",
+    "texto": "Mudar de conclusão com nova evidência não é fraqueza: é como a ciência funciona. O problema é quem nunca muda."
+   },
+   {
+    "quem": "Nem tudo cabe num ensaio",
+    "texto": "Algumas perguntas (efeito do cigarro em humanos, por exemplo) não podem ser testadas por sorteio, e a ciência usa outras formas de evidência."
+   }
+  ],
+  "ligacao": "Esta aula serve para todas as matérias: é o jeito de não ser enganado por manchetes e por gráficos.",
+  "leia": "Ciência picareta, de Ben Goldacre (Civilização Brasileira).",
+  "cartoes": [
+   {
+    "id": "p.evidencia-1",
+    "modulo": "aula:evidencia",
+    "nivel": 1,
+    "frente": "Correlação é o mesmo que causa?",
+    "verso": "Não: duas coisas podem andar juntas por causa de um terceiro fator."
+   },
+   {
+    "id": "p.evidencia-2",
+    "modulo": "aula:evidencia",
+    "nivel": 1,
+    "frente": "Para que serve o grupo de controle?",
+    "verso": "Comparar quem recebeu o tratamento com quem não recebeu."
+   },
+   {
+    "id": "p.evidencia-3",
+    "modulo": "aula:evidencia",
+    "nivel": 1,
+    "frente": "Por que sortear os grupos?",
+    "verso": "Para que fiquem parecidos e a diferença venha do tratamento."
+   },
+   {
+    "id": "p.evidencia-4",
+    "modulo": "aula:evidencia",
+    "nivel": 2,
+    "frente": "O que é replicação?",
+    "verso": "Repetir o estudo de forma independente para ver se o resultado se confirma."
+   },
+   {
+    "id": "p.evidencia-5",
+    "modulo": "aula:evidencia",
+    "nivel": 4,
+    "frente": "Por que um estudo só não basta?",
+    "verso": "Pode ser acaso ou viés; revisões de muitos estudos são mais seguras."
+   }
+  ],
+  "area": "ciencias"
+ },
+ {
   "id": "smith",
   "nome": "Adam Smith",
   "datas": "1723–1790",
@@ -1436,6 +1916,582 @@
   "area": "economia"
  },
  {
+  "id": "revolucao-industrial",
+  "nome": "Revolução Industrial e capitalismo",
+  "datas": "séculos XVIII e XIX",
+  "ano": 1760,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Por volta de 1760, na Inglaterra, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
+   "A Inglaterra tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
+   "A Segunda Revolução Industrial (fim do século XIX) trouxe eletricidade, petróleo, aço e química, e espalhou a indústria para EUA, Alemanha e Japão. Hoje se fala em Terceira (informática) e Quarta (automação e inteligência artificial)."
+  ],
+  "pergunta": "Como a indústria mudou o trabalho, as cidades e o planeta?",
+  "conceitos": [
+   {
+    "nome": "Capitalismo industrial",
+    "explicacao": "Sistema em que donos do capital (fábricas, máquinas) contratam trabalhadores assalariados para produzir mercadorias com lucro.",
+    "exemplo": "Um industrial que paga salário a operários e vende tecidos."
+   },
+   {
+    "nome": "Divisão do trabalho",
+    "explicacao": "Separar a produção em tarefas especializadas aumenta muito a produtividade, como Adam Smith mostrou com a fábrica de alfinetes.",
+    "exemplo": "Cada operário faz uma etapa do alfinete."
+   },
+   {
+    "nome": "Êxodo rural e urbanização",
+    "explicacao": "Saída em massa do campo para as cidades em busca de trabalho nas fábricas, muitas vezes para morar em cortiços.",
+    "exemplo": "Manchester passou de cerca de 25 mil habitantes em 1770 para mais de 300 mil em 1850."
+   },
+   {
+    "nome": "Luddismo e movimento operário",
+    "explicacao": "Reações dos trabalhadores: quebrar máquinas (luditas), depois formar sindicatos e lutar por leis trabalhistas.",
+    "exemplo": "Lutas pela jornada de 8 horas e contra o trabalho infantil."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a indústria aumentou a riqueza e a desigualdade ao mesmo tempo",
+   "passos": [
+    "Máquinas e divisão do trabalho multiplicaram a produção por trabalhador.",
+    "A riqueza total cresceu como nunca antes na história.",
+    "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 14 horas.",
+    "Só com sindicatos, leis e o Estado de bem-estar os ganhos foram mais divididos, o que mostra que a distribuição depende de política."
+   ],
+   "fonte": "Eric Hobsbawm, A era das revoluções; Robert Allen, The British Industrial Revolution in Global Perspective."
+  },
+  "criticas": [
+   {
+    "quem": "Custo ambiental",
+    "texto": "A queima de carvão e depois de petróleo iniciou o aumento do CO₂ na atmosfera, origem do aquecimento global de hoje."
+   },
+   {
+    "quem": "Por que na Inglaterra?",
+    "texto": "Historiadores debatem: carvão barato e salários altos (Allen), instituições (Acemoglu), ou o lucro colonial e escravista (Eric Williams)."
+   }
+  ],
+  "ligacao": "A tecnologia que muda o trabalho hoje, como a inteligência artificial, repete perguntas que começaram aqui.",
+  "leia": "A era das revoluções, de Eric Hobsbawm (Paz e Terra).",
+  "cartoes": [
+   {
+    "id": "p.revolucao-industrial-1",
+    "modulo": "aula:revolucao-industrial",
+    "nivel": 1,
+    "frente": "Onde e quando começou a Revolução Industrial?",
+    "verso": "Na Inglaterra, por volta de 1760."
+   },
+   {
+    "id": "p.revolucao-industrial-2",
+    "modulo": "aula:revolucao-industrial",
+    "nivel": 1,
+    "frente": "O que é êxodo rural?",
+    "verso": "Saída em massa do campo para as cidades."
+   },
+   {
+    "id": "p.revolucao-industrial-3",
+    "modulo": "aula:revolucao-industrial",
+    "nivel": 1,
+    "frente": "O que foi o luddismo?",
+    "verso": "Movimento de trabalhadores que quebravam máquinas, no início do século XIX."
+   },
+   {
+    "id": "p.revolucao-industrial-4",
+    "modulo": "aula:revolucao-industrial",
+    "nivel": 2,
+    "frente": "O que trouxe a Segunda Revolução Industrial?",
+    "verso": "Eletricidade, petróleo, aço e química, no fim do século XIX."
+   },
+   {
+    "id": "p.revolucao-industrial-5",
+    "modulo": "aula:revolucao-industrial",
+    "nivel": 4,
+    "frente": "Qual a ligação entre Revolução Industrial e clima?",
+    "verso": "A queima de carvão e petróleo iniciou o aumento do CO₂ e do aquecimento global."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "inflacao-plano-real",
+  "nome": "Inflação e o Plano Real",
+  "datas": "1994",
+  "ano": 1994,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Inflação é o aumento geral dos preços. Entre 1980 e 1994, o Brasil viveu hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
+   "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989) e Collor (1990), que confiscou poupanças. Em 1994, no governo Itamar Franco, com Fernando Henrique Cardoso no Ministério da Fazenda, veio o Plano Real.",
+   "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação despencou e se manteve controlada, em geral, nas décadas seguintes."
+  ],
+  "pergunta": "Por que os preços sobem, e por que a inflação machuca mais os pobres?",
+  "conceitos": [
+   {
+    "nome": "Inflação",
+    "explicacao": "Aumento contínuo e generalizado dos preços, que reduz o poder de compra do dinheiro.",
+    "exemplo": "Com a mesma nota de 100 reais, você compra menos do que no ano passado."
+   },
+   {
+    "nome": "Causas da inflação",
+    "explicacao": "Demanda maior que a produção, aumento de custos (petróleo, câmbio), excesso de moeda e expectativas de que os preços vão subir.",
+    "exemplo": "Se todos acham que os preços vão subir, remarcam antes, e eles sobem."
+   },
+   {
+    "nome": "Juros e Banco Central",
+    "explicacao": "Para segurar a inflação, o Banco Central sobe a taxa básica de juros (Selic). Crédito mais caro reduz o consumo e a pressão nos preços.",
+    "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro."
+   },
+   {
+    "nome": "Indexação",
+    "explicacao": "Corrigir preços e salários automaticamente pela inflação passada. Protege no curto prazo, mas faz a inflação se perpetuar.",
+    "exemplo": "Nos anos 1980, aluguéis e salários reajustados todo mês."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a inflação é um imposto sobre os pobres",
+   "passos": [
+    "Quem é rico guarda dinheiro em aplicações que rendem acima da inflação.",
+    "Quem é pobre recebe salário em dinheiro e gasta quase tudo em comida e contas.",
+    "Enquanto o salário não é reajustado, os preços sobem e o poder de compra cai a cada dia.",
+    "Por isso controlar a inflação, como fez o Plano Real, teve efeito grande na renda dos mais pobres."
+   ],
+   "fonte": "Banco Central do Brasil, O que é inflação; Gustavo Franco, O Plano Real e outros ensaios."
+  },
+  "criticas": [
+   {
+    "quem": "Custos do controle",
+    "texto": "Para manter a inflação baixa, o Brasil teve por anos juros muito altos, o que encarece a dívida pública e freia o crescimento."
+   },
+   {
+    "quem": "Inflação de quem?",
+    "texto": "O índice oficial (IPCA) é uma média; a inflação de alimentos pode pesar muito mais para famílias pobres."
+   }
+  ],
+  "ligacao": "Entender inflação e juros ajuda a decidir quando comprar parcelado, quando guardar e por que os preços mudam.",
+  "leia": "Saga brasileira, de Miriam Leitão (Record).",
+  "cartoes": [
+   {
+    "id": "p.inflacao-plano-real-1",
+    "modulo": "aula:inflacao-plano-real",
+    "nivel": 1,
+    "frente": "O que é inflação?",
+    "verso": "Aumento contínuo e geral dos preços, que reduz o poder de compra."
+   },
+   {
+    "id": "p.inflacao-plano-real-2",
+    "modulo": "aula:inflacao-plano-real",
+    "nivel": 1,
+    "frente": "Como o Banco Central combate a inflação?",
+    "verso": "Subindo a taxa básica de juros (Selic)."
+   },
+   {
+    "id": "p.inflacao-plano-real-3",
+    "modulo": "aula:inflacao-plano-real",
+    "nivel": 1,
+    "frente": "Quando o real foi lançado?",
+    "verso": "Em 1º de julho de 1994."
+   },
+   {
+    "id": "p.inflacao-plano-real-4",
+    "modulo": "aula:inflacao-plano-real",
+    "nivel": 2,
+    "frente": "O que foi a URV?",
+    "verso": "Unidade de transição do Plano Real que alinhou preços e salários antes da nova moeda."
+   },
+   {
+    "id": "p.inflacao-plano-real-5",
+    "modulo": "aula:inflacao-plano-real",
+    "nivel": 4,
+    "frente": "Por que a inflação pesa mais para os pobres?",
+    "verso": "Recebem em dinheiro, gastam quase tudo e não têm aplicações que protejam o valor."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "financas-pessoais",
+  "nome": "Dinheiro na vida real: orçamento, juros e crédito",
+  "datas": "tema atual",
+  "ano": 2000,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "No Brasil, a maior parte das famílias tem alguma dívida, e uma parte grande delas está com contas atrasadas, segundo pesquisas mensais da Confederação Nacional do Comércio. O cartão de crédito é a dívida mais comum.",
+   "Os juros do rotativo do cartão e do cheque especial estão entre os mais altos do mundo, e podem passar de 300% ao ano. Uma dívida pequena pode virar uma bola de neve em poucos meses.",
+   "Economistas comportamentais como Richard Thaler (Nobel de 2017) mostram que erros com dinheiro não são só falta de informação: viés do presente, contas mentais e excesso de confiança também pesam."
+  ],
+  "pergunta": "Como fazer o dinheiro render mais do que some?",
+  "conceitos": [
+   {
+    "nome": "Orçamento",
+    "explicacao": "Anotar o que entra e o que sai, por categoria, para decidir em vez de só reagir.",
+    "exemplo": "Uma regra comum: separar necessidades, desejos e reserva."
+   },
+   {
+    "nome": "Juros compostos",
+    "explicacao": "Juros sobre juros. Trabalham a seu favor na poupança e contra você na dívida.",
+    "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês vira mais de 3.800 reais em um ano."
+   },
+   {
+    "nome": "Reserva de emergência",
+    "explicacao": "Dinheiro guardado em aplicação segura e com resgate rápido, para imprevistos, evitando dívidas caras.",
+    "exemplo": "Alguns meses de gastos básicos guardados."
+   },
+   {
+    "nome": "Viés do presente",
+    "explicacao": "Tendência a valorizar demais o agora e de menos o futuro.",
+    "exemplo": "Comprar parcelado hoje sem pensar nas parcelas dos próximos meses."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a dívida do cartão é tão perigosa",
+   "passos": [
+    "Se você paga só o mínimo da fatura, o resto entra no crédito rotativo.",
+    "Os juros do rotativo são altíssimos e compostos: incidem sobre o saldo que já tinha juros.",
+    "Em poucos meses, os juros podem ser maiores do que a compra original.",
+    "Por isso a regra é pagar a fatura inteira; se não der, trocar a dívida cara por uma mais barata e cortar gastos."
+   ],
+   "fonte": "Banco Central do Brasil, Caderno de Educação Financeira; Thaler e Sunstein, Nudge."
+  },
+  "criticas": [
+   {
+    "quem": "Não é só disciplina",
+    "texto": "Quem ganha pouco tem menos margem para errar. Educação financeira ajuda, mas não substitui renda suficiente."
+   },
+   {
+    "quem": "Cuidado com promessas",
+    "texto": "Ganhos rápidos e garantidos costumam ser golpe ou pirâmide. Retorno alto vem com risco alto."
+   }
+  ],
+  "ligacao": "Estas contas aparecem em questões de matemática do ENEM e em decisões que você vai tomar logo, com o primeiro salário.",
+  "leia": "Caderno de Educação Financeira, do Banco Central (gratuito no site do BC).",
+  "cartoes": [
+   {
+    "id": "p.financas-pessoais-1",
+    "modulo": "aula:financas-pessoais",
+    "nivel": 1,
+    "frente": "O que são juros compostos?",
+    "verso": "Juros sobre juros: o valor cresce cada vez mais rápido."
+   },
+   {
+    "id": "p.financas-pessoais-2",
+    "modulo": "aula:financas-pessoais",
+    "nivel": 1,
+    "frente": "Para que serve a reserva de emergência?",
+    "verso": "Cobrir imprevistos sem entrar em dívidas caras."
+   },
+   {
+    "id": "p.financas-pessoais-3",
+    "modulo": "aula:financas-pessoais",
+    "nivel": 1,
+    "frente": "O que é viés do presente?",
+    "verso": "Valorizar demais o agora e de menos o futuro."
+   },
+   {
+    "id": "p.financas-pessoais-4",
+    "modulo": "aula:financas-pessoais",
+    "nivel": 2,
+    "frente": "Por que pagar só o mínimo do cartão é perigoso?",
+    "verso": "O resto entra no rotativo, com juros altíssimos e compostos."
+   },
+   {
+    "id": "p.financas-pessoais-5",
+    "modulo": "aula:financas-pessoais",
+    "nivel": 4,
+    "frente": "Educação financeira resolve tudo?",
+    "verso": "Não: ajuda, mas não substitui renda suficiente."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "desenvolvimento",
+  "nome": "Desenvolvimento, IDH e meio ambiente",
+  "datas": "tema atual",
+  "ano": 1990,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Durante décadas, o sucesso de um país foi medido só pelo PIB, o valor de tudo o que ele produz. Mas um PIB alto pode conviver com pobreza, doença e analfabetismo.",
+   "Em 1990, o economista paquistanês Mahbub ul Haq, com Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
+   "Hoje se discute também o desenvolvimento sustentável: crescer sem destruir as condições de vida das próximas gerações, como definiu o Relatório Brundtland (1987)."
+  ],
+  "pergunta": "O que significa um país se desenvolver?",
+  "conceitos": [
+   {
+    "nome": "PIB e PIB per capita",
+    "explicacao": "PIB é o valor de bens e serviços produzidos num ano. Per capita é esse valor dividido pela população.",
+    "exemplo": "Dois países com o mesmo PIB podem ter PIB per capita muito diferentes."
+   },
+   {
+    "nome": "IDH",
+    "explicacao": "Índice de 0 a 1 que combina renda, educação e saúde (expectativa de vida).",
+    "exemplo": "Noruega e Suíça estão entre os IDHs mais altos; o Brasil fica na faixa de alto desenvolvimento."
+   },
+   {
+    "nome": "Desenvolvimento sustentável",
+    "explicacao": "Atender às necessidades de hoje sem comprometer as gerações futuras.",
+    "exemplo": "Os Objetivos de Desenvolvimento Sustentável (ODS) da ONU para 2030."
+   },
+   {
+    "nome": "Externalidade",
+    "explicacao": "Custo ou benefício que uma atividade gera para quem não participa dela, e que o preço não mostra.",
+    "exemplo": "A poluição de uma fábrica, paga pela saúde dos vizinhos."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que PIB não basta",
+   "passos": [
+    "O PIB mede a produção, não como ela é distribuída.",
+    "Também conta como positivo o que destrói: desmatar e vender madeira aumenta o PIB.",
+    "Não mede saúde, educação, tempo livre ou meio ambiente.",
+    "Por isso surgiram outros índices, como IDH, Gini (desigualdade) e medidas de sustentabilidade."
+   ],
+   "fonte": "PNUD, Relatório de Desenvolvimento Humano; Relatório Brundtland (1987)."
+  },
+  "criticas": [
+   {
+    "quem": "IDH também é simples",
+    "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas."
+   },
+   {
+    "quem": "Crescer ou não crescer?",
+    "texto": "Há quem defenda o “decrescimento” nos países ricos; outros dizem que países pobres ainda precisam crescer para tirar pessoas da pobreza."
+   }
+  ],
+  "ligacao": "Esses índices aparecem toda hora em gráficos do ENEM e em notícias sobre o Brasil.",
+  "leia": "Desenvolvimento como liberdade, de Amartya Sen (Companhia das Letras).",
+  "cartoes": [
+   {
+    "id": "p.desenvolvimento-1",
+    "modulo": "aula:desenvolvimento",
+    "nivel": 1,
+    "frente": "O que é PIB per capita?",
+    "verso": "O valor produzido no país dividido pela população."
+   },
+   {
+    "id": "p.desenvolvimento-2",
+    "modulo": "aula:desenvolvimento",
+    "nivel": 1,
+    "frente": "Quais dimensões o IDH combina?",
+    "verso": "Renda, educação e saúde (expectativa de vida)."
+   },
+   {
+    "id": "p.desenvolvimento-3",
+    "modulo": "aula:desenvolvimento",
+    "nivel": 1,
+    "frente": "O que é desenvolvimento sustentável?",
+    "verso": "Atender às necessidades de hoje sem comprometer as gerações futuras (Brundtland, 1987)."
+   },
+   {
+    "id": "p.desenvolvimento-4",
+    "modulo": "aula:desenvolvimento",
+    "nivel": 2,
+    "frente": "O que é externalidade?",
+    "verso": "Custo ou benefício para terceiros que o preço não mostra, como a poluição."
+   },
+   {
+    "id": "p.desenvolvimento-5",
+    "modulo": "aula:desenvolvimento",
+    "nivel": 4,
+    "frente": "Por que o PIB não basta para medir desenvolvimento?",
+    "verso": "Não mede distribuição, saúde, educação nem destruição ambiental."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "questao-agraria",
+  "nome": "A questão da terra no Brasil",
+  "datas": "de 1850 ao agronegócio",
+  "ano": 1850,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "O Brasil tem uma das maiores concentrações de terra do mundo. Segundo o Censo Agropecuário de 2017, menos de 1% dos estabelecimentos ocupa perto de metade da área rural.",
+   "A origem vem das sesmarias coloniais e da Lei de Terras de 1850, que só permitiu ter terra comprando. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
+   "Hoje convivem o agronegócio exportador, que é grande parte das exportações brasileiras, e a agricultura familiar, que ocupa a maior parte das pessoas no campo. Movimentos como o MST lutam por reforma agrária."
+  ],
+  "pergunta": "Por que a terra no Brasil é tão concentrada, e que conflitos isso gera?",
+  "conceitos": [
+   {
+    "nome": "Latifúndio e minifúndio",
+    "explicacao": "Grandes propriedades, muitas vezes com uma só cultura, ao lado de muitas propriedades pequenas.",
+    "exemplo": "Fazendas de soja de milhares de hectares e sítios familiares de poucos hectares."
+   },
+   {
+    "nome": "Agronegócio",
+    "explicacao": "Cadeia que liga produção agrícola em grande escala, indústria e exportação.",
+    "exemplo": "Soja, milho, carne e açúcar para China e Europa."
+   },
+   {
+    "nome": "Agricultura familiar",
+    "explicacao": "Produção em pequenas propriedades com trabalho da família, responsável por boa parte dos alimentos do mercado interno.",
+    "exemplo": "Feijão, mandioca, hortaliças e leite."
+   },
+   {
+    "nome": "Reforma agrária",
+    "explicacao": "Redistribuir terras improdutivas para famílias sem terra, prevista na Constituição de 1988 (função social da propriedade).",
+    "exemplo": "Assentamentos do Incra."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a concentração de terra afeta a cidade",
+   "passos": [
+    "Com terra concentrada e campo mecanizado, sobra pouco trabalho rural.",
+    "Famílias migram para as cidades, muitas vezes sem emprego e sem moradia.",
+    "As cidades crescem nas periferias, sem infraestrutura.",
+    "Assim, a questão agrária ajuda a explicar favelas, violência e desigualdade urbana."
+   ],
+   "fonte": "IBGE, Censo Agropecuário 2017; Ariovaldo Umbelino de Oliveira, A agricultura camponesa no Brasil."
+  },
+  "criticas": [
+   {
+    "quem": "Produtividade",
+    "texto": "Defensores do agronegócio lembram que ele trouxe tecnologia, divisas e alimentos mais baratos."
+   },
+   {
+    "quem": "Ambiente e conflitos",
+    "texto": "Críticos apontam desmatamento, uso intensivo de agrotóxicos e violência no campo contra indígenas e trabalhadores."
+   }
+  ],
+  "ligacao": "A questão da terra é um dos temas mais cobrados em geografia no ENEM.",
+  "leia": "A agricultura camponesa no Brasil, de Ariovaldo Umbelino de Oliveira (Contexto).",
+  "cartoes": [
+   {
+    "id": "p.questao-agraria-1",
+    "modulo": "aula:questao-agraria",
+    "nivel": 1,
+    "frente": "O que é latifúndio?",
+    "verso": "Grande propriedade rural, muitas vezes com monocultura."
+   },
+   {
+    "id": "p.questao-agraria-2",
+    "modulo": "aula:questao-agraria",
+    "nivel": 1,
+    "frente": "O que é agricultura familiar?",
+    "verso": "Produção em pequenas propriedades com trabalho da família, importante para o mercado interno."
+   },
+   {
+    "id": "p.questao-agraria-3",
+    "modulo": "aula:questao-agraria",
+    "nivel": 1,
+    "frente": "O que é reforma agrária?",
+    "verso": "Redistribuição de terras improdutivas para famílias sem terra."
+   },
+   {
+    "id": "p.questao-agraria-4",
+    "modulo": "aula:questao-agraria",
+    "nivel": 2,
+    "frente": "Qual a origem da concentração de terra?",
+    "verso": "Sesmarias coloniais e Lei de Terras de 1850."
+   },
+   {
+    "id": "p.questao-agraria-5",
+    "modulo": "aula:questao-agraria",
+    "nivel": 4,
+    "frente": "Como a questão agrária afeta as cidades?",
+    "verso": "Expulsa trabalhadores do campo, que vão para periferias sem infraestrutura."
+   }
+  ],
+  "area": "economia"
+ },
+ {
+  "id": "pre-socraticos",
+  "nome": "Os pré-socráticos e os sofistas",
+  "datas": "séculos VI e V a.C.",
+  "ano": -600,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Na Grécia do século VI a.C., em cidades da costa da atual Turquia como Mileto, pensadores começaram a explicar a natureza sem recorrer aos mitos. Tales disse que a origem de tudo (a arché) era a água.",
+   "Heráclito afirmou que tudo muda (“ninguém se banha duas vezes no mesmo rio”); Parmênides respondeu que a mudança é ilusão e que o ser é uno e imóvel. Demócrito propôs que tudo é feito de átomos.",
+   "No século V a.C., em Atenas, os sofistas, como Protágoras e Górgias, ensinavam retórica a quem pagasse. Protágoras disse que “o homem é a medida de todas as coisas”. Sócrates e Platão os criticaram por trocar a verdade pela persuasão."
+  ],
+  "pergunta": "Como a filosofia nasceu, e qual a diferença entre explicar pelo mito e pela razão?",
+  "conceitos": [
+   {
+    "nome": "Passagem do mito ao logos",
+    "explicacao": "Explicar o mundo por causas naturais e argumentos que podem ser discutidos, e não por histórias de deuses.",
+    "exemplo": "Dizer que o raio vem de algo na natureza, e não da raiva de Zeus."
+   },
+   {
+    "nome": "Arché",
+    "explicacao": "O princípio de que tudo é feito. Cada pré-socrático propôs um: água, ar, fogo, átomos.",
+    "exemplo": "Para Anaxímenes, o ar; para Heráclito, o fogo."
+   },
+   {
+    "nome": "Devir e ser",
+    "explicacao": "Heráclito: tudo flui, a realidade é mudança. Parmênides: o ser é, e a mudança é aparência.",
+    "exemplo": "O rio que nunca é o mesmo, para Heráclito."
+   },
+   {
+    "nome": "Relativismo sofista",
+    "explicacao": "A ideia de que a verdade depende de quem julga, e que o importante é saber convencer.",
+    "exemplo": "“O homem é a medida de todas as coisas” (Protágoras)."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o mito deu lugar à razão",
+   "passos": [
+    "As cidades gregas tinham assembleias onde se discutia em público.",
+    "Comércio e viagens punham os gregos em contato com outros povos e outros mitos.",
+    "Diante de mitos diferentes, ficava a pergunta: qual explicação é a certa?",
+    "A resposta foi buscar explicações que pudessem ser examinadas por qualquer um com argumentos: a filosofia."
+   ],
+   "fonte": "Jean-Pierre Vernant, As origens do pensamento grego; Marilena Chaui, Convite à filosofia."
+  },
+  "criticas": [
+   {
+    "quem": "“Milagre grego”?",
+    "texto": "Historiadores lembram que a filosofia grega deve muito à matemática e à astronomia da Babilônia e do Egito; não nasceu do nada."
+   },
+   {
+    "quem": "Mito não é bobagem",
+    "texto": "O mito também organiza o mundo e dá sentido; razão e mito convivem até hoje."
+   }
+  ],
+  "ligacao": "A pergunta de Heráclito sobre mudança e permanência cabe em qualquer vida: o que em você é o mesmo e o que muda?",
+  "leia": "Convite à filosofia, de Marilena Chaui (Ática), unidade sobre o nascimento da filosofia.",
+  "cartoes": [
+   {
+    "id": "p.pre-socraticos-1",
+    "modulo": "aula:pre-socraticos",
+    "nivel": 1,
+    "frente": "O que é a passagem do mito ao logos?",
+    "verso": "Explicar o mundo por causas naturais e argumentos, não por histórias de deuses."
+   },
+   {
+    "id": "p.pre-socraticos-2",
+    "modulo": "aula:pre-socraticos",
+    "nivel": 1,
+    "frente": "O que é arché?",
+    "verso": "O princípio de que tudo é feito, para os pré-socráticos."
+   },
+   {
+    "id": "p.pre-socraticos-3",
+    "modulo": "aula:pre-socraticos",
+    "nivel": 1,
+    "frente": "O que Heráclito e Parmênides discordavam?",
+    "verso": "Heráclito: tudo muda. Parmênides: o ser é imóvel e a mudança é aparência."
+   },
+   {
+    "id": "p.pre-socraticos-4",
+    "modulo": "aula:pre-socraticos",
+    "nivel": 2,
+    "frente": "O que disse Protágoras?",
+    "verso": "Que o homem é a medida de todas as coisas (relativismo)."
+   },
+   {
+    "id": "p.pre-socraticos-5",
+    "modulo": "aula:pre-socraticos",
+    "nivel": 4,
+    "frente": "Por que se critica a ideia de “milagre grego”?",
+    "verso": "Porque a filosofia grega deve muito a saberes da Babilônia e do Egito."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
   "id": "socrates",
   "nome": "Sócrates",
   "datas": "c. 470–399 a.C.",
@@ -1942,6 +2998,198 @@
   "area": "filosofia"
  },
  {
+  "id": "filosofia-medieval",
+  "nome": "Fé e razão: Agostinho e Tomás de Aquino",
+  "datas": "354–1274",
+  "ano": 354,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Agostinho nasceu em 354 em Tagaste, no norte da África (atual Argélia). Depois de uma juventude agitada, converteu-se ao cristianismo e virou bispo de Hipona. Escreveu Confissões e A cidade de Deus, unindo a fé cristã a ideias de Platão.",
+   "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, recém-redescoberto pelos europeus graças a tradutores árabes e judeus, para mostrar que fé e razão não se contradizem.",
+   "A filosofia medieval não foi um período de “trevas”: houve universidades, debates e a transmissão do saber grego por pensadores islâmicos como Avicena e Averróis."
+  ],
+  "pergunta": "Fé e razão podem conviver?",
+  "conceitos": [
+   {
+    "nome": "Crer para compreender",
+    "explicacao": "Para Agostinho, a fé ilumina a razão: é preciso crer para entender as verdades mais altas.",
+    "exemplo": "“Creio para compreender.”"
+   },
+   {
+    "nome": "Livre-arbítrio e o mal",
+    "explicacao": "Agostinho explica o mal como ausência de bem, causado pelo mau uso da liberdade humana, e não por Deus.",
+    "exemplo": "A pessoa escolhe mentir: o mal vem da escolha, não da criação."
+   },
+   {
+    "nome": "Harmonia entre fé e razão",
+    "explicacao": "Para Tomás, a razão chega a algumas verdades sozinha (como a existência de Deus) e a fé completa o que a razão não alcança.",
+    "exemplo": "As cinco vias de Tomás para provar que Deus existe."
+   },
+   {
+    "nome": "Escolástica",
+    "explicacao": "Método das universidades medievais: ler autoridades, levantar objeções e responder com argumentos.",
+    "exemplo": "Cada artigo da Suma começa com as objeções contra a tese."
+   }
+  ],
+  "argumento": {
+   "titulo": "A primeira via de Tomás: o movimento",
+   "passos": [
+    "Vemos que as coisas mudam e se movem.",
+    "Tudo o que se move é movido por outra coisa.",
+    "Não pode haver uma cadeia infinita de motores, senão nada começaria a se mover.",
+    "Logo, existe um primeiro motor que não é movido por nada, e a esse chamamos Deus."
+   ],
+   "fonte": "Tomás de Aquino, Suma teológica, I, questão 2, artigo 3."
+  },
+  "criticas": [
+   {
+    "quem": "E a cadeia infinita?",
+    "texto": "Críticos como Hume e Kant perguntaram por que uma série infinita seria impossível, e por que o primeiro motor teria de ser o Deus cristão."
+   },
+   {
+    "quem": "Idade das trevas?",
+    "texto": "Historiadores rejeitam a ideia de mil anos sem pensamento; o termo veio de autores do Renascimento e do Iluminismo."
+   }
+  ],
+  "ligacao": "A pergunta sobre fé e razão continua em debates sobre religião, ciência e política, e cai no ENEM.",
+  "leia": "Confissões, de Santo Agostinho (Penguin-Companhia), livros I a IX.",
+  "cartoes": [
+   {
+    "id": "p.filosofia-medieval-1",
+    "modulo": "aula:filosofia-medieval",
+    "nivel": 1,
+    "frente": "O que significa “crer para compreender” em Agostinho?",
+    "verso": "A fé ilumina a razão e ajuda a entender verdades mais altas."
+   },
+   {
+    "id": "p.filosofia-medieval-2",
+    "modulo": "aula:filosofia-medieval",
+    "nivel": 1,
+    "frente": "Como Agostinho explica o mal?",
+    "verso": "Como ausência de bem, causada pelo mau uso do livre-arbítrio."
+   },
+   {
+    "id": "p.filosofia-medieval-3",
+    "modulo": "aula:filosofia-medieval",
+    "nivel": 1,
+    "frente": "O que defendia Tomás de Aquino sobre fé e razão?",
+    "verso": "Que não se contradizem: a razão vai até um ponto e a fé completa."
+   },
+   {
+    "id": "p.filosofia-medieval-4",
+    "modulo": "aula:filosofia-medieval",
+    "nivel": 2,
+    "frente": "O que era a escolástica?",
+    "verso": "O método das universidades medievais: autoridades, objeções e respostas."
+   },
+   {
+    "id": "p.filosofia-medieval-5",
+    "modulo": "aula:filosofia-medieval",
+    "nivel": 4,
+    "frente": "Qual a crítica à primeira via de Tomás?",
+    "verso": "Por que a cadeia infinita seria impossível, e por que o primeiro motor seria o Deus cristão."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "descartes",
+  "nome": "René Descartes e a dúvida metódica",
+  "datas": "1596–1650",
+  "ano": 1596,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Criou o plano cartesiano, que você usa nos gráficos.",
+   "Viveu num tempo de crise das certezas: a astronomia de Copérnico e Galileu derrubava o que se ensinava havia séculos. Descartes quis encontrar uma base que ninguém pudesse duvidar.",
+   "Em Meditações (1641), decidiu duvidar de tudo o que pudesse ser posto em dúvida, até achar algo certo. Morreu em 1650 em Estocolmo, para onde tinha ido dar aulas à rainha Cristina da Suécia."
+  ],
+  "pergunta": "Existe alguma coisa de que não se possa duvidar?",
+  "conceitos": [
+   {
+    "nome": "Dúvida metódica",
+    "explicacao": "Duvidar de propósito de tudo o que não for absolutamente certo, para ver o que sobra.",
+    "exemplo": "Os sentidos às vezes enganam; posso estar sonhando; um gênio maligno poderia me enganar até na matemática."
+   },
+   {
+    "nome": "Cogito",
+    "explicacao": "“Penso, logo existo.” Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
+    "exemplo": "Mesmo que tudo seja sonho, existe alguém sonhando."
+   },
+   {
+    "nome": "Racionalismo",
+    "explicacao": "A razão, e não os sentidos, é a fonte segura do conhecimento.",
+    "exemplo": "Verdades matemáticas que não dependem de observação."
+   },
+   {
+    "nome": "Dualismo",
+    "explicacao": "Mente (coisa que pensa) e corpo (coisa extensa) são substâncias diferentes.",
+    "exemplo": "O problema de como uma decisão da mente move o braço."
+   }
+  ],
+  "argumento": {
+   "titulo": "O argumento do cogito",
+   "passos": [
+    "Posso duvidar dos sentidos, do mundo e até do meu corpo.",
+    "Mas, ao duvidar, estou pensando.",
+    "Se estou pensando, eu, que penso, existo.",
+    "Logo, “eu existo” é a primeira certeza, que resiste a qualquer dúvida."
+   ],
+   "fonte": "Descartes, Meditações sobre filosofia primeira (1641), segunda meditação."
+  },
+  "criticas": [
+   {
+    "quem": "Empiristas",
+    "texto": "Locke e Hume responderam que todo conhecimento começa pela experiência dos sentidos, não por ideias inatas."
+   },
+   {
+    "quem": "Problema mente-corpo",
+    "texto": "Elisabeth da Boêmia perguntou a Descartes, em cartas, como algo imaterial move o corpo. A pergunta segue aberta na filosofia e na neurociência."
+   }
+  ],
+  "ligacao": "Duvidar com método é a base do pensamento crítico: perguntar como eu sei o que acho que sei.",
+  "leia": "Discurso do método, de René Descartes (Martins Fontes), curto e acessível.",
+  "cartoes": [
+   {
+    "id": "p.descartes-1",
+    "modulo": "aula:descartes",
+    "nivel": 1,
+    "frente": "O que é a dúvida metódica?",
+    "verso": "Duvidar de tudo o que não é absolutamente certo para encontrar uma base segura."
+   },
+   {
+    "id": "p.descartes-2",
+    "modulo": "aula:descartes",
+    "nivel": 1,
+    "frente": "O que significa “penso, logo existo”?",
+    "verso": "Quem duvida está pensando, e para pensar precisa existir."
+   },
+   {
+    "id": "p.descartes-3",
+    "modulo": "aula:descartes",
+    "nivel": 1,
+    "frente": "O que é racionalismo?",
+    "verso": "A ideia de que a razão, e não os sentidos, é a fonte segura do conhecimento."
+   },
+   {
+    "id": "p.descartes-4",
+    "modulo": "aula:descartes",
+    "nivel": 2,
+    "frente": "O que é o dualismo cartesiano?",
+    "verso": "A separação entre mente (coisa que pensa) e corpo (coisa extensa)."
+   },
+   {
+    "id": "p.descartes-5",
+    "modulo": "aula:descartes",
+    "nivel": 4,
+    "frente": "Qual a pergunta de Elisabeth da Boêmia a Descartes?",
+    "verso": "Como algo imaterial, a mente, pode mover o corpo."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
   "id": "hume",
   "nome": "David Hume",
   "datas": "1711–1776",
@@ -2056,6 +3304,102 @@
     "nivel": 4,
     "frente": "Como Popper lidou com o problema da indução?",
     "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "utilitarismo",
+  "nome": "Utilitarismo: Bentham e Mill",
+  "datas": "1748–1873",
+  "ano": 1748,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Jeremy Bentham nasceu em Londres em 1748. Defendeu reformas radicais para a época: fim da escravidão, direitos das mulheres, fim da pena por homossexualidade e atenção ao sofrimento dos animais.",
+   "John Stuart Mill, nascido em 1806, foi educado pelo pai, amigo de Bentham, para ser um gênio: aprendeu grego aos 3 anos. Aos 20, teve uma crise depressiva e saiu dela lendo poesia, o que mudou sua visão de felicidade.",
+   "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859) e, com Harriet Taylor, A sujeição das mulheres (1869). Foi deputado e defendeu o voto feminino no Parlamento inglês."
+  ],
+  "pergunta": "Uma ação é certa quando produz mais felicidade?",
+  "conceitos": [
+   {
+    "nome": "Princípio de utilidade",
+    "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas.",
+    "exemplo": "Uma política que melhora a vida de muitos e prejudica pouco."
+   },
+   {
+    "nome": "Consequencialismo",
+    "explicacao": "Julgar ações pelas consequências, e não pelas intenções ou por regras fixas.",
+    "exemplo": "Mentir para salvar uma vida seria certo, se a consequência for melhor."
+   },
+   {
+    "nome": "Prazeres superiores e inferiores",
+    "explicacao": "Mill disse que há prazeres de qualidade maior, como os do pensamento e da arte: “melhor ser um Sócrates insatisfeito do que um tolo satisfeito”.",
+    "exemplo": "Ler um livro difícil versus só rolar a tela."
+   },
+   {
+    "nome": "Princípio do dano",
+    "explicacao": "Em Sobre a liberdade, Mill diz que o Estado só pode limitar a liberdade de alguém para evitar dano a outros.",
+    "exemplo": "Proibir dirigir bêbado, mas não proibir alguém de ter uma opinião impopular."
+   }
+  ],
+  "argumento": {
+   "titulo": "O problema do bonde",
+   "passos": [
+    "Um bonde desgovernado vai matar cinco pessoas.",
+    "Você pode puxar uma alavanca e desviá-lo para outro trilho, onde ele matará uma.",
+    "Pelo cálculo utilitarista, salvar cinco e perder um é melhor.",
+    "Mas muita gente sente que empurrar uma pessoa para parar o bonde seria errado, mesmo com a mesma conta, o que mostra os limites do cálculo."
+   ],
+   "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976), sobre o problema do bonde."
+  },
+  "criticas": [
+   {
+    "quem": "Kant",
+    "texto": "Para Kant, pessoas nunca podem ser usadas só como meio, mesmo para um bem maior. Os direitos não entram na conta."
+   },
+   {
+    "quem": "Medir felicidade",
+    "texto": "Como comparar a felicidade de pessoas diferentes? Críticos dizem que o cálculo é impossível ou ignora a justiça na distribuição."
+   }
+  ],
+  "ligacao": "Utilitarismo e Kant são as duas éticas mais cobradas no ENEM, e aparecem em debates sobre saúde pública e políticas sociais.",
+  "leia": "O utilitarismo, de John Stuart Mill (Iluminuras), ou Justiça, de Michael Sandel (Civilização Brasileira).",
+  "cartoes": [
+   {
+    "id": "p.utilitarismo-1",
+    "modulo": "aula:utilitarismo",
+    "nivel": 1,
+    "frente": "O que diz o princípio de utilidade?",
+    "verso": "A ação certa produz a maior felicidade para o maior número."
+   },
+   {
+    "id": "p.utilitarismo-2",
+    "modulo": "aula:utilitarismo",
+    "nivel": 1,
+    "frente": "O que é consequencialismo?",
+    "verso": "Julgar ações pelas consequências."
+   },
+   {
+    "id": "p.utilitarismo-3",
+    "modulo": "aula:utilitarismo",
+    "nivel": 1,
+    "frente": "O que é o princípio do dano de Mill?",
+    "verso": "O Estado só pode limitar a liberdade para evitar dano a outros."
+   },
+   {
+    "id": "p.utilitarismo-4",
+    "modulo": "aula:utilitarismo",
+    "nivel": 2,
+    "frente": "O que significa “melhor ser um Sócrates insatisfeito”?",
+    "verso": "Para Mill, há prazeres de qualidade superior."
+   },
+   {
+    "id": "p.utilitarismo-5",
+    "modulo": "aula:utilitarismo",
+    "nivel": 4,
+    "frente": "Qual a crítica kantiana ao utilitarismo?",
+    "verso": "Pessoas não podem ser usadas só como meio, mesmo para um bem maior."
    }
   ],
   "area": "filosofia"
@@ -2420,6 +3764,102 @@
     "nivel": 4,
     "frente": "Que crítica Camus recebeu por sua posição sobre a Argélia?",
     "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia."
+   }
+  ],
+  "area": "filosofia"
+ },
+ {
+  "id": "sartre",
+  "nome": "Jean-Paul Sartre e o existencialismo",
+  "datas": "1905–1980",
+  "ano": 1905,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Viveu a vida toda com Simone de Beauvoir, numa relação aberta e de parceria intelectual.",
+   "Escreveu O ser e o nada (1943), romances como A náusea e peças de teatro. Em 1945 deu a conferência O existencialismo é um humanismo, que virou um manifesto popular.",
+   "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu dezenas de milhares de pessoas em Paris."
+  ],
+  "pergunta": "Se não há uma natureza humana pronta, quem decide quem você é?",
+  "conceitos": [
+   {
+    "nome": "A existência precede a essência",
+    "explicacao": "Primeiro existimos, depois nos definimos pelo que fazemos. Não há um “manual” de quem devemos ser.",
+    "exemplo": "Ninguém nasce corajoso ou covarde: torna-se, pelas escolhas."
+   },
+   {
+    "nome": "Condenados à liberdade",
+    "explicacao": "Somos livres mesmo quando não queremos, porque até não escolher é uma escolha.",
+    "exemplo": "Deixar de decidir sobre o ENEM também é decidir."
+   },
+   {
+    "nome": "Má-fé",
+    "explicacao": "Fingir para si mesmo que não é livre, se escondendo atrás de papéis ou circunstâncias.",
+    "exemplo": "“Não tive escolha, todo mundo faz assim.”"
+   },
+   {
+    "nome": "Responsabilidade",
+    "explicacao": "Ao escolher, escolhemos também uma imagem do que o ser humano deve ser, e respondemos por isso.",
+    "exemplo": "Escolher ser honesto é dizer que vale a pena ser honesto."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que somos responsáveis por tudo o que escolhemos",
+   "passos": [
+    "Se não existe uma natureza humana dada por Deus ou pela biologia que determine o que fazemos,",
+    "então cada pessoa se faz pelos seus atos.",
+    "Logo, não há desculpa que tire de nós a autoria das escolhas.",
+    "Essa liberdade gera angústia, mas também dignidade: somos autores da própria vida."
+   ],
+   "fonte": "Sartre, O existencialismo é um humanismo (1945)."
+  },
+  "criticas": [
+   {
+    "quem": "Liberdade com limites",
+    "texto": "Críticos, inclusive Beauvoir e depois o próprio Sartre, lembraram que pobreza, opressão e história limitam muito as escolhas reais."
+   },
+   {
+    "quem": "Psicologia",
+    "texto": "Pesquisas sobre hábitos e vieses mostram que muito do que fazemos não é escolha consciente, o que complica a ideia de liberdade total."
+   }
+  ],
+  "ligacao": "O existencialismo conversa direto com a pergunta “o que vou fazer da minha vida?”, e dialoga com Camus e Beauvoir, que já estão na sua trilha.",
+  "leia": "O existencialismo é um humanismo, de Jean-Paul Sartre (Vozes), curto e direto.",
+  "cartoes": [
+   {
+    "id": "p.sartre-1",
+    "modulo": "aula:sartre",
+    "nivel": 1,
+    "frente": "O que significa “a existência precede a essência”?",
+    "verso": "Primeiro existimos; depois nos definimos pelo que fazemos."
+   },
+   {
+    "id": "p.sartre-2",
+    "modulo": "aula:sartre",
+    "nivel": 1,
+    "frente": "O que é estar condenado à liberdade?",
+    "verso": "Não podemos deixar de escolher: até não escolher é escolha."
+   },
+   {
+    "id": "p.sartre-3",
+    "modulo": "aula:sartre",
+    "nivel": 1,
+    "frente": "O que é má-fé para Sartre?",
+    "verso": "Fingir que não é livre, se escondendo atrás de papéis ou circunstâncias."
+   },
+   {
+    "id": "p.sartre-4",
+    "modulo": "aula:sartre",
+    "nivel": 2,
+    "frente": "Por que Sartre recusou o Nobel?",
+    "verso": "Disse que um escritor não deve virar instituição."
+   },
+   {
+    "id": "p.sartre-5",
+    "modulo": "aula:sartre",
+    "nivel": 4,
+    "frente": "Qual a principal crítica à liberdade sartriana?",
+    "verso": "Pobreza, opressão e hábitos limitam muito as escolhas reais."
    }
   ],
   "area": "filosofia"
@@ -3401,6 +4841,486 @@
   "area": "historia"
  },
  {
+  "id": "brasil-colonia",
+  "nome": "Brasil Colônia: açúcar, ouro e escravidão",
+  "datas": "1500–1822",
+  "ano": 1500,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
+   "A partir de 1530, Portugal ocupou o território com capitanias hereditárias e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
+   "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,8 milhões de africanos escravizados desembarcaram no Brasil até 1850, o maior número das Américas."
+  ],
+  "pergunta": "Como a colonização montou as bases de desigualdade que o Brasil ainda carrega?",
+  "conceitos": [
+   {
+    "nome": "Pacto colonial",
+    "explicacao": "A colônia existia para gerar lucro à metrópole: só podia comerciar com Portugal, vendendo matérias-primas e comprando produtos de lá.",
+    "exemplo": "O açúcar saía para a Europa; tecidos e ferramentas vinham de Portugal."
+   },
+   {
+    "nome": "Plantation",
+    "explicacao": "Grande propriedade, um só produto para exportação e trabalho escravizado. Foi o modelo do engenho de açúcar e, depois, do café.",
+    "exemplo": "O engenho, com a casa-grande do senhor e a senzala dos escravizados."
+   },
+   {
+    "nome": "Tráfico atlântico",
+    "explicacao": "O comércio de pessoas da África para as Américas. Era um negócio lucrativo que ligava Brasil, Portugal e reinos africanos.",
+    "exemplo": "Navios saíam do Rio e de Salvador para Angola e a Costa da Mina."
+   },
+   {
+    "nome": "Resistência",
+    "explicacao": "Indígenas e africanos resistiram de muitas formas: fugas, revoltas, quilombos, preservação de línguas e religiões.",
+    "exemplo": "Palmares, em Alagoas, durou quase um século e teve Zumbi como líder."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a escravidão marcou o país depois do fim da colônia",
+   "passos": [
+    "A economia colonial dependia do trabalho escravizado em quase tudo: campo, cidade, casa.",
+    "Isso fez da posse de pessoas um sinal de riqueza e do trabalho manual algo desvalorizado.",
+    "Quando a escravidão acabou (1888), não houve terra, escola nem indenização para os libertos.",
+    "A desigualdade entre brancos e negros, e o preconceito contra o trabalho manual, atravessaram a República."
+   ],
+   "fonte": "Boris Fausto, História do Brasil; Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia."
+  },
+  "criticas": [
+   {
+    "quem": "Visão de “colonização amena”",
+    "texto": "Durante muito tempo se contou que a escravidão no Brasil foi mais branda que em outros lugares (ideia ligada a leituras de Gilberto Freyre). Historiadores mostraram a violência sistemática e a alta mortalidade."
+   },
+   {
+    "quem": "Indígenas como protagonistas",
+    "texto": "Pesquisas recentes (John Monteiro, Negros da terra) mostram que a escravização indígena foi central em São Paulo e que os povos indígenas não foram só vítimas passivas."
+   }
+  ],
+  "ligacao": "Entender a colônia explica muito do Brasil de hoje: concentração de terra, racismo e cidades desiguais. É um dos temas que mais caem no ENEM.",
+  "leia": "Brasil: uma biografia, de Lilia Schwarcz e Heloisa Starling (Companhia das Letras).",
+  "cartoes": [
+   {
+    "id": "p.brasil-colonia-1",
+    "modulo": "aula:brasil-colonia",
+    "nivel": 1,
+    "frente": "O que era o pacto colonial?",
+    "verso": "A colônia só podia comerciar com a metrópole, vendendo matérias-primas e comprando produtos dela."
+   },
+   {
+    "id": "p.brasil-colonia-2",
+    "modulo": "aula:brasil-colonia",
+    "nivel": 1,
+    "frente": "Quais as três marcas da plantation?",
+    "verso": "Latifúndio, monocultura para exportação e trabalho escravizado."
+   },
+   {
+    "id": "p.brasil-colonia-3",
+    "modulo": "aula:brasil-colonia",
+    "nivel": 1,
+    "frente": "O que foi Palmares?",
+    "verso": "O maior quilombo da colônia, em Alagoas, que resistiu por quase um século, com Zumbi como líder."
+   },
+   {
+    "id": "p.brasil-colonia-4",
+    "modulo": "aula:brasil-colonia",
+    "nivel": 2,
+    "frente": "O que a mineração mudou na colônia no século XVIII?",
+    "verso": "Deslocou o centro para o Sudeste, fez crescer cidades e levou a capital para o Rio (1763)."
+   },
+   {
+    "id": "p.brasil-colonia-5",
+    "modulo": "aula:brasil-colonia",
+    "nivel": 4,
+    "frente": "Por que a ideia de escravidão “branda” foi criticada?",
+    "verso": "Porque historiadores mostraram a violência sistemática e a alta mortalidade dos escravizados."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "brasil-imperio",
+  "nome": "Independência, Império e abolição",
+  "datas": "1808–1889",
+  "ano": 1808,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Brasil virou sede do Império português.",
+   "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e a unidade do território, com uma elite agrária no comando. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
+   "O Segundo Reinado (1840–1889), de D. Pedro II, teve o café como base econômica. A pressão inglesa, as revoltas de escravizados e o movimento abolicionista levaram a leis graduais até a Lei Áurea, em 13 de maio de 1888. No ano seguinte caiu a monarquia."
+  ],
+  "pergunta": "Por que a independência do Brasil mudou tão pouco a estrutura social?",
+  "conceitos": [
+   {
+    "nome": "Independência conservadora",
+    "explicacao": "A separação de Portugal foi conduzida pela elite e pelo próprio herdeiro do trono, para manter a ordem, a escravidão e a grande propriedade.",
+    "exemplo": "O imperador era português, filho do rei de Portugal."
+   },
+   {
+    "nome": "Poder Moderador",
+    "explicacao": "Quarto poder da Constituição de 1824, exclusivo do imperador, acima do Legislativo, Executivo e Judiciário.",
+    "exemplo": "O imperador podia dissolver a Câmara e nomear ministros."
+   },
+   {
+    "nome": "Leis abolicionistas graduais",
+    "explicacao": "Antes da Lei Áurea vieram o fim do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
+    "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam sob tutela do senhor até os 21 anos."
+   },
+   {
+    "nome": "Lei de Terras (1850)",
+    "explicacao": "Só se podia ter terra comprando. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
+    "exemplo": "Imigrantes e ex-escravizados chegavam sem conseguir comprar terra."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a abolição sem reforma manteve a desigualdade",
+   "passos": [
+    "A Lei Áurea acabou com a escravidão em duas linhas, sem nenhuma medida para os libertos.",
+    "A Lei de Terras de 1850 já tinha fechado o acesso à terra para quem não tinha dinheiro.",
+    "O Estado incentivou a imigração europeia para substituir a mão de obra, inclusive com a ideia racista de “branquear” o país.",
+    "Os libertos ficaram sem terra, sem escola e disputando os piores trabalhos: a base da desigualdade racial brasileira."
+   ],
+   "fonte": "Emília Viotti da Costa, Da senzala à colônia; Boris Fausto, História do Brasil."
+  },
+  "criticas": [
+   {
+    "quem": "A abolição não foi dádiva",
+    "texto": "A versão escolar antiga dava todo o mérito à princesa Isabel. Historiadores mostram o papel das fugas em massa, dos quilombos e de abolicionistas negros como Luís Gama, André Rebouças e José do Patrocínio."
+   },
+   {
+    "quem": "Independência não foi só no Rio",
+    "texto": "Houve guerras de independência, como na Bahia, onde a luta só terminou em 2 de julho de 1823, com participação popular."
+   }
+  ],
+  "ligacao": "A forma como o Brasil fez a independência e a abolição explica por que direitos chegaram tarde para a maioria.",
+  "leia": "Da senzala à colônia, de Emília Viotti da Costa (Unesp).",
+  "cartoes": [
+   {
+    "id": "p.brasil-imperio-1",
+    "modulo": "aula:brasil-imperio",
+    "nivel": 1,
+    "frente": "Por que a independência é chamada de conservadora?",
+    "verso": "Foi feita pela elite e pelo herdeiro do trono, mantendo monarquia, escravidão e latifúndio."
+   },
+   {
+    "id": "p.brasil-imperio-2",
+    "modulo": "aula:brasil-imperio",
+    "nivel": 1,
+    "frente": "O que era o Poder Moderador?",
+    "verso": "Um quarto poder, do imperador, acima dos outros três (Constituição de 1824)."
+   },
+   {
+    "id": "p.brasil-imperio-3",
+    "modulo": "aula:brasil-imperio",
+    "nivel": 1,
+    "frente": "Quais leis vieram antes da Lei Áurea?",
+    "verso": "Eusébio de Queirós (1850), Ventre Livre (1871) e Sexagenários (1885)."
+   },
+   {
+    "id": "p.brasil-imperio-4",
+    "modulo": "aula:brasil-imperio",
+    "nivel": 2,
+    "frente": "O que fez a Lei de Terras de 1850?",
+    "verso": "Só permitiu ter terra comprando, o que excluiu libertos e pobres."
+   },
+   {
+    "id": "p.brasil-imperio-5",
+    "modulo": "aula:brasil-imperio",
+    "nivel": 4,
+    "frente": "Por que a abolição “sem reforma” é criticada?",
+    "verso": "Porque deixou os libertos sem terra, escola ou indenização, base da desigualdade racial."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "era-vargas",
+  "nome": "Primeira República e Era Vargas",
+  "datas": "1889–1945",
+  "ano": 1889,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "A República foi proclamada em 1889 por militares, com pouca participação popular. Na Primeira República (1889–1930), o poder ficou com as oligarquias de São Paulo e Minas, na chamada política do café com leite, sustentada pelo coronelismo e pelo voto de cabresto (o voto era aberto).",
+   "Houve muitos conflitos: Canudos (1896–1897), a Revolta da Vacina (1904), a Revolta da Chibata (1910), greves operárias (1917) e o tenentismo. A crise do café de 1929 abalou a ordem.",
+   "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Criou a CLT (1943), o salário mínimo, a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
+  ],
+  "pergunta": "Como Vargas mudou o Brasil, e por que ele é lembrado como “pai dos pobres” e ditador ao mesmo tempo?",
+  "conceitos": [
+   {
+    "nome": "Coronelismo",
+    "explicacao": "Na Primeira República, grandes fazendeiros (coronéis) controlavam os votos da sua região em troca de favores do governo.",
+    "exemplo": "O voto de cabresto: o eleitor votava em quem o coronel mandava, com voto aberto."
+   },
+   {
+    "nome": "Política do café com leite",
+    "explicacao": "Alternância no poder entre as elites de São Paulo (café) e Minas Gerais (leite e café), apoiada pela política dos governadores.",
+    "exemplo": "Presidentes paulistas e mineiros se revezando até 1930."
+   },
+   {
+    "nome": "Trabalhismo",
+    "explicacao": "Política de Vargas de dar direitos trabalhistas, organizando os sindicatos sob controle do Estado.",
+    "exemplo": "CLT, carteira de trabalho, férias, salário mínimo."
+   },
+   {
+    "nome": "Populismo",
+    "explicacao": "Liderança que fala diretamente às massas, com forte carisma, e usa o Estado para atender demandas populares enquanto controla as organizações.",
+    "exemplo": "Os discursos de Vargas no 1º de maio, transmitidos pelo rádio."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a Era Vargas é ambígua",
+   "passos": [
+    "Vargas ampliou direitos dos trabalhadores urbanos e industrializou o país.",
+    "Ao mesmo tempo, os sindicatos ficaram atrelados ao Estado e os trabalhadores rurais (a maioria) ficaram de fora da CLT.",
+    "No Estado Novo houve censura (DIP), prisões e tortura.",
+    "Por isso o mesmo governo pode ser lido como modernização social e como autoritarismo, e o ENEM cobra essa ambiguidade."
+   ],
+   "fonte": "Angela de Castro Gomes, A invenção do trabalhismo; Boris Fausto, História do Brasil."
+  },
+  "criticas": [
+   {
+    "quem": "Direitos “dados” ou conquistados?",
+    "texto": "Angela de Castro Gomes mostra que os direitos não foram só uma concessão: vieram também de décadas de lutas e greves operárias, como a de 1917."
+   },
+   {
+    "quem": "Exclusão do campo",
+    "texto": "Os trabalhadores rurais só ganharam direitos parecidos muito depois (Estatuto do Trabalhador Rural, 1963)."
+   }
+  ],
+  "ligacao": "Os direitos trabalhistas que você vai ter no seu primeiro emprego com carteira começaram aqui.",
+  "leia": "A invenção do trabalhismo, de Angela de Castro Gomes (FGV).",
+  "cartoes": [
+   {
+    "id": "p.era-vargas-1",
+    "modulo": "aula:era-vargas",
+    "nivel": 1,
+    "frente": "O que era o coronelismo?",
+    "verso": "Controle dos votos de uma região por grandes fazendeiros, em troca de favores do governo."
+   },
+   {
+    "id": "p.era-vargas-2",
+    "modulo": "aula:era-vargas",
+    "nivel": 1,
+    "frente": "O que foi a política do café com leite?",
+    "verso": "A alternância de SP e MG na presidência durante a Primeira República."
+   },
+   {
+    "id": "p.era-vargas-3",
+    "modulo": "aula:era-vargas",
+    "nivel": 1,
+    "frente": "Cite três criações da Era Vargas.",
+    "verso": "CLT (1943), salário mínimo, Justiça do Trabalho, CSN."
+   },
+   {
+    "id": "p.era-vargas-4",
+    "modulo": "aula:era-vargas",
+    "nivel": 2,
+    "frente": "O que foi o Estado Novo?",
+    "verso": "A ditadura de Vargas, de 1937 a 1945, com censura e repressão."
+   },
+   {
+    "id": "p.era-vargas-5",
+    "modulo": "aula:era-vargas",
+    "nivel": 4,
+    "frente": "Por que a CLT é vista com ambiguidade?",
+    "verso": "Deu direitos, mas atrelou sindicatos ao Estado e deixou os trabalhadores rurais de fora."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "ditadura-militar",
+  "nome": "Ditadura militar e redemocratização",
+  "datas": "1964–1988",
+  "ano": 1964,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1964, um golpe civil-militar derrubou o presidente João Goulart, que defendia reformas como a agrária. Os militares ficaram no poder por 21 anos.",
+   "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de milhares de indígenas mortos.",
+   "O “milagre econômico” (1968–1973) cresceu a economia, mas concentrou renda e terminou em dívida externa e inflação. A pressão popular (greves do ABC, Anistia em 1979, Diretas Já em 1984) levou à redemocratização e à Constituição de 1988."
+  ],
+  "pergunta": "Como uma ditadura começa, se mantém e termina?",
+  "conceitos": [
+   {
+    "nome": "Golpe civil-militar",
+    "explicacao": "O golpe teve apoio de setores civis: empresários, parte da imprensa, da Igreja e da classe média, além dos EUA, no contexto da Guerra Fria.",
+    "exemplo": "As Marchas da Família com Deus pela Liberdade, em 1964."
+   },
+   {
+    "nome": "AI-5",
+    "explicacao": "Ato de 1968 que fechou o Congresso, suspendeu garantias e permitiu cassar mandatos e censurar.",
+    "exemplo": "Músicas e peças proibidas; jornais publicando receitas no lugar de notícias cortadas."
+   },
+   {
+    "nome": "Milagre econômico",
+    "explicacao": "Crescimento acima de 10% ao ano entre 1968 e 1973, com obras grandes, mas com concentração de renda e endividamento.",
+    "exemplo": "A frase do ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
+   },
+   {
+    "nome": "Abertura lenta, gradual e segura",
+    "explicacao": "A transição foi controlada pelos militares: Anistia (1979), volta dos partidos, eleição indireta de Tancredo Neves (1985).",
+    "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a memória da ditadura ainda é disputada",
+   "passos": [
+    "A transição foi negociada, e a Lei da Anistia impediu julgar os torturadores.",
+    "Sem julgamento, muitos fatos ficaram anos sem reconhecimento oficial.",
+    "A Comissão Nacional da Verdade só concluiu seu relatório em 2014.",
+    "Por isso surgem versões que negam ou relativizam a repressão, e o trabalho com documentos e testemunhos é essencial."
+   ],
+   "fonte": "Relatório da Comissão Nacional da Verdade (2014); Marcos Napolitano, 1964: história do regime militar brasileiro."
+  },
+  "criticas": [
+   {
+    "quem": "Ditadura ou “ditabranda”?",
+    "texto": "Termos que suavizam o regime foram rejeitados por historiadores diante das provas de tortura, censura e mortes."
+   },
+   {
+    "quem": "Crescimento para quem?",
+    "texto": "O milagre aumentou a desigualdade: os mais ricos ganharam parte muito maior da renda nacional nos anos 1970."
+   }
+  ],
+  "ligacao": "A democracia em que você vota foi reconquistada há pouco tempo, com muita luta.",
+  "leia": "1964: história do regime militar brasileiro, de Marcos Napolitano (Contexto).",
+  "cartoes": [
+   {
+    "id": "p.ditadura-militar-1",
+    "modulo": "aula:ditadura-militar",
+    "nivel": 1,
+    "frente": "Por que se diz golpe “civil-militar”?",
+    "verso": "Porque teve apoio de setores civis: empresários, imprensa, parte da Igreja e da classe média."
+   },
+   {
+    "id": "p.ditadura-militar-2",
+    "modulo": "aula:ditadura-militar",
+    "nivel": 1,
+    "frente": "O que fez o AI-5?",
+    "verso": "Fechou o Congresso, suspendeu garantias e ampliou censura e repressão (1968)."
+   },
+   {
+    "id": "p.ditadura-militar-3",
+    "modulo": "aula:ditadura-militar",
+    "nivel": 1,
+    "frente": "O que foi o milagre econômico?",
+    "verso": "Crescimento alto entre 1968 e 1973, com concentração de renda e dívida."
+   },
+   {
+    "id": "p.ditadura-militar-4",
+    "modulo": "aula:ditadura-militar",
+    "nivel": 2,
+    "frente": "Quais marcos da redemocratização?",
+    "verso": "Anistia (1979), Diretas Já (1984), eleição de Tancredo (1985), Constituição de 1988."
+   },
+   {
+    "id": "p.ditadura-militar-5",
+    "modulo": "aula:ditadura-militar",
+    "nivel": 4,
+    "frente": "Por que a Lei da Anistia é debatida?",
+    "verso": "Porque perdoou também agentes do Estado que torturaram e mataram."
+   }
+  ],
+  "area": "historia"
+ },
+ {
+  "id": "revolucoes-guerras",
+  "nome": "Revoluções, guerras mundiais e Guerra Fria",
+  "datas": "1789–1991",
+  "ano": 1789,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "A Revolução Francesa (1789) derrubou o Antigo Regime e espalhou as ideias de liberdade, igualdade e direitos do cidadão. A Revolução Industrial, começada na Inglaterra no século XVIII, mudou o trabalho, as cidades e a relação com a natureza.",
+   "O século XX teve duas guerras mundiais (1914–1918 e 1939–1945). A segunda incluiu o Holocausto, o assassinato de cerca de 6 milhões de judeus pelo regime nazista, além de ciganos, pessoas com deficiência e outros grupos.",
+   "Depois de 1945, EUA (capitalismo) e URSS (socialismo) disputaram influência sem guerra direta entre eles: a Guerra Fria. Ela terminou com a queda do Muro de Berlim (1989) e o fim da URSS (1991)."
+  ],
+  "pergunta": "Como as revoluções e guerras dos séculos XIX e XX moldaram o mundo de hoje?",
+  "conceitos": [
+   {
+    "nome": "Revolução Francesa",
+    "explicacao": "Fim dos privilégios da nobreza e do clero, Declaração dos Direitos do Homem e do Cidadão (1789), ideia de nação e de cidadania.",
+    "exemplo": "O lema “Liberdade, Igualdade, Fraternidade”."
+   },
+   {
+    "nome": "Revolução Industrial",
+    "explicacao": "Máquinas, fábricas e energia do carvão aumentaram a produção e criaram a classe operária, com jornadas longas e trabalho infantil.",
+    "exemplo": "Tecelagens em Manchester no início do século XIX."
+   },
+   {
+    "nome": "Totalitarismo",
+    "explicacao": "Regimes que tentam controlar toda a vida da sociedade, com partido único, propaganda, terror e culto ao líder.",
+    "exemplo": "Nazismo na Alemanha, fascismo na Itália, stalinismo na URSS."
+   },
+   {
+    "nome": "Guerra Fria",
+    "explicacao": "Disputa entre EUA e URSS por áreas de influência, corrida armamentista e espacial, guerras em outros países.",
+    "exemplo": "Guerra da Coreia, Guerra do Vietnã, Crise dos Mísseis em Cuba (1962)."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a Guerra Fria influenciou o Brasil",
+   "passos": [
+    "Na Guerra Fria, cada lado queria aliados na América Latina.",
+    "Depois da Revolução Cubana (1959), os EUA temiam outros governos de esquerda no continente.",
+    "Com isso, apoiaram golpes militares, inclusive o de 1964 no Brasil, em nome do combate ao comunismo.",
+    "Assim, um conflito global ajuda a explicar a ditadura brasileira e outras na região."
+   ],
+   "fonte": "Eric Hobsbawm, Era dos extremos; documentos do Departamento de Estado dos EUA (Operação Brother Sam)."
+  },
+  "criticas": [
+   {
+    "quem": "Eurocentrismo",
+    "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), a primeira república fundada por ex-escravizados, e as lutas de independência na África e na Ásia."
+   },
+   {
+    "quem": "“Fim da história”?",
+    "texto": "Após 1991, Francis Fukuyama disse que a democracia liberal tinha vencido de vez. Conflitos posteriores mostraram que a disputa política continua."
+   }
+  ],
+  "ligacao": "Estes acontecimentos estão em quase toda prova de Ciências Humanas, e explicam fronteiras, direitos e conflitos de hoje.",
+  "leia": "Era dos extremos, de Eric Hobsbawm (Companhia das Letras).",
+  "cartoes": [
+   {
+    "id": "p.revolucoes-guerras-1",
+    "modulo": "aula:revolucoes-guerras",
+    "nivel": 1,
+    "frente": "Quais ideias a Revolução Francesa espalhou?",
+    "verso": "Liberdade, igualdade, direitos do cidadão, fim dos privilégios de nobreza e clero."
+   },
+   {
+    "id": "p.revolucoes-guerras-2",
+    "modulo": "aula:revolucoes-guerras",
+    "nivel": 1,
+    "frente": "O que é totalitarismo?",
+    "verso": "Regime que busca controlar toda a vida social, com partido único, propaganda, terror e culto ao líder."
+   },
+   {
+    "id": "p.revolucoes-guerras-3",
+    "modulo": "aula:revolucoes-guerras",
+    "nivel": 1,
+    "frente": "O que foi a Guerra Fria?",
+    "verso": "A disputa entre EUA e URSS entre 1947 e 1991, sem guerra direta entre os dois."
+   },
+   {
+    "id": "p.revolucoes-guerras-4",
+    "modulo": "aula:revolucoes-guerras",
+    "nivel": 2,
+    "frente": "O que foi o Holocausto?",
+    "verso": "O assassinato de cerca de 6 milhões de judeus e de outros grupos pelo regime nazista."
+   },
+   {
+    "id": "p.revolucoes-guerras-5",
+    "modulo": "aula:revolucoes-guerras",
+    "nivel": 4,
+    "frente": "Por que a Revolução Haitiana importa?",
+    "verso": "Foi a primeira república fundada por ex-escravizados, e mostra uma história além da Europa."
+   }
+  ],
+  "area": "historia"
+ },
+ {
   "id": "maquiavel",
   "nome": "Nicolau Maquiavel",
   "datas": "1469–1527",
@@ -4248,6 +6168,485 @@
     "nivel": 4,
     "frente": "Qual a crítica à definição procedimental de democracia?",
     "verso": "Deixa de fora a desigualdade social, que dá mais poder ao voto de uns do que de outros."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "constituicao-1988",
+  "nome": "A Constituição de 1988 e os três poderes",
+  "datas": "1988",
+  "ano": 1988,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Depois de 21 anos de ditadura, uma Assembleia Nacional Constituinte trabalhou de 1987 a 1988, recebendo milhares de propostas de cidadãos e movimentos. Ulysses Guimarães a chamou de Constituição Cidadã.",
+   "Ela define o Brasil como uma república federativa, presidencialista, com três poderes independentes e harmônicos: Legislativo, Executivo e Judiciário, ideia que vem de Montesquieu (O espírito das leis, 1748).",
+   "Garantiu direitos fundamentais e sociais, criou o SUS, reconheceu terras indígenas e quilombolas, tornou o racismo crime inafiançável e deu ao Ministério Público um papel forte de fiscalização."
+  ],
+  "pergunta": "Quem manda no Brasil, e quem controla quem manda?",
+  "conceitos": [
+   {
+    "nome": "Separação dos poderes",
+    "explicacao": "Legislativo faz as leis, Executivo governa e executa, Judiciário julga. Cada um limita os outros (freios e contrapesos).",
+    "exemplo": "O presidente pode vetar uma lei; o Congresso pode derrubar o veto; o STF pode declarar a lei inconstitucional."
+   },
+   {
+    "nome": "Federalismo",
+    "explicacao": "Poder dividido entre União, estados, Distrito Federal e municípios, cada um com suas competências.",
+    "exemplo": "A escola de ensino fundamental costuma ser municipal; a de ensino médio, estadual."
+   },
+   {
+    "nome": "Direitos fundamentais",
+    "explicacao": "Direitos que o Estado deve respeitar e garantir: vida, liberdade, igualdade, expressão, e direitos sociais como saúde e educação.",
+    "exemplo": "Artigo 5º: “todos são iguais perante a lei”."
+   },
+   {
+    "nome": "Cláusulas pétreas",
+    "explicacao": "Partes da Constituição que não podem ser abolidas nem por emenda: forma federativa, voto direto, separação dos poderes e direitos individuais.",
+    "exemplo": "Nenhuma emenda pode acabar com o voto secreto."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que dividir o poder",
+   "passos": [
+    "Quem tem todo o poder tende a abusar dele, como mostra a história.",
+    "Se o poder é dividido entre órgãos diferentes, cada um pode barrar o abuso do outro.",
+    "Isso exige que nenhum poder domine os demais e que haja eleições, imprensa livre e tribunais independentes.",
+    "Por isso a separação dos poderes é cláusula pétrea: protege a própria democracia."
+   ],
+   "fonte": "Montesquieu, O espírito das leis (1748); Constituição Federal de 1988, artigos 2º e 60."
+  },
+  "criticas": [
+   {
+    "quem": "Constituição longa demais?",
+    "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (já são mais de 130)."
+   },
+   {
+    "quem": "Direito no papel",
+    "texto": "Muitos direitos sociais ainda não chegaram de fato à população, o que mostra a distância entre a lei e a realidade."
+   }
+  ],
+  "ligacao": "Votar, reclamar de um serviço público ou defender um direito começa por saber como o Estado está organizado.",
+  "leia": "Constituição Federal de 1988 (texto oficial no site do Planalto), artigos 1º a 17.",
+  "cartoes": [
+   {
+    "id": "p.constituicao-1988-1",
+    "modulo": "aula:constituicao-1988",
+    "nivel": 1,
+    "frente": "Quais os três poderes e suas funções?",
+    "verso": "Legislativo faz leis, Executivo governa, Judiciário julga."
+   },
+   {
+    "id": "p.constituicao-1988-2",
+    "modulo": "aula:constituicao-1988",
+    "nivel": 1,
+    "frente": "O que são freios e contrapesos?",
+    "verso": "Mecanismos pelos quais cada poder limita os outros."
+   },
+   {
+    "id": "p.constituicao-1988-3",
+    "modulo": "aula:constituicao-1988",
+    "nivel": 1,
+    "frente": "O que são cláusulas pétreas?",
+    "verso": "Partes da Constituição que não podem ser abolidas por emenda."
+   },
+   {
+    "id": "p.constituicao-1988-4",
+    "modulo": "aula:constituicao-1988",
+    "nivel": 2,
+    "frente": "Quem formulou a separação dos poderes?",
+    "verso": "Montesquieu, em O espírito das leis (1748)."
+   },
+   {
+    "id": "p.constituicao-1988-5",
+    "modulo": "aula:constituicao-1988",
+    "nivel": 4,
+    "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+    "verso": "Pela ampla participação popular e pelos direitos que garantiu."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "democracia",
+  "nome": "Democracia: o que é e como pode morrer",
+  "datas": "da Grécia ao século XXI",
+  "ano": -508,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "A democracia nasceu em Atenas, por volta de 508 a.C., com as reformas de Clístenes: os cidadãos votavam diretamente nas leis. Mas mulheres, estrangeiros e escravizados não eram cidadãos.",
+   "A democracia moderna é representativa: elegemos quem decide por nós. Ela foi se ampliando aos poucos, com o voto feminino (no Brasil, em 1932), o voto dos analfabetos (1985) e o voto aos 16 anos (1988).",
+   "Em Como as democracias morrem (2018), Steven Levitsky e Daniel Ziblatt mostram que hoje democracias costumam cair por dentro, pelas mãos de governantes eleitos que vão enfraquecendo as instituições."
+  ],
+  "pergunta": "O que faz uma democracia ser uma democracia, e o que a ameaça?",
+  "conceitos": [
+   {
+    "nome": "Democracia direta e representativa",
+    "explicacao": "Na direta, os cidadãos decidem eles mesmos. Na representativa, elegem representantes. Plebiscitos e referendos misturam as duas.",
+    "exemplo": "O plebiscito de 1993 sobre monarquia ou república."
+   },
+   {
+    "nome": "Estado de direito",
+    "explicacao": "Todos, inclusive governantes, obedecem às leis, e há tribunais independentes para garantir isso.",
+    "exemplo": "Um presidente também pode ser processado."
+   },
+   {
+    "nome": "Pluralismo",
+    "explicacao": "Convivência de partidos, ideias e grupos diferentes, com direito de oposição.",
+    "exemplo": "Imprensa crítica ao governo funcionando livremente."
+   },
+   {
+    "nome": "Erosão democrática",
+    "explicacao": "Enfraquecimento gradual da democracia por dentro: ataques à imprensa e ao Judiciário, mudança de regras eleitorais, perseguição à oposição.",
+    "exemplo": "Governos que enchem a corte suprema de aliados para não serem controlados."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como democracias morrem hoje",
+   "passos": [
+    "Antes, democracias caíam por golpes militares abertos.",
+    "Hoje é mais comum um líder eleito usar as próprias leis para concentrar poder.",
+    "Cada passo parece legal e pequeno, por isso muita gente não percebe.",
+    "As defesas são normas de tolerância mútua e autocontenção, instituições fortes e cidadãos atentos."
+   ],
+   "fonte": "Steven Levitsky e Daniel Ziblatt, Como as democracias morrem (Zahar, 2018)."
+  },
+  "criticas": [
+   {
+    "quem": "Democracia só eleitoral?",
+    "texto": "Eleições são necessárias, mas não bastam: sem direitos, imprensa livre e Estado de direito, o voto vira fachada."
+   },
+   {
+    "quem": "Crítica de Rousseau à representação",
+    "texto": "Rousseau dizia que o povo inglês só era livre no dia da eleição. A crítica alimenta propostas de mais participação direta."
+   }
+  ],
+  "ligacao": "A democracia depende também de cidadãos que sabem reconhecer quando ela está sendo corroída.",
+  "leia": "Como as democracias morrem, de Steven Levitsky e Daniel Ziblatt (Zahar).",
+  "cartoes": [
+   {
+    "id": "p.democracia-1",
+    "modulo": "aula:democracia",
+    "nivel": 1,
+    "frente": "Diferença entre democracia direta e representativa?",
+    "verso": "Na direta os cidadãos decidem; na representativa elegem quem decide."
+   },
+   {
+    "id": "p.democracia-2",
+    "modulo": "aula:democracia",
+    "nivel": 1,
+    "frente": "O que é Estado de direito?",
+    "verso": "Todos, inclusive governantes, obedecem às leis, com tribunais independentes."
+   },
+   {
+    "id": "p.democracia-3",
+    "modulo": "aula:democracia",
+    "nivel": 1,
+    "frente": "O que é pluralismo?",
+    "verso": "Convivência de partidos e ideias diferentes, com direito de oposição."
+   },
+   {
+    "id": "p.democracia-4",
+    "modulo": "aula:democracia",
+    "nivel": 2,
+    "frente": "Quando as mulheres conquistaram o voto no Brasil?",
+    "verso": "Em 1932."
+   },
+   {
+    "id": "p.democracia-5",
+    "modulo": "aula:democracia",
+    "nivel": 4,
+    "frente": "Como democracias costumam morrer hoje, segundo Levitsky e Ziblatt?",
+    "verso": "Por dentro, com líderes eleitos que enfraquecem as instituições aos poucos."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "direitos-humanos",
+  "nome": "Direitos humanos",
+  "datas": "1948",
+  "ano": 1948,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Depois dos horrores da Segunda Guerra Mundial e do Holocausto, a recém-criada ONU aprovou, em 10 de dezembro de 1948, a Declaração Universal dos Direitos Humanos.",
+   "Ela afirma que todas as pessoas nascem livres e iguais em dignidade e direitos, sem distinção de raça, cor, sexo, língua, religião, opinião ou origem.",
+   "As ideias vinham de antes: as declarações de direitos da Revolução Americana (1776) e Francesa (1789). Mas foi a primeira vez que um documento internacional disse que esses direitos valem para todos os seres humanos."
+  ],
+  "pergunta": "Direitos humanos são universais? De onde vêm e para que servem?",
+  "conceitos": [
+   {
+    "nome": "Universalidade",
+    "explicacao": "Os direitos humanos valem para todas as pessoas, em qualquer lugar, só por serem humanas.",
+    "exemplo": "Ninguém pode ser torturado, nem um criminoso condenado."
+   },
+   {
+    "nome": "Gerações de direitos",
+    "explicacao": "Forma didática de organizar: primeira geração (liberdades civis e políticas), segunda (direitos sociais), terceira (direitos coletivos, como paz e meio ambiente).",
+    "exemplo": "Liberdade de expressão, direito à educação, direito a um meio ambiente equilibrado."
+   },
+   {
+    "nome": "Dignidade humana",
+    "explicacao": "Ideia de que toda pessoa tem valor em si e não pode ser tratada só como meio. Vem, entre outros, de Kant.",
+    "exemplo": "Proibição de trabalho escravo, mesmo que alguém “aceite”."
+   },
+   {
+    "nome": "Direitos humanos na redação do ENEM",
+    "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos, senão a competência 5 perde pontos.",
+    "exemplo": "Propor pena de morte ou “castigo” violento fere os direitos humanos."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que “direitos humanos” não é “direito de bandido”",
+   "passos": [
+    "Os direitos humanos valem para todos, inclusive para quem é acusado de crime.",
+    "Isso não impede a punição: garante julgamento justo e proíbe tortura.",
+    "Se o Estado pudesse tirar direitos de quem ele considera culpado, qualquer pessoa poderia ser vítima de um erro ou de perseguição.",
+    "Proteger os direitos de todos é o que protege cada um."
+   ],
+   "fonte": "Declaração Universal dos Direitos Humanos (1948); Lynn Hunt, A invenção dos direitos humanos."
+  },
+  "criticas": [
+   {
+    "quem": "Crítica do universalismo",
+    "texto": "Alguns autores dizem que a declaração reflete valores ocidentais. Defensores respondem que foi redigida com participação de vários países e culturas."
+   },
+   {
+    "quem": "Distância da realidade",
+    "texto": "Os direitos são universais no papel, mas violados todos os dias. A declaração é um padrão para cobrar, não uma descrição do mundo."
+   }
+  ],
+  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos tira pontos. Na vida, eles são a base de qualquer convivência justa.",
+  "leia": "A invenção dos direitos humanos, de Lynn Hunt (Companhia das Letras).",
+  "cartoes": [
+   {
+    "id": "p.direitos-humanos-1",
+    "modulo": "aula:direitos-humanos",
+    "nivel": 1,
+    "frente": "Quando foi aprovada a Declaração Universal dos Direitos Humanos?",
+    "verso": "Em 10 de dezembro de 1948, pela ONU."
+   },
+   {
+    "id": "p.direitos-humanos-2",
+    "modulo": "aula:direitos-humanos",
+    "nivel": 1,
+    "frente": "O que significa universalidade dos direitos humanos?",
+    "verso": "Valem para todas as pessoas, só por serem humanas."
+   },
+   {
+    "id": "p.direitos-humanos-3",
+    "modulo": "aula:direitos-humanos",
+    "nivel": 1,
+    "frente": "Quais são as gerações de direitos?",
+    "verso": "Civis e políticos; sociais; coletivos (paz, meio ambiente)."
+   },
+   {
+    "id": "p.direitos-humanos-4",
+    "modulo": "aula:direitos-humanos",
+    "nivel": 2,
+    "frente": "Como os direitos humanos aparecem na redação do ENEM?",
+    "verso": "A proposta de intervenção deve respeitá-los, senão perde pontos na competência 5."
+   },
+   {
+    "id": "p.direitos-humanos-5",
+    "modulo": "aula:direitos-humanos",
+    "nivel": 4,
+    "frente": "Qual a resposta à crítica de que os direitos humanos são “ocidentais”?",
+    "verso": "A declaração foi redigida com participação de vários países e culturas."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "geopolitica",
+  "nome": "Geopolítica e globalização",
+  "datas": "de 1945 aos dias de hoje",
+  "ano": 1945,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados.",
+   "Com o fim da URSS em 1991, os EUA ficaram como única superpotência por um tempo. A globalização acelerou: comércio, finanças, informação e empresas passaram a funcionar em escala mundial.",
+   "No século XXI, a China cresceu e passou a disputar influência com os EUA. Blocos como o BRICS (com o Brasil) e o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
+  ],
+  "pergunta": "Quem tem poder no mundo hoje, e como isso afeta o Brasil?",
+  "conceitos": [
+   {
+    "nome": "Ordem bipolar, unipolar e multipolar",
+    "explicacao": "Bipolar: dois polos (Guerra Fria). Unipolar: um polo (EUA nos anos 1990). Multipolar: vários centros de poder, como hoje.",
+    "exemplo": "EUA, China, União Europeia, Rússia, Índia disputando influência."
+   },
+   {
+    "nome": "Globalização",
+    "explicacao": "Integração econômica, cultural e tecnológica do mundo. Gera crescimento e circulação, mas também concentração e desigualdade entre países.",
+    "exemplo": "Um celular projetado nos EUA, montado na China com peças de vários países."
+   },
+   {
+    "nome": "Blocos econômicos",
+    "explicacao": "Acordos entre países para facilitar comércio e coordenar políticas.",
+    "exemplo": "Mercosul (1991), União Europeia, BRICS."
+   },
+   {
+    "nome": "Soft power",
+    "explicacao": "Influência por cultura, valores e prestígio, e não por armas ou dinheiro.",
+    "exemplo": "Filmes, música e universidades americanas; K-pop para a Coreia do Sul."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a globalização tem ganhadores e perdedores",
+   "passos": [
+    "A globalização permite produzir onde é mais barato e vender no mundo todo.",
+    "Países e empresas com tecnologia e capital ganham mais.",
+    "Regiões que dependem de vender matérias-primas ou de indústrias que se mudaram perdem empregos.",
+    "Por isso a globalização é defendida por gerar riqueza e criticada por concentrá-la."
+   ],
+   "fonte": "Milton Santos, Por uma outra globalização (2000)."
+  },
+  "criticas": [
+   {
+    "quem": "Globalização perversa",
+    "texto": "Milton Santos dizia que a globalização é vendida como fábula de um mundo unido, mas na prática aprofunda a desigualdade. Propunha uma globalização a partir dos pobres."
+   },
+   {
+    "quem": "Fim da globalização?",
+    "texto": "Pandemia, guerras e disputas comerciais fizeram países trazerem produção para perto, o que alguns chamam de desglobalização."
+   }
+  ],
+  "ligacao": "Quase toda questão de geografia e atualidades do ENEM passa por globalização e geopolítica.",
+  "leia": "Por uma outra globalização, de Milton Santos (Record).",
+  "cartoes": [
+   {
+    "id": "p.geopolitica-1",
+    "modulo": "aula:geopolitica",
+    "nivel": 1,
+    "frente": "O que é ordem multipolar?",
+    "verso": "Um mundo com vários centros de poder, como hoje."
+   },
+   {
+    "id": "p.geopolitica-2",
+    "modulo": "aula:geopolitica",
+    "nivel": 1,
+    "frente": "O que é globalização?",
+    "verso": "A integração econômica, cultural e tecnológica do mundo."
+   },
+   {
+    "id": "p.geopolitica-3",
+    "modulo": "aula:geopolitica",
+    "nivel": 1,
+    "frente": "O que é soft power?",
+    "verso": "Influência por cultura, valores e prestígio, não por força."
+   },
+   {
+    "id": "p.geopolitica-4",
+    "modulo": "aula:geopolitica",
+    "nivel": 2,
+    "frente": "Cite dois blocos de que o Brasil faz parte.",
+    "verso": "Mercosul e BRICS."
+   },
+   {
+    "id": "p.geopolitica-5",
+    "modulo": "aula:geopolitica",
+    "nivel": 4,
+    "frente": "Qual a crítica de Milton Santos à globalização?",
+    "verso": "É vendida como união do mundo, mas aprofunda a desigualdade (globalização perversa)."
+   }
+  ],
+  "area": "politica"
+ },
+ {
+  "id": "poder-legitimidade",
+  "nome": "Max Weber: poder e legitimidade",
+  "datas": "1864–1920",
+  "ano": 1919,
+  "ficha": "max-weber",
+  "contexto": [
+   "Em 1919, logo depois da Primeira Guerra, Max Weber deu uma palestra para estudantes em Munique chamada A política como vocação. Nela definiu o Estado e os tipos de dominação.",
+   "Para Weber, o Estado moderno é a comunidade que reivindica com sucesso o monopólio do uso legítimo da força física num território.",
+   "A pergunta seguinte é: por que as pessoas obedecem? Weber respondeu com três tipos de legitimidade, até hoje usados para analisar governos."
+  ],
+  "pergunta": "Por que obedecemos a quem manda?",
+  "conceitos": [
+   {
+    "nome": "Monopólio da força legítima",
+    "explicacao": "Só o Estado pode usar a força de forma legítima (polícia, Exército, Justiça). Quando grupos armados disputam isso, o Estado se enfraquece.",
+    "exemplo": "Milícias e facções controlando bairros desafiam o monopólio do Estado."
+   },
+   {
+    "nome": "Dominação tradicional",
+    "explicacao": "Obedece-se porque sempre foi assim: costume, herança.",
+    "exemplo": "Reis e chefes que herdam o poder."
+   },
+   {
+    "nome": "Dominação carismática",
+    "explicacao": "Obedece-se por causa das qualidades extraordinárias atribuídas a um líder.",
+    "exemplo": "Líderes religiosos ou políticos seguidos por devoção pessoal."
+   },
+   {
+    "nome": "Dominação racional-legal",
+    "explicacao": "Obedece-se a regras impessoais e a cargos, não à pessoa. É a base da burocracia moderna.",
+    "exemplo": "Você obedece ao guarda de trânsito por causa da lei, não por ele ser quem é."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o carisma é instável",
+   "passos": [
+    "O líder carismático é obedecido pela devoção pessoal.",
+    "Essa devoção depende de ele continuar parecendo extraordinário.",
+    "Quando o líder falha ou morre, a obediência pode desaparecer.",
+    "Por isso movimentos carismáticos tendem a se “rotinizar”: virar regras e instituições para sobreviver."
+   ],
+   "fonte": "Max Weber, A política como vocação (1919); Economia e sociedade."
+  },
+  "criticas": [
+   {
+    "quem": "Tipos ideais",
+    "texto": "Os três tipos são modelos puros; governos reais misturam os três."
+   },
+   {
+    "quem": "Legitimidade não é justiça",
+    "texto": "Um governo pode ser obedecido como legítimo e ainda assim ser injusto. Weber descreve por que se obedece, não se se deve obedecer."
+   }
+  ],
+  "ligacao": "Esses conceitos aparecem muito em questões do ENEM sobre Estado, violência e liderança política.",
+  "leia": "Ciência e política: duas vocações, de Max Weber (Cultrix).",
+  "cartoes": [
+   {
+    "id": "p.poder-legitimidade-1",
+    "modulo": "aula:poder-legitimidade",
+    "nivel": 1,
+    "frente": "Como Weber define o Estado?",
+    "verso": "A comunidade que reivindica com sucesso o monopólio do uso legítimo da força num território."
+   },
+   {
+    "id": "p.poder-legitimidade-2",
+    "modulo": "aula:poder-legitimidade",
+    "nivel": 1,
+    "frente": "Quais os três tipos de dominação legítima?",
+    "verso": "Tradicional, carismática e racional-legal."
+   },
+   {
+    "id": "p.poder-legitimidade-3",
+    "modulo": "aula:poder-legitimidade",
+    "nivel": 1,
+    "frente": "Exemplo de dominação racional-legal?",
+    "verso": "Obedecer ao guarda de trânsito por causa da lei, não da pessoa."
+   },
+   {
+    "id": "p.poder-legitimidade-4",
+    "modulo": "aula:poder-legitimidade",
+    "nivel": 2,
+    "frente": "O que é rotinização do carisma?",
+    "verso": "Transformar a liderança pessoal em regras e instituições para durar."
+   },
+   {
+    "id": "p.poder-legitimidade-5",
+    "modulo": "aula:poder-legitimidade",
+    "nivel": 4,
+    "frente": "Legitimidade é o mesmo que justiça para Weber?",
+    "verso": "Não: ele descreve por que se obedece, não se o governo é justo."
    }
   ],
   "area": "politica"
@@ -6812,6 +9211,486 @@
     "nivel": 4,
     "frente": "Qual a crítica de Hasenbalg a Florestan?",
     "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "desigualdade",
+  "nome": "Desigualdade social e racial no Brasil",
+  "datas": "tema atual",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "O Brasil está entre os países mais desiguais do mundo. Segundo dados do IBGE, os 10% mais ricos ficam com cerca de 40% da renda, e o 1% mais rico ganha dezenas de vezes mais que a metade mais pobre.",
+   "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia.",
+   "Sociólogos como Florestan Fernandes, Lélia Gonzalez e Silvio Almeida mostraram que isso não é acaso: vem da escravidão e se reproduz por mecanismos atuais de escola, trabalho, moradia e justiça."
+  ],
+  "pergunta": "Por que a desigualdade no Brasil é tão grande e tão persistente?",
+  "conceitos": [
+   {
+    "nome": "Estratificação",
+    "explicacao": "A divisão da sociedade em camadas com acesso diferente a renda, educação, poder e prestígio.",
+    "exemplo": "Classes sociais medidas por renda, escolaridade e ocupação."
+   },
+   {
+    "nome": "Mobilidade social",
+    "explicacao": "A possibilidade de mudar de camada ao longo da vida ou entre gerações. No Brasil ela é baixa: a origem da família pesa muito.",
+    "exemplo": "Filhos de pais sem escolaridade têm muito menos chance de concluir o ensino superior."
+   },
+   {
+    "nome": "Racismo estrutural",
+    "explicacao": "O racismo não está só em atitudes individuais: está nas regras, instituições e práticas que produzem desvantagem para negros, mesmo sem intenção.",
+    "exemplo": "Abordagens policiais mais frequentes em jovens negros; currículos que apagam a história africana."
+   },
+   {
+    "nome": "Políticas de ação afirmativa",
+    "explicacao": "Medidas que reservam vagas ou dão apoio a grupos historicamente excluídos, para corrigir desigualdades.",
+    "exemplo": "A Lei de Cotas (2012) nas universidades federais."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a desigualdade se reproduz",
+   "passos": [
+    "Famílias mais ricas investem mais em educação, saúde e contatos.",
+    "Isso dá aos filhos vantagem na escola e no mercado de trabalho.",
+    "Com mais renda, eles moram em lugares com melhor serviço público e mais segurança.",
+    "Sem políticas que interrompam o ciclo (escola pública de qualidade, cotas, transferência de renda), a vantagem passa de geração em geração."
+   ],
+   "fonte": "Pierre Bourdieu, A reprodução; IBGE, Desigualdades sociais por cor ou raça no Brasil (2022)."
+  },
+  "criticas": [
+   {
+    "quem": "Mérito individual",
+    "texto": "Há quem diga que o esforço basta. Sociólogos respondem que o esforço conta, mas parte de pontos de largada muito diferentes."
+   },
+   {
+    "quem": "Classe ou raça?",
+    "texto": "Há debate sobre o peso de cada uma. Estudos mostram que, mesmo com renda e escolaridade iguais, pessoas negras ganham menos, o que indica que raça pesa por si."
+   }
+  ],
+  "ligacao": "Entender a desigualdade ajuda a ler a própria trajetória sem culpa e sem ilusão, e é tema frequente de redação no ENEM.",
+  "leia": "Racismo estrutural, de Silvio Almeida (Jandaíra, coleção Feminismos Plurais).",
+  "cartoes": [
+   {
+    "id": "p.desigualdade-1",
+    "modulo": "aula:desigualdade",
+    "nivel": 1,
+    "frente": "O que é estratificação social?",
+    "verso": "A divisão da sociedade em camadas com acesso desigual a renda, educação, poder e prestígio."
+   },
+   {
+    "id": "p.desigualdade-2",
+    "modulo": "aula:desigualdade",
+    "nivel": 1,
+    "frente": "O que é mobilidade social?",
+    "verso": "A chance de mudar de camada social. No Brasil é baixa."
+   },
+   {
+    "id": "p.desigualdade-3",
+    "modulo": "aula:desigualdade",
+    "nivel": 1,
+    "frente": "O que é racismo estrutural?",
+    "verso": "Racismo presente em regras e instituições, que gera desvantagem mesmo sem intenção individual."
+   },
+   {
+    "id": "p.desigualdade-4",
+    "modulo": "aula:desigualdade",
+    "nivel": 2,
+    "frente": "O que são ações afirmativas?",
+    "verso": "Políticas para grupos historicamente excluídos, como a Lei de Cotas (2012)."
+   },
+   {
+    "id": "p.desigualdade-5",
+    "modulo": "aula:desigualdade",
+    "nivel": 4,
+    "frente": "Que dado mostra que raça pesa por si?",
+    "verso": "Mesmo com renda e escolaridade iguais, pessoas negras ganham menos."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "mundo-do-trabalho",
+  "nome": "O mundo do trabalho",
+  "datas": "do taylorismo à uberização",
+  "ano": 1911,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1911, Frederick Taylor publicou os Princípios da administração científica: dividir o trabalho em tarefas simples e cronometradas. Henry Ford juntou isso à linha de montagem. Era a produção em massa.",
+   "A partir dos anos 1970, no Japão, o toyotismo trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
+   "Hoje, aplicativos organizam o trabalho de milhões de pessoas sem vínculo empregatício. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
+  ],
+  "pergunta": "Como o trabalho mudou, e o que isso faz com a vida das pessoas?",
+  "conceitos": [
+   {
+    "nome": "Taylorismo-fordismo",
+    "explicacao": "Tarefas simples e repetitivas, cronometradas, linha de montagem e produção em massa.",
+    "exemplo": "Cada operário aperta o mesmo parafuso o dia inteiro."
+   },
+   {
+    "nome": "Toyotismo",
+    "explicacao": "Produção enxuta, estoque mínimo, trabalhador polivalente e controle de qualidade em equipe.",
+    "exemplo": "Uma fábrica que só produz o que já foi vendido."
+   },
+   {
+    "nome": "Alienação",
+    "explicacao": "Para Marx, o trabalhador não controla o que produz nem como produz, e se sente estranho ao próprio trabalho.",
+    "exemplo": "Passar o dia fazendo uma parte de um produto que você nunca vê pronto."
+   },
+   {
+    "nome": "Precarização e uberização",
+    "explicacao": "Trabalho sem vínculo, renda instável, jornadas longas e riscos assumidos pelo trabalhador.",
+    "exemplo": "Entregador que paga a própria moto e não tem férias nem auxílio se adoecer."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a flexibilização divide opiniões",
+   "passos": [
+    "Empresas dizem que regras rígidas encarecem contratar e travam empregos.",
+    "Flexibilizar pode aumentar vagas e dar autonomia de horários.",
+    "Mas também transfere riscos para o trabalhador: sem salário fixo, sem previdência, sem proteção em acidentes.",
+    "O debate atual é como garantir proteção sem acabar com as formas novas de trabalho."
+   ],
+   "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (2023)."
+  },
+  "criticas": [
+   {
+    "quem": "Autonomia real?",
+    "texto": "Parte dos trabalhadores de aplicativo valoriza a flexibilidade de horário. Críticos lembram que o algoritmo controla preços, rotas e punições."
+   },
+   {
+    "quem": "Trabalho e identidade",
+    "texto": "Para Durkheim e Weber, o trabalho também dá sentido e lugar na sociedade. A precarização afeta isso, não só a renda."
+   }
+  ],
+  "ligacao": "Pensar o trabalho ajuda a escolher caminhos e a entender direitos antes do primeiro emprego.",
+  "leia": "O privilégio da servidão, de Ricardo Antunes (Boitempo).",
+  "cartoes": [
+   {
+    "id": "p.mundo-do-trabalho-1",
+    "modulo": "aula:mundo-do-trabalho",
+    "nivel": 1,
+    "frente": "O que caracteriza o taylorismo-fordismo?",
+    "verso": "Tarefas simples e cronometradas, linha de montagem, produção em massa."
+   },
+   {
+    "id": "p.mundo-do-trabalho-2",
+    "modulo": "aula:mundo-do-trabalho",
+    "nivel": 1,
+    "frente": "O que é o toyotismo?",
+    "verso": "Produção enxuta, sob demanda, com trabalhador polivalente."
+   },
+   {
+    "id": "p.mundo-do-trabalho-3",
+    "modulo": "aula:mundo-do-trabalho",
+    "nivel": 1,
+    "frente": "O que Marx chama de alienação?",
+    "verso": "Quando o trabalhador não controla o que nem como produz e se sente estranho ao próprio trabalho."
+   },
+   {
+    "id": "p.mundo-do-trabalho-4",
+    "modulo": "aula:mundo-do-trabalho",
+    "nivel": 2,
+    "frente": "O que é uberização?",
+    "verso": "Trabalho sob demanda por plataformas, sem vínculo, com renda instável e poucos direitos."
+   },
+   {
+    "id": "p.mundo-do-trabalho-5",
+    "modulo": "aula:mundo-do-trabalho",
+    "nivel": 4,
+    "frente": "Qual a crítica à ideia de “autonomia” nos aplicativos?",
+    "verso": "O algoritmo controla preços, rotas e punições."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "cultura",
+  "nome": "Cultura, etnocentrismo e indústria cultural",
+  "datas": "tema clássico",
+  "ano": 1944,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Para a antropologia, cultura é tudo o que um grupo aprende e transmite: língua, crenças, costumes, comida, técnicas. Não existe ser humano sem cultura.",
+   "Durante muito tempo os europeus julgaram outros povos como “atrasados”. Antropólogos como Franz Boas e Claude Lévi-Strauss criticaram esse etnocentrismo e defenderam o relativismo cultural.",
+   "Em 1944, Theodor Adorno e Max Horkheimer, da Escola de Frankfurt, criaram o conceito de indústria cultural: filmes, músicas e programas feitos em série, como mercadorias, para entreter e vender."
+  ],
+  "pergunta": "Existe cultura superior? E quem decide o que consumimos?",
+  "conceitos": [
+   {
+    "nome": "Etnocentrismo",
+    "explicacao": "Julgar outras culturas a partir da própria, tomando-a como a certa ou superior.",
+    "exemplo": "Chamar a comida ou a religião de outro povo de “estranha” ou “primitiva”."
+   },
+   {
+    "nome": "Relativismo cultural",
+    "explicacao": "Entender cada cultura dentro do seu contexto antes de julgá-la.",
+    "exemplo": "Entender por que um ritual indígena tem sentido para aquele povo."
+   },
+   {
+    "nome": "Indústria cultural",
+    "explicacao": "Produção de cultura em série, como mercadoria, padronizada para vender e entreter.",
+    "exemplo": "Músicas feitas com fórmula para virar sucesso rápido."
+   },
+   {
+    "nome": "Diversidade e identidade",
+    "explicacao": "Culturas mudam e se misturam. No Brasil, matrizes indígenas, africanas e europeias formaram práticas novas.",
+    "exemplo": "O samba, a capoeira, o carnaval."
+   }
+  ],
+  "argumento": {
+   "titulo": "O limite do relativismo",
+   "passos": [
+    "O relativismo ajuda a evitar o preconceito e entender o outro.",
+    "Mas, levado ao extremo, impediria criticar qualquer prática, inclusive violências.",
+    "Por isso muitos autores defendem combinar respeito à diversidade com direitos humanos básicos.",
+    "A pergunta passa a ser: essa crítica protege pessoas ou só impõe o meu costume?"
+   ],
+   "fonte": "Roberto DaMatta, Relativizando; Declaração Universal dos Direitos Humanos (1948)."
+  },
+  "criticas": [
+   {
+    "quem": "Pessimismo de Frankfurt",
+    "texto": "Críticos dizem que Adorno subestimou o público: as pessoas reinterpretam o que consomem, e a cultura de massa também cria arte e resistência."
+   },
+   {
+    "quem": "Cultura não é fixa",
+    "texto": "Falar de “cultura pura” é um erro: toda cultura se transforma no contato com outras."
+   }
+  ],
+  "ligacao": "Olhar a cultura assim ajuda a conviver com quem é diferente e a perceber como o algoritmo e o mercado escolhem o que chega até você.",
+  "leia": "Relativizando: uma introdução à antropologia social, de Roberto DaMatta (Rocco).",
+  "cartoes": [
+   {
+    "id": "p.cultura-1",
+    "modulo": "aula:cultura",
+    "nivel": 1,
+    "frente": "O que é etnocentrismo?",
+    "verso": "Julgar outras culturas pela própria, como se ela fosse a certa."
+   },
+   {
+    "id": "p.cultura-2",
+    "modulo": "aula:cultura",
+    "nivel": 1,
+    "frente": "O que é relativismo cultural?",
+    "verso": "Entender cada cultura dentro do seu contexto antes de julgá-la."
+   },
+   {
+    "id": "p.cultura-3",
+    "modulo": "aula:cultura",
+    "nivel": 1,
+    "frente": "Quem criou o conceito de indústria cultural?",
+    "verso": "Adorno e Horkheimer, da Escola de Frankfurt, em 1944."
+   },
+   {
+    "id": "p.cultura-4",
+    "modulo": "aula:cultura",
+    "nivel": 2,
+    "frente": "Qual o limite do relativismo?",
+    "verso": "Levado ao extremo, impediria criticar violências; por isso se combina com direitos humanos."
+   },
+   {
+    "id": "p.cultura-5",
+    "modulo": "aula:cultura",
+    "nivel": 4,
+    "frente": "Qual a crítica ao pessimismo de Adorno?",
+    "verso": "O público reinterpreta o que consome, e a cultura de massa também cria arte e resistência."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "cidadania-movimentos",
+  "nome": "Cidadania e movimentos sociais",
+  "datas": "de Marshall (1950) aos movimentos de hoje",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1950, o sociólogo inglês T. H. Marshall descreveu a cidadania como um conjunto de direitos conquistados em etapas: civis (liberdade, propriedade), políticos (votar e ser votado) e sociais (educação, saúde, previdência).",
+   "O historiador José Murilo de Carvalho mostrou que no Brasil a ordem foi outra: direitos sociais vieram com Vargas, antes de direitos políticos e civis estáveis, o que marcou a nossa relação com o Estado.",
+   "Movimentos sociais são ações coletivas organizadas para mudar a sociedade: operário, feminista, negro, indígena, LGBTQIA+, sem-terra, ambientalista."
+  ],
+  "pergunta": "O que é ser cidadão, e como os direitos são conquistados?",
+  "conceitos": [
+   {
+    "nome": "Direitos civis, políticos e sociais",
+    "explicacao": "As três dimensões da cidadania segundo Marshall.",
+    "exemplo": "Liberdade de expressão (civil), voto (político), SUS e escola pública (social)."
+   },
+   {
+    "nome": "Estadania",
+    "explicacao": "Termo de José Murilo de Carvalho para a cidadania que vem de cima, do Estado, e não da organização dos cidadãos.",
+    "exemplo": "Direitos trabalhistas “concedidos” por Vargas."
+   },
+   {
+    "nome": "Movimentos sociais",
+    "explicacao": "Ações coletivas, com identidade e objetivos comuns, para mudar leis, costumes ou a distribuição de recursos.",
+    "exemplo": "O movimento negro conquistou a lei que criminaliza o racismo (Lei Caó, 1989)."
+   },
+   {
+    "nome": "Constituição Cidadã",
+    "explicacao": "A Constituição de 1988 ampliou direitos e foi escrita com forte participação de movimentos sociais.",
+    "exemplo": "Reconhecimento das terras indígenas e criação do SUS."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que direitos precisam de movimento",
+   "passos": [
+    "Leis não surgem sozinhas: alguém precisa transformar um problema em pauta pública.",
+    "Movimentos sociais fazem isso, organizando pessoas, pressionando e propondo.",
+    "Quando conquistado, um direito ainda precisa ser garantido na prática.",
+    "Por isso a cidadania é processo contínuo, não algo que se ganha de uma vez."
+   ],
+   "fonte": "T. H. Marshall, Cidadania, classe social e status; José Murilo de Carvalho, Cidadania no Brasil: o longo caminho."
+  },
+  "criticas": [
+   {
+    "quem": "Modelo inglês",
+    "texto": "O próprio esquema de Marshall descreve a Inglaterra; outros países, como o Brasil, seguiram caminhos diferentes."
+   },
+   {
+    "quem": "Novos direitos",
+    "texto": "Hoje se fala em direitos difusos, como meio ambiente equilibrado e proteção de dados, que não cabem bem nas três dimensões."
+   }
+  ],
+  "ligacao": "Saber quais são os seus direitos, e como eles foram conquistados, é a base para a redação do ENEM e para a vida.",
+  "leia": "Cidadania no Brasil: o longo caminho, de José Murilo de Carvalho (Civilização Brasileira).",
+  "cartoes": [
+   {
+    "id": "p.cidadania-movimentos-1",
+    "modulo": "aula:cidadania-movimentos",
+    "nivel": 1,
+    "frente": "Quais as três dimensões da cidadania para Marshall?",
+    "verso": "Direitos civis, políticos e sociais."
+   },
+   {
+    "id": "p.cidadania-movimentos-2",
+    "modulo": "aula:cidadania-movimentos",
+    "nivel": 1,
+    "frente": "O que é estadania?",
+    "verso": "Cidadania que vem de cima, do Estado, e não da organização dos cidadãos (José Murilo de Carvalho)."
+   },
+   {
+    "id": "p.cidadania-movimentos-3",
+    "modulo": "aula:cidadania-movimentos",
+    "nivel": 1,
+    "frente": "O que é um movimento social?",
+    "verso": "Ação coletiva organizada com identidade e objetivos comuns para mudar a sociedade."
+   },
+   {
+    "id": "p.cidadania-movimentos-4",
+    "modulo": "aula:cidadania-movimentos",
+    "nivel": 2,
+    "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+    "verso": "Ampliou direitos e teve forte participação popular."
+   },
+   {
+    "id": "p.cidadania-movimentos-5",
+    "modulo": "aula:cidadania-movimentos",
+    "nivel": 4,
+    "frente": "Qual a ordem dos direitos no Brasil, segundo José Murilo?",
+    "verso": "Sociais primeiro (Vargas), antes de direitos políticos e civis estáveis."
+   }
+  ],
+  "area": "sociologia"
+ },
+ {
+  "id": "lelia-gonzalez",
+  "nome": "Lélia Gonzalez e o pensamento negro brasileiro",
+  "datas": "1935–1994",
+  "ano": 1935,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Formou-se em História e Filosofia e foi professora universitária.",
+   "Foi uma das fundadoras do Movimento Negro Unificado (1978) e atuou na redemocratização. Criticou o mito da democracia racial, a ideia de que no Brasil não há racismo porque houve mistura.",
+   "Criou o conceito de amefricanidade, para pensar a formação cultural das Américas a partir das heranças africanas e indígenas, e analisou como racismo e sexismo se combinam na vida das mulheres negras."
+  ],
+  "pergunta": "O Brasil é uma democracia racial?",
+  "conceitos": [
+   {
+    "nome": "Mito da democracia racial",
+    "explicacao": "A ideia de que a mistura entre raças produziu um país sem racismo. Lélia mostrou que ela esconde desigualdades reais.",
+    "exemplo": "Dizer “aqui todo mundo é misturado” para negar o racismo."
+   },
+   {
+    "nome": "Amefricanidade",
+    "explicacao": "Categoria para entender a cultura das Américas a partir das matrizes africanas e indígenas, e não só da europeia.",
+    "exemplo": "O “pretuguês”: o português falado no Brasil, marcado por línguas africanas."
+   },
+   {
+    "nome": "Racismo e sexismo juntos",
+    "explicacao": "Mulheres negras sofrem uma opressão específica, que não é só a soma das duas.",
+    "exemplo": "A associação histórica de mulheres negras ao trabalho doméstico."
+   },
+   {
+    "nome": "Racismo por denegação",
+    "explicacao": "No Brasil, o racismo funciona negando a si mesmo: existe, mas ninguém se diz racista.",
+    "exemplo": "“Não sou racista, até tenho amigos negros.”"
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a mistura não acabou com o racismo",
+   "passos": [
+    "Defensores da democracia racial apontam a miscigenação como prova de harmonia.",
+    "Mas os dados mostram desigualdade persistente de renda, educação e violência por cor.",
+    "Se houvesse igualdade, a cor não preveria essas diferenças.",
+    "Logo, a mistura convive com hierarquia racial, e o mito serve para não enfrentá-la."
+   ],
+   "fonte": "Lélia Gonzalez, Por um feminismo afro-latino-americano (2020, coletânea); Carlos Hasenbalg, Discriminação e desigualdades raciais no Brasil (1979)."
+  },
+  "criticas": [
+   {
+    "quem": "Raça e classe",
+    "texto": "Parte da tradição marxista via o racismo como efeito da classe. Lélia e Hasenbalg mostraram que raça tem efeito próprio."
+   },
+   {
+    "quem": "Recepção tardia",
+    "texto": "Lélia foi pouco lida nas universidades em vida; sua obra ganhou grande atenção só depois de 2018."
+   }
+  ],
+  "ligacao": "Ler Lélia ajuda a entender o Brasil a partir de quem quase nunca aparece nos livros.",
+  "leia": "Por um feminismo afro-latino-americano, de Lélia Gonzalez (Zahar).",
+  "cartoes": [
+   {
+    "id": "p.lelia-gonzalez-1",
+    "modulo": "aula:lelia-gonzalez",
+    "nivel": 1,
+    "frente": "O que é o mito da democracia racial?",
+    "verso": "A ideia de que a mistura produziu um país sem racismo, o que esconde desigualdades."
+   },
+   {
+    "id": "p.lelia-gonzalez-2",
+    "modulo": "aula:lelia-gonzalez",
+    "nivel": 1,
+    "frente": "O que é amefricanidade?",
+    "verso": "Conceito de Lélia Gonzalez para pensar as Américas a partir das heranças africanas e indígenas."
+   },
+   {
+    "id": "p.lelia-gonzalez-3",
+    "modulo": "aula:lelia-gonzalez",
+    "nivel": 1,
+    "frente": "O que é o racismo por denegação?",
+    "verso": "Racismo que existe mas é negado por quem o pratica."
+   },
+   {
+    "id": "p.lelia-gonzalez-4",
+    "modulo": "aula:lelia-gonzalez",
+    "nivel": 2,
+    "frente": "Que movimento Lélia ajudou a fundar?",
+    "verso": "O Movimento Negro Unificado, em 1978."
+   },
+   {
+    "id": "p.lelia-gonzalez-5",
+    "modulo": "aula:lelia-gonzalez",
+    "nivel": 4,
+    "frente": "Por que a mistura não prova igualdade?",
+    "verso": "Porque a cor ainda prevê diferenças de renda, educação e violência."
    }
   ],
   "area": "sociologia"

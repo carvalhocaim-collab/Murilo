@@ -1,0 +1,85 @@
+{
+  "id": "genetica",
+  "nome": "Genética e DNA",
+  "datas": "de Mendel (1866) a Rosalind Franklin",
+  "ano": 1866,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Ninguém deu atenção até 1900.",
+    "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita no laboratório de Rosalind Franklin, cujo papel só foi reconhecido muito depois.",
+    "Em 2003, o Projeto Genoma Humano terminou de sequenciar o DNA humano. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
+  ],
+  "pergunta": "Como as características passam de uma geração para outra?",
+  "conceitos": [
+    {
+      "nome": "Gene e DNA",
+      "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele que orientam a produção de proteínas.",
+      "exemplo": "O gene que influencia a cor dos olhos."
+    },
+    {
+      "nome": "Dominante e recessivo",
+      "explicacao": "Um alelo dominante se manifesta mesmo com uma cópia; o recessivo só com duas.",
+      "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo."
+    },
+    {
+      "nome": "Genótipo e fenótipo",
+      "explicacao": "Genótipo é a combinação de genes; fenótipo é o que aparece, resultado dos genes e do ambiente.",
+      "exemplo": "Altura depende de muitos genes e também da alimentação."
+    },
+    {
+      "nome": "Mutação",
+      "explicacao": "Mudança na sequência do DNA. A maioria é neutra; algumas causam doenças; algumas dão vantagem e alimentam a evolução.",
+      "exemplo": "Mutações que deram a alguns humanos adultos a capacidade de digerir leite."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o cruzamento de Mendel dá 3 para 1",
+    "passos": [
+      "Cada pai passa um alelo de cada gene ao filho.",
+      "Se os dois pais são Aa, as combinações possíveis são AA, Aa, aA e aa.",
+      "Três delas têm pelo menos um A dominante e mostram a característica dominante; só aa mostra a recessiva.",
+      "Por isso, em média, 3 em cada 4 filhos mostram a dominante: a proporção 3:1."
+    ],
+    "fonte": "Gregor Mendel, Experimentos sobre híbridos de plantas (1866)."
+  },
+  "criticas": [
+    {
+      "quem": "Genes não são destino",
+      "texto": "A maioria das características (altura, inteligência, doenças comuns) depende de muitos genes e do ambiente. Dizer “é genético” costuma simplificar demais."
+    },
+    {
+      "quem": "Raça não é categoria genética",
+      "texto": "O genoma mostrou que há mais variação dentro de qualquer grupo humano do que entre grupos. Raça é uma construção social, ainda que o racismo tenha efeitos reais."
+    }
+  ],
+  "ligacao": "Genética cai em biologia no ENEM e ajuda a desconfiar de explicações do tipo “é da natureza”.",
+  "leia": "O gene: uma história íntima, de Siddhartha Mukherjee (Companhia das Letras).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é um gene?",
+      "verso": "Trecho do DNA que orienta a produção de uma proteína."
+    },
+    {
+      "nivel": 1,
+      "frente": "Diferença entre dominante e recessivo?",
+      "verso": "O dominante aparece com uma cópia; o recessivo só com duas."
+    },
+    {
+      "nivel": 1,
+      "frente": "Diferença entre genótipo e fenótipo?",
+      "verso": "Genótipo é a combinação de genes; fenótipo é o que aparece, influenciado pelo ambiente."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual foi o papel de Rosalind Franklin?",
+      "verso": "Sua imagem de raios X do DNA (Foto 51) foi essencial para descobrir a dupla hélice."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que raça não é uma categoria genética?",
+      "verso": "Há mais variação genética dentro dos grupos do que entre eles."
+    }
+  ]
+}

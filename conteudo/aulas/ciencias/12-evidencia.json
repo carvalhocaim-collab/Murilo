@@ -1,0 +1,85 @@
+{
+  "id": "evidencia",
+  "nome": "Como ler uma pesquisa",
+  "datas": "tema atual",
+  "ano": 1948,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1948, um estudo britânico testou o antibiótico estreptomicina contra a tuberculose sorteando quem recebia o remédio. Foi um dos primeiros ensaios clínicos randomizados, hoje o padrão para testar tratamentos.",
+    "Todos os dias aparecem manchetes como “café faz bem ao coração” ou “celular causa câncer”. Muitas vêm de estudos fracos ou mal interpretados.",
+    "Saber o básico de como a ciência testa ideias ajuda a separar evidência forte de boato, e é uma habilidade cobrada em todo o ENEM."
+  ],
+  "pergunta": "Como saber se uma notícia científica merece confiança?",
+  "conceitos": [
+    {
+      "nome": "Correlação não é causa",
+      "explicacao": "Duas coisas que andam juntas não significam que uma causa a outra. Pode haver um terceiro fator.",
+      "exemplo": "Venda de sorvete e afogamentos sobem juntos no verão: a causa comum é o calor."
+    },
+    {
+      "nome": "Grupo de controle e sorteio",
+      "explicacao": "Para saber se algo funciona, compare com um grupo que não recebeu, escolhido por sorteio para os grupos ficarem parecidos.",
+      "exemplo": "Metade toma o remédio, metade toma placebo, sem saber qual."
+    },
+    {
+      "nome": "Tamanho da amostra",
+      "explicacao": "Estudos com poucas pessoas erram mais por acaso.",
+      "exemplo": "Um estudo com 20 pessoas pesa menos que um com 20 mil."
+    },
+    {
+      "nome": "Revisão por pares e replicação",
+      "explicacao": "Um resultado fica mais confiável quando é revisado por outros cientistas e confirmado por estudos independentes.",
+      "exemplo": "A crise de replicação mostrou que vários resultados famosos não se confirmaram."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que um estudo só não basta",
+    "passos": [
+      "Todo estudo tem erro possível: acaso, amostra pequena, viés dos pesquisadores.",
+      "Revistas tendem a publicar mais os resultados surpreendentes.",
+      "Por isso um resultado isolado pode ser exceção.",
+      "Revisões sistemáticas, que juntam muitos estudos, dão uma visão mais segura do que a manchete de um estudo novo."
+    ],
+    "fonte": "Ben Goldacre, Ciência picareta; Medical Research Council (1948), ensaio da estreptomicina."
+  },
+  "criticas": [
+    {
+      "quem": "Ciência muda",
+      "texto": "Mudar de conclusão com nova evidência não é fraqueza: é como a ciência funciona. O problema é quem nunca muda."
+    },
+    {
+      "quem": "Nem tudo cabe num ensaio",
+      "texto": "Algumas perguntas (efeito do cigarro em humanos, por exemplo) não podem ser testadas por sorteio, e a ciência usa outras formas de evidência."
+    }
+  ],
+  "ligacao": "Esta aula serve para todas as matérias: é o jeito de não ser enganado por manchetes e por gráficos.",
+  "leia": "Ciência picareta, de Ben Goldacre (Civilização Brasileira).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Correlação é o mesmo que causa?",
+      "verso": "Não: duas coisas podem andar juntas por causa de um terceiro fator."
+    },
+    {
+      "nivel": 1,
+      "frente": "Para que serve o grupo de controle?",
+      "verso": "Comparar quem recebeu o tratamento com quem não recebeu."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que sortear os grupos?",
+      "verso": "Para que fiquem parecidos e a diferença venha do tratamento."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é replicação?",
+      "verso": "Repetir o estudo de forma independente para ver se o resultado se confirma."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que um estudo só não basta?",
+      "verso": "Pode ser acaso ou viés; revisões de muitos estudos são mais seguras."
+    }
+  ]
+}

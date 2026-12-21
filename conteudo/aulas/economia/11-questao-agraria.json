@@ -1,0 +1,85 @@
+{
+  "id": "questao-agraria",
+  "nome": "A questão da terra no Brasil",
+  "datas": "de 1850 ao agronegócio",
+  "ano": 1850,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "O Brasil tem uma das maiores concentrações de terra do mundo. Segundo o Censo Agropecuário de 2017, menos de 1% dos estabelecimentos ocupa perto de metade da área rural.",
+    "A origem vem das sesmarias coloniais e da Lei de Terras de 1850, que só permitiu ter terra comprando. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
+    "Hoje convivem o agronegócio exportador, que é grande parte das exportações brasileiras, e a agricultura familiar, que ocupa a maior parte das pessoas no campo. Movimentos como o MST lutam por reforma agrária."
+  ],
+  "pergunta": "Por que a terra no Brasil é tão concentrada, e que conflitos isso gera?",
+  "conceitos": [
+    {
+      "nome": "Latifúndio e minifúndio",
+      "explicacao": "Grandes propriedades, muitas vezes com uma só cultura, ao lado de muitas propriedades pequenas.",
+      "exemplo": "Fazendas de soja de milhares de hectares e sítios familiares de poucos hectares."
+    },
+    {
+      "nome": "Agronegócio",
+      "explicacao": "Cadeia que liga produção agrícola em grande escala, indústria e exportação.",
+      "exemplo": "Soja, milho, carne e açúcar para China e Europa."
+    },
+    {
+      "nome": "Agricultura familiar",
+      "explicacao": "Produção em pequenas propriedades com trabalho da família, responsável por boa parte dos alimentos do mercado interno.",
+      "exemplo": "Feijão, mandioca, hortaliças e leite."
+    },
+    {
+      "nome": "Reforma agrária",
+      "explicacao": "Redistribuir terras improdutivas para famílias sem terra, prevista na Constituição de 1988 (função social da propriedade).",
+      "exemplo": "Assentamentos do Incra."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a concentração de terra afeta a cidade",
+    "passos": [
+      "Com terra concentrada e campo mecanizado, sobra pouco trabalho rural.",
+      "Famílias migram para as cidades, muitas vezes sem emprego e sem moradia.",
+      "As cidades crescem nas periferias, sem infraestrutura.",
+      "Assim, a questão agrária ajuda a explicar favelas, violência e desigualdade urbana."
+    ],
+    "fonte": "IBGE, Censo Agropecuário 2017; Ariovaldo Umbelino de Oliveira, A agricultura camponesa no Brasil."
+  },
+  "criticas": [
+    {
+      "quem": "Produtividade",
+      "texto": "Defensores do agronegócio lembram que ele trouxe tecnologia, divisas e alimentos mais baratos."
+    },
+    {
+      "quem": "Ambiente e conflitos",
+      "texto": "Críticos apontam desmatamento, uso intensivo de agrotóxicos e violência no campo contra indígenas e trabalhadores."
+    }
+  ],
+  "ligacao": "A questão da terra é um dos temas mais cobrados em geografia no ENEM.",
+  "leia": "A agricultura camponesa no Brasil, de Ariovaldo Umbelino de Oliveira (Contexto).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é latifúndio?",
+      "verso": "Grande propriedade rural, muitas vezes com monocultura."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é agricultura familiar?",
+      "verso": "Produção em pequenas propriedades com trabalho da família, importante para o mercado interno."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é reforma agrária?",
+      "verso": "Redistribuição de terras improdutivas para famílias sem terra."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual a origem da concentração de terra?",
+      "verso": "Sesmarias coloniais e Lei de Terras de 1850."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como a questão agrária afeta as cidades?",
+      "verso": "Expulsa trabalhadores do campo, que vão para periferias sem infraestrutura."
+    }
+  ]
+}

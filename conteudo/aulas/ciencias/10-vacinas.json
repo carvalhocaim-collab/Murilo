@@ -1,0 +1,85 @@
+{
+  "id": "vacinas-saude-publica",
+  "nome": "Vacinas e saúde pública",
+  "datas": "de Jenner (1796) ao SUS",
+  "ano": 1796,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1796, o médico inglês Edward Jenner inoculou material de feridas de varíola bovina num menino e mostrou que ele ficava protegido da varíola humana. A palavra vacina vem de vacca, vaca em latim.",
+    "No Brasil, em 1904, a vacinação obrigatória contra a varíola no Rio, conduzida por Oswaldo Cruz de forma autoritária, provocou a Revolta da Vacina. Em 1980, a varíola foi declarada erradicada do mundo, a primeira doença eliminada pela ação humana.",
+    "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite e já foi referência mundial em vacinação."
+  ],
+  "pergunta": "Como as vacinas funcionam, e por que a vacinação é uma decisão coletiva?",
+  "conceitos": [
+    {
+      "nome": "Imunidade",
+      "explicacao": "O sistema imune aprende a reconhecer um invasor e guarda memória para reagir rápido na próxima vez.",
+      "exemplo": "Quem teve catapora normalmente não pega de novo."
+    },
+    {
+      "nome": "Como a vacina funciona",
+      "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida do micróbio, sem causar a doença, para criar memória imune.",
+      "exemplo": "Vacinas de vírus inativado, de proteína ou de RNA mensageiro."
+    },
+    {
+      "nome": "Imunidade coletiva",
+      "explicacao": "Quando muita gente está vacinada, o micróbio circula menos e protege também quem não pode se vacinar.",
+      "exemplo": "Bebês pequenos e pessoas com imunidade baixa."
+    },
+    {
+      "nome": "Ensaios clínicos",
+      "explicacao": "Testes em fases, com milhares de voluntários e grupos de comparação, antes de uma vacina ser aprovada.",
+      "exemplo": "A fase 3 compara vacinados e não vacinados para medir a eficácia."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a cobertura vacinal importa",
+    "passos": [
+      "Algumas doenças passam de pessoa para pessoa com muita facilidade, como o sarampo.",
+      "Se a cobertura cai abaixo de certo nível, o micróbio volta a circular.",
+      "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado.",
+      "Por isso vacinar-se protege a si e aos outros."
+    ],
+    "fonte": "Ministério da Saúde, Programa Nacional de Imunizações; OMS, Immunization coverage."
+  },
+  "criticas": [
+    {
+      "quem": "Lição da Revolta da Vacina",
+      "texto": "A vacinação forçada e sem explicação gerou revolta. Campanhas que informam e escutam a população funcionam melhor."
+    },
+    {
+      "quem": "Desinformação",
+      "texto": "Boatos como a falsa ligação entre vacina e autismo (de um estudo fraudado, depois retirado) derrubaram a vacinação em vários países."
+    }
+  ],
+  "ligacao": "Saber ler uma pesquisa e reconhecer um boato sobre saúde protege você e sua família.",
+  "leia": "A peste, de Albert Camus, e o site do Programa Nacional de Imunizações.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Quem criou a primeira vacina?",
+      "verso": "Edward Jenner, em 1796, contra a varíola."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como uma vacina funciona?",
+      "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio para criar memória imune."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é imunidade coletiva?",
+      "verso": "Quando muitos estão vacinados, o micróbio circula menos e protege também os não vacinados."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que foi a Revolta da Vacina?",
+      "verso": "Revolta no Rio em 1904 contra a vacinação obrigatória contra a varíola."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que o sarampo voltou ao Brasil em 2018?",
+      "verso": "Porque a cobertura vacinal caiu."
+    }
+  ]
+}

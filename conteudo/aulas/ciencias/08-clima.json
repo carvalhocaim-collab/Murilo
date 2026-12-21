@@ -1,0 +1,85 @@
+{
+  "id": "mudanca-climatica",
+  "nome": "Mudança climática",
+  "datas": "de Arrhenius (1896) ao IPCC",
+  "ano": 1896,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra alguns graus. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
+    "Desde 1958, medições no Havaí (curva de Keeling) mostram o CO₂ subindo sem parar, de cerca de 315 para mais de 420 partes por milhão. A causa principal é a queima de carvão, petróleo e gás, além do desmatamento.",
+    "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já está cerca de 1,1 °C mais quente que no período pré-industrial."
+  ],
+  "pergunta": "Como sabemos que o clima está mudando por causa de nós?",
+  "conceitos": [
+    {
+      "nome": "Efeito estufa",
+      "explicacao": "Gases como CO₂ e metano deixam a luz do Sol entrar e seguram parte do calor que a Terra devolveria ao espaço.",
+      "exemplo": "Um carro fechado no sol esquenta por dentro, por um mecanismo parecido."
+    },
+    {
+      "nome": "Aquecimento global",
+      "explicacao": "O aumento da temperatura média do planeta causado pela intensificação do efeito estufa.",
+      "exemplo": "Ondas de calor mais frequentes e mais fortes."
+    },
+    {
+      "nome": "Mitigação e adaptação",
+      "explicacao": "Mitigar é reduzir emissões. Adaptar é preparar a sociedade para os efeitos que já vêm.",
+      "exemplo": "Energia solar e eólica (mitigação); obras contra enchentes (adaptação)."
+    },
+    {
+      "nome": "Desmatamento no Brasil",
+      "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado.",
+      "exemplo": "Queimadas para abrir pasto."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o consenso científico é forte",
+    "passos": [
+      "Física básica, medida em laboratório desde o século XIX, mostra que o CO₂ retém calor.",
+      "Medições mostram o CO₂ e a temperatura subindo juntos desde a Revolução Industrial.",
+      "A “impressão digital” do aquecimento (a alta atmosfera esfriando enquanto a baixa esquenta) é a esperada pelo efeito estufa, não por mudanças no Sol.",
+      "Modelos de décadas atrás previram razoavelmente o aquecimento que veio, o que reforça a explicação."
+    ],
+    "fonte": "IPCC, Sexto Relatório de Avaliação (2021); NASA, Evidence of climate change."
+  },
+  "criticas": [
+    {
+      "quem": "Incerteza não é dúvida",
+      "texto": "Há incerteza sobre quanto e quão rápido o clima vai mudar, mas não sobre a causa principal. Negacionistas confundem as duas coisas."
+    },
+    {
+      "quem": "Justiça climática",
+      "texto": "Quem menos emitiu (países e pessoas pobres) tende a sofrer mais com os efeitos, o que leva a debates sobre quem deve pagar a transição."
+    }
+  ],
+  "ligacao": "Clima e meio ambiente aparecem em quase todo ENEM, em ciências da natureza, geografia e na redação.",
+  "leia": "A Terra inabitável, de David Wallace-Wells (Companhia das Letras), lido junto com os resumos do IPCC.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é o efeito estufa?",
+      "verso": "Gases que deixam a luz do Sol entrar e retêm parte do calor que a Terra devolveria ao espaço."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a principal causa do aquecimento global?",
+      "verso": "Queima de combustíveis fósseis, além do desmatamento."
+    },
+    {
+      "nivel": 1,
+      "frente": "Diferença entre mitigação e adaptação?",
+      "verso": "Mitigar é reduzir emissões; adaptar é se preparar para os efeitos."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual a maior fonte de emissões no Brasil?",
+      "verso": "O desmatamento, sobretudo na Amazônia e no Cerrado."
+    },
+    {
+      "nivel": 4,
+      "frente": "Incerteza climática é dúvida sobre a causa?",
+      "verso": "Não: há incerteza sobre o quanto e o quão rápido, mas não sobre a causa humana."
+    }
+  ]
+}

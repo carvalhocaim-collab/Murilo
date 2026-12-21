@@ -1,0 +1,85 @@
+{
+  "id": "revolucao-industrial",
+  "nome": "Revolução Industrial e capitalismo",
+  "datas": "séculos XVIII e XIX",
+  "ano": 1760,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Por volta de 1760, na Inglaterra, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
+    "A Inglaterra tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
+    "A Segunda Revolução Industrial (fim do século XIX) trouxe eletricidade, petróleo, aço e química, e espalhou a indústria para EUA, Alemanha e Japão. Hoje se fala em Terceira (informática) e Quarta (automação e inteligência artificial)."
+  ],
+  "pergunta": "Como a indústria mudou o trabalho, as cidades e o planeta?",
+  "conceitos": [
+    {
+      "nome": "Capitalismo industrial",
+      "explicacao": "Sistema em que donos do capital (fábricas, máquinas) contratam trabalhadores assalariados para produzir mercadorias com lucro.",
+      "exemplo": "Um industrial que paga salário a operários e vende tecidos."
+    },
+    {
+      "nome": "Divisão do trabalho",
+      "explicacao": "Separar a produção em tarefas especializadas aumenta muito a produtividade, como Adam Smith mostrou com a fábrica de alfinetes.",
+      "exemplo": "Cada operário faz uma etapa do alfinete."
+    },
+    {
+      "nome": "Êxodo rural e urbanização",
+      "explicacao": "Saída em massa do campo para as cidades em busca de trabalho nas fábricas, muitas vezes para morar em cortiços.",
+      "exemplo": "Manchester passou de cerca de 25 mil habitantes em 1770 para mais de 300 mil em 1850."
+    },
+    {
+      "nome": "Luddismo e movimento operário",
+      "explicacao": "Reações dos trabalhadores: quebrar máquinas (luditas), depois formar sindicatos e lutar por leis trabalhistas.",
+      "exemplo": "Lutas pela jornada de 8 horas e contra o trabalho infantil."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a indústria aumentou a riqueza e a desigualdade ao mesmo tempo",
+    "passos": [
+      "Máquinas e divisão do trabalho multiplicaram a produção por trabalhador.",
+      "A riqueza total cresceu como nunca antes na história.",
+      "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 14 horas.",
+      "Só com sindicatos, leis e o Estado de bem-estar os ganhos foram mais divididos, o que mostra que a distribuição depende de política."
+    ],
+    "fonte": "Eric Hobsbawm, A era das revoluções; Robert Allen, The British Industrial Revolution in Global Perspective."
+  },
+  "criticas": [
+    {
+      "quem": "Custo ambiental",
+      "texto": "A queima de carvão e depois de petróleo iniciou o aumento do CO₂ na atmosfera, origem do aquecimento global de hoje."
+    },
+    {
+      "quem": "Por que na Inglaterra?",
+      "texto": "Historiadores debatem: carvão barato e salários altos (Allen), instituições (Acemoglu), ou o lucro colonial e escravista (Eric Williams)."
+    }
+  ],
+  "ligacao": "A tecnologia que muda o trabalho hoje, como a inteligência artificial, repete perguntas que começaram aqui.",
+  "leia": "A era das revoluções, de Eric Hobsbawm (Paz e Terra).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Onde e quando começou a Revolução Industrial?",
+      "verso": "Na Inglaterra, por volta de 1760."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é êxodo rural?",
+      "verso": "Saída em massa do campo para as cidades."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi o luddismo?",
+      "verso": "Movimento de trabalhadores que quebravam máquinas, no início do século XIX."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que trouxe a Segunda Revolução Industrial?",
+      "verso": "Eletricidade, petróleo, aço e química, no fim do século XIX."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a ligação entre Revolução Industrial e clima?",
+      "verso": "A queima de carvão e petróleo iniciou o aumento do CO₂ e do aquecimento global."
+    }
+  ]
+}
