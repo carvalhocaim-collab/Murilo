@@ -17,7 +17,7 @@ import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
-function usePessoas() {
+export function usePessoas() {
   const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
   useEffect(() => {
     let vivo = true;
