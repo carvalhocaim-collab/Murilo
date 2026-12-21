@@ -10,6 +10,9 @@ import {
   diasPorSemana, filaRevisoes, State, firme, inicioDoDia, introduzidosHoje, moduloAtual, nivelAtual, placar, situacaoModulo,
 } from '../dados/srs';
 import { pct } from '../formatos';
+import { AvisoCopia } from '../componentes/AvisoCopia';
+import { useTreinosDoDia } from './Capacidades';
+import { treinouHoje } from '../dados/capacidades';
 
 export function Inicio() {
   const { estados, revisoes, escritas, exerciciosFeitos, ajustes } = useEstado();
@@ -58,6 +61,15 @@ export function Inicio() {
     },
   ];
 
+  const treinos = useTreinosDoDia();
+  passos.push({
+    feito: treinouHoje(treinos, agora),
+    href: '#/capacidades/hoje',
+    titulo: 'Treino do dia',
+    detalhe: 'Matemática e português, 8 questões curtas',
+    tempo: '5 min',
+  });
+
   const datasEstudo = [...revisoes.map((r) => r.em), ...escritas.map((e) => e.em)];
   const semanas = diasPorSemana(datasEstudo, agora);
   const meta = rotina?.dias.length ?? 5;
@@ -68,6 +80,7 @@ export function Inicio() {
         <span className="sobretitulo">{agora.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })}</span>
         <h1>{comecando ? 'Bem-vindo ao Centro de Estudos' : 'Seu estudo de hoje'}</h1>
       </header>
+      {!comecando && <AvisoCopia />}
 
       <div className="grade-inicio">
         <section className="painel painel-escuro modulo-atual" aria-labelledby="sessao">
@@ -166,6 +179,12 @@ export function Inicio() {
             {firmes} de {cartoes.length} cartões da trilha firmes · {estudadosTrilha} estudados
           </p>
         </section>
+
+        <a className="painel painel-faixa destaque-aulas" href="#/rascunho">
+          <span className="sobretitulo">Sua filosofia · versão 0.5</span>
+          <strong className="titulo-modulo pequeno">Filosofia do Rascunho</strong>
+          <span>As versões, os textos originais, as ideias que esperam sua decisão, as críticas de outros autores e as conexões com eles.</span>
+        </a>
 
         <a className="painel painel-faixa destaque-aulas" href="#/capacidades">
           <span className="sobretitulo">Capacidades · matemática e português</span>

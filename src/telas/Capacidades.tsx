@@ -2,7 +2,7 @@ import { useMemo, useRef, useState, type FormEvent } from 'react';
 import { useEstado } from '../dados/estado';
 import { Rating } from '../dados/srs';
 import {
-  AREAS_CAP, MODULO_CAP, POR_HABILIDADE_NO_TESTE, SITUACOES, TAMANHO_TREINO, areaCapPorId, cartaoDaQuestao, confere, evolucao,
+  AREAS_CAP, MODULO_CAP, areaDaHabilidade, diasSeguidos, montarDiario, planoDoDia, treinouHoje, POR_HABILIDADE_NO_TESTE, SITUACOES, TAMANHO_TREINO, areaCapPorId, cartaoDaQuestao, confere, evolucao,
   lerSessao, mapaDaArea, montarTeste, proximoDegrau, questoesDe, sorteio,
   type AreaCap, type Estimativa, type Habilidade, type Questao, type Resposta, type SessaoDatada,
 } from '../dados/capacidades';
@@ -36,6 +36,7 @@ export function Capacidades() {
           As contas de matemática mudam a cada vez, para medir a habilidade e não a memória das respostas.
         </p>
       </section>
+      <p className="acoes"><a className="botao" href="#/capacidades/hoje">Fazer o treino do dia (5 min)</a></p>
       <div className="grade-capacidades">
         {AREAS_CAP.map((a) => <PainelArea key={a.id} area={a} />)}
       </div>
@@ -171,7 +172,8 @@ export function HabilidadeTela({ area: idArea, habilidade }: { area?: string; ha
 }
 
 function Sessao({ area, modo, habilidade, criar, denovo }: {
-  area: AreaCap; modo: 'teste' | 'treino'; habilidade?: Habilidade; criar: () => Questao[]; denovo?: () => void;
+  /** sem área: treino do dia, com as duas áreas misturadas */
+  area?: AreaCap; modo: 'teste' | 'treino'; habilidade?: Habilidade; criar: () => Questao[]; denovo?: () => void;
 }) {
   const { escrever, estados, responderCartao } = useEstado();
   const questoes = useMemo(criar, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -195,9 +197,15 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
 
   async function terminar(todas: (Resposta & { dada: string })[]) {
     setFim(true);
-    await escrever(MODULO_CAP, 'questionario', area.indice, JSON.stringify({
-      modo, ...(habilidade ? { habilidade: habilidade.id } : {}), respostas: todas.map(({ h, q: qid, ok }) => ({ h, q: qid, ok })),
-    }));
+    // O treino do dia guarda uma sessão por área, para cada mapa contar as próprias respostas.
+    const porArea = area ? [area] : AREAS_CAP.filter((a) => todas.some((r) => areaDaHabilidade(r.h).id === a.id));
+    for (const a of porArea) {
+      const delas = area ? todas : todas.filter((r) => areaDaHabilidade(r.h).id === a.id);
+      await escrever(MODULO_CAP, 'questionario', a.indice, JSON.stringify({
+        modo, ...(habilidade ? { habilidade: habilidade.id } : {}), ...(area ? {} : { diario: true }),
+        respostas: delas.map(({ h, q: qid, ok }) => ({ h, q: qid, ok })),
+      }));
+    }
     // Erros de português viram cartões nas revisões (só os que ainda não estão lá).
     for (const r of todas) {
       if (r.ok) continue;
@@ -261,7 +269,7 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
                 );
               })}
             </ul>
-            {area.id === 'portugues' && <p className="nota-lateral">Os erros de português entraram como cartões nas suas Revisões.</p>}
+            {erros.some((r) => areaDaHabilidade(r.h).id === 'portugues') && <p className="nota-lateral">Os erros de português entraram como cartões nas suas Revisões.</p>}
           </>
         )}
         <div className="acoes">
@@ -272,11 +280,11 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
     );
   }
 
-  const nomeHab = area.habilidades.find((h) => h.id === q.habilidade)!.nome;
+  const nomeHab = areaDaHabilidade(q.habilidade).habilidades.find((h) => h.id === q.habilidade)!.nome;
   return (
     <form className="painel questao-cap" onSubmit={responder}>
       <p className="nota-lateral">
-        Questão {i + 1} de {questoes.length}{modo === 'teste' && ` · ${nomeHab}`}
+        Questão {i + 1} de {questoes.length}{(modo === 'teste' || !area) && ` · ${nomeHab}`}
       </p>
       <progress max={questoes.length} value={i} aria-hidden="true" />
       <p className="pergunta-grande" id={`enunciado-${q.id}`}>{q.enunciado}</p>
@@ -324,5 +332,57 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
         )}
       </div>
     </form>
+  );
+}
+
+/** Datas dos treinos do dia já feitos (qualquer área). */
+export function useTreinosDoDia(): Date[] {
+  const { versoes } = useEstado();
+  const datas = AREAS_CAP.flatMap((a) =>
+    versoes(MODULO_CAP, 'questionario', a.indice)
+      .filter((e) => lerSessao(e.texto)?.diario)
+      .map((e) => e.em),
+  );
+  return datas;
+}
+
+/** Treino do dia: 8 questões rápidas, matemática e português intercalados, no degrau de cada um. */
+export function TreinoDoDia() {
+  const { versoes } = useEstado();
+  const [rodada, setRodada] = useState(0);
+  const datas = useTreinosDoDia();
+  const sequencia = diasSeguidos(datas);
+  const areas = AREAS_CAP.map((area) => {
+    const sessoes = versoes(MODULO_CAP, 'questionario', area.indice)
+      .map((e) => ({ em: e.em, s: lerSessao(e.texto) }))
+      .filter((x) => x.s)
+      .map((x) => ({ ...x.s!, em: x.em }));
+    return { area, mapa: mapaDaArea(area, sessoes) };
+  });
+  const semente = useMemo(() => Date.now(), [rodada]); // eslint-disable-line react-hooks/exhaustive-deps
+  const planos = areas.map(({ area, mapa }) => ({ area, ...planoDoDia(area, mapa, sorteio(semente)) }));
+  return (
+    <div className="pagina estreita">
+      <a className="voltar" href="#/capacidades">‹ Mapa de capacidades</a>
+      <header className="cabeca-pagina">
+        <span className="sobretitulo">Capacidades · cerca de 5 minutos</span>
+        <h1>Treino do dia</h1>
+        <p className="subtitulo">
+          Oito questões curtas, matemática e português intercalados. Em cada área entra o degrau que você ainda está firmando e um degrau anterior, para não esquecer.
+        </p>
+      </header>
+      <section className="painel painel-faixa">
+        <p>
+          {sequencia > 0 ? <><strong>{sequencia} {sequencia === 1 ? 'dia' : 'dias'} seguidos.</strong> </> : null}
+          {treinouHoje(datas) ? 'O treino de hoje já está feito. Pode repetir se quiser.' : 'Hoje ainda não treinou.'}
+        </p>
+        <ul className="lista-principios">
+          {planos.map((p) => (
+            <li key={p.area.id}><strong>{p.area.nome}:</strong> {p.atual.nome}{p.revisao && ` + revisão de ${p.revisao.nome.toLowerCase()}`}</li>
+          ))}
+        </ul>
+      </section>
+      <Sessao key={rodada} modo="treino" criar={() => montarDiario(areas, sorteio(semente))} denovo={() => setRodada((n) => n + 1)} />
+    </div>
   );
 }

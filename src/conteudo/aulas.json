@@ -5079,6 +5079,482 @@
   "area": "psicologia"
  },
  {
+  "id": "barrett",
+  "nome": "Lisa Feldman Barrett",
+  "datas": "nascida em 1963",
+  "ano": 1963,
+  "ficha": "lisa-feldman-barrett",
+  "contexto": [
+   "Lisa Feldman Barrett nasceu em Toronto, no Canadá, e estudou psicologia clínica. No doutorado, tentou repetir um experimento clássico sobre emoções e não conseguiu: os participantes não separavam com clareza ansiedade de tristeza. Em vez de achar que o erro era deles, ela desconfiou da teoria.",
+   "Virou professora na Universidade Northeastern, em Boston, e passou a estudar emoções com exames do cérebro e com dados de muitos laboratórios. Em 2017 publicou Como as emoções são feitas, que apresenta a teoria das emoções construídas.",
+   "Em 2019 coordenou uma grande revisão de estudos sobre expressões faciais. A conclusão incomodou muita gente: um rosto franzido não indica raiva com a segurança que se costuma imaginar."
+  ],
+  "pergunta": "As emoções acontecem com a gente ou o cérebro as constrói?",
+  "conceitos": [
+   {
+    "nome": "Visão clássica das emoções",
+    "explicacao": "A ideia tradicional, associada a Paul Ekman, diz que existem emoções básicas (como raiva, medo e alegria), cada uma com um circuito no cérebro e uma expressão facial que todos os povos reconhecem.",
+    "exemplo": "Achar que um sorriso sempre quer dizer alegria, em qualquer lugar do mundo.",
+    "selo": "media",
+    "seloNota": "Há reconhecimento acima do acaso entre culturas, mas bem menor quando os testes não dão as palavras prontas."
+   },
+   {
+    "nome": "Emoções construídas",
+    "explicacao": "Para Barrett, o cérebro prevê o tempo todo o que vai acontecer no corpo e no mundo. A emoção é uma dessas previsões: ele junta sensações do corpo, o contexto e conceitos aprendidos e “monta” raiva, medo ou vergonha.",
+    "exemplo": "O mesmo coração acelerado pode virar medo antes de uma prova ou empolgação antes de um encontro.",
+    "selo": "media",
+    "seloNota": "Teoria influente e apoiada por muitos dados, mas ainda em debate com a visão clássica."
+   },
+   {
+    "nome": "Interocepção",
+    "explicacao": "É a percepção do que acontece dentro do corpo: batimentos, respiração, fome, cansaço. Boa parte do humor vem daí, antes de qualquer pensamento.",
+    "exemplo": "Ficar irritado com todo mundo e depois perceber que estava com fome.",
+    "selo": "forte",
+    "seloNota": "A ligação entre estados do corpo e humor é bem documentada."
+   },
+   {
+    "nome": "Granularidade emocional",
+    "explicacao": "É a capacidade de dar nomes precisos ao que se sente. Quem distingue frustração, decepção e cansaço, em vez de só dizer “estou mal”, tende a lidar melhor com as emoções.",
+    "exemplo": "Trocar “estou péssimo” por “estou frustrado porque me esforcei e não deu certo”.",
+    "selo": "media",
+    "seloNota": "Estudos associam mais granularidade a melhor regulação; a direção da causa ainda é estudada."
+   },
+   {
+    "nome": "Rostos não leem mentes",
+    "explicacao": "A revisão de 2019 concluiu que as pessoas fazem cara de raiva só em parte das vezes que sentem raiva, e fazem a mesma cara por outros motivos. Ler emoções exige contexto.",
+    "exemplo": "Alguém de cara fechada pode estar concentrado, com dor de cabeça ou com raiva.",
+    "selo": "forte",
+    "seloNota": "Barrett e colegas, Psychological Science in the Public Interest (2019)."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que as emoções são construídas",
+   "passos": [
+    "O cérebro não reage só ao mundo: ele prevê, a cada instante, o que o corpo vai precisar.",
+    "As sensações do corpo, sozinhas, são vagas: agitação, peso, calor.",
+    "Para dar sentido a elas, o cérebro usa o contexto e os conceitos de emoção que aprendemos na cultura e na linguagem.",
+    "Por isso a mesma sensação pode virar emoções diferentes, e emoções iguais podem aparecer de formas diferentes.",
+    "Logo, emoções não são reflexos fixos: são construções, e aprender conceitos novos muda o que conseguimos sentir e controlar."
+   ],
+   "fonte": "Barrett, Como as emoções são feitas (2017); Barrett e colegas (2019)."
+  },
+  "criticas": [
+   {
+    "quem": "Tradição de Paul Ekman e Dacher Keltner",
+    "texto": "Estudos em muitas culturas mostram que algumas expressões são reconhecidas acima do acaso. Para eles, há uma base biológica comum que a teoria construída subestima."
+   },
+   {
+    "quem": "Críticos da teoria",
+    "texto": "A teoria é tão ampla que fica difícil imaginar um resultado que a refute. Uma boa teoria científica precisa poder ser testada e, se for o caso, derrubada."
+   }
+  ],
+  "ligacao": "Barrett ajuda nas Relações: antes de concluir que alguém está bravo com você pela cara, pergunte. E nos estudos: dar nome exato ao que você sente antes de estudar ajuda a decidir se precisa de pausa, comida ou só começar.",
+  "leia": "Barrett, Como as emoções são feitas, capítulos 1 a 4 (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.barrett-1",
+    "modulo": "aula:barrett",
+    "nivel": 1,
+    "frente": "O que diz a teoria das emoções construídas?",
+    "verso": "Que o cérebro monta cada emoção juntando sensações do corpo, contexto e conceitos aprendidos, em vez de disparar reflexos fixos."
+   },
+   {
+    "id": "p.barrett-2",
+    "modulo": "aula:barrett",
+    "nivel": 1,
+    "frente": "O que é interocepção?",
+    "verso": "A percepção do que acontece dentro do corpo, como batimentos, respiração, fome e cansaço."
+   },
+   {
+    "id": "p.barrett-3",
+    "modulo": "aula:barrett",
+    "nivel": 1,
+    "frente": "O que é granularidade emocional?",
+    "verso": "A capacidade de dar nomes precisos ao que se sente, como separar frustração de cansaço."
+   },
+   {
+    "id": "p.barrett-4",
+    "modulo": "aula:barrett",
+    "nivel": 2,
+    "frente": "Qual a diferença entre a visão clássica (Ekman) e a de Barrett?",
+    "verso": "Ekman: emoções básicas universais, com expressões fixas. Barrett: emoções construídas pelo cérebro, variando com corpo, contexto e cultura."
+   },
+   {
+    "id": "p.barrett-5",
+    "modulo": "aula:barrett",
+    "nivel": 3,
+    "frente": "O que concluiu a revisão de 2019 sobre expressões faciais?",
+    "verso": "Que expressões não indicam emoções com segurança: a mesma cara aparece por vários motivos, e é preciso contexto."
+   },
+   {
+    "id": "p.barrett-6",
+    "modulo": "aula:barrett",
+    "nivel": 4,
+    "frente": "Qual a principal crítica à teoria de Barrett?",
+    "verso": "Ela seria ampla demais para ser refutada, e subestimaria a base biológica comum que aparece em estudos entre culturas."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "baumeister",
+  "nome": "Roy Baumeister",
+  "datas": "nascido em 1953",
+  "ano": 1953,
+  "ficha": "roy-baumeister",
+  "contexto": [
+   "Roy Baumeister é um psicólogo social americano que estudou autoestima, pertencimento e autocontrole. Em 1995, com Mark Leary, publicou um artigo influente defendendo que a necessidade de pertencer a um grupo é uma das motivações humanas mais fortes.",
+   "Nos anos 1990 propôs a teoria da depleção do ego: a força de vontade seria como um músculo que cansa com o uso. A ideia virou best-seller no livro Força de vontade (2011), escrito com o jornalista John Tierney.",
+   "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios não encontraram o efeito. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
+  ],
+  "pergunta": "Mudar de vida depende de força de vontade ou de hábitos?",
+  "conceitos": [
+   {
+    "nome": "Depleção do ego",
+    "explicacao": "A hipótese de que o autocontrole gasta uma reserva limitada: depois de resistir a uma tentação, você teria menos força para a próxima.",
+    "exemplo": "Resistir aos doces de manhã e, por isso, desistir de estudar à noite.",
+    "selo": "fraca",
+    "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro em 2021 encontraram efeito quase nulo."
+   },
+   {
+    "nome": "Hábito",
+    "explicacao": "Um comportamento que dispara quase sozinho a partir de uma pista do ambiente (lugar, hora, ação anterior), depois de repetido muitas vezes no mesmo contexto.",
+    "exemplo": "Abrir o app de estudos logo depois do café, sem precisar decidir.",
+    "selo": "forte",
+    "seloNota": "Muito estudado; Wendy Wood estima que boa parte das ações diárias se repete no mesmo contexto quase sem pensar."
+   },
+   {
+    "nome": "Quanto tempo leva um hábito",
+    "explicacao": "Num estudo de Phillippa Lally (2010), a média para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
+    "exemplo": "Não desanimar se, depois de três semanas, estudar ainda exige esforço.",
+    "selo": "media",
+    "seloNota": "Estudo pequeno (96 pessoas), mas muito citado e coerente com outros."
+   },
+   {
+    "nome": "Pessoas “disciplinadas” usam menos força de vontade",
+    "explicacao": "Pesquisas sobre autocontrole sugerem que quem parece disciplinado enfrenta menos tentações: organiza o ambiente e cria rotinas para não precisar resistir.",
+    "exemplo": "Deixar o celular em outro cômodo na hora de estudar, em vez de resistir a ele.",
+    "selo": "media",
+    "seloNota": "Achado repetido em estudos de correlação (Galla e Duckworth, 2015; Wood)."
+   },
+   {
+    "nome": "Necessidade de pertencer",
+    "explicacao": "Baumeister e Leary defenderam que a necessidade de vínculos estáveis e próximos é fundamental, e que a falta deles prejudica a saúde e o humor.",
+    "exemplo": "Sentir-se mal por ficar de fora de um grupo, mesmo sem motivo prático.",
+    "selo": "forte",
+    "seloNota": "Ideia apoiada por muitos estudos sobre solidão e saúde."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que apostar em hábitos e não só em força de vontade",
+   "passos": [
+    "Se o autocontrole fosse um músculo que cansa, a melhor estratégia seria poupá-lo.",
+    "Mas os grandes testes não confirmaram que ele se esgote dessa forma.",
+    "O que se confirma é que comportamentos repetidos no mesmo contexto ficam automáticos.",
+    "Quem parece disciplinado costuma ter montado ambientes e rotinas que evitam a tentação.",
+    "Logo, para mudar, vale mais mudar o ambiente e repetir na mesma hora e lugar do que contar com garra."
+   ],
+   "fonte": "Baumeister e Tierney, Força de vontade (2011); Hagger e colegas (2016); Lally e colegas (2010); Wood, Bons hábitos, maus hábitos (2019)."
+  },
+  "criticas": [
+   {
+    "quem": "Projetos de replicação",
+    "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem somar um efeito que não existe."
+   },
+   {
+    "quem": "Carol Dweck e colegas",
+    "texto": "Num estudo, só quem acreditava que a força de vontade se esgota mostrava cansaço depois de esforço. A crença parece pesar mais do que uma reserva fixa."
+   }
+  ],
+  "ligacao": "Este app foi feito para virar hábito: mesma hora, sessão curta, revisões que já vêm prontas. Se um dia falhar, siga no outro; o estudo de Lally mostra que uma falha não desfaz o hábito.",
+  "leia": "Wendy Wood, Bons hábitos, maus hábitos (nível 1); Baumeister e Tierney, Força de vontade, lido com a crítica desta aula (nível 2).",
+  "cartoes": [
+   {
+    "id": "p.baumeister-1",
+    "modulo": "aula:baumeister",
+    "nivel": 1,
+    "frente": "O que é um hábito, para a psicologia?",
+    "verso": "Um comportamento que dispara quase sozinho a partir de uma pista do ambiente, depois de repetido no mesmo contexto."
+   },
+   {
+    "id": "p.baumeister-2",
+    "modulo": "aula:baumeister",
+    "nivel": 1,
+    "frente": "O que dizia a teoria da depleção do ego?",
+    "verso": "Que o autocontrole gasta uma reserva limitada, como um músculo que cansa."
+   },
+   {
+    "id": "p.baumeister-3",
+    "modulo": "aula:baumeister",
+    "nivel": 2,
+    "frente": "Quanto tempo levou, em média, para um hábito ficar automático no estudo de Lally (2010)?",
+    "verso": "66 dias em média, variando de 18 a 254. Falhar um dia não estragou o processo."
+   },
+   {
+    "id": "p.baumeister-4",
+    "modulo": "aula:baumeister",
+    "nivel": 2,
+    "frente": "Por que pessoas disciplinadas usam menos força de vontade?",
+    "verso": "Porque organizam o ambiente e as rotinas para enfrentar menos tentações."
+   },
+   {
+    "id": "p.baumeister-5",
+    "modulo": "aula:baumeister",
+    "nivel": 3,
+    "frente": "O que aconteceu com a depleção do ego na crise de replicação?",
+    "verso": "Estudos grandes com muitos laboratórios (2016 e 2021) encontraram efeito quase nulo."
+   },
+   {
+    "id": "p.baumeister-6",
+    "modulo": "aula:baumeister",
+    "nivel": 4,
+    "frente": "Que lição sobre ciência a história da depleção do ego ensina?",
+    "verso": "Muitos estudos pequenos podem somar um efeito que não existe; testes grandes e pré-registrados corrigem a ciência."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "gigerenzer",
+  "nome": "Gerd Gigerenzer",
+  "datas": "nascido em 1947",
+  "ano": 1947,
+  "ficha": "gerd-gigerenzer",
+  "contexto": [
+   "Gerd Gigerenzer nasceu na Alemanha, em 1947. Antes de ser psicólogo, tocou banjo profissionalmente em grupos de jazz, o que ajudou a pagar os estudos.",
+   "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos, que ensina médicos e o público a entender estatísticas de saúde.",
+   "Ficou conhecido como o grande crítico de Kahneman e Tversky. Para ele, as heurísticas não são defeitos da mente: são ferramentas inteligentes para um mundo incerto. Escreveu O poder da intuição (2007)."
+  ],
+  "pergunta": "Os atalhos mentais nos enganam ou nos salvam?",
+  "conceitos": [
+   {
+    "nome": "Racionalidade ecológica",
+    "explicacao": "Uma decisão é boa ou ruim dependendo do ambiente. Uma heurística simples pode ser ótima num ambiente e péssima em outro. A pergunta certa é: em que situação esse atalho funciona?",
+    "exemplo": "Seguir a fila mais longa de um restaurante desconhecido funciona numa cidade turística honesta, mas não onde a fila é armada.",
+    "selo": "media",
+    "seloNota": "Programa de pesquisa forte, com debate vivo com a linha de Kahneman."
+   },
+   {
+    "nome": "Heurísticas rápidas e frugais",
+    "explicacao": "Regras simples, que usam pouca informação, podem prever tão bem quanto modelos complexos quando o futuro é muito incerto, porque não se ajustam demais ao passado.",
+    "exemplo": "Um jogador pega a bola olhando para ela e ajustando a corrida para manter o mesmo ângulo, sem calcular a trajetória.",
+    "selo": "media",
+    "seloNota": "Confirmado em várias simulações e estudos; não vale para todo tipo de problema."
+   },
+   {
+    "nome": "Heurística do reconhecimento",
+    "explicacao": "Se você reconhece uma de duas opções e não a outra, tende a escolher a reconhecida. Isso acerta quando a fama tem relação com o que se quer julgar.",
+    "exemplo": "Entre duas cidades, chutar que a mais conhecida tem mais habitantes.",
+    "selo": "media",
+    "seloNota": "Funciona em certos ambientes; o próprio Gigerenzer delimita quando."
+   },
+   {
+    "nome": "Frequências naturais",
+    "explicacao": "Porcentagens confundem. Contar em pessoas (“de cada 1.000 mulheres…”) faz médicos e pacientes entenderem muito melhor um resultado de exame.",
+    "exemplo": "“De 1.000 pessoas testadas, 10 têm a doença; o exame acusa 9 delas e mais 89 saudáveis.” Fica claro que um positivo, sozinho, quase nunca garante a doença.",
+    "selo": "forte",
+    "seloNota": "Efeito repetido em muitos estudos com médicos e estudantes."
+   },
+   {
+    "nome": "Alfabetização em riscos",
+    "explicacao": "Saber perguntar “risco de quê, em quantas pessoas, comparado com o quê?” protege contra manchetes que assustam com números relativos.",
+    "exemplo": "“Risco dobra” pode ser de 1 em 10.000 para 2 em 10.000.",
+    "selo": "forte",
+    "seloNota": "Base dos materiais do Centro Harding."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que heurísticas não são defeitos",
+   "passos": [
+    "Os experimentos de vieses comparam as pessoas com regras da lógica e da estatística, em problemas artificiais.",
+    "No mundo real, a informação é pouca, o tempo é curto e o futuro é incerto.",
+    "Nesses ambientes, regras simples erram menos do que cálculos complexos que se ajustam demais ao passado.",
+    "Muitos “erros” somem quando a informação é apresentada de forma natural, como frequências.",
+    "Logo, a mente não é falha: ela usa uma caixa de ferramentas adaptada, e o importante é saber qual ferramenta serve para cada ambiente."
+   ],
+   "fonte": "Gigerenzer, O poder da intuição (2007); Gigerenzer e Todd, Simple Heuristics That Make Us Smart (1999)."
+  },
+  "criticas": [
+   {
+    "quem": "Daniel Kahneman e Amos Tversky",
+    "texto": "Responderam que nunca disseram que heurísticas são ruins, só que produzem erros previsíveis, e que esses erros aparecem também fora do laboratório, em médicos, juízes e investidores."
+   },
+   {
+    "quem": "Pesquisadores de decisão",
+    "texto": "Saber “qual ferramenta serve para qual ambiente” é justamente o difícil; sem isso, a teoria pode explicar tudo depois que acontece."
+   }
+  ],
+  "ligacao": "Gigerenzer e Kahneman são um bom par para o ENEM e para a Coruja: os dois usam evidências e chegam a conclusões diferentes. Quando ler um número de risco numa notícia, traduza para “quantas pessoas em mil”.",
+  "leia": "Gigerenzer, O poder da intuição (nível 2); depois compare com Kahneman, Rápido e devagar, parte 2.",
+  "cartoes": [
+   {
+    "id": "p.gigerenzer-1",
+    "modulo": "aula:gigerenzer",
+    "nivel": 1,
+    "frente": "O que é racionalidade ecológica?",
+    "verso": "A ideia de que uma decisão é boa ou ruim dependendo do ambiente em que é tomada."
+   },
+   {
+    "id": "p.gigerenzer-2",
+    "modulo": "aula:gigerenzer",
+    "nivel": 1,
+    "frente": "O que são frequências naturais?",
+    "verso": "Apresentar riscos contando pessoas (“de cada 1.000…”) em vez de porcentagens, o que facilita entender."
+   },
+   {
+    "id": "p.gigerenzer-3",
+    "modulo": "aula:gigerenzer",
+    "nivel": 2,
+    "frente": "Por que regras simples podem prever melhor que modelos complexos?",
+    "verso": "Porque, num futuro incerto, modelos complexos se ajustam demais ao passado; regras simples erram menos."
+   },
+   {
+    "id": "p.gigerenzer-4",
+    "modulo": "aula:gigerenzer",
+    "nivel": 2,
+    "frente": "O que é a heurística do reconhecimento?",
+    "verso": "Escolher a opção que você reconhece, o que acerta quando a fama tem relação com o que se quer julgar."
+   },
+   {
+    "id": "p.gigerenzer-5",
+    "modulo": "aula:gigerenzer",
+    "nivel": 3,
+    "frente": "Qual a divergência entre Gigerenzer e Kahneman?",
+    "verso": "Kahneman destaca os erros previsíveis das heurísticas; Gigerenzer, que elas são ferramentas inteligentes num mundo incerto."
+   },
+   {
+    "id": "p.gigerenzer-6",
+    "modulo": "aula:gigerenzer",
+    "nivel": 4,
+    "frente": "Como Kahneman e Tversky responderam a Gigerenzer?",
+    "verso": "Que nunca disseram que heurísticas são ruins, só que geram erros previsíveis, que aparecem também fora do laboratório."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "erikson",
+  "nome": "Erik Erikson",
+  "datas": "1902–1994",
+  "ano": 1902,
+  "ficha": "erik-erikson",
+  "contexto": [
+   "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era chamado de gentio pelos judeus e de judeu pelos colegas da escola. A pergunta “quem sou eu?” marcou sua vida.",
+   "Não fez faculdade. Viajou pela Europa como artista e foi dar aulas numa escola em Viena para filhos de pacientes de Freud. Ali se formou em psicanálise com Anna Freud. Em 1933, com a ascensão do nazismo, emigrou para os Estados Unidos e mais tarde adotou o nome Erik Homburger Erikson.",
+   "Em Infância e sociedade (1950), propôs que o desenvolvimento não termina na infância: continua a vida inteira, em oito estágios. Foi ele quem popularizou a expressão “crise de identidade”."
+  ],
+  "pergunta": "Como nos tornamos quem somos, da infância à velhice?",
+  "conceitos": [
+   {
+    "nome": "Desenvolvimento psicossocial",
+    "explicacao": "Para Erikson, cada fase da vida traz um desafio entre duas tendências, ligado às relações e à sociedade, e não só ao corpo. Enfrentar bem um desafio dá uma força para os próximos.",
+    "exemplo": "Um bebê bem cuidado aprende que o mundo é confiável, e isso ajuda a explorar com coragem depois.",
+    "selo": "fraca",
+    "seloNota": "Teoria muito influente na educação, mas com poucos testes empíricos diretos."
+   },
+   {
+    "nome": "Os oito estágios",
+    "explicacao": "Confiança x desconfiança (bebê); autonomia x vergonha (primeiros anos); iniciativa x culpa (pré-escola); diligência x inferioridade (idade escolar); identidade x confusão de papéis (adolescência); intimidade x isolamento (jovem adulto); generatividade x estagnação (adulto); integridade x desespero (velhice).",
+    "exemplo": "Uma criança que se sente sempre incapaz na escola pode carregar a sensação de inferioridade para a vida adulta, se ninguém a ajudar a perceber o próprio progresso.",
+    "selo": "fraca",
+    "seloNota": "Mapa útil para pensar; as idades e a ordem rígida não se confirmam para todo mundo."
+   },
+   {
+    "nome": "Crise de identidade",
+    "explicacao": "Na adolescência e no início da vida adulta, a pessoa experimenta papéis, valores e grupos para descobrir quem é. Confusão nessa fase é normal, não doença.",
+    "exemplo": "Mudar de estilo, de amigos e de planos de curso várias vezes antes de se firmar.",
+    "selo": "media",
+    "seloNota": "James Marcia transformou a ideia em medidas testáveis (os estados de identidade), com resultados consistentes."
+   },
+   {
+    "nome": "Moratória",
+    "explicacao": "Um período em que a sociedade permite ao jovem experimentar antes de assumir compromissos definitivos.",
+    "exemplo": "Um ano de cursinho em que você testa áreas antes de escolher a faculdade.",
+    "selo": "media",
+    "seloNota": "Conceito usado nos estudos de Marcia."
+   },
+   {
+    "nome": "Generatividade",
+    "explicacao": "Na vida adulta, a vontade de cuidar e deixar algo para as próximas gerações: filhos, alunos, obras, comunidade.",
+    "exemplo": "Ensinar a um irmão mais novo o que você aprendeu sozinho.",
+    "selo": "media",
+    "seloNota": "Estudos de Dan McAdams associam generatividade a bem-estar na vida adulta."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o desenvolvimento dura a vida inteira",
+   "passos": [
+    "Freud via a personalidade quase pronta no fim da infância.",
+    "Mas cada fase da vida traz novas relações e novas exigências da sociedade.",
+    "Cada exigência cria um desafio, como confiar, ser capaz, saber quem é ou cuidar de outros.",
+    "O modo como enfrentamos cada desafio deixa forças ou fragilidades, que podem ser retomadas depois.",
+    "Logo, a identidade não é dada de uma vez: ela é construída e reconstruída ao longo da vida, sempre em relação com os outros."
+   ],
+   "fonte": "Erikson, Infância e sociedade (1950); Identidade, juventude e crise (1968)."
+  },
+  "criticas": [
+   {
+    "quem": "Pesquisadores empíricos",
+    "texto": "Os estágios são difíceis de medir e as idades variam muito. Hoje se fala em tendências e transições, não em uma escada fixa."
+   },
+   {
+    "quem": "Carol Gilligan",
+    "texto": "A teoria toma como modelo a vida de homens ocidentais. Para muitas mulheres, intimidade e identidade se constroem juntas, não uma depois da outra."
+   },
+   {
+    "quem": "Estudos culturais",
+    "texto": "A ideia de “escolher quem ser” na adolescência supõe uma sociedade com muitas opções, o que não vale para todas as épocas e classes sociais."
+   }
+  ],
+  "ligacao": "Erikson conversa com a sua história: a sensação de “inferioridade” nos estudos pode ser retomada. O mapa de capacidades e o treino do dia existem para mostrar o seu progresso, que é o antídoto que Erikson propunha.",
+  "leia": "Erikson, Infância e sociedade, capítulo 7, “As oito idades do homem” (nível 3).",
+  "cartoes": [
+   {
+    "id": "p.erikson-1",
+    "modulo": "aula:erikson",
+    "nivel": 1,
+    "frente": "O que é o desenvolvimento psicossocial, para Erikson?",
+    "verso": "A ideia de que cada fase da vida traz um desafio ligado às relações e à sociedade, do nascimento à velhice."
+   },
+   {
+    "id": "p.erikson-2",
+    "modulo": "aula:erikson",
+    "nivel": 1,
+    "frente": "Qual o desafio da adolescência para Erikson?",
+    "verso": "Identidade x confusão de papéis: descobrir quem se é experimentando papéis, valores e grupos."
+   },
+   {
+    "id": "p.erikson-3",
+    "modulo": "aula:erikson",
+    "nivel": 1,
+    "frente": "Qual o desafio da idade escolar para Erikson?",
+    "verso": "Diligência x inferioridade: sentir-se capaz de aprender e produzir, ou incapaz."
+   },
+   {
+    "id": "p.erikson-4",
+    "modulo": "aula:erikson",
+    "nivel": 2,
+    "frente": "O que é generatividade?",
+    "verso": "A vontade, na vida adulta, de cuidar e deixar algo para as próximas gerações."
+   },
+   {
+    "id": "p.erikson-5",
+    "modulo": "aula:erikson",
+    "nivel": 3,
+    "frente": "Em que Erikson se afasta de Freud?",
+    "verso": "Para Freud a personalidade se forma quase toda na infância; para Erikson o desenvolvimento continua a vida inteira e depende da sociedade."
+   },
+   {
+    "id": "p.erikson-6",
+    "modulo": "aula:erikson",
+    "nivel": 4,
+    "frente": "Qual a crítica de Carol Gilligan a Erikson?",
+    "verso": "A teoria toma como modelo homens ocidentais; para muitas mulheres, intimidade e identidade se constroem juntas."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
   "id": "marx",
   "nome": "Karl Marx",
   "datas": "1818–1883",

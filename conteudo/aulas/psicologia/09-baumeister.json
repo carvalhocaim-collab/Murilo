@@ -1,0 +1,105 @@
+{
+  "id": "baumeister",
+  "nome": "Roy Baumeister",
+  "datas": "nascido em 1953",
+  "ano": 1953,
+  "ficha": "roy-baumeister",
+  "contexto": [
+    "Roy Baumeister é um psicólogo social americano que estudou autoestima, pertencimento e autocontrole. Em 1995, com Mark Leary, publicou um artigo influente defendendo que a necessidade de pertencer a um grupo é uma das motivações humanas mais fortes.",
+    "Nos anos 1990 propôs a teoria da depleção do ego: a força de vontade seria como um músculo que cansa com o uso. A ideia virou best-seller no livro Força de vontade (2011), escrito com o jornalista John Tierney.",
+    "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios não encontraram o efeito. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
+  ],
+  "pergunta": "Mudar de vida depende de força de vontade ou de hábitos?",
+  "conceitos": [
+    {
+      "nome": "Depleção do ego",
+      "explicacao": "A hipótese de que o autocontrole gasta uma reserva limitada: depois de resistir a uma tentação, você teria menos força para a próxima.",
+      "exemplo": "Resistir aos doces de manhã e, por isso, desistir de estudar à noite.",
+      "selo": "fraca",
+      "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro em 2021 encontraram efeito quase nulo."
+    },
+    {
+      "nome": "Hábito",
+      "explicacao": "Um comportamento que dispara quase sozinho a partir de uma pista do ambiente (lugar, hora, ação anterior), depois de repetido muitas vezes no mesmo contexto.",
+      "exemplo": "Abrir o app de estudos logo depois do café, sem precisar decidir.",
+      "selo": "forte",
+      "seloNota": "Muito estudado; Wendy Wood estima que boa parte das ações diárias se repete no mesmo contexto quase sem pensar."
+    },
+    {
+      "nome": "Quanto tempo leva um hábito",
+      "explicacao": "Num estudo de Phillippa Lally (2010), a média para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
+      "exemplo": "Não desanimar se, depois de três semanas, estudar ainda exige esforço.",
+      "selo": "media",
+      "seloNota": "Estudo pequeno (96 pessoas), mas muito citado e coerente com outros."
+    },
+    {
+      "nome": "Pessoas “disciplinadas” usam menos força de vontade",
+      "explicacao": "Pesquisas sobre autocontrole sugerem que quem parece disciplinado enfrenta menos tentações: organiza o ambiente e cria rotinas para não precisar resistir.",
+      "exemplo": "Deixar o celular em outro cômodo na hora de estudar, em vez de resistir a ele.",
+      "selo": "media",
+      "seloNota": "Achado repetido em estudos de correlação (Galla e Duckworth, 2015; Wood)."
+    },
+    {
+      "nome": "Necessidade de pertencer",
+      "explicacao": "Baumeister e Leary defenderam que a necessidade de vínculos estáveis e próximos é fundamental, e que a falta deles prejudica a saúde e o humor.",
+      "exemplo": "Sentir-se mal por ficar de fora de um grupo, mesmo sem motivo prático.",
+      "selo": "forte",
+      "seloNota": "Ideia apoiada por muitos estudos sobre solidão e saúde."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que apostar em hábitos e não só em força de vontade",
+    "passos": [
+      "Se o autocontrole fosse um músculo que cansa, a melhor estratégia seria poupá-lo.",
+      "Mas os grandes testes não confirmaram que ele se esgote dessa forma.",
+      "O que se confirma é que comportamentos repetidos no mesmo contexto ficam automáticos.",
+      "Quem parece disciplinado costuma ter montado ambientes e rotinas que evitam a tentação.",
+      "Logo, para mudar, vale mais mudar o ambiente e repetir na mesma hora e lugar do que contar com garra."
+    ],
+    "fonte": "Baumeister e Tierney, Força de vontade (2011); Hagger e colegas (2016); Lally e colegas (2010); Wood, Bons hábitos, maus hábitos (2019)."
+  },
+  "criticas": [
+    {
+      "quem": "Projetos de replicação",
+      "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem somar um efeito que não existe."
+    },
+    {
+      "quem": "Carol Dweck e colegas",
+      "texto": "Num estudo, só quem acreditava que a força de vontade se esgota mostrava cansaço depois de esforço. A crença parece pesar mais do que uma reserva fixa."
+    }
+  ],
+  "ligacao": "Este app foi feito para virar hábito: mesma hora, sessão curta, revisões que já vêm prontas. Se um dia falhar, siga no outro; o estudo de Lally mostra que uma falha não desfaz o hábito.",
+  "leia": "Wendy Wood, Bons hábitos, maus hábitos (nível 1); Baumeister e Tierney, Força de vontade, lido com a crítica desta aula (nível 2).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é um hábito, para a psicologia?",
+      "verso": "Um comportamento que dispara quase sozinho a partir de uma pista do ambiente, depois de repetido no mesmo contexto."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que dizia a teoria da depleção do ego?",
+      "verso": "Que o autocontrole gasta uma reserva limitada, como um músculo que cansa."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quanto tempo levou, em média, para um hábito ficar automático no estudo de Lally (2010)?",
+      "verso": "66 dias em média, variando de 18 a 254. Falhar um dia não estragou o processo."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que pessoas disciplinadas usam menos força de vontade?",
+      "verso": "Porque organizam o ambiente e as rotinas para enfrentar menos tentações."
+    },
+    {
+      "nivel": 3,
+      "frente": "O que aconteceu com a depleção do ego na crise de replicação?",
+      "verso": "Estudos grandes com muitos laboratórios (2016 e 2021) encontraram efeito quase nulo."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que lição sobre ciência a história da depleção do ego ensina?",
+      "verso": "Muitos estudos pequenos podem somar um efeito que não existe; testes grandes e pré-registrados corrigem a ciência."
+    }
+  ]
+}

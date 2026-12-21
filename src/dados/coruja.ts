@@ -7,6 +7,7 @@ import {
   questaoEnemPorId,
   temaEnemPorId,
 } from '../conteudo';
+import { conceitoPorId, CONEXOES, criticaPorId, ORIGENS } from '../conteudo/rascunho';
 
 /**
  * A Coruja é a professora IA do Centro de Estudos. O app não tem servidor:
@@ -117,6 +118,7 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     if (!t) return null;
     return { titulo: t.titulo, texto: `Tema do ENEM: ${t.titulo}. Como cai: ${t.comoCai}\nO que saber: ${t.saber.join(' ')}\nArmadilhas: ${t.armadilhas.join(' ')}` };
   }
+  if (tipo === 'critica' || tipo === 'conceito' || tipo === 'conexao') return contextoRascunho(tipo, id);
   if (tipo === 'questao') {
     const q = questaoEnemPorId.get(id);
     if (!q) return null;
@@ -133,6 +135,8 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
 
 export type Pedido = {
   chave: string;
+  /** outro papel para a Coruja (por exemplo, corretora de redação) */
+  sistema?: string;
   contexto: string | null;
   historico: Mensagem[];
   aoEscrever: (textoAteAgora: string) => void;
@@ -168,19 +172,19 @@ export function iaDoClaude(): Promise<Amostra | null> {
   return amostra;
 }
 
-async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal }: Omit<Pedido, 'chave'>) {
+async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Omit<Pedido, 'chave'>) {
   const msgs = paraApi(historico, contexto).map((m) => ({ role: m.role === 'assistant' ? ('assistant' as const) : ('user' as const), content: m.content as string }));
-  msgs[0] = { role: 'user', content: `${SISTEMA}\n\n---\n\n${msgs[0].content}` };
+  msgs[0] = { role: 'user', content: `${sistema}\n\n---\n\n${msgs[0].content}` };
   const r = await ia(msgs, { modelTier: 'default', signal: sinal, onText: ({ text }) => aoEscrever(text) });
   return r.truncated ? `${r.text}\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)` : r.text;
 }
 
 /** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega. */
-export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal }: Pedido): Promise<string> {
+export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Pedido): Promise<string> {
   if (!chave) {
     const ia = await iaDoClaude();
     if (!ia) throw new Error('A Coruja precisa de uma chave da Anthropic. Cole a sua em Ajustes.');
-    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal });
+    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal, sistema });
   }
   const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
   const fluxo = cliente.beta.messages.stream(
@@ -190,7 +194,7 @@ export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, 
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
       output_config: { effort: 'medium' },
-      system: [{ type: 'text', text: SISTEMA, cache_control: { type: 'ephemeral' } }],
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
       messages: paraApi(historico, contexto),
     },
     { signal: sinal },
@@ -218,4 +222,34 @@ export function explicarErro(e: unknown): string {
     return `A Coruja não conseguiu responder (erro ${e.status ?? 'desconhecido'}): ${e.message}`;
   }
   return e instanceof Error ? e.message : 'Algo deu errado. Tente de novo.';
+}
+
+const AVISO_RASCUNHO =
+  'O estudante é o autor da Filosofia do Rascunho, uma filosofia própria em construção (versão 0.5). Ajude a desenvolvê-la com rigor: ' +
+  'não concorde automaticamente, não trate hipóteses como fatos, aponte semelhanças com autores existentes e preserve as ideias e a ' +
+  'linguagem dele, sem reescrever a filosofia no seu lugar. Separe o que é formulação dele do que é proposta sua.';
+
+function contextoRascunho(tipo: string, id: string): { titulo: string; texto: string } | null {
+  if (tipo === 'critica') {
+    const c = criticaPorId.get(id);
+    if (!c) return null;
+    return {
+      titulo: `Crítica: ${c.titulo}`,
+      texto: `${AVISO_RASCUNHO}\nCrítica em discussão: ${c.titulo}\nTese da filosofia (${c.onde}): ${c.alvo}\nObjeção: ${c.objecao.join(' ')}\nQuem levanta: ${c.quem}\nResposta possível indicada no app: ${c.resposta}\nPergunta ao autor: ${c.pergunta}`,
+    };
+  }
+  if (tipo === 'conceito') {
+    const c = conceitoPorId.get(id);
+    if (!c) return null;
+    return {
+      titulo: c.nome,
+      texto: `${AVISO_RASCUNHO}\nIdeia em discussão: ${c.nome} (${c.onde}). Origem: ${ORIGENS[c.origem]}. Resumo: ${c.resumo}\nAjude o autor a decidir se aprova, modifica ou descarta essa ideia, com argumentos dos dois lados.`,
+    };
+  }
+  const t = CONEXOES.find((x) => x.id === id);
+  if (!t) return null;
+  return {
+    titulo: t.tema,
+    texto: `${AVISO_RASCUNHO}\nTema: ${t.tema} (${t.ideia})\nConexões apontadas no app:\n${t.conexoes.map((x) => `${x.autor}, ${x.obra}. Parecido: ${x.parecido} Diferente: ${x.diferente}`).join('\n')}`,
+  };
 }

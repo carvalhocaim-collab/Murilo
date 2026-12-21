@@ -1,7 +1,11 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { PlanoRotina } from '../componentes/PlanoRotina';
 import { lerChave, salvarChave } from '../dados/coruja';
-import { apagarTudo, exportar, importar, lerCopia } from '../dados/db';
+import {
+  arquivoAutomatico, baixarCopia, desligarArquivoAutomatico, escolherArquivoAutomatico, guardarCopia, pedirPersistencia,
+  reativarArquivoAutomatico, temCopiaAutomatica, ultimaCopia,
+} from '../dados/backup';
+import { apagarTudo, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
 
@@ -10,15 +14,34 @@ export function Ajustes() {
   const [mensagem, setMensagem] = useState('');
   const arquivo = useRef<HTMLInputElement>(null);
 
+  const [ultima, setUltima] = useState(ultimaCopia);
+  const [persistente, setPersistente] = useState<boolean | null>(null);
+  const [automatico, setAutomatico] = useState<string | null>(null);
+  useEffect(() => {
+    pedirPersistencia().then(setPersistente);
+    arquivoAutomatico().then((a) => setAutomatico(a?.name ?? null));
+  }, []);
+
   async function baixar() {
-    const texto = await exportar();
-    const url = URL.createObjectURL(new Blob([texto], { type: 'application/json' }));
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `rascunho-copia-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    setMensagem('Cópia baixada. Guarde o arquivo num lugar seguro.');
+    await baixarCopia();
+    setUltima(ultimaCopia());
+    setMensagem('Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.');
+  }
+
+  async function guardar() {
+    const r = await guardarCopia();
+    setUltima(ultimaCopia());
+    if (r === 'compartilhada') setMensagem('Cópia enviada. Confira se ela chegou no lugar que você escolheu.');
+    else if (r === 'baixada') setMensagem('Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.');
+  }
+
+  async function ligarAutomatico() {
+    const nome = await escolherArquivoAutomatico();
+    if (nome) {
+      setAutomatico(nome);
+      setUltima(ultimaCopia());
+      setMensagem(`Cópia automática ligada no arquivo ${nome}.`);
+    }
   }
 
   async function restaurar(f: File) {
@@ -126,9 +149,17 @@ export function Ajustes() {
           Tudo fica guardado só neste aparelho, sem conta e sem servidor. O progresso do celular e o do computador não se
           sincronizam sozinhos: para levar de um para o outro, baixe a cópia num e restaure no outro.
         </p>
+        <p className="nota-lateral">
+          {ultima ? `Última cópia: ${dataHora(ultima)}.` : 'Você ainda não fez nenhuma cópia neste aparelho.'}{' '}
+          {persistente === true && 'O navegador garantiu que não vai apagar os dados do app sozinho.'}
+          {persistente === false && 'O navegador pode apagar os dados se o aparelho ficar sem espaço; faça cópias.'}
+        </p>
         <div className="acoes">
-          <button type="button" className="botao" onClick={baixar}>
-            Baixar cópia de segurança
+          <button type="button" className="botao" onClick={guardar}>
+            Guardar cópia (Drive, WhatsApp, e-mail)
+          </button>
+          <button type="button" className="botao-secundario" onClick={baixar}>
+            Baixar arquivo
           </button>
           <label className="botao-secundario">
             Restaurar cópia
@@ -141,6 +172,25 @@ export function Ajustes() {
             />
           </label>
         </div>
+        {temCopiaAutomatica() && (
+          <div className="copia-automatica">
+            <h3 className="titulo-pequeno">Cópia automática</h3>
+            {automatico ? (
+              <>
+                <p>Ligada no arquivo <strong>{automatico}</strong>. O app regrava a cópia sempre que você sai dele. Se a pasta estiver no Google Drive ou no OneDrive do computador, a cópia vai para a nuvem sozinha.</p>
+                <div className="acoes">
+                  <button type="button" className="botao-secundario" onClick={async () => setMensagem((await reativarArquivoAutomatico()) ? 'Cópia gravada agora.' : 'Não deu para gravar. Escolha o arquivo de novo.')}>Gravar agora</button>
+                  <button type="button" className="botao-perigo" onClick={async () => { await desligarArquivoAutomatico(); setAutomatico(null); }}>Desligar</button>
+                </div>
+              </>
+            ) : (
+              <>
+                <p>Escolha um arquivo uma vez (de preferência numa pasta do Google Drive ou do OneDrive) e o app regrava a cópia nele sozinho.</p>
+                <button type="button" className="botao-secundario" onClick={ligarAutomatico}>Escolher arquivo da cópia automática</button>
+              </>
+            )}
+          </div>
+        )}
         <p role="status" className="nota-lateral">
           {mensagem}
         </p>
