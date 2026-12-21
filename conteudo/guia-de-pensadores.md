@@ -96,6 +96,19 @@ Daniel Kahneman (1934–2024) Nasceu em Tel Aviv e passou a infância na França
 - Ideia central: pensamos com dois sistemas, um rápido e intuitivo e outro lento e deliberado, e o rápido erra de modo previsível.
 - Ligação com o Rascunho: a versão 0.4 já usa essa distinção (pensamento rápido e deliberado).
 - Cuidado: o próprio Kahneman reconheceu que o capítulo sobre priming de Rápido e devagar se apoiou em estudos fracos.
+Lisa Feldman Barrett (1963–) Psicóloga e neurocientista canadense, professora na Northeastern University, nos Estados Unidos. Começou tentando confirmar que cada emoção tem uma “impressão digital” no corpo e no rosto, e os próprios dados a levaram para o lado oposto.
+- Ideia central: emoções não são reflexos prontos; o cérebro as constrói a partir de sensações do corpo, conceitos aprendidos e contexto.
+- Ligação com o Rascunho: dar nome mais preciso ao que se sente muda o que se sente.
+- Cuidado: a teoria é debatida; outros pesquisadores, na linha de Paul Ekman, defendem emoções básicas universais.
+Roy Baumeister (1953–) Psicólogo social americano, um dos pesquisadores mais citados sobre autocontrole e pertencimento.
+- Ideia central: o autocontrole funciona como um músculo que cansa (o “esgotamento do ego”).
+- Cuidado: grandes replicações, como a de Hagger e colegas em 2016, não confirmaram o esgotamento do ego. Hábitos explicam melhor o autocontrole do dia a dia (Wendy Wood; Lally e colegas, 2010).
+Gerd Gigerenzer (1947–) Psicólogo alemão, dirigiu o Instituto Max Planck para o Desenvolvimento Humano, em Berlim. Antes da carreira acadêmica, tocava banjo profissionalmente.
+- Ideia central: atalhos mentais (heurísticas) não são só defeitos; em ambientes certos, regras simples acertam mais que cálculos complicados.
+- Ligação com o Rascunho: o contraponto a Kahneman, para não sair achando que toda intuição é erro.
+Erik Erikson (1902–1994) Psicanalista nascido na Alemanha, nunca fez faculdade e foi aluno de Anna Freud em Viena. Fugiu do nazismo para os Estados Unidos e cunhou a expressão “crise de identidade”.
+- Ideia central: a vida passa por oito estágios, cada um com um conflito típico; na adolescência, o desafio é formar uma identidade própria.
+- Cuidado: os estágios são um mapa útil, não uma lei; pesquisas mostram que a identidade continua mudando na vida adulta.
 ### Escada de leituras
 | | Nível | Livro | Autor | Edição em português | Por que ler
 | | 1 | Em busca de sentido | Viktor Frankl | Vozes | Relato pessoal curto e um primeiro contato com a psicologia do sentido.

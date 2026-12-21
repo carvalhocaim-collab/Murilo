@@ -298,6 +298,44 @@
      "cuidados": [
       "o próprio Kahneman reconheceu que o capítulo sobre priming de Rápido e devagar se apoiou em estudos fracos."
      ]
+    },
+    {
+     "id": "lisa-feldman-barrett",
+     "nome": "Lisa Feldman Barrett (1963–)",
+     "biografia": "Psicóloga e neurocientista canadense, professora na Northeastern University, nos Estados Unidos. Começou tentando confirmar que cada emoção tem uma “impressão digital” no corpo e no rosto, e os próprios dados a levaram para o lado oposto.",
+     "ideia": "emoções não são reflexos prontos; o cérebro as constrói a partir de sensações do corpo, conceitos aprendidos e contexto.",
+     "ligacao": "dar nome mais preciso ao que se sente muda o que se sente.",
+     "cuidados": [
+      "a teoria é debatida; outros pesquisadores, na linha de Paul Ekman, defendem emoções básicas universais."
+     ]
+    },
+    {
+     "id": "roy-baumeister",
+     "nome": "Roy Baumeister (1953–)",
+     "biografia": "Psicólogo social americano, um dos pesquisadores mais citados sobre autocontrole e pertencimento.",
+     "ideia": "o autocontrole funciona como um músculo que cansa (o “esgotamento do ego”).",
+     "ligacao": "",
+     "cuidados": [
+      "grandes replicações, como a de Hagger e colegas em 2016, não confirmaram o esgotamento do ego. Hábitos explicam melhor o autocontrole do dia a dia (Wendy Wood; Lally e colegas, 2010)."
+     ]
+    },
+    {
+     "id": "gerd-gigerenzer",
+     "nome": "Gerd Gigerenzer (1947–)",
+     "biografia": "Psicólogo alemão, dirigiu o Instituto Max Planck para o Desenvolvimento Humano, em Berlim. Antes da carreira acadêmica, tocava banjo profissionalmente.",
+     "ideia": "atalhos mentais (heurísticas) não são só defeitos; em ambientes certos, regras simples acertam mais que cálculos complicados.",
+     "ligacao": "o contraponto a Kahneman, para não sair achando que toda intuição é erro.",
+     "cuidados": []
+    },
+    {
+     "id": "erik-erikson",
+     "nome": "Erik Erikson (1902–1994)",
+     "biografia": "Psicanalista nascido na Alemanha, nunca fez faculdade e foi aluno de Anna Freud em Viena. Fugiu do nazismo para os Estados Unidos e cunhou a expressão “crise de identidade”.",
+     "ideia": "a vida passa por oito estágios, cada um com um conflito típico; na adolescência, o desafio é formar uma identidade própria.",
+     "ligacao": "",
+     "cuidados": [
+      "os estágios são um mapa útil, não uma lei; pesquisas mostram que a identidade continua mudando na vida adulta."
+     ]
     }
    ],
    "leituras": [
