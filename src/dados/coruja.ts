@@ -133,6 +133,8 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
 
 export type Pedido = {
   chave: string;
+  /** outro papel para a Coruja (por exemplo, corretora de redação) */
+  sistema?: string;
   contexto: string | null;
   historico: Mensagem[];
   aoEscrever: (textoAteAgora: string) => void;
@@ -168,19 +170,19 @@ export function iaDoClaude(): Promise<Amostra | null> {
   return amostra;
 }
 
-async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal }: Omit<Pedido, 'chave'>) {
+async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Omit<Pedido, 'chave'>) {
   const msgs = paraApi(historico, contexto).map((m) => ({ role: m.role === 'assistant' ? ('assistant' as const) : ('user' as const), content: m.content as string }));
-  msgs[0] = { role: 'user', content: `${SISTEMA}\n\n---\n\n${msgs[0].content}` };
+  msgs[0] = { role: 'user', content: `${sistema}\n\n---\n\n${msgs[0].content}` };
   const r = await ia(msgs, { modelTier: 'default', signal: sinal, onText: ({ text }) => aoEscrever(text) });
   return r.truncated ? `${r.text}\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)` : r.text;
 }
 
 /** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega. */
-export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal }: Pedido): Promise<string> {
+export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Pedido): Promise<string> {
   if (!chave) {
     const ia = await iaDoClaude();
     if (!ia) throw new Error('A Coruja precisa de uma chave da Anthropic. Cole a sua em Ajustes.');
-    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal });
+    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal, sistema });
   }
   const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
   const fluxo = cliente.beta.messages.stream(
@@ -190,7 +192,7 @@ export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, 
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
       output_config: { effort: 'medium' },
-      system: [{ type: 'text', text: SISTEMA, cache_control: { type: 'ephemeral' } }],
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
       messages: paraApi(historico, contexto),
     },
     { signal: sinal },

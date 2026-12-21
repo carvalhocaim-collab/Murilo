@@ -1014,3 +1014,25 @@ input[type='text'] {
 .escapando { margin-top: 18px; }
 .lista-escapando { list-style: none; padding: 0; margin: 0 0 12px; }
 .lista-escapando li { display: flex; flex-direction: column; padding: 8px 0; border-bottom: 1px solid var(--borda); }
+
+/* ===== Redação do ENEM ===== */
+.redacao-card { display: flex; flex-direction: column; gap: 4px; margin: 18px 0; text-decoration: none; color: inherit; }
+.lista-temas-redacao { list-style: none; padding: 0; display: grid; gap: 10px; }
+.tema-redacao { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; }
+.tema-redacao:hover { border-color: var(--terracota); }
+.tema-redacao-titulo { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+.textos-motivadores .texto-motivador { padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px dashed var(--borda); }
+.textos-motivadores p { margin: 4px 0; font-family: var(--fonte-leitura); }
+.barra-redacao { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.9rem; color: var(--suave); margin: 14px 0 6px; }
+.barra-redacao .alerta { color: var(--perigo); font-weight: 600; }
+.campo-redacao { width: 100%; font-family: var(--fonte-leitura); font-size: 1.05rem; line-height: 1.7; padding: 14px; border-radius: 10px; border: 1px solid var(--campo-borda); background: var(--campo); color: var(--texto); resize: vertical;
+  background-image: repeating-linear-gradient(transparent, transparent calc(1.7em - 1px), var(--borda) calc(1.7em - 1px), var(--borda) 1.7em); background-attachment: local; background-position: 0 14px; }
+.lista-competencias { padding-left: 0; list-style: none; }
+.lista-competencias li { padding: 10px 0; border-bottom: 1px solid var(--borda); }
+.linha-comp { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.nota-comp { font-family: var(--fonte-titulo); font-size: 1.6rem; color: var(--destaque); }
+.prioridade-redacao { padding: 10px 12px; border-left: 4px solid var(--terracota); background: var(--superficie-2); border-radius: 6px; }
+.reescrita p { margin: 6px 0; font-family: var(--fonte-leitura); }
+.auto-comp { padding: 10px 0; border-bottom: 1px solid var(--borda); }
+.auto-comp ul { margin: 6px 0; }
+.competencia ul { margin: 4px 0 10px; }

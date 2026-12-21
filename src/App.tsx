@@ -23,6 +23,7 @@ import { Personagens, PersonagemTela } from './telas/Personagens';
 import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
 import { Fontes } from './telas/Fontes';
+import { RedacaoInicio, RedacaoTela } from './telas/Redacao';
 import { Trilha } from './telas/Trilha';
 
 const ICONES: Record<string, ReactNode> = {
@@ -116,6 +117,7 @@ export function App() {
       else if (arg === 'simulado') tela = <Simulado tema={terceiro} key={terceiro ?? 'geral'} />;
       else if (arg === 'refazer') tela = <Simulado deErros key="erros" />;
       else if (arg === 'erros') tela = <CadernoErros />;
+      else if (arg === 'redacao') tela = terceiro ? <RedacaoTela id={terceiro} key={terceiro} /> : <RedacaoInicio />;
       else tela = <NaoEncontrado />;
       break;
     }

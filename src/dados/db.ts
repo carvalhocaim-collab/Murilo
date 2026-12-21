@@ -4,7 +4,7 @@ import type { EstadoCartao, RegistroRevisao } from './srs';
 import type { Pessoa } from './relacoes';
 
 /** 'questionario': respostas do Me conhecer, em JSON. */
-export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario';
+export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario' | 'redacao';
 
 /** Cada salvamento é uma nova versão datada; nada é sobrescrito. */
 export type Escrita = {

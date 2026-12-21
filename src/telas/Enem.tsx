@@ -85,6 +85,12 @@ export function Enem() {
         </section>
       </div>
 
+      <a className="painel painel-faixa destaque-coruja redacao-card" href="#/enem/redacao">
+        <span className="sobretitulo">Redação · até 1.000 pontos</span>
+        <strong className="titulo-modulo pequeno">Treino de redação com a Coruja</strong>
+        <span>8 temas no formato do ENEM. Escreva, e a Coruja corrige nas 5 competências e mostra o que fazer para subir a nota.</span>
+      </a>
+
       {DISCIPLINAS_ENEM.map((d) => (
         <section key={d.id} aria-labelledby={`d-${d.id}`} className="disciplina-enem">
           <h2 id={`d-${d.id}`} className="titulo-secao">{d.nome}</h2>
