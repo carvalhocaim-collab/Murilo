@@ -16,6 +16,9 @@ import { Licao } from './telas/Licao';
 import { Metodo } from './telas/Metodo';
 import { Modulo, NaoEncontrado } from './telas/Modulo';
 import { PessoaTela, Relacoes } from './telas/Relacoes';
+import { AulaPsicologia, TrilhaPsicologia } from './telas/RelacoesPsicologia';
+import { MeConhecer } from './telas/MeConhecer';
+import { Capacidades, HabilidadeTela, TesteCapacidade } from './telas/Capacidades';
 import { Personagens, PersonagemTela } from './telas/Personagens';
 import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
@@ -128,8 +131,16 @@ export function App() {
       tela = <Marcos area={arg} key={arg ?? 'todas'} />;
       ativa = 'mundo';
       break;
+    case 'capacidades':
+      tela = !arg ? <Capacidades />
+        : partes[2] === 'teste' ? <TesteCapacidade area={arg} key={`${arg}-teste`} />
+          : <HabilidadeTela area={arg} habilidade={partes[2]} key={`${arg}-${partes[2]}`} />;
+      break;
     case 'relacoes':
-      tela = <Relacoes />;
+      tela =
+        arg === 'aprender' ? (partes[2] ? <AulaPsicologia id={partes[2]} key={partes[2]} /> : <TrilhaPsicologia />)
+          : arg === 'eu' ? <MeConhecer />
+            : <Relacoes />;
       break;
     case 'pessoa':
       tela = <PessoaTela id={arg} key={arg} />;

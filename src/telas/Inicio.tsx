@@ -3,6 +3,7 @@ import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Templo } from '../componentes/Templo';
 import { areaPorId } from '../conteudo/biblioteca';
 import { aulaSugerida } from './Aula';
+import { HojeRelacoes } from './Relacoes';
 import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
 import {
@@ -127,6 +128,8 @@ export function Inicio() {
           </section>
         )}
 
+        <HojeRelacoes />
+
         <section className="painel" aria-labelledby="semanas">
           <span className="sobretitulo" id="semanas">
             Dias de estudo por semana
@@ -163,6 +166,12 @@ export function Inicio() {
             {firmes} de {cartoes.length} cartões da trilha firmes · {estudadosTrilha} estudados
           </p>
         </section>
+
+        <a className="painel painel-faixa destaque-aulas" href="#/capacidades">
+          <span className="sobretitulo">Capacidades · matemática e português</span>
+          <strong className="titulo-modulo pequeno">Mapa de capacidades</strong>
+          <span>Descubra em que degrau você está em matemática básica e em ortografia, treine o próximo e acompanhe a sua evolução.</span>
+        </a>
 
         <a className="painel painel-faixa destaque-aulas" href="#/enem">
           <span className="sobretitulo">ENEM · Ciências Humanas</span>

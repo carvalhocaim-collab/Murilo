@@ -14,27 +14,37 @@
     {
       "nome": "Inconsciente",
       "explicacao": "Boa parte da vida mental é inconsciente: desejos, medos e lembranças que não acessamos diretamente, mas que influenciam o que fazemos, sentimos e sonhamos. O eu “não é senhor em sua própria casa”.",
-      "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado."
+      "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado.",
+      "selo": "media",
+      "seloNota": "Que boa parte da mente funciona sem consciência é aceito hoje. O inconsciente de Freud, cheio de desejos recalcados, não tem o mesmo apoio."
     },
     {
       "nome": "Id, ego e superego",
       "explicacao": "O id é a parte mais primitiva, de impulsos que buscam prazer imediato; o superego é a consciência moral, formada pelas proibições dos pais e da sociedade; o ego tenta conciliar os dois com a realidade.",
-      "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego)."
+      "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego).",
+      "selo": "fraca",
+      "seloNota": "Metáfora útil para conversar, mas não pode ser testada como teoria."
     },
     {
       "nome": "Recalque e mecanismos de defesa",
       "explicacao": "O recalque (repressão) afasta da consciência ideias e desejos insuportáveis. Há outros mecanismos de defesa, como a projeção (atribuir aos outros o que é seu) e a racionalização.",
-      "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção)."
+      "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção).",
+      "selo": "fraca",
+      "seloNota": "Alguns mecanismos, como a racionalização, aparecem em estudos. O recalque de lembranças traumáticas é muito discutido e pouco confirmado."
     },
     {
       "nome": "Sonhos e atos falhos",
       "explicacao": "Os sonhos são “a via régia para o inconsciente”: realizam desejos de forma disfarçada. Esquecimentos, lapsos e trocas de palavras (atos falhos) também revelam o inconsciente.",
-      "exemplo": "Trocar o nome do namorado atual pelo do ex."
+      "exemplo": "Trocar o nome do namorado atual pelo do ex.",
+      "selo": "fraca",
+      "seloNota": "Não há boa evidência de que sonhos realizem desejos disfarçados, nem de que lapsos revelem desejos escondidos."
     },
     {
       "nome": "Mal-estar na civilização",
       "explicacao": "A civilização exige que os indivíduos renunciem a parte de seus impulsos sexuais e agressivos. Isso torna possível a vida em comum, mas produz sofrimento e culpa.",
-      "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico."
+      "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico.",
+      "selo": "reflexao",
+      "seloNota": "Ensaio sobre cultura e sociedade, não pesquisa."
     }
   ],
   "argumento": {

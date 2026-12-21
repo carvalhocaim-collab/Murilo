@@ -14,22 +14,30 @@
     {
       "nome": "Vontade de sentido",
       "explicacao": "A motivação mais básica do ser humano não seria o prazer (Freud) nem o poder (Adler), mas a busca de sentido para a própria vida.",
-      "exemplo": "Pessoas que aguentam trabalhos difíceis porque sabem para quem ou para que estão fazendo aquilo."
+      "exemplo": "Pessoas que aguentam trabalhos difíceis porque sabem para quem ou para que estão fazendo aquilo.",
+      "selo": "media",
+      "seloNota": "Ter sentido na vida está ligado a mais bem-estar em muitos estudos (Steger), mas são correlações."
     },
     {
       "nome": "A última das liberdades",
       "explicacao": "Mesmo nas piores condições, resta a liberdade de escolher a atitude diante do que acontece. “Tudo pode ser tirado de uma pessoa, exceto uma coisa: a última das liberdades humanas.”",
-      "exemplo": "Prisioneiros que dividiam seu último pedaço de pão com outros nos campos."
+      "exemplo": "Prisioneiros que dividiam seu último pedaço de pão com outros nos campos.",
+      "selo": "reflexao",
+      "seloNota": "Tese filosófica e testemunho pessoal, não pesquisa."
     },
     {
       "nome": "Três caminhos para o sentido",
       "explicacao": "O sentido pode ser encontrado criando uma obra ou fazendo algo (valores criativos), vivendo algo ou amando alguém (valores vivenciais) e assumindo uma atitude diante do sofrimento inevitável (valores de atitude).",
-      "exemplo": "No campo, Frankl se mantinha conversando mentalmente com a esposa e imaginando-se dando palestras sobre o que vivia."
+      "exemplo": "No campo, Frankl se mantinha conversando mentalmente com a esposa e imaginando-se dando palestras sobre o que vivia.",
+      "selo": "reflexao",
+      "seloNota": "Proposta filosófica e clínica, pouco testada."
     },
     {
       "nome": "Vazio existencial",
       "explicacao": "A sensação de falta de sentido, comum nas sociedades de abundância, que se manifesta em tédio, apatia e às vezes em vícios e agressividade.",
-      "exemplo": "Ter tudo e não saber para que acordar."
+      "exemplo": "Ter tudo e não saber para que acordar.",
+      "selo": "fraca",
+      "seloNota": "Descrição clínica; há poucos estudos sobre ela."
     }
   ],
   "argumento": {

@@ -14,27 +14,37 @@
     {
       "nome": "Fluxo de consciência",
       "explicacao": "A consciência não é feita de pedaços separados, como elos de uma corrente, mas é um rio ou fluxo contínuo, sempre mudando, pessoal e seletivo.",
-      "exemplo": "Enquanto lê isto, você também sente o corpo, ouve sons e lembra de outras coisas, tudo misturado num fluxo."
+      "exemplo": "Enquanto lê isto, você também sente o corpo, ouve sons e lembra de outras coisas, tudo misturado num fluxo.",
+      "selo": "reflexao",
+      "seloNota": "Descrição feita por introspecção. Ajuda a pensar, mas não é uma hipótese testada."
     },
     {
       "nome": "Hábito",
       "explicacao": "O hábito é “o enorme volante da sociedade”: torna as ações automáticas, poupa esforço e define o caráter. Por isso é preciso tornar automáticas, o quanto antes, o maior número possível de ações úteis.",
-      "exemplo": "Estudar sempre no mesmo horário até que sentar para estudar não exija mais decisão."
+      "exemplo": "Estudar sempre no mesmo horário até que sentar para estudar não exija mais decisão.",
+      "selo": "forte",
+      "seloNota": "Pesquisas recentes confirmam: boa parte do que fazemos no dia a dia é hábito, disparado pelo contexto (Wood e Neal, 2007)."
     },
     {
       "nome": "Teoria James-Lange da emoção",
       "explicacao": "Normalmente achamos que vemos o urso, sentimos medo e corremos. James inverte: percebemos o urso, o corpo reage (coração acelera, corremos), e a emoção é a sensação dessas mudanças corporais.",
-      "exemplo": "“Não choramos porque estamos tristes; ficamos tristes porque choramos” (formulação simplificada da ideia)."
+      "exemplo": "“Não choramos porque estamos tristes; ficamos tristes porque choramos” (formulação simplificada da ideia).",
+      "selo": "media",
+      "seloNota": "O corpo influencia a emoção, mas pouco. Hoje se vê a emoção como corpo e interpretação juntos (por exemplo, Schachter e Singer; Barrett)."
     },
     {
       "nome": "Pragmatismo",
       "explicacao": "O significado e a verdade de uma ideia se medem pelas suas consequências práticas na experiência: que diferença faz, na vida, ela ser verdadeira?",
-      "exemplo": "Duas teorias que não mudam nada no que esperamos observar são, na prática, a mesma teoria."
+      "exemplo": "Duas teorias que não mudam nada no que esperamos observar são, na prática, a mesma teoria.",
+      "selo": "reflexao",
+      "seloNota": "Posição filosófica sobre a verdade, não pesquisa."
     },
     {
       "nome": "Atenção",
       "explicacao": "“Minha experiência é aquilo a que concordo em prestar atenção.” A atenção seleciona o que entra na consciência e, por isso, molda a vida.",
-      "exemplo": "Duas pessoas no mesmo passeio voltam com lembranças diferentes conforme o que olharam."
+      "exemplo": "Duas pessoas no mesmo passeio voltam com lembranças diferentes conforme o que olharam.",
+      "selo": "forte",
+      "seloNota": "A atenção seletiva e limitada é um dos achados mais sólidos da psicologia cognitiva."
     }
   ],
   "argumento": {

@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
+import { LegendaSelos, Selo } from '../componentes/Selo';
 import { Escrita } from '../componentes/Escrita';
 import { useEstado } from '../dados/estado';
 import { firme } from '../dados/srs';
@@ -177,9 +178,15 @@ export function AulaTela({ id }: { id: string }) {
                   <h3>{c.nome}</h3>
                   <p className="texto-leitura">{c.explicacao}</p>
                   <p className="exemplo"><strong>Exemplo:</strong> {c.exemplo}</p>
+                  {c.selo && (
+                    <p className="nota-selo">
+                      <Selo selo={c.selo} /> <span>{c.seloNota}</span>
+                    </p>
+                  )}
                 </div>
               ))}
             </div>
+            {a.conceitos.some((c) => c.selo) && <LegendaSelos />}
           </section>
 
           <section className="painel" aria-labelledby="argumento">
