@@ -19,6 +19,7 @@ import {
 } from '../dados/superCoruja';
 import type { Pessoa } from '../dados/relacoes';
 import { usePessoas } from './Relacoes';
+import { avisos, noAndroid, type EstadoAvisos } from '../dados/nativo';
 import { TextoCoruja } from './CorujaTela';
 
 type Fala = { papel: 'eu' | 'coruja'; texto: string; acoes?: Acao[]; consultou?: string[] };
@@ -223,6 +224,8 @@ export function Assistente() {
         </a>
       </nav>
 
+      <AvisosWhatsApp />
+
       {ia === undefined && <p className="coruja-pensando" role="status">Procurando a IA…</p>}
       {ia === null && (
         <p className="nota-lateral aviso-ia">A Super Coruja usa IA: funciona dentro do Claude ou com a sua chave da Anthropic, guardada em <a href="#/ajustes">Ajustes</a>.</p>
@@ -296,5 +299,60 @@ export function Assistente() {
         Nada é guardado ou enviado sem você tocar no botão.
       </p>
     </div>
+  );
+}
+
+/** Ligar os avisos do WhatsApp (só no app Android). No navegador, explica como funciona. */
+function AvisosWhatsApp() {
+  const android = noAndroid();
+  const [e, setE] = useState<EstadoAvisos | null>(null);
+  const [erro, setErro] = useState('');
+  useEffect(() => {
+    if (!android) return;
+    const ler = () => avisos.estado().then(setE).catch(() => setErro('Esta versão do app ainda não tem os avisos.'));
+    ler();
+    // volta das configurações do Android: confere de novo
+    const f = () => { if (document.visibilityState === 'visible') ler(); };
+    document.addEventListener('visibilitychange', f);
+    return () => document.removeEventListener('visibilitychange', f);
+  }, [android]);
+
+  if (!android) {
+    return (
+      <details className="perguntas avisos-whatsapp">
+        <summary>Avisos do WhatsApp (no app Android)</summary>
+        <p className="aviso-pequeno">
+          No app Android do Rascunho, a Coruja pode ler as notificações do WhatsApp. Quando chega mensagem de alguém que tem ficha em Relações, ela mostra um aviso;
+          tocar abre Responder com a Coruja já com a mensagem. Ela nunca responde sozinha. No navegador, use Compartilhar ou cole a mensagem.
+        </p>
+      </details>
+    );
+  }
+  if (erro) return <p className="aviso-pequeno">{erro}</p>;
+  if (!e) return null;
+  const pronto = e.podeLer && e.ligado;
+  return (
+    <section className="painel avisos-whatsapp" aria-labelledby="t-avisos">
+      <h2 id="t-avisos" className="sobretitulo">Avisos do WhatsApp {pronto ? '· ligados' : ''}</h2>
+      <p className="aviso-pequeno">
+        Quando chegar mensagem de alguém com ficha, a Coruja avisa; tocar no aviso abre as sugestões de resposta. Ela só lê as notificações do WhatsApp,
+        só de quem tem ficha, e não guarda nem responde nada sozinha.
+      </p>
+      {!e.podeLer ? (
+        <>
+          <p>1. Permita que o Rascunho leia as notificações. Na tela que abrir, toque em <strong>Rascunho</strong> e em Permitir.</p>
+          <button type="button" className="botao" onClick={() => avisos.abrirPermissao()}>Abrir permissão do Android</button>
+        </>
+      ) : (
+        <div className="coruja-acoes">
+          <label className="interruptor-voz">
+            <input type="checkbox" checked={e.ligado} onChange={async (x) => setE(await avisos.ligar(x.target.checked))} />
+            Avisar quando chegar mensagem de alguém com ficha
+          </label>
+          {e.ligado && !e.podeAvisar && <p className="aviso-pequeno">Falta permitir que o app mostre avisos (Configurações do Android → Apps → Rascunho → Notificações).</p>}
+          <button type="button" className="link-botao" onClick={() => avisos.abrirPermissao()}>Tirar a permissão</button>
+        </div>
+      )}
+    </section>
   );
 }
