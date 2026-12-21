@@ -8,6 +8,7 @@ import { NaoEncontrado } from './Modulo';
 import { aulas, marcos, paises, pessoas } from '../conteudo';
 import { aulaSugerida, aulasDaArea, AulasDaFicha } from './Aula';
 import { Templo } from '../componentes/Templo';
+import { Capa, Retrato, retratoDaFicha } from '../componentes/Imagens';
 import { COMO_SUBIR, ESCRITA_AUTORIA, ESCRITA_CRITICA, aulasDe, degrauAtual, escadaDaArea, moduloDaArea } from '../dados/escada';
 
 /** A escada de 5 níveis de uma área, calculada com os cartões e os textos já guardados. */
@@ -135,15 +136,20 @@ function LinhaLivro({ l }: { l: Livro }) {
   const { leituras } = useEstado();
   const e = leituras.get(l.id)?.estado;
   return (
-    <li className={`livro ${e ? `livro-${e}` : ''}`}>
-      <a href={`#/livro/${l.id}`} className="livro-titulo">
-        {l.titulo}
+    <li className={`livro livro-com-capa ${e ? `livro-${e}` : ''}`}>
+      <a href={`#/livro/${l.id}`} className="livro-capa-link" tabIndex={-1} aria-hidden="true">
+        <Capa id={l.id} titulo={l.titulo} autor={l.autor} />
       </a>
-      <span className="livro-autor">
-        {l.autor} · {l.edicao}
-      </span>
-      <span className="livro-porque">{l.porque}</span>
-      <SituacaoLivro id={l.id} />
+      <div className="livro-corpo">
+        <a href={`#/livro/${l.id}`} className="livro-titulo">
+          {l.titulo}
+        </a>
+        <span className="livro-autor">
+          {l.autor} · {l.edicao}
+        </span>
+        <span className="livro-porque">{l.porque}</span>
+        <SituacaoLivro id={l.id} />
+      </div>
     </li>
   );
 }
@@ -345,6 +351,7 @@ export function AreaBiblioteca({ id }: { id: string }) {
         {a.pensadores.map((p) => (
           <details key={p.id} className="ficha">
             <summary>{p.nome}</summary>
+            <Retrato chave={retratoDaFicha(p.id)} nome={p.nome} />
             <p className="texto-leitura">{p.biografia}</p>
             <AulasDaFicha ficha={p.id} />
             {p.ideia && (
@@ -447,14 +454,17 @@ export function LivroTela({ id }: { id: string }) {
   return (
     <div className="pagina estreita">
       <a href={`#/biblioteca/${l.area.id}`} className="voltar">‹ {l.area.nome}</a>
-      <header className="cabeca-pagina">
-        <span className="sobretitulo">
-          {l.area.nome} · Nível {l.nivel} · {NIVEIS[l.nivel - 1].nome}
-        </span>
-        <h1>{l.titulo}</h1>
-        <p className="subtitulo">
-          {l.autor} · {l.edicao}
-        </p>
+      <header className="cabeca-pagina cabeca-com-imagem">
+        <Capa id={l.id} titulo={l.titulo} autor={l.autor} tamanho="grande" />
+        <div>
+          <span className="sobretitulo">
+            {l.area.nome} · Nível {l.nivel} · {NIVEIS[l.nivel - 1].nome}
+          </span>
+          <h1>{l.titulo}</h1>
+          <p className="subtitulo">
+            {l.autor} · {l.edicao}
+          </p>
+        </div>
       </header>
       <section className="painel">
         <p className="texto-leitura">{l.porque}</p>

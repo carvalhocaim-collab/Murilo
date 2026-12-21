@@ -11,6 +11,7 @@ import { moduloAtual, nivelAtual, situacaoModulo } from '../dados/srs';
 import { EscadaArea, useEscadaDaArea } from './Biblioteca';
 import { PainelArea, useFirmesCap } from './Capacidades';
 import { NaoEncontrado } from './Modulo';
+import { Retrato, retratoDaAula } from '../componentes/Imagens';
 
 export function useAtividade(): Atividade {
   const { revisoes, escritas } = useEstado();
@@ -137,9 +138,12 @@ function LinhaAula({ a, n }: { a: Aula; n: number }) {
   return (
     <li className={`aula-trilha aula-${estado}`}>
       <span className="num" aria-hidden="true">{estado === 'feita' ? '✓' : n}</span>
-      <a href={`#/aula/${a.id}`}>
+      <a href={`#/aula/${a.id}`} className="aula-trilha-link">
+        <Retrato chave={retratoDaAula(a)} nome={a.nome} tamanho="pequeno" />
+        <span className="aula-trilha-texto">
         <strong>{a.nome}</strong>
         <span className="nota-lateral">{a.pergunta}</span>
+        </span>
       </a>
       <span className="nota-lateral">{estado === 'nova' ? 'nova' : `${feitos}/${a.cartoes.length}`}</span>
     </li>

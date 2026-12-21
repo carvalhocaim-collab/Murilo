@@ -1,3 +1,4 @@
+import { Retrato, pessoaDoRetrato, retratoDaAula } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
@@ -101,6 +102,7 @@ function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean 
   return (
     <a href={`#/aula/${a.id}`} className="marco">
       <span className="marco-ano">{ano(a.ano)}</span>
+      <Retrato chave={retratoDaAula(a)} nome={a.nome} tamanho="pequeno" />
       <span className="marco-corpo">
         <strong>{a.nome}</strong>
         <span className="marco-pergunta">{a.pergunta}</span>
@@ -129,6 +131,7 @@ export function AulaTela({ id }: { id: string }) {
     <div className="pagina estreita">
       <a href={`#/aulas/${a.area}`} className="voltar">‹ Linha do tempo</a>
       <header className="cabeca-pagina">
+        <Retrato chave={retratoDaAula(a)} nome={a.tema ? (pessoaDoRetrato(retratoDaAula(a)) ?? a.nome) : a.nome} />
         <span className="sobretitulo">
           Aula {pos + 1} de {lista.length} · {area?.nome ?? a.area}
         </span>

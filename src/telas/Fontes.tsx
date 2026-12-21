@@ -1,3 +1,4 @@
+import { creditosRetratos } from '../componentes/Imagens';
 import { CORRECOES, FONTES, LIMITES, REVISAO } from '../conteudo/revisao';
 
 export function Fontes() {
@@ -36,6 +37,24 @@ export function Fontes() {
         <h2 className="sobretitulo">Limites desta revisão</h2>
         <p>{LIMITES}</p>
         <p><a href="#/coruja" className="botao-secundario">Perguntar à Coruja</a></p>
+      </section>
+
+      <section className="painel" aria-labelledby="t-imagens">
+        <h2 id="t-imagens" className="sobretitulo">Imagens</h2>
+        <p>
+          Os retratos vêm do Wikimedia Commons, só com licenças livres (domínio público ou Creative Commons), e cada um leva o crédito do autor.
+          As capas vêm da Open Library e servem para reconhecer o livro; quando não há capa da edição em português, aparece a de outra edição.
+        </p>
+        {creditosRetratos().length > 0 && (
+          <details className="perguntas">
+            <summary>Créditos dos {creditosRetratos().length} retratos</summary>
+            <ul className="lista">
+              {creditosRetratos().map(([k, r]) => (
+                <li key={k}>{r.nome}: <a href={r.fonte}>{r.autor}</a>, {r.licenca}</li>
+              ))}
+            </ul>
+          </details>
+        )}
       </section>
     </div>
   );

@@ -1,3 +1,4 @@
+import { Retrato } from '../componentes/Imagens';
 import { useState } from 'react';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { AvisoConferido } from '../componentes/AvisoConferido';
@@ -74,6 +75,7 @@ export function CartoesPessoas({ lista }: { lista: Pessoa[] }) {
       {lista.map((p) => (
         <li key={p.id}>
           <a href={`#/personagem/${p.id}`} className="cartao-pessoa">
+            <Retrato chave={`pessoa-${p.id}`} nome={p.nome} tamanho="pequeno" />
             <span className="sobretitulo">{p.vida}</span>
             <strong>{p.nome}</strong>
             <span>{p.papel}</span>

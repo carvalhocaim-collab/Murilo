@@ -1420,3 +1420,29 @@ input[type='text'] {
 .aula-trilha.aula-feita .num { background: var(--terracota); color: #fff; border-color: var(--terracota); }
 .aula-trilha.aula-comecada .num { border-color: var(--terracota); color: var(--terracota); }
 .aula-trilha a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--texto); }
+
+/* Retratos e capas */
+.retrato { margin: 0 0 12px; }
+.retrato img { display: block; object-fit: cover; background: var(--superficie-2); border: 1px solid var(--borda); }
+.retrato-medio img { width: 132px; height: 164px; }
+.retrato-pequeno { margin: 0; flex: none; }
+.retrato-pequeno img { width: 44px; height: 54px; }
+.retrato figcaption { font-size: .75rem; color: var(--suave); margin-top: 4px; max-width: 260px; line-height: 1.3; }
+.retrato figcaption a { color: inherit; }
+.cartao-pessoa .retrato-pequeno { float: right; margin-left: 10px; }
+.marco .retrato-pequeno { align-self: center; }
+.aula-trilha-link { display: flex !important; flex-direction: row !important; gap: 10px; align-items: center; }
+.aula-trilha-texto { display: flex; flex-direction: column; gap: 2px; }
+.capa { margin: 0; flex: none; }
+.capa img { display: block; object-fit: cover; background: var(--superficie-2); border: 1px solid var(--borda); box-shadow: 0 2px 6px rgb(0 0 0 / .15); }
+.capa-pequeno img, .capa-pequeno.capa-vazia { width: 64px; height: 96px; }
+.capa-grande img, .capa-grande.capa-vazia { width: 140px; height: 210px; }
+.capa figcaption { font-size: .75rem; color: var(--suave); margin-top: 6px; max-width: 160px; line-height: 1.3; }
+.capa-vazia { display: flex; flex-direction: column; justify-content: space-between; padding: 6px; background: var(--escuro-pedra); color: var(--escuro-texto); font-family: var(--fonte-titulo); font-size: .7rem; line-height: 1.1; overflow: hidden; border: 1px solid var(--borda); }
+.capa-grande.capa-vazia { font-size: 1rem; padding: 12px; }
+.capa-vazia small { font-family: var(--fonte-texto); font-size: .6rem; opacity: .8; }
+.capa-grande.capa-vazia small { font-size: .8rem; }
+.livro-com-capa { display: flex !important; flex-direction: row !important; gap: 14px; align-items: flex-start; }
+.livro-corpo { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.livro-capa-link { flex: none; }
+.cabeca-com-imagem { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
