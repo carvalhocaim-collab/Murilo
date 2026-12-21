@@ -34,8 +34,10 @@ const json = async (url) => (await pedir(url)).json();
 async function baixar(url, destino) {
   writeFileSync(destino, Buffer.from(await (await pedir(url)).arrayBuffer()));
 }
-const semTags = (s = '') => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const LIVRE = /public domain|domínio público|^pd|cc0|cc[- ]by|gfdl|attribution|free art/i;
+const ENTIDADES = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
+const semTags = (s = '') =>
+  s.replace(/<[^>]+>/g, '').replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, e) => ENTIDADES[e]).replace(/\s+/g, ' ').trim();
+const LIVRE = /public domain|no restrictions|domínio público|^pd|cc0|cc[- ]by|gfdl|attribution|free art/i;
 
 // Retratos em lote: 50 artigos por pedido à Wikipedia e 50 arquivos por pedido ao Commons.
 async function retratos(alvos) {
@@ -84,6 +86,7 @@ async function retratos(alvos) {
       await baixar(inf.thumburl, join(pasta, 'pessoas', nome));
       out.pessoas[chave] = { arquivo: nome, nome: im.nome, autor: semTags(md.Artist?.value).slice(0, 160) || 'desconhecido', licenca, fonte: inf.descriptionurl };
       rel[chave] = 'ok';
+      guardar();
     } catch (e) { rel[chave] = `erro: ${e.message}`; }
     await espera(1200);
   }
@@ -114,14 +117,17 @@ async function capa(livro) {
   return 'ok';
 }
 
+const guardar = () => writeFileSync(saida, JSON.stringify(out, null, 1) + '\n');
 const relatorio = { pessoas: {}, livros: {} };
-relatorio.pessoas = await retratos(Object.entries(RETRATOS));
+// --so-capas ou --so-retratos para rodar só uma parte.
+const so = process.argv.find((x) => x.startsWith('--so-'));
+if (so !== '--so-capas') relatorio.pessoas = await retratos(Object.entries(RETRATOS));
 const biblioteca = JSON.parse(readFileSync(join(raiz, 'src/conteudo/biblioteca.json'), 'utf8'));
-for (const l of biblioteca.areas.flatMap((a) => a.leituras)) {
-  try { relatorio.livros[l.id] = await capa(l); } catch (e) { relatorio.livros[l.id] = `erro: ${e.message}`; }
+for (const l of so === '--so-retratos' ? [] : biblioteca.areas.flatMap((a) => a.leituras)) {
+  try { relatorio.livros[l.id] = await capa(l); if (relatorio.livros[l.id] === 'ok') guardar(); } catch (e) { relatorio.livros[l.id] = `erro: ${e.message}`; }
   await espera(1000);
 }
 writeFileSync(saida, JSON.stringify(out, null, 1) + '\n');
 const conta = (o) => Object.values(o).filter((v) => v === 'ok' || v === 'já tinha').length;
-console.log(`Retratos: ${conta(relatorio.pessoas)} de ${Object.keys(RETRATOS).length}. Capas: ${conta(relatorio.livros)} de ${Object.keys(relatorio.livros).length}.`);
+console.log(`Retratos: ${conta(relatorio.pessoas)} de ${Object.keys(relatorio.pessoas).length}. Capas: ${conta(relatorio.livros)} de ${Object.keys(relatorio.livros).length}.`);
 for (const [k, v] of Object.entries({ ...relatorio.pessoas, ...relatorio.livros })) if (v !== 'ok' && v !== 'já tinha') console.log(`  ${k}: ${v}`);

@@ -1541,3 +1541,10 @@ input[type='text'] {
 .lembrete-pausa .acoes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 @media (max-width: 860px) { .lembrete-pausa { left: 12px; right: 76px; bottom: calc(78px + env(safe-area-inset-bottom, 0px)); } }
 .antes-de-dormir p { margin: 6px 0; }
+
+/* Linha do tempo com retrato: ano, retrato e texto lado a lado */
+.marco:has(> .retrato-pequeno) { grid-template-columns: 78px 44px minmax(0, 1fr); }
+@media (max-width: 640px) {
+  .marco:has(> .retrato-pequeno) { grid-template-columns: 44px minmax(0, 1fr); }
+  .marco:has(> .retrato-pequeno) .marco-ano { grid-column: 1 / -1; }
+}

@@ -50,6 +50,768 @@
   "richard-feynman": "feynman",
   "carl-sagan": "sagan"
  },
- "pessoas": {},
- "livros": {}
+ "pessoas": {
+  "sagan": {
+   "arquivo": "sagan.jpg",
+   "nome": "Carl Sagan",
+   "autor": "NASA/JPL",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG"
+  },
+  "erikson": {
+   "arquivo": "erikson.jpg",
+   "nome": "Erik Erikson",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Erik_Erikson.jpg"
+  },
+  "florestan": {
+   "arquivo": "florestan.jpg",
+   "nome": "Florestan Fernandes",
+   "autor": "Biblioteca Digital Curt Nimuendajú",
+   "licenca": "CC BY 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Florestan_Fernandes_(cropped).jpg"
+  },
+  "pessoa-tiradentes": {
+   "arquivo": "pessoa-tiradentes.jpg",
+   "nome": "Tiradentes",
+   "autor": "José Wasth Rodrigues",
+   "licenca": "CC0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Alferes_Tiradentes_01.jpg"
+  },
+  "galileu": {
+   "arquivo": "galileu.jpg",
+   "nome": "Galileo Galilei",
+   "autor": "Justus Sustermans",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff"
+  },
+  "darwin": {
+   "arquivo": "darwin.jpg",
+   "nome": "Charles Darwin",
+   "autor": "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull & Fox) [3] derivative work: Beao",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+  },
+  "curie": {
+   "arquivo": "curie.jpg",
+   "nome": "Marie Curie",
+   "autor": "Henri Manuel",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+  },
+  "kuhn": {
+   "arquivo": "kuhn.jpg",
+   "nome": "Thomas Kuhn",
+   "autor": "Bob Bielk",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Thomas_Kuhn_(1977)_(cropped).jpg"
+  },
+  "smith": {
+   "arquivo": "smith.jpg",
+   "nome": "Adam Smith",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg"
+  },
+  "keynes": {
+   "arquivo": "keynes.jpg",
+   "nome": "John Maynard Keynes",
+   "autor": "Unknown, dedicated to Bettmann Archive",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg"
+  },
+  "hayek": {
+   "arquivo": "hayek.jpg",
+   "nome": "Friedrich Hayek",
+   "autor": "The original uploader was DickClarkMises at English Wikipedia.",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg"
+  },
+  "furtado": {
+   "arquivo": "furtado.jpg",
+   "nome": "Celso Furtado",
+   "autor": "UnknownUnknown",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Celso_Furtado.tif"
+  },
+  "sen": {
+   "arquivo": "sen.jpg",
+   "nome": "Amartya Sen",
+   "autor": "Amartya_Sen_20071128_cologne.jpg: Elke Wetzig (Elya) derivative work: ChaudhryAzan (talk)",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Amartya_Sen_20071128_cologne_cropped.jpg"
+  },
+  "ostrom": {
+   "arquivo": "ostrom.jpg",
+   "nome": "Elinor Ostrom",
+   "autor": "Holger Motzkau",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg"
+  },
+  "socrates": {
+   "arquivo": "socrates.jpg",
+   "nome": "Socrates",
+   "autor": "Copy of Lysippos (?)",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+  },
+  "platao": {
+   "arquivo": "platao.png",
+   "nome": "Plato",
+   "autor": "Marie-Lan Nguyen",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"
+  },
+  "aristoteles": {
+   "arquivo": "aristoteles.jpg",
+   "nome": "Aristotle",
+   "autor": "After Lysippos",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+  },
+  "epicteto": {
+   "arquivo": "epicteto.jpg",
+   "nome": "Epictetus",
+   "autor": "William Sonmans / Michael Burghers",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg"
+  },
+  "seneca": {
+   "arquivo": "seneca.jpg",
+   "nome": "Seneca the Younger",
+   "autor": "Calidius",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg"
+  },
+  "hume": {
+   "arquivo": "hume.jpg",
+   "nome": "David Hume",
+   "autor": "Allan Ramsay",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg"
+  },
+  "kant": {
+   "arquivo": "kant.jpg",
+   "nome": "Immanuel Kant",
+   "autor": "Johann Gottlieb Becker (1720-1782)",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg"
+  },
+  "nietzsche": {
+   "arquivo": "nietzsche.jpg",
+   "nome": "Friedrich Nietzsche",
+   "autor": "Friedrich Hermann Hartmann",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg"
+  },
+  "camus": {
+   "arquivo": "camus.jpg",
+   "nome": "Albert Camus",
+   "autor": "Photograph by United Press International",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"
+  },
+  "beauvoir": {
+   "arquivo": "beauvoir.jpg",
+   "nome": "Simone de Beauvoir",
+   "autor": "Moshe Milner",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg"
+  },
+  "herodoto": {
+   "arquivo": "herodoto.jpg",
+   "nome": "Herodotus",
+   "autor": "desconhecido",
+   "licenca": "CC0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"
+  },
+  "tucidides": {
+   "arquivo": "tucidides.jpg",
+   "nome": "Thucydides",
+   "autor": "user:shakko",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Thucydides_pushkin01.jpg"
+  },
+  "bloch": {
+   "arquivo": "bloch.jpg",
+   "nome": "Marc Bloch",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Marc_Bloch_(1886%E2%80%931944).jpg"
+  },
+  "braudel": {
+   "arquivo": "braudel.jpg",
+   "nome": "Fernand Braudel",
+   "autor": "Wikimedia Commons / Mu",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Plaque_Fernand_Braudel,_59_rue_Brillat-Savarin,_Paris_13.jpg"
+  },
+  "thompson": {
+   "arquivo": "thompson.jpg",
+   "nome": "E. P. Thompson",
+   "autor": "Kim Traynor",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:E_P_Thompson_at_1980_protest_rally_(cropped).JPG"
+  },
+  "ginzburg": {
+   "arquivo": "ginzburg.jpg",
+   "nome": "Carlo Ginzburg",
+   "autor": "Claude TRUONG-NGOC",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Carlo_Ginzburg_par_Claude_Truong-Ngoc_mars_2013.jpg"
+  },
+  "sergio-buarque": {
+   "arquivo": "sergio-buarque.jpg",
+   "nome": "Sérgio Buarque de Holanda",
+   "autor": "UnknownUnknown",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A9rgio_Buarque_de_Holanda_(1957).tif"
+  },
+  "maquiavel": {
+   "arquivo": "maquiavel.jpg",
+   "nome": "Niccolò Machiavelli",
+   "autor": "Santi di Tito",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg"
+  },
+  "hobbes": {
+   "arquivo": "hobbes.jpg",
+   "nome": "Thomas Hobbes",
+   "autor": "John Michael Wright",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg"
+  },
+  "locke": {
+   "arquivo": "locke.jpg",
+   "nome": "John Locke",
+   "autor": "Godfrey Kneller",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg"
+  },
+  "rousseau": {
+   "arquivo": "rousseau.jpg",
+   "nome": "Jean-Jacques Rousseau",
+   "autor": "Maurice Quentin de La Tour (Life time: 1788)",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"
+  },
+  "tocqueville": {
+   "arquivo": "tocqueville.jpg",
+   "nome": "Alexis de Tocqueville",
+   "autor": "Théodore Chassériau",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alexis_de_Tocqueville.jpg"
+  },
+  "arendt": {
+   "arquivo": "arendt.jpg",
+   "nome": "Hannah Arendt",
+   "autor": "Barbara Niggl Radloff",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg"
+  },
+  "rawls": {
+   "arquivo": "rawls.jpg",
+   "nome": "John Rawls",
+   "autor": "Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was uncredited on the original dust jacket,",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg"
+  },
+  "james": {
+   "arquivo": "james.jpg",
+   "nome": "William James",
+   "autor": "Notman Studios (photographer)",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg"
+  },
+  "freud": {
+   "arquivo": "freud.jpg",
+   "nome": "Sigmund Freud",
+   "autor": "Max Halberstadt",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg"
+  },
+  "skinner": {
+   "arquivo": "skinner.jpg",
+   "nome": "B. F. Skinner",
+   "autor": "Silly rabbit",
+   "licenca": "CC BY 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg"
+  },
+  "piaget": {
+   "arquivo": "piaget.jpg",
+   "nome": "Jean Piaget",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "PDM-owner",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Standard_Jean_Piaget.jpg"
+  },
+  "frankl": {
+   "arquivo": "frankl.jpg",
+   "nome": "Viktor Frankl",
+   "autor": "Prof. Dr. Franz Vesely",
+   "licenca": "CC BY-SA 3.0 de",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg"
+  },
+  "kahneman": {
+   "arquivo": "kahneman.jpg",
+   "nome": "Daniel Kahneman",
+   "autor": "nrkbeta",
+   "licenca": "CC BY-SA 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg"
+  },
+  "barrett": {
+   "arquivo": "barrett.jpg",
+   "nome": "Lisa Feldman Barrett",
+   "autor": "Max Lonzanida",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Lisa_Feldman_Barrett_(cropped).jpg"
+  },
+  "baumeister": {
+   "arquivo": "baumeister.jpg",
+   "nome": "Roy Baumeister",
+   "autor": "ZURICH.MINDS",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Roy_Baumeister.jpg"
+  },
+  "gigerenzer": {
+   "arquivo": "gigerenzer.jpg",
+   "nome": "Gerd Gigerenzer",
+   "autor": "Heinrich-Böll-Stiftung from Berlin, Deutschland",
+   "licenca": "CC BY-SA 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer_(26970147768)_(cropped).jpg"
+  },
+  "marx": {
+   "arquivo": "marx.png",
+   "nome": "Karl Marx",
+   "autor": "John Jabez Edwin Mayall",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png"
+  },
+  "durkheim": {
+   "arquivo": "durkheim.jpg",
+   "nome": "Émile Durkheim",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg"
+  },
+  "weber": {
+   "arquivo": "weber.jpg",
+   "nome": "Max Weber",
+   "autor": "Ernst Gottmann",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg"
+  },
+  "goffman": {
+   "arquivo": "goffman.jpg",
+   "nome": "Erving Goffman",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
+  },
+  "bourdieu": {
+   "arquivo": "bourdieu.jpg",
+   "nome": "Pierre Bourdieu",
+   "autor": "Bernard Lambert",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg"
+  },
+  "descartes": {
+   "arquivo": "descartes.jpg",
+   "nome": "René Descartes",
+   "autor": "After Frans Hals",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+  },
+  "sartre": {
+   "arquivo": "sartre.jpg",
+   "nome": "Jean-Paul Sartre",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "CC BY-SA 3.0 nl",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Sartre_1965.jpg"
+  },
+  "utilitarismo": {
+   "arquivo": "utilitarismo.jpg",
+   "nome": "John Stuart Mill",
+   "autor": "London Stereoscopic Company",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg"
+  },
+  "filosofia-medieval": {
+   "arquivo": "filosofia-medieval.jpg",
+   "nome": "Thomas Aquinas",
+   "autor": "Carlo Crivelli",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg"
+  },
+  "pre-socraticos": {
+   "arquivo": "pre-socraticos.jpg",
+   "nome": "Heraclitus",
+   "autor": "RoyFokker",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Heraclitus_b_4_compressed.jpg"
+  },
+  "lelia-gonzalez": {
+   "arquivo": "lelia-gonzalez.jpg",
+   "nome": "Lélia Gonzalez",
+   "autor": "Cezar Loureiro",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:L%C3%A9lia_Gonzalez_by_Cezar_Loureiro.jpg"
+  },
+  "era-vargas": {
+   "arquivo": "era-vargas.jpg",
+   "nome": "Getúlio Vargas",
+   "autor": "Governo do Brasil",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg"
+  },
+  "memoria": {
+   "arquivo": "memoria.jpg",
+   "nome": "Hermann Ebbinghaus",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg"
+  },
+  "motivacao": {
+   "arquivo": "motivacao.jpg",
+   "nome": "Edward L. Deci",
+   "autor": "Center for Self-Determination Theory",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edward_L_Deci.jpg"
+  },
+  "estresse": {
+   "arquivo": "estresse.jpg",
+   "nome": "Hans Selye",
+   "autor": "Jean-Paul Rioux",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Portrait_Hans_Selye.jpg"
+  },
+  "saude-mental": {
+   "arquivo": "saude-mental.jpg",
+   "nome": "Aaron Beck",
+   "autor": "Uncredited photographer",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Liber_Brunensis_1942,_Aaron_T._Beck.jpg"
+  },
+  "genetica": {
+   "arquivo": "genetica.jpg",
+   "nome": "Rosalind Franklin",
+   "autor": "MRC Laboratory of Molecular Biology",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg"
+  },
+  "vacinas-saude-publica": {
+   "arquivo": "vacinas-saude-publica.jpg",
+   "nome": "Edward Jenner",
+   "autor": "James Northcote",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg"
+  },
+  "mudanca-climatica": {
+   "arquivo": "mudanca-climatica.jpg",
+   "nome": "Svante Arrhenius",
+   "autor": "Photogravure Meisenbach Riffarth & Co. Leipzig.",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Arrhenius2.jpg"
+  },
+  "direitos-humanos": {
+   "arquivo": "direitos-humanos.jpg",
+   "nome": "Eleanor Roosevelt",
+   "autor": "FDR Presidential Library & Museum",
+   "licenca": "CC BY 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg"
+  },
+  "constituicao-1988": {
+   "arquivo": "constituicao-1988.jpg",
+   "nome": "Ulysses Guimarães",
+   "autor": "Arquivo da Agência Brasil",
+   "licenca": "CC BY 3.0 br",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ulysses_nas_Diretas_J%C3%A1.jpg"
+  },
+  "brasil-imperio": {
+   "arquivo": "brasil-imperio.png",
+   "nome": "Luís Gama",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Luiz_Gama_c_1880.png"
+  },
+  "mundo-do-trabalho": {
+   "arquivo": "mundo-do-trabalho.png",
+   "nome": "Frederick Winslow Taylor",
+   "autor": "Gessford (New York) [1]",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Fredrick_Winslow_Taylor_c1907_retouched.png"
+  },
+  "revolucao-industrial": {
+   "arquivo": "revolucao-industrial.jpg",
+   "nome": "James Watt",
+   "autor": "Carl Frederik von Breda",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg"
+  },
+  "geopolitica": {
+   "arquivo": "geopolitica.jpg",
+   "nome": "Milton Santos",
+   "autor": "TV Brasil",
+   "licenca": "CC BY 3.0 br",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Milton_Santos_(TV_Brasil).jpg"
+  },
+  "pessoa-zumbi": {
+   "arquivo": "pessoa-zumbi.jpg",
+   "nome": "Zumbi",
+   "autor": "Antônio Parreiras",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg"
+  },
+  "pessoa-leopoldina": {
+   "arquivo": "pessoa-leopoldina.jpg",
+   "nome": "Maria Leopoldina of Austria",
+   "autor": "Joseph Kreutzinger",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:29-_Imperatriz_rainha_D._Leopoldina.jpg"
+  },
+  "pessoa-jose-bonifacio": {
+   "arquivo": "pessoa-jose-bonifacio.jpg",
+   "nome": "José Bonifácio de Andrada e Silva",
+   "autor": "Décio Villares",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:MHN_-_Jos%C3%A9_Bonif%C3%A1cio.jpg"
+  },
+  "pessoa-luis-gama": {
+   "arquivo": "pessoa-luis-gama.png",
+   "nome": "Luís Gama",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Luiz_Gama_c_1880.png"
+  },
+  "pessoa-andre-reboucas": {
+   "arquivo": "pessoa-andre-reboucas.jpg",
+   "nome": "André Rebouças",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Andre_rebou%C3%A7as_00.JPG"
+  },
+  "pessoa-joaquim-nabuco": {
+   "arquivo": "pessoa-joaquim-nabuco.jpg",
+   "nome": "Joaquim Nabuco",
+   "autor": "James Lafayette",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ambassador_joaquim_nabuco_in_court_dress.jpg"
+  },
+  "pessoa-princesa-isabel": {
+   "arquivo": "pessoa-princesa-isabel.jpg",
+   "nome": "Isabel, Princess Imperial of Brazil",
+   "autor": "Joaquim Insley Pacheco",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Isabel,_Princesa_do_Brasil,_1846-1921_(cropped).jpg"
+  },
+  "pessoa-antonio-conselheiro": {
+   "arquivo": "pessoa-antonio-conselheiro.jpg",
+   "nome": "Antônio Conselheiro",
+   "autor": "Flávio de Barros",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Antonio_Conselheiro_(cropped).jpg"
+  },
+  "pessoa-getulio-vargas": {
+   "arquivo": "pessoa-getulio-vargas.jpg",
+   "nome": "Getúlio Vargas",
+   "autor": "Governo do Brasil",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg"
+  },
+  "pessoa-ulysses-guimaraes": {
+   "arquivo": "pessoa-ulysses-guimaraes.jpg",
+   "nome": "Ulysses Guimarães",
+   "autor": "Arquivo da Agência Brasil",
+   "licenca": "CC BY 3.0 br",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ulysses_nas_Diretas_J%C3%A1.jpg"
+  },
+  "pessoa-malinche": {
+   "arquivo": "pessoa-malinche.jpg",
+   "nome": "La Malinche",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:MOM_D093_Donna_Marina_(La_Malinche).jpg"
+  },
+  "pessoa-las-casas": {
+   "arquivo": "pessoa-las-casas.jpg",
+   "nome": "Bartolomé de las Casas",
+   "autor": "anonymous / Unidentified painter",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg"
+  },
+  "pessoa-atahualpa": {
+   "arquivo": "pessoa-atahualpa.png",
+   "nome": "Atahualpa",
+   "autor": "anonymous",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png"
+  },
+  "pessoa-njinga": {
+   "arquivo": "pessoa-njinga.jpg",
+   "nome": "Nzinga of Ndongo and Matamba",
+   "autor": "Achille Devéria",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg"
+  },
+  "pessoa-toussaint": {
+   "arquivo": "pessoa-toussaint.jpg",
+   "nome": "Toussaint Louverture",
+   "autor": "Alexandre-François-Louis, comte de Girardin",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Toussaint_Louverture_-_Girardin.jpg"
+  },
+  "pessoa-dessalines": {
+   "arquivo": "pessoa-dessalines.jpg",
+   "nome": "Jean-Jacques Dessalines",
+   "autor": "Louis Rigaud",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Jean_Jacques_Dessalines.jpg"
+  },
+  "pessoa-robespierre": {
+   "arquivo": "pessoa-robespierre.jpg",
+   "nome": "Maximilien Robespierre",
+   "autor": "Unidentified painter",
+   "licenca": "CC0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Robespierre.jpg"
+  },
+  "pessoa-olympe-de-gouges": {
+   "arquivo": "pessoa-olympe-de-gouges.png",
+   "nome": "Olympe de Gouges",
+   "autor": "Alexander Kucharsky",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png"
+  },
+  "pessoa-jefferson": {
+   "arquivo": "pessoa-jefferson.jpg",
+   "nome": "Thomas Jefferson",
+   "autor": "Rembrandt Peale",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg"
+  },
+  "pessoa-lenin": {
+   "arquivo": "pessoa-lenin.jpg",
+   "nome": "Vladimir Lenin",
+   "autor": "Unknown, presumably official",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+  },
+  "pessoa-zapata": {
+   "arquivo": "pessoa-zapata.jpg",
+   "nome": "Emiliano Zapata",
+   "autor": "Agustín Casasola",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg"
+  },
+  "pessoa-gandhi": {
+   "arquivo": "pessoa-gandhi.jpg",
+   "nome": "Mahatma Gandhi",
+   "autor": "Elliott & Fry",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  "pessoa-ambedkar": {
+   "arquivo": "pessoa-ambedkar.jpg",
+   "nome": "B. R. Ambedkar",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar_(lighting).jpg"
+  },
+  "pessoa-mandela": {
+   "arquivo": "pessoa-mandela.jpg",
+   "nome": "Nelson Mandela",
+   "autor": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+   "licenca": "CC BY-SA 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+  },
+  "pessoa-tutu": {
+   "arquivo": "pessoa-tutu.jpg",
+   "nome": "Desmond Tutu",
+   "autor": "Benny Gool",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium.jpg"
+  },
+  "pessoa-hitler": {
+   "arquivo": "pessoa-hitler.jpg",
+   "nome": "Adolf Hitler",
+   "autor": "Heinrich Hoffmann",
+   "licenca": "CC BY-SA 3.0 de",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Hitler_portrait_crop_(cropped)(2).jpg"
+  },
+  "pessoa-fidel": {
+   "arquivo": "pessoa-fidel.jpg",
+   "nome": "Fidel Castro",
+   "autor": "Photographie prise pour le journal La Presse par le photographe René Bénard (1925-2003). See also this discussion about corporate authorship of pre-1962 Canadia",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_Montreal_1959_1.jpg"
+  },
+  "pessoa-rosalind-franklin": {
+   "arquivo": "pessoa-rosalind-franklin.jpg",
+   "nome": "Rosalind Franklin",
+   "autor": "MRC Laboratory of Molecular Biology",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg"
+  },
+  "pessoa-gorbachev": {
+   "arquivo": "pessoa-gorbachev.jpg",
+   "nome": "Mikhail Gorbachev",
+   "autor": "RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg: Vladimir Vyatkin / Владимир Вяткин derivative work: Jbarta",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg"
+  },
+  "pessoa-rosa-parks": {
+   "arquivo": "pessoa-rosa-parks.jpg",
+   "nome": "Rosa Parks",
+   "autor": "Unknown authorUnknown author",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg"
+  },
+  "pessoa-bolivar": {
+   "arquivo": "pessoa-bolivar.png",
+   "nome": "Simón Bolívar",
+   "autor": "Luis Enrique Toro Moreno (1897-1933)",
+   "licenca": "Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png"
+  },
+  "popper": {
+   "arquivo": "popper.jpg",
+   "nome": "Karl Popper",
+   "autor": "Franz Barta",
+   "licenca": "No restrictions",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Karl_Popper.jpg"
+  },
+  "cidadania-movimentos": {
+   "arquivo": "cidadania-movimentos.jpg",
+   "nome": "T. H. Marshall",
+   "autor": "Library of the London School of Economics and Political Science",
+   "licenca": "No restrictions",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Professor_Thomas_Humphrey_Marshall,_c1950.jpg"
+  }
+ },
+ "livros": {
+  "economia-governing-the-commons": {
+   "arquivo": "economia-governing-the-commons.jpg",
+   "edicao": "capa de outra edição",
+   "fonte": "https://openlibrary.org/works/OL3956145W"
+  },
+  "ciencias-filosofia-da-ciencia": {
+   "arquivo": "ciencias-filosofia-da-ciencia.jpg",
+   "edicao": "capa de outra edição",
+   "fonte": "https://openlibrary.org/works/OL35433314W"
+  },
+  "filosofia-o-mito-de-sisifo": {
+   "arquivo": "filosofia-o-mito-de-sisifo.jpg",
+   "edicao": "capa de outra edição (Le mythe de Sisyphe)",
+   "fonte": "https://openlibrary.org/works/OL1230601W"
+  },
+  "filosofia-ser-e-tempo": {
+   "arquivo": "filosofia-ser-e-tempo.jpg",
+   "edicao": "capa de outra edição (Sein und Zeit)",
+   "fonte": "https://openlibrary.org/works/OL77609W"
+  },
+  "psicologia-a-epistemologia-genetica": {
+   "arquivo": "psicologia-a-epistemologia-genetica.jpg",
+   "edicao": "capa de outra edição (La epistemología genética y la ciencia contemporánea)",
+   "fonte": "https://openlibrary.org/works/OL18274845W"
+  }
+ }
 }
