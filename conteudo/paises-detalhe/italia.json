@@ -1,0 +1,103 @@
+{
+ "id": "italia",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Roma"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 59 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "italiano, além de alemão, francês, esloveno e outras línguas em regiões específicas"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 301 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república parlamentar, com 20 regiões"
+  }
+ ],
+ "geografia": [
+  "A Itália é uma península em forma de bota que entra no Mediterrâneo, com as grandes ilhas da Sicília e da Sardenha. Os Alpes a separam do resto da Europa no norte, e os Apeninos percorrem a península de cima a baixo.",
+  "O vale do rio Pó, no norte, é a área mais fértil e industrializada. O sul, o Mezzogiorno, é mais seco e historicamente mais pobre, uma diferença que marca a política até hoje.",
+  "A Itália tem vulcões ativos, como o Vesúvio, que destruiu Pompeia em 79 d.C., e o Etna, na Sicília. Dentro de Roma fica o Vaticano, o menor país do mundo, sede da Igreja Católica."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Roma: da cidade ao império",
+   "periodo": "753 a.C.–476 d.C.",
+   "paragrafos": [
+    "Segundo a lenda, Roma foi fundada em 753 a.C. Em 509 a.C. os romanos expulsaram os reis e criaram a República, com cônsules eleitos e o Senado. Conquistaram a Itália, venceram Cartago nas Guerras Púnicas e dominaram todo o Mediterrâneo.",
+    "As conquistas trouxeram riqueza e escravizados em massa, e também guerras civis. Júlio César tomou o poder e foi assassinado em 44 a.C.; seu herdeiro, Augusto, tornou-se o primeiro imperador em 27 a.C. O império chegou a ter talvez 60 milhões de habitantes.",
+    "Roma deixou ao mundo o latim, o direito romano (base do direito civil de muitos países, inclusive o Brasil), estradas, cidades e, a partir do século IV, o cristianismo como religião oficial. O Império do Ocidente terminou em 476."
+   ]
+  },
+  {
+   "titulo": "Cidades, papas e Renascimento",
+   "periodo": "476–1600",
+   "paragrafos": [
+    "Depois de Roma, a península ficou dividida entre reinos germânicos, bizantinos, árabes na Sicília, o papa e, mais tarde, cidades independentes. Repúblicas comerciais como Veneza e Gênova dominaram o comércio do Mediterrâneo, e Florença virou centro bancário.",
+    "Foi nessas cidades ricas que nasceu o Renascimento, nos séculos XIV a XVI: Dante, Petrarca, Leonardo da Vinci, Michelangelo, Rafael. Os humanistas redescobriram textos gregos e latinos e colocaram o ser humano no centro.",
+    "Em Florença, Maquiavel escreveu O príncipe (1513), observando como o poder realmente funcionava. Em 1633 Galileu, em Roma, foi condenado pela Inquisição por defender que a Terra gira em torno do Sol."
+   ]
+  },
+  {
+   "titulo": "Unificação e fascismo",
+   "periodo": "1815–1945",
+   "paragrafos": [
+    "A Itália só foi unificada no século XIX, no Risorgimento. O reino do Piemonte, com o primeiro-ministro Cavour, e os voluntários de Giuseppe Garibaldi, que antes tinha lutado no Sul do Brasil na Revolução Farroupilha, uniram a península entre 1859 e 1870, quando Roma virou capital.",
+    "A unificação não acabou com a pobreza, sobretudo no sul. Entre 1880 e 1920 milhões de italianos emigraram, muitos para o Brasil, especialmente para São Paulo e o Sul, e para a Argentina e os Estados Unidos.",
+    "Depois da Primeira Guerra, Benito Mussolini chegou ao poder em 1922 e criou o fascismo: partido único, culto ao líder, violência contra opositores e um Estado que pretendia controlar tudo. Aliou-se a Hitler, aprovou leis antissemitas em 1938 e foi derrubado em 1943. Em 1945 foi capturado e morto por partisans."
+   ]
+  },
+  {
+   "titulo": "República, milagre e desafios",
+   "periodo": "1946–hoje",
+   "paragrafos": [
+    "Em 1946 os italianos votaram pelo fim da monarquia. A nova república foi fundadora da integração europeia e viveu um milagre econômico nos anos 1950 e 1960, com marcas como Fiat e Olivetti.",
+    "O país também enfrentou o terrorismo dos anos de chumbo, nos anos 1970, e a máfia, combatida por juízes como Giovanni Falcone e Paolo Borsellino, assassinados em 1992. Hoje discute a dívida pública, o baixo crescimento, o envelhecimento da população e a chegada de migrantes pelo Mediterrâneo."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O príncipe",
+   "autor": "Nicolau Maquiavel",
+   "nivel": 1,
+   "sobre": "Curto e direto. Leia depois da aula de Maquiavel no app."
+  },
+  {
+   "titulo": "SPQR: uma história da Roma Antiga",
+   "autor": "Mary Beard",
+   "nivel": 2,
+   "sobre": "A história de Roma contada por uma das maiores especialistas, com humor e sem mitos."
+  },
+  {
+   "titulo": "O leopardo",
+   "autor": "Giuseppe Tomasi di Lampedusa",
+   "nivel": 2,
+   "sobre": "Romance sobre uma família aristocrática da Sicília durante a unificação: tudo deve mudar para que tudo fique como está."
+  },
+  {
+   "titulo": "A cultura do Renascimento na Itália",
+   "autor": "Jacob Burckhardt",
+   "nivel": 3,
+   "sobre": "Clássico do século XIX que criou a ideia de Renascimento como nascimento do indivíduo moderno. Hoje é lido com críticas."
+  },
+  {
+   "titulo": "O queijo e os vermes",
+   "autor": "Carlo Ginzburg",
+   "nivel": 2,
+   "sobre": "A história de um moleiro italiano julgado pela Inquisição no século XVI. Veja a aula de Ginzburg."
+  }
+ ]
+}

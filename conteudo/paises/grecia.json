@@ -1,0 +1,37 @@
+{
+  "id": "grecia",
+  "codigo": "300",
+  "nome": "Grécia",
+  "continente": "Europa",
+  "resumo": "Na Grécia antiga, cidades independentes como Atenas e Esparta criaram a filosofia ocidental, a democracia direta, o teatro, a história como investigação e as bases da matemática e da medicina. A Grécia moderna se tornou independente do Império Otomano em 1830.",
+  "porque": [
+    "Atenas inventou a democracia, no século V a.C., em que os cidadãos votavam diretamente as leis, embora mulheres, estrangeiros e escravizados ficassem de fora.",
+    "Sócrates, Platão e Aristóteles fundaram a filosofia ocidental, e palavras como política, democracia, história e teoria vêm do grego.",
+    "As ideias gregas, preservadas e comentadas por árabes e bizantinos, voltaram à Europa no Renascimento e moldaram a ciência e a arte modernas."
+  ],
+  "linha": [
+    { "ano": "c. 750 a.C.", "titulo": "As cidades-Estado e Homero", "texto": "Surgem as pólis, cidades independentes com seu território. A Ilíada e a Odisseia, atribuídas a Homero, ganham forma escrita e viram base da educação grega." },
+    { "ano": "776 a.C.", "titulo": "Os Jogos Olímpicos", "texto": "Data tradicional dos primeiros jogos em Olímpia, em honra a Zeus, que se repetiam a cada quatro anos." },
+    { "ano": "508 a.C.", "titulo": "A democracia ateniense", "texto": "As reformas de Clístenes organizam a democracia em Atenas: os cidadãos homens adultos votam diretamente na assembleia, e muitos cargos são sorteados." },
+    { "ano": "490–479 a.C.", "titulo": "Guerras Médicas", "texto": "Cidades gregas derrotam as invasões do Império Persa, em batalhas como Maratona (490 a.C.) e Salamina (480 a.C.). Heródoto escreveu a história dessas guerras." },
+    { "ano": "431–404 a.C.", "titulo": "Guerra do Peloponeso", "texto": "Atenas e Esparta lutam por quase trinta anos; Atenas perde. Tucídides, ateniense, escreveu a história da guerra que viveu." },
+    { "ano": "399 a.C.", "titulo": "A morte de Sócrates", "texto": "Sócrates é condenado à morte por um tribunal ateniense, acusado de corromper os jovens e de não honrar os deuses da cidade." },
+    { "ano": "336–323 a.C.", "titulo": "Alexandre, o Grande", "texto": "Aluno de Aristóteles, Alexandre conquista um império da Grécia ao Egito e à Índia, espalhando a cultura grega (período helenístico)." },
+    { "ano": "146 a.C.", "titulo": "Domínio romano", "texto": "A Grécia passa ao domínio de Roma, mas a cultura grega conquista os romanos: a elite romana aprende grego e copia sua filosofia e arte." },
+    { "ano": "1821–1830", "titulo": "Independência moderna", "texto": "Depois de séculos sob o Império Otomano, os gregos lutam pela independência, reconhecida em 1830." }
+  ],
+  "conexoes": [
+    { "area": "filosofia", "texto": "Sócrates, Platão e Aristóteles; e, no período helenístico, o estoicismo, que chegaria a Sêneca e Epicteto." },
+    { "area": "historia", "texto": "Heródoto e Tucídides criaram a história como investigação de causas humanas." },
+    { "area": "politica", "texto": "A democracia direta ateniense é a referência a partir da qual pensamos democracia representativa, cidadania e exclusão." },
+    { "area": "ciencias", "texto": "Euclides (geometria), Arquimedes (física) e Hipócrates (medicina) eram gregos." }
+  ],
+  "aulas": ["socrates", "platao", "aristoteles", "herodoto", "tucidides"],
+  "leia": "Nigel Warburton, Uma breve história da filosofia, capítulos 1 a 4 (nível 1).",
+  "cartoes": [
+    { "frente": "Quem podia votar na democracia ateniense?", "verso": "Só os cidadãos homens adultos; mulheres, estrangeiros e escravizados ficavam de fora." },
+    { "frente": "O que foram as Guerras Médicas?", "verso": "As guerras em que cidades gregas derrotaram as invasões do Império Persa (490–479 a.C.)." },
+    { "frente": "Quem venceu a Guerra do Peloponeso?", "verso": "Esparta, contra Atenas (431–404 a.C.)." },
+    { "frente": "O que foi o período helenístico?", "verso": "A difusão da cultura grega pelo império de Alexandre, do Egito à Índia." }
+  ]
+}

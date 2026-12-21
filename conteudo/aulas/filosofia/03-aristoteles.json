@@ -1,0 +1,65 @@
+{
+  "id": "aristoteles",
+  "nome": "Aristóteles",
+  "datas": "384–322 a.C.",
+  "ano": -384,
+  "ficha": "aristoteles",
+  "contexto": [
+    "Aristóteles nasceu em Estagira, no norte da Grécia, filho do médico da corte da Macedônia. Aos 17 anos foi para Atenas e passou cerca de 20 anos na Academia de Platão, até a morte do mestre.",
+    "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu, onde dava aulas caminhando (daí o nome “peripatéticos”). Recolheu constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
+    "Os textos que temos são, em grande parte, anotações de aula, o que explica o estilo seco. A Ética a Nicômaco, por exemplo, é um curso sobre como viver bem."
+  ],
+  "pergunta": "Qual é o bem supremo de uma vida humana, e como alguém se torna bom?",
+  "conceitos": [
+    {
+      "nome": "Eudaimonia",
+      "explicacao": "Costuma ser traduzida por “felicidade”, mas não é um sentimento passageiro. É viver bem e agir bem ao longo de uma vida inteira: uma atividade, não um estado de espírito. Por isso Aristóteles diz que “uma andorinha só não faz verão”.",
+      "exemplo": "Um dia ótimo não torna uma vida feliz; uma vida dedicada a algo que vale a pena, com amigos e virtudes, sim."
+    },
+    {
+      "nome": "Virtude como meio-termo",
+      "explicacao": "A virtude moral é uma disposição de escolher o meio-termo entre dois vícios, um por excesso e outro por falta. O meio-termo não é uma média matemática: é o que é certo para aquela pessoa, naquela situação.",
+      "exemplo": "Coragem fica entre a covardia (falta) e a temeridade (excesso). Generosidade fica entre a avareza e o desperdício."
+    },
+    {
+      "nome": "Hábito (hexis)",
+      "explicacao": "Ninguém nasce virtuoso: tornamo-nos justos praticando atos justos, como nos tornamos tocadores de cítara tocando. O caráter se forma por repetição.",
+      "exemplo": "A rotina de estudo do aplicativo é uma aposta aristotélica: o hábito vem antes da facilidade."
+    },
+    {
+      "nome": "Sabedoria prática (phronesis)",
+      "explicacao": "É a capacidade de deliberar bem sobre o que fazer em casos concretos. Sem ela, as regras gerais não bastam, porque cada situação tem detalhes.",
+      "exemplo": "Dizer a verdade é bom, mas como, quando e para quem dizer uma notícia difícil pede phronesis."
+    },
+    {
+      "nome": "Animal político",
+      "explicacao": "Na Política, o ser humano é por natureza um animal que vive na pólis. Só numa comunidade com leis e amizade alguém realiza plenamente sua natureza.",
+      "exemplo": "Ninguém desenvolve virtudes sozinho numa ilha: elas se aprendem e se exercem com os outros."
+    }
+  ],
+  "argumento": {
+    "titulo": "O argumento da função (Ética a Nicômaco I, 7)",
+    "passos": [
+      "O bem de algo que tem uma função está em exercer bem essa função (o bem do flautista está em tocar bem).",
+      "O ser humano tem uma função própria, aquilo que só ele faz: a atividade da alma de acordo com a razão.",
+      "Logo, o bem humano é a atividade da alma de acordo com a razão, exercida com excelência (virtude).",
+      "E isso ao longo de uma vida completa, porque um só dia não torna ninguém feliz."
+    ],
+    "fonte": "Aristóteles, Ética a Nicômaco, livro I, cap. 7 (1097b–1098a)."
+  },
+  "criticas": [
+    { "quem": "Leitores modernos", "texto": "Na Política, Aristóteles defende a escravidão “por natureza” e considera as mulheres inferiores na deliberação. A pergunta é quanto disso contamina a ética." },
+    { "quem": "Darwin e a ciência moderna", "texto": "A ideia de que cada ser tem uma finalidade natural (teleologia) perdeu força: a evolução explica funções sem um propósito dado." },
+    { "quem": "Kantianos", "texto": "“Aja como o virtuoso agiria” não diz o que fazer num dilema; falta um critério de ação claro." }
+  ],
+  "ligacao": "A ideia de que o caráter é escrito aos poucos, pela prática, é a do Rascunho. A diferença: Aristóteles supõe uma finalidade natural, e o Rascunho fala em finalidade aberta.",
+  "leia": "Aristóteles, Ética a Nicômaco, livros I e II (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é eudaimonia para Aristóteles?", "verso": "Viver e agir bem ao longo de uma vida inteira: uma atividade conforme a virtude, não um sentimento passageiro." },
+    { "nivel": 1, "frente": "O que é a virtude como meio-termo? Dê um exemplo.", "verso": "Disposição de escolher o meio entre um vício por excesso e outro por falta, relativo à pessoa e à situação. Ex.: coragem entre covardia e temeridade." },
+    { "nivel": 1, "frente": "Como alguém se torna virtuoso, segundo Aristóteles?", "verso": "Pelo hábito: praticando atos justos nos tornamos justos, como tocando cítara nos tornamos citaristas." },
+    { "nivel": 1, "frente": "O que é phronesis?", "verso": "Sabedoria prática: deliberar bem sobre o que fazer em casos concretos, onde regras gerais não bastam." },
+    { "nivel": 3, "frente": "Reconstrua o argumento da função.", "verso": "O bem de algo está em exercer bem sua função. A função humana própria é a atividade racional da alma. Logo, o bem humano é essa atividade com excelência, ao longo de uma vida completa." },
+    { "nivel": 4, "frente": "Qual a crítica kantiana à ética das virtudes?", "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas." }
+  ]
+}

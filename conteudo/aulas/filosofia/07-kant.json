@@ -1,0 +1,68 @@
+{
+  "id": "kant",
+  "nome": "Immanuel Kant",
+  "datas": "1724–1804",
+  "ano": 1724,
+  "ficha": "immanuel-kant",
+  "contexto": [
+    "Immanuel Kant nasceu em Königsberg, na Prússia (hoje Kaliningrado, na Rússia), filho de um seleiro, numa família religiosa e pobre. Quase nunca saiu da cidade e ficou famoso pela rotina tão regular que, segundo a lenda, os vizinhos acertavam o relógio pelo seu passeio da tarde.",
+    "Foi professor por décadas antes de publicar a obra que mudou a filosofia: a Crítica da razão pura (1781), escrita depois de mais de dez anos de silêncio. Vieram depois a Fundamentação da metafísica dos costumes (1785) e a Crítica da razão prática (1788).",
+    "Viveu o Iluminismo e a Revolução Francesa. No texto curto “Resposta à pergunta: o que é o Esclarecimento?” (1784), resumiu o espírito da época: “Ouse saber! Tenha coragem de usar seu próprio entendimento.”"
+  ],
+  "pergunta": "Como saber o que é certo fazer, mesmo quando ninguém está olhando e quando mentir seria vantajoso?",
+  "conceitos": [
+    {
+      "nome": "A revolução copernicana",
+      "explicacao": "Em vez de supor que a mente se ajusta aos objetos, Kant supõe que os objetos, como os conhecemos, se ajustam às formas da mente: espaço, tempo e categorias como causa. Conhecemos as coisas como aparecem para nós (fenômenos), não como são em si.",
+      "exemplo": "Como óculos que não se tiram: tudo que você vê vem com a forma da lente, e você não consegue ver o mundo “sem óculos”."
+    },
+    {
+      "nome": "Esclarecimento e autonomia",
+      "explicacao": "Esclarecimento é sair da menoridade, que é a incapacidade de usar o próprio entendimento sem a direção de outro, por preguiça ou covardia. Autonomia é dar a si mesmo a lei moral pela razão, em vez de obedecer por medo ou interesse.",
+      "exemplo": "Pensar por conta própria em vez de repetir o que o grupo, o influenciador ou o chefe mandam."
+    },
+    {
+      "nome": "Imperativo categórico: a lei universal",
+      "explicacao": "Age apenas segundo uma regra (máxima) que você possa querer que se torne lei para todos. Se a regra, universalizada, se destrói ou você não poderia querê-la, a ação é errada.",
+      "exemplo": "“Prometer pagar sabendo que não vou pagar”: se todos fizessem isso, ninguém mais acreditaria em promessas, e a própria promessa falsa deixaria de funcionar."
+    },
+    {
+      "nome": "Imperativo categórico: a humanidade",
+      "explicacao": "Trate a humanidade, em você e nos outros, sempre também como fim, e nunca apenas como meio. As pessoas têm dignidade, não preço.",
+      "exemplo": "Usar alguém só como degrau, enganando-o, é tratá-lo como coisa. Contratar um serviço honestamente, com respeito, não é."
+    },
+    {
+      "nome": "Dever e boa vontade",
+      "explicacao": "O valor moral de uma ação está na intenção de cumprir o dever, não nas consequências. O comerciante que não engana o cliente só por medo de perder a freguesia age conforme o dever, mas não por dever.",
+      "exemplo": "Devolver a carteira achada porque é o certo, e não porque alguém viu."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a promessa falsa é errada (Fundamentação, seção II)",
+    "passos": [
+      "Uma ação é moralmente permitida se sua máxima pode ser querida como lei universal.",
+      "A máxima é: “quando precisar de dinheiro, prometo pagar, mesmo sabendo que não vou.”",
+      "Universalizada, ninguém mais acreditaria em promessas, e prometer perderia o sentido.",
+      "Assim a máxima se destrói ao ser universalizada: eu só consigo agir assim se os outros não agirem.",
+      "Logo, a promessa falsa é proibida, sejam quais forem as vantagens que ela traria."
+    ],
+    "fonte": "Kant, Fundamentação da metafísica dos costumes (1785), seção II."
+  },
+  "criticas": [
+    { "quem": "Benjamin Constant", "texto": "Se não se pode mentir nunca, seria preciso dizer a verdade até a um assassino que pergunta onde está seu amigo. Kant respondeu, em 1797, mantendo que não há direito de mentir, e muitos leitores acham isso inaceitável." },
+    { "quem": "Hegel", "texto": "O teste da universalização é formal demais: diz o que é contraditório, mas não diz o conteúdo concreto do que fazer em instituições e situações reais." },
+    { "quem": "Ética do cuidado (Carol Gilligan, Nel Noddings)", "texto": "Uma moral de regras universais e imparciais esquece as relações concretas de cuidado, vínculo e dependência que sustentam a vida." }
+  ],
+  "ligacao": "Kant dá ao Rascunho a ideia de dignidade: pessoas não têm preço. Quando alguém é tratado apenas como meio (no trabalho, na escola, na política), a fórmula da humanidade ajuda a nomear o que está errado.",
+  "leia": "Kant, “Resposta à pergunta: o que é o Esclarecimento?” (nível 3); depois Fundamentação da metafísica dos costumes (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é o Esclarecimento para Kant?", "verso": "Sair da menoridade, a incapacidade de usar o próprio entendimento sem a direção de outro. Lema: “ouse saber”." },
+    { "nivel": 1, "frente": "O que é a revolução copernicana de Kant?", "verso": "Os objetos, como os conhecemos, se ajustam às formas da mente (espaço, tempo, categorias). Conhecemos fenômenos, não coisas em si." },
+    { "nivel": 1, "frente": "Qual a fórmula da lei universal do imperativo categórico?", "verso": "Age apenas segundo uma máxima que você possa querer que se torne lei universal." },
+    { "nivel": 1, "frente": "Qual a fórmula da humanidade do imperativo categórico?", "verso": "Trate a humanidade, em você e nos outros, sempre também como fim e nunca apenas como meio." },
+    { "nivel": 1, "frente": "Qual a diferença entre agir conforme o dever e agir por dever?", "verso": "Conforme o dever: fazer o certo por interesse ou medo. Por dever: fazer o certo porque é o certo. Só o segundo tem valor moral." },
+    { "nivel": 3, "frente": "Por que a promessa falsa é errada, segundo Kant?", "verso": "Universalizada, ninguém acreditaria em promessas e prometer perderia o sentido: a máxima se destrói." },
+    { "nivel": 4, "frente": "Qual a objeção de Constant a Kant?", "verso": "Se nunca se pode mentir, seria preciso dizer a verdade ao assassino que procura seu amigo. Kant manteve que não há direito de mentir." },
+    { "nivel": 4, "frente": "Qual a crítica de Hegel ao imperativo categórico?", "verso": "É formal demais: mostra o que é contraditório, mas não dá o conteúdo concreto do que fazer." }
+  ]
+}

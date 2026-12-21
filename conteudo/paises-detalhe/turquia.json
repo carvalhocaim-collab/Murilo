@@ -1,0 +1,98 @@
+{
+ "id": "turquia",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Ancara"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 85 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "turco; o curdo é a segunda língua mais falada"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 784 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "lira turca"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república presidencialista, com forte concentração de poder no presidente"
+  }
+ ],
+ "geografia": [
+  "A Turquia fica entre dois continentes: a pequena Trácia, na Europa, e a grande península da Anatólia, na Ásia. Eles são separados pelos estreitos do Bósforo e de Dardanelos, que ligam o Mar Negro ao Mediterrâneo e por isso têm enorme importância militar e comercial.",
+  "A Anatólia é um planalto cercado de montanhas, e o leste é alto e frio, com o monte Ararat. No sudeste nascem o Tigre e o Eufrates, e as represas turcas afetam a água da Síria e do Iraque. O país fica sobre falhas ativas: o terremoto de fevereiro de 2023 matou mais de 50 mil pessoas na Turquia.",
+  "Istambul, de um lado e do outro do Bósforo, é a maior cidade do país e uma das maiores da Europa."
+ ],
+ "capitulos": [
+  {
+   "titulo": "A Anatólia antiga e Bizâncio",
+   "periodo": "até 1071",
+   "paragrafos": [
+    "A Anatólia tem alguns dos sítios mais antigos da humanidade. Göbekli Tepe, com pilares de pedra esculpidos há cerca de 11 mil anos, é anterior à agricultura e mudou o que se pensava sobre os primeiros templos. Çatalhöyük foi uma das primeiras aldeias grandes do mundo.",
+    "Ali viveram os hititas, ficava a Troia da Ilíada e, no litoral, cidades gregas como Mileto e Éfeso, onde nasceu a filosofia. Depois a região foi romana, e em 330 Constantino fundou Constantinopla, capital do Império Bizantino por mais de mil anos. A igreja de Santa Sofia, de 537, foi por séculos a maior do mundo."
+   ]
+  },
+  {
+   "titulo": "Turcos e o Império Otomano",
+   "periodo": "1071–1700",
+   "paragrafos": [
+    "Os turcos, vindos da Ásia Central, venceram os bizantinos em Manzikert (1071) e se espalharam pela Anatólia. No fim do século XIII surgiu o pequeno Estado de Osman, que deu nome aos otomanos.",
+    "Em 1453 o sultão Mehmed II tomou Constantinopla, que virou Istambul, a capital otomana. No século XVI, com Solimão, o Magnífico, o império dominou o sudeste da Europa, o Oriente Médio e o norte da África, e chegou a cercar Viena (1529). Era um império de muitos povos e religiões, em que cristãos e judeus tinham autonomia limitada, mas pagavam impostos diferentes.",
+    "Como os otomanos controlavam as rotas para o Oriente, os europeus buscaram caminhos pelo mar, o que ajudou a impulsionar as navegações portuguesas e espanholas."
+   ]
+  },
+  {
+   "titulo": "Declínio e fim do império",
+   "periodo": "1700–1922",
+   "paragrafos": [
+    "A partir do século XVIII o império perdeu territórios para a Áustria e a Rússia, e os povos dos Bálcãs, como gregos, sérvios e búlgaros, conquistaram a independência. Reformas modernizadoras, as Tanzimat, tentaram salvar o Estado no século XIX. Os europeus o chamavam de o doente da Europa.",
+    "Na Primeira Guerra os otomanos lutaram ao lado da Alemanha. Em 1915 os turcos venceram os britânicos e australianos em Galípoli. No mesmo ano o governo deportou e massacrou a população armênia, matando cerca de um milhão de pessoas, ou mais, no que a maioria dos historiadores e muitos países reconhecem como genocídio. O Estado turco rejeita esse termo até hoje.",
+    "Com a derrota, as potências vencedoras dividiram o império, e britânicos e franceses ficaram com o Oriente Médio árabe."
+   ]
+  },
+  {
+   "titulo": "Atatürk e a república",
+   "periodo": "1919–1950",
+   "paragrafos": [
+    "Mustafa Kemal liderou a guerra de independência contra as tropas gregas e aliadas que ocupavam a Anatólia. Em 1923 proclamou a República da Turquia, com capital em Ancara, e recebeu depois o sobrenome Atatürk, pai dos turcos.",
+    "Suas reformas foram radicais: aboliu o califado, separou religião e Estado, trocou o alfabeto árabe pelo latino em 1928, adotou leis inspiradas nas europeias, deu voto às mulheres em 1934 e mudou até as roupas. Foi uma modernização imposta de cima, com partido único e repressão aos curdos."
+   ]
+  },
+  {
+   "titulo": "Democracia, golpes e Erdogan",
+   "periodo": "1950–hoje",
+   "paragrafos": [
+    "A Turquia teve eleições com vários partidos a partir de 1950, mas os militares, que se viam como guardiões do laicismo, deram golpes em 1960, 1971 e 1980. O país entrou na OTAN em 1952 e pediu adesão à Comunidade Europeia. O conflito com a guerrilha curda do PKK, a partir de 1984, matou dezenas de milhares.",
+    "Recep Tayyip Erdogan, de um partido islâmico conservador, governa desde 2003, primeiro como primeiro-ministro e depois como presidente. Houve crescimento econômico, mas também perseguição a jornalistas e opositores, sobretudo depois de uma tentativa de golpe em 2016. A Turquia é hoje uma potência regional que equilibra relações com o Ocidente, a Rússia e o mundo árabe, e abriga milhões de refugiados sírios."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Istambul: memória e cidade",
+   "autor": "Orhan Pamuk",
+   "nivel": 2,
+   "sobre": "O Nobel turco mistura sua infância com a história da cidade e a melancolia de um império perdido."
+  },
+  {
+   "titulo": "1453: a guerra santa por Constantinopla",
+   "autor": "Roger Crowley",
+   "nivel": 2,
+   "sobre": "A queda de Constantinopla contada como um romance, com base em fontes da época."
+  },
+  {
+   "titulo": "A queda dos otomanos",
+   "autor": "Eugene Rogan",
+   "nivel": 3,
+   "sobre": "A Primeira Guerra no Oriente Médio e o fim do império, incluindo o genocídio armênio."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "galileu",
+  "nome": "Galileu Galilei",
+  "datas": "1564–1642",
+  "ano": 1564,
+  "ficha": "galileu-galilei",
+  "contexto": [
+    "Galileu Galilei nasceu em Pisa, na Itália, filho de um músico e teórico da música que fazia experimentos com cordas. Começou a estudar medicina, mas largou para se dedicar à matemática. Foi professor em Pisa e depois, por 18 anos, em Pádua, na república de Veneza.",
+    "Em 1609 soube de um instrumento holandês que aproximava objetos distantes, construiu sua própria luneta e a apontou para o céu. Viu montanhas na Lua, as fases de Vênus, manchas no Sol e quatro luas girando em torno de Júpiter. Publicou parte disso em O mensageiro das estrelas (1610) e ficou famoso.",
+    "Defendeu o modelo de Copérnico, em que a Terra gira em torno do Sol. Em 1616 a Igreja proibiu ensinar o copernicanismo como verdade. Em 1632 publicou o Diálogo sobre os dois máximos sistemas do mundo; foi julgado pela Inquisição em 1633, obrigado a renegar a tese e condenado à prisão domiciliar perpétua. Cego no fim da vida, ainda escreveu Duas novas ciências (1638), base da física moderna."
+  ],
+  "pergunta": "Em quem confiar quando a autoridade diz uma coisa e a observação mostra outra?",
+  "conceitos": [
+    {
+      "nome": "O livro da natureza",
+      "explicacao": "“A filosofia está escrita neste grandíssimo livro que está continuamente aberto diante de nossos olhos (o universo)... escrito em língua matemática.” A natureza se lê com matemática e observação, não com citações de Aristóteles.",
+      "exemplo": "Medir quanto tempo uma bola leva para descer um plano inclinado, em vez de perguntar o que os antigos diziam."
+    },
+    {
+      "nome": "Método experimental",
+      "explicacao": "Combinar hipóteses matemáticas com experimentos controlados e medições. Galileu usava planos inclinados para “desacelerar” a queda e medi-la.",
+      "exemplo": "Ele descobriu que a distância percorrida na queda cresce com o quadrado do tempo."
+    },
+    {
+      "nome": "Queda dos corpos",
+      "explicacao": "Contra Aristóteles, que dizia que corpos mais pesados caem mais rápido, Galileu mostrou que, sem a resistência do ar, todos caem com a mesma aceleração.",
+      "exemplo": "Em 1971, um astronauta na Lua soltou um martelo e uma pena ao mesmo tempo: chegaram juntos ao chão."
+    },
+    {
+      "nome": "Inércia e relatividade do movimento",
+      "explicacao": "Um corpo em movimento tende a continuar em movimento se nada o impedir. E dentro de um navio que se move suavemente, não dá para perceber o movimento, o que respondia à objeção de que sentiríamos a Terra girar.",
+      "exemplo": "Num avião em velocidade constante, você joga uma moeda para cima e ela cai de volta na sua mão."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que corpos pesados e leves caem juntos (Duas novas ciências)",
+    "passos": [
+      "Suponha, como Aristóteles, que um corpo pesado cai mais rápido que um leve.",
+      "Amarre os dois juntos. O leve deveria frear o pesado, e o conjunto cairia mais devagar que o pesado sozinho.",
+      "Mas o conjunto é mais pesado que o corpo pesado sozinho, então deveria cair mais rápido.",
+      "A mesma suposição leva a duas conclusões contraditórias.",
+      "Logo, a suposição é falsa: sem resistência do ar, corpos de pesos diferentes caem com a mesma velocidade."
+    ],
+    "fonte": "Galileu, Duas novas ciências (1638), primeira jornada."
+  },
+  "criticas": [
+    { "quem": "Cardeal Roberto Belarmino e a Igreja da época", "texto": "Na época, não havia prova decisiva de que a Terra se movia; Galileu deveria apresentar o copernicanismo como hipótese matemática, não como verdade." },
+    { "quem": "Historiadores da ciência (Paul Feyerabend)", "texto": "Galileu venceu também pela retórica e pela propaganda, não só pelas provas; sua teoria das marés, que ele usava como prova, estava errada." },
+    { "quem": "Historiadores recentes", "texto": "A história de Galileu como “ciência contra religião” é simplificada: houve disputas políticas, pessoais e de autoridade dentro da própria Igreja." }
+  ],
+  "ligacao": "Galileu ensina ao Rascunho que a pergunta “como você sabe?” vale mais que “quem disse?”. E a primeira crítica lembra que nem sempre o lado certo tem todas as provas no momento.",
+  "leia": "Bertolt Brecht, A vida de Galileu (peça, nível 2); Galileu, O mensageiro das estrelas (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Em que língua, segundo Galileu, está escrito o livro da natureza?", "verso": "Em língua matemática; lê-se com observação e medição, não com autoridades." },
+    { "nivel": 1, "frente": "O que Galileu viu com a luneta em 1609–1610?", "verso": "Montanhas na Lua, fases de Vênus, manchas solares e quatro luas de Júpiter." },
+    { "nivel": 1, "frente": "O que Galileu mostrou sobre a queda dos corpos?", "verso": "Sem resistência do ar, corpos de pesos diferentes caem com a mesma aceleração." },
+    { "nivel": 1, "frente": "O que é o princípio da inércia?", "verso": "Um corpo em movimento tende a continuar em movimento se nada o impedir." },
+    { "nivel": 1, "frente": "O que aconteceu com Galileu em 1633?", "verso": "Foi julgado pela Inquisição, obrigado a renegar o heliocentrismo e condenado à prisão domiciliar." },
+    { "nivel": 4, "frente": "Qual era o argumento de Belarmino contra Galileu?", "verso": "Não havia prova decisiva de que a Terra se movia; o copernicanismo deveria ser apresentado como hipótese." }
+  ]
+}

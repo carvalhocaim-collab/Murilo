@@ -1,0 +1,368 @@
+[
+ {
+  "id": "zumbi",
+  "nome": "Zumbi dos Palmares",
+  "vida": "c. 1655–1695",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "sociologia"
+  ],
+  "papel": "Último líder do quilombo dos Palmares",
+  "historia": [
+   "Sabe-se pouco com certeza sobre a juventude de Zumbi. Uma versão muito repetida diz que nasceu livre em Palmares, foi capturado bebê e criado por um padre, que lhe ensinou português e latim, e que voltou ao quilombo por volta dos 15 anos; mas os documentos dessa versão são contestados pelos historiadores.",
+   "Em 1678 o líder Ganga Zumba aceitou um acordo com o governo de Pernambuco que dava liberdade aos nascidos em Palmares em troca de submissão e da devolução de fugitivos. Zumbi recusou o acordo, que não libertava todos, e assumiu a liderança, resistindo a ataques por mais de 15 anos.",
+   "Em 1694 a capital de Palmares, o Macaco, caiu diante das tropas do bandeirante Domingos Jorge Velho. Zumbi foi traído, morto em 20 de novembro de 1695, e teve a cabeça exposta em praça pública no Recife para provar que não era imortal."
+  ],
+  "mudou": "Virou o maior símbolo da resistência negra no Brasil. O movimento negro escolheu o dia da sua morte como Dia da Consciência Negra.",
+  "marcos": [
+   "his-palmares"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que Zumbi recusou o acordo de 1678?",
+    "verso": "Porque libertava só os nascidos em Palmares e exigia devolver os fugitivos; ele queria liberdade para todos."
+   },
+   {
+    "frente": "O que se lembra no 20 de novembro?",
+    "verso": "A morte de Zumbi (1695); é o Dia da Consciência Negra."
+   }
+  ]
+ },
+ {
+  "id": "tiradentes",
+  "nome": "Tiradentes (Joaquim José da Silva Xavier)",
+  "vida": "1746–1792",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Alferes e o único condenado à morte da Inconfidência Mineira",
+  "historia": [
+   "Joaquim José trabalhou como tropeiro, minerador e dentista prático, de onde vem o apelido, antes de entrar para a tropa de Minas como alferes, um posto baixo de oficial.",
+   "Ele se juntou a membros da elite de Vila Rica, como poetas, padres e fazendeiros endividados, que planejavam uma revolta contra a derrama, a cobrança forçada de impostos atrasados sobre o ouro. O plano foi denunciado por Joaquim Silvério dos Reis em troca do perdão de suas dívidas.",
+   "Os conspiradores ricos foram condenados ao exílio na África. Tiradentes, de posição social mais baixa, assumiu a culpa e foi enforcado no Rio de Janeiro em 21 de abril de 1792; seu corpo foi esquartejado e exposto pelo caminho até Minas."
+  ],
+  "mudou": "Quase esquecido no Império, foi transformado em herói nacional pela República, que precisava de um símbolo. Por isso 21 de abril é feriado e sua imagem ganhou barba e túnica parecidas com as de Cristo.",
+  "marcos": [
+   "his-inconfidencia"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que só Tiradentes foi executado na Inconfidência?",
+    "verso": "Era de posição social mais baixa e assumiu a culpa; os ricos tiveram a pena trocada por exílio."
+   },
+   {
+    "frente": "Por que Tiradentes virou herói só na República?",
+    "verso": "A República precisava de símbolos próprios e de um mártir contra a monarquia portuguesa."
+   }
+  ]
+ },
+ {
+  "id": "leopoldina",
+  "nome": "Maria Leopoldina",
+  "vida": "1797–1826",
+  "paises": [
+   "brasil",
+   "portugal"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Imperatriz que presidiu a decisão da independência",
+  "historia": [
+   "Arquiduquesa austríaca, culta e interessada em ciências naturais, Leopoldina casou com D. Pedro em 1817 e chegou ao Rio trazendo cientistas e artistas.",
+   "Em 2 de setembro de 1822, com D. Pedro viajando para São Paulo, ela presidiu como regente o Conselho de Estado que decidiu romper com Portugal, e enviou a ele cartas recomendando a separação. Dias depois veio o Grito do Ipiranga.",
+   "Usou suas ligações com as cortes europeias para buscar o reconhecimento do novo país. Morreu jovem, em 1826, depois de anos de humilhações pelo caso do marido com a Marquesa de Santos."
+  ],
+  "mudou": "Mostra que a independência não foi um gesto de um homem só: foi decidida num conselho, com articulação política dentro e fora do país.",
+  "marcos": [
+   "his-1822"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Qual foi o papel de Leopoldina na independência?",
+    "verso": "Como regente, presidiu o Conselho de Estado de 2/9/1822 que decidiu a separação e escreveu a D. Pedro recomendando romper com Portugal."
+   }
+  ]
+ },
+ {
+  "id": "jose-bonifacio",
+  "nome": "José Bonifácio de Andrada e Silva",
+  "vida": "1763–1838",
+  "paises": [
+   "brasil",
+   "portugal"
+  ],
+  "areas": [
+   "historia",
+   "politica",
+   "ciencias"
+  ],
+  "papel": "Ministro e principal articulador político da independência",
+  "historia": [
+   "Nascido em Santos, estudou em Coimbra e viveu mais de 30 anos na Europa como cientista; era mineralogista respeitado e descobriu minerais novos.",
+   "De volta ao Brasil, tornou-se ministro de D. Pedro em 1822 e defendeu uma independência sob a monarquia, para manter o território unido e evitar a fragmentação que acontecia na América espanhola.",
+   "Também propôs, ainda nos anos 1820, o fim gradual do tráfico e da escravidão e a integração dos indígenas, ideias rejeitadas pela elite. Brigou com o imperador e foi exilado."
+  ],
+  "mudou": "Ajudou a garantir que o Brasil se tornasse um país só, sob a monarquia. É chamado de Patriarca da Independência.",
+  "marcos": [
+   "his-1822"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que José Bonifácio defendia a monarquia na independência?",
+    "verso": "Para manter o território unido e evitar a fragmentação que ocorria na América espanhola."
+   }
+  ]
+ },
+ {
+  "id": "luis-gama",
+  "nome": "Luís Gama",
+  "vida": "1830–1882",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "sociologia",
+   "politica"
+  ],
+  "papel": "Ex-escravizado que libertou centenas de pessoas nos tribunais",
+  "historia": [
+   "Filho de uma africana livre, Luísa Mahin, e de um fidalgo português, nasceu livre em Salvador. Aos 10 anos foi vendido ilegalmente pelo próprio pai como escravizado e levado para São Paulo.",
+   "Aprendeu a ler aos 17 anos, provou que era livre e fugiu. Trabalhou como escrivão de polícia, jornalista e poeta satírico, e estudou direito por conta própria, sem poder frequentar a faculdade.",
+   "Como advogado sem diploma (rábula), usou a lei de 1831, que proibia o tráfico, para provar na Justiça que africanos trazidos depois dela eram livres. Segundo ele próprio, libertou mais de 500 pessoas. Em 2015 a OAB o reconheceu como advogado."
+  ],
+  "mudou": "Mostrou que a abolição também foi conquistada por pessoas negras, usando as leis do próprio Estado escravista contra ele.",
+  "marcos": [
+   "his-1888"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Que lei Luís Gama usava nos tribunais?",
+    "verso": "A lei de 1831 que proibia o tráfico: africanos trazidos depois dela estavam escravizados ilegalmente."
+   }
+  ]
+ },
+ {
+  "id": "andre-reboucas",
+  "nome": "André Rebouças",
+  "vida": "1838–1898",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "economia"
+  ],
+  "papel": "Engenheiro negro e abolicionista",
+  "historia": [
+   "Filho de um advogado e conselheiro do Império, neto de uma ex-escravizada, formou-se engenheiro e construiu docas e obras de abastecimento de água no Rio de Janeiro.",
+   "Foi um dos organizadores do movimento abolicionista e defendia algo além da Lei Áurea: uma democracia rural, com terra para os libertos e imposto sobre terras improdutivas.",
+   "Amigo de D. Pedro II, acompanhou a família imperial no exílio depois da República e morreu na ilha da Madeira em 1898."
+  ],
+  "mudou": "Sua proposta de reforma agrária para os libertos não foi adotada, e a falta dela ajuda a explicar a desigualdade racial do pós-abolição.",
+  "marcos": [
+   "his-1888"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que André Rebouças propunha além da abolição?",
+    "verso": "Terra para os libertos (democracia rural) e imposto sobre terras improdutivas."
+   }
+  ]
+ },
+ {
+  "id": "joaquim-nabuco",
+  "nome": "Joaquim Nabuco",
+  "vida": "1849–1910",
+  "paises": [
+   "brasil",
+   "estados-unidos"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Deputado e escritor do abolicionismo",
+  "historia": [
+   "Filho de uma família da elite pernambucana, foi criado até os 8 anos num engenho e contou depois que a cena de um escravizado que pediu para ser comprado por sua madrinha o marcou para sempre.",
+   "Como deputado, fundou a Sociedade Brasileira contra a Escravidão (1880) e escreveu O abolicionismo (1883), em que dizia que a escravidão continuaria marcando o país mesmo depois de acabar.",
+   "Monarquista, depois da República foi diplomata e o primeiro embaixador do Brasil nos Estados Unidos."
+  ],
+  "mudou": "Deu à causa abolicionista argumentos e voz no Parlamento e na imprensa.",
+  "marcos": [
+   "his-1888"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Qual a ideia central de O abolicionismo (1883)?",
+    "verso": "Que a escravidão deixaria marcas no país muito depois de abolida, e por isso era preciso mais que uma lei."
+   }
+  ]
+ },
+ {
+  "id": "princesa-isabel",
+  "nome": "Princesa Isabel",
+  "vida": "1846–1921",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Regente que assinou a Lei Áurea",
+  "historia": [
+   "Filha e herdeira de D. Pedro II, assumiu a regência três vezes enquanto o pai viajava. Em 1871 assinou a Lei do Ventre Livre.",
+   "Em 13 de maio de 1888 assinou a Lei Áurea, de apenas dois artigos, que extinguia a escravidão sem indenização aos senhores e sem medidas para os libertos.",
+   "A abolição sem indenização afastou os fazendeiros da monarquia, e no ano seguinte a República foi proclamada. Isabel morreu no exílio, na França."
+  ],
+  "mudou": "Durante muito tempo a abolição foi contada como um presente da princesa. Hoje a história destaca também a luta dos escravizados, as fugas em massa e o movimento abolicionista, que forçaram a lei.",
+  "marcos": [
+   "his-1888"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que se critica a ideia de abolição como presente da princesa?",
+    "verso": "Porque apaga a resistência dos escravizados, as fugas em massa e a pressão do movimento abolicionista."
+   }
+  ]
+ },
+ {
+  "id": "antonio-conselheiro",
+  "nome": "Antônio Conselheiro",
+  "vida": "1830–1897",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "sociologia"
+  ],
+  "papel": "Líder religioso do arraial de Canudos",
+  "historia": [
+   "Antônio Vicente Mendes Maciel nasceu no Ceará e, depois de perdas pessoais, passou décadas andando pelo sertão como beato, reformando igrejas e cemitérios e pregando.",
+   "Em 1893 fundou o arraial de Belo Monte, em Canudos, na Bahia, que chegou a ter talvez 20 a 25 mil moradores, sertanejos pobres que viviam do trabalho em comum. Criticava a República, o casamento civil e os novos impostos.",
+   "Os jornais e o governo o apresentaram como um monarquista perigoso. Depois de três expedições derrotadas, a quarta destruiu o arraial em outubro de 1897. Conselheiro morreu pouco antes do fim."
+  ],
+  "mudou": "Canudos virou símbolo da violência do Estado contra os pobres do sertão e da incompreensão entre o litoral e o interior.",
+  "marcos": [
+   "his-canudos"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Como a República retratou Canudos?",
+    "verso": "Como um foco monarquista perigoso, o que justificou a destruição do arraial de sertanejos pobres."
+   }
+  ]
+ },
+ {
+  "id": "getulio-vargas",
+  "nome": "Getúlio Vargas",
+  "vida": "1882–1954",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "politica",
+   "economia"
+  ],
+  "papel": "Presidente por 19 anos, entre ditadura e voto",
+  "historia": [
+   "Gaúcho, foi ministro da Fazenda e governador do Rio Grande do Sul. Derrotado na eleição de 1930, liderou o movimento armado que tomou o poder.",
+   "No governo provisório e constitucional (1930–1937) criou o Ministério do Trabalho, o voto secreto e feminino e enfrentou a Revolução Constitucionalista de São Paulo (1932). Em 1937 deu um golpe e instalou o Estado Novo, com censura, polícia política e propaganda.",
+   "Criou a CLT (1943), a Companhia Siderúrgica Nacional e o salário mínimo, e mandou tropas para a Segunda Guerra contra o Eixo. Deposto em 1945, voltou eleito em 1951, criou a Petrobras e se matou em 24 de agosto de 1954, deixando uma carta-testamento."
+  ],
+  "mudou": "Moldou o Estado brasileiro moderno e a relação entre governo e trabalhadores, mas também deixou o modelo do líder que concede direitos de cima para baixo, o populismo.",
+  "marcos": [
+   "his-1930"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Cite três criações da Era Vargas.",
+    "verso": "CLT, salário mínimo, voto secreto e feminino, CSN, Petrobras (qualquer três)."
+   },
+   {
+    "frente": "O que foi o Estado Novo?",
+    "verso": "A ditadura de Vargas de 1937 a 1945, com censura, polícia política e propaganda."
+   }
+  ]
+ },
+ {
+  "id": "vladimir-herzog",
+  "nome": "Vladimir Herzog",
+  "vida": "1937–1975",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Jornalista morto pela ditadura",
+  "historia": [
+   "Nascido na Iugoslávia, numa família judia que fugiu do nazismo, chegou criança ao Brasil. Era diretor de jornalismo da TV Cultura, em São Paulo.",
+   "Em outubro de 1975 se apresentou voluntariamente ao DOI-Codi para prestar depoimento e foi morto sob tortura. Os militares divulgaram uma foto falsa de suicídio.",
+   "Um culto ecumênico na Catedral da Sé reuniu milhares de pessoas, um dos primeiros grandes atos públicos contra a ditadura. Em 1978 a Justiça responsabilizou a União pela morte, e em 2013 o atestado de óbito foi corrigido."
+  ],
+  "mudou": "Sua morte desgastou a ditadura e fortaleceu a luta pela redemocratização e pela verdade sobre os crimes do regime.",
+  "marcos": [
+   "his-ai5"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que a morte de Herzog foi um marco contra a ditadura?",
+    "verso": "A farsa do suicídio foi desmentida e o culto na Sé virou um grande ato público contra o regime."
+   }
+  ]
+ },
+ {
+  "id": "ulysses-guimaraes",
+  "nome": "Ulysses Guimarães",
+  "vida": "1916–1992",
+  "paises": [
+   "brasil"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Presidente da Assembleia Constituinte de 1988",
+  "historia": [
+   "Deputado por décadas, liderou o MDB, partido de oposição permitido pela ditadura. Em 1973 lançou uma anticandidatura à presidência para denunciar a eleição indireta.",
+   "Foi uma das principais vozes da campanha das Diretas Já (1984), apelidado de Senhor Diretas.",
+   "Presidiu a Assembleia Constituinte. Ao promulgar a Constituição, em 5 de outubro de 1988, disse ter ódio e nojo à ditadura e a chamou de Constituição Cidadã. Morreu num acidente de helicóptero em 1992."
+  ],
+  "mudou": "Seu nome ficou ligado à Constituição que ampliou direitos e criou o SUS.",
+  "marcos": [
+   "pol-1988"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+    "verso": "Porque ampliou direitos sociais, civis e políticos depois da ditadura; o nome foi dado por Ulysses Guimarães."
+   }
+  ]
+ }
+]

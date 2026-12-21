@@ -1,0 +1,103 @@
+{
+ "id": "nigeria",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Abuja"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 230 milhões (2024), o país mais populoso da África"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "inglês oficial; hauçá, iorubá e igbo são as maiores das mais de 500 línguas"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 924 mil km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "naira"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal presidencialista, com 36 estados"
+  }
+ ],
+ "geografia": [
+  "A Nigéria fica no oeste da África, no Golfo da Guiné. O rio Níger, que dá nome ao país, e seu afluente Benue formam um grande Y no mapa e dividem o território em regiões. O delta do Níger, no sul, é um dos maiores do mundo, com mangues e muito petróleo.",
+  "O sul é úmido, com florestas tropicais; o centro tem savanas; e o norte é mais seco, chegando ao Sahel, na borda do Saara, onde o avanço do deserto e a falta de chuva aumentam conflitos entre pastores e agricultores.",
+  "Lagos, no litoral, é uma das maiores cidades da África. A população é muito jovem: a idade mediana fica por volta de 18 anos, e a ONU projeta que a Nigéria estará entre os países mais populosos do mundo nas próximas décadas."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Reinos antes dos europeus",
+   "periodo": "até 1800",
+   "paragrafos": [
+    "A cultura Nok, a partir de cerca de 1500 a.C., deixou esculturas de terracota e é uma das mais antigas da África Ocidental a trabalhar o ferro. Ife, cidade sagrada dos iorubás, produziu cabeças de bronze e terracota de grande realismo entre os séculos XII e XV.",
+    "O Reino do Benim, no sul, ficou famoso pelos bronzes, placas de metal que decoravam o palácio do rei, o oba. No norte, as cidades-Estado hauçás e o império de Kanem-Bornu comerciavam pelo Saara e adotaram o islamismo. No sudeste, os igbos viviam em comunidades sem reis centralizados, governadas por conselhos."
+   ]
+  },
+  {
+   "titulo": "O tráfico de escravizados e o Brasil",
+   "periodo": "séculos XVI–XIX",
+   "paragrafos": [
+    "O litoral da atual Nigéria, especialmente a área chamada pelos europeus de Costa dos Escravos e os portos da baía de Biafra, foi uma das principais regiões de embarque no tráfico atlântico. Guerras entre Estados africanos, como no colapso do império iorubá de Oyo no início do século XIX, produziam cativos vendidos aos europeus.",
+    "Muitos iorubás, chamados de nagôs no Brasil, foram trazidos para a Bahia. Deles vêm o candomblé, o culto aos orixás, muitas palavras e comidas. A Revolta dos Malês, em Salvador (1835), foi liderada sobretudo por africanos muçulmanos, muitos hauçás e iorubás. Depois da abolição, alguns ex-escravizados voltaram a Lagos, onde ainda há bairros e casas de estilo brasileiro."
+   ]
+  },
+  {
+   "titulo": "Colonização britânica",
+   "periodo": "1851–1960",
+   "paragrafos": [
+    "Os britânicos ocuparam Lagos em 1861 e foram avançando pelo interior. Em 1897 uma expedição britânica saqueou a cidade do Benim e levou milhares de bronzes, hoje em museus europeus; alguns começaram a ser devolvidos recentemente.",
+    "Em 1914 o norte e o sul foram unidos numa só colônia, a Nigéria, juntando povos com línguas, religiões e histórias muito diferentes. Os britânicos governaram o norte muçulmano por meio dos emires, e o sul, mais cristianizado, recebeu mais escolas, o que criou desigualdades duradouras."
+   ]
+  },
+  {
+   "titulo": "Independência e a guerra de Biafra",
+   "periodo": "1960–1999",
+   "paragrafos": [
+    "A Nigéria ficou independente em 1º de outubro de 1960. As tensões entre as regiões levaram a golpes militares em 1966 e a massacres de igbos no norte. Em 1967 o sudeste, de maioria igbo, declarou independência como República de Biafra.",
+    "A guerra civil (1967–1970) e o bloqueio imposto pelo governo causaram uma fome terrível; estima-se que entre 500 mil e 2 milhões de pessoas morreram, a maioria civis e crianças. Biafra foi derrotada.",
+    "O petróleo, que virou a maior fonte de renda nos anos 1970, enriqueceu elites e militares, mas trouxe corrupção e poluição no delta. Ditaduras militares governaram a maior parte do tempo até 1999; em 1995 o escritor Ken Saro-Wiwa, que defendia o povo ogoni contra a poluição, foi enforcado."
+   ]
+  },
+  {
+   "titulo": "Democracia, Nollywood e desafios",
+   "periodo": "1999–hoje",
+   "paragrafos": [
+    "Desde 1999 a Nigéria tem governos civis eleitos, e em 2015 pela primeira vez um presidente da oposição venceu nas urnas. O norte enfrenta o grupo jihadista Boko Haram, que em 2014 sequestrou 276 meninas de uma escola em Chibok.",
+    "A Nigéria é uma das maiores economias da África e uma potência cultural: a indústria de cinema de Nollywood está entre as que mais produzem filmes no mundo, o afrobeats conquistou o planeta, e escritores como Chinua Achebe, Wole Soyinka, o primeiro africano a ganhar o Nobel de Literatura (1986), e Chimamanda Ngozi Adichie são lidos no mundo todo."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O mundo se despedaça",
+   "autor": "Chinua Achebe",
+   "nivel": 1,
+   "sobre": "Romance sobre uma aldeia igbo na chegada dos missionários e do governo britânico. O livro africano mais lido do mundo."
+  },
+  {
+   "titulo": "Meio sol amarelo",
+   "autor": "Chimamanda Ngozi Adichie",
+   "nivel": 2,
+   "sobre": "Romance sobre a guerra de Biafra contado por personagens de diferentes classes."
+  },
+  {
+   "titulo": "O perigo de uma história única",
+   "autor": "Chimamanda Ngozi Adichie",
+   "nivel": 1,
+   "sobre": "Palestra transformada em livrinho sobre os estereótipos que temos de outros povos."
+  },
+  {
+   "titulo": "A History of Nigeria",
+   "autor": "Toyin Falola e Matthew M. Heaton",
+   "nivel": 3,
+   "sobre": "História completa do país, dos reinos antigos à democracia. Em inglês."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+[
+ {
+  "id": "gandhi",
+  "nome": "Mohandas Gandhi",
+  "vida": "1869–1948",
+  "paises": [
+   "india",
+   "africa-do-sul",
+   "reino-unido"
+  ],
+  "areas": [
+   "politica",
+   "historia",
+   "filosofia"
+  ],
+  "papel": "Líder da independência indiana pela resistência sem violência",
+  "historia": [
+   "Estudou direito em Londres e foi trabalhar na África do Sul, onde em 1893 foi expulso de um vagão de primeira classe por ser indiano. Ali passou mais de 20 anos organizando a comunidade indiana contra leis racistas e criou o método da satyagraha, a força da verdade: desobedecer leis injustas sem violência e aceitar a punição.",
+   "Na Índia, a partir de 1920, liderou boicotes a produtos britânicos, defendeu a fiação caseira e, em 1930, a Marcha do Sal, de cerca de 390 km até o mar. Foi preso várias vezes.",
+   "Lutou contra a intocabilidade e pela união de hindus e muçulmanos, mas não conseguiu evitar a Partição. Foi assassinado em janeiro de 1948 por um nacionalista hindu."
+  ],
+  "mudou": "Seu método inspirou Martin Luther King, Mandela e movimentos pelo mundo. Também é criticado, por exemplo, por posições sobre castas e por declarações racistas contra africanos na juventude.",
+  "marcos": [
+   "his-india-1947"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que era a satyagraha de Gandhi?",
+    "verso": "Desobedecer leis injustas sem violência e aceitar a punição, para expor a injustiça."
+   },
+   {
+    "frente": "O que foi a Marcha do Sal (1930)?",
+    "verso": "Caminhada até o mar para produzir sal, desafiando o monopólio britânico."
+   }
+  ]
+ },
+ {
+  "id": "ambedkar",
+  "nome": "B. R. Ambedkar",
+  "vida": "1891–1956",
+  "paises": [
+   "india"
+  ],
+  "areas": [
+   "politica",
+   "sociologia",
+   "economia"
+  ],
+  "papel": "Dalit que liderou a escrita da Constituição indiana",
+  "historia": [
+   "Nasceu numa casta considerada intocável. Na escola tinha de sentar no chão, separado, e não podia beber da mesma água que os colegas.",
+   "Mesmo assim fez doutorados em economia na Universidade Columbia e na London School of Economics, raros para qualquer indiano da época. Tornou-se o grande líder dos dalits e discordou de Gandhi, que queria reformar o hinduísmo por dentro, enquanto Ambedkar defendia acabar com o sistema de castas.",
+   "Presidiu o comitê que redigiu a Constituição de 1950, que aboliu a intocabilidade e criou reservas de vagas para grupos discriminados. Pouco antes de morrer, converteu-se ao budismo com centenas de milhares de seguidores."
+  ],
+  "mudou": "As cotas indianas para castas discriminadas, das mais antigas do mundo, são parte do debate sobre ações afirmativas, inclusive as cotas no Brasil.",
+  "marcos": [
+   "his-india-1947",
+   "soc-cotas"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Quem foi Ambedkar?",
+    "verso": "Líder dalit e economista que presidiu a redação da Constituição indiana, que aboliu a intocabilidade e criou cotas."
+   }
+  ]
+ },
+ {
+  "id": "mandela",
+  "nome": "Nelson Mandela",
+  "vida": "1918–2013",
+  "paises": [
+   "africa-do-sul"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Líder contra o apartheid e primeiro presidente eleito por todos",
+  "historia": [
+   "Advogado, abriu com Oliver Tambo o primeiro escritório de advocacia negro de Joanesburgo e virou líder do ANC. Depois do massacre de Sharpeville (1960) e da proibição do ANC, ajudou a criar o braço armado do movimento.",
+   "Foi condenado à prisão perpétua em 1964 e passou 27 anos preso, 18 deles na ilha de Robben, quebrando pedras. Recusou ofertas de libertação condicional que exigiam renunciar à luta.",
+   "Libertado em 1990, negociou com De Klerk o fim do apartheid, ganhou o Nobel da Paz (1993) e foi eleito presidente em 1994. Governou um só mandato e apostou na reconciliação."
+  ],
+  "mudou": "Virou símbolo mundial de luta contra o racismo e de transição pacífica. Até 2008 ainda constava numa lista de vigilância de terrorismo dos EUA, o que mostra como heróis e inimigos mudam com o tempo.",
+  "marcos": [
+   "his-apartheid",
+   "his-mandela"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Quanto tempo Mandela ficou preso e quando foi eleito?",
+    "verso": "27 anos (1962–1990); eleito presidente em 1994."
+   }
+  ]
+ },
+ {
+  "id": "tutu",
+  "nome": "Desmond Tutu",
+  "vida": "1931–2021",
+  "paises": [
+   "africa-do-sul"
+  ],
+  "areas": [
+   "politica",
+   "filosofia"
+  ],
+  "papel": "Arcebispo que presidiu a Comissão da Verdade e Reconciliação",
+  "historia": [
+   "Professor e depois padre anglicano, tornou-se o primeiro negro a ser arcebispo da Cidade do Cabo. Defendeu sanções internacionais contra o apartheid e ganhou o Nobel da Paz em 1984.",
+   "Presidiu a Comissão da Verdade e Reconciliação (1996–1998), que ouviu milhares de vítimas e ofereceu anistia a quem confessasse crimes políticos por completo. Muitas sessões foram transmitidas ao vivo.",
+   "Popularizou a ideia africana de ubuntu: eu sou porque nós somos. Depois do apartheid, criticou também a corrupção do ANC."
+  ],
+  "mudou": "O modelo da comissão inspirou a justiça de transição em vários países, inclusive a Comissão Nacional da Verdade no Brasil (2012–2014).",
+  "marcos": [
+   "his-mandela"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que fazia a Comissão da Verdade e Reconciliação?",
+    "verso": "Ouvia vítimas do apartheid e oferecia anistia a quem confessasse crimes políticos por completo."
+   }
+  ]
+ },
+ {
+  "id": "hitler",
+  "nome": "Adolf Hitler",
+  "vida": "1889–1945",
+  "paises": [
+   "alemanha"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Ditador nazista responsável pela guerra e pelo Holocausto",
+  "historia": [
+   "Nascido na Áustria, foi soldado na Primeira Guerra e entrou num pequeno partido de extrema direita em Munique, que transformou no Partido Nazista. Depois de um golpe fracassado em 1923, escreveu na prisão Minha luta, com suas ideias racistas e antissemitas.",
+   "A crise de 1929 fez o partido crescer. Em 1933 foi nomeado chanceler por políticos conservadores que achavam que poderiam controlá-lo. Em meses, usou o incêndio do Reichstag e uma lei de plenos poderes para acabar com a democracia.",
+   "Invadiu a Polônia em 1939 e ordenou o assassinato sistemático dos judeus da Europa. Matou-se em Berlim em abril de 1945."
+  ],
+  "mudou": "Seu regime causou a guerra mais mortal da história e o Holocausto. Estudar como ele chegou ao poder legalmente é estudar como democracias podem morrer.",
+  "marcos": [
+   "pol-1933",
+   "his-1945"
+  ],
+  "aulas": [
+   "arendt"
+  ],
+  "cartoes": [
+   {
+    "frente": "Como Hitler chegou ao poder em 1933?",
+    "verso": "Foi nomeado chanceler legalmente, por acordo com conservadores, e em meses destruiu a democracia por dentro."
+   }
+  ]
+ },
+ {
+  "id": "fidel",
+  "nome": "Fidel Castro",
+  "vida": "1926–2016",
+  "paises": [
+   "cuba",
+   "estados-unidos",
+   "russia"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Líder da Revolução Cubana",
+  "historia": [
+   "Filho de um rico fazendeiro, advogado, atacou o quartel Moncada em 1953 contra a ditadura de Batista. No julgamento, fez o discurso que terminava com a frase a história me absolverá.",
+   "Do exílio no México, voltou em 1956 com 82 homens, incluindo Che Guevara. Poucos sobreviveram ao desembarque, mas a guerrilha cresceu na Sierra Maestra e tomou o poder em janeiro de 1959.",
+   "Aliou-se à URSS, enfrentou a invasão da Baía dos Porcos e a Crise dos Mísseis e governou até 2008 com partido único. Ampliou saúde e educação, mas reprimiu opositores e viu centenas de milhares de cubanos emigrarem."
+  ],
+  "mudou": "Fez de uma pequena ilha um ator da Guerra Fria e inspirou e assustou a América Latina. A reação a Cuba ajudou a justificar golpes, como o de 1964 no Brasil.",
+  "marcos": [
+   "his-cuba-1959"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que a Revolução Cubana importou para o Brasil?",
+    "verso": "O medo de outra Cuba foi usado para justificar golpes e ditaduras na América Latina, como o de 1964."
+   }
+  ]
+ },
+ {
+  "id": "rosalind-franklin",
+  "nome": "Rosalind Franklin",
+  "vida": "1920–1958",
+  "paises": [
+   "reino-unido"
+  ],
+  "areas": [
+   "ciencias"
+  ],
+  "papel": "Cientista cuja imagem revelou a forma do DNA",
+  "historia": [
+   "Química britânica especialista em difração de raios X, técnica que permite deduzir a estrutura de moléculas a partir do padrão que os raios formam ao atravessá-las.",
+   "No King's College de Londres, em 1952, sua equipe obteve a Foto 51, a imagem mais nítida do DNA até então, que mostrava uma estrutura em hélice. Sem ela saber, a foto e seus dados foram mostrados a James Watson e Francis Crick, que publicaram o modelo da dupla hélice em 1953.",
+   "Depois pesquisou vírus, com trabalhos importantes. Morreu de câncer aos 37 anos, em 1958. O Nobel de 1962 foi para Watson, Crick e Wilkins; o prêmio não é dado a pessoas mortas."
+  ],
+  "mudou": "Seu caso virou o exemplo mais citado de como as contribuições de mulheres na ciência foram apagadas.",
+  "marcos": [
+   "cie-dna"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Qual foi a contribuição de Rosalind Franklin para o DNA?",
+    "verso": "Obteve a Foto 51 e dados de raios X que mostravam a hélice, usados por Watson e Crick sem que ela soubesse."
+   }
+  ]
+ },
+ {
+  "id": "gorbachev",
+  "nome": "Mikhail Gorbachev",
+  "vida": "1931–2022",
+  "paises": [
+   "russia",
+   "alemanha"
+  ],
+  "areas": [
+   "politica",
+   "historia",
+   "economia"
+  ],
+  "papel": "Último líder da União Soviética",
+  "historia": [
+   "Filho de camponeses, chegou ao topo do Partido Comunista em 1985, com 54 anos, quando a economia soviética estava estagnada e a guerra no Afeganistão se arrastava.",
+   "Lançou a glasnost, a abertura com menos censura, e a perestroika, a reestruturação da economia. Assinou com os EUA tratados de redução de armas nucleares.",
+   "Em 1989 não enviou tanques quando os países do Leste Europeu derrubaram seus regimes comunistas e o Muro de Berlim caiu. Sobreviveu a uma tentativa de golpe em 1991 e renunciou em dezembro, quando a URSS deixou de existir. Ganhou o Nobel da Paz em 1990."
+  ],
+  "mudou": "Encerrou a Guerra Fria sem guerra entre as superpotências. No Ocidente é celebrado; na Rússia, muitos o culpam pelo fim do império e pela crise dos anos 1990.",
+  "marcos": [
+   "pol-1989"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que eram a glasnost e a perestroika?",
+    "verso": "Abertura política (menos censura) e reestruturação econômica, as reformas de Gorbachev nos anos 1980."
+   }
+  ]
+ },
+ {
+  "id": "rosa-parks",
+  "nome": "Rosa Parks",
+  "vida": "1913–2005",
+  "paises": [
+   "estados-unidos"
+  ],
+  "areas": [
+   "politica",
+   "sociologia",
+   "historia"
+  ],
+  "papel": "Ativista que se recusou a ceder o lugar no ônibus",
+  "historia": [
+   "Costureira em Montgomery, no Alabama, era também secretária da seção local da NAACP, a principal organização pelos direitos dos negros, e já militava havia anos.",
+   "Em 1º de dezembro de 1955 se recusou a ceder seu lugar no ônibus a um passageiro branco e foi presa. Não foi um gesto de cansaço espontâneo, como se conta às vezes, mas um ato consciente de alguém preparado.",
+   "A prisão desencadeou o boicote aos ônibus de Montgomery, que durou 381 dias e revelou o jovem pastor Martin Luther King Jr. Em 1956 a Suprema Corte declarou a segregação nos ônibus inconstitucional."
+  ],
+  "mudou": "O boicote foi um dos começos do movimento pelos direitos civis, que derrubou a segregação legal nos EUA em 1964–1965.",
+  "marcos": [],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que o gesto de Rosa Parks não foi só cansaço?",
+    "verso": "Ela era militante experiente da NAACP; o ato foi consciente e organizou o boicote de 381 dias."
+   }
+  ]
+ },
+ {
+  "id": "bolivar",
+  "nome": "Simón Bolívar",
+  "vida": "1783–1830",
+  "paises": [
+   "peru",
+   "espanha"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Libertador de boa parte da América do Sul espanhola",
+  "historia": [
+   "Nasceu em Caracas, numa família rica de origem espanhola. Viajou à Europa, viu Napoleão e jurou em Roma libertar a América.",
+   "Liderou guerras de independência por quase 20 anos, com derrotas e exílios. Libertou o que hoje são Venezuela, Colômbia, Equador, Panamá, Peru e Bolívia, que ganhou seu nome.",
+   "Sonhava com uma grande confederação americana, a Grã-Colômbia, mas ela se desfez em brigas regionais. Morreu doente e desiludido em 1830."
+  ],
+  "mudou": "É herói em vários países e símbolo da união latino-americana. A fragmentação da América espanhola, em contraste com a unidade do Brasil, é tema comum de comparação.",
+  "marcos": [
+   "his-1822"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que a América espanhola se dividiu e o Brasil não?",
+    "verso": "Entre outros fatores, a monarquia e a elite unidas em torno do Rio no Brasil, enquanto as regiões espanholas tinham elites rivais; o projeto de Bolívar fracassou."
+   }
+  ]
+ }
+]

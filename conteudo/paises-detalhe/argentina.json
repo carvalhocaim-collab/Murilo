@@ -1,0 +1,104 @@
+{
+ "id": "argentina",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Buenos Aires"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 46 milhões (2022)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "espanhol"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 2,78 milhões de km², o 8º maior país do mundo"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "peso argentino"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal presidencialista, com 23 províncias e a Cidade Autônoma de Buenos Aires"
+  }
+ ],
+ "geografia": [
+  "A Argentina se estende por mais de 3.500 km de norte a sul, do clima subtropical ao frio da Patagônia e da Terra do Fogo, perto da Antártida. A oeste ficam os Andes, com o Aconcágua, o ponto mais alto das Américas, com quase 7 mil metros.",
+  "No centro estão os Pampas, planícies de solo muito fértil, ideais para gado e grãos. Elas fizeram da Argentina um dos maiores exportadores de carne, soja e trigo do mundo. O rio da Prata, na foz dos rios Paraná e Uruguai, é a porta de entrada da capital.",
+  "Cerca de um terço da população vive na Grande Buenos Aires. Na fronteira com o Brasil e o Paraguai ficam as Cataratas do Iguaçu."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Povos originários e colônia",
+   "periodo": "até 1810",
+   "paragrafos": [
+    "Antes dos europeus, o noroeste fazia parte da área de influência inca, os guaranis viviam no nordeste, e povos caçadores e coletores ocupavam os Pampas e a Patagônia.",
+    "A colonização espanhola começou pelo noroeste, ligado às minas de Potosí. Buenos Aires, fundada de vez em 1580, foi por muito tempo uma cidade periférica, que vivia em parte do contrabando. Em 1776 virou capital do Vice-Reino do Rio da Prata."
+   ]
+  },
+  {
+   "titulo": "Independência e guerras civis",
+   "periodo": "1810–1880",
+   "paragrafos": [
+    "Em maio de 1810, aproveitando a crise da Espanha invadida por Napoleão, Buenos Aires formou uma junta de governo. A independência foi declarada em 1816, e José de San Martín atravessou os Andes para libertar o Chile e o Peru.",
+    "Seguiram décadas de guerras entre unitários, que queriam um governo centralizado em Buenos Aires, e federalistas, ligados aos caudilhos das províncias. Juan Manuel de Rosas governou com mão de ferro entre 1829 e 1852. Domingo Sarmiento, que depois foi presidente, escreveu Facundo, opondo civilização e barbárie. A Constituição veio em 1853.",
+    "Com Brasil e Uruguai, a Argentina lutou na Guerra do Paraguai (1864–1870). Na década de 1870 a chamada Conquista do Deserto tomou as terras indígenas dos Pampas e da Patagônia, com massacres e deslocamentos."
+   ]
+  },
+  {
+   "titulo": "Imigração e riqueza",
+   "periodo": "1880–1930",
+   "paragrafos": [
+    "Entre 1880 e 1930 a Argentina recebeu milhões de imigrantes, sobretudo italianos e espanhóis; em alguns momentos, uma grande parte dos moradores de Buenos Aires tinha nascido fora do país. Exportando carne e trigo para a Europa, o país esteve por volta de 1900 entre os de maior renda por habitante do mundo.",
+    "Buenos Aires se modernizou com metrô, teatros e o tango, nascido nos bairros pobres do porto. O voto secreto e obrigatório para homens veio em 1912."
+   ]
+  },
+  {
+   "titulo": "Perón, golpes e ditadura",
+   "periodo": "1930–1983",
+   "paragrafos": [
+    "Em 1930 aconteceu o primeiro de vários golpes militares do século. Juan Domingo Perón, eleito em 1946, ampliou direitos trabalhistas, nacionalizou empresas e criou o peronismo, movimento que até hoje divide o país. Sua esposa, Eva Perón, era muito popular entre os pobres. O voto feminino veio em 1947. Perón foi derrubado em 1955.",
+    "A ditadura de 1976 a 1983 foi a mais violenta da história argentina. Os militares sequestraram, torturaram e fizeram desaparecer milhares de pessoas, muitas jogadas ao mar em voos da morte; a comissão oficial CONADEP documentou cerca de 9 mil casos em 1984, e organizações de direitos humanos estimam 30 mil desaparecidos, já que muitos casos nunca foram denunciados. As Mães da Praça de Maio passaram a marchar todas as quintas-feiras exigindo saber onde estavam seus filhos.",
+    "Em 1982 a ditadura invadiu as Ilhas Malvinas, ocupadas pelo Reino Unido, e foi derrotada. A derrota acelerou a volta da democracia."
+   ]
+  },
+  {
+   "titulo": "Democracia e crises",
+   "periodo": "1983–hoje",
+   "paragrafos": [
+    "O presidente Raúl Alfonsín levou os comandantes da ditadura a julgamento em 1985, algo raro no mundo naquela época. Depois de leis de perdão nos anos 1980 e 1990, os julgamentos foram retomados a partir de 2003.",
+    "A economia teve hiperinflação (1989), um período de paridade do peso com o dólar, e uma crise enorme em 2001, com o confisco de depósitos e cinco presidentes em poucos dias. A inflação alta voltou nos anos 2010 e 2020. Na cultura, o país deu ao mundo Borges, Cortázar, o tango, Maradona e Messi, e um papa, Francisco, eleito em 2013."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Ficções",
+   "autor": "Jorge Luis Borges",
+   "nivel": 2,
+   "sobre": "Contos curtos e cheios de ideias filosóficas. Comece por A biblioteca de Babel e Funes, o memorioso."
+  },
+  {
+   "titulo": "Nunca más",
+   "autor": "Comissão Nacional sobre o Desaparecimento de Pessoas (CONADEP)",
+   "nivel": 2,
+   "sobre": "O relatório de 1984 sobre os crimes da ditadura. Leia trechos; é um documento histórico."
+  },
+  {
+   "titulo": "Brasil e Argentina: um ensaio de história comparada (1850–2002)",
+   "autor": "Boris Fausto e Fernando Devoto",
+   "nivel": 3,
+   "sobre": "Compara os dois países lado a lado: imigração, Estado, Vargas e Perón, ditaduras."
+  },
+  {
+   "titulo": "Facundo: civilização e barbárie",
+   "autor": "Domingo Faustino Sarmiento",
+   "nivel": 3,
+   "sobre": "Clássico de 1845 sobre caudilhos e o futuro do país. Mostra como a elite liberal via o interior e os povos do campo."
+  }
+ ]
+}

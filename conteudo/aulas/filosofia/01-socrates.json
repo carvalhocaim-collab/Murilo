@@ -1,0 +1,59 @@
+{
+  "id": "socrates",
+  "nome": "Sócrates",
+  "datas": "c. 470–399 a.C.",
+  "ano": -470,
+  "ficha": "socrates-e-platao",
+  "contexto": [
+    "Sócrates viveu em Atenas no século V a.C., o século da democracia direta, do Partenon e das tragédias de Sófocles. Na assembleia, os cidadãos decidiam guerras e leis no voto, e quem falasse bem ganhava poder. Por isso floresceram os sofistas, professores pagos que ensinavam a vencer discussões.",
+    "Sócrates era filho de um escultor e de uma parteira, lutou como soldado na Guerra do Peloponeso contra Esparta e não cobrava para ensinar. Passava o dia na praça (a ágora) conversando com quem aparecesse. Ele não escreveu nada: o que sabemos vem de Platão, de Xenofonte e de uma comédia de Aristófanes que zomba dele. Separar o Sócrates real do personagem de Platão é um problema conhecido como “a questão socrática”.",
+    "Em 399 a.C., logo depois de Atenas perder a guerra e passar por um governo de terror, ele foi acusado de não honrar os deuses da cidade e de corromper os jovens. Foi condenado por um júri de cerca de 500 cidadãos e bebeu cicuta, recusando um plano de fuga."
+  ],
+  "pergunta": "O que é viver bem, e como posso saber se sei aquilo que acho que sei?",
+  "conceitos": [
+    {
+      "nome": "Elenco (o método socrático)",
+      "explicacao": "Sócrates pede uma definição (“o que é a coragem?”), aceita a resposta e faz perguntas até mostrar que ela contradiz outras coisas em que a pessoa também acredita. A conversa costuma terminar sem resposta final, mas com a pessoa sabendo que não sabia.",
+      "exemplo": "Alguém diz que coragem é “nunca recuar”. Sócrates pergunta: e o soldado que recua para atrair o inimigo a uma armadilha, é covarde? A definição precisa ser refeita."
+    },
+    {
+      "nome": "Ignorância reconhecida",
+      "explicacao": "Na Apologia, o oráculo de Delfos diz que ninguém é mais sábio que Sócrates. Ele interroga políticos, poetas e artesãos e conclui que sua única vantagem é não achar que sabe o que não sabe. A frase “só sei que nada sei” é um resumo posterior: não aparece assim em Platão.",
+      "exemplo": "Num debate, quem admite “não tenho dados sobre isso” está, nesse ponto, à frente de quem fala com certeza sem ter."
+    },
+    {
+      "nome": "Cuidado da alma",
+      "explicacao": "Para Sócrates, o mais importante não é dinheiro, fama ou corpo, mas tornar a alma (o caráter, a razão) a melhor possível. Daí a frase da Apologia: “uma vida sem exame não vale a pena ser vivida”.",
+      "exemplo": "Perguntar-se no fim do dia por que você agiu como agiu é um exercício socrático."
+    },
+    {
+      "nome": "Ninguém erra de propósito",
+      "explicacao": "Sócrates sustenta que quem sabe de verdade o que é bom faz o bem; o erro vem da ignorância. É o chamado intelectualismo moral.",
+      "exemplo": "Quem fuma sabendo que faz mal desafia essa tese: parece saber e ainda assim agir contra. Aristóteles vai chamar isso de acrasia."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que não fugir da prisão (Críton)",
+    "passos": [
+      "Nunca se deve cometer injustiça, nem mesmo em resposta a uma injustiça sofrida.",
+      "Ao viver a vida inteira em Atenas, Sócrates aceitou, na prática, um acordo de obedecer às leis da cidade.",
+      "Fugir seria quebrar esse acordo e tentar destruir as leis, o que é cometer injustiça.",
+      "Logo, mesmo condenado injustamente, Sócrates não deve fugir."
+    ],
+    "fonte": "Platão, Críton, 49a–54e."
+  },
+  "criticas": [
+    { "quem": "Aristóteles", "texto": "O intelectualismo ignora a fraqueza da vontade: muita gente sabe o que é melhor e age contra." },
+    { "quem": "Nietzsche", "texto": "Em O crepúsculo dos ídolos, vê em Sócrates o início de uma confiança excessiva na razão, que desvaloriza o instinto e a vida." },
+    { "quem": "Leitores do Críton", "texto": "O argumento do acordo é discutido: ninguém escolheu explicitamente nascer em Atenas, e obedecer a uma lei injusta pode ser cumplicidade." }
+  ],
+  "ligacao": "O elenco é o próprio gesto de rasurar: testar uma convicção até achar a falha. É também o modelo da professora IA do aplicativo, que pergunta em vez de concordar.",
+  "leia": "Platão, Apologia de Sócrates e Críton (nível 3 da escada de Filosofia).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Como funciona o elenco, o método de Sócrates?", "verso": "Pede uma definição, aceita a resposta e faz perguntas até mostrar que ela contradiz outras crenças da própria pessoa. Costuma terminar sem resposta final, mas com a ignorância reconhecida." },
+    { "nivel": 1, "frente": "O que é a “ignorância reconhecida” de Sócrates?", "verso": "Sua única vantagem sobre os outros: não achar que sabe o que não sabe (Apologia). “Só sei que nada sei” é um resumo posterior, não está assim em Platão." },
+    { "nivel": 1, "frente": "O que é o intelectualismo moral?", "verso": "A tese de que ninguém erra de propósito: quem sabe de verdade o que é bom faz o bem, e o erro vem da ignorância." },
+    { "nivel": 3, "frente": "Reconstrua o argumento do Críton para Sócrates não fugir.", "verso": "Nunca se deve cometer injustiça, nem em resposta a outra. Viver em Atenas foi aceitar o acordo de obedecer às leis. Fugir quebraria o acordo e seria injustiça. Logo, não deve fugir." },
+    { "nivel": 4, "frente": "Qual a objeção de Aristóteles ao intelectualismo de Sócrates?", "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra." }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "rawls",
+  "nome": "John Rawls",
+  "datas": "1921–2002",
+  "ano": 1921,
+  "ficha": "john-rawls",
+  "contexto": [
+    "John Rawls nasceu em Baltimore, nos Estados Unidos, filho de um advogado e de uma militante pelo voto feminino. Na infância, pegou duas doenças em sequência e as transmitiu aos dois irmãos mais novos, que morreram. Ficou gago pelo resto da vida.",
+    "Lutou na Segunda Guerra no Pacífico e viu Hiroshima pouco depois da bomba. Saiu da guerra tendo perdido a fé religiosa. Fez carreira como professor de filosofia, a maior parte em Harvard.",
+    "Passou quase vinte anos escrevendo Uma teoria da justiça (1971), livro que reviveu a filosofia política no século XX. Depois escreveu O liberalismo político (1993), sobre como pessoas com visões de mundo diferentes podem conviver sob as mesmas regras."
+  ],
+  "pergunta": "Se você não soubesse em que família ia nascer, que regras escolheria para a sociedade?",
+  "conceitos": [
+    {
+      "nome": "Posição original e véu da ignorância",
+      "explicacao": "Um experimento mental: imagine pessoas escolhendo os princípios da sociedade sem saber que lugar ocupariam nela (rica ou pobre, homem ou mulher, talentosa ou não, de qual religião). Sem saber, escolheriam regras justas para todos.",
+      "exemplo": "Quem corta o bolo pega o último pedaço: corta o mais igual possível."
+    },
+    {
+      "nome": "Princípio da liberdade",
+      "explicacao": "O primeiro princípio: cada pessoa tem direito igual ao mais amplo sistema de liberdades básicas compatível com o mesmo sistema para todos (voto, expressão, consciência, integridade). Ele vem antes do segundo.",
+      "exemplo": "Não se pode tirar a liberdade de expressão de ninguém, mesmo que isso aumentasse a renda de todos."
+    },
+    {
+      "nome": "Princípio da diferença",
+      "explicacao": "Desigualdades sociais e econômicas só são justas se beneficiarem os menos favorecidos e se os cargos estiverem abertos a todos com igualdade equitativa de oportunidades.",
+      "exemplo": "Um médico pode ganhar mais se isso atrair gente boa para a medicina e melhorar a saúde de todos, inclusive dos mais pobres."
+    },
+    {
+      "nome": "Loteria natural",
+      "explicacao": "Ninguém merece os talentos com que nasceu nem a família em que nasceu. Por isso, a distribuição de vantagens não deve depender só dessas sortes; a sociedade deve corrigi-las em favor de quem teve menos.",
+      "exemplo": "Quem nasceu numa casa com livros e tempo para estudar não fez nada para merecer isso."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que escolheríamos o princípio da diferença (Uma teoria da justiça)",
+    "passos": [
+      "Princípios justos são os que pessoas livres e iguais escolheriam numa situação imparcial.",
+      "A posição original, sob o véu da ignorância, garante a imparcialidade: ninguém sabe que lugar vai ocupar.",
+      "Sem saber se acabaria entre os mais pobres, uma pessoa racional não arriscaria uma sociedade em que eles ficam na miséria.",
+      "Ela aceitaria desigualdades apenas se elas melhorassem a situação de quem está pior.",
+      "Logo, os princípios de justiça incluem liberdades iguais para todos e o princípio da diferença."
+    ],
+    "fonte": "Rawls, Uma teoria da justiça (1971), capítulos 1 a 3."
+  },
+  "criticas": [
+    { "quem": "Robert Nozick", "texto": "Redistribuir renda para ajudar os mais pobres viola a liberdade de quem a ganhou legitimamente; tributar o trabalho seria como trabalho forçado." },
+    { "quem": "Comunitaristas (Michael Sandel)", "texto": "Não existe um “eu” sem comunidade, história e valores, como supõe o véu da ignorância; a justiça não pode ser pensada no vazio." },
+    { "quem": "Charles Mills e Susan Okin", "texto": "A teoria ideal de Rawls ignora a injustiça racial real (Mills) e a família como lugar de desigualdade de gênero (Okin)." }
+  ],
+  "ligacao": "O véu da ignorância é uma ferramenta perfeita para o Rascunho: perguntar se uma regra seria aceita por quem não sabe se vai nascer na periferia ou no centro. A loteria natural desmonta a ideia de mérito puro.",
+  "leia": "Michael Sandel, Justiça, capítulo sobre Rawls (nível 2); depois Rawls, Justiça como equidade: uma reformulação (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é o véu da ignorância?", "verso": "Escolher as regras da sociedade sem saber que lugar ocuparia nela, o que garante imparcialidade." },
+    { "nivel": 1, "frente": "Qual o primeiro princípio de justiça de Rawls?", "verso": "Liberdades básicas iguais para todos, o mais amplas possível, e ele vem antes do segundo." },
+    { "nivel": 1, "frente": "O que é o princípio da diferença?", "verso": "Desigualdades só são justas se beneficiarem os menos favorecidos, com igualdade equitativa de oportunidades." },
+    { "nivel": 1, "frente": "O que é a loteria natural?", "verso": "Ninguém merece os talentos nem a família em que nasceu; a sociedade deve corrigir essas sortes." },
+    { "nivel": 3, "frente": "Por que, sob o véu, escolheríamos o princípio da diferença?", "verso": "Sem saber se ficaria entre os mais pobres, ninguém arriscaria uma sociedade em que eles ficam na miséria." },
+    { "nivel": 4, "frente": "Qual a crítica de Nozick a Rawls?", "verso": "Redistribuir viola a liberdade de quem ganhou legitimamente; tributar o trabalho seria como trabalho forçado." }
+  ]
+}

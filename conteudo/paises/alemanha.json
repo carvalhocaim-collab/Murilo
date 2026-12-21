@@ -1,0 +1,36 @@
+{
+  "id": "alemanha",
+  "codigo": "276",
+  "nome": "Alemanha",
+  "continente": "Europa",
+  "resumo": "Só se unificou como país em 1871, mas a região foi berço da imprensa de Gutenberg, da Reforma Protestante e de grandes filósofos e cientistas. No século XX, provocou as duas guerras mundiais e o Holocausto, foi dividida na Guerra Fria e reunificada em 1990.",
+  "porque": [
+    "A imprensa de tipos móveis de Gutenberg (por volta de 1450) barateou os livros e espalhou ideias, ajudando a Reforma, a ciência e a alfabetização.",
+    "A Reforma de Lutero (1517) dividiu o cristianismo ocidental e mudou a política, a cultura e até a economia da Europa, como estudou Weber.",
+    "O nazismo e o Holocausto, que matou cerca de 6 milhões de judeus, são o principal exemplo histórico de até onde podem ir o racismo, a propaganda e o totalitarismo."
+  ],
+  "linha": [
+    { "ano": "c. 1450", "titulo": "A imprensa de Gutenberg", "texto": "Em Mainz, Johannes Gutenberg desenvolve a impressão com tipos móveis de metal. Em poucas décadas, milhões de livros circulam pela Europa." },
+    { "ano": "1517", "titulo": "A Reforma Protestante", "texto": "O monge Martinho Lutero publica 95 teses contra a venda de indulgências pela Igreja. A imprensa espalha suas ideias, e o protestantismo se divide em várias igrejas." },
+    { "ano": "1618–1648", "titulo": "Guerra dos Trinta Anos", "texto": "Guerras religiosas e políticas devastam a região. A Paz de Vestfália (1648) estabelece o princípio de Estados soberanos, base das relações internacionais modernas." },
+    { "ano": "1871", "titulo": "Unificação", "texto": "Sob a liderança da Prússia e do chanceler Otto von Bismarck, os Estados alemães se unificam num império. Bismarck cria, nos anos 1880, os primeiros seguros sociais obrigatórios para trabalhadores." },
+    { "ano": "1914–1918", "titulo": "Primeira Guerra Mundial", "texto": "A Alemanha perde a guerra, e o Tratado de Versalhes (1919) impõe perdas territoriais e pesadas reparações, que Keynes previu que trariam desastre." },
+    { "ano": "1933–1945", "titulo": "Nazismo e Holocausto", "texto": "Hitler chega ao poder em 1933 e instala uma ditadura totalitária. A invasão da Polônia em 1939 começa a Segunda Guerra. Os nazistas assassinam cerca de 6 milhões de judeus, além de ciganos, pessoas com deficiência, homossexuais e opositores." },
+    { "ano": "1961–1989", "titulo": "O Muro de Berlim", "texto": "Dividida entre Alemanha Ocidental (capitalista) e Oriental (comunista), o governo oriental ergue um muro em Berlim em 1961. A queda do muro, em 9 de novembro de 1989, simboliza o fim da Guerra Fria." },
+    { "ano": "1990", "titulo": "Reunificação", "texto": "As duas Alemanhas se reunificam, e o país se torna a maior economia da Europa." }
+  ],
+  "conexoes": [
+    { "area": "filosofia", "texto": "Kant, Nietzsche e Marx eram alemães; Hannah Arendt estudou com Heidegger antes de fugir do nazismo." },
+    { "area": "sociologia", "texto": "Max Weber ligou a ética protestante ao espírito do capitalismo." },
+    { "area": "politica", "texto": "Arendt escreveu Origens do totalitarismo a partir da experiência nazista, e Eichmann em Jerusalém sobre um dos organizadores do Holocausto." },
+    { "area": "economia", "texto": "Keynes criticou as reparações de Versalhes; a hiperinflação alemã de 1923 é um caso clássico de colapso de uma moeda." }
+  ],
+  "aulas": ["kant", "nietzsche", "marx", "weber", "arendt", "keynes"],
+  "leia": "Primo Levi, É isto um homem? (nível 2), relato de um sobrevivente de Auschwitz.",
+  "cartoes": [
+    { "frente": "Por que a imprensa de Gutenberg foi tão importante?", "verso": "Barateou os livros e espalhou ideias, ajudando a Reforma, a ciência e a alfabetização." },
+    { "frente": "O que estabeleceu a Paz de Vestfália (1648)?", "verso": "O princípio de Estados soberanos, base das relações internacionais modernas." },
+    { "frente": "Quantos judeus foram assassinados no Holocausto?", "verso": "Cerca de 6 milhões." },
+    { "frente": "O que simboliza a queda do Muro de Berlim (1989)?", "verso": "O fim da Guerra Fria." }
+  ]
+}

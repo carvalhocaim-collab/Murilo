@@ -1,0 +1,340 @@
+[
+ {
+  "id": "malinche",
+  "nome": "Malinche (Malintzin, Doña Marina)",
+  "vida": "c. 1500–c. 1529",
+  "paises": [
+   "mexico",
+   "espanha"
+  ],
+  "areas": [
+   "historia"
+  ],
+  "papel": "Tradutora indígena de Hernán Cortés",
+  "historia": [
+   "Nascida numa família nobre de língua náuatle, foi vendida ou entregue como escravizada a povos maias quando criança, e por isso falava as duas línguas. Em 1519 foi dada a Cortés junto com outras 19 mulheres.",
+   "Com um espanhol que falava maia, formou uma cadeia de tradução e logo aprendeu o espanhol. Foi a voz de Cortés nas negociações com Moctezuma e com os povos aliados, e alertou os espanhóis sobre planos de ataque.",
+   "Teve um filho com Cortés, Martín, considerado um dos primeiros mestiços do México."
+  ],
+  "mudou": "Sem a tradução e a leitura política de Malinche, as alianças que derrubaram os astecas seriam muito mais difíceis. No México, malinchismo virou sinônimo de traição, mas hoje muitos a veem como uma mulher escravizada que sobreviveu como pôde.",
+  "marcos": [
+   "his-1492"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Por que Malinche foi decisiva na conquista do México?",
+    "verso": "Como tradutora e conselheira, tornou possíveis as negociações e as alianças com povos inimigos dos astecas."
+   }
+  ]
+ },
+ {
+  "id": "las-casas",
+  "nome": "Bartolomé de las Casas",
+  "vida": "1484–1566",
+  "paises": [
+   "espanha",
+   "mexico",
+   "cuba"
+  ],
+  "areas": [
+   "historia",
+   "filosofia",
+   "politica"
+  ],
+  "papel": "Frade que denunciou a violência da conquista",
+  "historia": [
+   "Chegou à América em 1502 e foi dono de terras e de indígenas em regime de encomienda em Cuba. Em 1514 mudou de ideia, renunciou a eles e passou a denunciar o tratamento dado aos povos indígenas.",
+   "Escreveu a Brevíssima relação da destruição das Índias (1552) e defendeu, no debate de Valladolid (1550–1551), que os indígenas eram seres humanos plenos, com direito à liberdade e às suas terras.",
+   "Num primeiro momento chegou a sugerir trazer africanos para poupar os indígenas, algo de que depois se arrependeu por escrito."
+  ],
+  "mudou": "Influenciou as Leis Novas de 1542, que tentaram limitar a escravização de indígenas, e é visto como um precursor dos direitos humanos.",
+  "marcos": [
+   "his-1492",
+   "eco-potosi"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que Las Casas defendeu no debate de Valladolid?",
+    "verso": "Que os indígenas eram humanos plenos, com direito à liberdade, e não podiam ser escravizados ou conquistados pela força."
+   }
+  ]
+ },
+ {
+  "id": "atahualpa",
+  "nome": "Atahualpa",
+  "vida": "c. 1502–1533",
+  "paises": [
+   "peru"
+  ],
+  "areas": [
+   "historia"
+  ],
+  "papel": "Último imperador inca independente",
+  "historia": [
+   "Filho do imperador Huayna Cápac, que morreu por volta de 1527, provavelmente de varíola, antes mesmo de os espanhóis chegarem ao Peru. A sucessão virou uma guerra civil entre Atahualpa e seu irmão Huáscar, que Atahualpa venceu.",
+   "Em novembro de 1532, em Cajamarca, Francisco Pizarro e cerca de 170 espanhóis o capturaram numa emboscada, matando milhares de acompanhantes desarmados.",
+   "Atahualpa ofereceu encher um quarto de ouro e dois de prata como resgate. Os espanhóis receberam o tesouro e mesmo assim o executaram em julho de 1533."
+  ],
+  "mudou": "A guerra civil e as epidemias explicam como poucos espanhóis derrubaram o maior império das Américas.",
+  "marcos": [
+   "his-1492"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Que fatores ajudam a explicar a queda dos incas?",
+    "verso": "A guerra civil entre Atahualpa e Huáscar, as epidemias e a captura do imperador em Cajamarca."
+   }
+  ]
+ },
+ {
+  "id": "njinga",
+  "nome": "Njinga Mbandi",
+  "vida": "c. 1582–1663",
+  "paises": [
+   "angola",
+   "portugal",
+   "paises-baixos"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Rainha de Ndongo e Matamba que enfrentou os portugueses",
+  "historia": [
+   "Em 1622 foi a Luanda negociar com o governador português. Conta-se que, como não lhe ofereceram cadeira, usou uma serva como assento para ficar na mesma altura do governador.",
+   "Batizou-se como Ana de Sousa para fortalecer a negociação, mas quando os portugueses não cumpriram o acordo, voltou à guerra. Tornou-se rainha, conquistou o reino de Matamba e se aliou aos holandeses quando eles tomaram Luanda (1641–1648).",
+   "Lutou e negociou por décadas, controlando rotas do comércio, inclusive de cativos, e assinou a paz com Portugal em 1656."
+  ],
+  "mudou": "É símbolo da resistência africana ao colonialismo e heroína nacional de Angola. Sua história também mostra que líderes africanos participavam do jogo político e comercial do Atlântico, inclusive do tráfico.",
+  "marcos": [
+   "his-trafico"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Quem foi Njinga Mbandi?",
+    "verso": "Rainha de Ndongo e Matamba (atual Angola) que resistiu e negociou com os portugueses no século XVII."
+   }
+  ]
+ },
+ {
+  "id": "toussaint",
+  "nome": "Toussaint Louverture",
+  "vida": "c. 1743–1803",
+  "paises": [
+   "haiti",
+   "franca"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Principal líder da Revolução Haitiana",
+  "historia": [
+   "Nascido escravizado em Saint-Domingue, foi libertado por volta de 1776, sabia ler e chegou a ter terras. Quando a revolta começou, em 1791, juntou-se aos rebeldes e se destacou como estrategista.",
+   "Depois que a França aboliu a escravidão (1794), lutou ao lado dela e derrotou tropas espanholas e britânicas. Em 1801 publicou uma constituição que o fazia governador vitalício e proibia a escravidão para sempre.",
+   "Napoleão enviou um exército para retomar a colônia. Toussaint foi preso em 1802 com uma promessa falsa de negociação e morreu numa prisão gelada no Jura, na França, em 1803."
+  ],
+  "mudou": "Provou que ex-escravizados podiam vencer exércitos europeus e governar. Ao ser preso, teria dito que os franceses tinham cortado só o tronco da árvore da liberdade, que tinha raízes fundas.",
+  "marcos": [
+   "his-haiti",
+   "pol-1789"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "Quem foi Toussaint Louverture?",
+    "verso": "Ex-escravizado que liderou a Revolução Haitiana, derrotou espanhóis e britânicos e foi preso por Napoleão."
+   }
+  ]
+ },
+ {
+  "id": "dessalines",
+  "nome": "Jean-Jacques Dessalines",
+  "vida": "1758–1806",
+  "paises": [
+   "haiti",
+   "franca"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "General que proclamou a independência do Haiti",
+  "historia": [
+   "Nascido escravizado, foi um dos principais generais de Toussaint. Depois da prisão de Toussaint, liderou a guerra final contra o exército de Napoleão, enfraquecido pela febre amarela, e venceu a batalha de Vertières em novembro de 1803.",
+   "Em 1º de janeiro de 1804 proclamou a independência e deu ao país o nome indígena de Haiti. Em 1804 ordenou o massacre da maior parte dos franceses brancos que ficaram na ilha.",
+   "Coroou-se imperador e foi assassinado em 1806 por opositores dentro do próprio governo."
+  ],
+  "mudou": "Fundou o primeiro país das Américas a abolir a escravidão para sempre e o primeiro governado por ex-escravizados.",
+  "marcos": [
+   "his-haiti"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que Dessalines proclamou em 1/1/1804?",
+    "verso": "A independência do Haiti, primeiro país das Américas a abolir de vez a escravidão."
+   }
+  ]
+ },
+ {
+  "id": "robespierre",
+  "nome": "Maximilien de Robespierre",
+  "vida": "1758–1794",
+  "paises": [
+   "franca"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Líder jacobino no período do Terror",
+  "historia": [
+   "Advogado de Arras, foi eleito para os Estados Gerais em 1789. Defendia o voto de todos os homens, era contra a pena de morte no início e ganhou o apelido de Incorruptível.",
+   "Líder dos jacobinos, entrou no Comitê de Salvação Pública em 1793, quando a França estava em guerra com a Europa e em guerra civil. O comitê controlou preços, criou o recrutamento em massa e aplicou o Terror: cerca de 17 mil execuções oficiais e muitas outras mortes sem julgamento.",
+   "Em julho de 1794 (9 Termidor) foi derrubado pelos colegas, que temiam ser os próximos, e guilhotinado no dia seguinte."
+  ],
+  "mudou": "Virou o exemplo clássico do dilema entre defender uma revolução e destruir a liberdade em nome dela.",
+  "marcos": [
+   "pol-1789"
+  ],
+  "aulas": [
+   "rousseau"
+  ],
+  "cartoes": [
+   {
+    "frente": "O que foi o Terror na Revolução Francesa?",
+    "verso": "O período de 1793–1794 em que o governo jacobino executou milhares de supostos inimigos da revolução."
+   }
+  ]
+ },
+ {
+  "id": "olympe-de-gouges",
+  "nome": "Olympe de Gouges",
+  "vida": "1748–1793",
+  "paises": [
+   "franca"
+  ],
+  "areas": [
+   "politica",
+   "filosofia",
+   "historia"
+  ],
+  "papel": "Autora da Declaração dos Direitos da Mulher e da Cidadã",
+  "historia": [
+   "Filha de um açougueiro do sul da França, ficou viúva jovem, mudou-se para Paris e virou dramaturga. Escreveu peças contra a escravidão nas colônias.",
+   "Em 1791, percebendo que a Declaração de 1789 deixava as mulheres de fora, publicou a Declaração dos Direitos da Mulher e da Cidadã. Seu artigo mais citado diz que, se a mulher tem o direito de subir ao cadafalso, deve ter também o de subir à tribuna.",
+   "Criticou Robespierre e os jacobinos e foi guilhotinada em novembro de 1793."
+  ],
+  "mudou": "É uma das pioneiras do feminismo. Mostra que os direitos universais de 1789 não eram tão universais.",
+  "marcos": [
+   "pol-1789"
+  ],
+  "aulas": [
+   "beauvoir"
+  ],
+  "cartoes": [
+   {
+    "frente": "O que Olympe de Gouges denunciou em 1791?",
+    "verso": "Que a Declaração de 1789 excluía as mulheres; ela escreveu a Declaração dos Direitos da Mulher e da Cidadã."
+   }
+  ]
+ },
+ {
+  "id": "jefferson",
+  "nome": "Thomas Jefferson",
+  "vida": "1743–1826",
+  "paises": [
+   "estados-unidos"
+  ],
+  "areas": [
+   "politica",
+   "historia"
+  ],
+  "papel": "Autor da Declaração de Independência dos EUA",
+  "historia": [
+   "Fazendeiro da Virgínia, advogado e leitor de Locke e dos iluministas, redigiu aos 33 anos a Declaração de Independência (1776), com a frase de que todos os homens são criados iguais.",
+   "Foi o terceiro presidente (1801–1809), comprou a Louisiana da França e fundou a Universidade da Virgínia. Defendia a separação entre Igreja e Estado.",
+   "Foi dono de mais de 600 pessoas escravizadas ao longo da vida e teve filhos com Sally Hemings, uma delas, o que hoje é aceito pela maioria dos historiadores com base em DNA e documentos."
+  ],
+  "mudou": "Suas palavras inspiraram revoluções e movimentos por direitos, inclusive o de quem ele escravizava. É o exemplo de como ideias universais conviveram com a escravidão.",
+  "marcos": [
+   "pol-1776"
+  ],
+  "aulas": [
+   "locke"
+  ],
+  "cartoes": [
+   {
+    "frente": "Que contradição marca Thomas Jefferson?",
+    "verso": "Escreveu que todos os homens são criados iguais e foi dono de centenas de escravizados."
+   }
+  ]
+ },
+ {
+  "id": "lenin",
+  "nome": "Vladimir Lênin",
+  "vida": "1870–1924",
+  "paises": [
+   "russia",
+   "alemanha"
+  ],
+  "areas": [
+   "politica",
+   "historia",
+   "economia"
+  ],
+  "papel": "Líder bolchevique da Revolução de Outubro",
+  "historia": [
+   "Seu irmão mais velho foi enforcado em 1887 por planejar matar o czar. Lênin virou marxista, foi exilado na Sibéria e viveu anos fora da Rússia, defendendo um partido de revolucionários profissionais.",
+   "Em abril de 1917 voltou à Rússia num trem autorizado pela Alemanha, que queria tirar a Rússia da guerra, e pregou paz, terra e pão e todo o poder aos sovietes. Em outubro os bolcheviques tomaram o poder.",
+   "Retirou a Rússia da guerra, venceu a guerra civil com o Exército Vermelho e uma polícia política, a Tcheka, e depois recuou parcialmente para o mercado com a Nova Política Econômica (1921). Morreu em 1924 depois de derrames."
+  ],
+  "mudou": "Transformou o marxismo em governo e criou o modelo de partido único que se espalhou no século XX.",
+  "marcos": [
+   "his-1917"
+  ],
+  "aulas": [
+   "marx"
+  ],
+  "cartoes": [
+   {
+    "frente": "Qual era o lema de Lênin em 1917?",
+    "verso": "Paz, terra e pão; todo o poder aos sovietes."
+   }
+  ]
+ },
+ {
+  "id": "zapata",
+  "nome": "Emiliano Zapata",
+  "vida": "1879–1919",
+  "paises": [
+   "mexico"
+  ],
+  "areas": [
+   "historia",
+   "politica"
+  ],
+  "papel": "Líder camponês da Revolução Mexicana",
+  "historia": [
+   "Camponês de Morelos, região de grandes fazendas de açúcar que tomavam as terras das comunidades indígenas e mestiças.",
+   "Entrou na revolução em 1910 e, em 1911, lançou o Plano de Ayala, que exigia devolver as terras às comunidades. Seu lema ficou conhecido como terra e liberdade.",
+   "Lutou contra vários governos que não fizeram a reforma agrária e foi morto numa emboscada em 1919."
+  ],
+  "mudou": "A Constituição de 1917 incorporou a reforma agrária. Seu nome inspirou movimentos camponeses e o zapatismo de Chiapas nos anos 1990.",
+  "marcos": [
+   "his-mexico-1910"
+  ],
+  "aulas": [],
+  "cartoes": [
+   {
+    "frente": "O que exigia o Plano de Ayala, de Zapata?",
+    "verso": "A devolução das terras às comunidades camponesas: reforma agrária."
+   }
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "id": "franca",
+  "codigo": "250",
+  "nome": "França",
+  "continente": "Europa",
+  "resumo": "Berço do Iluminismo e da Revolução Francesa, que espalhou pelo mundo as ideias de cidadania, direitos do homem e soberania do povo. Foi também uma potência colonial na África, no Caribe e na Ásia, e um centro da filosofia, da ciência e das artes.",
+  "porque": [
+    "A Revolução Francesa (1789) criou o vocabulário político moderno: direita e esquerda, cidadão, nação, direitos humanos.",
+    "O Código Civil de Napoleão (1804) serviu de modelo para leis de muitos países, inclusive na América Latina.",
+    "Paris foi por séculos um centro de pensamento: de Descartes a Sartre, Beauvoir, Foucault e Bourdieu."
+  ],
+  "linha": [
+    { "ano": "1637", "titulo": "Descartes", "texto": "René Descartes publica o Discurso do método, com o “penso, logo existo”, e funda a filosofia moderna baseada na dúvida e na razão." },
+    { "ano": "1751–1772", "titulo": "A Enciclopédia", "texto": "Diderot e d’Alembert publicam a Enciclopédia, que reunia o conhecimento da época e criticava a autoridade da Igreja e do rei. Símbolo do Iluminismo." },
+    { "ano": "1789", "titulo": "A Revolução Francesa", "texto": "Em 14 de julho cai a Bastilha, e em agosto a Assembleia aprova a Declaração dos Direitos do Homem e do Cidadão. A monarquia absoluta acaba; o rei Luís XVI é executado em 1793." },
+    { "ano": "1793–1794", "titulo": "O Terror", "texto": "Os jacobinos, liderados por Robespierre, mandam milhares de pessoas para a guilhotina em nome da revolução. O período mostra como uma revolução pela liberdade pode virar perseguição." },
+    { "ano": "1799–1815", "titulo": "Napoleão", "texto": "Napoleão Bonaparte toma o poder, vira imperador e conquista boa parte da Europa, espalhando leis e instituições da revolução, até ser derrotado em Waterloo em 1815." },
+    { "ano": "1848", "titulo": "Primavera dos Povos", "texto": "Uma revolução em Paris derruba o rei e inspira levantes por toda a Europa. A França adota o sufrágio universal masculino e abole a escravidão em suas colônias." },
+    { "ano": "1871", "titulo": "A Comuna de Paris", "texto": "Trabalhadores tomam o governo de Paris por cerca de dois meses. A Comuna é esmagada pelo exército, com milhares de mortos, e vira referência para Marx e para os movimentos operários." },
+    { "ano": "1954–1962", "titulo": "Guerra da Argélia", "texto": "A Argélia luta pela independência numa guerra violenta, com uso de tortura pelo exército francês. Camus, Sartre e Bourdieu se envolveram no debate." },
+    { "ano": "1968", "titulo": "Maio de 68", "texto": "Estudantes e operários fazem protestos e uma greve geral que paralisa o país, com mudanças profundas nos costumes e na cultura." }
+  ],
+  "conexoes": [
+    { "area": "politica", "texto": "Rousseau inspirou os revolucionários; Tocqueville analisou a revolução e a democracia; os termos direita e esquerda nasceram da posição dos deputados na Assembleia de 1789." },
+    { "area": "sociologia", "texto": "Durkheim fundou a sociologia universitária na França, e Bourdieu estudou a escola francesa para mostrar como ela reproduz desigualdades." },
+    { "area": "filosofia", "texto": "Camus e Beauvoir pensaram a liberdade e o absurdo na França ocupada pelos nazistas e no pós-guerra." },
+    { "area": "historia", "texto": "A Escola dos Annales, de Marc Bloch e Braudel, nasceu em Estrasburgo e Paris e mudou o modo de fazer história." }
+  ],
+  "aulas": ["rousseau", "tocqueville", "durkheim", "bourdieu", "camus", "beauvoir", "bloch"],
+  "leia": "Eric Hobsbawm, A era das revoluções, capítulos sobre a Revolução Francesa (nível 2).",
+  "cartoes": [
+    { "frente": "Que documento a Revolução Francesa aprovou em 1789?", "verso": "A Declaração dos Direitos do Homem e do Cidadão." },
+    { "frente": "De onde vêm os termos direita e esquerda na política?", "verso": "Da posição dos deputados na Assembleia francesa de 1789." },
+    { "frente": "O que foi o Terror?", "verso": "O período de 1793–1794 em que os jacobinos mandaram milhares de pessoas para a guilhotina em nome da revolução." },
+    { "frente": "O que foi a Comuna de Paris?", "verso": "O governo operário de Paris em 1871, esmagado pelo exército depois de cerca de dois meses." }
+  ]
+}

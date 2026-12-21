@@ -1,0 +1,111 @@
+{
+ "id": "espanha",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Madri"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 48 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "espanhol (castelhano); catalão, galego e basco são oficiais nas suas regiões"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 506 mil km², com as ilhas Baleares e Canárias"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "monarquia parlamentar, com 17 comunidades autônomas"
+  }
+ ],
+ "geografia": [
+  "A Espanha ocupa a maior parte da Península Ibérica. Seu centro é a Meseta, um planalto alto e seco cercado de montanhas; Madri, no meio dele, é uma das capitais mais altas da Europa. Os Pirineus a separam da França, e no sul, a Serra Nevada fica a poucos quilômetros do Mediterrâneo.",
+  "Há várias Espanhas no clima: o norte atlântico é verde e chuvoso; o interior tem verões muito quentes e invernos frios; o litoral mediterrâneo é ameno; e partes do sudeste estão entre as áreas mais secas da Europa. As ilhas Canárias ficam na costa da África.",
+  "O Estreito de Gibraltar, com apenas cerca de 14 quilômetros, separa a Europa da África. Essa proximidade explica a longa presença muçulmana e, hoje, a chegada de migrantes africanos."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Ibéricos, romanos e visigodos",
+   "periodo": "até 711",
+   "paragrafos": [
+    "Antes dos romanos, a península era habitada por iberos, celtas e outros povos, e recebia colônias de fenícios e gregos. As pinturas da caverna de Altamira, com bisões pintados há cerca de 15 mil anos e sinais ainda mais antigos, de mais de 30 mil anos, estão entre as obras de arte mais antigas da Europa.",
+    "Roma conquistou a Hispânia ao longo de dois séculos e deixou o latim, de onde vêm o espanhol, o português, o catalão e o galego, além de estradas, aquedutos e o cristianismo. Com o fim do império, os visigodos, um povo germânico, formaram um reino com capital em Toledo."
+   ]
+  },
+  {
+   "titulo": "Al-Andalus e a Reconquista",
+   "periodo": "711–1492",
+   "paragrafos": [
+    "Em 711 exércitos muçulmanos vindos do norte da África derrotaram os visigodos e dominaram quase toda a península. Al-Andalus viveu seu auge no Califado de Córdoba, no século X, quando a cidade era uma das maiores da Europa, com bibliotecas, mesquitas e sábios como, mais tarde, o filósofo Averróis e o pensador judeu Maimônides.",
+    "Os reinos cristãos do norte avançaram para o sul ao longo de séculos, num processo que os cristãos chamaram de Reconquista. A convivência entre cristãos, muçulmanos e judeus teve trocas culturais, mas também muita desigualdade e violência; não foi um paraíso de tolerância nem uma guerra contínua.",
+    "O casamento de Isabel de Castela e Fernando de Aragão (1469) uniu as duas maiores coroas. Em 1492 eles tomaram Granada, último reino muçulmano, expulsaram os judeus que não se convertessem e financiaram Colombo. A Inquisição espanhola, criada em 1478, perseguiu convertidos suspeitos de manter a antiga fé."
+   ]
+  },
+  {
+   "titulo": "O império onde o sol não se punha",
+   "periodo": "1492–1700",
+   "paragrafos": [
+    "Em poucas décadas a Espanha conquistou os impérios asteca (1521) e inca (1533) e ocupou a maior parte das Américas. A população indígena caiu de forma catastrófica, principalmente pelas epidemias, mas também pela guerra e pelo trabalho forçado.",
+    "A prata de Potosí e do México financiou guerras na Europa e chegou até a China pelo galeão de Manila, ligando pela primeira vez todos os continentes num mesmo comércio. Sob Carlos V e Filipe II, a Espanha dominou também partes da Itália e dos Países Baixos e, de 1580 a 1640, Portugal.",
+    "O império viveu também o Século de Ouro das artes: Cervantes publicou Dom Quixote em 1605, e Velázquez pintou As Meninas em 1656. Mas as guerras constantes, as falências da coroa e a expulsão dos mouriscos (1609) enfraqueceram o país no século XVII."
+   ]
+  },
+  {
+   "titulo": "Declínio, Napoleão e as independências",
+   "periodo": "1700–1898",
+   "paragrafos": [
+    "Em 1700 a dinastia dos Bourbon, de origem francesa, assumiu o trono depois de uma guerra europeia. Em 1808 Napoleão invadiu a Espanha e colocou seu irmão no trono. O povo se levantou, e a guerra de guerrilhas inspirou os quadros de Goya sobre os horrores da guerra. Em 1812 as Cortes de Cádis escreveram uma das primeiras constituições liberais da Europa.",
+    "Aproveitando o vazio de poder, as colônias americanas se tornaram independentes entre 1810 e 1825. Em 1898 a Espanha perdeu Cuba, Porto Rico e as Filipinas para os Estados Unidos, o fim do império que provocou uma crise de identidade na geração de intelectuais da época."
+   ]
+  },
+  {
+   "titulo": "Guerra Civil, Franco e democracia",
+   "periodo": "1931–hoje",
+   "paragrafos": [
+    "A Segunda República (1931) tentou reformas agrárias, laicas e regionais em um país muito dividido. Em 1936 militares liderados por Francisco Franco se rebelaram. A Guerra Civil (1936–1939) teve massacres dos dois lados; Franco recebeu ajuda da Alemanha nazista e da Itália fascista, e a República, da União Soviética e de voluntários estrangeiros das Brigadas Internacionais.",
+    "Franco governou como ditador até morrer, em 1975, perseguindo opositores e proibindo o uso público do catalão e do basco. O rei Juan Carlos conduziu a transição, e a Constituição de 1978 criou uma democracia com regiões autônomas. A Espanha entrou na Comunidade Europeia em 1986.",
+    "Questões dessa história continuam abertas: o separatismo na Catalunha, que fez um referendo considerado ilegal em 2017, e o debate sobre as valas comuns da Guerra Civil, onde ainda há milhares de desaparecidos."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Dom Quixote",
+   "autor": "Miguel de Cervantes",
+   "nivel": 1,
+   "sobre": "Comece por uma adaptação ou pela primeira parte. É o romance fundador da literatura moderna e mostra a Espanha do Século de Ouro com humor."
+  },
+  {
+   "titulo": "Lutando na Espanha (Homenagem à Catalunha)",
+   "autor": "George Orwell",
+   "nivel": 1,
+   "sobre": "O relato de Orwell como voluntário na Guerra Civil e das brigas internas da esquerda. Leitura de testemunho."
+  },
+  {
+   "titulo": "A conquista da América: a questão do outro",
+   "autor": "Tzvetan Todorov",
+   "nivel": 2,
+   "sobre": "Como Colombo e Cortés enxergaram (ou não) os indígenas. Une história e filosofia."
+  },
+  {
+   "titulo": "A Guerra Civil Espanhola",
+   "autor": "Paul Preston",
+   "nivel": 2,
+   "sobre": "Síntese de um dos maiores especialistas no tema."
+  },
+  {
+   "titulo": "O Mediterrâneo e o mundo mediterrânico na época de Filipe II",
+   "autor": "Fernand Braudel",
+   "nivel": 3,
+   "sobre": "Obra monumental; leia antes a aula de Braudel no app e comece pela primeira parte, sobre geografia."
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "urbanizacao",
+  "disciplina": "geografia",
+  "titulo": "Urbanização e problemas urbanos",
+  "peso": "Geografia urbana é o tema mais cobrado de Geografia em levantamentos recentes (33 questões, 2009–2024)",
+  "competencia": "C2 e C6: espaço geográfico e ambiente",
+  "comoCai": "Mostra uma foto, um mapa ou um gráfico de uma cidade e pergunta sobre segregação, mobilidade, moradia ou impacto ambiental.",
+  "saber": [
+   "Urbanização brasileira rápida e tardia, a partir dos anos 1950, puxada pelo êxodo rural e pela industrialização.",
+   "Metropolização, conurbação, megacidades e rede urbana.",
+   "Segregação socioespacial: favelas, periferias, condomínios fechados, gentrificação.",
+   "Problemas urbanos: enchentes e impermeabilização do solo, ilhas de calor, mobilidade, déficit habitacional.",
+   "Direito à cidade e Estatuto da Cidade (2001), função social da propriedade."
+  ],
+  "armadilhas": [
+   "Achar que favela é só falta de planejamento: o ENEM cobra a relação com desigualdade e preço da terra.",
+   "Confundir conurbação (cidades que se juntam) com metrópole."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [
+    "brasil",
+    "mexico",
+    "nigeria",
+    "india"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "agraria",
+  "disciplina": "geografia",
+  "titulo": "Espaço agrário e questão da terra",
+  "peso": "Geografia agrária foi o tema mais cobrado de Geografia de 2009 a 2016 (cerca de 19%)",
+  "competencia": "C2 e C4: espaço e trabalho",
+  "comoCai": "Relaciona estrutura fundiária, agronegócio, agricultura familiar, conflitos no campo e meio ambiente, muitas vezes com gráficos ou dados do IBGE.",
+  "saber": [
+   "Concentração de terras no Brasil desde as sesmarias e a Lei de Terras (1850).",
+   "Agronegócio exportador (soja, milho, carne) e modernização conservadora: máquinas e química sem mudar a estrutura fundiária.",
+   "Agricultura familiar, que produz grande parte dos alimentos do mercado interno.",
+   "Movimentos sociais do campo (MST), reforma agrária, conflitos e violência no campo.",
+   "Revolução Verde, transgênicos, agrotóxicos e expansão da fronteira agrícola sobre o Cerrado e a Amazônia."
+  ],
+  "armadilhas": [
+   "Tratar agronegócio e agricultura familiar como a mesma coisa.",
+   "Esquecer a origem histórica da concentração de terras (sesmarias, Lei de Terras)."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [
+    "zapata",
+    "andre-reboucas"
+   ],
+   "paises": [
+    "brasil",
+    "mexico",
+    "india"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "ambiente",
+  "disciplina": "geografia",
+  "titulo": "Meio ambiente e sociedade",
+  "peso": "Cerca de 17% das questões de Geografia (2009–2016)",
+  "competencia": "C6: natureza e sociedade",
+  "comoCai": "Pede para relacionar um problema ambiental às atividades humanas e às desigualdades: quem polui, quem sofre o impacto.",
+  "saber": [
+   "Biomas brasileiros e suas ameaças: desmatamento da Amazônia e do Cerrado, Mata Atlântica reduzida.",
+   "Mudanças climáticas, efeito estufa (natural) × aquecimento global (intensificado), acordos (Kyoto, Paris).",
+   "Recursos hídricos, crise hídrica, bacias hidrográficas e conflitos pela água.",
+   "Matriz energética: hidrelétricas, combustíveis fósseis, eólica e solar, impactos de cada uma.",
+   "Desenvolvimento sustentável, justiça ambiental, povos tradicionais como protetores das florestas."
+  ],
+  "armadilhas": [
+   "Confundir efeito estufa (fenômeno natural necessário) com o aquecimento global causado pelas emissões humanas.",
+   "Achar que hidrelétrica não tem impacto ambiental."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [
+    "brasil",
+    "china",
+    "egito",
+    "iraque"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "globalizacao",
+  "disciplina": "geografia",
+  "titulo": "Globalização, economia e geopolítica",
+  "peso": "Cerca de 14% das questões de Geografia (2009–2016)",
+  "competencia": "C2 e C4",
+  "comoCai": "Cobra fluxos de mercadorias, capitais, pessoas e informação, a divisão internacional do trabalho e blocos econômicos, às vezes com mapas.",
+  "saber": [
+   "Revoluções técnicas e meio técnico-científico-informacional (Milton Santos).",
+   "Divisão internacional do trabalho: países centrais e periféricos, exportação de matérias-primas × tecnologia.",
+   "Empresas transnacionais, blocos econômicos (União Europeia, Mercosul), BRICS.",
+   "Migrações internacionais e refugiados.",
+   "Ordem mundial: da bipolaridade da Guerra Fria ao mundo multipolar e à ascensão da China."
+  ],
+  "armadilhas": [
+   "Achar que a globalização é igual para todos: ela aprofunda desigualdades entre e dentro dos países.",
+   "Confundir bloco econômico com aliança militar."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "eco-bretton",
+    "eco-2008",
+    "eco-cepal",
+    "pol-1989"
+   ],
+   "pessoas": [],
+   "paises": [
+    "china",
+    "estados-unidos",
+    "india",
+    "alemanha"
+   ],
+   "aulas": [
+    "furtado"
+   ]
+  }
+ },
+ {
+  "id": "etica",
+  "disciplina": "filosofia",
+  "titulo": "Ética e justiça",
+  "peso": "O tema mais cobrado de Filosofia (cerca de 21%, 2009–2016)",
+  "competencia": "C5: cidadania e ética",
+  "comoCai": "Traz um trecho de um filósofo sobre o que é agir bem ou o que é justo e pede que você identifique a tese. Os autores mais vistos são Aristóteles, Kant, os utilitaristas e os contemporâneos.",
+  "saber": [
+   "Aristóteles: ética das virtudes, o justo meio e a felicidade (eudaimonia) como fim.",
+   "Kant: dever, autonomia e imperativo categórico (agir de modo que sua regra possa valer para todos; tratar as pessoas como fim, nunca só como meio).",
+   "Utilitarismo (Bentham, Mill): a ação certa é a que produz mais felicidade para mais pessoas.",
+   "Estoicos e epicuristas: viver de acordo com a razão, controlar o que depende de nós; prazer como ausência de dor.",
+   "Justiça: Platão (cada um faz o que lhe cabe), Rawls (véu da ignorância)."
+  ],
+  "armadilhas": [
+   "Confundir a ética de Kant (intenção e dever) com o utilitarismo (consequências).",
+   "Achar que o epicurismo defende prazeres exagerados: defende a moderação."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "fil-estoa",
+    "fil-esclarecimento"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "aristoteles",
+    "kant",
+    "epicteto",
+    "seneca",
+    "rawls",
+    "platao"
+   ]
+  }
+ },
+ {
+  "id": "conhecimento",
+  "disciplina": "filosofia",
+  "titulo": "Teoria do conhecimento",
+  "peso": "Cerca de 15% das questões de Filosofia (2009–2016)",
+  "competencia": "C1",
+  "comoCai": "Pede para reconhecer de onde vem o conhecimento segundo cada autor: razão ou experiência.",
+  "saber": [
+   "Platão: o mundo das ideias e a alegoria da caverna.",
+   "Racionalismo de Descartes: dúvida metódica e penso, logo existo.",
+   "Empirismo de Locke e Hume: a mente como folha em branco; o hábito por trás da causalidade.",
+   "Kant: síntese entre razão e experiência.",
+   "Ciência: método científico, Bacon, Popper (falseabilidade) e Kuhn (paradigmas)."
+  ],
+  "armadilhas": [
+   "Trocar racionalismo (razão) com empirismo (experiência).",
+   "Achar que Popper dizia que a ciência prova teorias: para ele, ela tenta refutá-las."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "fil-descartes",
+    "fil-academia"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "platao",
+    "hume",
+    "kant",
+    "popper",
+    "kuhn"
+   ]
+  }
+ },
+ {
+  "id": "politica-filo",
+  "disciplina": "filosofia",
+  "titulo": "Filosofia política e contratualistas",
+  "peso": "Filosofia política é o tema mais cobrado de Filosofia em levantamentos recentes (20 questões, 2009–2024)",
+  "competencia": "C3 e C5",
+  "comoCai": "Compara Hobbes, Locke e Rousseau sobre o estado de natureza e o contrato social, ou traz Maquiavel sobre o poder.",
+  "saber": [
+   "Maquiavel: separação entre política e moral, virtù e fortuna.",
+   "Hobbes: estado de natureza como guerra de todos contra todos; Estado forte (Leviatã) para garantir a paz.",
+   "Locke: direitos naturais (vida, liberdade, propriedade), governo limitado, direito de resistência.",
+   "Rousseau: o ser humano nasce bom, a sociedade o corrompe; vontade geral e soberania popular.",
+   "Montesquieu: separação dos três poderes."
+  ],
+  "armadilhas": [
+   "Misturar o estado de natureza de Hobbes (guerra) com o de Locke (direitos já existentes).",
+   "Achar que Maquiavel recomendava a maldade: ele descrevia como o poder funciona."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "pol-principe",
+    "pol-leviata",
+    "pol-1789"
+   ],
+   "pessoas": [
+    "jefferson"
+   ],
+   "paises": [],
+   "aulas": [
+    "maquiavel",
+    "hobbes",
+    "locke",
+    "rousseau",
+    "tocqueville"
+   ]
+  }
+ },
+ {
+  "id": "filo-contemporanea",
+  "disciplina": "filosofia",
+  "titulo": "Filosofia contemporânea",
+  "peso": "Cerca de 13% das questões de Filosofia (2009–2016)",
+  "competencia": "C1 e C5",
+  "comoCai": "Traz pensadores dos séculos XIX e XX sobre liberdade, existência, poder e técnica.",
+  "saber": [
+   "Nietzsche: crítica da moral e morte de Deus.",
+   "Existencialismo: Sartre (a existência precede a essência), Simone de Beauvoir (ninguém nasce mulher, torna-se).",
+   "Hannah Arendt: banalidade do mal e totalitarismo.",
+   "Escola de Frankfurt: indústria cultural e razão instrumental (Adorno e Horkheimer).",
+   "Foucault: poder disciplinar e vigilância."
+  ],
+  "armadilhas": [
+   "Confundir existencialismo com pessimismo: ele fala de liberdade e responsabilidade.",
+   "Achar que a banalidade do mal quer dizer que o mal é pequeno."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "fil-deus-morto",
+    "fil-segundo-sexo",
+    "fil-sisifo"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "nietzsche",
+    "camus",
+    "beauvoir",
+    "arendt"
+   ]
+  }
+ },
+ {
+  "id": "cidadania",
+  "disciplina": "sociologia",
+  "titulo": "Cidadania, direitos e movimentos sociais",
+  "peso": "O tema mais cobrado de toda Ciências Humanas em levantamentos recentes (47 questões, 2009–2024)",
+  "competencia": "C5: cidadania e democracia",
+  "comoCai": "Pede para reconhecer direitos, quem luta por eles e como foram conquistados: movimentos negro, feminista, indígena, LGBT+, operário, sem-terra.",
+  "saber": [
+   "Os três tipos de direitos de T. H. Marshall (civis, políticos e sociais) e o caso brasileiro, em que os sociais vieram antes (José Murilo de Carvalho).",
+   "Constituição de 1988: direitos fundamentais, SUS, reconhecimento das terras indígenas e quilombolas.",
+   "Movimentos sociais: o que são, como agem (protesto, pressão, ação coletiva).",
+   "Ações afirmativas e Lei de Cotas (2012).",
+   "Declaração Universal dos Direitos Humanos (1948)."
+  ],
+  "armadilhas": [
+   "Achar que direitos são dados de cima: o ENEM destaca a conquista pela mobilização.",
+   "Confundir igualdade formal (na lei) com igualdade real."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "pol-1988",
+    "pol-1948",
+    "soc-cotas",
+    "his-1888",
+    "his-mandela"
+   ],
+   "pessoas": [
+    "luis-gama",
+    "rosa-parks",
+    "mandela",
+    "ambedkar",
+    "olympe-de-gouges"
+   ],
+   "paises": [
+    "brasil",
+    "africa-do-sul",
+    "estados-unidos"
+   ],
+   "aulas": []
+  }
+ },
+ {
+  "id": "trabalho",
+  "disciplina": "sociologia",
+  "titulo": "Mundo do trabalho",
+  "peso": "O tema mais cobrado de Sociologia de 2009 a 2016 (cerca de 25%)",
+  "competencia": "C4: trabalho e técnicas",
+  "comoCai": "Compara formas de organizar o trabalho e cobra os clássicos: Marx (exploração e alienação), Durkheim (divisão do trabalho), Weber (racionalização).",
+  "saber": [
+   "Marx: mais-valia, alienação, luta de classes.",
+   "Durkheim: divisão do trabalho social, solidariedade mecânica e orgânica.",
+   "Taylorismo, fordismo (produção em massa) e toyotismo (produção flexível, just in time).",
+   "Precarização, terceirização, informalidade e trabalho por aplicativos (uberização).",
+   "Trabalho escravo contemporâneo e trabalho infantil."
+  ],
+  "armadilhas": [
+   "Confundir fordismo (estoques, massa) com toyotismo (flexível, sob demanda).",
+   "Achar que alienação em Marx é só desinteresse: é o trabalhador separado do produto e do processo."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "soc-industrial",
+    "soc-manifesto",
+    "eco-capital",
+    "soc-etica"
+   ],
+   "pessoas": [
+    "getulio-vargas"
+   ],
+   "paises": [],
+   "aulas": [
+    "marx",
+    "durkheim",
+    "weber"
+   ]
+  }
+ },
+ {
+  "id": "cultura",
+  "disciplina": "sociologia",
+  "titulo": "Cultura, indústria cultural e meios de comunicação",
+  "peso": "Cerca de 23% das questões de Sociologia somando cultura e mídia (2009–2016)",
+  "competencia": "C1",
+  "comoCai": "Usa propagandas, posts e letras de música para perguntar sobre consumo, padronização e o poder da mídia e das redes.",
+  "saber": [
+   "Indústria cultural (Adorno e Horkheimer): cultura feita como mercadoria, que padroniza e entretém.",
+   "Etnocentrismo × relativismo cultural; diversidade cultural.",
+   "Meios de comunicação, cultura de massa, fake news e bolhas nas redes.",
+   "Consumo e sociedade de consumo, publicidade.",
+   "Bourdieu: capital cultural e distinção."
+  ],
+  "armadilhas": [
+   "Achar que relativismo cultural significa aceitar qualquer violação de direitos.",
+   "Confundir cultura de massa com cultura popular."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "soc-reproducao"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "bourdieu"
+   ]
+  }
+ },
+ {
+  "id": "desigualdade",
+  "disciplina": "sociologia",
+  "titulo": "Desigualdade, raça e estratificação",
+  "peso": "Tema transversal, cobrado junto com cidadania e ideologia",
+  "competencia": "C5",
+  "comoCai": "Traz dados sobre renda, cor e gênero e pede que você explique a desigualdade como algo social e histórico, não natural.",
+  "saber": [
+   "Estratificação: classe, estamento e casta.",
+   "Mito da democracia racial (crítica a Gilberto Freyre por Florestan Fernandes e pela pesquisa da UNESCO).",
+   "Racismo estrutural: desigualdades que se reproduzem mesmo sem intenção individual.",
+   "Desigualdade de gênero no trabalho e na política.",
+   "Mobilidade social e o papel da escola (Bourdieu)."
+  ],
+  "armadilhas": [
+   "Explicar a desigualdade por mérito individual sem considerar a história.",
+   "Achar que a mistura racial no Brasil eliminou o racismo."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "soc-casa-grande",
+    "soc-unesco",
+    "soc-cotas",
+    "his-apartheid"
+   ],
+   "pessoas": [
+    "ambedkar",
+    "andre-reboucas"
+   ],
+   "paises": [
+    "brasil",
+    "africa-do-sul",
+    "india"
+   ],
+   "aulas": [
+    "florestan",
+    "bourdieu"
+   ]
+  }
+ }
+]

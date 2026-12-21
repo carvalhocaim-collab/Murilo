@@ -1,0 +1,104 @@
+{
+ "id": "india",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Nova Délhi"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 1,45 bilhão (2024), o país mais populoso do mundo"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "hindi e inglês na União; 22 línguas reconhecidas na Constituição e centenas de outras"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 3,29 milhões de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "rúpia indiana"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal parlamentarista, a maior democracia do mundo em número de eleitores"
+  }
+ ],
+ "geografia": [
+  "A Índia é um subcontinente. Ao norte, o Himalaia, a cordilheira mais alta do mundo, a separa do resto da Ásia. Abaixo dele ficam as planícies férteis dos rios Indo e Ganges, onde vive uma enorme parte da população; o Ganges é sagrado para os hindus. O sul é o planalto do Decã, entre duas cadeias de montanhas litorâneas.",
+  "A vida gira em torno das monções: de junho a setembro, ventos vindos do oceano trazem a maior parte da chuva do ano. Uma monção fraca pode significar seca e quebra de safra para centenas de milhões de agricultores.",
+  "O país tem do deserto de Thar, no oeste, às florestas tropicais e às regiões mais chuvosas do planeta, no nordeste."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Harappa, os Vedas e o Buda",
+   "periodo": "c. 2600 a.C.–320 d.C.",
+   "paragrafos": [
+    "No vale do Indo floresceu, por volta de 2600 a 1900 a.C., uma das primeiras civilizações urbanas, com cidades planejadas como Harappa e Mohenjo-daro, que tinham ruas retas, esgoto e banhos públicos. Sua escrita ainda não foi decifrada.",
+    "Depois vieram os textos sagrados em sânscrito, os Vedas, base do que viria a ser o hinduísmo, e a organização da sociedade em grupos hereditários que deram origem ao sistema de castas. No século V a.C., Sidarta Gautama, o Buda, ensinou um caminho para superar o sofrimento, e na mesma época Mahavira fundou o jainismo.",
+    "O imperador Ashoka, do Império Máuria, no século III a.C., se arrependeu de uma guerra sangrenta, adotou o budismo e mandou gravar em pedras mensagens de tolerância e não violência. O budismo depois se espalhou pela Ásia."
+   ]
+  },
+  {
+   "titulo": "Ciência, sultões e mogóis",
+   "periodo": "320–1757",
+   "paragrafos": [
+    "No Império Gupta (séculos IV a VI), matemáticos indianos desenvolveram o sistema decimal com o zero, que os árabes levaram à Europa e é o que usamos hoje com o nome de algarismos indo-arábicos. Aryabhata calculou o movimento dos astros.",
+    "A partir do ano 1000 governantes muçulmanos vindos da Ásia Central se estabeleceram no norte, e o Sultanato de Délhi durou séculos. Em 1526 Babur fundou o Império Mogol. Seu neto Akbar promoveu o diálogo entre religiões, e Shah Jahan construiu o Taj Mahal no século XVII. Por volta de 1700 a Índia produzia cerca de um quarto de tudo o que era produzido no mundo, segundo estimativas históricas, sobretudo tecidos de algodão."
+   ]
+  },
+  {
+   "titulo": "O domínio britânico",
+   "periodo": "1757–1947",
+   "paragrafos": [
+    "Os europeus chegaram pelo mar: Vasco da Gama aportou em Calicute em 1498, e os portugueses ficaram em Goa até 1961. A partir de 1757, com a vitória em Plassey, uma empresa privada, a Companhia Britânica das Índias Orientais, passou a governar grandes partes do país, cobrando impostos e com exército próprio.",
+    "Depois da grande revolta de 1857, a coroa britânica assumiu o governo direto, o Raj. A Índia se tornou a joia do império: fornecia matérias-primas, comprava tecidos ingleses e soldados para as guerras britânicas. Grandes fomes, como a de Bengala em 1943, mataram milhões, agravadas pelas políticas coloniais."
+   ]
+  },
+  {
+   "titulo": "Gandhi e a independência",
+   "periodo": "1885–1948",
+   "paragrafos": [
+    "O Congresso Nacional Indiano, fundado em 1885, passou a exigir autogoverno. Mohandas Gandhi, advogado que tinha lutado contra o racismo na África do Sul, liderou a partir de 1920 campanhas de desobediência civil sem violência, como a Marcha do Sal (1930), em que milhares caminharam até o mar para fazer sal, desafiando o monopólio britânico.",
+    "A independência veio em 15 de agosto de 1947, mas com a Partição: o território foi dividido entre a Índia, de maioria hindu, e o Paquistão, de maioria muçulmana. Cerca de 15 milhões de pessoas se deslocaram e centenas de milhares, talvez um milhão ou mais, morreram em massacres. Gandhi foi assassinado em 1948 por um extremista hindu."
+   ]
+  },
+  {
+   "titulo": "A maior democracia do mundo",
+   "periodo": "1947–hoje",
+   "paragrafos": [
+    "O primeiro-ministro Jawaharlal Nehru construiu uma república laica e democrática, com planejamento econômico e não alinhamento na Guerra Fria. A Constituição de 1950, escrita sob a liderança de B. R. Ambedkar, um dalit (casta antes chamada de intocável), proibiu a discriminação por casta.",
+    "Houve guerras com o Paquistão e a China, a disputa pela Caxemira, o estado de emergência de Indira Gandhi (1975–1977) e a Revolução Verde, que acabou com as grandes fomes. Depois das reformas de 1991 a economia cresceu rapidamente, com destaque para tecnologia.",
+    "Em 2023 a Índia passou a China como país mais populoso. Narendra Modi governa desde 2014, com um nacionalismo hindu que, segundo críticos, ameaça a minoria muçulmana e a tradição laica do país."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Autobiografia: minha vida e minhas experiências com a verdade",
+   "autor": "Mohandas K. Gandhi",
+   "nivel": 1,
+   "sobre": "A vida de Gandhi contada por ele mesmo, até 1921."
+  },
+  {
+   "titulo": "Os filhos da meia-noite",
+   "autor": "Salman Rushdie",
+   "nivel": 3,
+   "sobre": "Romance sobre crianças nascidas na hora da independência. Longo e cheio de imaginação."
+  },
+  {
+   "titulo": "The Argumentative Indian",
+   "autor": "Amartya Sen",
+   "nivel": 3,
+   "sobre": "Ensaios sobre a tradição indiana de debate e pluralismo. Veja a aula de Amartya Sen."
+  },
+  {
+   "titulo": "India After Gandhi",
+   "autor": "Ramachandra Guha",
+   "nivel": 3,
+   "sobre": "A história da Índia independente. Longa, mas muito bem escrita. Em inglês."
+  }
+ ]
+}

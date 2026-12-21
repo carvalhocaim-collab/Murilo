@@ -1,0 +1,96 @@
+{
+ "id": "cuba",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Havana"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 10 milhões, em queda pela emigração"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "espanhol"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 110 mil km², a maior ilha do Caribe"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "peso cubano"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "Estado socialista de partido único (Partido Comunista)"
+  }
+ ],
+ "geografia": [
+  "Cuba é a maior ilha do Caribe, comprida e estreita, a apenas cerca de 150 quilômetros da Flórida. Tem planícies férteis, boas para cana-de-açúcar e tabaco, e serras como a Sierra Maestra, no leste, onde começou a guerrilha de Fidel Castro.",
+  "O clima é tropical, com estação de chuvas e risco de furacões. A posição na entrada do Golfo do México fez de Havana um porto estratégico desde a época colonial, quando as frotas espanholas carregadas de prata se reuniam ali antes de cruzar o Atlântico."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Colônia espanhola e açúcar",
+   "periodo": "1492–1868",
+   "paragrafos": [
+    "Colombo chegou em 1492, e os povos taínos foram dizimados nas primeiras décadas. Durante séculos Cuba foi uma base militar e um porto do império espanhol.",
+    "A grande virada veio depois da Revolução Haitiana: com a destruição das plantações do Haiti, Cuba passou a ocupar o lugar de maior produtora de açúcar, trazendo centenas de milhares de africanos escravizados no século XIX. Havana virou uma das cidades mais ricas das Américas."
+   ]
+  },
+  {
+   "titulo": "Guerras de independência",
+   "periodo": "1868–1902",
+   "paragrafos": [
+    "A primeira guerra de independência começou em 1868, a Guerra dos Dez Anos, e não teve sucesso. A escravidão só foi abolida em 1886, dois anos antes do Brasil. O poeta José Martí organizou a nova guerra, iniciada em 1895, e morreu em combate logo no começo.",
+    "Em 1898 os Estados Unidos entraram na guerra contra a Espanha, depois da explosão do navio Maine em Havana. A Espanha perdeu. Cuba ficou formalmente independente em 1902, mas com a Emenda Platt, que dava aos EUA o direito de intervir na ilha e uma base em Guantánamo, que existe até hoje."
+   ]
+  },
+  {
+   "titulo": "A república e a ditadura de Batista",
+   "periodo": "1902–1959",
+   "paragrafos": [
+    "Na primeira metade do século XX Cuba dependia da venda de açúcar aos Estados Unidos, e empresas americanas controlavam boa parte das usinas, dos bancos e dos serviços. Havana atraía turistas, cassinos e a máfia americana, enquanto o campo era pobre.",
+    "Fulgencio Batista deu um golpe em 1952 e governou como ditador. Em 1953 um grupo liderado pelo jovem advogado Fidel Castro atacou o quartel Moncada e fracassou. Exilado no México, Fidel voltou em 1956 com o argentino Ernesto Che Guevara e iniciou a guerrilha na Sierra Maestra."
+   ]
+  },
+  {
+   "titulo": "A Revolução e a Guerra Fria",
+   "periodo": "1959–1991",
+   "paragrafos": [
+    "Batista fugiu em 1º de janeiro de 1959. O governo revolucionário fez a reforma agrária, nacionalizou empresas americanas e se aproximou da União Soviética. Os Estados Unidos impuseram um embargo, que continua, e apoiaram uma invasão de exilados na Baía dos Porcos (1961), que fracassou.",
+    "Em outubro de 1962 a descoberta de mísseis nucleares soviéticos em Cuba levou à Crise dos Mísseis, o momento em que o mundo esteve mais perto de uma guerra nuclear. Ela terminou com a retirada dos mísseis.",
+    "A revolução universalizou a educação e a saúde, com alfabetização em massa (1961) e muitos médicos, que depois foram enviados a outros países, inclusive ao Brasil. Ao mesmo tempo, criou um regime de partido único, sem eleições livres, com presos políticos, censura e grandes ondas de emigração para os Estados Unidos."
+   ]
+  },
+  {
+   "titulo": "Período especial e crise atual",
+   "periodo": "1991–hoje",
+   "paragrafos": [
+    "Com o fim da União Soviética, Cuba perdeu sua principal fonte de ajuda e petróleo e entrou no Período Especial, com fome e apagões nos anos 1990. O turismo virou fonte importante de renda.",
+    "Fidel deixou o poder em 2008 para seu irmão Raúl e morreu em 2016. Desde 2021 o país vive uma crise grave, com falta de alimentos, remédios e energia, protestos e a maior onda de emigração da sua história."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O homem que amava os cachorros",
+   "autor": "Leonardo Padura",
+   "nivel": 2,
+   "sobre": "Romance de um cubano que vive em Havana sobre o assassinato de Trótski e as utopias do século XX."
+  },
+  {
+   "titulo": "Nossa América",
+   "autor": "José Martí",
+   "nivel": 2,
+   "sobre": "Ensaio de 1891 sobre a identidade latino-americana e o perigo dos Estados Unidos. Curto."
+  },
+  {
+   "titulo": "Cuba: Between Reform and Revolution",
+   "autor": "Louis A. Pérez Jr.",
+   "nivel": 3,
+   "sobre": "A história de Cuba da colônia à revolução, do maior especialista no tema. Em inglês."
+  }
+ ]
+}

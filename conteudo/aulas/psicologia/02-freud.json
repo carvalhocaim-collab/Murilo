@@ -1,0 +1,76 @@
+{
+  "id": "freud",
+  "nome": "Sigmund Freud",
+  "datas": "1856–1939",
+  "ano": 1856,
+  "ficha": "sigmund-freud",
+  "contexto": [
+    "Sigmund Freud nasceu em Freiberg, na Morávia (hoje Příbor, na República Tcheca), numa família judia de comerciantes, e cresceu em Viena. Formou-se em medicina e pesquisou neurologia. Como judeu, teve a carreira universitária travada pelo antissemitismo.",
+    "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, com o médico Josef Breuer, atendeu pacientes com sintomas físicos sem causa orgânica e descobriu que falar livremente sobre lembranças aliviava esses sintomas. Daí nasceu a psicanálise.",
+    "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs morreram em campos de concentração."
+  ],
+  "pergunta": "Somos donos de nós mesmos, ou há em nós forças que não conhecemos?",
+  "conceitos": [
+    {
+      "nome": "Inconsciente",
+      "explicacao": "Boa parte da vida mental é inconsciente: desejos, medos e lembranças que não acessamos diretamente, mas que influenciam o que fazemos, sentimos e sonhamos. O eu “não é senhor em sua própria casa”.",
+      "exemplo": "Antipatizar com alguém sem motivo aparente porque essa pessoa lembra, sem você perceber, alguém do passado.",
+      "selo": "media",
+      "seloNota": "Que boa parte da mente funciona sem consciência é aceito hoje. O inconsciente de Freud, cheio de desejos recalcados, não tem o mesmo apoio."
+    },
+    {
+      "nome": "Id, ego e superego",
+      "explicacao": "O id é a parte mais primitiva, de impulsos que buscam prazer imediato; o superego é a consciência moral, formada pelas proibições dos pais e da sociedade; o ego tenta conciliar os dois com a realidade.",
+      "exemplo": "Querer comer o bolo inteiro (id), sentir culpa só de pensar (superego), e decidir comer um pedaço (ego).",
+      "selo": "fraca",
+      "seloNota": "Metáfora útil para conversar, mas não pode ser testada como teoria."
+    },
+    {
+      "nome": "Recalque e mecanismos de defesa",
+      "explicacao": "O recalque (repressão) afasta da consciência ideias e desejos insuportáveis. Há outros mecanismos de defesa, como a projeção (atribuir aos outros o que é seu) e a racionalização.",
+      "exemplo": "Acusar os outros de inveja quando é você que sente inveja (projeção).",
+      "selo": "fraca",
+      "seloNota": "Alguns mecanismos, como a racionalização, aparecem em estudos. O recalque de lembranças traumáticas é muito discutido e pouco confirmado."
+    },
+    {
+      "nome": "Sonhos e atos falhos",
+      "explicacao": "Os sonhos são “a via régia para o inconsciente”: realizam desejos de forma disfarçada. Esquecimentos, lapsos e trocas de palavras (atos falhos) também revelam o inconsciente.",
+      "exemplo": "Trocar o nome do namorado atual pelo do ex.",
+      "selo": "fraca",
+      "seloNota": "Não há boa evidência de que sonhos realizem desejos disfarçados, nem de que lapsos revelem desejos escondidos."
+    },
+    {
+      "nome": "Mal-estar na civilização",
+      "explicacao": "A civilização exige que os indivíduos renunciem a parte de seus impulsos sexuais e agressivos. Isso torna possível a vida em comum, mas produz sofrimento e culpa.",
+      "exemplo": "Conter a raiva no trabalho todos os dias tem um custo psíquico.",
+      "selo": "reflexao",
+      "seloNota": "Ensaio sobre cultura e sociedade, não pesquisa."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que supor um inconsciente (O inconsciente, 1915)",
+    "passos": [
+      "Há fatos psíquicos que a consciência sozinha não explica: atos falhos, sonhos, sintomas neuróticos, ideias que surgem do nada.",
+      "Esses fatos têm sentido e se conectam a desejos e lembranças da pessoa.",
+      "Mas a pessoa não tem acesso consciente a esses desejos e lembranças.",
+      "Supor processos mentais inconscientes é a única forma de dar coerência a esses fenômenos.",
+      "Logo, é legítimo e necessário admitir que boa parte da vida mental é inconsciente."
+    ],
+    "fonte": "Freud, “O inconsciente” (1915); A interpretação dos sonhos (1900)."
+  },
+  "criticas": [
+    { "quem": "Karl Popper", "texto": "A psicanálise não é científica porque não pode ser refutada: qualquer comportamento, e o seu contrário, pode ser explicado por ela." },
+    { "quem": "Feministas (Karen Horney, Kate Millett)", "texto": "Freud descreve a mulher como homem incompleto, com “inveja do pênis”, o que reflete os preconceitos de sua época e não a natureza feminina." },
+    { "quem": "Psicologia científica atual", "texto": "Muitas teses específicas (sobre os sonhos ou o complexo de Édipo) não têm apoio experimental, embora a existência de processos mentais inconscientes seja hoje aceita." }
+  ],
+  "ligacao": "Freud ajuda o Rascunho a lembrar que nem toda escolha é transparente para quem escolhe. E o mal-estar na civilização dialoga com o custo de engolir frustrações todos os dias.",
+  "leia": "Freud, O mal-estar na civilização (nível 4).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é o inconsciente para Freud?", "verso": "A parte da vida mental (desejos, medos, lembranças) que não acessamos diretamente, mas que nos influencia." },
+    { "nivel": 1, "frente": "O que são id, ego e superego?", "verso": "Id: impulsos por prazer imediato. Superego: consciência moral. Ego: concilia os dois com a realidade." },
+    { "nivel": 1, "frente": "O que é recalque?", "verso": "O mecanismo que afasta da consciência ideias e desejos insuportáveis." },
+    { "nivel": 1, "frente": "Por que Freud chama os sonhos de “via régia para o inconsciente”?", "verso": "Porque realizam desejos inconscientes de forma disfarçada e permitem acessá-los." },
+    { "nivel": 1, "frente": "Qual a tese de O mal-estar na civilização?", "verso": "A civilização exige renunciar a impulsos sexuais e agressivos, o que permite a vida em comum mas produz sofrimento e culpa." },
+    { "nivel": 4, "frente": "Qual a crítica de Popper à psicanálise?", "verso": "Não pode ser refutada: qualquer comportamento e o seu contrário podem ser explicados por ela." }
+  ]
+}

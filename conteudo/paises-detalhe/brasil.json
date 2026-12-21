@@ -1,0 +1,138 @@
+{
+ "id": "brasil",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Brasília"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 203 milhões (Censo 2022)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "português; cerca de 270 línguas indígenas e a Libras"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "8,5 milhões de km², o 5º maior país do mundo"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "real"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federativa presidencialista, 26 estados e o Distrito Federal"
+  }
+ ],
+ "geografia": [
+  "O Brasil ocupa quase metade da América do Sul e faz fronteira com todos os países do continente, menos Chile e Equador. Não tem grandes cordilheiras: o relevo é feito de planaltos antigos e desgastados e de planícies. O ponto mais alto, o Pico da Neblina, no Amazonas, tem cerca de 3 mil metros.",
+  "O país tem seis biomas. A Amazônia cobre quase metade do território; o Cerrado, a savana mais rica em espécies do mundo, é o berço de rios que abastecem três grandes bacias; a Mata Atlântica, onde vive a maior parte da população, já perdeu a maior parte da floresta original; a Caatinga é a região semiárida do Nordeste; o Pampa, no Rio Grande do Sul, é de campos; e o Pantanal é a maior planície alagável do planeta.",
+  "A bacia do Amazonas é a maior do mundo em volume de água. O rio São Francisco, chamado de rio da integração nacional, liga o Sudeste ao Nordeste atravessando o semiárido. No rio Paraná está Itaipu, uma das maiores hidrelétricas do mundo, dividida com o Paraguai.",
+  "A população se concentra perto do litoral, um traço que vem da colonização. O Sudeste reúne cerca de 4 em cada 10 brasileiros, enquanto o Norte, com a maior área, tem a menor densidade. A construção de Brasília, em 1960, foi uma tentativa de puxar o país para o interior."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Os povos que já estavam aqui",
+   "periodo": "até 1500",
+   "paragrafos": [
+    "Quando os portugueses chegaram, viviam no território milhões de pessoas, divididas em centenas de povos. As estimativas variam muito, de 2 a mais de 4 milhões, porque as epidemias mataram grande parte antes de qualquer contagem. Os principais troncos linguísticos eram o tupi, o macro-jê, o aruak e o karib.",
+    "Esses povos não viviam isolados nem parados no tempo. No litoral, os sambaquis, montes de conchas usados também como cemitérios, têm milhares de anos. Na ilha de Marajó floresceu uma cultura de cerâmica sofisticada entre os séculos V e XIV. Na Amazônia, a chamada terra preta, solo fértil criado pela ação humana, mostra que havia aldeias grandes e agricultura duradoura.",
+    "A conquista trouxe guerra, escravização e, principalmente, doenças contra as quais os indígenas não tinham defesa, como a varíola e o sarampo. Mesmo assim muitos povos resistiram. O Censo de 2022 contou cerca de 1,7 milhão de indígenas no Brasil, e a Constituição de 1988 reconheceu o direito deles às terras que ocupam tradicionalmente."
+   ]
+  },
+  {
+   "titulo": "A colônia do açúcar e do ouro",
+   "periodo": "1500–1808",
+   "paragrafos": [
+    "A frota de Pedro Álvares Cabral chegou em abril de 1500. Nas primeiras décadas Portugal só explorou o pau-brasil, árvore que dava tinta vermelha. A partir de 1534 o rei dividiu o litoral em capitanias hereditárias, entregues a particulares, e em 1549 criou um governo-geral em Salvador, que chegou com os primeiros jesuítas.",
+    "O açúcar fez a riqueza da colônia nos séculos XVI e XVII, sobretudo em Pernambuco e na Bahia. Os engenhos dependiam do trabalho de africanos escravizados: o Brasil recebeu cerca de 4,8 milhões de pessoas pelo tráfico atlântico, mais do que qualquer outro lugar das Américas. Os escravizados resistiram de muitas formas, e o quilombo dos Palmares, em Alagoas, durou quase um século até ser destruído em 1694; seu líder Zumbi foi morto em 20 de novembro de 1695.",
+    "Entre 1630 e 1654 os holandeses ocuparam o Nordeste açucareiro, e o governo de Maurício de Nassau no Recife trouxe artistas e cientistas. No fim do século XVII bandeirantes paulistas acharam ouro em Minas Gerais. A corrida do ouro povoou o interior, enriqueceu Portugal e fez a capital mudar de Salvador para o Rio de Janeiro em 1763. Os impostos pesados alimentaram a Inconfidência Mineira (1789), e Tiradentes foi enforcado em 1792."
+   ]
+  },
+  {
+   "titulo": "De corte portuguesa a Império",
+   "periodo": "1808–1889",
+   "paragrafos": [
+    "Fugindo de Napoleão, a família real portuguesa chegou ao Brasil em 1808. Os portos foram abertos ao comércio com outras nações, surgiram a imprensa, o Banco do Brasil e escolas superiores. Em 1815 o Brasil virou Reino Unido a Portugal. Quando a corte voltou a Lisboa e quis reduzir a autonomia brasileira, o príncipe D. Pedro declarou a independência em 1822.",
+    "O Império manteve a monarquia, a grande propriedade e a escravidão. A Constituição de 1824 deu ao imperador o poder moderador, acima dos outros três. Após a abdicação de D. Pedro I (1831), o período regencial teve revoltas em várias províncias, como a Cabanagem no Pará, a Farroupilha no Sul e a Revolta dos Malês, de africanos muçulmanos, em Salvador (1835).",
+    "No longo reinado de D. Pedro II (1840–1889), o café se tornou o motor da economia, primeiro no Vale do Paraíba e depois no oeste paulista. O tráfico de africanos foi proibido em 1850, a Guerra do Paraguai (1864–1870) deixou o Paraguai arrasado e fortaleceu o Exército, e a abolição veio por etapas, sob pressão dos escravizados e do movimento abolicionista: Ventre Livre (1871), Sexagenários (1885) e, enfim, a Lei Áurea de 13 de maio de 1888. O Brasil foi o último país das Américas a abolir a escravidão, e sem reforma que desse terra ou escola aos libertos."
+   ]
+  },
+  {
+   "titulo": "A República do café e a era Vargas",
+   "periodo": "1889–1964",
+   "paragrafos": [
+    "A República foi proclamada por militares em 15 de novembro de 1889. Na Primeira República o poder ficou com as oligarquias estaduais, sobretudo de São Paulo e Minas, e o voto era aberto e controlado pelos coronéis. O Estado reprimiu com violência movimentos populares como Canudos, no sertão da Bahia (1896–1897).",
+    "Milhões de imigrantes europeus e, a partir de 1908, japoneses chegaram para trabalhar nas fazendas e nas cidades. As cidades cresceram, surgiram as primeiras greves operárias, e a Semana de Arte Moderna de 1922 propôs uma cultura brasileira própria.",
+    "A Revolução de 1930 levou Getúlio Vargas ao poder. Ele centralizou o Estado, criou leis trabalhistas (reunidas na CLT em 1943) e o voto secreto, com o voto feminino a partir de 1932, mas também governou como ditador no Estado Novo (1937–1945). Voltou eleito em 1951, criou a Petrobras e se matou em 1954 em meio a uma crise política. Juscelino Kubitschek acelerou a industrialização e inaugurou Brasília em 1960."
+   ]
+  },
+  {
+   "titulo": "Ditadura e redemocratização",
+   "periodo": "1964–hoje",
+   "paragrafos": [
+    "Em 1964 um golpe militar, com apoio de parte da sociedade e dos Estados Unidos, derrubou o presidente João Goulart. A ditadura durou 21 anos. O AI-5, de 1968, fechou o Congresso, acabou com o habeas corpus para crimes políticos e abriu caminho para a censura e a tortura. A economia cresceu muito entre 1968 e 1973, o chamado milagre, mas a renda se concentrou ainda mais.",
+    "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994.",
+    "Desde então o Brasil teve eleições regulares, dois impeachments (1992 e 2016), grande redução da pobreza nos anos 2000 e crises econômicas e políticas na década seguinte. A desigualdade de renda, herança de séculos de escravidão e concentração de terra, continua entre as maiores do mundo."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Quarto de despejo",
+   "autor": "Carolina Maria de Jesus",
+   "nivel": 1,
+   "sobre": "O diário de uma catadora de papel na favela do Canindé, em São Paulo, nos anos 1950. Curto e forte: mostra a fome e a cidade vistas de baixo."
+  },
+  {
+   "titulo": "Vidas secas",
+   "autor": "Graciliano Ramos",
+   "nivel": 1,
+   "sobre": "Romance sobre uma família de retirantes no sertão. Ajuda a entender a seca, a terra e o poder no Nordeste."
+  },
+  {
+   "titulo": "1808",
+   "autor": "Laurentino Gomes",
+   "nivel": 1,
+   "sobre": "Jornalismo histórico sobre a vinda da corte portuguesa. Leitura fácil; depois siga com 1822, 1889 e a trilogia Escravidão, do mesmo autor."
+  },
+  {
+   "titulo": "Brasil: uma biografia",
+   "autor": "Lilia Schwarcz e Heloisa Starling",
+   "nivel": 2,
+   "sobre": "A história do Brasil inteira num só volume, escrita por duas historiadoras para o público geral."
+  },
+  {
+   "titulo": "História concisa do Brasil",
+   "autor": "Boris Fausto",
+   "nivel": 2,
+   "sobre": "Resumo claro e confiável, muito usado para vestibular e ENEM."
+  },
+  {
+   "titulo": "Cidadania no Brasil: o longo caminho",
+   "autor": "José Murilo de Carvalho",
+   "nivel": 2,
+   "sobre": "Explica por que no Brasil os direitos sociais vieram antes dos civis e políticos. Liga história e política."
+  },
+  {
+   "titulo": "O povo brasileiro",
+   "autor": "Darcy Ribeiro",
+   "nivel": 2,
+   "sobre": "Ensaio apaixonado sobre a formação do povo a partir de indígenas, africanos e europeus."
+  },
+  {
+   "titulo": "Raízes do Brasil",
+   "autor": "Sérgio Buarque de Holanda",
+   "nivel": 3,
+   "sobre": "Clássico de 1936 sobre o homem cordial e a herança ibérica. Veja antes a aula de Sérgio Buarque no app."
+  },
+  {
+   "titulo": "Formação do Brasil contemporâneo",
+   "autor": "Caio Prado Júnior",
+   "nivel": 3,
+   "sobre": "Mostra a colônia como empresa voltada para fora, produzindo para o mercado externo. Base de muita interpretação econômica do país."
+  }
+ ]
+}

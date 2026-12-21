@@ -1,0 +1,66 @@
+{
+  "id": "keynes",
+  "nome": "John Maynard Keynes",
+  "datas": "1883–1946",
+  "ano": 1883,
+  "ficha": "john-maynard-keynes",
+  "contexto": [
+    "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres formadas em Cambridge, que depois foi prefeita da cidade. Estudou matemática e foi aluno de Alfred Marshall.",
+    "Fez parte do grupo de Bloomsbury, de artistas e intelectuais como Virginia Woolf. Trabalhou no Tesouro britânico e, em 1919, largou a delegação na conferência de paz de Versalhes. Em As consequências econômicas da paz, previu que as reparações impostas à Alemanha trariam desastre.",
+    "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo na bolsa."
+  ],
+  "pergunta": "Se há gente querendo trabalhar e fábricas paradas, por que o desemprego não se resolve sozinho?",
+  "conceitos": [
+    {
+      "nome": "Demanda efetiva",
+      "explicacao": "O nível de produção e de emprego depende da demanda total da economia: consumo, investimento, gastos do governo e exportações. Se as pessoas e as empresas gastam pouco, as empresas produzem pouco e empregam pouco.",
+      "exemplo": "Numa crise, as famílias cortam gastos com medo, as lojas vendem menos, demitem, e o medo aumenta."
+    },
+    {
+      "nome": "Equilíbrio com desemprego",
+      "explicacao": "Contra os clássicos, Keynes mostra que a economia pode ficar parada num equilíbrio com muito desemprego por muito tempo; o mercado não garante pleno emprego automaticamente.",
+      "exemplo": "Nos anos 1930, o desemprego nos EUA passou de 20% e ficou alto por anos."
+    },
+    {
+      "nome": "Paradoxo da poupança",
+      "explicacao": "Poupar é bom para uma família, mas se todos poupam ao mesmo tempo numa crise, a demanda cai, a renda cai e, no fim, a poupança total pode até diminuir.",
+      "exemplo": "Todos economizando ao mesmo tempo esvaziam o comércio, que demite, e as pessoas passam a ter menos renda para poupar."
+    },
+    {
+      "nome": "Política fiscal anticíclica",
+      "explicacao": "Nas crises, o governo deve gastar mais (obras, investimentos) e cobrar menos impostos para sustentar a demanda; nos tempos bons, pode economizar. O multiplicador faz cada real gasto gerar mais renda.",
+      "exemplo": "Um programa de obras públicas emprega pedreiros, que gastam no comércio, que contrata mais gente."
+    },
+    {
+      "nome": "Espíritos animais e incerteza",
+      "explicacao": "As decisões de investimento dependem de expectativas incertas sobre o futuro e de um impulso espontâneo de agir, os “espíritos animais”, e não de cálculos exatos.",
+      "exemplo": "Um empresário com medo do futuro não investe, mesmo com juros baixos."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o Estado deve agir nas crises (Teoria geral)",
+    "passos": [
+      "O emprego depende da demanda efetiva total da economia.",
+      "Em momentos de incerteza, famílias consomem menos e empresas investem menos, e a demanda cai.",
+      "Reduzir salários não resolve, porque também reduz a demanda; e juros baixos podem não animar o investimento.",
+      "A economia pode então ficar presa num equilíbrio com desemprego elevado.",
+      "Logo, o Estado deve sustentar a demanda com gasto público e política monetária para voltar ao pleno emprego."
+    ],
+    "fonte": "Keynes, A teoria geral do emprego, do juro e da moeda (1936)."
+  },
+  "criticas": [
+    { "quem": "Friedrich Hayek", "texto": "O gasto público e o crédito fácil criam distorções e bolhas; a crise é a correção de investimentos errados, e intervir só adia o ajuste." },
+    { "quem": "Milton Friedman e os monetaristas", "texto": "A estagflação dos anos 1970 (inflação e desemprego juntos) mostrou os limites do keynesianismo; a política deveria focar no controle da moeda." },
+    { "quem": "Críticos da dívida pública", "texto": "Na prática, os governos gastam mais nas crises, mas raramente economizam nos tempos bons, e a dívida cresce sem parar." }
+  ],
+  "ligacao": "Keynes mostra ao Rascunho que o desemprego em massa não é falta de esforço individual, mas falta de demanda. É um argumento direto contra culpar quem não acha emprego numa crise.",
+  "leia": "Keynes, “Possibilidades econômicas para os nossos netos” (1930) (nível 2).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é demanda efetiva?", "verso": "A demanda total da economia (consumo, investimento, gasto público, exportações), que determina produção e emprego." },
+    { "nivel": 1, "frente": "O que é equilíbrio com desemprego?", "verso": "A economia pode ficar parada com muito desemprego por muito tempo; o mercado não garante pleno emprego sozinho." },
+    { "nivel": 1, "frente": "O que é o paradoxo da poupança?", "verso": "Se todos poupam ao mesmo tempo numa crise, a demanda e a renda caem, e a poupança total pode até diminuir." },
+    { "nivel": 1, "frente": "O que é política fiscal anticíclica?", "verso": "O governo gasta mais e cobra menos impostos nas crises para sustentar a demanda, e economiza nos tempos bons." },
+    { "nivel": 1, "frente": "O que são os espíritos animais?", "verso": "O impulso espontâneo de agir que move os investimentos diante de um futuro incerto." },
+    { "nivel": 4, "frente": "Que fato dos anos 1970 enfraqueceu o keynesianismo?", "verso": "A estagflação: inflação e desemprego altos ao mesmo tempo." }
+  ]
+}

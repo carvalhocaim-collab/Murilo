@@ -1,0 +1,35 @@
+{
+  "id": "egito",
+  "codigo": "818",
+  "nome": "Egito",
+  "continente": "África",
+  "resumo": "Às margens do rio Nilo floresceu, por cerca de três mil anos, uma das primeiras civilizações do mundo, com faraós, pirâmides e escrita hieroglífica. Depois o Egito foi governado por gregos, romanos, árabes, otomanos e britânicos, até a independência no século XX.",
+  "porque": [
+    "As cheias regulares do Nilo permitiram uma agricultura rica e um Estado centralizado muito antigo, por volta de 3100 a.C.",
+    "Alexandria, fundada por Alexandre em 331 a.C., teve a maior biblioteca da Antiguidade e foi um centro da ciência grega.",
+    "O Canal de Suez (1869) liga o Mediterrâneo ao mar Vermelho e é uma das rotas mais importantes do comércio mundial."
+  ],
+  "linha": [
+    { "ano": "c. 3100 a.C.", "titulo": "Unificação", "texto": "O Alto e o Baixo Egito se unificam sob um único rei. Surge a escrita hieroglífica." },
+    { "ano": "c. 2560 a.C.", "titulo": "As pirâmides de Gizé", "texto": "A Grande Pirâmide é construída para o faraó Quéops. Pesquisas arqueológicas mostram que foi erguida por trabalhadores organizados e alimentados pelo Estado, não por escravizados." },
+    { "ano": "331 a.C.", "titulo": "Alexandria", "texto": "Alexandre conquista o Egito e funda Alexandria. Sob os Ptolomeus, a cidade tem a famosa Biblioteca e o Farol, uma das sete maravilhas." },
+    { "ano": "30 a.C.", "titulo": "Fim do Egito faraônico", "texto": "Com a morte de Cleópatra VII, o Egito vira província romana e o celeiro de trigo de Roma." },
+    { "ano": "641", "titulo": "Conquista árabe", "texto": "Exércitos árabes conquistam o Egito, que se torna majoritariamente muçulmano e de língua árabe. O Cairo, fundado em 969, vira um centro do mundo islâmico." },
+    { "ano": "1822", "titulo": "Os hieróglifos decifrados", "texto": "Jean-François Champollion decifra os hieróglifos usando a Pedra de Roseta, que tinha o mesmo texto em grego e em egípcio." },
+    { "ano": "1869", "titulo": "Canal de Suez", "texto": "É inaugurado o canal, construído em grande parte por trabalho forçado egípcio. Ele encurta a viagem entre a Europa e a Ásia, que antes contornava a África." },
+    { "ano": "1952–1956", "titulo": "Revolução e crise de Suez", "texto": "Militares liderados por Gamal Abdel Nasser derrubam o rei. Em 1956, Nasser nacionaliza o canal, e Reino Unido, França e Israel invadem, mas recuam sob pressão dos EUA e da URSS." },
+    { "ano": "2011", "titulo": "A Primavera Árabe", "texto": "Protestos na praça Tahrir derrubam o presidente Hosni Mubarak, no poder havia 30 anos." }
+  ],
+  "conexoes": [
+    { "area": "historia", "texto": "Heródoto visitou o Egito e disse que o país era “um presente do Nilo”." },
+    { "area": "ciencias", "texto": "A Biblioteca de Alexandria reuniu sábios como Euclides e Eratóstenes, que calculou a circunferência da Terra com notável precisão." },
+    { "area": "economia", "texto": "Suez mostra como rotas e canais controlam o comércio mundial; seu bloqueio em 2021 por um navio encalhado afetou cadeias de suprimento no mundo todo." }
+  ],
+  "aulas": ["herodoto"],
+  "cartoes": [
+    { "frente": "Por que Heródoto chamou o Egito de “presente do Nilo”?", "verso": "Porque as cheias regulares do rio tornavam possível a agricultura rica que sustentou a civilização." },
+    { "frente": "Como os hieróglifos foram decifrados?", "verso": "Por Champollion, em 1822, usando a Pedra de Roseta, com o mesmo texto em grego e egípcio." },
+    { "frente": "Por que o Canal de Suez é importante?", "verso": "Liga o Mediterrâneo ao mar Vermelho e encurta a rota entre a Europa e a Ásia." },
+    { "frente": "Quem construiu as pirâmides, segundo a arqueologia?", "verso": "Trabalhadores organizados e alimentados pelo Estado, não escravizados." }
+  ]
+}

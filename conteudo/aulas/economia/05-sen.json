@@ -1,0 +1,66 @@
+{
+  "id": "sen",
+  "nome": "Amartya Sen",
+  "datas": "1933–",
+  "ano": 1933,
+  "ficha": "amartya-sen",
+  "contexto": [
+    "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou cerca de 3 milhões de pessoas. Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
+    "Aos dez anos, viu também um trabalhador muçulmano ser esfaqueado num conflito religioso, por ter ido trabalhar num bairro hindu porque precisava do dinheiro. Ali percebeu como a pobreza tira a liberdade de escolher.",
+    "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Ajudou a criar o Índice de Desenvolvimento Humano (IDH) com Mahbub ul Haq."
+  ],
+  "pergunta": "Um país que cresce é, por isso, um país que se desenvolve?",
+  "conceitos": [
+    {
+      "nome": "Desenvolvimento como liberdade",
+      "explicacao": "Desenvolver é expandir as liberdades reais que as pessoas têm de levar a vida que valorizam. A renda é um meio, não o fim.",
+      "exemplo": "Ganhar mais não basta se a pessoa não pode estudar, cuidar da saúde ou participar das decisões da comunidade."
+    },
+    {
+      "nome": "Capacidades",
+      "explicacao": "O que as pessoas são realmente capazes de ser e fazer: estar bem nutrido, saber ler, ter saúde, participar da vida política. Duas pessoas com a mesma renda podem ter capacidades muito diferentes.",
+      "exemplo": "Uma pessoa com deficiência precisa de mais recursos para ter a mesma mobilidade de outra com a mesma renda."
+    },
+    {
+      "nome": "Fomes e titularidades",
+      "explicacao": "Fomes não acontecem só por falta de comida, mas porque grupos perdem a capacidade de obter comida (titularidades): o salário cai, o preço sobe, o emprego some.",
+      "exemplo": "Na fome de Bengala, havia comida; os trabalhadores rurais é que perderam renda para comprá-la."
+    },
+    {
+      "nome": "Democracia e fome",
+      "explicacao": "Nunca houve uma grande fome numa democracia com imprensa livre e eleições, porque o governo seria pressionado a agir.",
+      "exemplo": "A Índia independente e democrática não teve fomes como a de 1943, enquanto a China teve uma fome enorme em 1959–1961."
+    },
+    {
+      "nome": "IDH",
+      "explicacao": "O Índice de Desenvolvimento Humano mede o desenvolvimento por três dimensões: renda, educação e saúde (expectativa de vida), e não só pelo PIB.",
+      "exemplo": "Um país rico em petróleo pode ter PIB alto e IDH mais baixo que um país de renda média com boas escolas e hospitais."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o desenvolvimento deve ser medido pela liberdade (Desenvolvimento como liberdade)",
+    "passos": [
+      "O PIB mede a renda, mas a renda só importa pelo que permite às pessoas fazer e ser.",
+      "Pessoas com a mesma renda podem ter vidas muito diferentes, conforme saúde, educação, gênero ou deficiência.",
+      "Além disso, há privações que a renda não capta: falta de liberdade política, discriminação, doenças evitáveis.",
+      "O que importa, então, é o conjunto de capacidades, as liberdades reais de cada um.",
+      "Logo, desenvolvimento é a expansão das liberdades, e a liberdade é tanto o fim quanto o meio do desenvolvimento."
+    ],
+    "fonte": "Amartya Sen, Desenvolvimento como liberdade (1999), introdução e capítulo 1."
+  },
+  "criticas": [
+    { "quem": "Martha Nussbaum", "texto": "Sen não diz quais capacidades são essenciais; ela propõe uma lista de dez capacidades centrais para tornar a teoria mais útil para políticas públicas." },
+    { "quem": "Críticos marxistas", "texto": "A abordagem das capacidades é individualista e evita falar da estrutura de classes e do poder que produzem a privação." },
+    { "quem": "Economistas práticos", "texto": "Capacidades são difíceis de medir; índices como o IDH simplificam demais o que Sen quer dizer." }
+  ],
+  "ligacao": "Sen é perfeito para a redação do ENEM e para o Rascunho: troca a pergunta “quanto você ganha?” por “o que você é realmente livre para fazer?”.",
+  "leia": "Amartya Sen, Desenvolvimento como liberdade, introdução (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é desenvolvimento para Amartya Sen?", "verso": "A expansão das liberdades reais das pessoas de levar a vida que valorizam; a renda é meio, não fim." },
+    { "nivel": 1, "frente": "O que são capacidades?", "verso": "O que as pessoas são realmente capazes de ser e fazer: estar nutrido, saber ler, ter saúde, participar da política." },
+    { "nivel": 1, "frente": "Por que, para Sen, fomes acontecem mesmo com comida?", "verso": "Porque grupos perdem a capacidade de obter comida (titularidades): renda cai, preço sobe, emprego some." },
+    { "nivel": 1, "frente": "Qual a relação entre democracia e fome, segundo Sen?", "verso": "Nunca houve grande fome numa democracia com imprensa livre e eleições." },
+    { "nivel": 1, "frente": "Quais as três dimensões do IDH?", "verso": "Renda, educação e saúde (expectativa de vida)." },
+    { "nivel": 4, "frente": "Qual a contribuição de Martha Nussbaum à teoria de Sen?", "verso": "Propôs uma lista de dez capacidades centrais, já que Sen não diz quais são essenciais." }
+  ]
+}

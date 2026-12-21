@@ -1,0 +1,33 @@
+{
+  "id": "mexico",
+  "codigo": "484",
+  "nome": "México",
+  "continente": "América do Norte",
+  "resumo": "Terra das civilizações olmeca, maia e asteca, conquistada pelos espanhóis no século XVI. Tornou-se independente em 1821, perdeu metade do território para os Estados Unidos em 1848 e fez, em 1910, a primeira grande revolução social do século XX.",
+  "porque": [
+    "Os povos da Mesoamérica domesticaram o milho, o feijão, o tomate, a abóbora, o cacau e a pimenta, que hoje alimentam o mundo inteiro.",
+    "Os maias desenvolveram uma escrita completa, um calendário preciso e o uso do zero.",
+    "A Revolução Mexicana (1910–1920) e sua Constituição de 1917, com direitos trabalhistas e reforma agrária, influenciaram constituições sociais de vários países."
+  ],
+  "linha": [
+    { "ano": "c. 7000 a.C.", "titulo": "A domesticação do milho", "texto": "Agricultores do vale do rio Balsas transformam uma gramínea silvestre, o teosinto, no milho, ao longo de milhares de anos de seleção." },
+    { "ano": "c. 250–900", "titulo": "Período clássico maia", "texto": "Cidades como Tikal, Palenque e Calakmul florescem no sul do México e na América Central, com pirâmides, escrita, astronomia e matemática avançadas." },
+    { "ano": "1325", "titulo": "Tenochtitlán", "texto": "Os mexicas (astecas) fundam Tenochtitlán numa ilha do lago Texcoco. No início do século XVI ela era uma das maiores cidades do mundo, onde hoje é a Cidade do México." },
+    { "ano": "1519–1521", "titulo": "A conquista espanhola", "texto": "Hernán Cortés, aliado a povos inimigos dos mexicas, como os tlaxcaltecas, e ajudado pela epidemia de varíola, derruba o império asteca." },
+    { "ano": "1810–1821", "titulo": "Independência", "texto": "O padre Miguel Hidalgo lança o grito de independência em 1810. Depois de uma longa guerra, o México se torna independente em 1821." },
+    { "ano": "1846–1848", "titulo": "Guerra com os EUA", "texto": "Os Estados Unidos invadem o México, que perde cerca de metade do seu território, incluindo a Califórnia, o Texas (já separado) e o Novo México." },
+    { "ano": "1910–1920", "titulo": "Revolução Mexicana", "texto": "Uma revolta contra a longa ditadura de Porfirio Díaz vira guerra civil. Líderes camponeses como Emiliano Zapata e Pancho Villa lutam por terra. A Constituição de 1917 garante reforma agrária e direitos trabalhistas." }
+  ],
+  "conexoes": [
+    { "area": "ciencias", "texto": "A domesticação do milho é um exemplo de seleção artificial, que Darwin usou para explicar a seleção natural." },
+    { "area": "politica", "texto": "A Constituição de 1917 é uma das primeiras a incluir direitos sociais, antes da de Weimar (1919)." },
+    { "area": "historia", "texto": "O encontro entre espanhóis e mexicas é estudado como choque de mundos e como catástrofe demográfica causada por epidemias." }
+  ],
+  "aulas": ["darwin"],
+  "cartoes": [
+    { "frente": "Que alimentos foram domesticados na Mesoamérica?", "verso": "Milho, feijão, tomate, abóbora, cacau e pimenta." },
+    { "frente": "O que foi Tenochtitlán?", "verso": "A capital asteca, fundada em 1325 numa ilha do lago Texcoco; hoje é a Cidade do México." },
+    { "frente": "O que o México perdeu na guerra com os EUA (1846–1848)?", "verso": "Cerca de metade do território, incluindo a Califórnia e o Novo México." },
+    { "frente": "Por que a Constituição mexicana de 1917 é importante?", "verso": "É uma das primeiras a garantir direitos sociais, como reforma agrária e direitos trabalhistas." }
+  ]
+}

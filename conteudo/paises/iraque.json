@@ -1,0 +1,33 @@
+{
+  "id": "iraque",
+  "codigo": "368",
+  "nome": "Iraque",
+  "continente": "Ásia",
+  "resumo": "O território do Iraque corresponde à maior parte da antiga Mesopotâmia, a “terra entre rios” (Tigre e Eufrates), onde surgiram as primeiras cidades, a escrita e as primeiras leis escritas. Bagdá foi a capital do mundo islâmico em sua era de ouro.",
+  "porque": [
+    "Os sumérios criaram a escrita cuneiforme por volta de 3200 a.C., uma das primeiras escritas do mundo, primeiro para registrar contas e estoques.",
+    "O Código de Hamurábi (c. 1754 a.C.) é um dos mais antigos conjuntos de leis escritas conhecidos.",
+    "A Casa da Sabedoria de Bagdá traduziu para o árabe obras gregas, persas e indianas, preservando a ciência antiga e desenvolvendo a álgebra."
+  ],
+  "linha": [
+    { "ano": "c. 3100 a.C.", "titulo": "Uruk, a primeira grande cidade", "texto": "Depois de séculos de crescimento, Uruk chega a dezenas de milhares de habitantes, com templos, funcionários e especialistas. É considerada uma das primeiras cidades do mundo." },
+    { "ano": "c. 3200 a.C.", "titulo": "A escrita cuneiforme", "texto": "Os sumérios marcam tabletes de argila com estiletes em forma de cunha. Primeiro registram contas, depois leis, cartas e literatura, como a Epopeia de Gilgamesh." },
+    { "ano": "c. 1754 a.C.", "titulo": "O Código de Hamurábi", "texto": "O rei da Babilônia manda gravar 282 leis numa pedra. As penas variavam conforme a classe social, e algumas seguiam o princípio do “olho por olho”." },
+    { "ano": "762", "titulo": "Bagdá", "texto": "O califa abássida al-Mansur funda Bagdá, que vira uma das maiores cidades do mundo e centro do comércio e da cultura islâmica." },
+    { "ano": "Séc. IX", "titulo": "A Casa da Sabedoria", "texto": "Em Bagdá, sábios traduzem Aristóteles, Euclides e Ptolomeu. Al-Khwarizmi escreve o livro que dá nome à álgebra (al-jabr), e seu nome deu origem à palavra algoritmo." },
+    { "ano": "1258", "titulo": "Destruição mongol", "texto": "Os mongóis tomam e destroem Bagdá, matando muitos de seus habitantes e encerrando o califado abássida." },
+    { "ano": "2003", "titulo": "A invasão americana", "texto": "Os EUA e aliados invadem o Iraque e derrubam Saddam Hussein, alegando armas de destruição em massa que não foram encontradas. Segue-se uma longa guerra civil." }
+  ],
+  "conexoes": [
+    { "area": "filosofia", "texto": "As traduções de Bagdá preservaram Aristóteles, que depois chegou à Europa cristã por meio de comentadores árabes." },
+    { "area": "ciencias", "texto": "Al-Khwarizmi deu nome à álgebra e ao algoritmo; os babilônios usavam um sistema de base 60, que sobrevive nos 60 minutos e 360 graus." },
+    { "area": "politica", "texto": "O Código de Hamurábi é ponto de partida para estudar a história do direito e da ideia de leis públicas." }
+  ],
+  "aulas": ["aristoteles"],
+  "cartoes": [
+    { "frente": "O que significa Mesopotâmia?", "verso": "“Terra entre rios”, entre o Tigre e o Eufrates." },
+    { "frente": "Para que surgiu a escrita cuneiforme?", "verso": "Primeiro para registrar contas e estoques, por volta de 3200 a.C." },
+    { "frente": "O que foi o Código de Hamurábi?", "verso": "Um dos mais antigos conjuntos de leis escritas (c. 1754 a.C.), com penas que variavam conforme a classe social." },
+    { "frente": "Que palavras vêm do sábio al-Khwarizmi, de Bagdá?", "verso": "Álgebra (do título do seu livro) e algoritmo (do seu nome)." }
+  ]
+}

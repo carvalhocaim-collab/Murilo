@@ -1,11 +1,58 @@
-<div align="center">
+# Centro de Estudos do Rascunho
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módulos, com revisões espaçadas e níveis desenhados como um templo grego. Funciona no celular e no computador, pode ser instalado na tela inicial e funciona sem internet.
 
-  <h1>Built with AI Studio</h2>
+## O que tem nesta versão (0.1)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Início**: revisões do dia, módulo atual e placar honesto (quanto você lembrou nas revisões dos últimos 30 dias).
+- **Templo**: as 4 etapas e os 13 módulos, cada um com os 5 níveis (Vocabulário, Mapa, Argumento, Crítica, Autoria).
+- **Lição**: pergunta de abertura → texto-base → explicar de memória → fechamento.
+- **Revisões**: cartões com resposta escrita, agendados pelo FSRS (o algoritmo do Anki), com módulos intercalados.
+- **Exercícios** de cada módulo, guardados como versões datadas.
+- **Biblioteca**: 7 áreas, 46 fichas de pensadores, 100 livros em escada do nível 1 ao 5, plano de 12 meses e diálogos do Rascunho. Marque o que quer ler, está lendo ou leu, e anote cada livro. Cada livro mostra o que ler antes dele.
+- **Aulas**: 53 aulas de pensadores nas 7 áreas, com linha do tempo e cartões que entram nas revisões.
+- **Mundo**: mapa clicável com 26 países. Cada país tem ficha, geografia, a história em capítulos, linha do tempo, ligações com as áreas e livros do mais fácil ao mais difícil. Mais 74 momentos marcantes da história de cada área. **Ainda a revisar.**
+- **Pessoas da história**: 33 pessoas que mudaram os grandes momentos (as sub-histórias), ligadas aos momentos, países e aulas, com cartões.
+- **ENEM**: os 19 temas de Ciências Humanas que mais caem, com o que saber, armadilhas e ligações com o resto do app; 32 questões no estilo do ENEM (escritas para treino, não oficiais), com cronômetro e caderno de erros.
+- **Relações**: uma ficha para cada amigo, que separa o que a pessoa disse do que você supõe, com favoritos, coisas a evitar, datas que importam e sugestões para a próxima conversa. Fica só no aparelho.
+- **Modo caderno**: responda os cartões no papel e compare com a referência. O Método explica como estudar com o caderno.
+- **Ajustes**: tema claro ou escuro, tamanho da letra, meta de lembrança, cartões novos por dia, cópia de segurança.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Ficam para as próximas versões: a professora IA (a Coruja) e Meu Rascunho.
 
-</div>
+## Regras dos níveis
+
+- O nível 1 está sempre aberto; cada nível seguinte abre quando todos os cartões do anterior foram estudados uma vez.
+- Um nível fica de pé quando todos os seus cartões estão **firmes**: lembrados em revisões, com a memória estimada em 14 dias ou mais.
+- O nível 5 pede os exercícios escritos do módulo.
+
+## Seus dados
+
+Tudo fica no navegador do aparelho (IndexedDB), sem conta e sem servidor. Celular e computador **não** se sincronizam sozinhos: use *Ajustes → Baixar cópia de segurança* num aparelho e *Restaurar cópia* no outro.
+
+## Conteúdo
+
+- `conteudo/trilha-de-estudos.md`: a trilha, copiada do documento “Trilha de estudos da Filosofia do Rascunho”.
+- `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
+- `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
+- `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/`, `conteudo/marcos/`, `conteudo/pessoas/` e `conteudo/enem/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
+- `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json`, `mundo.json` e `enem.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
+
+## Desenvolvimento
+
+```bash
+npm install
+npm run dev       # servidor local
+npm test          # testes da lógica de revisões e níveis
+npm run build     # versão final em dist/
+```
+
+Tecnologia: React, TypeScript, Vite, vite-plugin-pwa, ts-fsrs e idb. A cada push na `main`, o GitHub Actions publica o app no GitHub Pages.
+
+## Coruja, a professora IA
+
+Em `#/coruja` (e nos botões "Perguntar à Coruja" de países, pessoas, marcos, aulas e questões do ENEM) a Coruja explica em níveis, corrige respostas, debate e separa **Fato**, **Hipótese** e **Em debate**. O app não tem servidor: ela chama a API da Anthropic direto do navegador (`@anthropic-ai/sdk` com `dangerouslyAllowBrowser`), modelo `claude-opus-5-5`, com a chave que o próprio estudante cola e que fica só no `localStorage` do aparelho (fora da cópia de segurança). O pedido usa `fallbacks: "default"` para que uma recusa do modelo seja refeita no modelo recomendado. O código está em `src/dados/coruja.ts` e `src/telas/CorujaTela.tsx`.
+
+## Revisão de fatos
+
+As 1.027 frases com datas e números de História e Mundo foram conferidas em dezembro de 2026. As correções e as obras usadas ficam em `src/conteudo/revisao.ts` e aparecem no app em `#/fontes`; países, marcos e pessoas mostram o selo "Conferido".

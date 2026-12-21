@@ -1,0 +1,47 @@
+{
+  "id": "brasil",
+  "codigo": "076",
+  "nome": "Brasil",
+  "continente": "América do Sul",
+  "resumo": "O maior país da América Latina, formado pelo encontro, quase sempre violento, de povos indígenas, colonizadores portugueses e milhões de africanos escravizados. Foi colônia por mais de três séculos, império depois da independência e república a partir de 1889, e carrega até hoje as marcas da escravidão e da concentração de terra e de renda.",
+  "porque": [
+    "Abriga cerca de 60% da Floresta Amazônica, a maior floresta tropical do mundo, decisiva para o clima e a biodiversidade do planeta.",
+    "Recebeu cerca de 4,8 milhões de africanos escravizados, o maior número entre todos os destinos do tráfico atlântico. Por isso tem a maior população negra fora da África.",
+    "É um dos maiores produtores e exportadores de alimentos do mundo, como soja, café, açúcar e carne, e isso afeta preços e o uso da terra em todo o planeta.",
+    "Foi o último país das Américas a abolir a escravidão (1888), e é um caso estudado no mundo inteiro de como a desigualdade se reproduz depois da abolição."
+  ],
+  "linha": [
+    { "ano": "Antes de 1500", "titulo": "Os povos originários", "texto": "Milhões de indígenas viviam no território, de centenas de povos e línguas, como os dos troncos tupi e macro-jê. Na Amazônia havia sociedades grandes e complexas, com cerâmica sofisticada e solos férteis criados pelo homem (a terra preta)." },
+    { "ano": "1500", "titulo": "A chegada de Cabral", "texto": "Em abril de 1500, a frota de Pedro Álvares Cabral chegou ao litoral do atual sul da Bahia. Pelo Tratado de Tordesilhas (1494), aquelas terras já cabiam a Portugal. Nas primeiras décadas, os portugueses exploraram o pau-brasil com trabalho indígena." },
+    { "ano": "1534–1549", "titulo": "Capitanias e governo-geral", "texto": "A Coroa dividiu o território em capitanias hereditárias, entregues a particulares. Como a maioria fracassou, criou em 1549 o governo-geral, com sede em Salvador, que foi capital até 1763." },
+    { "ano": "Séculos XVI e XVII", "titulo": "Açúcar e escravidão", "texto": "O Nordeste virou o maior produtor de açúcar do mundo, com engenhos movidos pelo trabalho de africanos escravizados. Os indígenas foram dizimados por guerras, escravização e doenças trazidas pelos europeus." },
+    { "ano": "1630–1654", "titulo": "Os holandeses em Pernambuco", "texto": "A Companhia das Índias Ocidentais holandesa ocupou Pernambuco e parte do Nordeste. Expulsos em 1654, os holandeses levaram o conhecimento do açúcar para o Caribe, que passou a concorrer com o Brasil." },
+    { "ano": "Até 1695", "titulo": "Palmares", "texto": "Na serra da Barriga, em Alagoas, pessoas que fugiram da escravidão formaram Palmares, o maior quilombo das Américas, que resistiu por quase um século. Zumbi, seu último líder, foi morto em 20 de novembro de 1695, data hoje lembrada como Dia da Consciência Negra." },
+    { "ano": "Fim do século XVII–XVIII", "titulo": "O ouro de Minas", "texto": "A descoberta de ouro e diamantes em Minas Gerais atraiu milhares de pessoas e deslocou o centro da colônia para o Sudeste. A capital foi transferida para o Rio de Janeiro em 1763. Boa parte do ouro acabou indo para a Inglaterra, por causa dos acordos comerciais com Portugal." },
+    { "ano": "1808", "titulo": "A corte portuguesa no Rio", "texto": "Fugindo da invasão de Napoleão, a família real portuguesa veio para o Brasil. D. João abriu os portos às nações amigas, criou instituições como o Banco do Brasil e a Imprensa Régia, e o Rio virou sede do império português." },
+    { "ano": "1822", "titulo": "Independência", "texto": "Em 7 de setembro de 1822, D. Pedro proclamou a independência. O Brasil virou um império, governado por um membro da família real portuguesa, manteve a escravidão e conservou a unidade do território, ao contrário da América espanhola." },
+    { "ano": "1850", "titulo": "Fim do tráfico e Lei de Terras", "texto": "Sob pressão inglesa, a Lei Eusébio de Queirós proibiu o tráfico de africanos. No mesmo ano, a Lei de Terras determinou que terras públicas só poderiam ser obtidas por compra, o que dificultou o acesso à terra de libertos, imigrantes pobres e trabalhadores livres." },
+    { "ano": "1888–1889", "titulo": "Abolição e República", "texto": "Em 13 de maio de 1888, a Lei Áurea aboliu a escravidão, sem indenização, terra ou escola para os libertos. No ano seguinte, em 15 de novembro de 1889, um golpe militar proclamou a República." },
+    { "ano": "1930–1945", "titulo": "A Era Vargas", "texto": "Getúlio Vargas chegou ao poder em 1930 e governou até 1945, com uma ditadura a partir de 1937 (Estado Novo). Industrializou o país, criou a legislação trabalhista (CLT, 1943) e o voto feminino (1932), mas perseguiu opositores e censurou a imprensa." },
+    { "ano": "1964–1985", "titulo": "A ditadura militar", "texto": "Um golpe em 1964 derrubou o presidente João Goulart. O regime militar fechou o Congresso em alguns momentos, censurou, torturou e matou opositores, sobretudo depois do AI-5 (1968). A economia cresceu muito no “milagre” (1968–1973), mas a desigualdade aumentou." },
+    { "ano": "1988", "titulo": "A Constituição Cidadã", "texto": "Depois da redemocratização, a Constituição de 1988 garantiu direitos sociais, criou o Sistema Único de Saúde (SUS), tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras." },
+    { "ano": "1994", "titulo": "O Plano Real", "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. Nas décadas seguintes, programas sociais e a valorização do salário mínimo reduziram a pobreza, embora a desigualdade continue entre as maiores do mundo." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "Os ciclos do pau-brasil, do açúcar, do ouro e do café explicam por que a economia cresceu voltada para fora. É o tema de Celso Furtado em Formação econômica do Brasil." },
+    { "area": "sociologia", "texto": "A abolição sem integração e o mito da democracia racial, estudados por Florestan Fernandes, explicam boa parte das desigualdades raciais de hoje." },
+    { "area": "historia", "texto": "O “homem cordial” de Sérgio Buarque de Holanda tenta explicar a mistura entre público e privado herdada da colônia." },
+    { "area": "politica", "texto": "A alternância entre ditaduras (1937–1945, 1964–1985) e democracias torna o Brasil um caso importante para pensar como democracias nascem e morrem." },
+    { "area": "ciencias", "texto": "Em 1919, em Sobral, no Ceará, astrônomos fotografaram um eclipse solar que ajudou a confirmar a teoria da relatividade de Einstein." }
+  ],
+  "aulas": ["furtado", "florestan", "sergio-buarque"],
+  "leia": "Boris Fausto, História concisa do Brasil (nível 1); depois Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia (nível 2).",
+  "cartoes": [
+    { "frente": "Quantos africanos escravizados o Brasil recebeu, aproximadamente, e o que isso significa no mundo?", "verso": "Cerca de 4,8 milhões, o maior número entre todos os destinos do tráfico atlântico." },
+    { "frente": "Por que o Brasil é importante para o clima do planeta?", "verso": "Abriga cerca de 60% da Floresta Amazônica, a maior floresta tropical do mundo." },
+    { "frente": "O que foi Palmares?", "verso": "O maior quilombo das Américas, em Alagoas, que resistiu por quase um século; Zumbi foi morto em 20 de novembro de 1695." },
+    { "frente": "O que determinou a Lei de Terras de 1850, e qual o efeito?", "verso": "Terras públicas só podiam ser obtidas por compra, o que dificultou o acesso à terra de libertos e trabalhadores pobres." },
+    { "frente": "O que mudou com a vinda da corte portuguesa em 1808?", "verso": "Abertura dos portos, criação de instituições (Banco do Brasil, Imprensa Régia) e o Rio virou sede do império português." },
+    { "frente": "Cite três conquistas da Constituição de 1988.", "verso": "Criou o SUS, tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras." }
+  ]
+}

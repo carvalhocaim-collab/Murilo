@@ -1,0 +1,61 @@
+{
+  "id": "curie",
+  "nome": "Marie Curie",
+  "datas": "1867–1934",
+  "ano": 1867,
+  "ficha": "marie-curie",
+  "contexto": [
+    "Maria Skłodowska nasceu em Varsóvia, na Polônia, então ocupada pelo Império Russo, que proibia o ensino da língua e da história polonesas. Os pais eram professores. A mãe morreu de tuberculose quando Maria tinha dez anos.",
+    "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e se formou em física e matemática.",
+    "Casou-se com o físico Pierre Curie. Em 1903 dividiu com ele e Henri Becquerel o Nobel de Física. Pierre morreu atropelado por uma carroça em 1906, e Marie assumiu a cátedra dele, sendo a primeira mulher professora na Sorbonne. Em 1911 ganhou o Nobel de Química. Na Primeira Guerra, criou unidades móveis de raio X para tratar soldados. Morreu em 1934 de anemia aplásica, provavelmente causada pela radiação."
+  ],
+  "pergunta": "Como se descobre algo que ninguém consegue ver?",
+  "conceitos": [
+    {
+      "nome": "Radioatividade",
+      "explicacao": "Becquerel descobriu em 1896 que o urânio emitia raios que impressionavam chapas fotográficas. Marie Curie mostrou que essa emissão vinha do próprio átomo, e não de reações químicas, e criou o termo “radioatividade”.",
+      "exemplo": "A quantidade de radiação dependia só da quantidade de urânio, qualquer que fosse o composto."
+    },
+    {
+      "nome": "Polônio e rádio",
+      "explicacao": "Ao medir minerais de urânio, os Curie perceberam que alguns eram mais radioativos do que o urânio que continham. Concluíram que havia elementos novos e, em 1898, descobriram o polônio (nome em homenagem à Polônia) e o rádio.",
+      "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trabalharam com toneladas de minério num galpão mal ventilado."
+    },
+    {
+      "nome": "Medir com precisão",
+      "explicacao": "O método de Curie foi medir a radiação com precisão, usando um eletrômetro inventado por Pierre e seu irmão, em vez de só observar chapas fotográficas. A medição precisa revelou o que os olhos não viam.",
+      "exemplo": "Diferenças pequenas nas medições indicaram a presença de elementos desconhecidos."
+    },
+    {
+      "nome": "Ciência e sociedade",
+      "explicacao": "Curie recusou-se a patentear o processo de isolamento do rádio, para que outros pesquisassem livremente. A radioatividade levou à radioterapia contra o câncer e, mais tarde, também à energia e às armas nucleares.",
+      "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas em mais de um milhão de exames, segundo estimativas."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que devia existir um elemento novo (1898)",
+    "passos": [
+      "A intensidade da radiação do urânio é proporcional à quantidade de urânio presente.",
+      "Certos minérios, como a pechblenda, emitiam mais radiação do que o urânio que continham explicaria.",
+      "Logo, algo além do urânio estava emitindo radiação nesses minérios.",
+      "Nenhum elemento conhecido tinha essa propriedade em tal intensidade.",
+      "Logo, deveria existir um ou mais elementos novos, fortemente radioativos, o que se confirmou com o polônio e o rádio."
+    ],
+    "fonte": "Pierre Curie e Marie Curie, comunicações à Academia de Ciências de Paris (1898); tese de Marie Curie (1903)."
+  },
+  "criticas": [
+    { "quem": "Imprensa e academia da época", "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um voto, e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica." },
+    { "quem": "Historiadores da ciência", "texto": "O mito da “santa da ciência” apaga o trabalho coletivo do laboratório e as condições inseguras em que pesquisadores e funcionários foram expostos à radiação." },
+    { "quem": "Debate sobre riscos", "texto": "Nas primeiras décadas, o rádio foi vendido em cremes, águas e brinquedos como milagroso, e os riscos demoraram a ser reconhecidos, inclusive pela própria Curie." }
+  ],
+  "ligacao": "Marie Curie é um caso perfeito para o Rascunho: talento enorme diante de barreiras de gênero e nacionalidade, superadas com apoio da irmã e muito trabalho. Mostra que o mérito precisou de condições, e de alguém que ajudasse.",
+  "leia": "Eve Curie, Madame Curie, biografia escrita pela filha (nível 2).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que Marie Curie mostrou sobre a radioatividade?", "verso": "Que a emissão vem do próprio átomo, e não de reações químicas; ela criou o termo “radioatividade”." },
+    { "nivel": 1, "frente": "Quais elementos os Curie descobriram em 1898?", "verso": "O polônio e o rádio." },
+    { "nivel": 1, "frente": "Por que Marie Curie é única entre os ganhadores do Nobel?", "verso": "É a única pessoa com Nobel em duas ciências diferentes: Física (1903) e Química (1911)." },
+    { "nivel": 1, "frente": "Como os Curie perceberam que havia elementos novos?", "verso": "Alguns minérios emitiam mais radiação do que o urânio que continham explicaria." },
+    { "nivel": 1, "frente": "Por que Curie não patenteou o processo do rádio?", "verso": "Para que outros pudessem pesquisar livremente." },
+    { "nivel": 4, "frente": "Qual problema tem o mito da “santa da ciência”?", "verso": "Apaga o trabalho coletivo do laboratório e as condições inseguras de exposição à radiação." }
+  ]
+}

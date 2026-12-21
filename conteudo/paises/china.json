@@ -1,0 +1,36 @@
+{
+  "id": "china",
+  "codigo": "156",
+  "nome": "China",
+  "continente": "Ásia",
+  "resumo": "Uma das civilizações contínuas mais antigas do mundo, unificada como império em 221 a.C. Inventou o papel, a pólvora, a bússola e a impressão. Depois de um século de invasões e guerras, os comunistas tomaram o poder em 1949, e desde 1978 a China viveu o maior crescimento econômico da história.",
+  "porque": [
+    "Papel, impressão, pólvora e bússola, invenções chinesas, transformaram a comunicação, a guerra e a navegação no mundo inteiro.",
+    "Desde as reformas de 1978, cerca de 800 milhões de chineses saíram da pobreza extrema, segundo o Banco Mundial, a maior redução da pobreza da história.",
+    "A China é hoje a maior exportadora do mundo e o principal parceiro comercial do Brasil, que lhe vende sobretudo soja, minério de ferro e petróleo."
+  ],
+  "linha": [
+    { "ano": "c. 500 a.C.", "titulo": "Confúcio", "texto": "Confúcio ensina uma ética baseada no respeito às relações familiares, no estudo e no governo pelo exemplo moral. Suas ideias moldaram a China por mais de dois mil anos." },
+    { "ano": "221 a.C.", "titulo": "Unificação", "texto": "Qin Shi Huang unifica os reinos chineses, padroniza a escrita, as medidas e a moeda, e começa a ligar as muralhas que formariam a Grande Muralha." },
+    { "ano": "c. 105", "titulo": "O papel", "texto": "O funcionário Cai Lun aperfeiçoa a fabricação do papel. A tecnologia chega ao mundo islâmico no século VIII e à Europa só por volta do século XII." },
+    { "ano": "Séc. VII em diante", "titulo": "Exames imperiais", "texto": "O império passa a selecionar funcionários por concursos escritos baseados nos clássicos confucianos. O sistema durou até 1905." },
+    { "ano": "1405–1433", "titulo": "As viagens de Zheng He", "texto": "O almirante Zheng He comanda frotas gigantes até a África Oriental, décadas antes dos portugueses. Depois, o império interrompe as viagens." },
+    { "ano": "1839–1949", "titulo": "O século de humilhação", "texto": "Guerras do Ópio, tratados desiguais, a Rebelião Taiping (com milhões de mortos), a queda do império (1911) e a invasão japonesa marcam um século de crises." },
+    { "ano": "1949", "titulo": "A Revolução Comunista", "texto": "O Partido Comunista de Mao Tsé-tung vence a guerra civil e proclama a República Popular da China." },
+    { "ano": "1958–1962", "titulo": "O Grande Salto Adiante", "texto": "A coletivização forçada e metas irreais de produção provocam uma fome que matou dezenas de milhões de pessoas, a maior fome da história." },
+    { "ano": "1978", "titulo": "Reforma e abertura", "texto": "Deng Xiaoping abre a economia ao mercado e ao investimento estrangeiro, mantendo o partido único. Em 1989, protestos por democracia na praça Tiananmen são reprimidos pelo exército." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "O crescimento chinês é o grande caso do século XX e XXI para debater mercado, Estado e desenvolvimento, de Hayek a Furtado." },
+    { "area": "historia", "texto": "Braudel e outros mostram que, até o século XVIII, a China era uma das regiões mais ricas do mundo; a “grande divergência” com a Europa é um tema central." },
+    { "area": "politica", "texto": "O Grande Salto confirma a tese de Sen de que fomes graves acontecem em regimes sem imprensa livre e eleições." },
+    { "area": "filosofia", "texto": "Confúcio, quase contemporâneo de Sócrates, pensou a ética a partir dos papéis sociais e da educação." }
+  ],
+  "aulas": ["sen", "hayek", "braudel"],
+  "cartoes": [
+    { "frente": "Quais quatro grandes invenções chinesas transformaram o mundo?", "verso": "Papel, impressão, pólvora e bússola." },
+    { "frente": "O que foram os exames imperiais chineses?", "verso": "Concursos escritos para selecionar funcionários, baseados nos clássicos confucianos, que duraram até 1905." },
+    { "frente": "O que foi o Grande Salto Adiante?", "verso": "A coletivização forçada de 1958–1962, que provocou uma fome com dezenas de milhões de mortos." },
+    { "frente": "O que mudou na China em 1978?", "verso": "Deng Xiaoping abriu a economia ao mercado, mantendo o partido único." }
+  ]
+}

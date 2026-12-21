@@ -1,0 +1,32 @@
+{
+  "id": "peru",
+  "codigo": "604",
+  "nome": "Peru",
+  "continente": "América do Sul",
+  "resumo": "Centro do Império Inca, o maior império das Américas antes da chegada dos europeus, que ia do Equador ao Chile. Conquistado pelos espanhóis em 1532, o Peru foi o coração do vice-reinado espanhol na América do Sul.",
+  "porque": [
+    "Os incas construíram uma rede de mais de 30 mil quilômetros de estradas nos Andes e administravam o império sem escrita alfabética, usando cordões com nós (quipus) para registrar números.",
+    "A batata, domesticada nos Andes, virou alimento básico da Europa e ajudou a sustentar o crescimento da população europeia nos séculos XVIII e XIX.",
+    "Caral, no litoral peruano, é uma das cidades mais antigas das Américas, com cerca de 5 mil anos."
+  ],
+  "linha": [
+    { "ano": "c. 3000 a.C.", "titulo": "Caral", "texto": "No vale do Supe surge Caral, com pirâmides e praças, contemporânea das primeiras cidades do Egito e da Mesopotâmia." },
+    { "ano": "c. 8000–5000 a.C.", "titulo": "A batata", "texto": "Povos andinos domesticam a batata perto do lago Titicaca e desenvolvem centenas de variedades adaptadas à altitude." },
+    { "ano": "c. 1438–1532", "titulo": "O Império Inca", "texto": "A partir de Cusco, os incas criam o Tawantinsuyu, império de cerca de 10 milhões de pessoas, com estradas, terraços agrícolas e armazéns. Machu Picchu é dessa época." },
+    { "ano": "1532–1533", "titulo": "A conquista", "texto": "Francisco Pizarro captura o imperador Atahualpa em Cajamarca, recebe um resgate em ouro e prata e o executa. O império, já dividido por uma guerra civil e por epidemias, cai." },
+    { "ano": "1780–1781", "titulo": "Túpac Amaru II", "texto": "José Gabriel Condorcanqui, descendente dos incas, lidera uma grande rebelião indígena contra os abusos coloniais. É derrotado e executado em Cusco." },
+    { "ano": "1821–1824", "titulo": "Independência", "texto": "San Martín proclama a independência em 1821, e a vitória de Ayacucho (1824) encerra o domínio espanhol na América do Sul." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "O sistema inca de trabalho por turnos para o Estado (mita) foi reaproveitado pelos espanhóis para explorar as minas de prata." },
+    { "area": "ciencias", "texto": "A batata andina mostra como a domesticação de plantas mudou a história de outros continentes: a dependência irlandesa da batata levou à Grande Fome (1845–1852)." },
+    { "area": "historia", "texto": "O caso inca mostra que é possível administrar um império sem escrita alfabética, o que desafia ideias europeias sobre civilização." }
+  ],
+  "aulas": [],
+  "cartoes": [
+    { "frente": "O que eram os quipus?", "verso": "Cordões com nós usados pelos incas para registrar números e informações." },
+    { "frente": "Por que a batata andina mudou a história da Europa?", "verso": "Virou alimento básico e ajudou a sustentar o crescimento da população europeia nos séculos XVIII e XIX." },
+    { "frente": "O que foi Caral?", "verso": "Uma das cidades mais antigas das Américas, com cerca de 5 mil anos, no litoral do Peru." },
+    { "frente": "Quem foi Túpac Amaru II?", "verso": "Líder de uma grande rebelião indígena contra o domínio espanhol (1780–1781), executado em Cusco." }
+  ]
+}

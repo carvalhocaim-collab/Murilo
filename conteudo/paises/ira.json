@@ -1,0 +1,32 @@
+{
+  "id": "ira",
+  "codigo": "364",
+  "nome": "Irã",
+  "continente": "Ásia",
+  "resumo": "Herdeiro da antiga Pérsia, que criou alguns dos maiores impérios da Antiguidade. Tornou-se muçulmano no século VII, mas manteve a língua persa e uma cultura própria. Em 1979, uma revolução criou uma república islâmica governada por líderes religiosos.",
+  "porque": [
+    "O Império Aquemênida, de Ciro e Dario, foi o maior império do mundo antigo, com estradas, correio e tolerância a religiões e costumes locais.",
+    "O Irã tem uma das maiores reservas de petróleo e gás do mundo, o que o pôs no centro de disputas internacionais no século XX.",
+    "A Revolução Iraniana (1979) mostrou que a religião podia ser a base de uma revolução moderna, ao contrário do que muitos teóricos esperavam."
+  ],
+  "linha": [
+    { "ano": "550 a.C.", "titulo": "Ciro, o Grande", "texto": "Ciro funda o Império Aquemênida. Em 539 a.C. conquista a Babilônia e permite que os judeus exilados voltem a Jerusalém." },
+    { "ano": "490–479 a.C.", "titulo": "Guerras contra os gregos", "texto": "Os persas tentam conquistar a Grécia e são derrotados em Maratona, Salamina e Plateia, como conta Heródoto." },
+    { "ano": "330 a.C.", "titulo": "Alexandre", "texto": "Alexandre, o Grande, derrota o último rei aquemênida e incendeia Persépolis." },
+    { "ano": "651", "titulo": "Conquista árabe", "texto": "O Império Sassânida cai diante dos exércitos árabes, e a Pérsia se torna muçulmana, mas mantém a língua persa." },
+    { "ano": "1953", "titulo": "O golpe contra Mossadegh", "texto": "O primeiro-ministro Mohammad Mossadegh, que havia nacionalizado o petróleo, é derrubado por um golpe apoiado por EUA e Reino Unido. O xá Reza Pahlavi passa a governar com poder ditatorial." },
+    { "ano": "1979", "titulo": "Revolução Islâmica", "texto": "Protestos de massa derrubam o xá. O aiatolá Ruhollah Khomeini cria uma república islâmica, com líderes religiosos no comando do Estado." }
+  ],
+  "conexoes": [
+    { "area": "historia", "texto": "Heródoto escreveu as Histórias para explicar as guerras entre gregos e persas." },
+    { "area": "politica", "texto": "O golpe de 1953 é um caso estudado de intervenção estrangeira por causa de recursos naturais." },
+    { "area": "sociologia", "texto": "A Revolução de 1979 desafiou a ideia de Weber e de outros de que a modernização levaria inevitavelmente ao desencantamento e ao declínio da religião." }
+  ],
+  "aulas": ["herodoto", "weber"],
+  "cartoes": [
+    { "frente": "O que foi o Império Aquemênida?", "verso": "O império persa de Ciro e Dario, o maior do mundo antigo." },
+    { "frente": "O que Ciro fez ao conquistar a Babilônia em 539 a.C.?", "verso": "Permitiu que os judeus exilados voltassem a Jerusalém." },
+    { "frente": "Por que Mossadegh foi derrubado em 1953?", "verso": "Havia nacionalizado o petróleo; o golpe foi apoiado por EUA e Reino Unido." },
+    { "frente": "O que criou a Revolução Iraniana de 1979?", "verso": "Uma república islâmica governada por líderes religiosos, liderada pelo aiatolá Khomeini." }
+  ]
+}

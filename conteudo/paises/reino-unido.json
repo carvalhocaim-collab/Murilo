@@ -1,0 +1,37 @@
+{
+  "id": "reino-unido",
+  "codigo": "826",
+  "nome": "Reino Unido",
+  "continente": "Europa",
+  "resumo": "Formado por Inglaterra, Escócia, País de Gales e Irlanda do Norte, foi o berço da Revolução Industrial e do parlamentarismo moderno, e construiu o maior império da história, que no auge cobria cerca de um quarto das terras do planeta.",
+  "porque": [
+    "A Revolução Industrial começou na Grã-Bretanha no século XVIII, com máquinas a vapor e fábricas têxteis, e mudou para sempre o trabalho, as cidades e o meio ambiente.",
+    "O império britânico espalhou o inglês, o futebol, o parlamentarismo e o direito comum pelo mundo, mas também a exploração colonial e fronteiras traçadas sem respeito aos povos locais.",
+    "Depois de lucrar muito com o tráfico, o país aboliu o comércio de escravizados em 1807 e passou a pressionar outros, como o Brasil, a fazer o mesmo."
+  ],
+  "linha": [
+    { "ano": "1215", "titulo": "Magna Carta", "texto": "Barões ingleses obrigam o rei João a assinar a Magna Carta, que limitava o poder do rei e garantia que ninguém fosse preso sem julgamento legal. Virou símbolo do governo limitado pela lei." },
+    { "ano": "1642–1651", "titulo": "Guerra civil", "texto": "O Parlamento enfrenta o rei Carlos I, que é executado em 1649. A guerra inspirou o Leviatã, de Hobbes." },
+    { "ano": "1688–1689", "titulo": "Revolução Gloriosa", "texto": "O rei Jaime II é derrubado, e a Declaração de Direitos (Bill of Rights) de 1689 consolida o poder do Parlamento. Locke publica os Dois tratados sobre o governo no mesmo período." },
+    { "ano": "c. 1760–1840", "titulo": "Revolução Industrial", "texto": "Máquinas de fiar, a máquina a vapor de James Watt e as ferrovias transformam a produção. Cidades como Manchester crescem rapidamente, com jornadas longas e trabalho infantil." },
+    { "ano": "1807 e 1833", "titulo": "Fim do tráfico e da escravidão", "texto": "O Parlamento proíbe o tráfico de escravizados em 1807 e abole a escravidão na maior parte do império em 1833, indenizando os donos de escravizados, e não as pessoas escravizadas." },
+    { "ano": "1839–1842", "titulo": "Guerra do Ópio", "texto": "A Grã-Bretanha faz guerra à China para manter o lucrativo comércio de ópio. A China perde e cede Hong Kong, no começo do que os chineses chamam de “século de humilhação”." },
+    { "ano": "1918–1928", "titulo": "Voto das mulheres", "texto": "Depois de anos de luta das sufragistas, mulheres acima de 30 anos ganham o voto em 1918, e todas as adultas em 1928." },
+    { "ano": "1940", "titulo": "Sozinho contra Hitler", "texto": "Com a França derrotada, o Reino Unido de Winston Churchill resiste aos bombardeios alemães na Batalha da Inglaterra." },
+    { "ano": "1947–1960s", "titulo": "Fim do império", "texto": "A Índia se torna independente em 1947, e nas décadas seguintes a maioria das colônias africanas e asiáticas também. Em 1948 é criado o serviço público de saúde (NHS)." }
+  ],
+  "conexoes": [
+    { "area": "economia", "texto": "Adam Smith e Keynes eram britânicos; Marx escreveu O capital em Londres, estudando as fábricas inglesas." },
+    { "area": "politica", "texto": "Hobbes e Locke escreveram durante e depois das revoluções inglesas do século XVII." },
+    { "area": "historia", "texto": "E. P. Thompson e Hobsbawm estudaram a formação da classe operária e da indústria britânicas." },
+    { "area": "ciencias", "texto": "Darwin viajou no navio Beagle, da Marinha britânica, e Newton formulou a gravitação em Cambridge." }
+  ],
+  "aulas": ["hobbes", "locke", "smith", "keynes", "thompson", "hobsbawm", "darwin"],
+  "leia": "E. P. Thompson, “Tempo, disciplina de trabalho e capitalismo industrial” (nível 3).",
+  "cartoes": [
+    { "frente": "O que foi a Magna Carta (1215)?", "verso": "Um documento que limitou o poder do rei inglês e garantiu que ninguém fosse preso sem julgamento legal." },
+    { "frente": "Onde e quando começou a Revolução Industrial?", "verso": "Na Grã-Bretanha, por volta de 1760." },
+    { "frente": "O que foi a Guerra do Ópio?", "verso": "A guerra britânica contra a China (1839–1842) para manter o comércio de ópio; a China cedeu Hong Kong." },
+    { "frente": "Quem recebeu indenização com a abolição britânica de 1833?", "verso": "Os donos de escravizados, e não as pessoas escravizadas." }
+  ]
+}

@@ -1,0 +1,197 @@
+import dados from './trilha.json';
+import dadosAulas from './aulas.json';
+import dadosMundo from './mundo.json';
+import { CARTOES_RELACOES } from '../dados/relacoes';
+import type { Selo } from '../dados/evidencia';
+import { CARTOES_PSI, MODULO_PSI } from '../dados/psicologiaRelacoes';
+import { CARTOES_CAP, MODULO_CAP } from '../dados/capacidades';
+import dadosEnem from './enem.json';
+
+export type Rotulado = { rotulo: string; texto: string };
+export type Conceito = { nome: string; disciplina: string; definicao: string };
+export type Bloco = { titulo: string; paragrafos: string[]; itens: string[] };
+export type Etapa = { numero: number; nome: string; subtitulo: string };
+export type Nivel = 1 | 2 | 3 | 4 | 5;
+
+export type Modulo = {
+  id: string;
+  numero: number;
+  titulo: string;
+  livro: string;
+  etapa: number;
+  disciplinas: string;
+  perguntaCurta: string;
+  pergunta: string;
+  sentencas: string;
+  conceitos: Conceito[];
+  autores: Rotulado[];
+  evidencias: string[];
+  criticas: string[];
+  tensoes: string[];
+  exercicios: Rotulado[];
+};
+
+export type CartaoConteudo = {
+  id: string;
+  modulo: string;
+  nivel: Nivel;
+  frente: string;
+  verso: string;
+};
+
+export const introducao = dados.introducao as Bloco[];
+export const mapaIntro = dados.mapaIntro as string;
+export const etapas = dados.etapas as Etapa[];
+export const modulos = dados.modulos as Modulo[];
+export const cartoes = dados.cartoes as CartaoConteudo[];
+export const bibliografia = dados.bibliografia as Bloco[];
+
+export type Aula = {
+  id: string;
+  area: string;
+  nome: string;
+  datas: string;
+  /** ano de nascimento (negativo = antes de Cristo), usado na linha do tempo */
+  ano: number;
+  /** id da ficha do pensador na Biblioteca */
+  ficha: string;
+  contexto: string[];
+  pergunta: string;
+  /** selo: o quanto a ideia se sustenta hoje (por enquanto, só nas aulas de Psicologia) */
+  conceitos: { nome: string; explicacao: string; exemplo: string; selo?: Selo; seloNota?: string }[];
+  argumento: { titulo: string; passos: string[]; fonte: string };
+  criticas: { quem: string; texto: string }[];
+  ligacao: string;
+  leia: string;
+  cartoes: CartaoConteudo[];
+};
+
+/** Aulas dos pensadores, em ordem cronológica. Os cartões delas entram nas revisões, mas não no templo. */
+export const aulas = (dadosAulas as Aula[]).slice().sort((a, b) => a.ano - b.ano);
+export const aulaPorId = new Map(aulas.map((a) => [a.id, a]));
+export const cartoesDeAulas = aulas.flatMap((a) => a.cartoes);
+
+export type Pais = {
+  id: string;
+  /** código numérico ISO 3166, o mesmo do mapa */
+  codigo: string;
+  nome: string;
+  continente: string;
+  resumo: string;
+  porque: string[];
+  linha: { ano: string; titulo: string; texto: string }[];
+  conexoes: { area: string; texto: string }[];
+  aulas: string[];
+  leia?: string;
+  cartoes: CartaoConteudo[];
+  /** dados rápidos: capital, população, línguas, área… */
+  ficha?: { rotulo: string; valor: string }[];
+  geografia?: string[];
+  capitulos?: { titulo: string; periodo: string; paragrafos: string[] }[];
+  /** livros do mais fácil (1) ao mais difícil (3) */
+  livros?: { titulo: string; autor: string; nivel: 1 | 2 | 3; sobre: string }[];
+};
+
+export type Marco = {
+  id: string;
+  /** ano para ordenar (negativo = antes de Cristo) */
+  ano: number;
+  /** como a data aparece, ex.: "1789" ou "c. 3200 a.C." */
+  data: string;
+  titulo: string;
+  texto: string;
+  porque: string;
+  /** a primeira é a área principal; as outras são as que o marco também toca */
+  areas: string[];
+  paises: string[];
+  aulas: string[];
+};
+
+export const paises = (dadosMundo.paises as Pais[]).slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+export const paisPorId = new Map(paises.map((p) => [p.id, p]));
+export const paisPorCodigo = new Map(paises.map((p) => [p.codigo, p]));
+export const marcos = dadosMundo.marcos as Marco[];
+export const cartoesDePaises = paises.flatMap((p) => p.cartoes);
+
+/** Uma pessoa que mudou a história: a sub-história de um momento ou de um país. */
+export type Pessoa = {
+  id: string;
+  nome: string;
+  vida: string;
+  paises: string[];
+  areas: string[];
+  papel: string;
+  historia: string[];
+  mudou: string;
+  marcos: string[];
+  aulas: string[];
+  cartoes: CartaoConteudo[];
+};
+export const pessoas = ((dadosMundo as { pessoas: Pessoa[] }).pessoas).slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+export const pessoaPorId = new Map(pessoas.map((p) => [p.id, p]));
+export const pessoasDoMarco = (id: string) => pessoas.filter((p) => p.marcos.includes(id));
+export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.includes(id));
+export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
+
+export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_PSI, ...CARTOES_CAP].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas e de Relações. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.') && !id.startsWith('c.');
+/** O país de onde veio um cartão, se ele for de país. */
+export const paisDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
+/** A pessoa de onde veio um cartão, se ele for de uma pessoa da história. */
+export const pessoaDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('pessoa:') ? pessoaPorId.get(c.modulo.slice(7)) : undefined;
+/** A aula de onde veio um cartão, se ele for de aula. */
+export const aulaDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
+
+export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: string }[] = [
+  { nivel: 1, nome: 'Vocabulário', parte: 'o alicerce', descricao: 'Explicar com suas palavras os conceitos centrais do módulo.' },
+  { nivel: 2, nome: 'Mapa', parte: 'as colunas', descricao: 'Situar os autores e as posições diante da pergunta central.' },
+  { nivel: 3, nome: 'Argumento', parte: 'a viga', descricao: 'Reconstruir as críticas que as teorias recebem.' },
+  { nivel: 4, nome: 'Crítica', parte: 'o frontão', descricao: 'Avaliar as tensões entre a tradição e o Rascunho.' },
+  { nivel: 5, nome: 'Autoria', parte: 'a estátua', descricao: 'Escrever os exercícios do módulo com a sua própria posição.' },
+];
+
+/** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
+export const perguntaARevisar = (c: CartaoConteudo) =>
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP;
+
+// ---- ENEM ----
+
+export type DisciplinaEnem = 'historia' | 'geografia' | 'filosofia' | 'sociologia';
+export const DISCIPLINAS_ENEM: { id: DisciplinaEnem; nome: string }[] = [
+  { id: 'historia', nome: 'História' },
+  { id: 'geografia', nome: 'Geografia' },
+  { id: 'filosofia', nome: 'Filosofia' },
+  { id: 'sociologia', nome: 'Sociologia' },
+];
+export type TemaEnem = {
+  id: string;
+  disciplina: DisciplinaEnem;
+  titulo: string;
+  peso: string;
+  competencia: string;
+  comoCai: string;
+  saber: string[];
+  armadilhas: string[];
+  ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[] };
+};
+export type QuestaoEnem = {
+  id: string;
+  tema: string;
+  texto: string;
+  fonte: string;
+  enunciado: string;
+  alternativas: string[];
+  correta: number;
+  explicacao: string;
+};
+export const temasEnem = dadosEnem.temas as TemaEnem[];
+export const temaEnemPorId = new Map(temasEnem.map((t) => [t.id, t]));
+export const questoesEnem = dadosEnem.questoes as QuestaoEnem[];
+export const questaoEnemPorId = new Map(questoesEnem.map((q) => [q.id, q]));
+/** Temas do ENEM que usam um momento, para marcar "cai no ENEM". */
+export const temasDoMarco = (id: string) => temasEnem.filter((t) => t.ligacoes.marcos.includes(id));

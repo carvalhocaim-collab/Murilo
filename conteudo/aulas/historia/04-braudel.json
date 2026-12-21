@@ -1,0 +1,61 @@
+{
+  "id": "braudel",
+  "nome": "Fernand Braudel",
+  "datas": "1902–1985",
+  "ano": 1902,
+  "ficha": "fernand-braudel",
+  "contexto": [
+    "Fernand Braudel nasceu em Luméville, uma aldeia da Lorena, no leste da França, e passou parte da infância com a avó no campo. Foi professor de liceu na Argélia por quase dez anos, onde começou a se interessar pelo Mediterrâneo.",
+    "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que foi no Brasil que se tornou inteligente.",
+    "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II (1949). Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
+  ],
+  "pergunta": "Que forças moldam a nossa vida sem que a gente perceba, por serem lentas demais?",
+  "conceitos": [
+    {
+      "nome": "Os três tempos da história",
+      "explicacao": "A história tem durações diferentes: o tempo curto dos acontecimentos (batalhas, governos), o tempo médio das conjunturas (ciclos econômicos de décadas) e a longa duração (geografia, clima, estruturas e mentalidades que mudam em séculos).",
+      "exemplo": "Uma eleição é acontecimento; uma crise econômica de dez anos é conjuntura; a concentração de terras no Brasil desde a colônia é longa duração."
+    },
+    {
+      "nome": "Longa duração",
+      "explicacao": "Estruturas muito lentas que limitam o que as pessoas podem fazer: o relevo, as rotas, os modos de plantar, as crenças. São prisões de longa duração, que mudam quase sem ninguém perceber.",
+      "exemplo": "As montanhas e o mar determinaram por séculos onde se podia plantar e por onde se podia comerciar no Mediterrâneo."
+    },
+    {
+      "nome": "Os acontecimentos como espuma",
+      "explicacao": "Os acontecimentos são como a espuma das ondas: o que mais aparece, mas o que menos explica. Por baixo estão as correntes profundas.",
+      "exemplo": "A troca de um ministro ganha manchetes, mas pesa menos do que a mudança demográfica do país."
+    },
+    {
+      "nome": "Economia-mundo",
+      "explicacao": "Uma parte do planeta economicamente autônoma, organizada em torno de um centro dominante (uma cidade) com zonas intermediárias e periferias. O centro muda ao longo da história: Veneza, Antuérpia, Gênova, Amsterdã, Londres, Nova York.",
+      "exemplo": "Regiões que exportam matéria-prima barata e importam produtos caros estão na periferia de uma economia-mundo."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a história precisa de vários tempos (História e ciências sociais: a longa duração, 1958)",
+    "passos": [
+      "A história tradicional conta acontecimentos: datas, reis, batalhas.",
+      "Mas os acontecimentos se apoiam em ciclos econômicos e sociais mais lentos, que os condicionam.",
+      "E esses ciclos se apoiam em estruturas ainda mais lentas: geografia, técnica, mentalidade.",
+      "Explicar só pelo acontecimento é tomar a espuma pelo mar.",
+      "Logo, a história deve articular os três tempos, com atenção especial à longa duração, que dialoga com as outras ciências sociais."
+    ],
+    "fonte": "Braudel, “História e ciências sociais: a longa duração” (1958); prefácio de O Mediterrâneo (1949)."
+  },
+  "criticas": [
+    { "quem": "Historiadores políticos e da ação", "texto": "Ao dar tanto peso às estruturas, Braudel deixa pouco lugar para a escolha humana, as revoluções e a política; Filipe II quase desaparece do livro com o seu nome." },
+    { "quem": "Críticos do determinismo geográfico", "texto": "A ênfase na geografia pode sugerir que o ambiente define o destino dos povos." },
+    { "quem": "Micro-historiadores (Ginzburg, Levi)", "texto": "A visão de cima, das grandes estruturas, perde os indivíduos concretos e suas escolhas, que só aparecem numa escala reduzida." }
+  ],
+  "ligacao": "Braudel dá ao Rascunho a ideia de que muitas desigualdades são de longa duração: vêm de séculos e não mudam com uma eleição. Isso não é fatalismo, mas um aviso sobre o tamanho do esforço necessário.",
+  "leia": "Braudel, Gramática das civilizações, introdução (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Quais os três tempos da história para Braudel?", "verso": "O tempo curto dos acontecimentos, o tempo médio das conjunturas e a longa duração das estruturas." },
+    { "nivel": 1, "frente": "O que é a longa duração?", "verso": "Estruturas muito lentas (geografia, clima, técnicas, mentalidades) que mudam em séculos e limitam a ação humana." },
+    { "nivel": 1, "frente": "Por que Braudel compara os acontecimentos à espuma?", "verso": "Porque são o que mais aparece, mas o que menos explica; por baixo estão as correntes profundas." },
+    { "nivel": 1, "frente": "O que é uma economia-mundo?", "verso": "Uma parte do planeta economicamente autônoma, com um centro dominante, zonas intermediárias e periferias." },
+    { "nivel": 1, "frente": "Qual a ligação de Braudel com o Brasil?", "verso": "Deu aulas na USP entre 1935 e 1937." },
+    { "nivel": 4, "frente": "Qual a principal crítica a Braudel?", "verso": "Dá tanto peso às estruturas que sobra pouco lugar para a escolha humana e a política." }
+  ]
+}

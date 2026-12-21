@@ -1,0 +1,38 @@
+{
+  "id": "estados-unidos",
+  "codigo": "840",
+  "nome": "Estados Unidos",
+  "continente": "América do Norte",
+  "resumo": "Nasceu de treze colônias inglesas que se tornaram independentes em 1776, criando a primeira república constitucional moderna. Cresceu tomando terras indígenas e com trabalho escravizado no sul, viveu uma guerra civil pela escravidão e se tornou, no século XX, a maior potência econômica e militar do mundo.",
+  "porque": [
+    "A Declaração de Independência (1776) e a Constituição (1787) inspiraram revoluções e constituições no mundo inteiro, inclusive no Brasil republicano.",
+    "Depois de 1945, os EUA lideraram a ordem internacional: a ONU, o FMI, o Banco Mundial e o dólar como moeda global.",
+    "Hollywood, a música, a internet e as grandes empresas de tecnologia americanas influenciam a cultura e a economia de quase todos os países."
+  ],
+  "linha": [
+    { "ano": "1607–1620", "titulo": "As primeiras colônias inglesas", "texto": "Fundação de Jamestown, na Virgínia (1607), e chegada dos peregrinos puritanos no Mayflower (1620). Em 1619 chegam os primeiros africanos escravizados à Virgínia." },
+    { "ano": "1776", "titulo": "Independência", "texto": "Em 4 de julho, as colônias declaram independência, afirmando que todos os homens são criados iguais, com direito à vida, à liberdade e à busca da felicidade, ideias inspiradas em Locke. Muitos dos signatários tinham escravizados." },
+    { "ano": "1787", "titulo": "A Constituição", "texto": "A Constituição cria uma república federal com separação dos poderes. Ainda está em vigor, com emendas, e é a constituição escrita nacional mais antiga do mundo." },
+    { "ano": "1830–1850", "titulo": "Remoção indígena", "texto": "A Lei de Remoção dos Índios (1830) expulsa povos como os cherokees de suas terras no leste. A marcha forçada para o oeste, chamada Trilha das Lágrimas, matou milhares." },
+    { "ano": "1861–1865", "titulo": "Guerra Civil e abolição", "texto": "Os estados do sul, que queriam manter a escravidão, se separam. A guerra mata mais de 600 mil soldados. O norte vence, e a 13ª Emenda (1865) abole a escravidão." },
+    { "ano": "1929", "titulo": "A crise de 1929", "texto": "A quebra da bolsa de Nova York abre a Grande Depressão, que se espalha pelo mundo. O New Deal de Roosevelt responde com obras públicas e seguridade social." },
+    { "ano": "1945", "titulo": "Bombas atômicas", "texto": "Os EUA lançam bombas atômicas sobre Hiroshima e Nagasaki, no Japão, matando mais de 100 mil pessoas. A bomba foi feita no Projeto Manhattan, com cientistas como Feynman." },
+    { "ano": "1954–1968", "titulo": "Movimento pelos direitos civis", "texto": "Martin Luther King Jr., Rosa Parks e milhões de pessoas lutam contra a segregação racial nos estados do sul. A Lei dos Direitos Civis (1964) e a Lei do Direito de Voto (1965) proíbem a discriminação legal." },
+    { "ano": "1969", "titulo": "A chegada à Lua", "texto": "Neil Armstrong e Buzz Aldrin caminham na Lua na missão Apollo 11, o auge da corrida espacial." }
+  ],
+  "conexoes": [
+    { "area": "politica", "texto": "Tocqueville estudou a democracia americana em 1831; Rawls escreveu sua teoria da justiça nos EUA dos direitos civis." },
+    { "area": "psicologia", "texto": "William James, Skinner e boa parte da psicologia científica do século XX se desenvolveram nas universidades americanas." },
+    { "area": "economia", "texto": "A crise de 1929 levou à revolução keynesiana; a crise de 2008 começou no mercado imobiliário americano." },
+    { "area": "ciencias", "texto": "Feynman e Sagan trabalharam em projetos americanos como o Projeto Manhattan e as sondas Voyager." },
+    { "area": "sociologia", "texto": "C. Wright Mills e Goffman estudaram a sociedade americana do pós-guerra." }
+  ],
+  "aulas": ["tocqueville", "rawls", "james", "skinner", "mills", "goffman", "feynman", "sagan", "keynes"],
+  "leia": "Martin Luther King Jr., Carta da prisão de Birmingham (nível 2).",
+  "cartoes": [
+    { "frente": "Que ideias de Locke aparecem na Declaração de Independência dos EUA?", "verso": "Todos são criados iguais, com direitos à vida, à liberdade e à busca da felicidade; o governo existe para protegê-los." },
+    { "frente": "O que causou a Guerra Civil americana (1861–1865)?", "verso": "A escravidão: os estados do sul se separaram para mantê-la; o norte venceu e a 13ª Emenda a aboliu." },
+    { "frente": "O que foi o New Deal?", "verso": "A resposta de Roosevelt à Grande Depressão, com obras públicas e seguridade social." },
+    { "frente": "O que conquistou o movimento pelos direitos civis?", "verso": "O fim da segregação racial legal, com as leis de 1964 e 1965." }
+  ]
+}

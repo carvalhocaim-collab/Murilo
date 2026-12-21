@@ -1,0 +1,61 @@
+{
+  "id": "florestan",
+  "nome": "Florestan Fernandes",
+  "datas": "1920–1995",
+  "ano": 1920,
+  "ficha": "florestan-fernandes",
+  "contexto": [
+    "Florestan Fernandes nasceu em São Paulo, filho de uma imigrante portuguesa analfabeta que trabalhava como empregada doméstica. Não conheceu o pai. Começou a trabalhar aos seis anos, como engraxate, ajudante de barbearia e garçom, e largou a escola cedo.",
+    "Voltou a estudar adulto, fez o curso de madureza (o supletivo da época) e entrou em Ciências Sociais na USP em 1941. Virou professor catedrático e um dos criadores da sociologia científica no Brasil, a chamada “escola paulista”, com alunos como Fernando Henrique Cardoso e Octavio Ianni.",
+    "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (1964) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
+  ],
+  "pergunta": "Se a escravidão acabou em 1888, por que a desigualdade racial continua tão forte no Brasil?",
+  "conceitos": [
+    {
+      "nome": "Abolição sem integração",
+      "explicacao": "A Lei Áurea libertou os escravizados sem terra, sem indenização, sem escola e sem política de emprego. Os libertos foram largados à própria sorte numa sociedade que preferia o imigrante europeu como trabalhador livre.",
+      "exemplo": "Em São Paulo, as fábricas e fazendas contrataram imigrantes, enquanto a população negra foi empurrada para trabalhos instáveis e para a periferia."
+    },
+    {
+      "nome": "Mito da democracia racial",
+      "explicacao": "A ideia, difundida a partir dos anos 1930, de que o Brasil seria um país sem racismo por causa da mistura. Florestan mostra que essa crença esconde a desigualdade real e dificulta combatê-la, porque nega que ela exista.",
+      "exemplo": "Dizer “aqui não tem racismo, todo mundo é misturado” diante de dados que mostram diferenças grandes de renda e de violência por cor."
+    },
+    {
+      "nome": "Preconceito de “ter preconceito”",
+      "explicacao": "Expressão de Florestan para um traço brasileiro: as pessoas condenam o racismo em público, mas o praticam no cotidiano; o preconceito existe, mas não se admite.",
+      "exemplo": "Ninguém se declara racista, mas pesquisas mostram tratamentos diferentes em seleções de emprego e abordagens policiais."
+    },
+    {
+      "nome": "Revolução burguesa e capitalismo dependente",
+      "explicacao": "No Brasil, a modernização capitalista foi conduzida pelas elites por cima, de forma conservadora, sem incluir as massas e dependente do capital externo. Mudou a economia sem democratizar a sociedade.",
+      "exemplo": "Industrialização acelerada convivendo com exclusão política e social de grande parte da população."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a abolição não integrou o negro (A integração do negro na sociedade de classes)",
+    "passos": [
+      "A abolição transformou o escravizado em trabalhador livre, mas não deu a ele recursos nem preparo para competir no novo mercado.",
+      "As elites e o Estado preferiram o imigrante europeu e não criaram nenhuma política de inclusão para os libertos.",
+      "Sem emprego estável, a população negra ficou à margem, e essa situação foi atribuída a supostos defeitos dela, e não às condições.",
+      "O mito da democracia racial encobriu esse processo, dizendo que as oportunidades eram iguais.",
+      "Logo, a desigualdade racial brasileira não é resto natural do passado: foi produzida e mantida depois da abolição."
+    ],
+    "fonte": "Florestan Fernandes, A integração do negro na sociedade de classes (1964)."
+  },
+  "criticas": [
+    { "quem": "Carlos Hasenbalg e Nelson do Valle Silva", "texto": "Florestan via o racismo como herança que a modernização tenderia a dissolver; os dados dos anos 1970 em diante mostram que ele se reproduz dentro da própria sociedade de classes moderna." },
+    { "quem": "Historiadores da agência negra", "texto": "A ênfase na desorganização e na marginalidade da população negra apaga as formas de organização, resistência e cultura que ela criou (associações, imprensa negra, irmandades)." },
+    { "quem": "Críticos do recorte regional", "texto": "A pesquisa se concentra em São Paulo, com imigração em massa; em outras regiões a dinâmica foi diferente." }
+  ],
+  "ligacao": "Florestan é a ponte direta entre a tese do Rascunho e a história do Brasil: condições desiguais construídas de propósito e depois chamadas de mérito. A crítica da agência negra lembra de não contar essa história só como derrota.",
+  "leia": "Florestan Fernandes, O negro no mundo dos brancos (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que Florestan quer dizer com abolição sem integração?", "verso": "Os escravizados foram libertados sem terra, escola, indenização ou emprego, e largados numa sociedade que preferia o imigrante." },
+    { "nivel": 1, "frente": "O que é o mito da democracia racial?", "verso": "A crença de que o Brasil não tem racismo por causa da mistura, que esconde a desigualdade real e dificulta combatê-la." },
+    { "nivel": 1, "frente": "O que é o “preconceito de ter preconceito”?", "verso": "Condenar o racismo em público e praticá-lo no cotidiano, sem admitir." },
+    { "nivel": 1, "frente": "O que é a revolução burguesa no Brasil para Florestan?", "verso": "Uma modernização capitalista conduzida pelas elites por cima, dependente e sem democratizar a sociedade." },
+    { "nivel": 1, "frente": "Em que ano saiu A integração do negro na sociedade de classes?", "verso": "1964." },
+    { "nivel": 4, "frente": "Qual a crítica de Hasenbalg a Florestan?", "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna." }
+  ]
+}

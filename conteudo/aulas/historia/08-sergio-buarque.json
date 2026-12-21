@@ -1,0 +1,66 @@
+{
+  "id": "sergio-buarque",
+  "nome": "Sérgio Buarque de Holanda",
+  "datas": "1902–1982",
+  "ano": 1902,
+  "ficha": "sergio-buarque-de-holanda",
+  "contexto": [
+    "Sérgio Buarque de Holanda nasceu em São Paulo e participou, ainda jovem, do movimento modernista de 1922, escrevendo críticas literárias. Formou-se em Direito no Rio de Janeiro e trabalhou como jornalista.",
+    "Entre 1929 e 1930 viveu em Berlim como correspondente. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
+    "Depois, virou historiador profissional e professor da USP, com livros como Monções (1945), Caminhos e fronteiras (1957) e Visão do paraíso (1959). Pediu aposentadoria em 1969 em protesto contra a cassação de colegas pela ditadura. Foi um dos fundadores do PT em 1980 e é pai do músico Chico Buarque."
+  ],
+  "pergunta": "Por que no Brasil o público e o privado se misturam tanto?",
+  "conceitos": [
+    {
+      "nome": "Homem cordial",
+      "explicacao": "Cordial vem de cor, coração em latim: não quer dizer bondoso, mas alguém que age pelo coração, pelo afeto e pela intimidade, tanto no amor quanto no ódio. O brasileiro tende a tratar as relações públicas como se fossem pessoais.",
+      "exemplo": "Querer resolver um problema na repartição “conhecendo alguém lá dentro”, em vez de seguir a regra igual para todos."
+    },
+    {
+      "nome": "Patrimonialismo",
+      "explicacao": "Usando o conceito de Weber, Sérgio Buarque mostra que os cargos públicos no Brasil eram tratados como propriedade de quem os ocupava, preenchidos por confiança pessoal e não por competência. Opõe-se ao Estado burocrático e impessoal.",
+      "exemplo": "Nomear parentes e amigos para cargos públicos."
+    },
+    {
+      "nome": "O semeador e o ladrilhador",
+      "explicacao": "Os portugueses colonizaram como semeadores, com cidades que cresciam desordenadamente ao longo do litoral. Os espanhóis, como ladrilhadores, com cidades planejadas em xadrez e penetração no interior.",
+      "exemplo": "O traçado irregular de Salvador ou Ouro Preto comparado ao quadriculado de Lima ou Buenos Aires."
+    },
+    {
+      "nome": "Aventureiro e trabalhador",
+      "explicacao": "Dois tipos ideais: o aventureiro busca grandes ganhos rápidos, sem esforço metódico; o trabalhador valoriza a estabilidade e o esforço lento. A colonização portuguesa teria sido sobretudo obra de aventureiros.",
+      "exemplo": "Buscar enriquecer de uma vez em vez de construir algo devagar."
+    },
+    {
+      "nome": "Nossa revolução",
+      "explicacao": "A modernização brasileira seria uma revolução lenta: a passagem do mundo rural e personalista para o urbano e impessoal, que exigiria superar as raízes ibéricas e construir uma democracia de verdade.",
+      "exemplo": "A abolição e a urbanização como momentos dessa mudança ainda incompleta."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o homem cordial atrapalha a democracia (Raízes do Brasil, cap. 5)",
+    "passos": [
+      "O Estado moderno exige uma ruptura entre o círculo familiar e a esfera pública, com regras impessoais.",
+      "A formação brasileira, rural, patriarcal e personalista, fez da família o modelo de todas as relações.",
+      "O homem cordial leva esse modelo para a vida pública, tratando cargos, leis e instituições pela intimidade e pelo afeto.",
+      "Isso produz patrimonialismo e dificulta regras iguais para todos.",
+      "Logo, a cordialidade, longe de ser uma virtude, é um obstáculo à construção de um Estado democrático e impessoal."
+    ],
+    "fonte": "Sérgio Buarque de Holanda, Raízes do Brasil (1936), capítulo 5, “O homem cordial”."
+  },
+  "criticas": [
+    { "quem": "Cassiano Ricardo", "texto": "Leu “cordial” como bondade e defendeu que o brasileiro é pacífico e generoso, o que Sérgio Buarque precisou rebater explicando o sentido da palavra." },
+    { "quem": "Jessé Souza", "texto": "A ideia de herança ibérica e de cordialidade explica os problemas do Brasil por uma suposta cultura nacional e esconde a desigualdade de classes produzida pela escravidão e pelo capitalismo." },
+    { "quem": "Historiadores recentes", "texto": "O contraste entre semeador português e ladrilhador espanhol é exagerado: houve planejamento urbano português e desordem espanhola." }
+  ],
+  "ligacao": "O homem cordial é um conceito muito cobrado no ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
+  "leia": "Sérgio Buarque de Holanda, Raízes do Brasil, capítulo 5 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que significa “homem cordial” em Sérgio Buarque?", "verso": "Não é bondoso: é quem age pelo coração (afeto, intimidade) e trata as relações públicas como pessoais." },
+    { "nivel": 1, "frente": "O que é patrimonialismo?", "verso": "Tratar os cargos e bens públicos como propriedade de quem os ocupa, preenchidos por confiança pessoal." },
+    { "nivel": 1, "frente": "Qual a diferença entre semeador e ladrilhador?", "verso": "Portugueses semearam cidades desordenadas no litoral; espanhóis ladrilharam cidades planejadas em xadrez." },
+    { "nivel": 1, "frente": "Qual a diferença entre o aventureiro e o trabalhador?", "verso": "O aventureiro busca ganhos rápidos sem esforço metódico; o trabalhador valoriza estabilidade e esforço lento." },
+    { "nivel": 1, "frente": "Em que ano saiu Raízes do Brasil?", "verso": "1936." },
+    { "nivel": 4, "frente": "Qual a crítica de Jessé Souza a Sérgio Buarque?", "verso": "Explicar o Brasil por uma cultura ibérica e cordial esconde a desigualdade de classes produzida pela escravidão." }
+  ]
+}

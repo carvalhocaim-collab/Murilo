@@ -1,0 +1,1448 @@
+{
+ "geradoDe": "conteudo/guia-de-pensadores.md",
+ "intro": [
+  "Este guia indica, para cada uma das sete áreas do Centro de Estudos do Rascunho, os pensadores que servem de referência, a vida de cada um e uma escada de leituras que vai do livro mais fácil ao mais difícil. Cada degrau da escada está ligado a um dos cinco níveis do aplicativo.",
+  "Os cinco níveis e o tipo de livro de cada um",
+  "| | Nível | O que você faz nele | Tipo de leitura que combina",
+  "| | 1. Vocabulário | Aprende os termos e as perguntas básicas da área | Introduções curtas, manuais, divulgação séria",
+  "| | 2. Mapa | Vê as escolas, os autores e como eles se respondem | Histórias da área, panoramas, antologias",
+  "| | 3. Argumento | Reconstrói o raciocínio de um autor com as palavras dele | Clássicos curtos e legíveis, lidos inteiros",
+  "| | 4. Crítica | Confronta autores entre si e com as evidências | Clássicos densos, críticos de peso, pesquisa empírica",
+  "| | 5. Autoria | Escreve posições próprias e as defende | Obras técnicas, debates atuais, artigos acadêmicos",
+  "Como ler cada área",
+  "- Comece pelo livro de nível 1 da área. Ele dá o vocabulário para todo o resto.",
+  "- Antes de ler um clássico (nível 3), leia a ficha do pensador neste guia. Saber quando e contra quem ele escrevia muda a leitura.",
+  "- Leia um clássico por vez, com caderno. Para cada capítulo, escreva em três linhas: a tese, o argumento principal e uma objeção.",
+  "- Só suba para o nível 4 depois de conseguir explicar o autor a outra pessoa sem olhar o livro.",
+  "- Alterne áreas. Ler filosofia e psicologia em paralelo costuma render mais do que esgotar uma área antes de começar outra.",
+  "Critérios de escolha",
+  "- Pensadores com influência reconhecida na própria área, e não só os que concordam entre si. Cada área traz pelo menos um crítico forte da tradição dominante.",
+  "- Livros com edição em português sempre que existe. Quando não há tradução, o guia diz isso.",
+  "- Nos livros de divulgação, só autores com formação ou pesquisa na área.",
+  "Avisos",
+  "- Editoras e tradutores mudam com o tempo. Antes de comprar, confira a edição mais recente e prefira as que têm introdução e notas.",
+  "- Biografias são resumos. Datas e fatos seguem as fontes de referência listadas no fim de cada área, mas detalhes podem variar entre biógrafos.",
+  "- Os níveis são uma sugestão. Um livro de nível 3 pode parecer fácil para você e um de nível 1 pode parecer difícil, e isso é normal."
+ ],
+ "areas": [
+  {
+   "id": "filosofia",
+   "numero": 1,
+   "nome": "Filosofia",
+   "intro": "A porta de entrada é Sócrates, lido através de Platão. A sequência vai dos gregos (que também inspiram a identidade visual do aplicativo) até os existencialistas, que são os vizinhos mais próximos da Filosofia do Rascunho.",
+   "pensadores": [
+    {
+     "id": "socrates-e-platao",
+     "nome": "Sócrates (c. 470–399 a.C.) e Platão (c. 428–348 a.C.)",
+     "biografia": "Sócrates era um ateniense que não escreveu nada. Passava os dias na praça interrogando pessoas que se diziam sábias, até mostrar que elas não sabiam o que achavam saber. Em 399 a.C. foi condenado à morte por “corromper a juventude” e “não honrar os deuses da cidade”, e preferiu beber a cicuta a fugir. Platão, seu aluno, transformou essas conversas em diálogos escritos e fundou a Academia, a primeira escola de filosofia duradoura do Ocidente.",
+     "ideia": "“uma vida sem exame não vale a pena ser vivida”; reconhecer a própria ignorância é o começo do saber.",
+     "ligacao": "o método socrático é o próprio gesto de rasurar. É também o modelo da IA professora do aplicativo, que pergunta em vez de concordar.",
+     "cuidados": []
+    },
+    {
+     "id": "aristoteles",
+     "nome": "Aristóteles (384–322 a.C.)",
+     "biografia": "Filho de um médico da corte da Macedônia, estudou 20 anos na Academia de Platão e depois foi preceptor do jovem Alexandre, o Grande. Fundou sua própria escola, o Liceu, e escreveu sobre quase tudo: lógica, biologia, ética, política, retórica e poesia.",
+     "ideia": "a felicidade (eudaimonia) é uma atividade, construída por hábitos e virtudes ao longo de uma vida inteira.",
+     "ligacao": "a ideia de que o caráter é escrito aos poucos, pela prática.",
+     "cuidados": []
+    },
+    {
+     "id": "epicteto-e-seneca",
+     "nome": "Epicteto (c. 50–135) e Sêneca (c. 4 a.C.–65 d.C.)",
+     "biografia": "Dois estoicos de origens opostas. Epicteto nasceu escravizado na Frígia, ficou manco e, depois de liberto, ensinou filosofia em Roma e na Grécia. Sêneca foi um dos homens mais ricos de Roma, conselheiro do imperador Nero, e acabou obrigado por ele a se matar.",
+     "ideia": "separar o que depende de nós (nossos juízos e escolhas) do que não depende.",
+     "ligacao": "a lama, a liberdade condicionada e o tempo. Sobre a brevidade da vida, de Sêneca, conversa diretamente com o capítulo do tempo confiscado.",
+     "cuidados": []
+    },
+    {
+     "id": "david-hume",
+     "nome": "David Hume (1711–1776)",
+     "biografia": "Escocês, escreveu seu primeiro grande livro antes dos 30 anos e o viu “nascer morto da prensa”. Nunca conseguiu uma cátedra universitária por ser visto como cético em religião, e ficou famoso em vida como historiador da Inglaterra.",
+     "ideia": "nosso conhecimento vem da experiência; a razão sozinha não move ninguém, quem move são as paixões.",
+     "ligacao": "a Cegueira do Rascunho e a Proteção do Rascunho, ou seja, como hábito e emoção moldam o que achamos verdadeiro.",
+     "cuidados": []
+    },
+    {
+     "id": "immanuel-kant",
+     "nome": "Immanuel Kant (1724–1804)",
+     "biografia": "Nasceu, viveu e morreu em Königsberg, na Prússia, com uma rotina tão regular que os vizinhos, segundo a lenda, acertavam o relógio por seus passeios. Publicou a Crítica da razão pura aos 57 anos, depois de uma década de silêncio.",
+     "ideia": "trate a humanidade, em você e nos outros, sempre como fim e nunca apenas como meio. Esclarecimento é ter coragem de usar o próprio entendimento.",
+     "ligacao": "a Regra do Papel Alheio (“escreva o seu Rascunho sem rasgar o dos outros”) tem parentesco claro com o imperativo kantiano.",
+     "cuidados": []
+    },
+    {
+     "id": "friedrich-nietzsche",
+     "nome": "Friedrich Nietzsche (1844–1900)",
+     "biografia": "Filho de pastor luterano, virou professor de filologia na Basileia aos 24 anos. Problemas de saúde o fizeram largar o cargo e viver anos como andarilho na Itália e na Suíça. Em 1889 sofreu um colapso mental e passou os últimos dez anos sob os cuidados da mãe e da irmã, que depois manipulou seus escritos.",
+     "ideia": "os valores têm uma história e podem ser reavaliados; o desafio é criar sentido depois da “morte de Deus”.",
+     "ligacao": "a finalidade aberta e o alerta contra os bezerros de ouro.",
+     "cuidados": []
+    },
+    {
+     "id": "albert-camus-e-simone-de-beauvoir",
+     "nome": "Albert Camus (1913–1960) e Simone de Beauvoir (1908–1986)",
+     "biografia": "Camus nasceu pobre na Argélia francesa; o pai morreu na Primeira Guerra quando ele tinha um ano. Foi jornalista da Resistência e ganhou o Nobel de Literatura em 1957, três anos antes de morrer num acidente de carro. Beauvoir foi uma das primeiras mulheres a passar na agrégation de filosofia na França e escreveu romances, ensaios e memórias.",
+     "ideia": "Camus pergunta se a vida vale a pena num mundo sem sentido dado e responde com a revolta. Beauvoir mostra que a liberdade é sempre situada: “ninguém nasce mulher, torna-se mulher”.",
+     "ligacao": "Sísifo já aparece nos Salmos da Lama. A liberdade situada de Beauvoir é uma formulação madura de “o Rascunho é individual, mas as condições não são”.",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "filosofia-uma-breve-historia-da-filosofia",
+     "nivel": 1,
+     "titulo": "Uma breve história da filosofia",
+     "autor": "Nigel Warburton",
+     "edicao": "L&PM",
+     "porque": "40 capítulos curtos, um por pensador. O melhor mapa inicial."
+    },
+    {
+     "id": "filosofia-uma-breve-introducao-a-filosofia",
+     "nivel": 1,
+     "titulo": "Uma breve introdução à filosofia",
+     "autor": "Thomas Nagel",
+     "edicao": "WMF Martins Fontes",
+     "porque": "Apresenta os problemas, não os autores: livre-arbítrio, morte, sentido da vida."
+    },
+    {
+     "id": "filosofia-iniciacao-a-historia-da-filosofia",
+     "nivel": 2,
+     "titulo": "Iniciação à história da filosofia",
+     "autor": "Danilo Marcondes",
+     "edicao": "Zahar",
+     "porque": "Panorama dos pré-socráticos a Wittgenstein, com trechos dos originais."
+    },
+    {
+     "id": "filosofia-convite-a-filosofia",
+     "nivel": 2,
+     "titulo": "Convite à filosofia",
+     "autor": "Marilena Chauí",
+     "edicao": "Ática",
+     "porque": "Manual brasileiro amplo, bom para consulta."
+    },
+    {
+     "id": "filosofia-apologia-de-socrates-e-criton",
+     "nivel": 3,
+     "titulo": "Apologia de Sócrates e Críton",
+     "autor": "Platão",
+     "edicao": "L&PM, Edipro",
+     "porque": "Curtos, dramáticos e fáceis de reconstruir como argumento."
+    },
+    {
+     "id": "filosofia-manual-encheiridion",
+     "nivel": 3,
+     "titulo": "Manual (Encheirídion)",
+     "autor": "Epicteto",
+     "edicao": "vários (ex.: Edipro)",
+     "porque": "50 parágrafos que cabem numa tarde."
+    },
+    {
+     "id": "filosofia-sobre-a-brevidade-da-vida",
+     "nivel": 3,
+     "titulo": "Sobre a brevidade da vida",
+     "autor": "Sêneca",
+     "edicao": "L&PM, Penguin-Companhia",
+     "porque": "Ligação direta com o tempo confiscado."
+    },
+    {
+     "id": "filosofia-o-mito-de-sisifo",
+     "nivel": 3,
+     "titulo": "O mito de Sísifo",
+     "autor": "Albert Camus",
+     "edicao": "Record",
+     "porque": "O texto-base do absurdo e da revolta."
+    },
+    {
+     "id": "filosofia-meditacoes",
+     "nivel": 3,
+     "titulo": "Meditações",
+     "autor": "René Descartes",
+     "edicao": "vários (ex.: Edipro, WMF)",
+     "porque": "Seis dias de dúvida metódica."
+    },
+    {
+     "id": "filosofia-etica-a-nicomaco",
+     "nivel": 4,
+     "titulo": "Ética a Nicômaco",
+     "autor": "Aristóteles",
+     "edicao": "Edipro, Penguin-Companhia",
+     "porque": "Ética das virtudes, mais densa e técnica."
+    },
+    {
+     "id": "filosofia-a-republica",
+     "nivel": 4,
+     "titulo": "A República",
+     "autor": "Platão",
+     "edicao": "Fundação Calouste Gulbenkian, Perspectiva",
+     "porque": "Justiça, alma e cidade. Leia com um comentário ao lado."
+    },
+    {
+     "id": "filosofia-investigacao-sobre-o-entendimento-humano",
+     "nivel": 4,
+     "titulo": "Investigação sobre o entendimento humano",
+     "autor": "David Hume",
+     "edicao": "Editora Unesp",
+     "porque": "A crítica da causalidade e dos milagres."
+    },
+    {
+     "id": "filosofia-fundamentacao-da-metafisica-dos-costumes",
+     "nivel": 4,
+     "titulo": "Fundamentação da metafísica dos costumes",
+     "autor": "Immanuel Kant",
+     "edicao": "Edições 70",
+     "porque": "A porta de entrada para Kant. Curto, mas exige releitura."
+    },
+    {
+     "id": "filosofia-genealogia-da-moral",
+     "nivel": 4,
+     "titulo": "Genealogia da moral",
+     "autor": "Friedrich Nietzsche",
+     "edicao": "Companhia das Letras (trad. Paulo César de Souza)",
+     "porque": "O Nietzsche mais argumentativo."
+    },
+    {
+     "id": "filosofia-o-segundo-sexo",
+     "nivel": 4,
+     "titulo": "O segundo sexo",
+     "autor": "Simone de Beauvoir",
+     "edicao": "Nova Fronteira",
+     "porque": "Liberdade e condições materiais."
+    },
+    {
+     "id": "filosofia-critica-da-razao-pura",
+     "nivel": 5,
+     "titulo": "Crítica da razão pura",
+     "autor": "Immanuel Kant",
+     "edicao": "Vozes",
+     "porque": "O limite do que podemos conhecer. Leitura de anos."
+    },
+    {
+     "id": "filosofia-investigacoes-filosoficas",
+     "nivel": 5,
+     "titulo": "Investigações filosóficas",
+     "autor": "Ludwig Wittgenstein",
+     "edicao": "Vozes",
+     "porque": "Linguagem, regras e sentido."
+    },
+    {
+     "id": "filosofia-ser-e-tempo",
+     "nivel": 5,
+     "titulo": "Ser e tempo",
+     "autor": "Martin Heidegger",
+     "edicao": "Vozes / Editora Unicamp",
+     "porque": "Finitude e existência. Só com orientação e comentário."
+    }
+   ],
+   "criticas": [
+    "Contra o estoicismo: a acusação de que ele ensina a aceitar a injustiça. Compare com Marx e com o próprio capítulo 10 do Rascunho.",
+    "Contra Kant: Hegel e as éticas do cuidado dizem que regras universais ignoram o contexto e os vínculos.",
+    "Contra o existencialismo: o estruturalismo (Lévi-Strauss, Foucault) diz que o sujeito livre é menos autor de si do que imagina."
+   ],
+   "fontes": "Para aprofundar as biografias: verbetes da Stanford Encyclopedia of Philosophy, por exemplo Epicteto e Simone de Beauvoir."
+  },
+  {
+   "id": "psicologia",
+   "numero": 2,
+   "nome": "Psicologia",
+   "intro": "A psicologia nasceu da filosofia e virou ciência experimental no fim do século XIX. Por isso a escada mistura clássicos teóricos com pesquisa empírica, e o nível 4 inclui a crise de replicação, que mostra que nem todo resultado famoso se confirmou.",
+   "pensadores": [
+    {
+     "id": "william-james",
+     "nome": "William James (1842–1910)",
+     "biografia": "Americano de família rica e intelectual (o irmão era o romancista Henry James). Formou-se em medicina, atravessou uma crise depressiva profunda na juventude e saiu dela, segundo ele mesmo, decidindo acreditar no livre-arbítrio. Seus Princípios de psicologia (1890) levaram 12 anos para ficar prontos.",
+     "ideia": "a consciência é um fluxo; hábitos são a base do caráter; uma crença se mede também pelo que ela faz na vida.",
+     "ligacao": "o Rascunho Central e a construção de convicções.",
+     "cuidados": []
+    },
+    {
+     "id": "sigmund-freud",
+     "nome": "Sigmund Freud (1856–1939)",
+     "biografia": "Médico neurologista de Viena, de família judia. Criou a psicanálise a partir do tratamento de pacientes com sintomas que a medicina da época não explicava. Em 1938, com a anexação da Áustria pelos nazistas, fugiu para Londres, onde morreu no ano seguinte.",
+     "ideia": "boa parte da vida mental é inconsciente; a civilização exige renúncias que produzem sofrimento.",
+     "ligacao": "as Sombras Internas, especialmente a sombra oculta.",
+     "cuidados": [
+      "muitas teses de Freud não têm sustentação empírica. Leia-o como teoria influente da cultura, não como ciência comprovada."
+     ]
+    },
+    {
+     "id": "b-f-skinner",
+     "nome": "B. F. Skinner (1904–1990)",
+     "biografia": "Queria ser escritor, desistiu e foi estudar psicologia em Harvard. Desenvolveu o behaviorismo radical e a “caixa de Skinner” para estudar como as consequências moldam o comportamento.",
+     "ideia": "o comportamento é selecionado pelo ambiente. Para mudar pessoas, mude as contingências.",
+     "ligacao": "a lama como ambiente que treina hábitos, e a escada da fuga.",
+     "cuidados": []
+    },
+    {
+     "id": "jean-piaget-e-lev-vigotski",
+     "nome": "Jean Piaget (1896–1980) e Lev Vigotski (1896–1934)",
+     "biografia": "Nasceram no mesmo ano. Piaget, suíço, começou como biólogo e passou a vida observando como as crianças constroem o conhecimento, inclusive os próprios filhos. Vigotski, russo, era formado em direito e literatura, produziu uma obra enorme em dez anos e morreu de tuberculose aos 37.",
+     "ideia": "Piaget mostra que o conhecimento é construído em estágios. Vigotski mostra que aprendemos primeiro com os outros, na “zona de desenvolvimento proximal”.",
+     "ligacao": "a zona de desenvolvimento proximal é a justificativa teórica dos níveis e da IA como orientadora.",
+     "cuidados": []
+    },
+    {
+     "id": "viktor-frankl",
+     "nome": "Viktor Frankl (1905–1997)",
+     "biografia": "Psiquiatra vienense, judeu. Entre 1942 e 1945 passou por quatro campos de concentração, entre eles Auschwitz. Perdeu a mulher, os pais e o irmão. Depois da guerra criou a logoterapia.",
+     "ideia": "a busca de sentido é a motivação central do ser humano; mesmo nas piores condições resta a liberdade de escolher a atitude.",
+     "ligacao": "o valor que a lama não alcança. Mas confronte com o capítulo 10: Frankl pode ser lido como se a atitude bastasse, e o Rascunho insiste que as condições pesam.",
+     "cuidados": []
+    },
+    {
+     "id": "daniel-kahneman",
+     "nome": "Daniel Kahneman (1934–2024)",
+     "biografia": "Nasceu em Tel Aviv e passou a infância na França ocupada pelos nazistas. Com Amos Tversky, estudou os atalhos e vieses do julgamento humano. Ganhou o Nobel de Economia em 2002 sem nunca ter feito um curso de economia.",
+     "ideia": "pensamos com dois sistemas, um rápido e intuitivo e outro lento e deliberado, e o rápido erra de modo previsível.",
+     "ligacao": "a versão 0.4 já usa essa distinção (pensamento rápido e deliberado).",
+     "cuidados": [
+      "o próprio Kahneman reconheceu que o capítulo sobre priming de Rápido e devagar se apoiou em estudos fracos."
+     ]
+    }
+   ],
+   "leituras": [
+    {
+     "id": "psicologia-em-busca-de-sentido",
+     "nivel": 1,
+     "titulo": "Em busca de sentido",
+     "autor": "Viktor Frankl",
+     "edicao": "Vozes",
+     "porque": "Relato pessoal curto e um primeiro contato com a psicologia do sentido."
+    },
+    {
+     "id": "psicologia-rapido-e-devagar",
+     "nivel": 2,
+     "titulo": "Rápido e devagar",
+     "autor": "Daniel Kahneman",
+     "edicao": "Objetiva",
+     "porque": "Vieses e julgamento, com exemplos que você testa em si mesmo. É longo e denso: leia antes a aula de Kahneman no app e comece só pelas partes I e II."
+    },
+    {
+     "id": "psicologia-psicologia",
+     "nivel": 2,
+     "titulo": "Psicologia",
+     "autor": "David Myers",
+     "edicao": "LTC",
+     "porque": "Manual introdutório de referência, todas as áreas com evidências."
+    },
+    {
+     "id": "psicologia-historia-da-psicologia-moderna",
+     "nivel": 2,
+     "titulo": "História da psicologia moderna",
+     "autor": "Duane e Sydney Schultz",
+     "edicao": "Cengage",
+     "porque": "O mapa das escolas: estruturalismo, behaviorismo, psicanálise, Gestalt, cognição."
+    },
+    {
+     "id": "psicologia-o-mal-estar-na-civilizacao",
+     "nivel": 3,
+     "titulo": "O mal-estar na civilização",
+     "autor": "Sigmund Freud",
+     "edicao": "Penguin-Companhia (trad. Paulo César de Souza)",
+     "porque": "O Freud mais filosófico, sobre cultura e sofrimento."
+    },
+    {
+     "id": "psicologia-a-formacao-social-da-mente",
+     "nivel": 3,
+     "titulo": "A formação social da mente",
+     "autor": "Lev Vigotski",
+     "edicao": "Martins Fontes",
+     "porque": "Aprendizagem e desenvolvimento. Base teórica do aplicativo."
+    },
+    {
+     "id": "psicologia-ciencia-e-comportamento-humano",
+     "nivel": 3,
+     "titulo": "Ciência e comportamento humano",
+     "autor": "B. F. Skinner",
+     "edicao": "Martins Fontes",
+     "porque": "O behaviorismo explicado pelo próprio autor."
+    },
+    {
+     "id": "psicologia-as-variedades-da-experiencia-religiosa",
+     "nivel": 4,
+     "titulo": "As variedades da experiência religiosa",
+     "autor": "William James",
+     "edicao": "Cultrix",
+     "porque": "Psicologia da crença e da conversão."
+    },
+    {
+     "id": "psicologia-a-epistemologia-genetica",
+     "nivel": 4,
+     "titulo": "A epistemologia genética",
+     "autor": "Jean Piaget",
+     "edicao": "Martins Fontes",
+     "porque": "Como o conhecimento se constrói. Denso."
+    },
+    {
+     "id": "psicologia-a-interpretacao-dos-sonhos",
+     "nivel": 4,
+     "titulo": "A interpretação dos sonhos",
+     "autor": "Sigmund Freud",
+     "edicao": "L&PM, Companhia das Letras",
+     "porque": "Obra fundadora da psicanálise, para ler com olhar crítico."
+    },
+    {
+     "id": "psicologia-estimating-the-reproducibility-of-psychological-science",
+     "nivel": 5,
+     "titulo": "Estimating the reproducibility of psychological science",
+     "autor": "Open Science Collaboration",
+     "edicao": "artigo em inglês (Science, 2015)",
+     "porque": "Tentou replicar 100 estudos; menos da metade se confirmou. Muda o jeito de ler pesquisa."
+    },
+    {
+     "id": "psicologia-principios-de-psicologia",
+     "nivel": 5,
+     "titulo": "Princípios de psicologia",
+     "autor": "William James",
+     "edicao": "sem edição brasileira completa",
+     "porque": "O tratado que fundou a psicologia americana."
+    }
+   ],
+   "criticas": [
+    "Karl Popper usou a psicanálise como exemplo de teoria que não pode ser refutada (veja a seção Ciências).",
+    "Noam Chomsky, numa resenha de 1959, criticou a explicação behaviorista da linguagem e ajudou a abrir caminho para a psicologia cognitiva.",
+    "A crise de replicação atingiu resultados famosos, como o “esgotamento do ego” e vários efeitos de priming."
+   ],
+   "fontes": "Fonte: Estimating the reproducibility of psychological science (PubMed)."
+  },
+  {
+   "id": "historia",
+   "numero": 3,
+   "nome": "História",
+   "intro": "Em história, aprender a matéria e aprender o ofício são coisas diferentes. A escada começa com narrativas gerais (o que aconteceu) e sobe para os livros que discutem como sabemos o que aconteceu: fontes, método e interpretação.",
+   "pensadores": [
+    {
+     "id": "herodoto-e-tucidides",
+     "nome": "Heródoto (c. 484–425 a.C.) e Tucídides (c. 460–400 a.C.)",
+     "biografia": "Heródoto, grego da Ásia Menor, viajou pelo Mediterrâneo e pelo Egito colhendo relatos para explicar as guerras entre gregos e persas; Cícero o chamou de “pai da história”. Tucídides foi general ateniense, perdeu uma batalha em 424 a.C., foi exilado e usou os 20 anos de exílio para escrever a história da guerra que estava vivendo.",
+     "ideia": "Tucídides exige checar testemunhos e procurar causas humanas, não divinas. O diálogo dos mélios (“os fortes fazem o que podem, os fracos sofrem o que devem”) ainda é estudado em relações internacionais.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "marc-bloch",
+     "nome": "Marc Bloch (1886–1944)",
+     "biografia": "Historiador francês, judeu, combateu nas duas guerras mundiais. Em 1929 fundou com Lucien Febvre a revista Annales, que trocou a história dos reis e batalhas pela história da sociedade, da economia e das mentalidades. Entrou na Resistência, foi preso e torturado pela Gestapo e fuzilado em junho de 1944. Deixou inacabado o livro sobre o ofício do historiador.",
+     "ideia": "a história é “a ciência dos homens no tempo”; o passado se conhece por vestígios, e o historiador faz perguntas a eles.",
+     "ligacao": "a memória traída e os mortos como parte da coletividade.",
+     "cuidados": []
+    },
+    {
+     "id": "fernand-braudel",
+     "nome": "Fernand Braudel (1902–1985)",
+     "biografia": "Sucessor de Bloch e Febvre nos Annales. Deu aulas na USP entre 1935 e 1937 e escreveu de memória boa parte de sua tese sobre o Mediterrâneo enquanto era prisioneiro de guerra na Alemanha.",
+     "ideia": "a história tem três tempos: o dos acontecimentos, o dos ciclos econômicos e sociais, e a “longa duração” do clima, da geografia e das mentalidades.",
+     "ligacao": "a lama como estrutura de longa duração, que muda mais devagar que uma vida.",
+     "cuidados": []
+    },
+    {
+     "id": "eric-hobsbawm-e-e-p-thompson",
+     "nome": "Eric Hobsbawm (1917–2012) e E. P. Thompson (1924–1993)",
+     "biografia": "Dois historiadores marxistas britânicos. Hobsbawm nasceu em Alexandria, ficou órfão aos 14 anos em Viena e viu a ascensão nazista em Berlim antes de ir para Londres. Thompson lutou na Segunda Guerra, em que perdeu o irmão, e foi professor de educação de adultos para trabalhadores.",
+     "ideia": "Hobsbawm escreveu a grande síntese do mundo moderno em quatro “eras”. Thompson defendeu a “história vista de baixo”: a classe operária fez a si mesma, não foi só produto da economia.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "carlo-ginzburg",
+     "nome": "Carlo Ginzburg (1939–)",
+     "biografia": "Italiano, filho dos escritores Natalia e Leone Ginzburg. O pai morreu numa prisão nazista quando Carlo tinha quatro anos. É o principal nome da micro-história.",
+     "ideia": "um caso pequeno, estudado em detalhe, revela uma cultura inteira. O queijo e os vermes reconstrói a visão de mundo de um moleiro julgado pela Inquisição no século XVI.",
+     "ligacao": "o Rascunho de uma pessoa comum como objeto digno de estudo.",
+     "cuidados": []
+    },
+    {
+     "id": "sergio-buarque-de-holanda",
+     "nome": "Sérgio Buarque de Holanda (1902–1982)",
+     "biografia": "Historiador e crítico paulista, viveu em Berlim entre 1929 e 1930, onde leu Max Weber. Publicou Raízes do Brasil em 1936 e depois foi professor da USP. É pai do músico Chico Buarque.",
+     "ideia": "o “homem cordial”, que não significa bondade, e sim a mistura de público e privado, e a herança ibérica e personalista do Brasil.",
+     "ligacao": "entender o Brasil que aparece em Dia Útil e nos Salmos da Lama.",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "historia-breve-historia-do-mundo",
+     "nivel": 1,
+     "titulo": "Breve história do mundo",
+     "autor": "E. H. Gombrich",
+     "edicao": "Martins Fontes",
+     "porque": "Escrito para jovens, cobre da pré-história ao século XX."
+    },
+    {
+     "id": "historia-historia-concisa-do-brasil",
+     "nivel": 1,
+     "titulo": "História concisa do Brasil",
+     "autor": "Boris Fausto",
+     "edicao": "Edusp",
+     "porque": "O Brasil da colônia à democracia, em linguagem clara."
+    },
+    {
+     "id": "historia-brasil-uma-biografia",
+     "nivel": 2,
+     "titulo": "Brasil: uma biografia",
+     "autor": "Lilia Schwarcz e Heloisa Starling",
+     "edicao": "Companhia das Letras",
+     "porque": "História do Brasil com atenção à escravidão e à cultura."
+    },
+    {
+     "id": "historia-a-era-das-revolucoes-e-as-outras-tres-eras",
+     "nivel": 2,
+     "titulo": "A era das revoluções (e as outras três “eras”)",
+     "autor": "Eric Hobsbawm",
+     "edicao": "Paz e Terra",
+     "porque": "O mundo de 1789 a 1991 em quatro volumes."
+    },
+    {
+     "id": "historia-a-escola-dos-annales-1929-1989",
+     "nivel": 2,
+     "titulo": "A Escola dos Annales (1929–1989)",
+     "autor": "Peter Burke",
+     "edicao": "Editora Unesp",
+     "porque": "O mapa da historiografia do século XX."
+    },
+    {
+     "id": "historia-apologia-da-historia-ou-o-oficio-de-historiador",
+     "nivel": 3,
+     "titulo": "Apologia da história ou O ofício de historiador",
+     "autor": "Marc Bloch",
+     "edicao": "Zahar",
+     "porque": "O livro de método mais humano já escrito na área."
+    },
+    {
+     "id": "historia-que-e-historia",
+     "nivel": 3,
+     "titulo": "Que é história?",
+     "autor": "E. H. Carr",
+     "edicao": "Paz e Terra",
+     "porque": "Fatos, interpretação e o historiador como parte da história."
+    },
+    {
+     "id": "historia-o-queijo-e-os-vermes",
+     "nivel": 3,
+     "titulo": "O queijo e os vermes",
+     "autor": "Carlo Ginzburg",
+     "edicao": "Companhia das Letras",
+     "porque": "Micro-história que se lê como romance."
+    },
+    {
+     "id": "historia-raizes-do-brasil",
+     "nivel": 3,
+     "titulo": "Raízes do Brasil",
+     "autor": "Sérgio Buarque de Holanda",
+     "edicao": "Companhia das Letras",
+     "porque": "Ensaio curto e clássico sobre a formação brasileira."
+    },
+    {
+     "id": "historia-historia-da-guerra-do-peloponeso",
+     "nivel": 4,
+     "titulo": "História da Guerra do Peloponeso",
+     "autor": "Tucídides",
+     "edicao": "Editora UnB",
+     "porque": "O primeiro grande livro de história crítica. Longo."
+    },
+    {
+     "id": "historia-a-formacao-da-classe-operaria-inglesa",
+     "nivel": 4,
+     "titulo": "A formação da classe operária inglesa",
+     "autor": "E. P. Thompson",
+     "edicao": "Paz e Terra",
+     "porque": "História vista de baixo, em três volumes."
+    },
+    {
+     "id": "historia-o-mediterraneo-e-o-mundo-mediterranico-na-epoca-de-filipe-ii",
+     "nivel": 4,
+     "titulo": "O Mediterrâneo e o mundo mediterrânico na época de Filipe II",
+     "autor": "Fernand Braudel",
+     "edicao": "Edusp",
+     "porque": "A longa duração na prática. Monumental."
+    },
+    {
+     "id": "historia-futuro-passado",
+     "nivel": 5,
+     "titulo": "Futuro passado",
+     "autor": "Reinhart Koselleck",
+     "edicao": "Contraponto / PUC-Rio",
+     "porque": "Como cada época vive o tempo. Conversa com o capítulo 12 do Rascunho."
+    },
+    {
+     "id": "historia-meta-historia",
+     "nivel": 5,
+     "titulo": "Meta-história",
+     "autor": "Hayden White",
+     "edicao": "Edusp",
+     "porque": "A história como narrativa; um desafio à objetividade."
+    }
+   ],
+   "criticas": [
+    "Livros de grande síntese como Sapiens, de Yuval Harari, são populares, mas historiadores e antropólogos criticam generalizações sem fonte. Bons para discutir, ruins como referência.",
+    "Hayden White levou críticos como Carlo Ginzburg a defender que existe diferença entre história e ficção, e esse debate vale um módulo inteiro no nível 5.",
+    "O “homem cordial” de Sérgio Buarque é até hoje lido de formas opostas e foi contestado por historiadores posteriores."
+   ],
+   "fontes": ""
+  },
+  {
+   "id": "sociologia",
+   "numero": 4,
+   "nome": "Sociologia",
+   "intro": "De todas as áreas, a sociologia é a mais próxima da tese do Rascunho de que “o Rascunho é individual, mas as condições em que ele é construído não são”. O primeiro livro da escada, de C. Wright Mills, diz quase isso com outras palavras.",
+   "pensadores": [
+    {
+     "id": "karl-marx",
+     "nome": "Karl Marx (1818–1883)",
+     "biografia": "Nasceu em Trier, na Prússia, filho de um advogado de família judia convertida. Expulso da Alemanha, da França e da Bélgica por seus escritos, viveu de 1849 até a morte em Londres, muitas vezes na miséria e sustentado pelo amigo Friedrich Engels. Três de seus filhos morreram ainda crianças.",
+     "ideia": "as relações de produção moldam a sociedade; o trabalhador é alienado do que produz.",
+     "ligacao": "o tempo confiscado pelo trabalho é um tema marxista por excelência. Ele reaparece na seção de Economia.",
+     "cuidados": []
+    },
+    {
+     "id": "emile-durkheim",
+     "nome": "Émile Durkheim (1858–1917)",
+     "biografia": "Filho e neto de rabinos, rompeu com a religião e fez da sociologia uma disciplina universitária na França. Seu filho André morreu na Primeira Guerra, e Durkheim morreu dois anos depois, abalado pela perda.",
+     "ideia": "existem “fatos sociais” que pressionam o indivíduo de fora. Até o suicídio, o ato mais íntimo, varia conforme a integração social e a “anomia”.",
+     "ligacao": "a Erosão Existencial e a lama que entra no indivíduo.",
+     "cuidados": []
+    },
+    {
+     "id": "max-weber",
+     "nome": "Max Weber (1864–1920)",
+     "biografia": "Jurista e economista alemão. Em 1897 brigou com o pai, que morreu semanas depois, e Weber entrou numa crise nervosa que o afastou do ensino por anos. Voltou com A ética protestante e morreu em 1920, de pneumonia ligada à gripe espanhola.",
+     "ideia": "ideias e crenças também mudam a economia; a modernidade é um “desencantamento do mundo” e uma “jaula de aço” de racionalidade.",
+     "ligacao": "os bezerros de ouro, e a diferença entre o que motiva a ação e o que ela produz.",
+     "cuidados": []
+    },
+    {
+     "id": "c-wright-mills",
+     "nome": "C. Wright Mills (1916–1962)",
+     "biografia": "Texano, andava de moto, construiu a própria casa e brigou com metade da sociologia americana de seu tempo. Morreu de ataque cardíaco aos 45 anos.",
+     "ideia": "a “imaginação sociológica” liga as “inquietações pessoais” às “questões públicas”. Se um desempregado sofre, é problema dele; se milhões estão desempregados, é problema da estrutura.",
+     "ligacao": "é praticamente a tese central da versão 0.4.",
+     "cuidados": []
+    },
+    {
+     "id": "erving-goffman",
+     "nome": "Erving Goffman (1922–1982)",
+     "biografia": "Canadense, fez pesquisa de campo numa ilha escocesa e passou um ano observando um grande hospital psiquiátrico em Washington, o que resultou no livro Manicômios, prisões e conventos.",
+     "ideia": "a vida cotidiana é uma encenação em que administramos as impressões que os outros têm de nós.",
+     "ligacao": "a Proteção do Rascunho e o espetáculo da dor.",
+     "cuidados": []
+    },
+    {
+     "id": "pierre-bourdieu",
+     "nome": "Pierre Bourdieu (1930–2002)",
+     "biografia": "Filho de um carteiro de uma aldeia do sul da França, chegou às escolas de elite de Paris como “estrangeiro de classe”. Fez pesquisa na Argélia durante a guerra de independência.",
+     "ideia": "habitus (disposições incorporadas) e os capitais econômico, cultural e social explicam por que as desigualdades se reproduzem mesmo sem ninguém planejá-las.",
+     "ligacao": "a herança dos Rascunhos e a crítica à meritocracia do jogo Sem respawn.",
+     "cuidados": []
+    },
+    {
+     "id": "florestan-fernandes",
+     "nome": "Florestan Fernandes (1920–1995)",
+     "biografia": "Filho de uma empregada doméstica portuguesa, trabalhou desde os seis anos, inclusive como engraxate. Chegou a professor catedrático da USP, foi aposentado à força pela ditadura em 1969 e depois foi deputado constituinte.",
+     "ideia": "a abolição sem integração deixou a população negra fora da sociedade de classes; o mito da democracia racial esconde isso.",
+     "ligacao": "a desigualdade das condições no Brasil, em concreto.",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "sociologia-a-imaginacao-sociologica",
+     "nivel": 1,
+     "titulo": "A imaginação sociológica",
+     "autor": "C. Wright Mills",
+     "edicao": "Zahar",
+     "porque": "O primeiro capítulo é o melhor convite à sociologia já escrito."
+    },
+    {
+     "id": "sociologia-perspectivas-sociologicas",
+     "nivel": 1,
+     "titulo": "Perspectivas sociológicas",
+     "autor": "Peter Berger",
+     "edicao": "Vozes",
+     "porque": "O que é pensar sociologicamente, com humor."
+    },
+    {
+     "id": "sociologia-sociologia",
+     "nivel": 2,
+     "titulo": "Sociologia",
+     "autor": "Anthony Giddens e Philip Sutton",
+     "edicao": "Penso",
+     "porque": "Manual completo e atualizado."
+    },
+    {
+     "id": "sociologia-as-etapas-do-pensamento-sociologico",
+     "nivel": 2,
+     "titulo": "As etapas do pensamento sociológico",
+     "autor": "Raymond Aron",
+     "edicao": "Martins Fontes",
+     "porque": "Os fundadores explicados um a um."
+    },
+    {
+     "id": "sociologia-manifesto-do-partido-comunista",
+     "nivel": 3,
+     "titulo": "Manifesto do Partido Comunista",
+     "autor": "Marx e Engels",
+     "edicao": "Boitempo, Penguin-Companhia",
+     "porque": "Curto, retórico e influente."
+    },
+    {
+     "id": "sociologia-a-etica-protestante-e-o-espirito-do-capitalismo",
+     "nivel": 3,
+     "titulo": "A ética protestante e o “espírito” do capitalismo",
+     "autor": "Max Weber",
+     "edicao": "Companhia das Letras",
+     "porque": "O exemplo clássico de como ideias mudam a economia."
+    },
+    {
+     "id": "sociologia-a-representacao-do-eu-na-vida-cotidiana",
+     "nivel": 3,
+     "titulo": "A representação do eu na vida cotidiana",
+     "autor": "Erving Goffman",
+     "edicao": "Vozes",
+     "porque": "Microsociologia de leitura agradável."
+    },
+    {
+     "id": "sociologia-a-construcao-social-da-realidade",
+     "nivel": 3,
+     "titulo": "A construção social da realidade",
+     "autor": "Peter Berger e Thomas Luckmann",
+     "edicao": "Vozes",
+     "porque": "Como o mundo “óbvio” é construído socialmente."
+    },
+    {
+     "id": "sociologia-o-suicidio",
+     "nivel": 4,
+     "titulo": "O suicídio",
+     "autor": "Émile Durkheim",
+     "edicao": "WMF Martins Fontes, Edipro",
+     "porque": "Teoria e estatística juntas."
+    },
+    {
+     "id": "sociologia-a-distincao",
+     "nivel": 4,
+     "titulo": "A distinção",
+     "autor": "Pierre Bourdieu",
+     "edicao": "Edusp / Zouk",
+     "porque": "Gosto e classe social. Difícil, mas fundamental."
+    },
+    {
+     "id": "sociologia-a-integracao-do-negro-na-sociedade-de-classes",
+     "nivel": 4,
+     "titulo": "A integração do negro na sociedade de classes",
+     "autor": "Florestan Fernandes",
+     "edicao": "Contracorrente",
+     "porque": "O clássico da sociologia brasileira."
+    },
+    {
+     "id": "sociologia-modernidade-liquida",
+     "nivel": 4,
+     "titulo": "Modernidade líquida",
+     "autor": "Zygmunt Bauman",
+     "edicao": "Zahar",
+     "porque": "Ensaio popular. Leia com a crítica abaixo."
+    },
+    {
+     "id": "sociologia-economia-e-sociedade",
+     "nivel": 5,
+     "titulo": "Economia e sociedade",
+     "autor": "Max Weber",
+     "edicao": "Editora UnB",
+     "porque": "A obra sistemática de Weber."
+    },
+    {
+     "id": "sociologia-o-capital-livro-i",
+     "nivel": 5,
+     "titulo": "O capital, livro I",
+     "autor": "Karl Marx",
+     "edicao": "Boitempo",
+     "porque": "Ver também a seção Economia."
+    }
+   ],
+   "criticas": [
+    "Bauman é criticado por fazer afirmações amplas com pouca pesquisa empírica, e houve também casos documentados de trechos reaproveitados de outros autores.",
+    "A sociologia estrutural (Durkheim, Bourdieu) é acusada de deixar pouco espaço para a ação individual. Weber e Goffman ajudam a equilibrar.",
+    "A teoria marxista da história fez previsões que não se cumpriram, como a revolução nos países mais industrializados. Separe a análise do capitalismo, ainda muito usada, das previsões."
+   ],
+   "fontes": ""
+  },
+  {
+   "id": "politica",
+   "numero": 5,
+   "nome": "Política",
+   "intro": "A teoria política moderna gira em torno de uma pergunta: por que obedecer a alguém? A escada passa pelos contratualistas, pelos críticos da democracia de massas e chega aos debates sobre justiça e democracia deliberativa, que a Filosofia do Rascunho já menciona.",
+   "pensadores": [
+    {
+     "id": "nicolau-maquiavel",
+     "nome": "Nicolau Maquiavel (1469–1527)",
+     "biografia": "Diplomata da República de Florença por 14 anos. Quando os Médici voltaram ao poder em 1512, ele foi preso, torturado e exilado numa pequena propriedade no campo. Ali escreveu O príncipe, em parte para voltar a ser útil aos novos governantes.",
+     "ideia": "a política tem uma lógica própria, diferente da moral privada. Um governante precisa de virtù (capacidade de agir) diante da fortuna (o acaso).",
+     "ligacao": "",
+     "cuidados": [
+      "“os fins justificam os meios” é uma frase que ele não escreveu."
+     ]
+    },
+    {
+     "id": "thomas-hobbes",
+     "nome": "Thomas Hobbes (1588–1679)",
+     "biografia": "Nasceu prematuro, segundo ele porque a mãe se assustou com a chegada da Armada espanhola: “o medo e eu nascemos gêmeos”. Viveu a guerra civil inglesa, que o levou ao exílio em Paris.",
+     "ideia": "sem um poder comum, a vida seria “solitária, pobre, sórdida, brutal e curta”. Por isso aceitamos um soberano forte.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "john-locke-e-jean-jacques-rousseau",
+     "nome": "John Locke (1632–1704) e Jean-Jacques Rousseau (1712–1778)",
+     "biografia": "Locke era médico e conselheiro de um líder da oposição e precisou fugir para a Holanda. Rousseau nasceu em Genebra, perdeu a mãe no parto, foi autodidata e viveu entre fugas e brigas com quase todos os amigos. Entregou os cinco filhos a um orfanato, fato que os críticos lembram até hoje.",
+     "ideia": "Locke funda o liberalismo (direitos naturais, governo limitado, direito de resistência). Rousseau diz que a propriedade e a sociedade criaram a desigualdade e propõe a “vontade geral”.",
+     "ligacao": "o Discurso sobre a desigualdade, de Rousseau, é leitura obrigatória para o tema da lama.",
+     "cuidados": []
+    },
+    {
+     "id": "alexis-de-tocqueville",
+     "nome": "Alexis de Tocqueville (1805–1859)",
+     "biografia": "Aristócrata francês cujos avós foram guilhotinados na Revolução. Em 1831 viajou aos Estados Unidos para estudar prisões e voltou com um estudo sobre a democracia inteira.",
+     "ideia": "a democracia traz igualdade, mas também o risco da “tirania da maioria” e de um individualismo que afasta as pessoas da vida pública.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "hannah-arendt",
+     "nome": "Hannah Arendt (1906–1975)",
+     "biografia": "Judia alemã, aluna de Heidegger e Jaspers. Foi presa pela Gestapo em 1933, fugiu para a França, passou por um campo de internamento e chegou aos EUA em 1941. Ficou 18 anos apátrida. Em 1961 cobriu o julgamento do nazista Adolf Eichmann em Jerusalém.",
+     "ideia": "o totalitarismo destrói o espaço comum; a “banalidade do mal” mostra que grandes crimes podem ser cometidos por pessoas que simplesmente deixam de pensar.",
+     "ligacao": "a normalização da lama e o consenso impotente.",
+     "cuidados": []
+    },
+    {
+     "id": "john-rawls",
+     "nome": "John Rawls (1921–2002)",
+     "biografia": "Americano. Na infância, dois irmãos mais novos morreram de doenças que pegaram dele, o que ele associou depois ao peso do acaso na vida. Lutou no Pacífico e passou por Hiroshima pouco depois da bomba.",
+     "ideia": "o “véu da ignorância”: escolha as regras da sociedade sem saber em que posição você vai nascer. Desigualdades só são justas se beneficiarem os menos favorecidos.",
+     "ligacao": "o jogo Sem respawn, com a origem sorteada, é quase um véu da ignorância jogado.",
+     "cuidados": []
+    },
+    {
+     "id": "norberto-bobbio",
+     "nome": "Norberto Bobbio (1909–2004)",
+     "biografia": "Jurista italiano. Na juventude teve relações ambíguas com o fascismo, depois entrou na Resistência e passou a vida defendendo a democracia e os direitos.",
+     "ideia": "a diferença entre direita e esquerda está na atitude diante da igualdade; a democracia é um conjunto de regras do jogo.",
+     "ligacao": "",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "politica-direita-e-esquerda",
+     "nivel": 1,
+     "titulo": "Direita e esquerda",
+     "autor": "Norberto Bobbio",
+     "edicao": "Editora Unesp",
+     "porque": "Curto e claro. Desfaz confusões comuns."
+    },
+    {
+     "id": "politica-como-as-democracias-morrem",
+     "nivel": 1,
+     "titulo": "Como as democracias morrem",
+     "autor": "Steven Levitsky e Daniel Ziblatt",
+     "edicao": "Zahar",
+     "porque": "Ciência política atual, com casos reais, incluindo a América Latina."
+    },
+    {
+     "id": "politica-os-classicos-da-politica-2-vols",
+     "nivel": 2,
+     "titulo": "Os clássicos da política (2 vols.)",
+     "autor": "Francisco Weffort (org.)",
+     "edicao": "Ática",
+     "porque": "Cada clássico explicado por um especialista brasileiro, com trechos."
+    },
+    {
+     "id": "politica-dicionario-de-politica",
+     "nivel": 2,
+     "titulo": "Dicionário de política",
+     "autor": "Bobbio, Matteucci e Pasquino",
+     "edicao": "Editora UnB",
+     "porque": "Obra de consulta para todo o percurso."
+    },
+    {
+     "id": "politica-o-principe",
+     "nivel": 3,
+     "titulo": "O príncipe",
+     "autor": "Nicolau Maquiavel",
+     "edicao": "Penguin-Companhia",
+     "porque": "Curto e direto."
+    },
+    {
+     "id": "politica-discurso-sobre-a-origem-da-desigualdade",
+     "nivel": 3,
+     "titulo": "Discurso sobre a origem da desigualdade",
+     "autor": "Jean-Jacques Rousseau",
+     "edicao": "L&PM, WMF Martins Fontes",
+     "porque": "Ligação direta com a lama."
+    },
+    {
+     "id": "politica-segundo-tratado-sobre-o-governo",
+     "nivel": 3,
+     "titulo": "Segundo tratado sobre o governo",
+     "autor": "John Locke",
+     "edicao": "Vozes, Edipro",
+     "porque": "A base do liberalismo."
+    },
+    {
+     "id": "politica-eichmann-em-jerusalem",
+     "nivel": 3,
+     "titulo": "Eichmann em Jerusalém",
+     "autor": "Hannah Arendt",
+     "edicao": "Companhia das Letras",
+     "porque": "Reportagem e filosofia juntas."
+    },
+    {
+     "id": "politica-leviata",
+     "nivel": 4,
+     "titulo": "Leviatã",
+     "autor": "Thomas Hobbes",
+     "edicao": "Martins Fontes, Penguin-Companhia",
+     "porque": "Leia as partes I e II."
+    },
+    {
+     "id": "politica-a-democracia-na-america",
+     "nivel": 4,
+     "titulo": "A democracia na América",
+     "autor": "Alexis de Tocqueville",
+     "edicao": "Martins Fontes",
+     "porque": "Dois volumes; comece pelo segundo."
+    },
+    {
+     "id": "politica-a-condicao-humana",
+     "nivel": 4,
+     "titulo": "A condição humana",
+     "autor": "Hannah Arendt",
+     "edicao": "Forense Universitária",
+     "porque": "Trabalho, obra e ação. Conversa com o tempo confiscado."
+    },
+    {
+     "id": "politica-origens-do-totalitarismo",
+     "nivel": 4,
+     "titulo": "Origens do totalitarismo",
+     "autor": "Hannah Arendt",
+     "edicao": "Companhia das Letras",
+     "porque": "Longo e essencial."
+    },
+    {
+     "id": "politica-uma-teoria-da-justica",
+     "nivel": 5,
+     "titulo": "Uma teoria da justiça",
+     "autor": "John Rawls",
+     "edicao": "Martins Fontes",
+     "porque": "A obra central da filosofia política do século XX."
+    },
+    {
+     "id": "politica-anarquia-estado-e-utopia",
+     "nivel": 5,
+     "titulo": "Anarquia, Estado e utopia",
+     "autor": "Robert Nozick",
+     "edicao": "WMF Martins Fontes",
+     "porque": "A resposta libertária a Rawls. Leia os dois juntos."
+    },
+    {
+     "id": "politica-direito-e-democracia",
+     "nivel": 5,
+     "titulo": "Direito e democracia",
+     "autor": "Jürgen Habermas",
+     "edicao": "Tempo Brasileiro",
+     "porque": "A base da democracia deliberativa citada na versão 0.4."
+    }
+   ],
+   "criticas": [
+    "Contra Rawls: Nozick (a liberdade vem antes da redistribuição) e os comunitaristas, como Michael Sandel (o “eu” atrás do véu não existe; somos formados por comunidades).",
+    "Contra Arendt: historiadores mostraram que Eichmann era mais ideológico do que ela supôs. O conceito de banalidade do mal continua útil, mas o caso que o originou é discutido.",
+    "A democracia deliberativa é criticada por supor cidadãos com tempo e informação que a maioria não tem, o que conversa com o tempo confiscado."
+   ],
+   "fontes": ""
+  },
+  {
+   "id": "economia",
+   "numero": 6,
+   "nome": "Economia",
+   "intro": "Em economia vale ler escolas rivais desde o começo, porque cada uma enxerga um pedaço da realidade e erra em outro. A escada junta liberais, keynesianos, marxistas e desenvolvimentistas, e termina nos debates sobre desigualdade e bens comuns.",
+   "pensadores": [
+    {
+     "id": "adam-smith",
+     "nome": "Adam Smith (1723–1790)",
+     "biografia": "Escocês, professor de filosofia moral em Glasgow e amigo de Hume. Antes de A riqueza das nações (1776), escreveu Teoria dos sentimentos morais (1759), sobre simpatia e julgamento moral, e considerava este o seu melhor livro.",
+     "ideia": "a divisão do trabalho e os mercados geram riqueza; mas Smith também criticava monopólios e o embrutecimento do trabalhador em tarefas repetitivas.",
+     "ligacao": "",
+     "cuidados": [
+      "a “mão invisível” aparece uma única vez em A riqueza das nações, e o Smith real é bem mais complexo que o símbolo."
+     ]
+    },
+    {
+     "id": "karl-marx",
+     "nome": "Karl Marx (1818–1883)",
+     "biografia": "Biografia na seção Sociologia. Na economia, sua contribuição central é O capital (livro I, 1867).",
+     "ideia": "o lucro vem do trabalho não pago (mais-valia); o capitalismo tende a crises e à concentração.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "john-maynard-keynes",
+     "nome": "John Maynard Keynes (1883–1946)",
+     "biografia": "Britânico, membro do grupo de Bloomsbury com Virginia Woolf. Em 1919 largou a delegação britânica na conferência de paz de Versalhes e previu que as reparações impostas à Alemanha trariam desastre. Ajudou a desenhar o sistema de Bretton Woods em 1944.",
+     "ideia": "mercados podem ficar presos no desemprego por muito tempo, e o Estado deve agir para sustentar a demanda.",
+     "ligacao": "no ensaio “Possibilidades econômicas para nossos netos” (1930), Keynes previu jornadas de 15 horas semanais. Por que não aconteceu é uma boa pergunta para o capítulo do tempo confiscado.",
+     "cuidados": []
+    },
+    {
+     "id": "friedrich-hayek",
+     "nome": "Friedrich Hayek (1899–1992)",
+     "biografia": "Austríaco, lutou na Primeira Guerra, debateu com Keynes nos anos 1930 e perdeu o debate na época. Ganhou o Nobel de 1974 e influenciou os governos Thatcher e Reagan.",
+     "ideia": "nenhum planejador central consegue reunir o conhecimento disperso entre milhões de pessoas; os preços fazem isso. O planejamento econômico amplo ameaça a liberdade.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "celso-furtado",
+     "nome": "Celso Furtado (1920–2004)",
+     "biografia": "Paraibano de Pombal, lutou na Itália com a Força Expedicionária Brasileira, trabalhou na Cepal, criou a Sudene e foi ministro do Planejamento. Teve os direitos políticos cassados em 1964 e viveu anos no exílio.",
+     "ideia": "o subdesenvolvimento não é uma etapa antes do desenvolvimento, e sim uma formação histórica própria, que se reproduz.",
+     "ligacao": "as condições brasileiras da lama, explicadas pela economia.",
+     "cuidados": []
+    },
+    {
+     "id": "amartya-sen",
+     "nome": "Amartya Sen (1933–)",
+     "biografia": "Nasceu em Bengala, na Índia. Aos nove anos viu a fome de 1943, que matou milhões de pessoas, e passou a vida estudando por que fomes acontecem mesmo quando há comida. Ganhou o Nobel de Economia em 1998.",
+     "ideia": "desenvolvimento é a expansão das liberdades reais das pessoas (“capacidades”), não só crescimento da renda.",
+     "ligacao": "a versão 0.4 propõe uma economia voltada à ampliação de oportunidades. A abordagem das capacidades é a formulação acadêmica mais forte dessa ideia.",
+     "cuidados": []
+    },
+    {
+     "id": "elinor-ostrom",
+     "nome": "Elinor Ostrom (1933–2012)",
+     "biografia": "Cientista política americana, primeira mulher a ganhar o Nobel de Economia, em 2009. Estudou em campo como comunidades de pescadores, agricultores e pastores administram recursos comuns sem Estado nem mercado.",
+     "ideia": "a “tragédia dos comuns” não é inevitável; comunidades criam regras eficazes quando têm autonomia.",
+     "ligacao": "",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "economia-economia-modo-de-usar",
+     "nivel": 1,
+     "titulo": "Economia: modo de usar",
+     "autor": "Ha-Joon Chang",
+     "edicao": "Portfolio-Penguin",
+     "porque": "Apresenta as escolas lado a lado, sem fingir que existe uma só."
+    },
+    {
+     "id": "economia-a-historia-do-pensamento-economico",
+     "nivel": 1,
+     "titulo": "A história do pensamento econômico",
+     "autor": "Robert Heilbroner",
+     "edicao": "Nova Cultural",
+     "porque": "Biografias dos grandes economistas contadas como histórias."
+    },
+    {
+     "id": "economia-introducao-a-economia",
+     "nivel": 2,
+     "titulo": "Introdução à economia",
+     "autor": "N. Gregory Mankiw",
+     "edicao": "Cengage",
+     "porque": "O manual padrão: oferta, demanda, inflação, juros."
+    },
+    {
+     "id": "economia-23-coisas-que-nao-nos-contaram-sobre-o-capitalismo",
+     "nivel": 2,
+     "titulo": "23 coisas que não nos contaram sobre o capitalismo",
+     "autor": "Ha-Joon Chang",
+     "edicao": "Cultrix",
+     "porque": "Contrapontos ao manual, para ler logo depois dele."
+    },
+    {
+     "id": "economia-desenvolvimento-como-liberdade",
+     "nivel": 3,
+     "titulo": "Desenvolvimento como liberdade",
+     "autor": "Amartya Sen",
+     "edicao": "Companhia das Letras",
+     "porque": "Ligação direta com a economia do Rascunho."
+    },
+    {
+     "id": "economia-formacao-economica-do-brasil",
+     "nivel": 3,
+     "titulo": "Formação econômica do Brasil",
+     "autor": "Celso Furtado",
+     "edicao": "Companhia das Letras",
+     "porque": "O clássico da economia brasileira."
+    },
+    {
+     "id": "economia-o-caminho-da-servidao",
+     "nivel": 3,
+     "titulo": "O caminho da servidão",
+     "autor": "Friedrich Hayek",
+     "edicao": "LVM / Instituto Mises Brasil",
+     "porque": "O argumento liberal contra o planejamento."
+    },
+    {
+     "id": "economia-trabalho-assalariado-e-capital",
+     "nivel": 3,
+     "titulo": "Trabalho assalariado e capital",
+     "autor": "Karl Marx",
+     "edicao": "Expressão Popular e outras",
+     "porque": "Introdução curta ao Marx economista."
+    },
+    {
+     "id": "economia-a-riqueza-das-nacoes-selecao",
+     "nivel": 4,
+     "titulo": "A riqueza das nações (seleção)",
+     "autor": "Adam Smith",
+     "edicao": "WMF Martins Fontes",
+     "porque": "Leia os livros I e V."
+    },
+    {
+     "id": "economia-a-grande-transformacao",
+     "nivel": 4,
+     "titulo": "A grande transformação",
+     "autor": "Karl Polanyi",
+     "edicao": "Elsevier / Campus",
+     "porque": "Como o mercado se “desenraizou” da sociedade."
+    },
+    {
+     "id": "economia-o-capital-no-seculo-xxi",
+     "nivel": 4,
+     "titulo": "O capital no século XXI",
+     "autor": "Thomas Piketty",
+     "edicao": "Intrínseca",
+     "porque": "Dados longos sobre desigualdade. Leia com a crítica abaixo."
+    },
+    {
+     "id": "economia-teoria-geral-do-emprego-do-juro-e-da-moeda",
+     "nivel": 5,
+     "titulo": "Teoria geral do emprego, do juro e da moeda",
+     "autor": "John Maynard Keynes",
+     "edicao": "Saraiva",
+     "porque": "Difícil até para economistas."
+    },
+    {
+     "id": "economia-o-capital-livro-i",
+     "nivel": 5,
+     "titulo": "O capital, livro I",
+     "autor": "Karl Marx",
+     "edicao": "Boitempo",
+     "porque": "Os primeiros capítulos são os mais duros."
+    },
+    {
+     "id": "economia-governing-the-commons",
+     "nivel": 5,
+     "titulo": "Governing the Commons",
+     "autor": "Elinor Ostrom",
+     "edicao": "sem edição brasileira; em inglês",
+     "porque": "Economia baseada em pesquisa de campo."
+    }
+   ],
+   "criticas": [
+    "Piketty foi questionado sobre a qualidade de alguns dados históricos e sobre a fórmula r > g como explicação geral. O debate refinou os números, mas a tendência de alta da desigualdade em vários países se manteve.",
+    "A economia comportamental (Kahneman, veja Psicologia) questiona o modelo do agente perfeitamente racional, base de boa parte dos manuais.",
+    "Keynesianos e hayekianos discordam até hoje sobre a crise de 2008 e sobre a inflação pós-pandemia. Não há consenso, e o aplicativo deve apresentar as duas leituras."
+   ],
+   "fontes": "Fonte da ausência de tradução de Ostrom: a edição disponível no Brasil é a original em inglês (Audible); há textos dela traduzidos em Portugal, como O futuro dos bens comuns."
+  },
+  {
+   "id": "ciencias",
+   "numero": 7,
+   "nome": "Ciências",
+   "intro": "No Centro de Estudos, “ciências” significa sobretudo entender como a ciência funciona: como uma hipótese vira conhecimento, quando confiar num estudo e por que a ciência erra e se corrige. É a base do princípio do projeto de não tratar hipóteses como fatos.",
+   "pensadores": [
+    {
+     "id": "galileu-galilei",
+     "nome": "Galileu Galilei (1564–1642)",
+     "biografia": "Matemático italiano. Em 1609 apontou um telescópio para o céu e viu as luas de Júpiter e as montanhas da Lua. Defendeu que a Terra gira em torno do Sol, foi julgado pela Inquisição em 1633, obrigado a renegar a tese e passou os últimos anos em prisão domiciliar, cego.",
+     "ideia": "o livro da natureza está escrito em linguagem matemática e se lê com experimentos, não com autoridades.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "charles-darwin",
+     "nome": "Charles Darwin (1809–1882)",
+     "biografia": "Largou o curso de medicina, quase virou pastor e embarcou aos 22 anos no navio Beagle, numa viagem de cinco anos que passou pelo Brasil. Guardou a teoria da seleção natural por cerca de 20 anos e só a publicou em 1859, depois de saber que Alfred Russel Wallace tinha chegado à mesma ideia. A morte da filha Annie, aos dez anos, abalou o que lhe restava de fé.",
+     "ideia": "as espécies mudam por variação e seleção natural, sem plano prévio.",
+     "ligacao": "uma natureza sem finalidade dada conversa com a finalidade aberta.",
+     "cuidados": []
+    },
+    {
+     "id": "marie-curie",
+     "nome": "Marie Curie (1867–1934)",
+     "biografia": "Polonesa num país ocupado pela Rússia, onde mulheres não podiam entrar na universidade. Estudou escondida, trabalhou como governanta para pagar os estudos da irmã e só depois foi a Paris. É a única pessoa com Nobel em duas ciências diferentes (física, 1903, e química, 1911). Morreu de uma doença do sangue causada pela radiação que estudava.",
+     "ideia": "",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "karl-popper-e-thomas-kuhn",
+     "nome": "Karl Popper (1902–1994) e Thomas Kuhn (1922–1996)",
+     "biografia": "Popper, vienense de família judia, foi marceneiro e professor primário antes de virar filósofo e fugiu para a Nova Zelândia em 1937. Kuhn era físico em Harvard e mudou para a história da ciência depois de perceber que não entendia a física de Aristóteles nos termos do próprio Aristóteles.",
+     "ideia": "para Popper, uma teoria é científica se puder ser refutada, e a ciência avança por conjecturas e refutações. Para Kuhn, a ciência normal trabalha dentro de um “paradigma” e muda por revoluções.",
+     "ligacao": "“o Rascunho precisa continuar aberto à revisão” é uma tese popperiana. Kuhn mostra por que é tão difícil rasurar um Rascunho Central.",
+     "cuidados": []
+    },
+    {
+     "id": "richard-feynman",
+     "nome": "Richard Feynman (1918–1988)",
+     "biografia": "Físico americano, participou do Projeto Manhattan, ganhou o Nobel em 1965 e deu aulas no Rio de Janeiro entre 1951 e 1952, onde tocou frigideira numa escola de samba. Em 1986 mostrou na TV, com um copo de água gelada, a falha que causou a explosão do ônibus espacial Challenger.",
+     "ideia": "“o primeiro princípio é não enganar a si mesmo, e você é a pessoa mais fácil de enganar”.",
+     "ligacao": "",
+     "cuidados": []
+    },
+    {
+     "id": "carl-sagan",
+     "nome": "Carl Sagan (1934–1996)",
+     "biografia": "Astrônomo americano, trabalhou nas sondas Viking e Voyager e apresentou a série Cosmos (1980). Morreu aos 62 anos de uma doença do sangue.",
+     "ideia": "o ceticismo científico é uma ferramenta de cidadania. “Afirmações extraordinárias exigem evidências extraordinárias.”",
+     "ligacao": "",
+     "cuidados": []
+    }
+   ],
+   "leituras": [
+    {
+     "id": "ciencias-o-mundo-assombrado-pelos-demonios",
+     "nivel": 1,
+     "titulo": "O mundo assombrado pelos demônios",
+     "autor": "Carl Sagan",
+     "edicao": "Companhia das Letras",
+     "porque": "Ensina a separar ciência de pseudociência; traz o “kit de detecção de bobagens”."
+    },
+    {
+     "id": "ciencias-breve-historia-de-quase-tudo",
+     "nivel": 1,
+     "titulo": "Breve história de quase tudo",
+     "autor": "Bill Bryson",
+     "edicao": "Companhia das Letras",
+     "porque": "A história das descobertas científicas contada com humor."
+    },
+    {
+     "id": "ciencias-so-pode-ser-brincadeira-sr-feynman",
+     "nivel": 1,
+     "titulo": "Só pode ser brincadeira, Sr. Feynman!",
+     "autor": "Richard Feynman",
+     "edicao": "Intrínseca",
+     "porque": "Memórias de um físico curioso, inclusive no Brasil."
+    },
+    {
+     "id": "ciencias-o-que-e-ciencia-afinal",
+     "nivel": 2,
+     "titulo": "O que é ciência, afinal?",
+     "autor": "Alan Chalmers",
+     "edicao": "Brasiliense",
+     "porque": "O mapa da filosofia da ciência: indução, Popper, Kuhn, Lakatos, Feyerabend."
+    },
+    {
+     "id": "ciencias-filosofia-da-ciencia",
+     "nivel": 2,
+     "titulo": "Filosofia da ciência",
+     "autor": "Rubem Alves",
+     "edicao": "Loyola",
+     "porque": "Introdução brasileira, leve e reflexiva."
+    },
+    {
+     "id": "ciencias-a-origem-das-especies",
+     "nivel": 3,
+     "titulo": "A origem das espécies",
+     "autor": "Charles Darwin",
+     "edicao": "Edipro, Martin Claret e outras",
+     "porque": "Leia os capítulos 1 a 4 e o último."
+    },
+    {
+     "id": "ciencias-conjecturas-e-refutacoes-cap-1",
+     "nivel": 3,
+     "titulo": "Conjecturas e refutações (cap. 1)",
+     "autor": "Karl Popper",
+     "edicao": "Editora UnB",
+     "porque": "O texto em que Popper explica o critério de falseabilidade."
+    },
+    {
+     "id": "ciencias-a-estrutura-das-revolucoes-cientificas",
+     "nivel": 4,
+     "titulo": "A estrutura das revoluções científicas",
+     "autor": "Thomas Kuhn",
+     "edicao": "Perspectiva",
+     "porque": "Paradigmas e revoluções. Um dos livros mais citados do século XX."
+    },
+    {
+     "id": "ciencias-a-logica-da-pesquisa-cientifica",
+     "nivel": 4,
+     "titulo": "A lógica da pesquisa científica",
+     "autor": "Karl Popper",
+     "edicao": "Cultrix",
+     "porque": "A versão completa e técnica."
+    },
+    {
+     "id": "ciencias-dialogo-sobre-os-dois-maximos-sistemas-do-mundo",
+     "nivel": 4,
+     "titulo": "Diálogo sobre os dois máximos sistemas do mundo",
+     "autor": "Galileu Galilei",
+     "edicao": "Editora 34",
+     "porque": "Ciência escrita como debate entre personagens."
+    },
+    {
+     "id": "ciencias-contra-o-metodo",
+     "nivel": 5,
+     "titulo": "Contra o método",
+     "autor": "Paul Feyerabend",
+     "edicao": "Editora Unesp",
+     "porque": "A provocação de que não existe método científico único."
+    },
+    {
+     "id": "ciencias-representar-e-intervir",
+     "nivel": 5,
+     "titulo": "Representar e intervir",
+     "autor": "Ian Hacking",
+     "edicao": "EdUERJ",
+     "porque": "Realismo científico a partir do laboratório."
+    },
+    {
+     "id": "ciencias-why-most-published-research-findings-are-false",
+     "nivel": 5,
+     "titulo": "Why most published research findings are false",
+     "autor": "John Ioannidis",
+     "edicao": "artigo em inglês (PLoS Medicine, 2005)",
+     "porque": "Por que muitos resultados publicados não se sustentam."
+    }
+   ],
+   "criticas": [
+    "Kuhn foi acusado de tornar a ciência irracional, como se trocar de paradigma fosse questão de moda. Ele passou o resto da vida esclarecendo que não era isso.",
+    "O falseacionismo de Popper tem problemas: cientistas raramente abandonam uma teoria por um único resultado contrário, e Lakatos propôs uma versão mais realista.",
+    "Darwinismo não é “darwinismo social”. O uso da evolução para justificar hierarquias sociais é um erro conhecido e deve ser ensinado como tal."
+   ],
+   "fontes": ""
+  }
+ ],
+ "plano": [
+  {
+   "mes": 1,
+   "foco": "Abrir o mapa",
+   "leituras": "Warburton, Uma breve história da filosofia; Mills, A imaginação sociológica (cap. 1)",
+   "nivel": 1
+  },
+  {
+   "mes": 2,
+   "foco": "Mente e sentido",
+   "leituras": "Frankl, Em busca de sentido; Kahneman, Rápido e devagar (partes I e II)",
+   "nivel": 1
+  },
+  {
+   "mes": 3,
+   "foco": "Como sabemos",
+   "leituras": "Sagan, O mundo assombrado pelos demônios; Nagel, Uma breve introdução à filosofia",
+   "nivel": 1
+  },
+  {
+   "mes": 4,
+   "foco": "História e Brasil",
+   "leituras": "Gombrich, Breve história do mundo; Fausto, História concisa do Brasil",
+   "nivel": 1
+  },
+  {
+   "mes": 5,
+   "foco": "Política e economia",
+   "leituras": "Bobbio, Direita e esquerda; Chang, Economia: modo de usar",
+   "nivel": 1
+  },
+  {
+   "mes": 6,
+   "foco": "Mapas das áreas",
+   "leituras": "Marcondes (filosofia), Chalmers (ciência), Weffort (política), consultando por tema",
+   "nivel": 2
+  },
+  {
+   "mes": 7,
+   "foco": "Os gregos",
+   "leituras": "Platão, Apologia e Críton; Epicteto, Manual",
+   "nivel": 3
+  },
+  {
+   "mes": 8,
+   "foco": "Tempo e finitude",
+   "leituras": "Sêneca, Sobre a brevidade da vida; Camus, O mito de Sísifo",
+   "nivel": 3
+  },
+  {
+   "mes": 9,
+   "foco": "A lama e a desigualdade",
+   "leituras": "Rousseau, Discurso sobre a desigualdade; Sen, Desenvolvimento como liberdade",
+   "nivel": 3
+  },
+  {
+   "mes": 10,
+   "foco": "Sociedade e indivíduo",
+   "leituras": "Weber, A ética protestante; Goffman, A representação do eu",
+   "nivel": 3
+  },
+  {
+   "mes": 11,
+   "foco": "Memória e ofício",
+   "leituras": "Bloch, Apologia da história; Ginzburg, O queijo e os vermes",
+   "nivel": 3
+  },
+  {
+   "mes": 12,
+   "foco": "Mal e normalização",
+   "leituras": "Arendt, Eichmann em Jerusalém; Freud, O mal-estar na civilização",
+   "nivel": 3
+  }
+ ],
+ "dialogos": [
+  {
+   "conceito": "A lama e as condições",
+   "pensadores": "Rousseau, Marx, Bourdieu, Mills, Florestan Fernandes",
+   "porque": "Desigualdade de origem e como ela se reproduz"
+  },
+  {
+   "conceito": "A lama que entra no indivíduo",
+   "pensadores": "Durkheim (anomia), Frankl, Freud",
+   "porque": "Sofrimento social virando sofrimento psíquico"
+  },
+  {
+   "conceito": "Tempo confiscado",
+   "pensadores": "Sêneca, Marx, Keynes, Arendt (A condição humana)",
+   "porque": "Trabalho, tempo livre e vida"
+  },
+  {
+   "conceito": "Rascunho aberto à revisão",
+   "pensadores": "Sócrates, Popper, Kuhn",
+   "porque": "Como se revisa uma crença, e por que é difícil"
+  },
+  {
+   "conceito": "Pensamento rápido e deliberado; Cegueira do Rascunho",
+   "pensadores": "Hume, Kahneman",
+   "porque": "Hábito, emoção e viés"
+  },
+  {
+   "conceito": "Finalidade aberta",
+   "pensadores": "Nietzsche, Camus, Darwin",
+   "porque": "Sentido sem finalidade dada"
+  },
+  {
+   "conceito": "Regra do Papel Alheio",
+   "pensadores": "Kant, Rawls",
+   "porque": "Limites da liberdade de cada um"
+  },
+  {
+   "conceito": "Consenso impotente e normalização",
+   "pensadores": "Arendt, Tocqueville, Bloch",
+   "porque": "Por que uma sociedade sabe e não age"
+  },
+  {
+   "conceito": "Economia de oportunidades",
+   "pensadores": "Sen, Furtado, Hayek (como contraponto)",
+   "porque": "O que é desenvolvimento e quem decide"
+  },
+  {
+   "conceito": "Democracia deliberativa e global",
+   "pensadores": "Habermas, Bobbio, Levitsky e Ziblatt",
+   "porque": "Regras do jogo e riscos atuais"
+  }
+ ],
+ "comecar": [
+  "Ler o primeiro capítulo de A imaginação sociológica e comparar com a tese “o Rascunho é individual, mas as condições não são”",
+  "Ler os cinco primeiros capítulos de Warburton (Sócrates a Epicuro)",
+  "Escrever, em meia página, onde você discorda de um dos autores lidos"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "estados-unidos",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Washington, D.C."
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 340 milhões (2024), o 3º país mais populoso"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "não há língua oficial federal; o inglês é a principal, e o espanhol é falado por dezenas de milhões"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 9,8 milhões de km²"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "dólar"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "república federal presidencialista, com 50 estados"
+  }
+ ],
+ "geografia": [
+  "Os Estados Unidos atravessam a América do Norte do Atlântico ao Pacífico, e incluem ainda o Alasca e o Havaí. No leste ficam os Montes Apalaches, antigos e baixos; no oeste, as Montanhas Rochosas, altas e jovens; entre os dois, as Grandes Planícies, uma das maiores áreas agrícolas do mundo.",
+  "O rio Mississippi e seus afluentes drenam boa parte do país e foram a grande estrada do interior. Os Grandes Lagos, na fronteira com o Canadá, formam o maior conjunto de água doce superficial do mundo.",
+  "O país tem quase todos os climas, do ártico no Alasca ao tropical na Flórida e no Havaí, e desertos no sudoeste. Recursos naturais abundantes, terras férteis e dois oceanos que o protegiam de invasões ajudam a explicar seu crescimento."
+ ],
+ "capitulos": [
+  {
+   "titulo": "Povos nativos e colonização",
+   "periodo": "até 1763",
+   "paragrafos": [
+    "Antes dos europeus, centenas de povos viviam na região, com modos de vida muito diferentes: agricultores no sudeste, onde a cidade de Cahokia, perto do Mississippi, chegou a ter milhares de habitantes por volta de 1100; caçadores nas planícies; pescadores no noroeste; e a Confederação Iroquesa no nordeste.",
+    "A colonização inglesa começou em Jamestown, na Virgínia, em 1607. Em 1620 chegaram os peregrinos puritanos do Mayflower, em Massachusetts. Em 1619 os primeiros africanos escravizados foram levados à Virgínia. Ao longo do século XVIII formaram-se 13 colônias, com tabaco, arroz e escravidão no sul, e comércio, pesca e pequenas propriedades no norte."
+   ]
+  },
+  {
+   "titulo": "Independência e Constituição",
+   "periodo": "1763–1800",
+   "paragrafos": [
+    "Depois de uma guerra cara contra a França, a Inglaterra aumentou os impostos sobre as colônias, que reclamavam não ter representantes no Parlamento. Em 1773 colonos jogaram chá no porto de Boston, e em 1775 começou a guerra.",
+    "Em 4 de julho de 1776 o Congresso aprovou a Declaração de Independência, escrita por Thomas Jefferson, afirmando que todos os homens são criados iguais e têm direito à vida, à liberdade e à busca da felicidade, ideias inspiradas em Locke. O próprio Jefferson era dono de escravizados. Com ajuda da França, os americanos venceram em 1781.",
+    "A Constituição de 1787, ainda em vigor, criou uma república federal com separação entre Executivo, Legislativo e Judiciário, inspirada em Montesquieu. George Washington foi o primeiro presidente. Foi a primeira grande república moderna e inspirou movimentos em todo o mundo, inclusive a Inconfidência Mineira."
+   ]
+  },
+  {
+   "titulo": "Expansão, escravidão e Guerra Civil",
+   "periodo": "1800–1877",
+   "paragrafos": [
+    "O país se expandiu para o oeste comprando terras (a Louisiana, da França, em 1803), tomando metade do México na guerra de 1846–1848 e expulsando os povos indígenas, como na Trilha das Lágrimas (1830s), em que milhares morreram.",
+    "A questão da escravidão nos novos territórios dividiu o país. Quando Abraham Lincoln foi eleito, em 1860, estados do sul se separaram. A Guerra Civil (1861–1865) matou mais de 600 mil soldados. Lincoln proclamou a emancipação em 1863, e a 13ª Emenda aboliu a escravidão em 1865. Lincoln foi assassinado dias depois do fim da guerra.",
+    "No período da Reconstrução, ex-escravizados votaram e foram eleitos, mas a partir de 1877 os estados do sul impuseram as leis de segregação, chamadas Jim Crow, e grupos como a Ku Klux Klan usaram o terror."
+   ]
+  },
+  {
+   "titulo": "Imigração, potência industrial e guerras mundiais",
+   "periodo": "1877–1945",
+   "paragrafos": [
+    "No fim do século XIX os Estados Unidos se tornaram a maior economia industrial do mundo, com ferrovias, petróleo, aço e grandes fortunas como as de Rockefeller e Carnegie. Milhões de imigrantes europeus passaram pela ilha de Ellis, em Nova York.",
+    "O país entrou na Primeira Guerra Mundial em 1917. Em 1929 a quebra da Bolsa abriu a Grande Depressão, e o presidente Franklin Roosevelt respondeu com o New Deal, que ampliou o papel do Estado na economia, em sintonia com as ideias de Keynes.",
+    "Depois do ataque japonês a Pearl Harbor, em dezembro de 1941, os Estados Unidos entraram na Segunda Guerra. Em agosto de 1945 lançaram as bombas atômicas sobre Hiroshima e Nagasaki, as únicas usadas em guerra até hoje."
+   ]
+  },
+  {
+   "titulo": "Superpotência, direitos civis e o presente",
+   "periodo": "1945–hoje",
+   "paragrafos": [
+    "Após a guerra, os Estados Unidos lideraram o bloco capitalista na Guerra Fria contra a União Soviética, com guerras na Coreia e no Vietnã e apoio a golpes na América Latina, inclusive no Brasil em 1964. Levaram o ser humano à Lua em 1969.",
+    "O movimento pelos direitos civis, liderado por figuras como Martin Luther King Jr. e Rosa Parks, derrubou a segregação legal com as leis de 1964 e 1965. Depois do fim da URSS, em 1991, o país ficou como única superpotência.",
+    "Os atentados de 11 de setembro de 2001 levaram às guerras no Afeganistão e no Iraque. Barack Obama foi o primeiro presidente negro (2009–2017). O país continua sendo a maior economia do mundo, centro da tecnologia, mas vive forte polarização política."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "Narrativa da vida de Frederick Douglass",
+   "autor": "Frederick Douglass",
+   "nivel": 1,
+   "sobre": "A autobiografia de um homem que fugiu da escravidão e virou o maior abolicionista do país. Curta e poderosa."
+  },
+  {
+   "titulo": "O sol é para todos",
+   "autor": "Harper Lee",
+   "nivel": 1,
+   "sobre": "Romance sobre racismo e justiça numa cidade do sul nos anos 1930, contado por uma criança."
+  },
+  {
+   "titulo": "História dos Estados Unidos: das origens ao século XXI",
+   "autor": "Leandro Karnal e outros",
+   "nivel": 2,
+   "sobre": "Visão geral escrita por historiadores brasileiros, pensando no leitor brasileiro."
+  },
+  {
+   "titulo": "A democracia na América",
+   "autor": "Alexis de Tocqueville",
+   "nivel": 3,
+   "sobre": "Um francês observa o país nos anos 1830. Veja a aula de Tocqueville e comece pelos capítulos sobre associações e sobre a tirania da maioria."
+  }
+ ]
+}

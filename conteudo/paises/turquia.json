@@ -1,0 +1,32 @@
+{
+  "id": "turquia",
+  "codigo": "792",
+  "nome": "Turquia",
+  "continente": "Europa e Ásia",
+  "resumo": "Ponte entre a Europa e a Ásia, sua maior cidade, Istambul, foi Bizâncio e depois Constantinopla, capital do Império Romano do Oriente por mais de mil anos e depois do Império Otomano. A Turquia moderna foi fundada em 1923 por Mustafa Kemal Atatürk.",
+  "porque": [
+    "Constantinopla preservou o direito romano e a cultura grega durante toda a Idade Média europeia.",
+    "A queda de Constantinopla para os otomanos em 1453 é usada como marco do fim da Idade Média e estimulou os europeus a buscar rotas marítimas para a Ásia.",
+    "O Império Otomano governou por séculos os Bálcãs, o Oriente Médio e o norte da África, e sua queda desenhou muitas das fronteiras atuais da região."
+  ],
+  "linha": [
+    { "ano": "330", "titulo": "Constantinopla", "texto": "O imperador Constantino refunda a antiga Bizâncio como nova capital do Império Romano, com o nome de Constantinopla." },
+    { "ano": "537", "titulo": "Santa Sofia", "texto": "O imperador Justiniano inaugura a basílica de Santa Sofia. No mesmo período, manda compilar o direito romano no Corpus Juris Civilis, base de muitos sistemas jurídicos." },
+    { "ano": "1453", "titulo": "A queda de Constantinopla", "texto": "O sultão otomano Mehmed II toma a cidade com canhões gigantes. É o fim do Império Bizantino. Sábios gregos fogem para a Itália, levando manuscritos." },
+    { "ano": "1520–1566", "titulo": "Solimão, o Magnífico", "texto": "No auge, o Império Otomano chega às portas de Viena e domina o Mediterrâneo oriental." },
+    { "ano": "1915–1917", "titulo": "O genocídio armênio", "texto": "Durante a Primeira Guerra, o governo otomano deporta e mata cerca de um milhão ou mais de armênios. Muitos países e historiadores reconhecem como genocídio; o governo turco contesta o termo." },
+    { "ano": "1923", "titulo": "A República de Atatürk", "texto": "Depois da derrota otomana, Mustafa Kemal funda a república, separa religião e Estado, adota o alfabeto latino e dá o voto às mulheres (1934)." }
+  ],
+  "conexoes": [
+    { "area": "historia", "texto": "1453 é uma das datas usadas para separar a Idade Média da Idade Moderna." },
+    { "area": "politica", "texto": "Arendt estudou o genocídio armênio como precedente dos crimes totalitários do século XX." },
+    { "area": "filosofia", "texto": "Os manuscritos gregos levados de Constantinopla para a Itália alimentaram o Renascimento." }
+  ],
+  "aulas": ["arendt", "platao"],
+  "cartoes": [
+    { "frente": "Qual era o nome antigo de Istambul?", "verso": "Bizâncio, depois Constantinopla." },
+    { "frente": "Por que 1453 é uma data marcante?", "verso": "Queda de Constantinopla para os otomanos, fim do Império Bizantino e marco do fim da Idade Média." },
+    { "frente": "O que foi o Corpus Juris Civilis?", "verso": "A compilação do direito romano feita por Justiniano, base de muitos sistemas jurídicos." },
+    { "frente": "Quais reformas fez Atatürk?", "verso": "Separou religião e Estado, adotou o alfabeto latino e deu voto às mulheres." }
+  ]
+}

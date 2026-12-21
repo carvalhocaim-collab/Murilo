@@ -1,0 +1,76 @@
+{
+  "id": "kahneman",
+  "nome": "Daniel Kahneman",
+  "datas": "1934–2024",
+  "ano": 1934,
+  "ficha": "daniel-kahneman",
+  "contexto": [
+    "Daniel Kahneman nasceu em Tel Aviv, quando a família estava de visita, e cresceu em Paris. Na França ocupada pelos nazistas, viveu escondido com a família judia; o pai morreu pouco antes do fim da guerra. Em 1948 emigrou para o recém-criado Estado de Israel.",
+    "Estudou psicologia e matemática em Jerusalém e serviu no exército israelense, onde criou um sistema de entrevista para avaliar recrutas que foi usado por décadas. Ali percebeu como os avaliadores confiavam demais nas próprias impressões.",
+    "A partir de 1969, trabalhou com Amos Tversky. Juntos, mostraram que as pessoas erram de modo previsível ao julgar e decidir. Em 2002 ganhou o Nobel de Economia, sem nunca ter feito um curso de economia; Tversky já tinha morrido. Escreveu Rápido e devagar (2011)."
+  ],
+  "pergunta": "Por que pessoas inteligentes erram de forma previsível?",
+  "conceitos": [
+    {
+      "nome": "Sistema 1 e Sistema 2",
+      "explicacao": "O Sistema 1 é rápido, automático, intuitivo e sem esforço; o Sistema 2 é lento, deliberado e exige esforço. O Sistema 2 se acha no comando, mas na maior parte do tempo aceita o que o Sistema 1 sugere.",
+      "exemplo": "“Um taco e uma bola custam R$ 1,10; o taco custa R$ 1 a mais que a bola. Quanto custa a bola?” A resposta rápida (10 centavos) está errada: são 5 centavos.",
+      "selo": "media",
+      "seloNota": "Metáfora útil. Os próprios pesquisadores discutem se são mesmo dois sistemas."
+    },
+    {
+      "nome": "Heurísticas e vieses",
+      "explicacao": "Heurísticas são atalhos mentais que funcionam bem quase sempre, mas produzem erros sistemáticos (vieses). Exemplos: disponibilidade (julgar pela facilidade de lembrar), ancoragem (ficar preso a um número inicial) e representatividade.",
+      "exemplo": "Achar que andar de avião é mais perigoso que de carro porque acidentes aéreos aparecem mais no noticiário.",
+      "selo": "forte",
+      "seloNota": "Ancoragem e disponibilidade se repetem em muitos estudos. Alguns estudos citados no livro de 2011, sobre “priming”, não se repetiram."
+    },
+    {
+      "nome": "Aversão à perda e teoria da perspectiva",
+      "explicacao": "Perder dói mais do que ganhar a mesma quantia dá prazer (cerca de duas vezes). E avaliamos resultados como ganhos ou perdas em relação a um ponto de referência, não pelo total.",
+      "exemplo": "A tristeza de perder R$ 100 é maior que a alegria de achar R$ 100.",
+      "selo": "media",
+      "seloNota": "Muito confirmada em escolhas com dinheiro, mas o tamanho do efeito é discutido (Gal e Rucker, 2018)."
+    },
+    {
+      "nome": "Efeito de enquadramento",
+      "explicacao": "A mesma informação apresentada de formas diferentes leva a decisões diferentes.",
+      "exemplo": "Uma cirurgia com “90% de sobrevivência” parece melhor que uma com “10% de mortalidade”, embora seja a mesma.",
+      "selo": "forte",
+      "seloNota": "Se repetiu em grandes projetos de replicação (Many Labs, 2014)."
+    },
+    {
+      "nome": "Excesso de confiança e falácia do planejamento",
+      "explicacao": "Superestimamos o que sabemos e subestimamos quanto tempo e custo as tarefas exigem.",
+      "exemplo": "Achar que vai estudar todo o conteúdo do ENEM na última semana.",
+      "selo": "forte",
+      "seloNota": "Muito confirmado: quase todo mundo subestima o tempo das próprias tarefas."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que nossos erros são previsíveis (Rápido e devagar)",
+    "passos": [
+      "O Sistema 1 responde a tudo rapidamente, usando atalhos que funcionam na maioria das situações.",
+      "Quando uma pergunta é difícil, ele a troca, sem avisar, por uma mais fácil e responde a esta.",
+      "O Sistema 2, que poderia checar, é preguiçoso e costuma aceitar a resposta pronta.",
+      "Como os atalhos são os mesmos para todos, os erros seguem padrões.",
+      "Logo, os erros de julgamento não são aleatórios: são vieses previsíveis, que podem ser estudados e, em parte, corrigidos."
+    ],
+    "fonte": "Kahneman, Rápido e devagar (2011); Tversky e Kahneman, “Julgamento sob incerteza: heurísticas e vieses” (1974)."
+  },
+  "criticas": [
+    { "quem": "Gerd Gigerenzer", "texto": "As heurísticas não são defeitos: em ambientes reais e incertos, muitas vezes funcionam melhor do que cálculos complexos. Os experimentos de laboratório exageram os “erros”." },
+    { "quem": "Crise de replicação", "texto": "Alguns estudos citados em Rápido e devagar, sobretudo sobre priming, não se confirmaram quando repetidos; o próprio Kahneman reconheceu isso publicamente." },
+    { "quem": "Críticos políticos", "texto": "Tratar más decisões como vieses individuais pode desviar a atenção de condições estruturais, como a escassez, que também pioram as escolhas." }
+  ],
+  "ligacao": "Kahneman explica por que o Centro de Estudos pergunta a sua confiança antes de mostrar a resposta: o Sistema 1 adora ter certeza. E a falácia do planejamento é um bom motivo para estudar um pouco todo dia.",
+  "leia": "Kahneman, Rápido e devagar, parte 1 (nível 2).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Qual a diferença entre Sistema 1 e Sistema 2?", "verso": "Sistema 1: rápido, automático e intuitivo. Sistema 2: lento, deliberado e exige esforço." },
+    { "nivel": 1, "frente": "O que é uma heurística?", "verso": "Um atalho mental que funciona quase sempre, mas produz erros sistemáticos (vieses)." },
+    { "nivel": 1, "frente": "O que é a heurística da disponibilidade?", "verso": "Julgar a frequência de algo pela facilidade de lembrar exemplos dele." },
+    { "nivel": 1, "frente": "O que é aversão à perda?", "verso": "Perder dói mais do que ganhar a mesma quantia dá prazer, cerca de duas vezes." },
+    { "nivel": 1, "frente": "O que é o efeito de enquadramento?", "verso": "A mesma informação apresentada de formas diferentes leva a decisões diferentes." },
+    { "nivel": 4, "frente": "Qual a crítica de Gigerenzer a Kahneman?", "verso": "Heurísticas não são defeitos: em ambientes reais e incertos, muitas vezes funcionam melhor que cálculos complexos." }
+  ]
+}

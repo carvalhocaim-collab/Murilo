@@ -1,0 +1,34 @@
+{
+  "id": "africa-do-sul",
+  "codigo": "710",
+  "nome": "África do Sul",
+  "continente": "África",
+  "resumo": "No extremo sul da África, foi colonizada por holandeses e britânicos. Entre 1948 e 1994, viveu o apartheid, um sistema legal de segregação racial. Sua transição para a democracia, com Nelson Mandela, é um exemplo estudado no mundo inteiro.",
+  "porque": [
+    "Fósseis encontrados na África do Sul, como os de australopitecos, são fundamentais para entender a origem da espécie humana.",
+    "O apartheid foi o exemplo mais explícito de racismo transformado em lei no século XX, e a luta contra ele mobilizou o mundo inteiro.",
+    "A Comissão da Verdade e Reconciliação (1996) virou modelo de como lidar com crimes do passado, inspirando a Comissão Nacional da Verdade brasileira (2012–2014)."
+  ],
+  "linha": [
+    { "ano": "1652", "titulo": "A colônia do Cabo", "texto": "A Companhia Holandesa das Índias Orientais funda uma base na Cidade do Cabo. Os colonos de origem holandesa, chamados bôeres ou africânderes, expandem-se tomando terras dos povos khoisan e bantos." },
+    { "ano": "1867–1886", "titulo": "Diamantes e ouro", "texto": "A descoberta de diamantes em Kimberley e de ouro em Witwatersrand atrai investimento britânico e cria um sistema de trabalho migrante barato para os africanos negros." },
+    { "ano": "1893–1914", "titulo": "Gandhi na África do Sul", "texto": "O jovem advogado indiano Mohandas Gandhi vive na África do Sul e desenvolve ali a resistência não violenta contra leis discriminatórias." },
+    { "ano": "1948", "titulo": "O apartheid", "texto": "O Partido Nacional vence as eleições (só brancos votavam) e cria o apartheid: leis que separavam moradia, escolas, casamentos e transporte por raça." },
+    { "ano": "1960", "titulo": "Massacre de Sharpeville", "texto": "A polícia mata 69 manifestantes que protestavam contra a obrigação de carregar passes. O Congresso Nacional Africano (CNA) é proibido." },
+    { "ano": "1964–1990", "titulo": "Mandela preso", "texto": "Nelson Mandela é condenado à prisão perpétua e passa 27 anos preso. Uma campanha internacional e sanções econômicas pressionam o regime." },
+    { "ano": "1994", "titulo": "Democracia", "texto": "Nas primeiras eleições com voto de todas as raças, Mandela é eleito presidente." }
+  ],
+  "conexoes": [
+    { "area": "ciencias", "texto": "Os fósseis sul-africanos confirmaram a previsão de Darwin de que a origem humana estaria na África." },
+    { "area": "politica", "texto": "Arendt e Rawls ajudam a pensar o apartheid como violação de direitos e de igualdade de oportunidades; a Comissão da Verdade é um caso de justiça de transição." },
+    { "area": "sociologia", "texto": "Comparar o racismo legal sul-africano com o racismo sem leis no Brasil ajuda a entender o mito da democracia racial de que Florestan falava." }
+  ],
+  "aulas": ["darwin", "florestan", "rawls"],
+  "leia": "Nelson Mandela, Longa caminhada até a liberdade (nível 2).",
+  "cartoes": [
+    { "frente": "O que foi o apartheid?", "verso": "O sistema legal de segregação racial na África do Sul, de 1948 a 1994." },
+    { "frente": "Quantos anos Mandela ficou preso?", "verso": "27 anos." },
+    { "frente": "O que foi o massacre de Sharpeville (1960)?", "verso": "A polícia matou 69 manifestantes que protestavam contra a obrigação de carregar passes." },
+    { "frente": "Que modelo a África do Sul deu ao mundo para lidar com crimes do passado?", "verso": "A Comissão da Verdade e Reconciliação (1996)." }
+  ]
+}

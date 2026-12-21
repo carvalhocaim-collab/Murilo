@@ -1,0 +1,95 @@
+{
+ "id": "paises-baixos",
+ "ficha": [
+  {
+   "rotulo": "Capital",
+   "valor": "Amsterdã (o governo fica em Haia)"
+  },
+  {
+   "rotulo": "População",
+   "valor": "cerca de 18 milhões (2024)"
+  },
+  {
+   "rotulo": "Línguas",
+   "valor": "neerlandês (holandês); frísio na Frísia"
+  },
+  {
+   "rotulo": "Área",
+   "valor": "cerca de 42 mil km², menor que o estado do Rio de Janeiro"
+  },
+  {
+   "rotulo": "Moeda",
+   "valor": "euro"
+  },
+  {
+   "rotulo": "Governo",
+   "valor": "monarquia parlamentar"
+  }
+ ],
+ "geografia": [
+  "Países Baixos quer dizer terras baixas: cerca de um quarto do território fica abaixo do nível do mar. Boa parte do país foi conquistada da água ao longo de séculos, com diques, moinhos que bombeavam água e terras secas chamadas pôlderes.",
+  "O país fica na foz de grandes rios europeus, como o Reno e o Mosa. Por isso Roterdã é o maior porto da Europa, a porta de entrada de mercadorias para a Alemanha e o centro do continente.",
+  "Holanda é o nome de duas províncias, mas virou apelido do país inteiro. O clima é temperado e chuvoso, e o país é um dos maiores exportadores de alimentos do mundo, apesar do tamanho, graças a estufas e alta tecnologia agrícola."
+ ],
+ "capitulos": [
+  {
+   "titulo": "A revolta contra a Espanha",
+   "periodo": "1568–1648",
+   "paragrafos": [
+    "No século XVI a região pertencia aos Habsburgo espanhóis. Muitos holandeses tinham virado protestantes calvinistas, e Filipe II reprimiu com força. Em 1568, liderados por Guilherme de Orange, eles se revoltaram, começando uma guerra que durou 80 anos.",
+    "As províncias do norte declararam independência em 1581 e formaram a República das Sete Províncias Unidas, uma república de mercadores num mundo de reis. A Espanha só reconheceu a independência na Paz de Vestfália, em 1648."
+   ]
+  },
+  {
+   "titulo": "O Século de Ouro",
+   "periodo": "século XVII",
+   "paragrafos": [
+    "No século XVII a pequena república se tornou a maior potência comercial do mundo. Em 1602 nasceu a Companhia das Índias Orientais (VOC), que vendia ações ao público e é considerada uma das primeiras grandes sociedades anônimas. Em Amsterdã funcionou uma das primeiras bolsas de valores.",
+    "A república era relativamente tolerante para a época e acolheu judeus expulsos de Portugal e da Espanha e pensadores perseguidos. Ali viveram Espinosa, que era de família judia portuguesa, e Descartes, e pintaram Rembrandt e Vermeer.",
+    "A riqueza também veio da violência colonial: a VOC dominou a Indonésia à força, e a Companhia das Índias Ocidentais participou do tráfico de africanos escravizados. Entre 1630 e 1654 os holandeses ocuparam o Nordeste do Brasil, com o governo de Maurício de Nassau no Recife."
+   ]
+  },
+  {
+   "titulo": "Reino, colônias e ocupação nazista",
+   "periodo": "1795–1945",
+   "paragrafos": [
+    "A república foi conquistada pela França revolucionária em 1795. Depois de Napoleão, nasceu o Reino dos Países Baixos (1815); a Bélgica se separou em 1830. As colônias, especialmente a Indonésia, continuaram rendendo lucros, com cultivos obrigatórios impostos aos camponeses javaneses. Os holandeses só aboliram a escravidão em 1863.",
+    "Na Segunda Guerra os Países Baixos foram invadidos pela Alemanha em 1940. Cerca de 100 mil judeus holandeses foram deportados e mortos, uma das maiores proporções da Europa Ocidental. Anne Frank, que se escondia em Amsterdã, foi uma delas. O inverno de 1944–1945 trouxe uma fome que matou cerca de 20 mil pessoas."
+   ]
+  },
+  {
+   "titulo": "Pós-guerra: diques, Europa e tolerância",
+   "periodo": "1945–hoje",
+   "paragrafos": [
+    "Depois de uma guerra, a Indonésia ficou independente em 1949. Em 1953 uma grande enchente matou mais de 1.800 pessoas, e o país construiu o Plano Delta, um dos maiores sistemas de proteção contra o mar do mundo. Hoje é referência mundial em adaptação às mudanças climáticas.",
+    "Os Países Baixos foram fundadores da integração europeia e ficaram conhecidos por políticas liberais, como o primeiro casamento entre pessoas do mesmo sexo do mundo (2001). Também debatem a imigração e, há poucos anos, o governo e o rei pediram desculpas oficiais pela escravidão (2022–2023)."
+   ]
+  }
+ ],
+ "livros": [
+  {
+   "titulo": "O diário de Anne Frank",
+   "autor": "Anne Frank",
+   "nivel": 1,
+   "sobre": "Escrito no esconderijo em Amsterdã entre 1942 e 1944."
+  },
+  {
+   "titulo": "Moça com brinco de pérola",
+   "autor": "Tracy Chevalier",
+   "nivel": 1,
+   "sobre": "Romance que imagina a vida em torno do pintor Vermeer, na Delft do Século de Ouro. É ficção, mas mostra bem a época."
+  },
+  {
+   "titulo": "O negócio do Brasil",
+   "autor": "Evaldo Cabral de Mello",
+   "nivel": 2,
+   "sobre": "Como Portugal negociou com os holandeses a devolução do Nordeste. Liga a Holanda à história do Brasil."
+  },
+  {
+   "titulo": "O desconforto da riqueza",
+   "autor": "Simon Schama",
+   "nivel": 3,
+   "sobre": "A cultura holandesa no Século de Ouro: dinheiro, religião e culpa. Longo e cheio de imagens."
+  }
+ ]
+}

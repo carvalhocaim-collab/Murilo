@@ -1,0 +1,37 @@
+{
+  "id": "espanha",
+  "codigo": "724",
+  "nome": "Espanha",
+  "continente": "Europa",
+  "resumo": "Por quase oito séculos parte da península foi muçulmana, o que fez da Espanha um lugar de encontro entre cristãos, muçulmanos e judeus. Unificada no fim do século XV, financiou a viagem de Colombo e construiu o maior império colonial das Américas. Hoje o espanhol é a língua materna de mais de 480 milhões de pessoas.",
+  "porque": [
+    "A conquista espanhola da América destruiu impérios como o asteca e o inca e reorganizou a vida de todo um continente; as epidemias trazidas pelos europeus mataram milhões de indígenas.",
+    "A prata de Potosí e do México, extraída com trabalho forçado indígena, circulou pelo mundo inteiro e chegou até a China, irrigando o comércio global dos séculos XVI e XVII.",
+    "O espanhol é a segunda língua materna mais falada do mundo, e a herança espanhola marca quase toda a América Latina."
+  ],
+  "linha": [
+    { "ano": "711", "titulo": "Al-Andalus", "texto": "Exércitos muçulmanos vindos do norte da África conquistam quase toda a península. Córdoba vira uma das maiores e mais cultas cidades da Europa, onde se traduziam e comentavam obras gregas, como as de Aristóteles." },
+    { "ano": "1492", "titulo": "O ano que mudou tudo", "texto": "Os Reis Católicos, Fernando e Isabel, tomam Granada, último reino muçulmano, expulsam os judeus que não se convertessem e financiam a viagem de Cristóvão Colombo, que chega à América em outubro." },
+    { "ano": "1519–1533", "titulo": "Conquista do México e do Peru", "texto": "Hernán Cortés derruba o império asteca (1521), e Francisco Pizarro, o inca (1533). Alianças com povos inimigos dos astecas e as epidemias de varíola foram decisivas." },
+    { "ano": "1545", "titulo": "A prata de Potosí", "texto": "Na atual Bolívia, descobre-se a montanha de prata de Potosí. O trabalho indígena forçado nas minas (a mita) sustentou por séculos a riqueza do império." },
+    { "ano": "1550–1551", "titulo": "Debate de Valladolid", "texto": "O frade Bartolomé de las Casas e o jurista Juan Ginés de Sepúlveda debatem se os indígenas podiam ser escravizados e conquistados pela força. É um dos primeiros debates sobre direitos humanos." },
+    { "ano": "1588", "titulo": "A derrota da Invencível Armada", "texto": "A enorme frota enviada contra a Inglaterra é derrotada por batalhas e tempestades, marcando o começo do declínio do poderio naval espanhol." },
+    { "ano": "1808–1825", "titulo": "Independências na América", "texto": "Com a invasão de Napoleão à Espanha, as colônias americanas se rebelam. Líderes como Simón Bolívar e José de San Martín levam a maioria delas à independência, em vários países separados." },
+    { "ano": "1936–1939", "titulo": "Guerra Civil Espanhola", "texto": "Militares liderados por Francisco Franco, apoiados pela Alemanha nazista e pela Itália fascista, se rebelam contra a república. O bombardeio de Guernica (1937), pintado por Picasso, virou símbolo da guerra contra civis." },
+    { "ano": "1939–1975", "titulo": "Ditadura de Franco", "texto": "Franco governa como ditador até morrer, em 1975. A transição para a democracia culmina na Constituição de 1978." }
+  ],
+  "conexoes": [
+    { "area": "filosofia", "texto": "Em Córdoba muçulmana, o filósofo Averróis comentou Aristóteles; esses comentários ajudaram a Europa cristã a redescobrir a filosofia grega." },
+    { "area": "economia", "texto": "A prata americana provocou uma alta geral de preços na Europa no século XVI, a chamada revolução dos preços, um dos primeiros fenômenos de inflação estudados." },
+    { "area": "politica", "texto": "O debate de Valladolid antecipa a pergunta sobre direitos universais que Locke, Kant e a Declaração de 1948 retomariam." },
+    { "area": "historia", "texto": "Braudel escreveu sua grande obra sobre o Mediterrâneo na época do rei espanhol Filipe II." }
+  ],
+  "aulas": ["braudel", "aristoteles"],
+  "leia": "Eduardo Galeano, As veias abertas da América Latina, capítulos sobre a prata (nível 2), lido junto com críticas ao livro.",
+  "cartoes": [
+    { "frente": "O que aconteceu na Espanha em 1492?", "verso": "Tomada de Granada, expulsão dos judeus e viagem de Colombo à América." },
+    { "frente": "O que foi Potosí?", "verso": "Uma montanha de prata na atual Bolívia, explorada com trabalho indígena forçado (mita), que sustentou o império espanhol." },
+    { "frente": "Sobre o que foi o debate de Valladolid?", "verso": "Se os indígenas podiam ser escravizados e conquistados pela força (Las Casas contra Sepúlveda, 1550–1551)." },
+    { "frente": "O que simboliza Guernica?", "verso": "O bombardeio de civis na Guerra Civil Espanhola (1937), pintado por Picasso." }
+  ]
+}

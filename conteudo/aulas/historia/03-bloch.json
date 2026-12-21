@@ -1,0 +1,61 @@
+{
+  "id": "bloch",
+  "nome": "Marc Bloch",
+  "datas": "1886–1944",
+  "ano": 1886,
+  "ficha": "marc-bloch",
+  "contexto": [
+    "Marc Bloch nasceu em Lyon, na França, filho de um professor de história antiga, numa família judia de origem alsaciana. Estudou na École Normale Supérieure e se especializou em história medieval.",
+    "Lutou na Primeira Guerra Mundial e foi condecorado. Depois, foi professor em Estrasburgo, onde conheceu Lucien Febvre. Juntos, fundaram em 1929 a revista Annales d’histoire économique et sociale, que mudou a forma de fazer história no século XX. Escreveu Os reis taumaturgos (1924) e A sociedade feudal (1939–1940).",
+    "Aos 53 anos, voltou ao exército na Segunda Guerra. Depois da derrota de 1940, escreveu A estranha derrota, sobre os erros da França. Entrou na Resistência em Lyon, foi preso e torturado pela Gestapo e fuzilado em 16 de junho de 1944. Deixou inacabado Apologia da história ou O ofício de historiador."
+  ],
+  "pergunta": "Para que serve a história?",
+  "conceitos": [
+    {
+      "nome": "A ciência dos homens no tempo",
+      "explicacao": "A história não é a ciência do passado em geral, mas dos seres humanos, no plural, vivendo no tempo. O historiador é como o ogro da lenda: onde fareja carne humana, ali está sua caça.",
+      "exemplo": "Estudar uma ferramenta antiga interessa ao historiador pelo que diz das pessoas que a usavam."
+    },
+    {
+      "nome": "Vestígios e perguntas",
+      "explicacao": "Não conhecemos o passado diretamente, só por vestígios (documentos, objetos, paisagens, palavras). E os vestígios só falam quando o historiador lhes faz perguntas. Sem pergunta, não há pesquisa.",
+      "exemplo": "Um registro de batismo pode revelar quantas crianças eram filhas de escravizadas, se alguém pergunta isso a ele."
+    },
+    {
+      "nome": "História-problema e Escola dos Annales",
+      "explicacao": "Contra a história só de reis, batalhas e datas, os Annales propuseram uma história que parte de problemas e estuda economia, sociedade e mentalidades, conversando com geografia, sociologia e psicologia.",
+      "exemplo": "Em vez de listar reis, perguntar por que as pessoas acreditavam que o rei curava doenças tocando os doentes."
+    },
+    {
+      "nome": "Compreender o presente pelo passado e o passado pelo presente",
+      "explicacao": "A incompreensão do presente nasce da ignorância do passado, mas também o presente ajuda a entender o passado: o historiador usa o que vê hoje para formular perguntas.",
+      "exemplo": "Bloch dizia que, ao ver os campos da Normandia, entendeu melhor documentos sobre a agricultura medieval."
+    }
+  ],
+  "argumento": {
+    "titulo": "O ofício do historiador (Apologia da história)",
+    "passos": [
+      "Um menino pergunta ao pai historiador: “para que serve a história?”.",
+      "O passado não pode ser observado diretamente; só restam vestígios.",
+      "Esses vestígios não dizem nada sozinhos: é preciso interrogá-los, criticá-los e compará-los.",
+      "Feito com método, esse trabalho permite compreender os homens no tempo, inclusive o próprio presente.",
+      "Logo, a história é um conhecimento legítimo e útil, desde que seja crítica, feita de perguntas e não de datas decoradas."
+    ],
+    "fonte": "Marc Bloch, Apologia da história ou O ofício de historiador (escrito em 1941–1943, publicado em 1949)."
+  },
+  "criticas": [
+    { "quem": "Historiadores políticos", "texto": "Os Annales desvalorizaram demais o acontecimento e a política, que voltaram a ser estudados a partir dos anos 1970." },
+    { "quem": "Críticos da história das mentalidades", "texto": "Falar em “mentalidade de uma época” pode apagar diferenças entre classes, regiões e indivíduos." },
+    { "quem": "Pós-estruturalistas (Hayden White)", "texto": "A confiança na história como ciência subestima o quanto o historiador constrói a narrativa, com escolhas de enredo parecidas com as da literatura." }
+  ],
+  "ligacao": "Bloch mostra que a pergunta vem antes do documento: o Rascunho é justamente o caderno das perguntas. E sua vida lembra que o historiador também é cidadão.",
+  "leia": "Marc Bloch, Apologia da história, introdução e capítulo 1 (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Como Marc Bloch define a história?", "verso": "“A ciência dos homens no tempo”." },
+    { "nivel": 1, "frente": "Como conhecemos o passado, segundo Bloch?", "verso": "Por vestígios, que só falam quando o historiador lhes faz perguntas." },
+    { "nivel": 1, "frente": "O que propôs a Escola dos Annales?", "verso": "Uma história-problema, que estuda economia, sociedade e mentalidades, em vez de só reis e batalhas." },
+    { "nivel": 1, "frente": "Quem fundou a revista Annales, e quando?", "verso": "Marc Bloch e Lucien Febvre, em 1929." },
+    { "nivel": 1, "frente": "Como morreu Marc Bloch?", "verso": "Fuzilado pela Gestapo em 1944, por participar da Resistência." },
+    { "nivel": 4, "frente": "Qual a crítica à história das mentalidades?", "verso": "Falar em mentalidade de uma época pode apagar diferenças entre classes, regiões e indivíduos." }
+  ]
+}

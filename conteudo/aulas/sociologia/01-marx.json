@@ -1,0 +1,67 @@
+{
+  "id": "marx",
+  "nome": "Karl Marx",
+  "datas": "1818–1883",
+  "ano": 1818,
+  "ficha": "karl-marx",
+  "contexto": [
+    "Karl Marx nasceu em Trier, na Prússia, filho de um advogado de família judia que se converteu ao protestantismo para poder exercer a profissão. Estudou Direito e Filosofia em Bonn e Berlim, onde conviveu com os jovens hegelianos, e virou jornalista. Seu jornal foi fechado pela censura em 1843.",
+    "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: três dos seus filhos morreram pequenos. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
+    "Era a Revolução Industrial: fábricas com jornadas de 14 horas, crianças trabalhando, cidades inchadas. Marx passou anos na biblioteca do Museu Britânico estudando economia para escrever O capital, cujo primeiro volume saiu em 1867."
+  ],
+  "pergunta": "Por que quem trabalha mais nem sempre é quem ganha mais?",
+  "conceitos": [
+    {
+      "nome": "Materialismo histórico",
+      "explicacao": "O modo como uma sociedade produz a vida material (as forças produtivas e as relações de produção) é a base sobre a qual se erguem leis, Estado, religião e ideias. A história muda quando essa base entra em conflito consigo mesma.",
+      "exemplo": "A sociedade feudal girava em torno da terra e do senhor; a capitalista gira em torno da fábrica, do salário e do lucro."
+    },
+    {
+      "nome": "Luta de classes",
+      "explicacao": "“A história de todas as sociedades até hoje é a história da luta de classes” (Manifesto). No capitalismo, as duas classes centrais são a burguesia, dona dos meios de produção, e o proletariado, que só tem a força de trabalho para vender.",
+      "exemplo": "Greves por salário e por redução da jornada são uma forma visível desse conflito."
+    },
+    {
+      "nome": "Mais-valia",
+      "explicacao": "O trabalhador produz, numa jornada, mais valor do que recebe de salário. A diferença, apropriada pelo capitalista, é a mais-valia, origem do lucro. Ela cresce aumentando a jornada (absoluta) ou a produtividade (relativa).",
+      "exemplo": "Em 4 horas o operário já produziu o valor do seu salário do dia; as outras 4 horas são trabalho não pago."
+    },
+    {
+      "nome": "Alienação",
+      "explicacao": "Nos Manuscritos de 1844, Marx diz que o trabalhador se separa do produto (que pertence a outro), do próprio ato de trabalhar (que vira só meio de sobreviver), dos outros e da sua capacidade criativa.",
+      "exemplo": "Quem monta uma peça o dia inteiro sem nunca ver o produto final nem decidir nada sobre ele."
+    },
+    {
+      "nome": "Ideologia e fetichismo da mercadoria",
+      "explicacao": "As ideias dominantes de uma época tendem a ser as ideias da classe dominante. E as mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram.",
+      "exemplo": "Ver o preço de um tênis sem pensar em quem o costurou e em que condições."
+    }
+  ],
+  "argumento": {
+    "titulo": "De onde vem o lucro (O capital, livro I)",
+    "passos": [
+      "No mercado, as mercadorias são trocadas, em média, pelo seu valor, que depende do trabalho necessário para produzi-las.",
+      "Se todos trocam equivalentes, o lucro não pode nascer só da troca.",
+      "Existe uma mercadoria especial, a força de trabalho, que ao ser usada produz mais valor do que custa (o salário).",
+      "O capitalista compra a força de trabalho pelo seu valor e fica com o que ela produz além disso.",
+      "Logo, o lucro vem do trabalho não pago, a mais-valia, mesmo sem nenhuma trapaça na troca."
+    ],
+    "fonte": "Marx, O capital (1867), livro I, seções 2 e 3."
+  },
+  "criticas": [
+    { "quem": "Economistas marginalistas (Böhm-Bawerk)", "texto": "O valor não vem do trabalho, mas da utilidade e da escassez percebidas por quem compra; a teoria do valor-trabalho não explica os preços reais." },
+    { "quem": "Max Weber", "texto": "A economia não determina tudo: ideias e crenças religiosas também moldaram o capitalismo." },
+    { "quem": "Historiadores do século XX", "texto": "As revoluções feitas em nome de Marx, como na URSS, criaram regimes autoritários; e o proletariado dos países ricos não ficou cada vez mais pobre como ele previa." }
+  ],
+  "ligacao": "Marx dá ao Rascunho a ideia de que o tempo do trabalhador é apropriado por outro. Quando se fala de tempo confiscado e de esforço que não vira renda, é com ele que se conversa, junto com as críticas sobre o que suas previsões erraram.",
+  "leia": "Marx e Engels, Manifesto Comunista (nível 2).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é o materialismo histórico?", "verso": "A ideia de que o modo de produzir a vida material é a base sobre a qual se erguem leis, Estado e ideias." },
+    { "nivel": 1, "frente": "Quais as duas classes centrais do capitalismo para Marx?", "verso": "Burguesia, dona dos meios de produção, e proletariado, que só tem a força de trabalho para vender." },
+    { "nivel": 1, "frente": "O que é mais-valia?", "verso": "O valor que o trabalhador produz além do que recebe de salário, apropriado pelo capitalista. É a origem do lucro." },
+    { "nivel": 1, "frente": "O que é alienação do trabalho?", "verso": "A separação do trabalhador do produto, do próprio ato de trabalhar, dos outros e da sua capacidade criativa." },
+    { "nivel": 1, "frente": "O que é o fetichismo da mercadoria?", "verso": "As mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram." },
+    { "nivel": 3, "frente": "Por que, para Marx, o lucro não vem da troca?", "verso": "Na troca de equivalentes ninguém ganha. O lucro vem da força de trabalho, que produz mais valor do que custa." },
+    { "nivel": 4, "frente": "Qual a crítica marginalista a Marx?", "verso": "O valor não vem do trabalho, mas da utilidade e escassez percebidas; a teoria do valor-trabalho não explica preços." }
+  ]
+}

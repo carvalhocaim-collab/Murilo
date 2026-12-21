@@ -1,0 +1,34 @@
+{
+  "id": "haiti",
+  "codigo": "332",
+  "nome": "Haiti",
+  "continente": "América Central e Caribe",
+  "resumo": "Foi a colônia mais rica do mundo, a francesa Saint-Domingue, produtora de açúcar e café com trabalho escravizado. Em 1791, os escravizados se revoltaram e, em 1804, criaram a primeira república negra do mundo e o primeiro país a abolir a escravidão de forma permanente.",
+  "porque": [
+    "A Revolução Haitiana é a única revolta de escravizados da história que resultou na fundação de um país independente.",
+    "O medo de “um novo Haiti” marcou as elites escravistas de todas as Américas, inclusive no Brasil do século XIX.",
+    "A França exigiu, em 1825, uma enorme indenização pela independência, paga por mais de um século, o que ajuda a explicar a pobreza do país."
+  ],
+  "linha": [
+    { "ano": "1697", "titulo": "Saint-Domingue", "texto": "A Espanha cede à França a parte ocidental da ilha de Hispaniola. Ao longo do século XVIII, Saint-Domingue vira a maior produtora mundial de açúcar, com cerca de meio milhão de escravizados." },
+    { "ano": "1791", "titulo": "A revolta", "texto": "Em agosto, escravizados do norte da colônia se levantam numa grande revolta, que vira uma guerra de libertação." },
+    { "ano": "1793–1801", "titulo": "Toussaint Louverture", "texto": "Toussaint Louverture, ex-escravizado, vira o principal líder, derrota espanhóis e ingleses e governa a colônia. A França abole a escravidão em suas colônias em 1794." },
+    { "ano": "1802–1803", "titulo": "Napoleão tenta restaurar a escravidão", "texto": "Napoleão envia um exército para retomar o controle e restaurar a escravidão. Toussaint é preso e morre na França, mas o exército francês é derrotado." },
+    { "ano": "1804", "titulo": "Independência", "texto": "Em 1º de janeiro, Jean-Jacques Dessalines declara a independência do Haiti, primeira república negra e primeiro país a abolir permanentemente a escravidão." },
+    { "ano": "1825", "titulo": "A dívida da independência", "texto": "Sob ameaça de navios de guerra, o Haiti aceita pagar à França uma indenização de 150 milhões de francos (depois reduzida para 90 milhões), além de juros a bancos franceses." },
+    { "ano": "2010", "titulo": "O terremoto", "texto": "Um terremoto devasta a capital, Porto Príncipe, e mata dezenas de milhares de pessoas (as estimativas variam muito, até mais de 200 mil). O Brasil liderava a missão de paz da ONU no país desde 2004." }
+  ],
+  "conexoes": [
+    { "area": "politica", "texto": "A Revolução Haitiana radicalizou a ideia de igualdade da Revolução Francesa, aplicando-a a quem a própria França excluía." },
+    { "area": "historia", "texto": "Historiadores como C. L. R. James (Os jacobinos negros, 1938) mostraram a revolução como parte central da era das revoluções." },
+    { "area": "sociologia", "texto": "O haitianismo, o medo de revoltas de escravizados, ajuda a entender a repressão e o racismo no Brasil do século XIX." }
+  ],
+  "aulas": ["hobsbawm"],
+  "leia": "C. L. R. James, Os jacobinos negros (nível 3).",
+  "cartoes": [
+    { "frente": "Por que a independência do Haiti (1804) é única?", "verso": "É a única revolta de escravizados que fundou um país; o Haiti foi a primeira república negra e aboliu a escravidão de vez." },
+    { "frente": "Quem foi Toussaint Louverture?", "verso": "Ex-escravizado que liderou a Revolução Haitiana e governou a colônia até ser preso pelos franceses." },
+    { "frente": "O que foi a dívida da independência haitiana?", "verso": "A indenização que a França obrigou o Haiti a pagar em 1825, por mais de um século." },
+    { "frente": "O que era o haitianismo?", "verso": "O medo das elites escravistas das Américas de uma revolta de escravizados como a do Haiti." }
+  ]
+}

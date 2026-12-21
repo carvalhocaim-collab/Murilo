@@ -1,0 +1,60 @@
+{
+  "id": "mills",
+  "nome": "C. Wright Mills",
+  "datas": "1916–1962",
+  "ano": 1916,
+  "ficha": "c-wright-mills",
+  "contexto": [
+    "Charles Wright Mills nasceu em Waco, no Texas, filho de um corretor de seguros. Estudou na Universidade do Texas e fez doutorado em Wisconsin. Andava de moto, construiu a própria casa e brigou com boa parte da sociologia americana do seu tempo.",
+    "Foi professor na Universidade Columbia, em Nova York, no auge da Guerra Fria e do macarthismo. Escreveu A nova classe média (White Collar, 1951), sobre os trabalhadores de escritório, A elite do poder (1956), sobre a ligação entre grandes empresas, militares e governo, e A imaginação sociológica (1959).",
+    "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba depois da revolução e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
+  ],
+  "pergunta": "Quando um problema é só meu, e quando ele é de muita gente ao mesmo tempo?",
+  "conceitos": [
+    {
+      "nome": "Imaginação sociológica",
+      "explicacao": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade: ver como a vida de alguém é atravessada por forças maiores que ela.",
+      "exemplo": "Entender que a dificuldade de arrumar o primeiro emprego tem a ver com a economia do país, não só com o currículo."
+    },
+    {
+      "nome": "Inquietações pessoais e questões públicas",
+      "explicacao": "Inquietações pessoais (troubles) acontecem dentro do mundo imediato de alguém; questões públicas (issues) envolvem instituições e estruturas. Muitas inquietações são, na verdade, questões públicas vividas por indivíduos.",
+      "exemplo": "Se um homem está desempregado, é problema dele; se 15 milhões estão, é uma questão da estrutura (exemplo do próprio Mills)."
+    },
+    {
+      "nome": "Elite do poder",
+      "explicacao": "Nos Estados Unidos dos anos 1950, as grandes decisões estavam concentradas num pequeno círculo que circulava entre as cúpulas das grandes empresas, das forças armadas e do governo.",
+      "exemplo": "Um general que vira diretor de empresa de armas e depois conselheiro do governo."
+    },
+    {
+      "nome": "Artesanato intelectual",
+      "explicacao": "No apêndice de A imaginação sociológica, Mills recomenda que o pesquisador mantenha um arquivo pessoal de notas, ideias e experiências, e use a própria vida como material de pesquisa.",
+      "exemplo": "Um caderno onde você anota ideias de leitura e situações vividas que parecem ligadas ao que estuda."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que precisamos da imaginação sociológica (A imaginação sociológica, cap. 1)",
+    "passos": [
+      "As pessoas sentem a vida como uma série de armadilhas e enfrentam os problemas sozinhas.",
+      "Mas o que vivem é moldado por mudanças históricas e estruturais que elas não veem: guerras, crises, mudanças no trabalho.",
+      "Enquanto não ligam a própria vida a essas forças, culpam a si mesmas ou se sentem impotentes.",
+      "A imaginação sociológica permite fazer essa ligação e transformar inquietações privadas em questões públicas.",
+      "Logo, ela é uma qualidade de que todos precisam, não só os sociólogos, para entender a si mesmos e agir politicamente."
+    ],
+    "fonte": "Mills, A imaginação sociológica (1959), capítulo 1, “A promessa”."
+  },
+  "criticas": [
+    { "quem": "Sociólogos funcionalistas (Talcott Parsons e seguidores)", "texto": "A tese da elite do poder simplificaria demais: o poder nos EUA estaria mais disperso entre grupos que competem entre si (visão pluralista, de Robert Dahl)." },
+    { "quem": "Pesquisadores empíricos", "texto": "A crítica de Mills aos estudos quantitativos foi injusta: dados bem coletados são indispensáveis para testar as grandes afirmações." },
+    { "quem": "Leitores atentos ao risco oposto", "texto": "Tudo virar “estrutura” pode apagar a responsabilidade e a escolha individual." }
+  ],
+  "ligacao": "Mills é quase a tese do Rascunho dita com outras palavras: o Rascunho é individual, mas as condições em que ele é construído não são. É o primeiro livro da escada de Sociologia.",
+  "leia": "Mills, A imaginação sociológica, capítulo 1 (nível 2).",
+  "cartoes": [
+    { "nivel": 1, "frente": "O que é imaginação sociológica?", "verso": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade." },
+    { "nivel": 1, "frente": "Qual a diferença entre inquietação pessoal e questão pública?", "verso": "A inquietação acontece no mundo imediato de alguém; a questão pública envolve instituições e estruturas." },
+    { "nivel": 1, "frente": "Qual o exemplo de Mills sobre o desemprego?", "verso": "Um desempregado é problema dele; 15 milhões de desempregados são uma questão da estrutura." },
+    { "nivel": 1, "frente": "O que é a elite do poder?", "verso": "O pequeno círculo que concentra as grandes decisões, circulando entre grandes empresas, forças armadas e governo." },
+    { "nivel": 4, "frente": "Qual a crítica pluralista à elite do poder?", "verso": "O poder estaria mais disperso entre grupos que competem entre si (Robert Dahl)." }
+  ]
+}

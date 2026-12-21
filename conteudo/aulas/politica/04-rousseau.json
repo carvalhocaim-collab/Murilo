@@ -1,0 +1,61 @@
+{
+  "id": "rousseau",
+  "nome": "Jean-Jacques Rousseau",
+  "datas": "1712–1778",
+  "ano": 1712,
+  "ficha": "john-locke-e-jean-jacques-rousseau",
+  "contexto": [
+    "Jean-Jacques Rousseau nasceu em Genebra, filho de um relojoeiro. A mãe morreu dias depois do parto. Aos 16 anos fugiu da cidade e viveu anos como andarilho, criado, professor de música e secretário, quase sem educação formal.",
+    "Em Paris, conviveu com os iluministas da Enciclopédia, como Diderot. Em 1750 ganhou um concurso da Academia de Dijon defendendo que as ciências e as artes não tinham melhorado a moral, e ficou famoso por ir contra o otimismo da época.",
+    "Escreveu o Discurso sobre a origem da desigualdade (1755), O contrato social e Emílio (1762). Os dois últimos foram queimados em Paris e Genebra, e ele viveu fugindo. Abandonou os cinco filhos que teve com Thérèse Levasseur num orfanato, fato que admitiu nas Confissões. Suas ideias inspiraram os revolucionários franceses depois de sua morte."
+  ],
+  "pergunta": "Se o ser humano nasce bom, de onde vem a desigualdade entre as pessoas?",
+  "conceitos": [
+    {
+      "nome": "O bom selvagem e a corrupção pela sociedade",
+      "explicacao": "No estado de natureza, o ser humano vivia isolado, com poucas necessidades, movido pelo amor de si e pela piedade. Não era mau. É a vida em sociedade, com a comparação e a vaidade, que o corrompe. (A expressão “bom selvagem” não é dele, mas resume a ideia.)",
+      "exemplo": "A inveja nasce quando começamos a nos comparar com os outros e a querer ser vistos."
+    },
+    {
+      "nome": "Origem da desigualdade: a propriedade",
+      "explicacao": "“O primeiro que, tendo cercado um terreno, lembrou-se de dizer ‘isto é meu’ e encontrou pessoas simples o bastante para acreditar nele foi o verdadeiro fundador da sociedade civil.” A propriedade privada gerou a desigualdade, e as leis a consolidaram.",
+      "exemplo": "Os ricos convenceram os pobres a aceitar leis que protegiam as posses dos próprios ricos."
+    },
+    {
+      "nome": "Vontade geral",
+      "explicacao": "A vontade do corpo político voltada ao bem comum, diferente da vontade de todos, que é a soma dos interesses particulares. A lei legítima é expressão da vontade geral.",
+      "exemplo": "Votar pensando no que é melhor para a cidade, e não só no que é melhor para mim."
+    },
+    {
+      "nome": "Soberania popular",
+      "explicacao": "A soberania pertence ao povo e não pode ser transferida nem representada: os deputados são só comissários. Rousseau desconfiava da representação parlamentar.",
+      "exemplo": "Ele dizia que o povo inglês só é livre durante as eleições; depois, volta a ser escravo."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como ser livre vivendo sob leis (O contrato social, livro I)",
+    "passos": [
+      "“O homem nasce livre, e por toda parte encontra-se a ferros.” O problema é encontrar uma associação legítima.",
+      "Cada um se entrega inteiramente à comunidade, com todos os seus direitos, e todos fazem o mesmo.",
+      "Como a condição é igual para todos, ninguém tem interesse em torná-la pesada para os outros.",
+      "Cada um passa a obedecer à vontade geral, da qual faz parte como cidadão.",
+      "Logo, obedecendo à lei que ajudou a fazer, cada um obedece a si mesmo e continua livre."
+    ],
+    "fonte": "Rousseau, O contrato social (1762), livro I, capítulos 1 e 6."
+  },
+  "criticas": [
+    { "quem": "Benjamin Constant e liberais", "texto": "A soberania ilimitada da vontade geral não protege o indivíduo contra a maioria; a ideia de “forçar alguém a ser livre” é perigosa." },
+    { "quem": "Críticos do Terror (Isaiah Berlin, J. L. Talmon)", "texto": "Os jacobinos usaram a ideia de vontade geral para justificar o Terror de 1793–1794, e Rousseau teria aberto caminho para uma “democracia totalitária”." },
+    { "quem": "Mary Wollstonecraft", "texto": "No Emílio, Rousseau defende que a mulher seja educada para agradar e servir o homem, o que contradiz seu discurso de liberdade e igualdade." }
+  ],
+  "ligacao": "Rousseau dá ao Rascunho a frase da desigualdade como construção social, e não como natureza. A crítica de Wollstonecraft lembra que até os defensores da igualdade deixaram metade da humanidade de fora.",
+  "leia": "Rousseau, Discurso sobre a origem da desigualdade, segunda parte (nível 3).",
+  "cartoes": [
+    { "nivel": 1, "frente": "Por que, para Rousseau, o ser humano se corrompe?", "verso": "Pela vida em sociedade, com a comparação, a vaidade e a propriedade; no estado de natureza ele não era mau." },
+    { "nivel": 1, "frente": "Qual a origem da desigualdade, segundo Rousseau?", "verso": "A propriedade privada: o primeiro que cercou um terreno e disse “isto é meu”." },
+    { "nivel": 1, "frente": "Qual a diferença entre vontade geral e vontade de todos?", "verso": "Vontade geral visa o bem comum; vontade de todos é a soma dos interesses particulares." },
+    { "nivel": 1, "frente": "O que é soberania popular para Rousseau?", "verso": "A soberania pertence ao povo e não pode ser transferida nem representada." },
+    { "nivel": 3, "frente": "Como Rousseau concilia lei e liberdade?", "verso": "Obedecendo à vontade geral, da qual faz parte, cada um obedece a si mesmo e continua livre." },
+    { "nivel": 4, "frente": "Qual a crítica de Mary Wollstonecraft a Rousseau?", "verso": "No Emílio, ele quer a mulher educada para agradar e servir o homem, contradizendo seu discurso de igualdade." }
+  ]
+}
