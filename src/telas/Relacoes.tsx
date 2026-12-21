@@ -12,6 +12,7 @@ import { Meandro } from '../componentes/Templo';
 import { ideiaRetomar } from '../dados/assistente';
 import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
 import { Conselheiro, GuiaVinculo } from './RelacoesIA';
+import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
@@ -191,6 +192,7 @@ export function Relacoes() {
         </section>
 
         <div className="coluna-relacoes">
+          <RevisaoDoMes pessoas={pessoas} />
           <section className="painel painel-faixa" aria-labelledby="t-datas">
             <h2 id="t-datas" className="sobretitulo">Próximas datas</h2>
             {datas.length === 0 ? (
@@ -953,6 +955,7 @@ export function PessoaTela({ id }: { id?: string }) {
         <div className="coluna-ficha">
           <MapaDescobertas p={p} />
           <Datas p={p} salvar={salvar} />
+          <Gratidao p={p} salvar={salvar} />
           <Lembrar p={p} />
         </div>
       </div>
@@ -983,10 +986,12 @@ export function PessoaTela({ id }: { id?: string }) {
       <div className="grade-ficha aba-conteudo">
         <div className="coluna-ficha">
           <Diario p={p} salvar={salvar} />
+          <Reparo p={p} salvar={salvar} />
           <Analisador p={p} />
         </div>
         <div className="coluna-ficha">
           <PrepararEncontro p={p} />
+          <Limites p={p} salvar={salvar} />
           <Termometro p={p} />
           <Conversas p={p} salvar={salvar} />
         </div>
@@ -996,6 +1001,7 @@ export function PessoaTela({ id }: { id?: string }) {
       {aba === 'treino' && (
       <div className="grade-ficha aba-conteudo">
         <div className="coluna-ficha">
+          <EscutaAtiva p={p} />
           <TreinoDificil />
         </div>
         <div className="coluna-ficha">
