@@ -1,0 +1,105 @@
+{
+  "id": "memoria",
+  "nome": "Memória e aprendizagem",
+  "datas": "de Ebbinghaus (1885) à pesquisa de hoje",
+  "ano": 1885,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1885, o alemão Hermann Ebbinghaus fez um experimento consigo mesmo: decorou listas de sílabas sem sentido e mediu quanto esquecia com o tempo. Descobriu a curva do esquecimento: perdemos muito nas primeiras horas e dias, e depois o ritmo diminui.",
+    "No século XX, a psicologia cognitiva separou a memória de trabalho (o que você segura na cabeça agora, pouca coisa por vez) da memória de longo prazo (o que fica). O caso do paciente H.M., operado em 1953, mostrou que o hipocampo é essencial para guardar memórias novas.",
+    "Nas últimas décadas, pesquisadores como Robert e Elizabeth Bjork, Henry Roediger e Jeffrey Karpicke mostraram que o jeito de estudar muda muito o quanto se lembra. É a base da revisão espaçada deste app."
+  ],
+  "pergunta": "Por que esquecemos o que estudamos, e o que faz uma memória durar?",
+  "conceitos": [
+    {
+      "nome": "Curva do esquecimento",
+      "explicacao": "Sem revisão, a maior parte do que aprendemos some em poucos dias. Cada revisão feita na hora certa deixa a curva mais lenta.",
+      "exemplo": "Você entende uma aula na segunda e, na sexta, lembra só de pedaços. Se revisar na terça e na quinta, lembra muito mais.",
+      "selo": "forte",
+      "seloNota": "Replicada muitas vezes, inclusive numa repetição moderna do experimento em 2015."
+    },
+    {
+      "nome": "Memória de trabalho",
+      "explicacao": "É o espaço da atenção: segura poucas coisas por vez. Quando está cheia (barulho, celular, texto difícil demais), aprender fica mais difícil.",
+      "exemplo": "Tentar fazer uma conta de cabeça enquanto alguém fala com você.",
+      "selo": "forte",
+      "seloNota": "Conceito central da psicologia cognitiva; o número exato de itens é debatido."
+    },
+    {
+      "nome": "Efeito de testagem",
+      "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. O esforço de buscar a resposta é o que fixa.",
+      "exemplo": "Fechar o caderno e escrever tudo o que lembra antes de conferir.",
+      "selo": "forte",
+      "seloNota": "Um dos resultados mais sólidos da psicologia da educação (Roediger e Karpicke, 2006)."
+    },
+    {
+      "nome": "Dificuldades desejáveis",
+      "explicacao": "Algumas dificuldades na hora de estudar (espaçar, misturar assuntos, testar-se) parecem atrapalhar, mas fazem lembrar mais depois.",
+      "exemplo": "Treinar exercícios de tipos misturados em vez de vinte iguais em sequência.",
+      "selo": "forte",
+      "seloNota": "Conceito de Robert Bjork, com muita evidência em laboratório e em sala."
+    },
+    {
+      "nome": "Sono e consolidação",
+      "explicacao": "Durante o sono o cérebro reorganiza e fixa o que foi aprendido no dia.",
+      "exemplo": "Estudar à noite e dormir bem rende mais do que virar a noite.",
+      "selo": "forte",
+      "seloNota": "Bem estabelecido; os mecanismos exatos ainda são pesquisados."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a revisão espaçada funciona",
+    "passos": [
+      "Cada memória enfraquece com o tempo, se não for usada.",
+      "Quando você precisa se esforçar para lembrar algo que está quase esquecido, a memória fica mais forte do que antes.",
+      "Se a revisão vem cedo demais, é fácil e fortalece pouco; se vem tarde demais, já esqueceu e precisa reaprender.",
+      "Logo, o melhor momento para revisar é quando você está quase esquecendo, e os intervalos podem ir aumentando a cada acerto."
+    ],
+    "fonte": "Ebbinghaus (1885); Cepeda e colegas (2006), revisão sobre prática espaçada."
+  },
+  "criticas": [
+    {
+      "quem": "Limites do laboratório",
+      "texto": "Muitos estudos usam listas de palavras e testes no mesmo dia. Em matérias complexas o efeito existe, mas costuma ser menor e depende de entender antes de memorizar."
+    },
+    {
+      "quem": "Memória não é gravação",
+      "texto": "Elizabeth Loftus mostrou que lembranças podem ser alteradas por perguntas e sugestões. Lembrar é reconstruir, por isso testemunhos podem errar com toda a sinceridade."
+    }
+  ],
+  "ligacao": "Saber como a memória funciona muda o jeito de estudar todas as outras matérias. Os cartões deste app seguem exatamente essas regras.",
+  "leia": "Fixe o conhecimento, de Peter Brown, Henry Roediger e Mark McDaniel (Penso).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é a curva do esquecimento?",
+      "verso": "A queda rápida do que lembramos nos primeiros dias depois de aprender, que fica mais lenta com o tempo (Ebbinghaus, 1885)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o efeito de testagem?",
+      "verso": "Tentar lembrar sem olhar fixa mais do que reler."
+    },
+    {
+      "nivel": 1,
+      "frente": "Para que serve a memória de trabalho?",
+      "verso": "Segurar poucas informações na atenção, agora. Ela enche rápido."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que espaçar as revisões funciona?",
+      "verso": "Lembrar com esforço, quando está quase esquecendo, fortalece mais a memória."
+    },
+    {
+      "nivel": 3,
+      "frente": "O que são dificuldades desejáveis?",
+      "verso": "Dificuldades na hora de estudar (espaçar, misturar, testar-se) que fazem lembrar mais depois. Conceito de Robert Bjork."
+    },
+    {
+      "nivel": 4,
+      "frente": "O que Elizabeth Loftus mostrou sobre a memória?",
+      "verso": "Que lembranças podem ser alteradas por sugestão: lembrar é reconstruir, não reproduzir uma gravação."
+    }
+  ]
+}

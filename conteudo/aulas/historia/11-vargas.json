@@ -1,0 +1,85 @@
+{
+  "id": "era-vargas",
+  "nome": "Primeira República e Era Vargas",
+  "datas": "1889–1945",
+  "ano": 1889,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "A República foi proclamada em 1889 por militares, com pouca participação popular. Na Primeira República (1889–1930), o poder ficou com as oligarquias de São Paulo e Minas, na chamada política do café com leite, sustentada pelo coronelismo e pelo voto de cabresto (o voto era aberto).",
+    "Houve muitos conflitos: Canudos (1896–1897), a Revolta da Vacina (1904), a Revolta da Chibata (1910), greves operárias (1917) e o tenentismo. A crise do café de 1929 abalou a ordem.",
+    "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Criou a CLT (1943), o salário mínimo, a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
+  ],
+  "pergunta": "Como Vargas mudou o Brasil, e por que ele é lembrado como “pai dos pobres” e ditador ao mesmo tempo?",
+  "conceitos": [
+    {
+      "nome": "Coronelismo",
+      "explicacao": "Na Primeira República, grandes fazendeiros (coronéis) controlavam os votos da sua região em troca de favores do governo.",
+      "exemplo": "O voto de cabresto: o eleitor votava em quem o coronel mandava, com voto aberto."
+    },
+    {
+      "nome": "Política do café com leite",
+      "explicacao": "Alternância no poder entre as elites de São Paulo (café) e Minas Gerais (leite e café), apoiada pela política dos governadores.",
+      "exemplo": "Presidentes paulistas e mineiros se revezando até 1930."
+    },
+    {
+      "nome": "Trabalhismo",
+      "explicacao": "Política de Vargas de dar direitos trabalhistas, organizando os sindicatos sob controle do Estado.",
+      "exemplo": "CLT, carteira de trabalho, férias, salário mínimo."
+    },
+    {
+      "nome": "Populismo",
+      "explicacao": "Liderança que fala diretamente às massas, com forte carisma, e usa o Estado para atender demandas populares enquanto controla as organizações.",
+      "exemplo": "Os discursos de Vargas no 1º de maio, transmitidos pelo rádio."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a Era Vargas é ambígua",
+    "passos": [
+      "Vargas ampliou direitos dos trabalhadores urbanos e industrializou o país.",
+      "Ao mesmo tempo, os sindicatos ficaram atrelados ao Estado e os trabalhadores rurais (a maioria) ficaram de fora da CLT.",
+      "No Estado Novo houve censura (DIP), prisões e tortura.",
+      "Por isso o mesmo governo pode ser lido como modernização social e como autoritarismo, e o ENEM cobra essa ambiguidade."
+    ],
+    "fonte": "Angela de Castro Gomes, A invenção do trabalhismo; Boris Fausto, História do Brasil."
+  },
+  "criticas": [
+    {
+      "quem": "Direitos “dados” ou conquistados?",
+      "texto": "Angela de Castro Gomes mostra que os direitos não foram só uma concessão: vieram também de décadas de lutas e greves operárias, como a de 1917."
+    },
+    {
+      "quem": "Exclusão do campo",
+      "texto": "Os trabalhadores rurais só ganharam direitos parecidos muito depois (Estatuto do Trabalhador Rural, 1963)."
+    }
+  ],
+  "ligacao": "Os direitos trabalhistas que você vai ter no seu primeiro emprego com carteira começaram aqui.",
+  "leia": "A invenção do trabalhismo, de Angela de Castro Gomes (FGV).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que era o coronelismo?",
+      "verso": "Controle dos votos de uma região por grandes fazendeiros, em troca de favores do governo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi a política do café com leite?",
+      "verso": "A alternância de SP e MG na presidência durante a Primeira República."
+    },
+    {
+      "nivel": 1,
+      "frente": "Cite três criações da Era Vargas.",
+      "verso": "CLT (1943), salário mínimo, Justiça do Trabalho, CSN."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que foi o Estado Novo?",
+      "verso": "A ditadura de Vargas, de 1937 a 1945, com censura e repressão."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a CLT é vista com ambiguidade?",
+      "verso": "Deu direitos, mas atrelou sindicatos ao Estado e deixou os trabalhadores rurais de fora."
+    }
+  ]
+}

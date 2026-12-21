@@ -1,0 +1,85 @@
+{
+  "id": "direitos-humanos",
+  "nome": "Direitos humanos",
+  "datas": "1948",
+  "ano": 1948,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Depois dos horrores da Segunda Guerra Mundial e do Holocausto, a recém-criada ONU aprovou, em 10 de dezembro de 1948, a Declaração Universal dos Direitos Humanos.",
+    "Ela afirma que todas as pessoas nascem livres e iguais em dignidade e direitos, sem distinção de raça, cor, sexo, língua, religião, opinião ou origem.",
+    "As ideias vinham de antes: as declarações de direitos da Revolução Americana (1776) e Francesa (1789). Mas foi a primeira vez que um documento internacional disse que esses direitos valem para todos os seres humanos."
+  ],
+  "pergunta": "Direitos humanos são universais? De onde vêm e para que servem?",
+  "conceitos": [
+    {
+      "nome": "Universalidade",
+      "explicacao": "Os direitos humanos valem para todas as pessoas, em qualquer lugar, só por serem humanas.",
+      "exemplo": "Ninguém pode ser torturado, nem um criminoso condenado."
+    },
+    {
+      "nome": "Gerações de direitos",
+      "explicacao": "Forma didática de organizar: primeira geração (liberdades civis e políticas), segunda (direitos sociais), terceira (direitos coletivos, como paz e meio ambiente).",
+      "exemplo": "Liberdade de expressão, direito à educação, direito a um meio ambiente equilibrado."
+    },
+    {
+      "nome": "Dignidade humana",
+      "explicacao": "Ideia de que toda pessoa tem valor em si e não pode ser tratada só como meio. Vem, entre outros, de Kant.",
+      "exemplo": "Proibição de trabalho escravo, mesmo que alguém “aceite”."
+    },
+    {
+      "nome": "Direitos humanos na redação do ENEM",
+      "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos, senão a competência 5 perde pontos.",
+      "exemplo": "Propor pena de morte ou “castigo” violento fere os direitos humanos."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que “direitos humanos” não é “direito de bandido”",
+    "passos": [
+      "Os direitos humanos valem para todos, inclusive para quem é acusado de crime.",
+      "Isso não impede a punição: garante julgamento justo e proíbe tortura.",
+      "Se o Estado pudesse tirar direitos de quem ele considera culpado, qualquer pessoa poderia ser vítima de um erro ou de perseguição.",
+      "Proteger os direitos de todos é o que protege cada um."
+    ],
+    "fonte": "Declaração Universal dos Direitos Humanos (1948); Lynn Hunt, A invenção dos direitos humanos."
+  },
+  "criticas": [
+    {
+      "quem": "Crítica do universalismo",
+      "texto": "Alguns autores dizem que a declaração reflete valores ocidentais. Defensores respondem que foi redigida com participação de vários países e culturas."
+    },
+    {
+      "quem": "Distância da realidade",
+      "texto": "Os direitos são universais no papel, mas violados todos os dias. A declaração é um padrão para cobrar, não uma descrição do mundo."
+    }
+  ],
+  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos tira pontos. Na vida, eles são a base de qualquer convivência justa.",
+  "leia": "A invenção dos direitos humanos, de Lynn Hunt (Companhia das Letras).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Quando foi aprovada a Declaração Universal dos Direitos Humanos?",
+      "verso": "Em 10 de dezembro de 1948, pela ONU."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa universalidade dos direitos humanos?",
+      "verso": "Valem para todas as pessoas, só por serem humanas."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais são as gerações de direitos?",
+      "verso": "Civis e políticos; sociais; coletivos (paz, meio ambiente)."
+    },
+    {
+      "nivel": 2,
+      "frente": "Como os direitos humanos aparecem na redação do ENEM?",
+      "verso": "A proposta de intervenção deve respeitá-los, senão perde pontos na competência 5."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a resposta à crítica de que os direitos humanos são “ocidentais”?",
+      "verso": "A declaração foi redigida com participação de vários países e culturas."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "poder-legitimidade",
+  "nome": "Max Weber: poder e legitimidade",
+  "datas": "1864–1920",
+  "ano": 1919,
+  "ficha": "max-weber",
+  "contexto": [
+    "Em 1919, logo depois da Primeira Guerra, Max Weber deu uma palestra para estudantes em Munique chamada A política como vocação. Nela definiu o Estado e os tipos de dominação.",
+    "Para Weber, o Estado moderno é a comunidade que reivindica com sucesso o monopólio do uso legítimo da força física num território.",
+    "A pergunta seguinte é: por que as pessoas obedecem? Weber respondeu com três tipos de legitimidade, até hoje usados para analisar governos."
+  ],
+  "pergunta": "Por que obedecemos a quem manda?",
+  "conceitos": [
+    {
+      "nome": "Monopólio da força legítima",
+      "explicacao": "Só o Estado pode usar a força de forma legítima (polícia, Exército, Justiça). Quando grupos armados disputam isso, o Estado se enfraquece.",
+      "exemplo": "Milícias e facções controlando bairros desafiam o monopólio do Estado."
+    },
+    {
+      "nome": "Dominação tradicional",
+      "explicacao": "Obedece-se porque sempre foi assim: costume, herança.",
+      "exemplo": "Reis e chefes que herdam o poder."
+    },
+    {
+      "nome": "Dominação carismática",
+      "explicacao": "Obedece-se por causa das qualidades extraordinárias atribuídas a um líder.",
+      "exemplo": "Líderes religiosos ou políticos seguidos por devoção pessoal."
+    },
+    {
+      "nome": "Dominação racional-legal",
+      "explicacao": "Obedece-se a regras impessoais e a cargos, não à pessoa. É a base da burocracia moderna.",
+      "exemplo": "Você obedece ao guarda de trânsito por causa da lei, não por ele ser quem é."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o carisma é instável",
+    "passos": [
+      "O líder carismático é obedecido pela devoção pessoal.",
+      "Essa devoção depende de ele continuar parecendo extraordinário.",
+      "Quando o líder falha ou morre, a obediência pode desaparecer.",
+      "Por isso movimentos carismáticos tendem a se “rotinizar”: virar regras e instituições para sobreviver."
+    ],
+    "fonte": "Max Weber, A política como vocação (1919); Economia e sociedade."
+  },
+  "criticas": [
+    {
+      "quem": "Tipos ideais",
+      "texto": "Os três tipos são modelos puros; governos reais misturam os três."
+    },
+    {
+      "quem": "Legitimidade não é justiça",
+      "texto": "Um governo pode ser obedecido como legítimo e ainda assim ser injusto. Weber descreve por que se obedece, não se se deve obedecer."
+    }
+  ],
+  "ligacao": "Esses conceitos aparecem muito em questões do ENEM sobre Estado, violência e liderança política.",
+  "leia": "Ciência e política: duas vocações, de Max Weber (Cultrix).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Como Weber define o Estado?",
+      "verso": "A comunidade que reivindica com sucesso o monopólio do uso legítimo da força num território."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os três tipos de dominação legítima?",
+      "verso": "Tradicional, carismática e racional-legal."
+    },
+    {
+      "nivel": 1,
+      "frente": "Exemplo de dominação racional-legal?",
+      "verso": "Obedecer ao guarda de trânsito por causa da lei, não da pessoa."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é rotinização do carisma?",
+      "verso": "Transformar a liderança pessoal em regras e instituições para durar."
+    },
+    {
+      "nivel": 4,
+      "frente": "Legitimidade é o mesmo que justiça para Weber?",
+      "verso": "Não: ele descreve por que se obedece, não se o governo é justo."
+    }
+  ]
+}

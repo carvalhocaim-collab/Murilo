@@ -1,0 +1,105 @@
+{
+  "id": "saude-mental",
+  "nome": "Saúde mental",
+  "datas": "da terapia cognitiva de Aaron Beck (1960) ao cuidado de hoje",
+  "ano": 1960,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Reforma Psiquiátrica (Lei 10.216, de 2001) trocou os manicômios por uma rede de cuidado na comunidade, com os CAPS.",
+    "Nos anos 1960, o psiquiatra americano Aaron Beck percebeu que pessoas deprimidas tinham pensamentos automáticos negativos e distorcidos sobre si, o mundo e o futuro. Criou a terapia cognitiva, que ensina a identificar e testar esses pensamentos.",
+    "Hoje se entende a saúde mental como um contínuo, influenciado por biologia, história de vida, relações e condições sociais como pobreza e violência."
+  ],
+  "pergunta": "O que é ter saúde mental, e o que fazer quando ela vai mal?",
+  "conceitos": [
+    {
+      "nome": "Contínuo da saúde mental",
+      "explicacao": "Saúde mental não é tudo ou nada. Todo mundo passa por fases melhores e piores, e não é preciso ter um transtorno para cuidar dela.",
+      "exemplo": "Uma semana difícil depois de uma briga não é depressão, mas merece atenção.",
+      "selo": "media",
+      "seloNota": "Modelo aceito na saúde pública (OMS); as fronteiras exatas são debatidas."
+    },
+    {
+      "nome": "Pensamentos automáticos",
+      "explicacao": "Pensamentos rápidos que aparecem sozinhos e parecem verdade, como “eu sempre estrago tudo”. Na terapia cognitiva, você aprende a examiná-los.",
+      "exemplo": "Depois de errar uma questão, pensar “nunca vou passar no ENEM”.",
+      "selo": "forte",
+      "seloNota": "Base da terapia cognitivo-comportamental, uma das mais testadas."
+    },
+    {
+      "nome": "Distorções cognitivas",
+      "explicacao": "Padrões de pensamento que deformam a realidade: tudo-ou-nada, catastrofização, ler pensamentos, generalizar.",
+      "exemplo": "Um amigo não respondeu: “ele me odeia” (ler pensamentos).",
+      "selo": "media",
+      "seloNota": "Úteis na prática clínica; a lista varia entre autores."
+    },
+    {
+      "nome": "Depressão",
+      "explicacao": "Mais do que tristeza: perda de interesse, cansaço, mudanças no sono e no apetite, sensação de inutilidade, por pelo menos duas semanas.",
+      "exemplo": "Deixar de gostar até das coisas que antes davam prazer.",
+      "selo": "forte",
+      "seloNota": "Critérios clínicos bem definidos; as causas são múltiplas."
+    },
+    {
+      "nome": "Pedir ajuda",
+      "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou ligar para o CVV (188, gratuito, 24 horas) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
+      "exemplo": "Contar a um amigo que está mal em vez de esconder.",
+      "selo": "forte",
+      "seloNota": "Tratamentos para depressão e ansiedade têm eficácia comprovada em estudos controlados."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como a terapia cognitiva funciona",
+    "passos": [
+      "Não são só os fatos que nos afetam, mas também como interpretamos esses fatos.",
+      "Quando estamos mal, interpretamos de forma mais negativa e distorcida, o que piora o humor.",
+      "Se aprendemos a notar esses pensamentos e testar se são verdadeiros, eles perdem força.",
+      "Com o humor menos pesado, fica mais fácil agir, e agir traz experiências que corrigem as crenças negativas."
+    ],
+    "fonte": "Beck, Terapia cognitiva da depressão (1979); meta-análises de Cuijpers e colegas."
+  },
+  "criticas": [
+    {
+      "quem": "Não é só pensamento",
+      "texto": "Críticos lembram que pobreza, violência e falta de apoio causam sofrimento real. Mudar pensamentos não resolve condições sociais, e o cuidado precisa olhar para as duas coisas."
+    },
+    {
+      "quem": "Cuidado com o autodiagnóstico",
+      "texto": "Vídeos e testes da internet ajudam a dar nome ao que se sente, mas não substituem uma avaliação profissional."
+    }
+  ],
+  "ligacao": "Cuidar da cabeça é parte de estudar bem. Em crise, procure alguém: CVV 188, UBS, CAPS ou SAMU 192.",
+  "leia": "A mente vencendo o humor, de Dennis Greenberger e Christine Padesky (Artmed).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que são pensamentos automáticos?",
+      "verso": "Pensamentos rápidos que surgem sozinhos e parecem verdade, como “eu sempre estrago tudo”."
+    },
+    {
+      "nivel": 1,
+      "frente": "Cite duas distorções cognitivas.",
+      "verso": "Tudo-ou-nada, catastrofização, ler pensamentos, generalização."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diferencia depressão de tristeza?",
+      "verso": "Perda de interesse, cansaço, mudanças de sono e apetite, por pelo menos duas semanas."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quem criou a terapia cognitiva?",
+      "verso": "Aaron Beck, nos anos 1960."
+    },
+    {
+      "nivel": 3,
+      "frente": "O que foi a Reforma Psiquiátrica no Brasil?",
+      "verso": "A troca dos manicômios por cuidado na comunidade, como os CAPS (Lei 10.216, de 2001)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica social à terapia cognitiva?",
+      "verso": "Mudar pensamentos não resolve pobreza e violência, que também causam sofrimento."
+    }
+  ]
+}

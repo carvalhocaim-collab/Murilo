@@ -1,0 +1,85 @@
+{
+  "id": "mundo-do-trabalho",
+  "nome": "O mundo do trabalho",
+  "datas": "do taylorismo à uberização",
+  "ano": 1911,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1911, Frederick Taylor publicou os Princípios da administração científica: dividir o trabalho em tarefas simples e cronometradas. Henry Ford juntou isso à linha de montagem. Era a produção em massa.",
+    "A partir dos anos 1970, no Japão, o toyotismo trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
+    "Hoje, aplicativos organizam o trabalho de milhões de pessoas sem vínculo empregatício. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
+  ],
+  "pergunta": "Como o trabalho mudou, e o que isso faz com a vida das pessoas?",
+  "conceitos": [
+    {
+      "nome": "Taylorismo-fordismo",
+      "explicacao": "Tarefas simples e repetitivas, cronometradas, linha de montagem e produção em massa.",
+      "exemplo": "Cada operário aperta o mesmo parafuso o dia inteiro."
+    },
+    {
+      "nome": "Toyotismo",
+      "explicacao": "Produção enxuta, estoque mínimo, trabalhador polivalente e controle de qualidade em equipe.",
+      "exemplo": "Uma fábrica que só produz o que já foi vendido."
+    },
+    {
+      "nome": "Alienação",
+      "explicacao": "Para Marx, o trabalhador não controla o que produz nem como produz, e se sente estranho ao próprio trabalho.",
+      "exemplo": "Passar o dia fazendo uma parte de um produto que você nunca vê pronto."
+    },
+    {
+      "nome": "Precarização e uberização",
+      "explicacao": "Trabalho sem vínculo, renda instável, jornadas longas e riscos assumidos pelo trabalhador.",
+      "exemplo": "Entregador que paga a própria moto e não tem férias nem auxílio se adoecer."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a flexibilização divide opiniões",
+    "passos": [
+      "Empresas dizem que regras rígidas encarecem contratar e travam empregos.",
+      "Flexibilizar pode aumentar vagas e dar autonomia de horários.",
+      "Mas também transfere riscos para o trabalhador: sem salário fixo, sem previdência, sem proteção em acidentes.",
+      "O debate atual é como garantir proteção sem acabar com as formas novas de trabalho."
+    ],
+    "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (2023)."
+  },
+  "criticas": [
+    {
+      "quem": "Autonomia real?",
+      "texto": "Parte dos trabalhadores de aplicativo valoriza a flexibilidade de horário. Críticos lembram que o algoritmo controla preços, rotas e punições."
+    },
+    {
+      "quem": "Trabalho e identidade",
+      "texto": "Para Durkheim e Weber, o trabalho também dá sentido e lugar na sociedade. A precarização afeta isso, não só a renda."
+    }
+  ],
+  "ligacao": "Pensar o trabalho ajuda a escolher caminhos e a entender direitos antes do primeiro emprego.",
+  "leia": "O privilégio da servidão, de Ricardo Antunes (Boitempo).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que caracteriza o taylorismo-fordismo?",
+      "verso": "Tarefas simples e cronometradas, linha de montagem, produção em massa."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o toyotismo?",
+      "verso": "Produção enxuta, sob demanda, com trabalhador polivalente."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Marx chama de alienação?",
+      "verso": "Quando o trabalhador não controla o que nem como produz e se sente estranho ao próprio trabalho."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é uberização?",
+      "verso": "Trabalho sob demanda por plataformas, sem vínculo, com renda instável e poucos direitos."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica à ideia de “autonomia” nos aplicativos?",
+      "verso": "O algoritmo controla preços, rotas e punições."
+    }
+  ]
+}

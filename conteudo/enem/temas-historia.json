@@ -43,7 +43,10 @@
     "alemanha",
     "russia"
    ],
-   "aulas": []
+   "aulas": [
+    "revolucoes-guerras",
+    "revolucao-industrial"
+   ]
   }
  },
  {
@@ -81,7 +84,9 @@
     "portugal",
     "angola"
    ],
-   "aulas": []
+   "aulas": [
+    "brasil-colonia"
+   ]
   }
  },
  {
@@ -119,7 +124,9 @@
     "brasil",
     "portugal"
    ],
-   "aulas": []
+   "aulas": [
+    "brasil-imperio"
+   ]
   }
  },
  {
@@ -152,7 +159,9 @@
    "paises": [
     "brasil"
    ],
-   "aulas": []
+   "aulas": [
+    "era-vargas"
+   ]
   }
  },
  {
@@ -187,7 +196,9 @@
     "brasil",
     "estados-unidos"
    ],
-   "aulas": []
+   "aulas": [
+    "ditadura-militar"
+   ]
   }
  },
  {

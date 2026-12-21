@@ -15,6 +15,7 @@ const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
+import { MateriaTela, MateriasTela } from './telas/Materias';
 import { Inicio } from './telas/Inicio';
 import { Licao } from './telas/Licao';
 import { Metodo } from './telas/Metodo';
@@ -33,6 +34,7 @@ import { Trilha } from './telas/Trilha';
 const ICONES: Record<string, ReactNode> = {
   inicio: <path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" />,
   templo: <path d="M3 9 12 4l9 5H3zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18" />,
+  materias: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
   estudar: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
@@ -90,6 +92,14 @@ export function App() {
       break;
     case 'estudar':
       tela = <Licao id={arg ?? atual.id} key={arg ?? atual.id} />;
+      ativa = 'materias';
+      break;
+    case 'materias':
+      tela = <MateriasTela />;
+      break;
+    case 'materia':
+      tela = <MateriaTela id={arg} key={arg} />;
+      ativa = 'materias';
       break;
     case 'revisoes':
       tela = <Revisoes />;
@@ -103,11 +113,11 @@ export function App() {
       break;
     case 'aulas':
       tela = <Aulas area={arg} key={arg ?? 'todas'} />;
-      ativa = 'biblioteca';
+      ativa = 'materias';
       break;
     case 'aula':
       tela = <AulaTela id={arg} key={arg} />;
-      ativa = 'biblioteca';
+      ativa = 'materias';
       break;
     case 'mundo':
       tela = (
@@ -197,13 +207,13 @@ export function App() {
   // Principais: sempre à vista. Os outros ficam em "Mais" (gaveta no celular, lista no computador).
   const itens: ItemMenu[] = [
     { id: 'inicio', rotulo: 'Início', href: '#/', principal: true },
-    { id: 'templo', rotulo: 'Templo', href: '#/templo', principal: true },
-    { id: 'estudar', rotulo: 'Estudar', href: `#/estudar/${atual.id}`, principal: true },
+    { id: 'materias', rotulo: 'Matérias', href: '#/materias', principal: true },
     { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas, principal: true },
+    { id: 'enem', rotulo: 'ENEM', href: '#/enem', principal: true },
     { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', computador: true },
-    { id: 'rascunho', rotulo: 'Rascunho', href: '#/rascunho', computador: true },
     { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca', computador: true },
-    { id: 'enem', rotulo: 'ENEM', href: '#/enem' },
+    { id: 'templo', rotulo: 'Templo do Rascunho', href: '#/templo' },
+    { id: 'rascunho', rotulo: 'Área do Rascunho', href: '#/rascunho' },
     { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },

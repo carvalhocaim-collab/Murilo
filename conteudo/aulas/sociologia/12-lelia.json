@@ -1,0 +1,85 @@
+{
+  "id": "lelia-gonzalez",
+  "nome": "Lélia Gonzalez e o pensamento negro brasileiro",
+  "datas": "1935–1994",
+  "ano": 1935,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Formou-se em História e Filosofia e foi professora universitária.",
+    "Foi uma das fundadoras do Movimento Negro Unificado (1978) e atuou na redemocratização. Criticou o mito da democracia racial, a ideia de que no Brasil não há racismo porque houve mistura.",
+    "Criou o conceito de amefricanidade, para pensar a formação cultural das Américas a partir das heranças africanas e indígenas, e analisou como racismo e sexismo se combinam na vida das mulheres negras."
+  ],
+  "pergunta": "O Brasil é uma democracia racial?",
+  "conceitos": [
+    {
+      "nome": "Mito da democracia racial",
+      "explicacao": "A ideia de que a mistura entre raças produziu um país sem racismo. Lélia mostrou que ela esconde desigualdades reais.",
+      "exemplo": "Dizer “aqui todo mundo é misturado” para negar o racismo."
+    },
+    {
+      "nome": "Amefricanidade",
+      "explicacao": "Categoria para entender a cultura das Américas a partir das matrizes africanas e indígenas, e não só da europeia.",
+      "exemplo": "O “pretuguês”: o português falado no Brasil, marcado por línguas africanas."
+    },
+    {
+      "nome": "Racismo e sexismo juntos",
+      "explicacao": "Mulheres negras sofrem uma opressão específica, que não é só a soma das duas.",
+      "exemplo": "A associação histórica de mulheres negras ao trabalho doméstico."
+    },
+    {
+      "nome": "Racismo por denegação",
+      "explicacao": "No Brasil, o racismo funciona negando a si mesmo: existe, mas ninguém se diz racista.",
+      "exemplo": "“Não sou racista, até tenho amigos negros.”"
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a mistura não acabou com o racismo",
+    "passos": [
+      "Defensores da democracia racial apontam a miscigenação como prova de harmonia.",
+      "Mas os dados mostram desigualdade persistente de renda, educação e violência por cor.",
+      "Se houvesse igualdade, a cor não preveria essas diferenças.",
+      "Logo, a mistura convive com hierarquia racial, e o mito serve para não enfrentá-la."
+    ],
+    "fonte": "Lélia Gonzalez, Por um feminismo afro-latino-americano (2020, coletânea); Carlos Hasenbalg, Discriminação e desigualdades raciais no Brasil (1979)."
+  },
+  "criticas": [
+    {
+      "quem": "Raça e classe",
+      "texto": "Parte da tradição marxista via o racismo como efeito da classe. Lélia e Hasenbalg mostraram que raça tem efeito próprio."
+    },
+    {
+      "quem": "Recepção tardia",
+      "texto": "Lélia foi pouco lida nas universidades em vida; sua obra ganhou grande atenção só depois de 2018."
+    }
+  ],
+  "ligacao": "Ler Lélia ajuda a entender o Brasil a partir de quem quase nunca aparece nos livros.",
+  "leia": "Por um feminismo afro-latino-americano, de Lélia Gonzalez (Zahar).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é o mito da democracia racial?",
+      "verso": "A ideia de que a mistura produziu um país sem racismo, o que esconde desigualdades."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é amefricanidade?",
+      "verso": "Conceito de Lélia Gonzalez para pensar as Américas a partir das heranças africanas e indígenas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o racismo por denegação?",
+      "verso": "Racismo que existe mas é negado por quem o pratica."
+    },
+    {
+      "nivel": 2,
+      "frente": "Que movimento Lélia ajudou a fundar?",
+      "verso": "O Movimento Negro Unificado, em 1978."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a mistura não prova igualdade?",
+      "verso": "Porque a cor ainda prevê diferenças de renda, educação e violência."
+    }
+  ]
+}
