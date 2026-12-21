@@ -180,6 +180,12 @@ export function Inicio() {
           </p>
         </section>
 
+        <a className="painel painel-faixa destaque-aulas" href="#/rascunho">
+          <span className="sobretitulo">Sua filosofia · versão 0.5</span>
+          <strong className="titulo-modulo pequeno">Filosofia do Rascunho</strong>
+          <span>As versões, os textos originais, as ideias que esperam sua decisão, as críticas de outros autores e as conexões com eles.</span>
+        </a>
+
         <a className="painel painel-faixa destaque-aulas" href="#/capacidades">
           <span className="sobretitulo">Capacidades · matemática e português</span>
           <strong className="titulo-modulo pequeno">Mapa de capacidades</strong>
