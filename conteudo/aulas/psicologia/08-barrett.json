@@ -1,0 +1,105 @@
+{
+  "id": "barrett",
+  "nome": "Lisa Feldman Barrett",
+  "datas": "nascida em 1963",
+  "ano": 1963,
+  "ficha": "lisa-feldman-barrett",
+  "contexto": [
+    "Lisa Feldman Barrett nasceu em Toronto, no Canadá, e estudou psicologia clínica. No doutorado, tentou repetir um experimento clássico sobre emoções e não conseguiu: os participantes não separavam com clareza ansiedade de tristeza. Em vez de achar que o erro era deles, ela desconfiou da teoria.",
+    "Virou professora na Universidade Northeastern, em Boston, e passou a estudar emoções com exames do cérebro e com dados de muitos laboratórios. Em 2017 publicou Como as emoções são feitas, que apresenta a teoria das emoções construídas.",
+    "Em 2019 coordenou uma grande revisão de estudos sobre expressões faciais. A conclusão incomodou muita gente: um rosto franzido não indica raiva com a segurança que se costuma imaginar."
+  ],
+  "pergunta": "As emoções acontecem com a gente ou o cérebro as constrói?",
+  "conceitos": [
+    {
+      "nome": "Visão clássica das emoções",
+      "explicacao": "A ideia tradicional, associada a Paul Ekman, diz que existem emoções básicas (como raiva, medo e alegria), cada uma com um circuito no cérebro e uma expressão facial que todos os povos reconhecem.",
+      "exemplo": "Achar que um sorriso sempre quer dizer alegria, em qualquer lugar do mundo.",
+      "selo": "media",
+      "seloNota": "Há reconhecimento acima do acaso entre culturas, mas bem menor quando os testes não dão as palavras prontas."
+    },
+    {
+      "nome": "Emoções construídas",
+      "explicacao": "Para Barrett, o cérebro prevê o tempo todo o que vai acontecer no corpo e no mundo. A emoção é uma dessas previsões: ele junta sensações do corpo, o contexto e conceitos aprendidos e “monta” raiva, medo ou vergonha.",
+      "exemplo": "O mesmo coração acelerado pode virar medo antes de uma prova ou empolgação antes de um encontro.",
+      "selo": "media",
+      "seloNota": "Teoria influente e apoiada por muitos dados, mas ainda em debate com a visão clássica."
+    },
+    {
+      "nome": "Interocepção",
+      "explicacao": "É a percepção do que acontece dentro do corpo: batimentos, respiração, fome, cansaço. Boa parte do humor vem daí, antes de qualquer pensamento.",
+      "exemplo": "Ficar irritado com todo mundo e depois perceber que estava com fome.",
+      "selo": "forte",
+      "seloNota": "A ligação entre estados do corpo e humor é bem documentada."
+    },
+    {
+      "nome": "Granularidade emocional",
+      "explicacao": "É a capacidade de dar nomes precisos ao que se sente. Quem distingue frustração, decepção e cansaço, em vez de só dizer “estou mal”, tende a lidar melhor com as emoções.",
+      "exemplo": "Trocar “estou péssimo” por “estou frustrado porque me esforcei e não deu certo”.",
+      "selo": "media",
+      "seloNota": "Estudos associam mais granularidade a melhor regulação; a direção da causa ainda é estudada."
+    },
+    {
+      "nome": "Rostos não leem mentes",
+      "explicacao": "A revisão de 2019 concluiu que as pessoas fazem cara de raiva só em parte das vezes que sentem raiva, e fazem a mesma cara por outros motivos. Ler emoções exige contexto.",
+      "exemplo": "Alguém de cara fechada pode estar concentrado, com dor de cabeça ou com raiva.",
+      "selo": "forte",
+      "seloNota": "Barrett e colegas, Psychological Science in the Public Interest (2019)."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que as emoções são construídas",
+    "passos": [
+      "O cérebro não reage só ao mundo: ele prevê, a cada instante, o que o corpo vai precisar.",
+      "As sensações do corpo, sozinhas, são vagas: agitação, peso, calor.",
+      "Para dar sentido a elas, o cérebro usa o contexto e os conceitos de emoção que aprendemos na cultura e na linguagem.",
+      "Por isso a mesma sensação pode virar emoções diferentes, e emoções iguais podem aparecer de formas diferentes.",
+      "Logo, emoções não são reflexos fixos: são construções, e aprender conceitos novos muda o que conseguimos sentir e controlar."
+    ],
+    "fonte": "Barrett, Como as emoções são feitas (2017); Barrett e colegas (2019)."
+  },
+  "criticas": [
+    {
+      "quem": "Tradição de Paul Ekman e Dacher Keltner",
+      "texto": "Estudos em muitas culturas mostram que algumas expressões são reconhecidas acima do acaso. Para eles, há uma base biológica comum que a teoria construída subestima."
+    },
+    {
+      "quem": "Críticos da teoria",
+      "texto": "A teoria é tão ampla que fica difícil imaginar um resultado que a refute. Uma boa teoria científica precisa poder ser testada e, se for o caso, derrubada."
+    }
+  ],
+  "ligacao": "Barrett ajuda nas Relações: antes de concluir que alguém está bravo com você pela cara, pergunte. E nos estudos: dar nome exato ao que você sente antes de estudar ajuda a decidir se precisa de pausa, comida ou só começar.",
+  "leia": "Barrett, Como as emoções são feitas, capítulos 1 a 4 (nível 2).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que diz a teoria das emoções construídas?",
+      "verso": "Que o cérebro monta cada emoção juntando sensações do corpo, contexto e conceitos aprendidos, em vez de disparar reflexos fixos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é interocepção?",
+      "verso": "A percepção do que acontece dentro do corpo, como batimentos, respiração, fome e cansaço."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é granularidade emocional?",
+      "verso": "A capacidade de dar nomes precisos ao que se sente, como separar frustração de cansaço."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual a diferença entre a visão clássica (Ekman) e a de Barrett?",
+      "verso": "Ekman: emoções básicas universais, com expressões fixas. Barrett: emoções construídas pelo cérebro, variando com corpo, contexto e cultura."
+    },
+    {
+      "nivel": 3,
+      "frente": "O que concluiu a revisão de 2019 sobre expressões faciais?",
+      "verso": "Que expressões não indicam emoções com segurança: a mesma cara aparece por vários motivos, e é preciso contexto."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a principal crítica à teoria de Barrett?",
+      "verso": "Ela seria ampla demais para ser refutada, e subestimaria a base biológica comum que aparece em estudos entre culturas."
+    }
+  ]
+}

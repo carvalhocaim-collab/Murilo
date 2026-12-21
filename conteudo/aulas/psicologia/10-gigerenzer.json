@@ -1,0 +1,105 @@
+{
+  "id": "gigerenzer",
+  "nome": "Gerd Gigerenzer",
+  "datas": "nascido em 1947",
+  "ano": 1947,
+  "ficha": "gerd-gigerenzer",
+  "contexto": [
+    "Gerd Gigerenzer nasceu na Alemanha, em 1947. Antes de ser psicólogo, tocou banjo profissionalmente em grupos de jazz, o que ajudou a pagar os estudos.",
+    "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos, que ensina médicos e o público a entender estatísticas de saúde.",
+    "Ficou conhecido como o grande crítico de Kahneman e Tversky. Para ele, as heurísticas não são defeitos da mente: são ferramentas inteligentes para um mundo incerto. Escreveu O poder da intuição (2007)."
+  ],
+  "pergunta": "Os atalhos mentais nos enganam ou nos salvam?",
+  "conceitos": [
+    {
+      "nome": "Racionalidade ecológica",
+      "explicacao": "Uma decisão é boa ou ruim dependendo do ambiente. Uma heurística simples pode ser ótima num ambiente e péssima em outro. A pergunta certa é: em que situação esse atalho funciona?",
+      "exemplo": "Seguir a fila mais longa de um restaurante desconhecido funciona numa cidade turística honesta, mas não onde a fila é armada.",
+      "selo": "media",
+      "seloNota": "Programa de pesquisa forte, com debate vivo com a linha de Kahneman."
+    },
+    {
+      "nome": "Heurísticas rápidas e frugais",
+      "explicacao": "Regras simples, que usam pouca informação, podem prever tão bem quanto modelos complexos quando o futuro é muito incerto, porque não se ajustam demais ao passado.",
+      "exemplo": "Um jogador pega a bola olhando para ela e ajustando a corrida para manter o mesmo ângulo, sem calcular a trajetória.",
+      "selo": "media",
+      "seloNota": "Confirmado em várias simulações e estudos; não vale para todo tipo de problema."
+    },
+    {
+      "nome": "Heurística do reconhecimento",
+      "explicacao": "Se você reconhece uma de duas opções e não a outra, tende a escolher a reconhecida. Isso acerta quando a fama tem relação com o que se quer julgar.",
+      "exemplo": "Entre duas cidades, chutar que a mais conhecida tem mais habitantes.",
+      "selo": "media",
+      "seloNota": "Funciona em certos ambientes; o próprio Gigerenzer delimita quando."
+    },
+    {
+      "nome": "Frequências naturais",
+      "explicacao": "Porcentagens confundem. Contar em pessoas (“de cada 1.000 mulheres…”) faz médicos e pacientes entenderem muito melhor um resultado de exame.",
+      "exemplo": "“De 1.000 pessoas testadas, 10 têm a doença; o exame acusa 9 delas e mais 89 saudáveis.” Fica claro que um positivo, sozinho, quase nunca garante a doença.",
+      "selo": "forte",
+      "seloNota": "Efeito repetido em muitos estudos com médicos e estudantes."
+    },
+    {
+      "nome": "Alfabetização em riscos",
+      "explicacao": "Saber perguntar “risco de quê, em quantas pessoas, comparado com o quê?” protege contra manchetes que assustam com números relativos.",
+      "exemplo": "“Risco dobra” pode ser de 1 em 10.000 para 2 em 10.000.",
+      "selo": "forte",
+      "seloNota": "Base dos materiais do Centro Harding."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que heurísticas não são defeitos",
+    "passos": [
+      "Os experimentos de vieses comparam as pessoas com regras da lógica e da estatística, em problemas artificiais.",
+      "No mundo real, a informação é pouca, o tempo é curto e o futuro é incerto.",
+      "Nesses ambientes, regras simples erram menos do que cálculos complexos que se ajustam demais ao passado.",
+      "Muitos “erros” somem quando a informação é apresentada de forma natural, como frequências.",
+      "Logo, a mente não é falha: ela usa uma caixa de ferramentas adaptada, e o importante é saber qual ferramenta serve para cada ambiente."
+    ],
+    "fonte": "Gigerenzer, O poder da intuição (2007); Gigerenzer e Todd, Simple Heuristics That Make Us Smart (1999)."
+  },
+  "criticas": [
+    {
+      "quem": "Daniel Kahneman e Amos Tversky",
+      "texto": "Responderam que nunca disseram que heurísticas são ruins, só que produzem erros previsíveis, e que esses erros aparecem também fora do laboratório, em médicos, juízes e investidores."
+    },
+    {
+      "quem": "Pesquisadores de decisão",
+      "texto": "Saber “qual ferramenta serve para qual ambiente” é justamente o difícil; sem isso, a teoria pode explicar tudo depois que acontece."
+    }
+  ],
+  "ligacao": "Gigerenzer e Kahneman são um bom par para o ENEM e para a Coruja: os dois usam evidências e chegam a conclusões diferentes. Quando ler um número de risco numa notícia, traduza para “quantas pessoas em mil”.",
+  "leia": "Gigerenzer, O poder da intuição (nível 2); depois compare com Kahneman, Rápido e devagar, parte 2.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é racionalidade ecológica?",
+      "verso": "A ideia de que uma decisão é boa ou ruim dependendo do ambiente em que é tomada."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são frequências naturais?",
+      "verso": "Apresentar riscos contando pessoas (“de cada 1.000…”) em vez de porcentagens, o que facilita entender."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que regras simples podem prever melhor que modelos complexos?",
+      "verso": "Porque, num futuro incerto, modelos complexos se ajustam demais ao passado; regras simples erram menos."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é a heurística do reconhecimento?",
+      "verso": "Escolher a opção que você reconhece, o que acerta quando a fama tem relação com o que se quer julgar."
+    },
+    {
+      "nivel": 3,
+      "frente": "Qual a divergência entre Gigerenzer e Kahneman?",
+      "verso": "Kahneman destaca os erros previsíveis das heurísticas; Gigerenzer, que elas são ferramentas inteligentes num mundo incerto."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como Kahneman e Tversky responderam a Gigerenzer?",
+      "verso": "Que nunca disseram que heurísticas são ruins, só que geram erros previsíveis, que aparecem também fora do laboratório."
+    }
+  ]
+}

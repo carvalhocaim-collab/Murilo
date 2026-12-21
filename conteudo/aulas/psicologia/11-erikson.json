@@ -1,0 +1,109 @@
+{
+  "id": "erikson",
+  "nome": "Erik Erikson",
+  "datas": "1902–1994",
+  "ano": 1902,
+  "ficha": "erik-erikson",
+  "contexto": [
+    "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era chamado de gentio pelos judeus e de judeu pelos colegas da escola. A pergunta “quem sou eu?” marcou sua vida.",
+    "Não fez faculdade. Viajou pela Europa como artista e foi dar aulas numa escola em Viena para filhos de pacientes de Freud. Ali se formou em psicanálise com Anna Freud. Em 1933, com a ascensão do nazismo, emigrou para os Estados Unidos e mais tarde adotou o nome Erik Homburger Erikson.",
+    "Em Infância e sociedade (1950), propôs que o desenvolvimento não termina na infância: continua a vida inteira, em oito estágios. Foi ele quem popularizou a expressão “crise de identidade”."
+  ],
+  "pergunta": "Como nos tornamos quem somos, da infância à velhice?",
+  "conceitos": [
+    {
+      "nome": "Desenvolvimento psicossocial",
+      "explicacao": "Para Erikson, cada fase da vida traz um desafio entre duas tendências, ligado às relações e à sociedade, e não só ao corpo. Enfrentar bem um desafio dá uma força para os próximos.",
+      "exemplo": "Um bebê bem cuidado aprende que o mundo é confiável, e isso ajuda a explorar com coragem depois.",
+      "selo": "fraca",
+      "seloNota": "Teoria muito influente na educação, mas com poucos testes empíricos diretos."
+    },
+    {
+      "nome": "Os oito estágios",
+      "explicacao": "Confiança x desconfiança (bebê); autonomia x vergonha (primeiros anos); iniciativa x culpa (pré-escola); diligência x inferioridade (idade escolar); identidade x confusão de papéis (adolescência); intimidade x isolamento (jovem adulto); generatividade x estagnação (adulto); integridade x desespero (velhice).",
+      "exemplo": "Uma criança que se sente sempre incapaz na escola pode carregar a sensação de inferioridade para a vida adulta, se ninguém a ajudar a perceber o próprio progresso.",
+      "selo": "fraca",
+      "seloNota": "Mapa útil para pensar; as idades e a ordem rígida não se confirmam para todo mundo."
+    },
+    {
+      "nome": "Crise de identidade",
+      "explicacao": "Na adolescência e no início da vida adulta, a pessoa experimenta papéis, valores e grupos para descobrir quem é. Confusão nessa fase é normal, não doença.",
+      "exemplo": "Mudar de estilo, de amigos e de planos de curso várias vezes antes de se firmar.",
+      "selo": "media",
+      "seloNota": "James Marcia transformou a ideia em medidas testáveis (os estados de identidade), com resultados consistentes."
+    },
+    {
+      "nome": "Moratória",
+      "explicacao": "Um período em que a sociedade permite ao jovem experimentar antes de assumir compromissos definitivos.",
+      "exemplo": "Um ano de cursinho em que você testa áreas antes de escolher a faculdade.",
+      "selo": "media",
+      "seloNota": "Conceito usado nos estudos de Marcia."
+    },
+    {
+      "nome": "Generatividade",
+      "explicacao": "Na vida adulta, a vontade de cuidar e deixar algo para as próximas gerações: filhos, alunos, obras, comunidade.",
+      "exemplo": "Ensinar a um irmão mais novo o que você aprendeu sozinho.",
+      "selo": "media",
+      "seloNota": "Estudos de Dan McAdams associam generatividade a bem-estar na vida adulta."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o desenvolvimento dura a vida inteira",
+    "passos": [
+      "Freud via a personalidade quase pronta no fim da infância.",
+      "Mas cada fase da vida traz novas relações e novas exigências da sociedade.",
+      "Cada exigência cria um desafio, como confiar, ser capaz, saber quem é ou cuidar de outros.",
+      "O modo como enfrentamos cada desafio deixa forças ou fragilidades, que podem ser retomadas depois.",
+      "Logo, a identidade não é dada de uma vez: ela é construída e reconstruída ao longo da vida, sempre em relação com os outros."
+    ],
+    "fonte": "Erikson, Infância e sociedade (1950); Identidade, juventude e crise (1968)."
+  },
+  "criticas": [
+    {
+      "quem": "Pesquisadores empíricos",
+      "texto": "Os estágios são difíceis de medir e as idades variam muito. Hoje se fala em tendências e transições, não em uma escada fixa."
+    },
+    {
+      "quem": "Carol Gilligan",
+      "texto": "A teoria toma como modelo a vida de homens ocidentais. Para muitas mulheres, intimidade e identidade se constroem juntas, não uma depois da outra."
+    },
+    {
+      "quem": "Estudos culturais",
+      "texto": "A ideia de “escolher quem ser” na adolescência supõe uma sociedade com muitas opções, o que não vale para todas as épocas e classes sociais."
+    }
+  ],
+  "ligacao": "Erikson conversa com a sua história: a sensação de “inferioridade” nos estudos pode ser retomada. O mapa de capacidades e o treino do dia existem para mostrar o seu progresso, que é o antídoto que Erikson propunha.",
+  "leia": "Erikson, Infância e sociedade, capítulo 7, “As oito idades do homem” (nível 3).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é o desenvolvimento psicossocial, para Erikson?",
+      "verso": "A ideia de que cada fase da vida traz um desafio ligado às relações e à sociedade, do nascimento à velhice."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o desafio da adolescência para Erikson?",
+      "verso": "Identidade x confusão de papéis: descobrir quem se é experimentando papéis, valores e grupos."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o desafio da idade escolar para Erikson?",
+      "verso": "Diligência x inferioridade: sentir-se capaz de aprender e produzir, ou incapaz."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é generatividade?",
+      "verso": "A vontade, na vida adulta, de cuidar e deixar algo para as próximas gerações."
+    },
+    {
+      "nivel": 3,
+      "frente": "Em que Erikson se afasta de Freud?",
+      "verso": "Para Freud a personalidade se forma quase toda na infância; para Erikson o desenvolvimento continua a vida inteira e depende da sociedade."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Carol Gilligan a Erikson?",
+      "verso": "A teoria toma como modelo homens ocidentais; para muitas mulheres, intimidade e identidade se constroem juntas."
+    }
+  ]
+}
