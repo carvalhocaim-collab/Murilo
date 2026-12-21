@@ -1,0 +1,105 @@
+{
+  "id": "estresse",
+  "nome": "Ansiedade e estresse",
+  "datas": "de Selye (1936) a Lazarus (1984)",
+  "ano": 1936,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1936, o médico Hans Selye descreveu como o corpo reage a ameaças: alarme, resistência e, se durar demais, esgotamento. Popularizou a palavra estresse.",
+    "Nos anos 1980, Richard Lazarus e Susan Folkman mostraram que o estresse depende também de como avaliamos a situação: é uma ameaça? eu dou conta? A mesma prova pode ser desafio para um e ameaça para outro.",
+    "Ansiedade é a reação a uma ameaça que ainda não aconteceu. Em dose moderada ajuda a se preparar. Quando é intensa, constante e atrapalha a vida, pode ser um transtorno, que tem tratamento."
+  ],
+  "pergunta": "Ansiedade é sempre ruim? Quando o estresse ajuda e quando atrapalha?",
+  "conceitos": [
+    {
+      "nome": "Resposta de luta ou fuga",
+      "explicacao": "Diante de uma ameaça, o corpo libera adrenalina e cortisol: o coração acelera, a respiração fica rápida, os músculos se preparam.",
+      "exemplo": "O coração disparado antes de falar em público.",
+      "selo": "forte",
+      "seloNota": "Fisiologia bem conhecida."
+    },
+    {
+      "nome": "Estresse agudo e crônico",
+      "explicacao": "Estresse curto pode melhorar o desempenho. Estresse que dura semanas ou meses prejudica o sono, a memória, a imunidade e o humor.",
+      "exemplo": "Nervosismo na hora da prova, comparado a meses de pressão sem descanso.",
+      "selo": "forte",
+      "seloNota": "Ampla evidência; Robert Sapolsky resume bem em Por que as zebras não têm úlceras."
+    },
+    {
+      "nome": "Avaliação",
+      "explicacao": "Segundo Lazarus, sentimos estresse quando julgamos que a exigência é maior do que os recursos que temos. Mudar a avaliação muda a reação.",
+      "exemplo": "Ver o simulado como treino, não como sentença.",
+      "selo": "media",
+      "seloNota": "Modelo muito usado; medir “avaliação” é difícil."
+    },
+    {
+      "nome": "Reinterpretar a ansiedade",
+      "explicacao": "Tratar o corpo agitado como energia para a tarefa, e não como sinal de fracasso, pode melhorar o desempenho em provas.",
+      "exemplo": "Dizer a si mesmo “estou animado” em vez de tentar se acalmar à força.",
+      "selo": "fraca",
+      "seloNota": "Estudos promissores (Jamieson, Brooks), mas com amostras pequenas e replicações irregulares."
+    },
+    {
+      "nome": "Respiração lenta",
+      "explicacao": "Expirar devagar ativa o sistema que acalma o corpo. É uma ferramenta simples para o momento de pico.",
+      "exemplo": "Inspirar em 4 tempos e soltar o ar em 6, por um ou dois minutos.",
+      "selo": "media",
+      "seloNota": "Há evidência de efeito no curto prazo; não substitui tratamento."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o estresse crônico atrapalha o estudo",
+    "passos": [
+      "O cortisol ajuda numa emergência curta, mobilizando energia.",
+      "Quando fica alto por muito tempo, afeta o sono e o funcionamento do hipocampo, região ligada à memória.",
+      "Dormindo mal e com a memória prejudicada, a pessoa aprende menos e tende a se preocupar mais.",
+      "Por isso, descanso, sono e pausas não são tempo perdido: fazem parte de aprender."
+    ],
+    "fonte": "Sapolsky, Por que as zebras não têm úlceras; McEwen (1998), sobre carga alostática."
+  },
+  "criticas": [
+    {
+      "quem": "Nem todo nervosismo é transtorno",
+      "texto": "Ficar ansioso antes do ENEM é normal. Transtorno é quando a ansiedade é intensa, frequente e atrapalha a vida por semanas."
+    },
+    {
+      "quem": "Técnicas não substituem ajuda",
+      "texto": "Respiração e reinterpretação ajudam no momento. Se a ansiedade não passa, o caminho é procurar um profissional ou a rede pública (UBS, CAPS)."
+    }
+  ],
+  "ligacao": "Aprender a ler o próprio corpo na hora da pressão é útil na prova, no trabalho e nas relações.",
+  "leia": "Por que as zebras não têm úlceras, de Robert Sapolsky (Francis).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é a resposta de luta ou fuga?",
+      "verso": "A reação do corpo a uma ameaça: adrenalina, coração acelerado, músculos prontos."
+    },
+    {
+      "nivel": 1,
+      "frente": "Diferença entre estresse agudo e crônico?",
+      "verso": "Agudo é curto e pode ajudar; crônico dura semanas ou meses e prejudica sono, memória e saúde."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Lazarus acrescentou à ideia de estresse?",
+      "verso": "Que ele depende da avaliação: a exigência parece maior do que os meus recursos?"
+    },
+    {
+      "nivel": 2,
+      "frente": "Uma técnica simples para o pico de ansiedade?",
+      "verso": "Respiração lenta, com a expiração mais longa que a inspiração."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que o estresse crônico atrapalha o estudo?",
+      "verso": "Prejudica o sono e o hipocampo, ligado à memória."
+    },
+    {
+      "nivel": 4,
+      "frente": "Quando a ansiedade pode ser um transtorno?",
+      "verso": "Quando é intensa, frequente e atrapalha a vida por semanas. Tem tratamento."
+    }
+  ]
+}

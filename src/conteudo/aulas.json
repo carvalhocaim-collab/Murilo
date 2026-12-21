@@ -5555,6 +5555,478 @@
   "area": "psicologia"
  },
  {
+  "id": "memoria",
+  "nome": "Memória e aprendizagem",
+  "datas": "de Ebbinghaus (1885) à pesquisa de hoje",
+  "ano": 1885,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1885, o alemão Hermann Ebbinghaus fez um experimento consigo mesmo: decorou listas de sílabas sem sentido e mediu quanto esquecia com o tempo. Descobriu a curva do esquecimento: perdemos muito nas primeiras horas e dias, e depois o ritmo diminui.",
+   "No século XX, a psicologia cognitiva separou a memória de trabalho (o que você segura na cabeça agora, pouca coisa por vez) da memória de longo prazo (o que fica). O caso do paciente H.M., operado em 1953, mostrou que o hipocampo é essencial para guardar memórias novas.",
+   "Nas últimas décadas, pesquisadores como Robert e Elizabeth Bjork, Henry Roediger e Jeffrey Karpicke mostraram que o jeito de estudar muda muito o quanto se lembra. É a base da revisão espaçada deste app."
+  ],
+  "pergunta": "Por que esquecemos o que estudamos, e o que faz uma memória durar?",
+  "conceitos": [
+   {
+    "nome": "Curva do esquecimento",
+    "explicacao": "Sem revisão, a maior parte do que aprendemos some em poucos dias. Cada revisão feita na hora certa deixa a curva mais lenta.",
+    "exemplo": "Você entende uma aula na segunda e, na sexta, lembra só de pedaços. Se revisar na terça e na quinta, lembra muito mais.",
+    "selo": "forte",
+    "seloNota": "Replicada muitas vezes, inclusive numa repetição moderna do experimento em 2015."
+   },
+   {
+    "nome": "Memória de trabalho",
+    "explicacao": "É o espaço da atenção: segura poucas coisas por vez. Quando está cheia (barulho, celular, texto difícil demais), aprender fica mais difícil.",
+    "exemplo": "Tentar fazer uma conta de cabeça enquanto alguém fala com você.",
+    "selo": "forte",
+    "seloNota": "Conceito central da psicologia cognitiva; o número exato de itens é debatido."
+   },
+   {
+    "nome": "Efeito de testagem",
+    "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. O esforço de buscar a resposta é o que fixa.",
+    "exemplo": "Fechar o caderno e escrever tudo o que lembra antes de conferir.",
+    "selo": "forte",
+    "seloNota": "Um dos resultados mais sólidos da psicologia da educação (Roediger e Karpicke, 2006)."
+   },
+   {
+    "nome": "Dificuldades desejáveis",
+    "explicacao": "Algumas dificuldades na hora de estudar (espaçar, misturar assuntos, testar-se) parecem atrapalhar, mas fazem lembrar mais depois.",
+    "exemplo": "Treinar exercícios de tipos misturados em vez de vinte iguais em sequência.",
+    "selo": "forte",
+    "seloNota": "Conceito de Robert Bjork, com muita evidência em laboratório e em sala."
+   },
+   {
+    "nome": "Sono e consolidação",
+    "explicacao": "Durante o sono o cérebro reorganiza e fixa o que foi aprendido no dia.",
+    "exemplo": "Estudar à noite e dormir bem rende mais do que virar a noite.",
+    "selo": "forte",
+    "seloNota": "Bem estabelecido; os mecanismos exatos ainda são pesquisados."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a revisão espaçada funciona",
+   "passos": [
+    "Cada memória enfraquece com o tempo, se não for usada.",
+    "Quando você precisa se esforçar para lembrar algo que está quase esquecido, a memória fica mais forte do que antes.",
+    "Se a revisão vem cedo demais, é fácil e fortalece pouco; se vem tarde demais, já esqueceu e precisa reaprender.",
+    "Logo, o melhor momento para revisar é quando você está quase esquecendo, e os intervalos podem ir aumentando a cada acerto."
+   ],
+   "fonte": "Ebbinghaus (1885); Cepeda e colegas (2006), revisão sobre prática espaçada."
+  },
+  "criticas": [
+   {
+    "quem": "Limites do laboratório",
+    "texto": "Muitos estudos usam listas de palavras e testes no mesmo dia. Em matérias complexas o efeito existe, mas costuma ser menor e depende de entender antes de memorizar."
+   },
+   {
+    "quem": "Memória não é gravação",
+    "texto": "Elizabeth Loftus mostrou que lembranças podem ser alteradas por perguntas e sugestões. Lembrar é reconstruir, por isso testemunhos podem errar com toda a sinceridade."
+   }
+  ],
+  "ligacao": "Saber como a memória funciona muda o jeito de estudar todas as outras matérias. Os cartões deste app seguem exatamente essas regras.",
+  "leia": "Fixe o conhecimento, de Peter Brown, Henry Roediger e Mark McDaniel (Penso).",
+  "cartoes": [
+   {
+    "id": "p.memoria-1",
+    "modulo": "aula:memoria",
+    "nivel": 1,
+    "frente": "O que é a curva do esquecimento?",
+    "verso": "A queda rápida do que lembramos nos primeiros dias depois de aprender, que fica mais lenta com o tempo (Ebbinghaus, 1885)."
+   },
+   {
+    "id": "p.memoria-2",
+    "modulo": "aula:memoria",
+    "nivel": 1,
+    "frente": "O que é o efeito de testagem?",
+    "verso": "Tentar lembrar sem olhar fixa mais do que reler."
+   },
+   {
+    "id": "p.memoria-3",
+    "modulo": "aula:memoria",
+    "nivel": 1,
+    "frente": "Para que serve a memória de trabalho?",
+    "verso": "Segurar poucas informações na atenção, agora. Ela enche rápido."
+   },
+   {
+    "id": "p.memoria-4",
+    "modulo": "aula:memoria",
+    "nivel": 2,
+    "frente": "Por que espaçar as revisões funciona?",
+    "verso": "Lembrar com esforço, quando está quase esquecendo, fortalece mais a memória."
+   },
+   {
+    "id": "p.memoria-5",
+    "modulo": "aula:memoria",
+    "nivel": 3,
+    "frente": "O que são dificuldades desejáveis?",
+    "verso": "Dificuldades na hora de estudar (espaçar, misturar, testar-se) que fazem lembrar mais depois. Conceito de Robert Bjork."
+   },
+   {
+    "id": "p.memoria-6",
+    "modulo": "aula:memoria",
+    "nivel": 4,
+    "frente": "O que Elizabeth Loftus mostrou sobre a memória?",
+    "verso": "Que lembranças podem ser alteradas por sugestão: lembrar é reconstruir, não reproduzir uma gravação."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "motivacao",
+  "nome": "Motivação",
+  "datas": "teoria da autodeterminação (Deci e Ryan, 1985) e outras",
+  "ano": 1985,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Por que fazemos o que fazemos? Durante muito tempo a resposta dominante foi a do behaviorismo: recompensas e punições. Funciona para muita coisa, mas não explica por que alguém estuda um assunto por puro interesse.",
+   "Em 1971, Edward Deci viu algo estranho: pessoas pagas para montar um quebra-cabeça interessante passavam menos tempo nele depois, quando o pagamento acabava, do que pessoas que nunca foram pagas. Com Richard Ryan, ele construiu a teoria da autodeterminação, publicada em 1985.",
+   "Outras linhas também ajudam: Albert Bandura estudou a autoeficácia (acreditar que consegue fazer), e Angela Duckworth popularizou a ideia de “garra”, que depois recebeu críticas."
+  ],
+  "pergunta": "Por que às vezes temos vontade de estudar e às vezes não, e o que dá para fazer com isso?",
+  "conceitos": [
+   {
+    "nome": "Motivação intrínseca e extrínseca",
+    "explicacao": "Intrínseca é fazer porque a atividade em si interessa. Extrínseca é fazer por algo de fora: nota, dinheiro, elogio, medo de punição.",
+    "exemplo": "Ler sobre história porque gosta, ou porque vai cair na prova.",
+    "selo": "forte",
+    "seloNota": "Distinção bem estabelecida; na vida real as duas se misturam."
+   },
+   {
+    "nome": "As três necessidades",
+    "explicacao": "Segundo Deci e Ryan, a motivação mais duradoura cresce quando sentimos autonomia (escolher), competência (sentir que avança) e vínculo (estar junto de alguém).",
+    "exemplo": "Um plano de estudo que você mesmo montou, com metas pequenas que você cumpre, e um amigo para conversar sobre o que aprendeu.",
+    "selo": "media",
+    "seloNota": "Muitos estudos apoiam; os efeitos variam entre culturas e situações."
+   },
+   {
+    "nome": "Autoeficácia",
+    "explicacao": "É a crença de que você consegue fazer uma tarefa específica. Ela cresce principalmente com experiências de sucesso, mesmo pequenas.",
+    "exemplo": "Acertar três exercícios fáceis antes de tentar um difícil.",
+    "selo": "forte",
+    "seloNota": "Conceito de Albert Bandura, com ampla evidência."
+   },
+   {
+    "nome": "Começar antes da vontade",
+    "explicacao": "Muitas vezes a vontade vem depois de começar, não antes. Um começo pequeno e marcado (quando, onde, o quê) vence a procrastinação melhor do que esperar inspiração.",
+    "exemplo": "“Quando eu terminar o almoço, abro o app e faço só as revisões.”",
+    "selo": "media",
+    "seloNota": "Intenções de implementação (Gollwitzer) têm boa evidência; o resto é prática comum."
+   },
+   {
+    "nome": "Garra",
+    "explicacao": "Persistência e paixão por metas de longo prazo, segundo Angela Duckworth.",
+    "exemplo": "Continuar estudando para o ENEM depois de um simulado ruim.",
+    "selo": "fraca",
+    "seloNota": "Análises posteriores mostraram que a garra prevê pouco além da conscienciosidade, um traço de personalidade já conhecido."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que prêmios podem minar o interesse",
+   "passos": [
+    "Quando fazemos algo por interesse, sentimos que a escolha é nossa.",
+    "Se passamos a receber um prêmio por isso, começamos a ver a atividade como meio para o prêmio.",
+    "A sensação de autonomia diminui, e com ela a motivação intrínseca.",
+    "Quando o prêmio some, sobra menos vontade do que antes. Por isso, elogiar o esforço e dar escolha costuma funcionar melhor do que só premiar."
+   ],
+   "fonte": "Deci, Koestner e Ryan (1999), meta-análise sobre recompensas e motivação intrínseca."
+  },
+  "criticas": [
+   {
+    "quem": "O efeito não é universal",
+    "texto": "Recompensas inesperadas ou ligadas à qualidade do trabalho nem sempre reduzem o interesse. Para tarefas chatas, prêmio pode ajudar a começar."
+   },
+   {
+    "quem": "Motivação não é tudo",
+    "texto": "Hábitos, ambiente e sono pesam muito. Esperar estar motivado para estudar costuma falhar; montar uma rotina simples é mais confiável."
+   }
+  ],
+  "ligacao": "Entender a própria motivação ajuda a montar um estudo que você consiga manter: escolher o que estudar, ver o progresso e ter alguém com quem dividir.",
+  "leia": "Por que fazemos o que fazemos, de Edward Deci e Richard Flaste (Negócio).",
+  "cartoes": [
+   {
+    "id": "p.motivacao-1",
+    "modulo": "aula:motivacao",
+    "nivel": 1,
+    "frente": "Diferença entre motivação intrínseca e extrínseca?",
+    "verso": "Intrínseca: pelo interesse na própria atividade. Extrínseca: por algo de fora, como nota ou prêmio."
+   },
+   {
+    "id": "p.motivacao-2",
+    "modulo": "aula:motivacao",
+    "nivel": 1,
+    "frente": "Quais as três necessidades da teoria da autodeterminação?",
+    "verso": "Autonomia, competência e vínculo."
+   },
+   {
+    "id": "p.motivacao-3",
+    "modulo": "aula:motivacao",
+    "nivel": 1,
+    "frente": "O que é autoeficácia?",
+    "verso": "A crença de que você consegue fazer uma tarefa específica (Bandura). Cresce com sucessos pequenos."
+   },
+   {
+    "id": "p.motivacao-4",
+    "modulo": "aula:motivacao",
+    "nivel": 2,
+    "frente": "O que Deci observou com o quebra-cabeça pago?",
+    "verso": "Quem foi pago passou menos tempo na atividade depois que o pagamento acabou."
+   },
+   {
+    "id": "p.motivacao-5",
+    "modulo": "aula:motivacao",
+    "nivel": 3,
+    "frente": "Por que a ideia de garra foi criticada?",
+    "verso": "Porque prevê pouco além da conscienciosidade, um traço de personalidade já conhecido."
+   },
+   {
+    "id": "p.motivacao-6",
+    "modulo": "aula:motivacao",
+    "nivel": 4,
+    "frente": "Por que esperar a vontade é uma estratégia fraca?",
+    "verso": "Porque a vontade muitas vezes vem depois de começar. Planos concretos e hábitos funcionam melhor."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "estresse",
+  "nome": "Ansiedade e estresse",
+  "datas": "de Selye (1936) a Lazarus (1984)",
+  "ano": 1936,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Em 1936, o médico Hans Selye descreveu como o corpo reage a ameaças: alarme, resistência e, se durar demais, esgotamento. Popularizou a palavra estresse.",
+   "Nos anos 1980, Richard Lazarus e Susan Folkman mostraram que o estresse depende também de como avaliamos a situação: é uma ameaça? eu dou conta? A mesma prova pode ser desafio para um e ameaça para outro.",
+   "Ansiedade é a reação a uma ameaça que ainda não aconteceu. Em dose moderada ajuda a se preparar. Quando é intensa, constante e atrapalha a vida, pode ser um transtorno, que tem tratamento."
+  ],
+  "pergunta": "Ansiedade é sempre ruim? Quando o estresse ajuda e quando atrapalha?",
+  "conceitos": [
+   {
+    "nome": "Resposta de luta ou fuga",
+    "explicacao": "Diante de uma ameaça, o corpo libera adrenalina e cortisol: o coração acelera, a respiração fica rápida, os músculos se preparam.",
+    "exemplo": "O coração disparado antes de falar em público.",
+    "selo": "forte",
+    "seloNota": "Fisiologia bem conhecida."
+   },
+   {
+    "nome": "Estresse agudo e crônico",
+    "explicacao": "Estresse curto pode melhorar o desempenho. Estresse que dura semanas ou meses prejudica o sono, a memória, a imunidade e o humor.",
+    "exemplo": "Nervosismo na hora da prova, comparado a meses de pressão sem descanso.",
+    "selo": "forte",
+    "seloNota": "Ampla evidência; Robert Sapolsky resume bem em Por que as zebras não têm úlceras."
+   },
+   {
+    "nome": "Avaliação",
+    "explicacao": "Segundo Lazarus, sentimos estresse quando julgamos que a exigência é maior do que os recursos que temos. Mudar a avaliação muda a reação.",
+    "exemplo": "Ver o simulado como treino, não como sentença.",
+    "selo": "media",
+    "seloNota": "Modelo muito usado; medir “avaliação” é difícil."
+   },
+   {
+    "nome": "Reinterpretar a ansiedade",
+    "explicacao": "Tratar o corpo agitado como energia para a tarefa, e não como sinal de fracasso, pode melhorar o desempenho em provas.",
+    "exemplo": "Dizer a si mesmo “estou animado” em vez de tentar se acalmar à força.",
+    "selo": "fraca",
+    "seloNota": "Estudos promissores (Jamieson, Brooks), mas com amostras pequenas e replicações irregulares."
+   },
+   {
+    "nome": "Respiração lenta",
+    "explicacao": "Expirar devagar ativa o sistema que acalma o corpo. É uma ferramenta simples para o momento de pico.",
+    "exemplo": "Inspirar em 4 tempos e soltar o ar em 6, por um ou dois minutos.",
+    "selo": "media",
+    "seloNota": "Há evidência de efeito no curto prazo; não substitui tratamento."
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o estresse crônico atrapalha o estudo",
+   "passos": [
+    "O cortisol ajuda numa emergência curta, mobilizando energia.",
+    "Quando fica alto por muito tempo, afeta o sono e o funcionamento do hipocampo, região ligada à memória.",
+    "Dormindo mal e com a memória prejudicada, a pessoa aprende menos e tende a se preocupar mais.",
+    "Por isso, descanso, sono e pausas não são tempo perdido: fazem parte de aprender."
+   ],
+   "fonte": "Sapolsky, Por que as zebras não têm úlceras; McEwen (1998), sobre carga alostática."
+  },
+  "criticas": [
+   {
+    "quem": "Nem todo nervosismo é transtorno",
+    "texto": "Ficar ansioso antes do ENEM é normal. Transtorno é quando a ansiedade é intensa, frequente e atrapalha a vida por semanas."
+   },
+   {
+    "quem": "Técnicas não substituem ajuda",
+    "texto": "Respiração e reinterpretação ajudam no momento. Se a ansiedade não passa, o caminho é procurar um profissional ou a rede pública (UBS, CAPS)."
+   }
+  ],
+  "ligacao": "Aprender a ler o próprio corpo na hora da pressão é útil na prova, no trabalho e nas relações.",
+  "leia": "Por que as zebras não têm úlceras, de Robert Sapolsky (Francis).",
+  "cartoes": [
+   {
+    "id": "p.estresse-1",
+    "modulo": "aula:estresse",
+    "nivel": 1,
+    "frente": "O que é a resposta de luta ou fuga?",
+    "verso": "A reação do corpo a uma ameaça: adrenalina, coração acelerado, músculos prontos."
+   },
+   {
+    "id": "p.estresse-2",
+    "modulo": "aula:estresse",
+    "nivel": 1,
+    "frente": "Diferença entre estresse agudo e crônico?",
+    "verso": "Agudo é curto e pode ajudar; crônico dura semanas ou meses e prejudica sono, memória e saúde."
+   },
+   {
+    "id": "p.estresse-3",
+    "modulo": "aula:estresse",
+    "nivel": 1,
+    "frente": "O que Lazarus acrescentou à ideia de estresse?",
+    "verso": "Que ele depende da avaliação: a exigência parece maior do que os meus recursos?"
+   },
+   {
+    "id": "p.estresse-4",
+    "modulo": "aula:estresse",
+    "nivel": 2,
+    "frente": "Uma técnica simples para o pico de ansiedade?",
+    "verso": "Respiração lenta, com a expiração mais longa que a inspiração."
+   },
+   {
+    "id": "p.estresse-5",
+    "modulo": "aula:estresse",
+    "nivel": 3,
+    "frente": "Por que o estresse crônico atrapalha o estudo?",
+    "verso": "Prejudica o sono e o hipocampo, ligado à memória."
+   },
+   {
+    "id": "p.estresse-6",
+    "modulo": "aula:estresse",
+    "nivel": 4,
+    "frente": "Quando a ansiedade pode ser um transtorno?",
+    "verso": "Quando é intensa, frequente e atrapalha a vida por semanas. Tem tratamento."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
+  "id": "saude-mental",
+  "nome": "Saúde mental",
+  "datas": "da terapia cognitiva de Aaron Beck (1960) ao cuidado de hoje",
+  "ano": 1960,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+   "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Reforma Psiquiátrica (Lei 10.216, de 2001) trocou os manicômios por uma rede de cuidado na comunidade, com os CAPS.",
+   "Nos anos 1960, o psiquiatra americano Aaron Beck percebeu que pessoas deprimidas tinham pensamentos automáticos negativos e distorcidos sobre si, o mundo e o futuro. Criou a terapia cognitiva, que ensina a identificar e testar esses pensamentos.",
+   "Hoje se entende a saúde mental como um contínuo, influenciado por biologia, história de vida, relações e condições sociais como pobreza e violência."
+  ],
+  "pergunta": "O que é ter saúde mental, e o que fazer quando ela vai mal?",
+  "conceitos": [
+   {
+    "nome": "Contínuo da saúde mental",
+    "explicacao": "Saúde mental não é tudo ou nada. Todo mundo passa por fases melhores e piores, e não é preciso ter um transtorno para cuidar dela.",
+    "exemplo": "Uma semana difícil depois de uma briga não é depressão, mas merece atenção.",
+    "selo": "media",
+    "seloNota": "Modelo aceito na saúde pública (OMS); as fronteiras exatas são debatidas."
+   },
+   {
+    "nome": "Pensamentos automáticos",
+    "explicacao": "Pensamentos rápidos que aparecem sozinhos e parecem verdade, como “eu sempre estrago tudo”. Na terapia cognitiva, você aprende a examiná-los.",
+    "exemplo": "Depois de errar uma questão, pensar “nunca vou passar no ENEM”.",
+    "selo": "forte",
+    "seloNota": "Base da terapia cognitivo-comportamental, uma das mais testadas."
+   },
+   {
+    "nome": "Distorções cognitivas",
+    "explicacao": "Padrões de pensamento que deformam a realidade: tudo-ou-nada, catastrofização, ler pensamentos, generalizar.",
+    "exemplo": "Um amigo não respondeu: “ele me odeia” (ler pensamentos).",
+    "selo": "media",
+    "seloNota": "Úteis na prática clínica; a lista varia entre autores."
+   },
+   {
+    "nome": "Depressão",
+    "explicacao": "Mais do que tristeza: perda de interesse, cansaço, mudanças no sono e no apetite, sensação de inutilidade, por pelo menos duas semanas.",
+    "exemplo": "Deixar de gostar até das coisas que antes davam prazer.",
+    "selo": "forte",
+    "seloNota": "Critérios clínicos bem definidos; as causas são múltiplas."
+   },
+   {
+    "nome": "Pedir ajuda",
+    "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou ligar para o CVV (188, gratuito, 24 horas) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
+    "exemplo": "Contar a um amigo que está mal em vez de esconder.",
+    "selo": "forte",
+    "seloNota": "Tratamentos para depressão e ansiedade têm eficácia comprovada em estudos controlados."
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a terapia cognitiva funciona",
+   "passos": [
+    "Não são só os fatos que nos afetam, mas também como interpretamos esses fatos.",
+    "Quando estamos mal, interpretamos de forma mais negativa e distorcida, o que piora o humor.",
+    "Se aprendemos a notar esses pensamentos e testar se são verdadeiros, eles perdem força.",
+    "Com o humor menos pesado, fica mais fácil agir, e agir traz experiências que corrigem as crenças negativas."
+   ],
+   "fonte": "Beck, Terapia cognitiva da depressão (1979); meta-análises de Cuijpers e colegas."
+  },
+  "criticas": [
+   {
+    "quem": "Não é só pensamento",
+    "texto": "Críticos lembram que pobreza, violência e falta de apoio causam sofrimento real. Mudar pensamentos não resolve condições sociais, e o cuidado precisa olhar para as duas coisas."
+   },
+   {
+    "quem": "Cuidado com o autodiagnóstico",
+    "texto": "Vídeos e testes da internet ajudam a dar nome ao que se sente, mas não substituem uma avaliação profissional."
+   }
+  ],
+  "ligacao": "Cuidar da cabeça é parte de estudar bem. Em crise, procure alguém: CVV 188, UBS, CAPS ou SAMU 192.",
+  "leia": "A mente vencendo o humor, de Dennis Greenberger e Christine Padesky (Artmed).",
+  "cartoes": [
+   {
+    "id": "p.saude-mental-1",
+    "modulo": "aula:saude-mental",
+    "nivel": 1,
+    "frente": "O que são pensamentos automáticos?",
+    "verso": "Pensamentos rápidos que surgem sozinhos e parecem verdade, como “eu sempre estrago tudo”."
+   },
+   {
+    "id": "p.saude-mental-2",
+    "modulo": "aula:saude-mental",
+    "nivel": 1,
+    "frente": "Cite duas distorções cognitivas.",
+    "verso": "Tudo-ou-nada, catastrofização, ler pensamentos, generalização."
+   },
+   {
+    "id": "p.saude-mental-3",
+    "modulo": "aula:saude-mental",
+    "nivel": 1,
+    "frente": "O que diferencia depressão de tristeza?",
+    "verso": "Perda de interesse, cansaço, mudanças de sono e apetite, por pelo menos duas semanas."
+   },
+   {
+    "id": "p.saude-mental-4",
+    "modulo": "aula:saude-mental",
+    "nivel": 2,
+    "frente": "Quem criou a terapia cognitiva?",
+    "verso": "Aaron Beck, nos anos 1960."
+   },
+   {
+    "id": "p.saude-mental-5",
+    "modulo": "aula:saude-mental",
+    "nivel": 3,
+    "frente": "O que foi a Reforma Psiquiátrica no Brasil?",
+    "verso": "A troca dos manicômios por cuidado na comunidade, como os CAPS (Lei 10.216, de 2001)."
+   },
+   {
+    "id": "p.saude-mental-6",
+    "modulo": "aula:saude-mental",
+    "nivel": 4,
+    "frente": "Qual a crítica social à terapia cognitiva?",
+    "verso": "Mudar pensamentos não resolve pobreza e violência, que também causam sofrimento."
+   }
+  ],
+  "area": "psicologia"
+ },
+ {
   "id": "marx",
   "nome": "Karl Marx",
   "datas": "1818–1883",

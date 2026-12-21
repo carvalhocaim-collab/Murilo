@@ -54,8 +54,10 @@ export type Aula = {
   datas: string;
   /** ano de nascimento (negativo = antes de Cristo), usado na linha do tempo */
   ano: number;
-  /** id da ficha do pensador na Biblioteca */
+  /** id da ficha do pensador na Biblioteca ("" nas aulas de tema) */
   ficha: string;
+  /** aula de um tema (como Era Vargas ou Memória), não de um pensador */
+  tema?: boolean;
   contexto: string[];
   pergunta: string;
   /** selo: o quanto a ideia se sustenta hoje (por enquanto, só nas aulas de Psicologia) */

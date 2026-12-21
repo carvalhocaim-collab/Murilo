@@ -164,7 +164,7 @@ export function AulaTela({ id }: { id: string }) {
       {abriu && (
         <>
           <section aria-labelledby="vida">
-            <h2 id="vida" className="titulo-secao">Quem foi e em que mundo viveu</h2>
+            <h2 id="vida" className="titulo-secao">{a.tema ? "O contexto" : "Quem foi e em que mundo viveu"}</h2>
             {a.contexto.map((p, i) => (
               <p key={i} className="texto-leitura">{p}</p>
             ))}
@@ -201,7 +201,7 @@ export function AulaTela({ id }: { id: string }) {
           </section>
 
           <section aria-labelledby="criticas">
-            <h2 id="criticas" className="titulo-secao">Críticas que recebeu</h2>
+            <h2 id="criticas" className="titulo-secao">{a.tema ? "Debates e cuidados" : "Críticas que recebeu"}</h2>
             {a.criticas.map((c) => (
               <div key={c.quem} className="cuidado critica-aula">
                 <strong>{c.quem}.</strong> {c.texto}
@@ -217,7 +217,7 @@ export function AulaTela({ id }: { id: string }) {
           )}
 
           <section className="painel painel-faixa">
-            <span className="sobretitulo">Ligação com o Rascunho</span>
+            <span className="sobretitulo">{a.tema ? "Para a sua vida" : "Ligação com o Rascunho"}</span>
             <p className="texto-leitura">{a.ligacao}</p>
             <p className="texto-leitura">
               <strong>Para ler depois:</strong> {a.leia}{' '}
