@@ -1,0 +1,85 @@
+{
+  "id": "brasil-colonia",
+  "nome": "Brasil Colônia: açúcar, ouro e escravidão",
+  "datas": "1500–1822",
+  "ano": 1500,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
+    "A partir de 1530, Portugal ocupou o território com capitanias hereditárias e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
+    "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,8 milhões de africanos escravizados desembarcaram no Brasil até 1850, o maior número das Américas."
+  ],
+  "pergunta": "Como a colonização montou as bases de desigualdade que o Brasil ainda carrega?",
+  "conceitos": [
+    {
+      "nome": "Pacto colonial",
+      "explicacao": "A colônia existia para gerar lucro à metrópole: só podia comerciar com Portugal, vendendo matérias-primas e comprando produtos de lá.",
+      "exemplo": "O açúcar saía para a Europa; tecidos e ferramentas vinham de Portugal."
+    },
+    {
+      "nome": "Plantation",
+      "explicacao": "Grande propriedade, um só produto para exportação e trabalho escravizado. Foi o modelo do engenho de açúcar e, depois, do café.",
+      "exemplo": "O engenho, com a casa-grande do senhor e a senzala dos escravizados."
+    },
+    {
+      "nome": "Tráfico atlântico",
+      "explicacao": "O comércio de pessoas da África para as Américas. Era um negócio lucrativo que ligava Brasil, Portugal e reinos africanos.",
+      "exemplo": "Navios saíam do Rio e de Salvador para Angola e a Costa da Mina."
+    },
+    {
+      "nome": "Resistência",
+      "explicacao": "Indígenas e africanos resistiram de muitas formas: fugas, revoltas, quilombos, preservação de línguas e religiões.",
+      "exemplo": "Palmares, em Alagoas, durou quase um século e teve Zumbi como líder."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a escravidão marcou o país depois do fim da colônia",
+    "passos": [
+      "A economia colonial dependia do trabalho escravizado em quase tudo: campo, cidade, casa.",
+      "Isso fez da posse de pessoas um sinal de riqueza e do trabalho manual algo desvalorizado.",
+      "Quando a escravidão acabou (1888), não houve terra, escola nem indenização para os libertos.",
+      "A desigualdade entre brancos e negros, e o preconceito contra o trabalho manual, atravessaram a República."
+    ],
+    "fonte": "Boris Fausto, História do Brasil; Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia."
+  },
+  "criticas": [
+    {
+      "quem": "Visão de “colonização amena”",
+      "texto": "Durante muito tempo se contou que a escravidão no Brasil foi mais branda que em outros lugares (ideia ligada a leituras de Gilberto Freyre). Historiadores mostraram a violência sistemática e a alta mortalidade."
+    },
+    {
+      "quem": "Indígenas como protagonistas",
+      "texto": "Pesquisas recentes (John Monteiro, Negros da terra) mostram que a escravização indígena foi central em São Paulo e que os povos indígenas não foram só vítimas passivas."
+    }
+  ],
+  "ligacao": "Entender a colônia explica muito do Brasil de hoje: concentração de terra, racismo e cidades desiguais. É um dos temas que mais caem no ENEM.",
+  "leia": "Brasil: uma biografia, de Lilia Schwarcz e Heloisa Starling (Companhia das Letras).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que era o pacto colonial?",
+      "verso": "A colônia só podia comerciar com a metrópole, vendendo matérias-primas e comprando produtos dela."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as três marcas da plantation?",
+      "verso": "Latifúndio, monocultura para exportação e trabalho escravizado."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi Palmares?",
+      "verso": "O maior quilombo da colônia, em Alagoas, que resistiu por quase um século, com Zumbi como líder."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a mineração mudou na colônia no século XVIII?",
+      "verso": "Deslocou o centro para o Sudeste, fez crescer cidades e levou a capital para o Rio (1763)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a ideia de escravidão “branda” foi criticada?",
+      "verso": "Porque historiadores mostraram a violência sistemática e a alta mortalidade dos escravizados."
+    }
+  ]
+}

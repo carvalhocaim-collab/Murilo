@@ -1,0 +1,85 @@
+{
+  "id": "cultura",
+  "nome": "Cultura, etnocentrismo e indústria cultural",
+  "datas": "tema clássico",
+  "ano": 1944,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Para a antropologia, cultura é tudo o que um grupo aprende e transmite: língua, crenças, costumes, comida, técnicas. Não existe ser humano sem cultura.",
+    "Durante muito tempo os europeus julgaram outros povos como “atrasados”. Antropólogos como Franz Boas e Claude Lévi-Strauss criticaram esse etnocentrismo e defenderam o relativismo cultural.",
+    "Em 1944, Theodor Adorno e Max Horkheimer, da Escola de Frankfurt, criaram o conceito de indústria cultural: filmes, músicas e programas feitos em série, como mercadorias, para entreter e vender."
+  ],
+  "pergunta": "Existe cultura superior? E quem decide o que consumimos?",
+  "conceitos": [
+    {
+      "nome": "Etnocentrismo",
+      "explicacao": "Julgar outras culturas a partir da própria, tomando-a como a certa ou superior.",
+      "exemplo": "Chamar a comida ou a religião de outro povo de “estranha” ou “primitiva”."
+    },
+    {
+      "nome": "Relativismo cultural",
+      "explicacao": "Entender cada cultura dentro do seu contexto antes de julgá-la.",
+      "exemplo": "Entender por que um ritual indígena tem sentido para aquele povo."
+    },
+    {
+      "nome": "Indústria cultural",
+      "explicacao": "Produção de cultura em série, como mercadoria, padronizada para vender e entreter.",
+      "exemplo": "Músicas feitas com fórmula para virar sucesso rápido."
+    },
+    {
+      "nome": "Diversidade e identidade",
+      "explicacao": "Culturas mudam e se misturam. No Brasil, matrizes indígenas, africanas e europeias formaram práticas novas.",
+      "exemplo": "O samba, a capoeira, o carnaval."
+    }
+  ],
+  "argumento": {
+    "titulo": "O limite do relativismo",
+    "passos": [
+      "O relativismo ajuda a evitar o preconceito e entender o outro.",
+      "Mas, levado ao extremo, impediria criticar qualquer prática, inclusive violências.",
+      "Por isso muitos autores defendem combinar respeito à diversidade com direitos humanos básicos.",
+      "A pergunta passa a ser: essa crítica protege pessoas ou só impõe o meu costume?"
+    ],
+    "fonte": "Roberto DaMatta, Relativizando; Declaração Universal dos Direitos Humanos (1948)."
+  },
+  "criticas": [
+    {
+      "quem": "Pessimismo de Frankfurt",
+      "texto": "Críticos dizem que Adorno subestimou o público: as pessoas reinterpretam o que consomem, e a cultura de massa também cria arte e resistência."
+    },
+    {
+      "quem": "Cultura não é fixa",
+      "texto": "Falar de “cultura pura” é um erro: toda cultura se transforma no contato com outras."
+    }
+  ],
+  "ligacao": "Olhar a cultura assim ajuda a conviver com quem é diferente e a perceber como o algoritmo e o mercado escolhem o que chega até você.",
+  "leia": "Relativizando: uma introdução à antropologia social, de Roberto DaMatta (Rocco).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é etnocentrismo?",
+      "verso": "Julgar outras culturas pela própria, como se ela fosse a certa."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é relativismo cultural?",
+      "verso": "Entender cada cultura dentro do seu contexto antes de julgá-la."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quem criou o conceito de indústria cultural?",
+      "verso": "Adorno e Horkheimer, da Escola de Frankfurt, em 1944."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual o limite do relativismo?",
+      "verso": "Levado ao extremo, impediria criticar violências; por isso se combina com direitos humanos."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica ao pessimismo de Adorno?",
+      "verso": "O público reinterpreta o que consome, e a cultura de massa também cria arte e resistência."
+    }
+  ]
+}

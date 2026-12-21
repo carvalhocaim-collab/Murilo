@@ -1,0 +1,85 @@
+{
+  "id": "brasil-imperio",
+  "nome": "Independência, Império e abolição",
+  "datas": "1808–1889",
+  "ano": 1808,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Brasil virou sede do Império português.",
+    "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e a unidade do território, com uma elite agrária no comando. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
+    "O Segundo Reinado (1840–1889), de D. Pedro II, teve o café como base econômica. A pressão inglesa, as revoltas de escravizados e o movimento abolicionista levaram a leis graduais até a Lei Áurea, em 13 de maio de 1888. No ano seguinte caiu a monarquia."
+  ],
+  "pergunta": "Por que a independência do Brasil mudou tão pouco a estrutura social?",
+  "conceitos": [
+    {
+      "nome": "Independência conservadora",
+      "explicacao": "A separação de Portugal foi conduzida pela elite e pelo próprio herdeiro do trono, para manter a ordem, a escravidão e a grande propriedade.",
+      "exemplo": "O imperador era português, filho do rei de Portugal."
+    },
+    {
+      "nome": "Poder Moderador",
+      "explicacao": "Quarto poder da Constituição de 1824, exclusivo do imperador, acima do Legislativo, Executivo e Judiciário.",
+      "exemplo": "O imperador podia dissolver a Câmara e nomear ministros."
+    },
+    {
+      "nome": "Leis abolicionistas graduais",
+      "explicacao": "Antes da Lei Áurea vieram o fim do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
+      "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam sob tutela do senhor até os 21 anos."
+    },
+    {
+      "nome": "Lei de Terras (1850)",
+      "explicacao": "Só se podia ter terra comprando. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
+      "exemplo": "Imigrantes e ex-escravizados chegavam sem conseguir comprar terra."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a abolição sem reforma manteve a desigualdade",
+    "passos": [
+      "A Lei Áurea acabou com a escravidão em duas linhas, sem nenhuma medida para os libertos.",
+      "A Lei de Terras de 1850 já tinha fechado o acesso à terra para quem não tinha dinheiro.",
+      "O Estado incentivou a imigração europeia para substituir a mão de obra, inclusive com a ideia racista de “branquear” o país.",
+      "Os libertos ficaram sem terra, sem escola e disputando os piores trabalhos: a base da desigualdade racial brasileira."
+    ],
+    "fonte": "Emília Viotti da Costa, Da senzala à colônia; Boris Fausto, História do Brasil."
+  },
+  "criticas": [
+    {
+      "quem": "A abolição não foi dádiva",
+      "texto": "A versão escolar antiga dava todo o mérito à princesa Isabel. Historiadores mostram o papel das fugas em massa, dos quilombos e de abolicionistas negros como Luís Gama, André Rebouças e José do Patrocínio."
+    },
+    {
+      "quem": "Independência não foi só no Rio",
+      "texto": "Houve guerras de independência, como na Bahia, onde a luta só terminou em 2 de julho de 1823, com participação popular."
+    }
+  ],
+  "ligacao": "A forma como o Brasil fez a independência e a abolição explica por que direitos chegaram tarde para a maioria.",
+  "leia": "Da senzala à colônia, de Emília Viotti da Costa (Unesp).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Por que a independência é chamada de conservadora?",
+      "verso": "Foi feita pela elite e pelo herdeiro do trono, mantendo monarquia, escravidão e latifúndio."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que era o Poder Moderador?",
+      "verso": "Um quarto poder, do imperador, acima dos outros três (Constituição de 1824)."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais leis vieram antes da Lei Áurea?",
+      "verso": "Eusébio de Queirós (1850), Ventre Livre (1871) e Sexagenários (1885)."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que fez a Lei de Terras de 1850?",
+      "verso": "Só permitiu ter terra comprando, o que excluiu libertos e pobres."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a abolição “sem reforma” é criticada?",
+      "verso": "Porque deixou os libertos sem terra, escola ou indenização, base da desigualdade racial."
+    }
+  ]
+}

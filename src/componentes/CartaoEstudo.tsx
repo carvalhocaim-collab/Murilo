@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { aulaDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { MODULO_PSI, NIVEIS_PSI } from '../dados/psicologiaRelacoes';
 import { MODULO_CAP } from '../dados/capacidades';
+import { ehDeLicao, ehEscuta, ehFraseMinha, falaDoCartao, linguaDoCartao, linguaPorId } from '../dados/linguas';
+import { BotaoOuvir } from './Ouvir';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
@@ -63,6 +65,8 @@ export function CartaoEstudo({
   const pais = paisDoCartao(cartao);
   const pessoa = pessoaDoCartao(cartao);
   const modulo = moduloPorId.get(cartao.modulo);
+  const lingua = linguaPorId.get(linguaDoCartao(cartao.id)!);
+  const fala = lingua && falaDoCartao(cartao.id);
   const origem = aula
     ? `Aula · ${aula.nome}`
     : pais
@@ -77,8 +81,10 @@ export function CartaoEstudo({
             ? 'Psicologia das relações'
             : cartao.modulo === MODULO_CAP
               ? 'Capacidades'
-              : '';
-  const deClaude = !!(aula || pais || pessoa || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_CAP);
+              : lingua
+                ? `Línguas · ${lingua.nome}`
+                : '';
+  const deClaude = !!(aula || pais || pessoa || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_CAP || (lingua && !ehFraseMinha(cartao.id)));
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {
@@ -95,11 +101,12 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_CAP ? 'Português · ortografia' : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
+        {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_CAP ? 'Português · ortografia' : lingua ? (ehFraseMinha(cartao.id) ? 'Frase que você guardou' : ehEscuta(cartao.id) ? 'Escuta' : ehDeLicao(cartao.id) ? 'Gramática' : 'Frase do baralho') : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
       </h2>
+      {lingua && fala && ehEscuta(cartao.id) && <BotaoOuvir texto={fala} lang={lingua.voz} rotulo="Ouvir (pode repetir)" />}
       {perguntaARevisar(cartao) && (
         <p className="aviso-pequeno">
           {deClaude ? 'Escrito pelo Claude, ainda a revisar.' : 'Pergunta escrita a partir da trilha, ainda a revisar.'}
@@ -167,8 +174,9 @@ export function CartaoEstudo({
               </p>
             </div>
             <div>
-              <h3 className="sobretitulo">{aula ? 'Referência da aula' : pais || pessoa ? 'Referência' : 'Referência da trilha'}</h3>
-              <p className="texto-leitura pre">{cartao.verso}</p>
+              <h3 className="sobretitulo">{aula ? 'Referência da aula' : pais || pessoa || lingua ? 'Referência' : 'Referência da trilha'}</h3>
+              <p className="texto-leitura pre" lang={lingua?.id}>{cartao.verso}</p>
+              {lingua && fala && <BotaoOuvir texto={fala} lang={lingua.voz} />}
             </div>
           </div>
           {confianca === 3 && (

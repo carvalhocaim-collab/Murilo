@@ -4,9 +4,16 @@ import { areas } from '../src/conteudo/biblioteca';
 import { filaRevisoes, novoEstado } from '../src/dados/srs';
 
 describe('aulas dos pensadores', () => {
-  it('tem as 10 aulas de Filosofia em ordem cronológica', () => {
+  it('aulas de tema não têm ficha e têm pergunta e cartões', () => {
+    for (const a of aulas.filter((x) => x.tema)) {
+      expect(a.ficha).toBe('');
+      expect(a.cartoes.length).toBeGreaterThanOrEqual(4);
+    }
+  });
+
+  it('tem as aulas de Filosofia em ordem cronológica', () => {
     const f = aulas.filter((a) => a.area === 'filosofia');
-    expect(f).toHaveLength(10);
+    expect(f.length).toBeGreaterThanOrEqual(10);
     expect(f.map((a) => a.ano)).toEqual([...f.map((a) => a.ano)].sort((x, y) => x - y));
   });
 
@@ -17,7 +24,7 @@ describe('aulas dos pensadores', () => {
 
   it('cada aula aponta para uma ficha que existe na Biblioteca', () => {
     const fichas = new Set(areas.flatMap((a) => a.pensadores.map((p) => p.id)));
-    for (const a of aulas) expect(fichas.has(a.ficha), a.id).toBe(true);
+    for (const a of aulas) if (!a.tema) expect(fichas.has(a.ficha), a.id).toBe(true);
   });
 
   it('cartões das aulas têm ids únicos, entram no mapa geral e não contam no templo', () => {

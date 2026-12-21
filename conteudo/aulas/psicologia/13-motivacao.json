@@ -1,0 +1,105 @@
+{
+  "id": "motivacao",
+  "nome": "Motivação",
+  "datas": "teoria da autodeterminação (Deci e Ryan, 1985) e outras",
+  "ano": 1985,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Por que fazemos o que fazemos? Durante muito tempo a resposta dominante foi a do behaviorismo: recompensas e punições. Funciona para muita coisa, mas não explica por que alguém estuda um assunto por puro interesse.",
+    "Em 1971, Edward Deci viu algo estranho: pessoas pagas para montar um quebra-cabeça interessante passavam menos tempo nele depois, quando o pagamento acabava, do que pessoas que nunca foram pagas. Com Richard Ryan, ele construiu a teoria da autodeterminação, publicada em 1985.",
+    "Outras linhas também ajudam: Albert Bandura estudou a autoeficácia (acreditar que consegue fazer), e Angela Duckworth popularizou a ideia de “garra”, que depois recebeu críticas."
+  ],
+  "pergunta": "Por que às vezes temos vontade de estudar e às vezes não, e o que dá para fazer com isso?",
+  "conceitos": [
+    {
+      "nome": "Motivação intrínseca e extrínseca",
+      "explicacao": "Intrínseca é fazer porque a atividade em si interessa. Extrínseca é fazer por algo de fora: nota, dinheiro, elogio, medo de punição.",
+      "exemplo": "Ler sobre história porque gosta, ou porque vai cair na prova.",
+      "selo": "forte",
+      "seloNota": "Distinção bem estabelecida; na vida real as duas se misturam."
+    },
+    {
+      "nome": "As três necessidades",
+      "explicacao": "Segundo Deci e Ryan, a motivação mais duradoura cresce quando sentimos autonomia (escolher), competência (sentir que avança) e vínculo (estar junto de alguém).",
+      "exemplo": "Um plano de estudo que você mesmo montou, com metas pequenas que você cumpre, e um amigo para conversar sobre o que aprendeu.",
+      "selo": "media",
+      "seloNota": "Muitos estudos apoiam; os efeitos variam entre culturas e situações."
+    },
+    {
+      "nome": "Autoeficácia",
+      "explicacao": "É a crença de que você consegue fazer uma tarefa específica. Ela cresce principalmente com experiências de sucesso, mesmo pequenas.",
+      "exemplo": "Acertar três exercícios fáceis antes de tentar um difícil.",
+      "selo": "forte",
+      "seloNota": "Conceito de Albert Bandura, com ampla evidência."
+    },
+    {
+      "nome": "Começar antes da vontade",
+      "explicacao": "Muitas vezes a vontade vem depois de começar, não antes. Um começo pequeno e marcado (quando, onde, o quê) vence a procrastinação melhor do que esperar inspiração.",
+      "exemplo": "“Quando eu terminar o almoço, abro o app e faço só as revisões.”",
+      "selo": "media",
+      "seloNota": "Intenções de implementação (Gollwitzer) têm boa evidência; o resto é prática comum."
+    },
+    {
+      "nome": "Garra",
+      "explicacao": "Persistência e paixão por metas de longo prazo, segundo Angela Duckworth.",
+      "exemplo": "Continuar estudando para o ENEM depois de um simulado ruim.",
+      "selo": "fraca",
+      "seloNota": "Análises posteriores mostraram que a garra prevê pouco além da conscienciosidade, um traço de personalidade já conhecido."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que prêmios podem minar o interesse",
+    "passos": [
+      "Quando fazemos algo por interesse, sentimos que a escolha é nossa.",
+      "Se passamos a receber um prêmio por isso, começamos a ver a atividade como meio para o prêmio.",
+      "A sensação de autonomia diminui, e com ela a motivação intrínseca.",
+      "Quando o prêmio some, sobra menos vontade do que antes. Por isso, elogiar o esforço e dar escolha costuma funcionar melhor do que só premiar."
+    ],
+    "fonte": "Deci, Koestner e Ryan (1999), meta-análise sobre recompensas e motivação intrínseca."
+  },
+  "criticas": [
+    {
+      "quem": "O efeito não é universal",
+      "texto": "Recompensas inesperadas ou ligadas à qualidade do trabalho nem sempre reduzem o interesse. Para tarefas chatas, prêmio pode ajudar a começar."
+    },
+    {
+      "quem": "Motivação não é tudo",
+      "texto": "Hábitos, ambiente e sono pesam muito. Esperar estar motivado para estudar costuma falhar; montar uma rotina simples é mais confiável."
+    }
+  ],
+  "ligacao": "Entender a própria motivação ajuda a montar um estudo que você consiga manter: escolher o que estudar, ver o progresso e ter alguém com quem dividir.",
+  "leia": "Por que fazemos o que fazemos, de Edward Deci e Richard Flaste (Negócio).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Diferença entre motivação intrínseca e extrínseca?",
+      "verso": "Intrínseca: pelo interesse na própria atividade. Extrínseca: por algo de fora, como nota ou prêmio."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as três necessidades da teoria da autodeterminação?",
+      "verso": "Autonomia, competência e vínculo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é autoeficácia?",
+      "verso": "A crença de que você consegue fazer uma tarefa específica (Bandura). Cresce com sucessos pequenos."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que Deci observou com o quebra-cabeça pago?",
+      "verso": "Quem foi pago passou menos tempo na atividade depois que o pagamento acabou."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que a ideia de garra foi criticada?",
+      "verso": "Porque prevê pouco além da conscienciosidade, um traço de personalidade já conhecido."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que esperar a vontade é uma estratégia fraca?",
+      "verso": "Porque a vontade muitas vezes vem depois de começar. Planos concretos e hábitos funcionam melhor."
+    }
+  ]
+}

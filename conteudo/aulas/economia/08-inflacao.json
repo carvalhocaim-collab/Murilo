@@ -1,0 +1,85 @@
+{
+  "id": "inflacao-plano-real",
+  "nome": "Inflação e o Plano Real",
+  "datas": "1994",
+  "ano": 1994,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Inflação é o aumento geral dos preços. Entre 1980 e 1994, o Brasil viveu hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
+    "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989) e Collor (1990), que confiscou poupanças. Em 1994, no governo Itamar Franco, com Fernando Henrique Cardoso no Ministério da Fazenda, veio o Plano Real.",
+    "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação despencou e se manteve controlada, em geral, nas décadas seguintes."
+  ],
+  "pergunta": "Por que os preços sobem, e por que a inflação machuca mais os pobres?",
+  "conceitos": [
+    {
+      "nome": "Inflação",
+      "explicacao": "Aumento contínuo e generalizado dos preços, que reduz o poder de compra do dinheiro.",
+      "exemplo": "Com a mesma nota de 100 reais, você compra menos do que no ano passado."
+    },
+    {
+      "nome": "Causas da inflação",
+      "explicacao": "Demanda maior que a produção, aumento de custos (petróleo, câmbio), excesso de moeda e expectativas de que os preços vão subir.",
+      "exemplo": "Se todos acham que os preços vão subir, remarcam antes, e eles sobem."
+    },
+    {
+      "nome": "Juros e Banco Central",
+      "explicacao": "Para segurar a inflação, o Banco Central sobe a taxa básica de juros (Selic). Crédito mais caro reduz o consumo e a pressão nos preços.",
+      "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro."
+    },
+    {
+      "nome": "Indexação",
+      "explicacao": "Corrigir preços e salários automaticamente pela inflação passada. Protege no curto prazo, mas faz a inflação se perpetuar.",
+      "exemplo": "Nos anos 1980, aluguéis e salários reajustados todo mês."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a inflação é um imposto sobre os pobres",
+    "passos": [
+      "Quem é rico guarda dinheiro em aplicações que rendem acima da inflação.",
+      "Quem é pobre recebe salário em dinheiro e gasta quase tudo em comida e contas.",
+      "Enquanto o salário não é reajustado, os preços sobem e o poder de compra cai a cada dia.",
+      "Por isso controlar a inflação, como fez o Plano Real, teve efeito grande na renda dos mais pobres."
+    ],
+    "fonte": "Banco Central do Brasil, O que é inflação; Gustavo Franco, O Plano Real e outros ensaios."
+  },
+  "criticas": [
+    {
+      "quem": "Custos do controle",
+      "texto": "Para manter a inflação baixa, o Brasil teve por anos juros muito altos, o que encarece a dívida pública e freia o crescimento."
+    },
+    {
+      "quem": "Inflação de quem?",
+      "texto": "O índice oficial (IPCA) é uma média; a inflação de alimentos pode pesar muito mais para famílias pobres."
+    }
+  ],
+  "ligacao": "Entender inflação e juros ajuda a decidir quando comprar parcelado, quando guardar e por que os preços mudam.",
+  "leia": "Saga brasileira, de Miriam Leitão (Record).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é inflação?",
+      "verso": "Aumento contínuo e geral dos preços, que reduz o poder de compra."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como o Banco Central combate a inflação?",
+      "verso": "Subindo a taxa básica de juros (Selic)."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quando o real foi lançado?",
+      "verso": "Em 1º de julho de 1994."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que foi a URV?",
+      "verso": "Unidade de transição do Plano Real que alinhou preços e salários antes da nova moeda."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a inflação pesa mais para os pobres?",
+      "verso": "Recebem em dinheiro, gastam quase tudo e não têm aplicações que protejam o valor."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "constituicao-1988",
+  "nome": "A Constituição de 1988 e os três poderes",
+  "datas": "1988",
+  "ano": 1988,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Depois de 21 anos de ditadura, uma Assembleia Nacional Constituinte trabalhou de 1987 a 1988, recebendo milhares de propostas de cidadãos e movimentos. Ulysses Guimarães a chamou de Constituição Cidadã.",
+    "Ela define o Brasil como uma república federativa, presidencialista, com três poderes independentes e harmônicos: Legislativo, Executivo e Judiciário, ideia que vem de Montesquieu (O espírito das leis, 1748).",
+    "Garantiu direitos fundamentais e sociais, criou o SUS, reconheceu terras indígenas e quilombolas, tornou o racismo crime inafiançável e deu ao Ministério Público um papel forte de fiscalização."
+  ],
+  "pergunta": "Quem manda no Brasil, e quem controla quem manda?",
+  "conceitos": [
+    {
+      "nome": "Separação dos poderes",
+      "explicacao": "Legislativo faz as leis, Executivo governa e executa, Judiciário julga. Cada um limita os outros (freios e contrapesos).",
+      "exemplo": "O presidente pode vetar uma lei; o Congresso pode derrubar o veto; o STF pode declarar a lei inconstitucional."
+    },
+    {
+      "nome": "Federalismo",
+      "explicacao": "Poder dividido entre União, estados, Distrito Federal e municípios, cada um com suas competências.",
+      "exemplo": "A escola de ensino fundamental costuma ser municipal; a de ensino médio, estadual."
+    },
+    {
+      "nome": "Direitos fundamentais",
+      "explicacao": "Direitos que o Estado deve respeitar e garantir: vida, liberdade, igualdade, expressão, e direitos sociais como saúde e educação.",
+      "exemplo": "Artigo 5º: “todos são iguais perante a lei”."
+    },
+    {
+      "nome": "Cláusulas pétreas",
+      "explicacao": "Partes da Constituição que não podem ser abolidas nem por emenda: forma federativa, voto direto, separação dos poderes e direitos individuais.",
+      "exemplo": "Nenhuma emenda pode acabar com o voto secreto."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que dividir o poder",
+    "passos": [
+      "Quem tem todo o poder tende a abusar dele, como mostra a história.",
+      "Se o poder é dividido entre órgãos diferentes, cada um pode barrar o abuso do outro.",
+      "Isso exige que nenhum poder domine os demais e que haja eleições, imprensa livre e tribunais independentes.",
+      "Por isso a separação dos poderes é cláusula pétrea: protege a própria democracia."
+    ],
+    "fonte": "Montesquieu, O espírito das leis (1748); Constituição Federal de 1988, artigos 2º e 60."
+  },
+  "criticas": [
+    {
+      "quem": "Constituição longa demais?",
+      "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (já são mais de 130)."
+    },
+    {
+      "quem": "Direito no papel",
+      "texto": "Muitos direitos sociais ainda não chegaram de fato à população, o que mostra a distância entre a lei e a realidade."
+    }
+  ],
+  "ligacao": "Votar, reclamar de um serviço público ou defender um direito começa por saber como o Estado está organizado.",
+  "leia": "Constituição Federal de 1988 (texto oficial no site do Planalto), artigos 1º a 17.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Quais os três poderes e suas funções?",
+      "verso": "Legislativo faz leis, Executivo governa, Judiciário julga."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são freios e contrapesos?",
+      "verso": "Mecanismos pelos quais cada poder limita os outros."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são cláusulas pétreas?",
+      "verso": "Partes da Constituição que não podem ser abolidas por emenda."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quem formulou a separação dos poderes?",
+      "verso": "Montesquieu, em O espírito das leis (1748)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+      "verso": "Pela ampla participação popular e pelos direitos que garantiu."
+    }
+  ]
+}

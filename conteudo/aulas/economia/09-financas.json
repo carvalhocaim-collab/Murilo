@@ -1,0 +1,85 @@
+{
+  "id": "financas-pessoais",
+  "nome": "Dinheiro na vida real: orçamento, juros e crédito",
+  "datas": "tema atual",
+  "ano": 2000,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "No Brasil, a maior parte das famílias tem alguma dívida, e uma parte grande delas está com contas atrasadas, segundo pesquisas mensais da Confederação Nacional do Comércio. O cartão de crédito é a dívida mais comum.",
+    "Os juros do rotativo do cartão e do cheque especial estão entre os mais altos do mundo, e podem passar de 300% ao ano. Uma dívida pequena pode virar uma bola de neve em poucos meses.",
+    "Economistas comportamentais como Richard Thaler (Nobel de 2017) mostram que erros com dinheiro não são só falta de informação: viés do presente, contas mentais e excesso de confiança também pesam."
+  ],
+  "pergunta": "Como fazer o dinheiro render mais do que some?",
+  "conceitos": [
+    {
+      "nome": "Orçamento",
+      "explicacao": "Anotar o que entra e o que sai, por categoria, para decidir em vez de só reagir.",
+      "exemplo": "Uma regra comum: separar necessidades, desejos e reserva."
+    },
+    {
+      "nome": "Juros compostos",
+      "explicacao": "Juros sobre juros. Trabalham a seu favor na poupança e contra você na dívida.",
+      "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês vira mais de 3.800 reais em um ano."
+    },
+    {
+      "nome": "Reserva de emergência",
+      "explicacao": "Dinheiro guardado em aplicação segura e com resgate rápido, para imprevistos, evitando dívidas caras.",
+      "exemplo": "Alguns meses de gastos básicos guardados."
+    },
+    {
+      "nome": "Viés do presente",
+      "explicacao": "Tendência a valorizar demais o agora e de menos o futuro.",
+      "exemplo": "Comprar parcelado hoje sem pensar nas parcelas dos próximos meses."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a dívida do cartão é tão perigosa",
+    "passos": [
+      "Se você paga só o mínimo da fatura, o resto entra no crédito rotativo.",
+      "Os juros do rotativo são altíssimos e compostos: incidem sobre o saldo que já tinha juros.",
+      "Em poucos meses, os juros podem ser maiores do que a compra original.",
+      "Por isso a regra é pagar a fatura inteira; se não der, trocar a dívida cara por uma mais barata e cortar gastos."
+    ],
+    "fonte": "Banco Central do Brasil, Caderno de Educação Financeira; Thaler e Sunstein, Nudge."
+  },
+  "criticas": [
+    {
+      "quem": "Não é só disciplina",
+      "texto": "Quem ganha pouco tem menos margem para errar. Educação financeira ajuda, mas não substitui renda suficiente."
+    },
+    {
+      "quem": "Cuidado com promessas",
+      "texto": "Ganhos rápidos e garantidos costumam ser golpe ou pirâmide. Retorno alto vem com risco alto."
+    }
+  ],
+  "ligacao": "Estas contas aparecem em questões de matemática do ENEM e em decisões que você vai tomar logo, com o primeiro salário.",
+  "leia": "Caderno de Educação Financeira, do Banco Central (gratuito no site do BC).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que são juros compostos?",
+      "verso": "Juros sobre juros: o valor cresce cada vez mais rápido."
+    },
+    {
+      "nivel": 1,
+      "frente": "Para que serve a reserva de emergência?",
+      "verso": "Cobrir imprevistos sem entrar em dívidas caras."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é viés do presente?",
+      "verso": "Valorizar demais o agora e de menos o futuro."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que pagar só o mínimo do cartão é perigoso?",
+      "verso": "O resto entra no rotativo, com juros altíssimos e compostos."
+    },
+    {
+      "nivel": 4,
+      "frente": "Educação financeira resolve tudo?",
+      "verso": "Não: ajuda, mas não substitui renda suficiente."
+    }
+  ]
+}

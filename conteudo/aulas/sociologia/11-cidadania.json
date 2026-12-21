@@ -1,0 +1,85 @@
+{
+  "id": "cidadania-movimentos",
+  "nome": "Cidadania e movimentos sociais",
+  "datas": "de Marshall (1950) aos movimentos de hoje",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Em 1950, o sociólogo inglês T. H. Marshall descreveu a cidadania como um conjunto de direitos conquistados em etapas: civis (liberdade, propriedade), políticos (votar e ser votado) e sociais (educação, saúde, previdência).",
+    "O historiador José Murilo de Carvalho mostrou que no Brasil a ordem foi outra: direitos sociais vieram com Vargas, antes de direitos políticos e civis estáveis, o que marcou a nossa relação com o Estado.",
+    "Movimentos sociais são ações coletivas organizadas para mudar a sociedade: operário, feminista, negro, indígena, LGBTQIA+, sem-terra, ambientalista."
+  ],
+  "pergunta": "O que é ser cidadão, e como os direitos são conquistados?",
+  "conceitos": [
+    {
+      "nome": "Direitos civis, políticos e sociais",
+      "explicacao": "As três dimensões da cidadania segundo Marshall.",
+      "exemplo": "Liberdade de expressão (civil), voto (político), SUS e escola pública (social)."
+    },
+    {
+      "nome": "Estadania",
+      "explicacao": "Termo de José Murilo de Carvalho para a cidadania que vem de cima, do Estado, e não da organização dos cidadãos.",
+      "exemplo": "Direitos trabalhistas “concedidos” por Vargas."
+    },
+    {
+      "nome": "Movimentos sociais",
+      "explicacao": "Ações coletivas, com identidade e objetivos comuns, para mudar leis, costumes ou a distribuição de recursos.",
+      "exemplo": "O movimento negro conquistou a lei que criminaliza o racismo (Lei Caó, 1989)."
+    },
+    {
+      "nome": "Constituição Cidadã",
+      "explicacao": "A Constituição de 1988 ampliou direitos e foi escrita com forte participação de movimentos sociais.",
+      "exemplo": "Reconhecimento das terras indígenas e criação do SUS."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que direitos precisam de movimento",
+    "passos": [
+      "Leis não surgem sozinhas: alguém precisa transformar um problema em pauta pública.",
+      "Movimentos sociais fazem isso, organizando pessoas, pressionando e propondo.",
+      "Quando conquistado, um direito ainda precisa ser garantido na prática.",
+      "Por isso a cidadania é processo contínuo, não algo que se ganha de uma vez."
+    ],
+    "fonte": "T. H. Marshall, Cidadania, classe social e status; José Murilo de Carvalho, Cidadania no Brasil: o longo caminho."
+  },
+  "criticas": [
+    {
+      "quem": "Modelo inglês",
+      "texto": "O próprio esquema de Marshall descreve a Inglaterra; outros países, como o Brasil, seguiram caminhos diferentes."
+    },
+    {
+      "quem": "Novos direitos",
+      "texto": "Hoje se fala em direitos difusos, como meio ambiente equilibrado e proteção de dados, que não cabem bem nas três dimensões."
+    }
+  ],
+  "ligacao": "Saber quais são os seus direitos, e como eles foram conquistados, é a base para a redação do ENEM e para a vida.",
+  "leia": "Cidadania no Brasil: o longo caminho, de José Murilo de Carvalho (Civilização Brasileira).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Quais as três dimensões da cidadania para Marshall?",
+      "verso": "Direitos civis, políticos e sociais."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é estadania?",
+      "verso": "Cidadania que vem de cima, do Estado, e não da organização dos cidadãos (José Murilo de Carvalho)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é um movimento social?",
+      "verso": "Ação coletiva organizada com identidade e objetivos comuns para mudar a sociedade."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
+      "verso": "Ampliou direitos e teve forte participação popular."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a ordem dos direitos no Brasil, segundo José Murilo?",
+      "verso": "Sociais primeiro (Vargas), antes de direitos políticos e civis estáveis."
+    }
+  ]
+}

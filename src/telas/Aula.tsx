@@ -1,3 +1,4 @@
+import { Retrato, pessoaDoRetrato, retratoDaAula } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
@@ -101,6 +102,7 @@ function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean 
   return (
     <a href={`#/aula/${a.id}`} className="marco">
       <span className="marco-ano">{ano(a.ano)}</span>
+      <Retrato chave={retratoDaAula(a)} nome={a.nome} tamanho="pequeno" />
       <span className="marco-corpo">
         <strong>{a.nome}</strong>
         <span className="marco-pergunta">{a.pergunta}</span>
@@ -129,6 +131,7 @@ export function AulaTela({ id }: { id: string }) {
     <div className="pagina estreita">
       <a href={`#/aulas/${a.area}`} className="voltar">‹ Linha do tempo</a>
       <header className="cabeca-pagina">
+        <Retrato chave={retratoDaAula(a)} nome={a.tema ? (pessoaDoRetrato(retratoDaAula(a)) ?? a.nome) : a.nome} />
         <span className="sobretitulo">
           Aula {pos + 1} de {lista.length} · {area?.nome ?? a.area}
         </span>
@@ -164,7 +167,7 @@ export function AulaTela({ id }: { id: string }) {
       {abriu && (
         <>
           <section aria-labelledby="vida">
-            <h2 id="vida" className="titulo-secao">Quem foi e em que mundo viveu</h2>
+            <h2 id="vida" className="titulo-secao">{a.tema ? "O contexto" : "Quem foi e em que mundo viveu"}</h2>
             {a.contexto.map((p, i) => (
               <p key={i} className="texto-leitura">{p}</p>
             ))}
@@ -201,7 +204,7 @@ export function AulaTela({ id }: { id: string }) {
           </section>
 
           <section aria-labelledby="criticas">
-            <h2 id="criticas" className="titulo-secao">Críticas que recebeu</h2>
+            <h2 id="criticas" className="titulo-secao">{a.tema ? "Debates e cuidados" : "Críticas que recebeu"}</h2>
             {a.criticas.map((c) => (
               <div key={c.quem} className="cuidado critica-aula">
                 <strong>{c.quem}.</strong> {c.texto}
@@ -217,7 +220,7 @@ export function AulaTela({ id }: { id: string }) {
           )}
 
           <section className="painel painel-faixa">
-            <span className="sobretitulo">Ligação com o Rascunho</span>
+            <span className="sobretitulo">{a.tema ? "Para a sua vida" : "Ligação com o Rascunho"}</span>
             <p className="texto-leitura">{a.ligacao}</p>
             <p className="texto-leitura">
               <strong>Para ler depois:</strong> {a.leia}{' '}

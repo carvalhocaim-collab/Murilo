@@ -1,3 +1,4 @@
+import { Retrato } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { AvisoConferido } from '../componentes/AvisoConferido';
 import { useState } from 'react';
@@ -52,6 +53,7 @@ export function PersonagemTela({ id }: { id?: string }) {
     <div className="pagina estreita">
       <a href="#/personagens" className="voltar">‹ Pessoas da história</a>
       <header className="cabeca-pagina">
+        <Retrato chave={`pessoa-${p.id}`} nome={p.nome} />
         <span className="sobretitulo">{p.vida}</span>
         <h1>{p.nome}</h1>
         <p className="subtitulo">{p.papel}</p>

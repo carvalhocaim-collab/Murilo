@@ -1,0 +1,85 @@
+{
+  "id": "pre-socraticos",
+  "nome": "Os pré-socráticos e os sofistas",
+  "datas": "séculos VI e V a.C.",
+  "ano": -600,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Na Grécia do século VI a.C., em cidades da costa da atual Turquia como Mileto, pensadores começaram a explicar a natureza sem recorrer aos mitos. Tales disse que a origem de tudo (a arché) era a água.",
+    "Heráclito afirmou que tudo muda (“ninguém se banha duas vezes no mesmo rio”); Parmênides respondeu que a mudança é ilusão e que o ser é uno e imóvel. Demócrito propôs que tudo é feito de átomos.",
+    "No século V a.C., em Atenas, os sofistas, como Protágoras e Górgias, ensinavam retórica a quem pagasse. Protágoras disse que “o homem é a medida de todas as coisas”. Sócrates e Platão os criticaram por trocar a verdade pela persuasão."
+  ],
+  "pergunta": "Como a filosofia nasceu, e qual a diferença entre explicar pelo mito e pela razão?",
+  "conceitos": [
+    {
+      "nome": "Passagem do mito ao logos",
+      "explicacao": "Explicar o mundo por causas naturais e argumentos que podem ser discutidos, e não por histórias de deuses.",
+      "exemplo": "Dizer que o raio vem de algo na natureza, e não da raiva de Zeus."
+    },
+    {
+      "nome": "Arché",
+      "explicacao": "O princípio de que tudo é feito. Cada pré-socrático propôs um: água, ar, fogo, átomos.",
+      "exemplo": "Para Anaxímenes, o ar; para Heráclito, o fogo."
+    },
+    {
+      "nome": "Devir e ser",
+      "explicacao": "Heráclito: tudo flui, a realidade é mudança. Parmênides: o ser é, e a mudança é aparência.",
+      "exemplo": "O rio que nunca é o mesmo, para Heráclito."
+    },
+    {
+      "nome": "Relativismo sofista",
+      "explicacao": "A ideia de que a verdade depende de quem julga, e que o importante é saber convencer.",
+      "exemplo": "“O homem é a medida de todas as coisas” (Protágoras)."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o mito deu lugar à razão",
+    "passos": [
+      "As cidades gregas tinham assembleias onde se discutia em público.",
+      "Comércio e viagens punham os gregos em contato com outros povos e outros mitos.",
+      "Diante de mitos diferentes, ficava a pergunta: qual explicação é a certa?",
+      "A resposta foi buscar explicações que pudessem ser examinadas por qualquer um com argumentos: a filosofia."
+    ],
+    "fonte": "Jean-Pierre Vernant, As origens do pensamento grego; Marilena Chaui, Convite à filosofia."
+  },
+  "criticas": [
+    {
+      "quem": "“Milagre grego”?",
+      "texto": "Historiadores lembram que a filosofia grega deve muito à matemática e à astronomia da Babilônia e do Egito; não nasceu do nada."
+    },
+    {
+      "quem": "Mito não é bobagem",
+      "texto": "O mito também organiza o mundo e dá sentido; razão e mito convivem até hoje."
+    }
+  ],
+  "ligacao": "A pergunta de Heráclito sobre mudança e permanência cabe em qualquer vida: o que em você é o mesmo e o que muda?",
+  "leia": "Convite à filosofia, de Marilena Chaui (Ática), unidade sobre o nascimento da filosofia.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é a passagem do mito ao logos?",
+      "verso": "Explicar o mundo por causas naturais e argumentos, não por histórias de deuses."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é arché?",
+      "verso": "O princípio de que tudo é feito, para os pré-socráticos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Heráclito e Parmênides discordavam?",
+      "verso": "Heráclito: tudo muda. Parmênides: o ser é imóvel e a mudança é aparência."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que disse Protágoras?",
+      "verso": "Que o homem é a medida de todas as coisas (relativismo)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que se critica a ideia de “milagre grego”?",
+      "verso": "Porque a filosofia grega deve muito a saberes da Babilônia e do Egito."
+    }
+  ]
+}

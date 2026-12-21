@@ -1,0 +1,85 @@
+{
+  "id": "revolucoes-guerras",
+  "nome": "Revoluções, guerras mundiais e Guerra Fria",
+  "datas": "1789–1991",
+  "ano": 1789,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "A Revolução Francesa (1789) derrubou o Antigo Regime e espalhou as ideias de liberdade, igualdade e direitos do cidadão. A Revolução Industrial, começada na Inglaterra no século XVIII, mudou o trabalho, as cidades e a relação com a natureza.",
+    "O século XX teve duas guerras mundiais (1914–1918 e 1939–1945). A segunda incluiu o Holocausto, o assassinato de cerca de 6 milhões de judeus pelo regime nazista, além de ciganos, pessoas com deficiência e outros grupos.",
+    "Depois de 1945, EUA (capitalismo) e URSS (socialismo) disputaram influência sem guerra direta entre eles: a Guerra Fria. Ela terminou com a queda do Muro de Berlim (1989) e o fim da URSS (1991)."
+  ],
+  "pergunta": "Como as revoluções e guerras dos séculos XIX e XX moldaram o mundo de hoje?",
+  "conceitos": [
+    {
+      "nome": "Revolução Francesa",
+      "explicacao": "Fim dos privilégios da nobreza e do clero, Declaração dos Direitos do Homem e do Cidadão (1789), ideia de nação e de cidadania.",
+      "exemplo": "O lema “Liberdade, Igualdade, Fraternidade”."
+    },
+    {
+      "nome": "Revolução Industrial",
+      "explicacao": "Máquinas, fábricas e energia do carvão aumentaram a produção e criaram a classe operária, com jornadas longas e trabalho infantil.",
+      "exemplo": "Tecelagens em Manchester no início do século XIX."
+    },
+    {
+      "nome": "Totalitarismo",
+      "explicacao": "Regimes que tentam controlar toda a vida da sociedade, com partido único, propaganda, terror e culto ao líder.",
+      "exemplo": "Nazismo na Alemanha, fascismo na Itália, stalinismo na URSS."
+    },
+    {
+      "nome": "Guerra Fria",
+      "explicacao": "Disputa entre EUA e URSS por áreas de influência, corrida armamentista e espacial, guerras em outros países.",
+      "exemplo": "Guerra da Coreia, Guerra do Vietnã, Crise dos Mísseis em Cuba (1962)."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a Guerra Fria influenciou o Brasil",
+    "passos": [
+      "Na Guerra Fria, cada lado queria aliados na América Latina.",
+      "Depois da Revolução Cubana (1959), os EUA temiam outros governos de esquerda no continente.",
+      "Com isso, apoiaram golpes militares, inclusive o de 1964 no Brasil, em nome do combate ao comunismo.",
+      "Assim, um conflito global ajuda a explicar a ditadura brasileira e outras na região."
+    ],
+    "fonte": "Eric Hobsbawm, Era dos extremos; documentos do Departamento de Estado dos EUA (Operação Brother Sam)."
+  },
+  "criticas": [
+    {
+      "quem": "Eurocentrismo",
+      "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), a primeira república fundada por ex-escravizados, e as lutas de independência na África e na Ásia."
+    },
+    {
+      "quem": "“Fim da história”?",
+      "texto": "Após 1991, Francis Fukuyama disse que a democracia liberal tinha vencido de vez. Conflitos posteriores mostraram que a disputa política continua."
+    }
+  ],
+  "ligacao": "Estes acontecimentos estão em quase toda prova de Ciências Humanas, e explicam fronteiras, direitos e conflitos de hoje.",
+  "leia": "Era dos extremos, de Eric Hobsbawm (Companhia das Letras).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Quais ideias a Revolução Francesa espalhou?",
+      "verso": "Liberdade, igualdade, direitos do cidadão, fim dos privilégios de nobreza e clero."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é totalitarismo?",
+      "verso": "Regime que busca controlar toda a vida social, com partido único, propaganda, terror e culto ao líder."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi a Guerra Fria?",
+      "verso": "A disputa entre EUA e URSS entre 1947 e 1991, sem guerra direta entre os dois."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que foi o Holocausto?",
+      "verso": "O assassinato de cerca de 6 milhões de judeus e de outros grupos pelo regime nazista."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que a Revolução Haitiana importa?",
+      "verso": "Foi a primeira república fundada por ex-escravizados, e mostra uma história além da Europa."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "energia",
+  "nome": "Energia e matriz energética",
+  "datas": "tema atual",
+  "ano": 1950,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "Toda atividade humana usa energia: transporte, indústria, comida, celular. A forma como um país produz energia chama-se matriz energética.",
+    "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar.",
+    "Toda fonte tem custos: hidrelétricas alagam áreas e deslocam populações, como em Belo Monte; usinas nucleares geram lixo radioativo; eólicas e solares dependem de vento e sol."
+  ],
+  "pergunta": "De onde vem a energia que usamos, e qual o custo de cada fonte?",
+  "conceitos": [
+    {
+      "nome": "Renovável e não renovável",
+      "explicacao": "Renováveis se repõem na natureza (sol, vento, água, biomassa). Não renováveis se esgotam (petróleo, carvão, gás, urânio).",
+      "exemplo": "Etanol (renovável) e gasolina (não renovável)."
+    },
+    {
+      "nome": "Matriz energética e matriz elétrica",
+      "explicacao": "A energética inclui toda a energia (transporte, indústria). A elétrica é só a eletricidade.",
+      "exemplo": "No Brasil, a matriz elétrica é muito mais renovável que a energética, por causa dos combustíveis nos transportes."
+    },
+    {
+      "nome": "Conservação de energia",
+      "explicacao": "Energia não se cria nem se destrói: se transforma de uma forma em outra.",
+      "exemplo": "Na hidrelétrica, energia potencial da água vira energia cinética e depois elétrica."
+    },
+    {
+      "nome": "Eficiência",
+      "explicacao": "Parte da energia sempre se perde como calor. Usar com eficiência é uma das formas mais baratas de reduzir emissões.",
+      "exemplo": "Lâmpadas de LED gastam bem menos que as incandescentes para a mesma luz."
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que não existe energia sem impacto",
+    "passos": [
+      "Toda transformação de energia exige construir algo e ocupar algum espaço.",
+      "Fósseis emitem CO₂; hidrelétricas alagam florestas e terras indígenas; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
+      "Por isso a escolha não é entre fontes “limpas” e “sujas”, mas entre impactos diferentes.",
+      "Um bom plano combina fontes, reduz desperdício e ouve quem é afetado."
+    ],
+    "fonte": "Empresa de Pesquisa Energética, Balanço Energético Nacional."
+  },
+  "criticas": [
+    {
+      "quem": "Belo Monte",
+      "texto": "A usina no Pará gera energia renovável, mas foi criticada por impactos sobre povos indígenas e ribeirinhos e pelo rio Xingu."
+    },
+    {
+      "quem": "Transição justa",
+      "texto": "A troca de fontes fósseis afeta empregos e regiões inteiras; planejar essa transição é tema de debate."
+    }
+  ],
+  "ligacao": "Energia aparece em física, química, geografia e na redação, quase sempre ligada a meio ambiente.",
+  "leia": "Balanço Energético Nacional, resumo da Empresa de Pesquisa Energética (gratuito).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Diferença entre fonte renovável e não renovável?",
+      "verso": "Renováveis se repõem na natureza; não renováveis se esgotam."
+    },
+    {
+      "nivel": 1,
+      "frente": "Diferença entre matriz energética e elétrica?",
+      "verso": "Energética é toda a energia; elétrica é só a eletricidade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diz a conservação de energia?",
+      "verso": "Energia não se cria nem se destrói, só se transforma."
+    },
+    {
+      "nivel": 2,
+      "frente": "Por que a matriz elétrica brasileira é renovável?",
+      "verso": "Pelas hidrelétricas, além de eólica, solar e biomassa."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual o impacto de uma hidrelétrica?",
+      "verso": "Alaga áreas, desloca populações e afeta rios, como em Belo Monte."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "descartes",
+  "nome": "René Descartes e a dúvida metódica",
+  "datas": "1596–1650",
+  "ano": 1596,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Criou o plano cartesiano, que você usa nos gráficos.",
+    "Viveu num tempo de crise das certezas: a astronomia de Copérnico e Galileu derrubava o que se ensinava havia séculos. Descartes quis encontrar uma base que ninguém pudesse duvidar.",
+    "Em Meditações (1641), decidiu duvidar de tudo o que pudesse ser posto em dúvida, até achar algo certo. Morreu em 1650 em Estocolmo, para onde tinha ido dar aulas à rainha Cristina da Suécia."
+  ],
+  "pergunta": "Existe alguma coisa de que não se possa duvidar?",
+  "conceitos": [
+    {
+      "nome": "Dúvida metódica",
+      "explicacao": "Duvidar de propósito de tudo o que não for absolutamente certo, para ver o que sobra.",
+      "exemplo": "Os sentidos às vezes enganam; posso estar sonhando; um gênio maligno poderia me enganar até na matemática."
+    },
+    {
+      "nome": "Cogito",
+      "explicacao": "“Penso, logo existo.” Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
+      "exemplo": "Mesmo que tudo seja sonho, existe alguém sonhando."
+    },
+    {
+      "nome": "Racionalismo",
+      "explicacao": "A razão, e não os sentidos, é a fonte segura do conhecimento.",
+      "exemplo": "Verdades matemáticas que não dependem de observação."
+    },
+    {
+      "nome": "Dualismo",
+      "explicacao": "Mente (coisa que pensa) e corpo (coisa extensa) são substâncias diferentes.",
+      "exemplo": "O problema de como uma decisão da mente move o braço."
+    }
+  ],
+  "argumento": {
+    "titulo": "O argumento do cogito",
+    "passos": [
+      "Posso duvidar dos sentidos, do mundo e até do meu corpo.",
+      "Mas, ao duvidar, estou pensando.",
+      "Se estou pensando, eu, que penso, existo.",
+      "Logo, “eu existo” é a primeira certeza, que resiste a qualquer dúvida."
+    ],
+    "fonte": "Descartes, Meditações sobre filosofia primeira (1641), segunda meditação."
+  },
+  "criticas": [
+    {
+      "quem": "Empiristas",
+      "texto": "Locke e Hume responderam que todo conhecimento começa pela experiência dos sentidos, não por ideias inatas."
+    },
+    {
+      "quem": "Problema mente-corpo",
+      "texto": "Elisabeth da Boêmia perguntou a Descartes, em cartas, como algo imaterial move o corpo. A pergunta segue aberta na filosofia e na neurociência."
+    }
+  ],
+  "ligacao": "Duvidar com método é a base do pensamento crítico: perguntar como eu sei o que acho que sei.",
+  "leia": "Discurso do método, de René Descartes (Martins Fontes), curto e acessível.",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é a dúvida metódica?",
+      "verso": "Duvidar de tudo o que não é absolutamente certo para encontrar uma base segura."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa “penso, logo existo”?",
+      "verso": "Quem duvida está pensando, e para pensar precisa existir."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é racionalismo?",
+      "verso": "A ideia de que a razão, e não os sentidos, é a fonte segura do conhecimento."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é o dualismo cartesiano?",
+      "verso": "A separação entre mente (coisa que pensa) e corpo (coisa extensa)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a pergunta de Elisabeth da Boêmia a Descartes?",
+      "verso": "Como algo imaterial, a mente, pode mover o corpo."
+    }
+  ]
+}

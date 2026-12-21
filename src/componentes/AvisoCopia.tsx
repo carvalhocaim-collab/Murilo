@@ -7,18 +7,14 @@ export function AvisoCopia() {
   const [fechado, setFechado] = useState(false);
   if (fechado || (dias !== null && dias < DIAS_PARA_AVISAR)) return null;
   return (
-    <section className="painel aviso-copia" role="status">
-      <p>
-        <strong>{dias === null ? 'Você ainda não guardou nenhuma cópia.' : `Faz ${dias} dias desde a última cópia.`}</strong>{' '}
-        Seus estudos e fichas ficam só neste aparelho. Uma cópia no Drive ou no WhatsApp protege tudo se o celular quebrar ou for trocado.
-      </p>
-      <div className="acoes">
-        <button type="button" className="botao" onClick={async () => { if ((await guardarCopia()) !== 'cancelada') setDias(diasSemCopia()); }}>
-          Guardar cópia agora
-        </button>
-        <button type="button" className="link-botao" onClick={() => setFechado(true)}>Depois</button>
-        <a href="#/ajustes">Cópia automática</a>
-      </div>
-    </section>
+    <p className="aviso-copia" role="status">
+      <span>{dias === null ? 'Seus estudos ainda não têm cópia de segurança.' : `Última cópia há ${dias} dias.`}</span>
+      <button type="button" className="link-botao" onClick={async () => { if ((await guardarCopia()) !== 'cancelada') setDias(diasSemCopia()); }}>
+        Guardar cópia
+      </button>
+      <button type="button" className="link-botao discreto" onClick={() => setFechado(true)} aria-label="Lembrar depois">
+        Depois
+      </button>
+    </p>
   );
 }

@@ -1,0 +1,85 @@
+{
+  "id": "democracia",
+  "nome": "Democracia: o que é e como pode morrer",
+  "datas": "da Grécia ao século XXI",
+  "ano": -508,
+  "ficha": "",
+  "tema": true,
+  "contexto": [
+    "A democracia nasceu em Atenas, por volta de 508 a.C., com as reformas de Clístenes: os cidadãos votavam diretamente nas leis. Mas mulheres, estrangeiros e escravizados não eram cidadãos.",
+    "A democracia moderna é representativa: elegemos quem decide por nós. Ela foi se ampliando aos poucos, com o voto feminino (no Brasil, em 1932), o voto dos analfabetos (1985) e o voto aos 16 anos (1988).",
+    "Em Como as democracias morrem (2018), Steven Levitsky e Daniel Ziblatt mostram que hoje democracias costumam cair por dentro, pelas mãos de governantes eleitos que vão enfraquecendo as instituições."
+  ],
+  "pergunta": "O que faz uma democracia ser uma democracia, e o que a ameaça?",
+  "conceitos": [
+    {
+      "nome": "Democracia direta e representativa",
+      "explicacao": "Na direta, os cidadãos decidem eles mesmos. Na representativa, elegem representantes. Plebiscitos e referendos misturam as duas.",
+      "exemplo": "O plebiscito de 1993 sobre monarquia ou república."
+    },
+    {
+      "nome": "Estado de direito",
+      "explicacao": "Todos, inclusive governantes, obedecem às leis, e há tribunais independentes para garantir isso.",
+      "exemplo": "Um presidente também pode ser processado."
+    },
+    {
+      "nome": "Pluralismo",
+      "explicacao": "Convivência de partidos, ideias e grupos diferentes, com direito de oposição.",
+      "exemplo": "Imprensa crítica ao governo funcionando livremente."
+    },
+    {
+      "nome": "Erosão democrática",
+      "explicacao": "Enfraquecimento gradual da democracia por dentro: ataques à imprensa e ao Judiciário, mudança de regras eleitorais, perseguição à oposição.",
+      "exemplo": "Governos que enchem a corte suprema de aliados para não serem controlados."
+    }
+  ],
+  "argumento": {
+    "titulo": "Como democracias morrem hoje",
+    "passos": [
+      "Antes, democracias caíam por golpes militares abertos.",
+      "Hoje é mais comum um líder eleito usar as próprias leis para concentrar poder.",
+      "Cada passo parece legal e pequeno, por isso muita gente não percebe.",
+      "As defesas são normas de tolerância mútua e autocontenção, instituições fortes e cidadãos atentos."
+    ],
+    "fonte": "Steven Levitsky e Daniel Ziblatt, Como as democracias morrem (Zahar, 2018)."
+  },
+  "criticas": [
+    {
+      "quem": "Democracia só eleitoral?",
+      "texto": "Eleições são necessárias, mas não bastam: sem direitos, imprensa livre e Estado de direito, o voto vira fachada."
+    },
+    {
+      "quem": "Crítica de Rousseau à representação",
+      "texto": "Rousseau dizia que o povo inglês só era livre no dia da eleição. A crítica alimenta propostas de mais participação direta."
+    }
+  ],
+  "ligacao": "A democracia depende também de cidadãos que sabem reconhecer quando ela está sendo corroída.",
+  "leia": "Como as democracias morrem, de Steven Levitsky e Daniel Ziblatt (Zahar).",
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Diferença entre democracia direta e representativa?",
+      "verso": "Na direta os cidadãos decidem; na representativa elegem quem decide."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é Estado de direito?",
+      "verso": "Todos, inclusive governantes, obedecem às leis, com tribunais independentes."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é pluralismo?",
+      "verso": "Convivência de partidos e ideias diferentes, com direito de oposição."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quando as mulheres conquistaram o voto no Brasil?",
+      "verso": "Em 1932."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como democracias costumam morrer hoje, segundo Levitsky e Ziblatt?",
+      "verso": "Por dentro, com líderes eleitos que enfraquecem as instituições aos poucos."
+    }
+  ]
+}

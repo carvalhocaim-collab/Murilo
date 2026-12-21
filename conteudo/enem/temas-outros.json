@@ -26,7 +26,10 @@
     "nigeria",
     "india"
    ],
-   "aulas": []
+   "aulas": [
+    "desigualdade",
+    "questao-agraria"
+   ]
   }
  },
  {
@@ -58,7 +61,9 @@
     "mexico",
     "india"
    ],
-   "aulas": []
+   "aulas": [
+    "questao-agraria"
+   ]
   }
  },
  {
@@ -88,7 +93,11 @@
     "egito",
     "iraque"
    ],
-   "aulas": []
+   "aulas": [
+    "mudanca-climatica",
+    "energia",
+    "desenvolvimento"
+   ]
   }
  },
  {
@@ -124,7 +133,9 @@
     "alemanha"
    ],
    "aulas": [
-    "furtado"
+    "furtado",
+    "geopolitica",
+    "desenvolvimento"
    ]
   }
  },
@@ -159,7 +170,8 @@
     "epicteto",
     "seneca",
     "rawls",
-    "platao"
+    "platao",
+    "utilitarismo"
    ]
   }
  },
@@ -193,7 +205,10 @@
     "hume",
     "kant",
     "popper",
-    "kuhn"
+    "kuhn",
+    "descartes",
+    "pre-socraticos",
+    "filosofia-medieval"
    ]
   }
  },
@@ -264,7 +279,8 @@
     "nietzsche",
     "camus",
     "beauvoir",
-    "arendt"
+    "arendt",
+    "sartre"
    ]
   }
  },
@@ -306,7 +322,12 @@
     "africa-do-sul",
     "estados-unidos"
    ],
-   "aulas": []
+   "aulas": [
+    "cidadania-movimentos",
+    "constituicao-1988",
+    "direitos-humanos",
+    "democracia"
+   ]
   }
  },
  {
@@ -341,7 +362,8 @@
    "aulas": [
     "marx",
     "durkheim",
-    "weber"
+    "weber",
+    "mundo-do-trabalho"
    ]
   }
  },
@@ -370,7 +392,8 @@
    "pessoas": [],
    "paises": [],
    "aulas": [
-    "bourdieu"
+    "bourdieu",
+    "cultura"
    ]
   }
  },
@@ -410,7 +433,9 @@
    ],
    "aulas": [
     "florestan",
-    "bourdieu"
+    "bourdieu",
+    "desigualdade",
+    "lelia-gonzalez"
    ]
   }
  }
