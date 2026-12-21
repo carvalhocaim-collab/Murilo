@@ -1,4 +1,4 @@
-import { useId } from 'react';
+import { useId, type ReactNode } from 'react';
 import { NIVEIS } from '../conteudo';
 import type { SituacaoNivel } from '../dados/srs';
 
@@ -87,5 +87,60 @@ export function Coruja({ tamanho = 30 }: { tamanho?: number }) {
       <circle cx="38" cy="31" r="2.6" fill="#14100D" />
       <path d="M30 39l2 3.4 2-3.4z" fill="#C9A24A" />
     </svg>
+  );
+}
+
+const ANFORA =
+  'M22 4H38V10C38 14 34 16 34 20C48 26 54 40 52 58C50 74 40 86 34 92H26C20 86 10 74 8 58C6 40 12 26 26 20C26 16 22 14 22 10Z';
+
+/** Ânfora que se enche de 0 a 1: usada no placar e nos estados vazios. */
+export function Anfora({ cheia = 0, tamanho = 56 }: { cheia?: number; tamanho?: number }) {
+  const id = useId().replace(/:/g, '');
+  const f = Math.max(0, Math.min(1, cheia));
+  return (
+    <svg className="anfora" width={tamanho * 0.6} height={tamanho} viewBox="0 0 60 100" aria-hidden="true">
+      <defs>
+        <clipPath id={id}>
+          <rect x="0" y={8 + 90 * (1 - f)} width="60" height={90 * f} />
+        </clipPath>
+      </defs>
+      <path d="M26 23C13 20 12 36 20 39M34 23C47 20 48 36 40 39" fill="none" className="anfora-alca" strokeWidth="3" />
+      <path d={ANFORA} className="anfora-vazia" />
+      <path d={ANFORA} className="anfora-cheia" clipPath={`url(#${id})`} />
+      <rect x="23" y="92" width="14" height="6" className="anfora-pe" />
+      <path d="M11 50H49M10 62H50" className="anfora-faixa" strokeWidth="2.5" />
+    </svg>
+  );
+}
+
+/** Estado vazio com ilustração e um próximo passo. */
+export function Vazio({
+  desenho = 'anfora',
+  titulo,
+  children,
+}: {
+  desenho?: 'anfora' | 'coruja' | 'coluna';
+  titulo: string;
+  children?: ReactNode;
+}) {
+  return (
+    <div className="vazio">
+      <div className="vazio-desenho" aria-hidden="true">
+        {desenho === 'coruja' ? (
+          <Coruja tamanho={64} />
+        ) : desenho === 'coluna' ? (
+          <svg width="48" height="72" viewBox="0 0 48 72">
+            <path d="M4 4h40v6H4zM10 12h28v46H10zM4 60h40v8H4z" className="anfora-vazia" />
+            <path d="M17 14v42M24 14v42M31 14v42" className="anfora-faixa" strokeWidth="1.5" />
+          </svg>
+        ) : (
+          <Anfora cheia={0} tamanho={72} />
+        )}
+      </div>
+      <div className="vazio-texto">
+        <strong>{titulo}</strong>
+        {children}
+      </div>
+    </div>
   );
 }

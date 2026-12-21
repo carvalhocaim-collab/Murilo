@@ -5,6 +5,7 @@ import { useEstado } from '../dados/estado';
 import { filaRevisoes, Rating, type Grade } from '../dados/srs';
 import { cartoesEscapando, enemVencidas } from '../dados/esquecendo';
 import { carregarRespostasEnem } from '../dados/db';
+import { Vazio } from '../componentes/Templo';
 
 const MAX_REFORCO = 15;
 
@@ -48,7 +49,18 @@ export function Revisoes() {
         </>
       ) : (
         <div className="painel">
-          {fila.length === 0 ? <p>Nenhuma revisão vencida agora.</p> : <p>Revisões de agora concluídas.</p>}
+          {fila.length === 0 ? (
+            <Vazio titulo="Nenhuma ânfora para encher agora">
+              <p className="nota-lateral">
+                As revisões voltam quando um cartão está perto de ser esquecido. Enquanto isso, a lição de hoje ergue mais
+                uma parte do templo.
+              </p>
+            </Vazio>
+          ) : (
+            <Vazio titulo="Revisões de agora concluídas">
+              <p className="nota-lateral">O que você lembrou hoje ficou mais firme. Volte quando as próximas vencerem.</p>
+            </Vazio>
+          )}
           {voltaram.length > 0 ? (
             <>
               <p>
