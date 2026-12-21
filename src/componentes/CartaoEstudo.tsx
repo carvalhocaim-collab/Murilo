@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { aulaDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { MODULO_PSI, NIVEIS_PSI } from '../dados/psicologiaRelacoes';
 import { MODULO_CAP } from '../dados/capacidades';
-import { ehFraseMinha, falaDoCartao, linguaDoCartao, linguaPorId } from '../dados/linguas';
+import { ehDeLicao, ehEscuta, ehFraseMinha, falaDoCartao, linguaDoCartao, linguaPorId } from '../dados/linguas';
 import { BotaoOuvir } from './Ouvir';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
@@ -101,11 +101,12 @@ export function CartaoEstudo({
     <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
-        {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_CAP ? 'Português · ortografia' : lingua ? (ehFraseMinha(cartao.id) ? 'Frase que você guardou' : 'Frase do baralho') : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
+        {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_CAP ? 'Português · ortografia' : lingua ? (ehFraseMinha(cartao.id) ? 'Frase que você guardou' : ehEscuta(cartao.id) ? 'Escuta' : ehDeLicao(cartao.id) ? 'Gramática' : 'Frase do baralho') : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
       </span>
       <h2 id={`frente-${cartao.id}`} className="cartao-frente">
         {cartao.frente}
       </h2>
+      {lingua && fala && ehEscuta(cartao.id) && <BotaoOuvir texto={fala} lang={lingua.voz} rotulo="Ouvir (pode repetir)" />}
       {perguntaARevisar(cartao) && (
         <p className="aviso-pequeno">
           {deClaude ? 'Escrito pelo Claude, ainda a revisar.' : 'Pergunta escrita a partir da trilha, ainda a revisar.'}

@@ -8,8 +8,10 @@ import { State } from 'ts-fsrs';
 import type { EstadoCartao, Estados, RegistroRevisao } from '../srs';
 import type { Mensagem } from '../ia';
 import { CONSIGO, FRASES_EN, FRASES_RU, LINGUAS, type Frase, type FraseConsigo, type IdLingua, type TipoInput } from './conteudo';
+import { ETAPAS, LICOES, type Licao } from './curso';
 
 export * from './conteudo';
+export * from './curso';
 
 // Cópias pequenas de srs.ts: este arquivo não pode importar srs.ts, que importa o conteúdo, que importa este arquivo.
 const inicioDoDia = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -21,6 +23,8 @@ export const MODULO_LINGUAS = 'linguas';
 export const INDICE_INPUT = 1;
 export const INDICE_NIVEL = 2;
 export const INDICE_FRASE = 3;
+/** resultados dos treinos de pronúncia */
+export const INDICE_PRONUNCIA = 4;
 export const DIAS_ENTRE_TESTES = 90;
 
 export const moduloDaLingua = (l: IdLingua) => `lingua:${l}`;
@@ -47,12 +51,49 @@ function cartaoDaFrase(l: IdLingua, f: Frase, id = `l.${l}.${f.id}`): CartaoCont
   };
 }
 
-export const CARTOES_LINGUAS: CartaoConteudo[] = LINGUAS.flatMap((l) => frasesDe(l.id).map((f) => cartaoDaFrase(l.id, f)));
+/** Cartão de escuta: ouvir a frase e escrever o que ouviu e o que significa. Vem depois do cartão da frase. */
+export const idEscuta = (l: IdLingua, f: Frase) => `l.${l}.e-${f.id}`;
+export const ehEscuta = (id: string) => /^l\.(en|ru)\.e-/.test(id);
+function cartaoDeEscuta(l: IdLingua, f: Frase): CartaoConteudo {
+  return {
+    id: idEscuta(l, f),
+    modulo: moduloDaLingua(l),
+    nivel: 1,
+    frente: 'Ouça e escreva o que ouviu e o que quer dizer.',
+    verso: `${f.alvo}\n${f.pt}`,
+  };
+}
+
+/** Cartões de uma lição de gramática: as frases de treino. */
+export const idsDaLicao = (x: Licao) => x.treino.map((_, i) => `l.${x.lingua}.g-${x.id}-${i + 1}`);
+export const ehDeLicao = (id: string) => /^l\.(en|ru)\.g-/.test(id);
+function cartoesDaLicao(x: Licao): CartaoConteudo[] {
+  const ids = idsDaLicao(x);
+  return x.treino.map((t, i) => ({
+    id: ids[i],
+    modulo: moduloDaLingua(x.lingua),
+    nivel: 1,
+    frente: `Como se diz em ${x.lingua === 'en' ? 'inglês' : 'russo'}: "${t.pt}"`,
+    verso: `${t.alvo}\nLição: ${x.titulo}`,
+  }));
+}
+
+const temEscuta = (f: Frase) => f.grupo !== 'Alfabeto';
+
+export const CARTOES_LINGUAS: CartaoConteudo[] = [
+  ...LINGUAS.flatMap((l) => frasesDe(l.id).map((f) => cartaoDaFrase(l.id, f))),
+  ...LINGUAS.flatMap((l) => frasesDe(l.id).filter(temEscuta).map((f) => cartaoDeEscuta(l.id, f))),
+  ...LICOES.flatMap(cartoesDaLicao),
+];
 
 /** O texto para a voz ler, de cada cartão de língua. */
-const falaPorCartao = new Map<string, string>(
-  LINGUAS.flatMap((l) => frasesDe(l.id).map((f) => [`l.${l.id}.${f.id}`, f.alvo] as const)),
-);
+const falaPorCartao = new Map<string, string>([
+  ...LINGUAS.flatMap((l) => frasesDe(l.id).map((f) => [`l.${l.id}.${f.id}`, f.alvo] as const)),
+  ...LINGUAS.flatMap((l) => frasesDe(l.id).filter(temEscuta).map((f) => [idEscuta(l.id, f), f.alvo] as const)),
+  ...LICOES.flatMap((x) => idsDaLicao(x).map((id, i) => [id, x.treino[i].alvo] as const)),
+]);
+/** O cartão de frase de onde veio um cartão de escuta. */
+const baseDaEscuta = (id: string) => id.replace('.e-', '.');
 
 // ---- Frases guardadas por você (de vídeos e leituras) ----
 
@@ -115,7 +156,18 @@ export function sessaoDoDia(l: IdLingua, estados: Estados, cartoes: CartaoConteu
     .filter((c) => estados.has(c.id) && vencido(estados.get(c.id)!, agora))
     .sort((a, b) => estados.get(a.id)!.card.due.getTime() - estados.get(b.id)!.card.due.getTime());
   const vagas = Math.max(0, novosPorDia - novosHoje(estados, l, agora));
-  const novos = daLingua.filter((c) => !estados.has(c.id)).slice(0, vagas);
+  const hoje = inicioDoDia(agora).getTime();
+  // Escuta: só depois que a frase já foi vista num dia anterior; no máximo metade das vagas.
+  const escutas = daLingua.filter((c) => {
+    if (!ehEscuta(c.id) || estados.has(c.id)) return false;
+    const base = estados.get(baseDaEscuta(c.id));
+    return !!base && base.introduzidoEm.getTime() < hoje;
+  });
+  // As frases de gramática entram pela lição, não aqui.
+  const frases = daLingua.filter((c) => !ehEscuta(c.id) && !ehDeLicao(c.id) && !estados.has(c.id));
+  const deEscuta = escutas.slice(0, Math.floor(vagas / 2));
+  const novos = [...frases.slice(0, vagas - deEscuta.length), ...deEscuta];
+  if (novos.length < vagas) novos.push(...escutas.slice(deEscuta.length, deEscuta.length + vagas - novos.length));
   return { revisar, novos };
 }
 
@@ -324,3 +376,88 @@ export const embutirYoutube = (id: string, legenda: string) =>
   `https://www.youtube-nocookie.com/embed/${id}?cc_load_policy=1&cc_lang_pref=${legenda}&hl=${legenda}&rel=0`;
 
 export const buscaYoutube = (busca: string) => `https://www.youtube.com/results?search_query=${encodeURIComponent(busca)}`;
+
+// ---- Lições, pronúncia e etapas ----
+
+/** Uma lição está feita quando todas as frases de treino já foram estudadas uma vez. */
+export const licaoFeita = (x: Licao, estados: Estados) => idsDaLicao(x).every((id) => estados.has(id));
+
+export type ResultadoPronuncia = { lingua: IdLingua; topico: string; acertos: number; total: number };
+export type ResultadoPronunciaDatado = ResultadoPronuncia & { em: Date };
+
+export function resultadosPronuncia(escritas: Escrita[], l: IdLingua): ResultadoPronunciaDatado[] {
+  return doModulo(escritas, INDICE_PRONUNCIA)
+    .map((e) => ({ e, r: lerJson<ResultadoPronuncia>(e.texto) }))
+    .filter((x): x is { e: Escrita; r: ResultadoPronuncia } => !!x.r && x.r.lingua === l && x.r.total > 0)
+    .map(({ e, r }) => ({ ...r, em: e.em }))
+    .sort((a, b) => a.em.getTime() - b.em.getTime());
+}
+
+/** Taxa de acerto da última sessão de cada tópico. */
+export function ultimoPorTopico(rs: ResultadoPronunciaDatado[]) {
+  const m = new Map<string, ResultadoPronunciaDatado>();
+  for (const r of rs) m.set(r.topico, r);
+  return m;
+}
+
+/** Sorteia um treino de pares mínimos: em cada rodada, toca uma das duas palavras. */
+export function montarPares(pares: [string, string][], rodadas: number, r: () => number = Math.random) {
+  const out: { par: [string, string]; certa: 0 | 1 }[] = [];
+  for (let i = 0; i < rodadas; i++) {
+    const par = pares[Math.floor(r() * pares.length)];
+    out.push({ par, certa: r() < 0.5 ? 0 : 1 });
+  }
+  return out;
+}
+
+/** Sílabas de uma palavra russa (cada uma com uma vogal) e o índice da tônica. */
+export function silabasRu(palavra: string): { silabas: string[]; tonica: number } {
+  const vogais = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ';
+  const letras = [...palavra.normalize('NFC')];
+  const silabas: string[] = [];
+  let atual = '';
+  let tonica = -1;
+  for (let i = 0; i < letras.length; i++) {
+    const c = letras[i];
+    if (c === '\u0301') {
+      tonica = silabas.length - 1; // o acento vem logo depois da vogal que acabou de fechar a sílaba
+      continue;
+    }
+    atual += c;
+    if (vogais.includes(c)) {
+      if (c === 'ё' || c === 'Ё') tonica = silabas.length;
+      silabas.push(atual);
+      atual = '';
+    }
+  }
+  if (atual) {
+    if (silabas.length) silabas[silabas.length - 1] += atual;
+    else silabas.push(atual);
+  }
+  return { silabas, tonica };
+}
+
+export type SituacaoEtapa = {
+  numero: number;
+  licoes: { total: number; feitas: number };
+  horas: { meta: number; feitas: number };
+  completa: boolean;
+};
+
+/** Situação de cada etapa: lições feitas e horas de input. A etapa atual é a primeira incompleta. */
+export function situacaoEtapas(l: IdLingua, estados: Estados, escritas: Escrita[], agora: Date): SituacaoEtapa[] {
+  const horasFeitas = Math.round(resumoInput(registrosInput(escritas, l), agora).horas * 10) / 10;
+  return ETAPAS[l].map((e) => {
+    const ls = LICOES.filter((x) => x.lingua === l && x.etapa === e.numero);
+    const feitas = ls.filter((x) => licaoFeita(x, estados)).length;
+    const extra = l === 'ru' && e.numero === 1 ? alfabetoCompleto(estados) : true;
+    return {
+      numero: e.numero,
+      licoes: { total: ls.length, feitas },
+      horas: { meta: e.horas, feitas: horasFeitas },
+      completa: extra && feitas === ls.length && horasFeitas >= e.horas,
+    };
+  });
+}
+
+export const etapaAtual = (s: SituacaoEtapa[]) => s.find((x) => !x.completa)?.numero ?? s[s.length - 1].numero;

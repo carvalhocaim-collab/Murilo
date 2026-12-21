@@ -184,3 +184,84 @@ describe('conversa e vídeos', () => {
     for (const t of TEXTOS) expect(t.traducao).toHaveLength(t.paragrafos.length);
   });
 });
+
+import { LICOES, PALAVRAS_TONICA_RU, PRONUNCIA, ETAPAS, ehEscuta, ehDeLicao, idsDaLicao, licaoFeita, montarPares, silabasRu, situacaoEtapas, etapaAtual } from '../src/dados/linguas';
+
+describe('curso: lições, pronúncia e etapas', () => {
+  it('as lições têm cartões únicos no mapa do app, com voz', () => {
+    const ids = LICOES.flatMap(idsDaLicao);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const id of ids) {
+      expect(cartaoPorId.has(id)).toBe(true);
+      expect(ehDeLicao(id)).toBe(true);
+      expect(falaDoCartao(id)).toBeTruthy();
+    }
+    expect(new Set(LICOES.map((x) => `${x.lingua}.${x.id}`)).size).toBe(LICOES.length);
+  });
+
+  it('o russo das lições marca a sílaba tônica', () => {
+    const vogais = /[аеёиоуыэюя]/gi;
+    for (const x of LICOES.filter((y) => y.lingua === 'ru')) {
+      for (const f of [...x.exemplos, ...x.treino]) {
+        for (const palavra of f.alvo.split(/[\s.,!?/…—]+/).filter(Boolean)) {
+          const n = (semAcento(palavra).match(vogais) ?? []).length;
+          if (n > 1) expect(palavra.includes('\u0301') || palavra.includes('ё'), `${x.id}: ${palavra}`).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('cada etapa com lições tem pelo menos uma lição, e os sons têm etapa válida', () => {
+    for (const l of ['en', 'ru'] as const) {
+      const nums = ETAPAS[l].map((e) => e.numero);
+      for (const x of LICOES.filter((y) => y.lingua === l)) expect(nums).toContain(x.etapa);
+      for (const t of PRONUNCIA.filter((y) => y.lingua === l)) expect(nums).toContain(t.etapa);
+    }
+  });
+
+  it('divide palavras russas em sílabas e acha a tônica', () => {
+    expect(silabasRu('молоко́')).toEqual({ silabas: ['мо', 'ло', 'ко'], tonica: 2 });
+    expect(silabasRu('спаси́бо')).toEqual({ silabas: ['спа', 'си', 'бо'], tonica: 1 });
+    expect(silabasRu('го́род')).toEqual({ silabas: ['го', 'род'], tonica: 0 });
+    for (const p of PALAVRAS_TONICA_RU) {
+      const s = silabasRu(p);
+      expect(s.silabas.length, p).toBeGreaterThan(1);
+      expect(s.tonica, p).toBeGreaterThanOrEqual(0);
+      expect(s.silabas.join(''), p).toBe(semAcento(p));
+    }
+  });
+
+  it('sorteia pares mínimos', () => {
+    const r = montarPares([['ship', 'sheep'], ['live', 'leave']], 10, () => 0.7);
+    expect(r).toHaveLength(10);
+    expect(r[0]).toEqual({ par: ['live', 'leave'], certa: 1 });
+  });
+
+  it('a escuta só aparece depois que a frase foi vista num dia anterior, e lições ficam fora da sessão', () => {
+    const en = CARTOES_LINGUAS.filter((c) => c.id.startsWith('l.en.'));
+    const ontem = dia('2026-12-20');
+    const hoje = dia('2026-12-21');
+    const estados: Estados = new Map();
+    estados.set('l.en.oi', novoEstado('l.en.oi', ontem));
+    estados.set('l.en.bom-dia', novoEstado('l.en.bom-dia', hoje));
+    const s = sessaoDoDia('en', estados, en, hoje, 8);
+    const escutas = s.novos.filter((c) => ehEscuta(c.id)).map((c) => c.id);
+    expect(escutas).toEqual(['l.en.e-oi']);
+    expect(s.novos.some((c) => ehDeLicao(c.id))).toBe(false);
+    expect(s.novos.length).toBe(7);
+  });
+
+  it('a etapa atual é a primeira que falta completar', () => {
+    const estados: Estados = new Map();
+    let sit = situacaoEtapas('en', estados, [], dia('2026-12-21'));
+    expect(etapaAtual(sit)).toBe(1);
+    for (const x of LICOES.filter((y) => y.lingua === 'en' && y.etapa === 1)) {
+      expect(licaoFeita(x, estados)).toBe(false);
+      for (const id of idsDaLicao(x)) estados.set(id, novoEstado(id, dia('2026-12-01')));
+    }
+    const muitas = [escrita(INDICE_INPUT, { lingua: 'en', tipo: 'video', titulo: '', minutos: 16 * 60, entendi: 70 }, dia('2026-12-10'))];
+    sit = situacaoEtapas('en', estados, muitas, dia('2026-12-21'));
+    expect(sit[0].completa).toBe(true);
+    expect(etapaAtual(sit)).toBe(2);
+  });
+});
