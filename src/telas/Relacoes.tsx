@@ -13,6 +13,8 @@ import { Meandro, Vazio } from '../componentes/Templo';
 import { ideiaRetomar } from '../dados/assistente';
 import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, TreinoDificil } from './RelacoesAssistente';
 import { Conselheiro, GuiaVinculo } from './RelacoesIA';
+import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
+import { PainelTrilha } from './RelacoesTrilha';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
@@ -124,6 +126,7 @@ export function Relacoes() {
         </p>
       </header>
       <AvisoPrivado />
+      {pessoas && <PainelTrilha pessoas={pessoas} />}
 
       <nav className="atalhos-psi" aria-label="Aprender sobre relações">
         <a href="#/relacoes/aprender" className="painel painel-escuro atalho-psi">
@@ -883,6 +886,7 @@ export function PessoaTela({ id }: { id?: string }) {
             <span>{p.favoritos.length} favoritos</span>
             <span>Plano {progressoPlano(p).feitas}/{progressoPlano(p).total}</span>
           </p>
+          <MiniRetrato p={p} />
         </div>
         {!editando && (
           <span className="botoes-nota">
@@ -959,6 +963,7 @@ export function PessoaTela({ id }: { id?: string }) {
           </section>
         </div>
         <div className="coluna-ficha">
+          <RetratoPessoa p={p} salvar={salvar} />
           <MapaDescobertas p={p} />
           <Datas p={p} salvar={salvar} />
           <Gratidao p={p} salvar={salvar} />
@@ -996,6 +1001,7 @@ export function PessoaTela({ id }: { id?: string }) {
           <Analisador p={p} />
         </div>
         <div className="coluna-ficha">
+          <PreverConferir p={p} salvar={salvar} />
           <PrepararEncontro p={p} />
           <Limites p={p} salvar={salvar} />
           <Termometro p={p} />
