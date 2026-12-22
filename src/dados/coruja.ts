@@ -5,8 +5,10 @@ import {
   paisPorId,
   pessoaPorId,
   questaoEnemPorId,
+  temaBrasilPorId,
   temaEnemPorId,
 } from '../conteudo';
+import { textoDoTema } from './brasil';
 import { conceitoPorId, CONEXOES, criticaPorId, ORIGENS } from '../conteudo/rascunho';
 
 /**
@@ -119,6 +121,14 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     const t = temaEnemPorId.get(id);
     if (!t) return null;
     return { titulo: t.titulo, texto: `Tema do ENEM: ${t.titulo}. Como cai: ${t.comoCai}\nO que saber: ${t.saber.join(' ')}\nArmadilhas: ${t.armadilhas.join(' ')}` };
+  }
+  if (tipo === 'brasil') {
+    const t = temaBrasilPorId.get(id);
+    if (!t) return null;
+    return {
+      titulo: t.titulo,
+      texto: `${textoDoTema(t)}\nEm temas políticos, não tome partido nem diga em quem votar: apresente os melhores argumentos de cada lado e diga o que as evidências mostram.`,
+    };
   }
   if (tipo === 'critica' || tipo === 'conceito' || tipo === 'conexao') return contextoRascunho(tipo, id);
   if (tipo === 'questao') {

@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { DISCIPLINAS_ENEM, NIVEIS, marcos, temasEnem, type Aula } from '../conteudo';
+import { DISCIPLINAS_ENEM, NIVEIS, marcos, temasBrasil, temasEnem, type Aula } from '../conteudo';
 import { AREAS_CAP } from '../dados/capacidades';
 import { degrauAtual } from '../dados/escada';
 import { useEstado } from '../dados/estado';
@@ -192,6 +192,9 @@ function MateriaAulas({ m }: { m: Materia }) {
         <ul className="lista">
           <li><a href={`#/biblioteca/${m.id}`}>Livros de {m.nome}, do mais fácil ao mais difícil</a>, e as fichas dos pensadores</li>
           {nMarcos > 0 && <li><a href={`#/marcos/${m.id}`}>{nMarcos} momentos que marcaram {m.nome}</a></li>}
+          {temasBrasil.filter((t) => t.area === m.id).map((t) => (
+            <li key={t.id}><a href={`#/brasil/${t.id}`}>Brasil hoje: {t.titulo}</a>, com números, causas e soluções em disputa</li>
+          ))}
           {m.id === 'psicologia' && (
             <>
               <li><a href="#/relacoes/aprender">Psicologia das relações</a>: personalidade, apego, o que aproxima e afasta</li>

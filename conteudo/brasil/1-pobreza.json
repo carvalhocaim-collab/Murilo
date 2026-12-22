@@ -1,0 +1,227 @@
+{
+  "id": "pobreza",
+  "titulo": "Pobreza e desigualdade",
+  "pergunta": "Por que um país rico em recursos ainda tem tanta gente pobre, e o que diminui isso?",
+  "area": "economia",
+  "conferido": "2026-12-22",
+  "resumo": "A pobreza caiu ao menor nível desde 2012, mas ainda atinge um em cada quatro brasileiros. Entre as crianças, são quatro em cada dez.",
+  "numeros": [
+    {
+      "valor": "24,8%",
+      "texto": "da população vivia na pobreza: 52,8 milhões de pessoas em casas com até R$ 773 por mês para cada um.",
+      "ano": "2025",
+      "fonte": "sis"
+    },
+    {
+      "valor": "4,6%",
+      "texto": "vivia na extrema pobreza: 9,8 milhões de pessoas, com até R$ 279 por mês cada uma.",
+      "ano": "2025",
+      "fonte": "sis"
+    },
+    {
+      "valor": "42,1%",
+      "texto": "das crianças de até 14 anos eram pobres. Entre os idosos, 10,4%.",
+      "ano": "2025",
+      "fonte": "sis"
+    },
+    {
+      "valor": "0,511",
+      "texto": "é o índice de Gini da renda (0 é igualdade total, 1 é desigualdade total). Subiu um pouco: era 0,504 em 2024, o menor da série.",
+      "ano": "2025",
+      "fonte": "sis"
+    }
+  ],
+  "cuidado": "O IBGE usa linhas do Banco Mundial, em dólares ajustados pelo custo de vida. Mudar a linha muda o número, então só compare dados que usam a mesma linha. E pobreza não é o mesmo que desigualdade: em 2025 a pobreza caiu e a desigualdade de renda subiu um pouco.",
+  "causas": [
+    {
+      "tipo": "fato",
+      "titulo": "O tipo de trabalho pesa muito",
+      "texto": "Entre quem tem carteira assinada, 7,9% são pobres. Entre quem trabalha sem carteira, 21,9%. Entre os desempregados, 50,7%.",
+      "fonte": "sis"
+    },
+    {
+      "tipo": "fato",
+      "titulo": "A pobreza tem cor e lugar",
+      "texto": "Ela atinge 32,0% dos pardos, 29,2% dos pretos e 16,1% dos brancos. O Nordeste concentra 45,2% dos pobres do país, e a taxa no campo (44,9%) é o dobro da taxa nas cidades (22,1%).",
+      "fonte": "sis"
+    },
+    {
+      "tipo": "fato",
+      "titulo": "A produtividade cresce devagar",
+      "texto": "De 1982 a 2025, o ganho de produtividade explicou só cerca de um quarto do crescimento da economia, que foi em média de 2,3% ao ano. O resto veio de mais gente trabalhando e mais horas trabalhadas.",
+      "fonte": "ibre"
+    },
+    {
+      "tipo": "debate",
+      "titulo": "Qual é a raiz: a história ou a economia de hoje?",
+      "texto": "Autores como Florestan Fernandes e Celso Furtado põem o peso na escravidão, na concentração de terra e no lugar do Brasil na economia mundial. Economistas liberais destacam a baixa produtividade, a educação fraca e regras que travam empresas e empregos. As explicações podem ser verdadeiras ao mesmo tempo; a briga é sobre o peso de cada uma."
+    }
+  ],
+  "solucoes": [
+    {
+      "nome": "Transferir renda para os mais pobres",
+      "quem": "Defendida por boa parte da esquerda e também por liberais como Milton Friedman, que propôs um imposto de renda negativo. A disputa costuma ser sobre o valor e as regras.",
+      "ideia": "Pagar um valor mensal a famílias pobres e pedir em troca frequência escolar, vacinação e pré-natal. É o desenho do Bolsa Família.",
+      "selo": "forte",
+      "evidencia": "Sem os programas sociais, a pobreza de 2025 seria de 30,1%, e a extrema pobreza, de 11,0% em vez de 4,6%. Um estudo na Lancet Public Health estimou mais de 700 mil mortes evitadas entre 2004 e 2019.",
+      "custo": "Cerca de R$ 14,8 bilhões só em dezembro de 2026, para 19 milhões de famílias.",
+      "critica": "O efeito sobre o trabalho está em disputa. Um estudo do período antigo achou aumento do emprego formal. Outro, da FGV, sobre o programa ampliado de 2023, achou queda de 11% na participação das famílias elegíveis no mercado de trabalho. Os dois podem estar certos, porque o valor do benefício mudou muito.",
+      "fontes": [
+        "sis",
+        "lancet",
+        "secom",
+        "usp",
+        "gazeta"
+      ]
+    },
+    {
+      "nome": "Aumentar o salário mínimo acima da inflação",
+      "quem": "Defendida por sindicatos e pela esquerda. Economistas preocupados com as contas públicas pedem aumentos menores ou separados da aposentadoria.",
+      "ideia": "O mínimo serve de piso para o trabalho formal e também para aposentadorias e o BPC, o benefício de idosos e pessoas com deficiência pobres.",
+      "selo": "media",
+      "evidencia": "Um estudo na American Economic Review atribui ao aumento de 128% do mínimo, entre 1996 e 2018, 45% da grande queda da desigualdade de salários, com pouco efeito no emprego.",
+      "custo": "Na conta do Orçamento de 2025, cada R$ 1 a mais no mínimo custa cerca de R$ 420 milhões por ano em aposentadorias, BPC, seguro-desemprego e abono.",
+      "critica": "Não chega direto a quem está na informalidade ou desempregado, que é onde a pobreza é maior. E o que valeu para um período pode não valer com um mínimo mais alto.",
+      "fontes": [
+        "aer",
+        "camara",
+        "sis"
+      ]
+    },
+    {
+      "nome": "Crescer com mais emprego formal e produtividade",
+      "quem": "Quase todos querem o resultado e discordam do caminho. Liberais falam em abrir mercados e simplificar regras e impostos; desenvolvimentistas, em investimento público e política industrial.",
+      "ideia": "Mais empresas produtivas geram empregos melhores, e o salário sobe sem depender do governo.",
+      "selo": "media",
+      "evidencia": "Segundo o Ipea, a melhora de 2021 a 2024 veio em partes parecidas do mercado de trabalho aquecido e das transferências de renda. Ou seja, o emprego conta tanto quanto o benefício.",
+      "custo": "Depende do caminho: reformas custam apoio político; investimento público custa dinheiro ou dívida.",
+      "critica": "Os estudos mostram que emprego reduz pobreza, mas não provam qual receita gera crescimento no Brasil. Além disso, 12,7% de quem trabalha continua pobre.",
+      "fontes": [
+        "ipea",
+        "ibre",
+        "sis"
+      ]
+    },
+    {
+      "nome": "Cobrar mais imposto de quem ganha mais",
+      "quem": "Defendida pela esquerda e por parte dos economistas de centro. Críticos dizem que pode afastar investimento e que o governo deveria antes gastar melhor.",
+      "ideia": "Fazer os muito ricos pagarem uma parte da renda parecida com a dos outros. A Lei 15.270, de 2025, isentou quem ganha até R$ 5 mil por mês e criou um imposto mínimo de até 10% para rendas acima de R$ 600 mil por ano.",
+      "selo": "fraca",
+      "evidencia": "Um estudo do Ministério da Fazenda calculou que os 0,01% mais ricos pagavam em média 5,67% da renda. Na simulação, só isentar quem ganha até R$ 5 mil pioraria a desigualdade; com o imposto mínimo, ela cai, mas muito pouco (Gini de 0,6185 para 0,6178).",
+      "custo": "A isenção tira receita, e o imposto mínimo foi criado para compensar.",
+      "critica": "É uma simulação do próprio governo que propôs a lei, e supõe que ninguém muda de comportamento. Ainda faltam estudos sobre o efeito real, porque a regra só vale desde 2026.",
+      "fontes": [
+        "dieese",
+        "fazenda"
+      ]
+    }
+  ],
+  "intervencao": {
+    "pergunta": "Se você pudesse escolher uma medida para reduzir a pobreza entre as crianças, qual seria?",
+    "dica": "Repare que a pobreza infantil é quatro vezes a dos idosos. Pense em quem já recebe proteção e quem ficou de fora."
+  },
+  "ligacoes": {
+    "aulas": [
+      "desigualdade",
+      "furtado",
+      "florestan",
+      "sen"
+    ],
+    "temas": [
+      "desigualdade",
+      "trabalho"
+    ]
+  },
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "Qual é a diferença entre pobreza e desigualdade?",
+      "verso": "Pobreza é viver abaixo de um mínimo de renda. Desigualdade é a distância entre quem tem mais e quem tem menos. Uma pode cair enquanto a outra sobe, como no Brasil em 2025."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que mede o índice de Gini?",
+      "verso": "A desigualdade, de 0 (todos iguais) a 1 (uma pessoa com tudo)."
+    },
+    {
+      "nivel": 2,
+      "frente": "Que parte dos brasileiros vivia na pobreza em 2025, segundo o IBGE?",
+      "verso": "Cerca de um em cada quatro (24,8%), a menor taxa desde 2012. Entre crianças de até 14 anos, 42,1%."
+    },
+    {
+      "nivel": 2,
+      "frente": "Como o tipo de trabalho muda o risco de ser pobre no Brasil?",
+      "verso": "Em 2025 eram pobres 7,9% de quem tinha carteira, 21,9% de quem trabalhava sem carteira e 50,7% dos desempregados."
+    },
+    {
+      "nivel": 3,
+      "frente": "Bolsa Família: qual é a evidência mais forte a favor e qual é a principal dúvida?",
+      "verso": "A favor: sem os programas sociais, a extrema pobreza seria de 11,0% em vez de 4,6% (2025). Dúvida: o efeito sobre a procura por trabalho, em que os estudos divergem."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que só isentar do imposto de renda quem ganha até R$ 5 mil pode piorar a desigualdade?",
+      "verso": "Porque os mais pobres já não pagavam esse imposto. O ganho vai para quem está no meio e acima. Na simulação da Fazenda, a desigualdade só cai com o imposto mínimo dos mais ricos."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "sis",
+      "nome": "IBGE, Síntese de Indicadores Sociais 2026",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8"
+    },
+    {
+      "id": "ibre",
+      "nome": "FGV Ibre, Mediocridade brasileira (agosto de 2026)",
+      "url": "https://ibre.fgv.br/observatorio-produtividade/artigos/mediocridade-brasileira"
+    },
+    {
+      "id": "lancet",
+      "nome": "Agência Gov, sobre o estudo da Lancet Public Health (maio de 2025)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202505/bolsa-familia-evitou-mais-de-700-mil-mortes-e-oito-milhoes-de-internacoes"
+    },
+    {
+      "id": "secom",
+      "nome": "Governo federal, Bolsa Família em dezembro de 2026",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/bolsa-familia-chega-a-19-02-milhoes-de-familias-em-todo-o-brasil-nesta-quinta-feira"
+    },
+    {
+      "id": "usp",
+      "nome": "FEA-USP, custo-benefício do Bolsa Família, com o estudo de Gerard, Naritomi e Silva sobre emprego (2025)",
+      "url": "https://labpub.fea.usp.br/wp-content/uploads/sites/881/dlm_uploads/2025/03/policy-brief-PBF_final-1.pdf"
+    },
+    {
+      "id": "gazeta",
+      "nome": "Gazeta do Povo, sobre os estudos da FGV Ibre a respeito do trabalho",
+      "url": "https://www.gazetadopovo.com.br/economia/bolsa-familia-impacto-emprego-mercado-trabalho-estudos/"
+    },
+    {
+      "id": "aer",
+      "nome": "Engbom e Moser, American Economic Review (2022)",
+      "url": "https://www.aeaweb.org/doi/10.1257/aer.20181506"
+    },
+    {
+      "id": "camara",
+      "nome": "Câmara dos Deputados, estudo técnico sobre o salário mínimo (2025)",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2025/salario-minimo-estudo-tecnico-final"
+    },
+    {
+      "id": "ipea",
+      "nome": "Souza e Hecksher, Ipea, Nota Técnica Disoc 120 (2025)",
+      "url": "https://repositorio.ipea.gov.br/entities/publication/5263f6e1-04ed-4c86-9084-5744cb7ab5d8"
+    },
+    {
+      "id": "dieese",
+      "nome": "DIEESE, Nota Técnica 290 sobre a Lei 15.270 (2026)",
+      "url": "https://www.dieese.org.br/notatecnica/2026/notaTec290isencaoIR.pdf"
+    },
+    {
+      "id": "fazenda",
+      "nome": "Ministério da Fazenda, estudo sobre a reforma do imposto de renda (2025)",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/estudos-economicos/2025/estudo-spf-spe-pl-1087-2025-irpf.pdf"
+    }
+  ],
+  "cuidadoFontes": [
+    "sis"
+  ]
+}

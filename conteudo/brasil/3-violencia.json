@@ -1,0 +1,267 @@
+{
+  "id": "violencia",
+  "titulo": "Violência e segurança pública",
+  "pergunta": "Os assassinatos caíram. O que fez cair, e o que ainda falta?",
+  "area": "politica",
+  "conferido": "2026-12-22",
+  "resumo": "As mortes violentas estão no menor nível desde 2012, mas matam sobretudo jovens negros, e mais da metade dos assassinatos não chega a uma acusação na Justiça.",
+  "numeros": [
+    {
+      "valor": "40.775",
+      "texto": "mortes violentas intencionais: 19,1 por 100 mil habitantes. É a menor taxa desde 2012, quando era de 27,7.",
+      "ano": "2025",
+      "fonte": "jb"
+    },
+    {
+      "valor": "78,0",
+      "texto": "homicídios por 100 mil entre homens de 15 a 29 anos. Na população toda, a taxa é de 20,1.",
+      "ano": "2024",
+      "fonte": "atlas"
+    },
+    {
+      "valor": "2,7 vezes",
+      "texto": "maior: é o risco de uma pessoa negra ser assassinada, comparado ao de uma pessoa não negra.",
+      "ano": "2024",
+      "fonte": "atlas"
+    },
+    {
+      "valor": "47%",
+      "texto": "dos homicídios de 2024 viraram acusação na Justiça até o fim de 2025, em 19 estados. Vai de 98% em Mato Grosso do Sul a 20% em São Paulo.",
+      "ano": "2024",
+      "fonte": "soudapaz"
+    }
+  ],
+  "cuidado": "Parte da queda pode ser falha de registro. Em 2024, os pesquisadores do Atlas da Violência estimaram 7.083 homicídios escondidos entre mortes de causa não esclarecida, quase o dobro do ano anterior. E nem tudo melhorou: em 2025, os feminicídios subiram para 1.571 e as mortes pela polícia, para 6.602.",
+  "causas": [
+    {
+      "tipo": "fato",
+      "titulo": "A violência se concentra em certos lugares",
+      "texto": "Em 2024, o Amapá registrou 45,7 homicídios por 100 mil habitantes, e São Paulo, 6,6. Mesmo corrigindo as mortes mal registradas, a distância continua grande (47,1 e 12,8).",
+      "fonte": "atlasrel"
+    },
+    {
+      "tipo": "fato",
+      "titulo": "Mais da metade dos casos fica sem acusação",
+      "texto": "Dos homicídios de 2024 nos 19 estados que enviaram dados, 53% não tinham virado acusação até o fim de 2025. Ainda assim, foi o melhor resultado da série.",
+      "fonte": "soudapaz"
+    },
+    {
+      "tipo": "debate",
+      "titulo": "Por que os homicídios caíram?",
+      "texto": "O Atlas da Violência aponta menos jovens na população, mudanças no crime organizado e melhor gestão em alguns estados. Ninguém sabe ao certo o peso de cada coisa.",
+      "fonte": "atlasrel"
+    },
+    {
+      "tipo": "debate",
+      "titulo": "Uma facção dominante traz paz?",
+      "texto": "A hipótese é que, sem rivais, o crime mata menos. Um estudo sobre o PCC em favelas de São Paulo achou queda dos crimes violentos, mas não conseguiu medir com precisão o efeito nos homicídios. Se for verdade, é uma paz frágil, que pode acabar quando a facção racha.",
+      "fonte": "pax"
+    }
+  ],
+  "solucoes": [
+    {
+      "nome": "Policiar com metas e foco",
+      "quem": "Usada por governos de vários partidos.",
+      "ideia": "Acompanhar os dados de perto, juntar as polícias e concentrar esforço nos lugares e grupos que mais matam.",
+      "selo": "media",
+      "evidencia": "O Pacto pela Vida, de Pernambuco, reduziu os homicídios de 2007 a 2014. Em Pelotas (RS), um pacto municipal foi ligado a 9% menos homicídios.",
+      "custo": "Médio: exige dados, gente treinada e um governo que cobre resultados por muitos anos.",
+      "critica": "O efeito em Pernambuco acabou depois de 2014, e em Pelotas só ficou claro durante a pandemia. São programas que dependem de continuidade política.",
+      "fontes": [
+        "pacto",
+        "pelotas"
+      ]
+    },
+    {
+      "nome": "Investigar mais e esclarecer os crimes",
+      "quem": "Defendida por pesquisadores de segurança e aceita da esquerda à direita, mas recebe menos atenção que o policiamento de rua.",
+      "ideia": "Fortalecer a perícia e a polícia civil, para que quem mata saiba que será descoberto.",
+      "selo": "media",
+      "evidencia": "Pesquisas de vários países, resumidas pelo Instituto Nacional de Justiça dos Estados Unidos, indicam que a certeza de ser pego inibe mais o crime que o tamanho da pena.",
+      "custo": "Médio: peritos, laboratórios e investigadores.",
+      "critica": "A maior parte dessas pesquisas é estrangeira. Falta medir no Brasil quanto os homicídios caem quando a investigação melhora.",
+      "fontes": [
+        "nij",
+        "soudapaz"
+      ]
+    },
+    {
+      "nome": "Endurecer as penas e reduzir a maioridade penal",
+      "quem": "Defendida pela direita e por grande parte da população: 80% apoiam a maioridade aos 16 anos, segundo o Datafolha de outubro de 2026. A esquerda e entidades de direitos humanos costumam ser contra.",
+      "ideia": "Quem está preso não comete crimes na rua, a pena maior assusta, e a vítima vê justiça.",
+      "selo": "fraca",
+      "evidencia": "Um estudo de 2018 comparou jovens logo antes e logo depois dos 18 anos no Brasil e não achou sinal de que a punição mais dura os afaste do crime.",
+      "custo": "Alto: há cerca de 702 mil presos e faltam 202 mil vagas. Só construí-las custaria R$ 14 bilhões.",
+      "critica": "Cadeia lotada pode fortalecer as facções que mandam nela. Os defensores respondem que o argumento não é só prevenir: para eles, crimes graves merecem punição maior. Essa parte é uma questão de valores, que os dados não resolvem.",
+      "fontes": [
+        "idade",
+        "folha",
+        "prisao"
+      ]
+    },
+    {
+      "nome": "Controlar as armas",
+      "quem": "Defendida pela esquerda e por muitos pesquisadores. A direita costuma defender o direito de se armar para se proteger.",
+      "ideia": "Dificultar a compra e o porte, e rastrear armas e munições.",
+      "selo": "media",
+      "evidencia": "Um estudo de economistas publicado pelo Ipea, com 645 municípios paulistas entre 2001 e 2007, achou que menos armas levaram a menos homicídios, sem mudar os roubos de veículos.",
+      "custo": "Baixo para fazer a lei e médio para fiscalizar.",
+      "critica": "São dados de um só estado, num período em que a polícia paulista também mudou, e o número de armas foi estimado de forma indireta. Os próprios autores apontam esses limites.",
+      "fontes": [
+        "armas"
+      ]
+    },
+    {
+      "nome": "Câmeras no uniforme da polícia",
+      "quem": "Defendida por pesquisadores e entidades de direitos humanos. Parte das polícias e da direita teme que o policial deixe de agir.",
+      "ideia": "Gravar as ações para proteger o cidadão e o bom policial, e produzir provas.",
+      "selo": "media",
+      "evidencia": "Em São Paulo, um estudo da FGV mediu 57% menos mortes causadas por policiais nas unidades com câmeras, sem sinal de aumento da criminalidade.",
+      "custo": "Médio: equipamento, armazenamento e gente para analisar as imagens.",
+      "critica": "Reduz as mortes pela polícia, e não a violência em geral. Outros pesquisadores da FGV lembram que o comando também mudou no período e que a câmera sozinha não basta.",
+      "fontes": [
+        "cameras",
+        "eaesp"
+      ]
+    }
+  ],
+  "intervencao": {
+    "pergunta": "Que medida você proporia para reduzir as mortes de jovens no Brasil?",
+    "dica": "No ENEM, a proposta precisa respeitar os direitos humanos. Diga quem faz, como faz e como saberíamos se deu certo."
+  },
+  "recente": {
+    "texto": "Em 3 de dezembro de 2026 foi promulgada a Emenda Constitucional 142. Ela põe na Constituição o Sistema Único de Segurança Pública, permite polícias municipais e endurece as regras para chefes de facções. É cedo para saber o efeito.",
+    "fonte": "ec142"
+  },
+  "ligacoes": {
+    "aulas": [
+      "poder-legitimidade",
+      "direitos-humanos",
+      "hobbes",
+      "desigualdade"
+    ],
+    "temas": [
+      "cidadania",
+      "urbanizacao"
+    ]
+  },
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que são “homicídios ocultos”?",
+      "verso": "Mortes violentas registradas como de causa não esclarecida que os pesquisadores estimam ter sido assassinatos. Foram cerca de 7 mil em 2024."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quem mais morre assassinado no Brasil?",
+      "verso": "Homens jovens e negros. Entre homens de 15 a 29 anos a taxa é quase quatro vezes a do país, e o risco de uma pessoa negra é 2,7 vezes o de uma não negra (2024)."
+    },
+    {
+      "nivel": 2,
+      "frente": "Que parte dos homicídios de 2024 virou acusação na Justiça?",
+      "verso": "47%, em 19 estados, até o fim de 2025. A diferença entre estados é enorme: 98% em Mato Grosso do Sul e 20% em São Paulo."
+    },
+    {
+      "nivel": 3,
+      "frente": "O que inibe mais o crime: a certeza de ser pego ou o tamanho da pena?",
+      "verso": "A certeza de ser pego, segundo as revisões de pesquisas, feitas em sua maioria fora do Brasil."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que não dá para dizer com certeza o motivo da queda dos homicídios?",
+      "verso": "Porque várias coisas mudaram juntas: menos jovens, acordos e disputas entre facções, gestão da polícia e até a qualidade dos registros."
+    },
+    {
+      "nivel": 4,
+      "frente": "No debate da maioridade penal, o que os dados respondem e o que eles não respondem?",
+      "verso": "Respondem se a medida reduz crimes: o estudo brasileiro não achou efeito. Não respondem qual punição é justa, que é uma questão de valores."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "jb",
+      "nome": "Jornal do Brasil, sobre o Anuário Brasileiro de Segurança Pública 2026",
+      "url": "https://www.jb.com.br/brasil/2026/07/1060384-brasil-tem-menor-taxa-de-mortes-violentas-intencionais-desde-2012.html"
+    },
+    {
+      "id": "apublica",
+      "nome": "Agência Pública, sobre feminicídios e mortes pela polícia (julho de 2026)",
+      "url": "https://apublica.org/2026/07/feminicidios-e-acoes-policiais-elevam-mortes-violentas-no-pais/"
+    },
+    {
+      "id": "atlas",
+      "nome": "Agência Gov, sobre o Atlas da Violência 2026",
+      "url": "https://agenciagov.ebc.com.br/noticias/202605/atlas-da-violencia-brasil-registrou-42-590-homicidios-em-2024-menor-resultado-da-serie-historica-mas-subnotificacao-preocupa"
+    },
+    {
+      "id": "atlasrel",
+      "nome": "Ipea e Fórum Brasileiro de Segurança Pública, Atlas da Violência 2026",
+      "url": "https://forumseguranca.org.br/wp-content/uploads/2026/05/atlas-violencia-2026-relatorio-completo.pdf"
+    },
+    {
+      "id": "soudapaz",
+      "nome": "Instituto Sou da Paz, esclarecimento de homicídios (dezembro de 2026)",
+      "url": "https://soudapaz.org/brasil-alcanca-maior-taxa-de-esclarecimento-de-homicidios-da-serie-historica-revela-pesquisa-do-instituto-sou-da-paz/"
+    },
+    {
+      "id": "pax",
+      "nome": "Biderman, De Mello, De Lima e Schneider (2019), sobre o PCC",
+      "url": "https://eaesp.fgv.br/sites/default/files/legacy/pesquisa-eaesp-files/arquivos/pax_monopolista.pdf"
+    },
+    {
+      "id": "pacto",
+      "nome": "Silveira Neto e outros, Economia Aplicada (2022), sobre o Pacto pela Vida",
+      "url": "https://revistas.usp.br/ecoa/article/view/136812"
+    },
+    {
+      "id": "pelotas",
+      "nome": "Estudo sobre o Pacto Pelotas pela Paz (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36874166/"
+    },
+    {
+      "id": "nij",
+      "nome": "Instituto Nacional de Justiça dos EUA, cinco pontos sobre dissuasão",
+      "url": "https://nij.ojp.gov/topics/articles/five-things-about-deterrence"
+    },
+    {
+      "id": "idade",
+      "nome": "Costa, De Faria, Iachan e Caballero, Economía (2018)",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/123053"
+    },
+    {
+      "id": "folha",
+      "nome": "Folhapress no ICL Notícias, sobre maioridade penal (outubro de 2026)",
+      "url": "https://iclnoticias.com.br/maioria-estudos-reducao-violencia-penal/"
+    },
+    {
+      "id": "prisao",
+      "nome": "Agência Brasil, sobre vagas em presídios (novembro de 2025)",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2025-11/zerar-deficit-de-202-mil-vagas-em-presidios-custaria-r-14-bilhoes"
+    },
+    {
+      "id": "armas",
+      "nome": "Cerqueira e De Mello, Ipea, Menos armas, menos crimes (2012)",
+      "url": "https://repositorio.ipea.gov.br/bitstream/11058/2927/1/TD_1721.pdf"
+    },
+    {
+      "id": "cameras",
+      "nome": "Monteiro, Fagundes e Guerra, FGV, sobre câmeras em São Paulo",
+      "url": "https://portal.fgv.br/en/artigos/body-cameras-police-uniforms-case-sao-paulo"
+    },
+    {
+      "id": "eaesp",
+      "nome": "Lima, Bueno e outros, FGV EAESP, sobre o programa Olho Vivo",
+      "url": "https://eaesp.fgv.br/administracao-publica/politicas-publicas/em-sao-paulo-cameras-corporais-contribuem-para-reducao-de-mortes-em-intervencoes-da-pm"
+    },
+    {
+      "id": "ec142",
+      "nome": "Senado Notícias, promulgação da emenda da segurança pública",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area"
+    }
+  ],
+  "cuidadoFontes": [
+    "atlas",
+    "apublica",
+    "jb"
+  ]
+}
