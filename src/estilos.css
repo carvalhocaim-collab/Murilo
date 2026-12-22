@@ -889,7 +889,8 @@ input[type='text'] {
 .texto-base { margin: 0; padding: 16px 18px; background: var(--superficie); border: 1px solid var(--borda); font-family: var(--fonte-leitura); font-size: 1.04rem; line-height: 1.6; }
 .texto-base p { margin: 0 0 8px; }
 .texto-base cite { font-size: 0.82rem; color: var(--suave); font-style: normal; }
-.enunciado { font-weight: 600; font-size: 1.05rem; line-height: 1.5; margin: 0; }
+.figura-enem { display: block; max-width: 100%; height: auto; margin: 4px auto 12px; background: #fff; padding: 8px; border-radius: 4px; }
+.enunciado { font-weight: 600; font-size: 1.05rem; line-height: 1.5; margin: 0; white-space: pre-line; }
 .alternativas { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .alternativa {
   display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; min-height: 48px; cursor: pointer;

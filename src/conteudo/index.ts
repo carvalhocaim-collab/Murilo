@@ -273,12 +273,30 @@ export const perguntaARevisar = (c: CartaoConteudo) =>
 
 // ---- ENEM ----
 
-export type DisciplinaEnem = 'historia' | 'geografia' | 'filosofia' | 'sociologia';
-export const DISCIPLINAS_ENEM: { id: DisciplinaEnem; nome: string }[] = [
-  { id: 'historia', nome: 'História' },
-  { id: 'geografia', nome: 'Geografia' },
-  { id: 'filosofia', nome: 'Filosofia' },
-  { id: 'sociologia', nome: 'Sociologia' },
+export type AreaEnem = 'linguagens' | 'humanas' | 'natureza' | 'matematica';
+export const AREAS_ENEM: { id: AreaEnem; nome: string; resumo: string }[] = [
+  { id: 'matematica', nome: 'Matemática', resumo: '45 questões, no 2º dia' },
+  { id: 'natureza', nome: 'Ciências da Natureza', resumo: '45 questões, no 2º dia' },
+  { id: 'linguagens', nome: 'Linguagens', resumo: '45 questões e a redação, no 1º dia' },
+  { id: 'humanas', nome: 'Ciências Humanas', resumo: '45 questões, no 1º dia' },
+];
+export type DisciplinaEnem =
+  | 'historia' | 'geografia' | 'filosofia' | 'sociologia'
+  | 'portugues' | 'literatura' | 'ingles'
+  | 'biologia' | 'fisica' | 'quimica'
+  | 'matematica';
+export const DISCIPLINAS_ENEM: { id: DisciplinaEnem; nome: string; area: AreaEnem }[] = [
+  { id: 'historia', nome: 'História', area: 'humanas' },
+  { id: 'geografia', nome: 'Geografia', area: 'humanas' },
+  { id: 'filosofia', nome: 'Filosofia', area: 'humanas' },
+  { id: 'sociologia', nome: 'Sociologia', area: 'humanas' },
+  { id: 'portugues', nome: 'Português', area: 'linguagens' },
+  { id: 'literatura', nome: 'Literatura e artes', area: 'linguagens' },
+  { id: 'ingles', nome: 'Inglês', area: 'linguagens' },
+  { id: 'biologia', nome: 'Biologia', area: 'natureza' },
+  { id: 'fisica', nome: 'Física', area: 'natureza' },
+  { id: 'quimica', nome: 'Química', area: 'natureza' },
+  { id: 'matematica', nome: 'Matemática', area: 'matematica' },
 ];
 export type TemaEnem = {
   id: string;
@@ -289,7 +307,7 @@ export type TemaEnem = {
   comoCai: string;
   saber: string[];
   armadilhas: string[];
-  ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[] };
+  ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[]; /** degraus de matemática */ capacidades?: string[] };
 };
 export type QuestaoEnem = {
   id: string;
@@ -300,10 +318,19 @@ export type QuestaoEnem = {
   alternativas: string[];
   correta: number;
   explicacao: string;
+  /** de que prova do Inep a questão saiu; sem isso, foi escrita para treino */
+  oficial?: { ano: number; numero: number; caderno: string };
+  /** figura da prova, em public/, com a descrição para quem não vê */
+  imagem?: { arquivo: string; descricao: string };
 };
 export const temasEnem = dadosEnem.temas as TemaEnem[];
 export const temaEnemPorId = new Map(temasEnem.map((t) => [t.id, t]));
 export const questoesEnem = dadosEnem.questoes as QuestaoEnem[];
 export const questaoEnemPorId = new Map(questoesEnem.map((q) => [q.id, q]));
+const areaDaDisciplina = new Map(DISCIPLINAS_ENEM.map((d) => [d.id, d.area]));
+export const areaDoTemaEnem = (id: string): AreaEnem => areaDaDisciplina.get(temaEnemPorId.get(id)!.disciplina)!;
+/** As questões de uma área: as oficiais primeiro. */
+export const questoesDaAreaEnem = (area: AreaEnem) =>
+  questoesEnem.filter((q) => areaDoTemaEnem(q.tema) === area).sort((a, b) => Number(!!b.oficial) - Number(!!a.oficial));
 /** Temas do ENEM que usam um momento, para marcar "cai no ENEM". */
 export const temasDoMarco = (id: string) => temasEnem.filter((t) => t.ligacoes.marcos.includes(id));

@@ -10,7 +10,8 @@ import {
 } from '../dados/materias';
 import { moduloAtual, nivelAtual, situacaoModulo } from '../dados/srs';
 import { EscadaArea, useEscadaDaArea } from './Biblioteca';
-import { PainelArea, useFirmesCap } from './Capacidades';
+import { PainelArea, useFirmesCap, useMatematicaDoDia } from './Capacidades';
+import { ROTULO_MATEMATICA } from '../dados/matematicaDoDia';
 import { NaoEncontrado } from './Modulo';
 import './direitos.css';
 import { Retrato, retratoDaAula } from '../componentes/Imagens';
@@ -248,10 +249,27 @@ function MateriaAulas({ m }: { m: Materia }) {
   );
 }
 
+/** O botão da matemática de hoje, a mesma que aparece na sessão do Início. */
+function MatematicaHoje() {
+  const d = useMatematicaDoDia();
+  return (
+    <section className="painel painel-faixa" aria-labelledby="t-mat-hoje">
+      <span className="sobretitulo">Matemática todo dia</span>
+      <h2 id="t-mat-hoje" className="titulo-secao">{d.habilidade?.nome ?? 'Questões do ENEM'}</h2>
+      <p>{d.feito ? 'Feito hoje. Amanhã vem o próximo passo.' : `${ROTULO_MATEMATICA[d.tipo]}.`}</p>
+      <div className="acoes">
+        <a className={d.feito ? 'botao-secundario' : 'botao'} href={d.href}>{d.feito ? 'Treinar mais' : d.tipo === 'aula' ? 'Começar a aula' : 'Treinar'}</a>
+        <a className="botao-secundario" href="#/enem/area/matematica">Matemática no ENEM</a>
+      </div>
+    </section>
+  );
+}
+
 function MateriaCap({ m }: { m: Materia }) {
   const areas = AREAS_CAP.filter((a) => m.indicesCap!.includes(a.indice));
   return (
     <>
+      {m.id === 'matematica' && <MatematicaHoje />}
       {m.id !== 'estudo' && <p className="acoes"><a className="botao" href="#/capacidades/hoje">Fazer o treino do dia (5 min)</a></p>}
       <div className="grade-capacidades">{areas.map((a) => <PainelArea key={a.id} area={a} />)}</div>
       {m.id === 'portugues' && (

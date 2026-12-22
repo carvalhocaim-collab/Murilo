@@ -138,8 +138,8 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     if (!q) return null;
     const letras = 'ABCDE';
     return {
-      titulo: 'Questão de treino',
-      texto: `Questão de treino no estilo do ENEM.\nTexto: ${q.texto}\nEnunciado: ${q.enunciado}\n${q.alternativas
+      titulo: q.oficial ? `Questão ${q.oficial.numero} do ENEM ${q.oficial.ano}` : 'Questão de treino',
+      texto: `${q.oficial ? `Questão oficial do ENEM ${q.oficial.ano}.` : 'Questão de treino no estilo do ENEM.'}\nTexto: ${q.texto}\n${q.imagem ? `Figura: ${q.imagem.descricao}\n` : ''}Enunciado: ${q.enunciado}\n${q.alternativas
         .map((a, i) => `${letras[i]}) ${a}`)
         .join('\n')}\nGabarito: ${letras[q.correta]}. Explicação do app: ${q.explicacao}`,
     };

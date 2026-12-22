@@ -6,6 +6,8 @@ import {
   lerSessao, mapaDaArea, montarTeste, proximoDegrau, questoesDe, sorteio,
   type AreaCap, type Estimativa, type Habilidade, type Questao, type Resposta, type SessaoDatada,
 } from '../dados/capacidades';
+import { aulaMatematicaPorId } from '../dados/capacidades/aulasMatematica';
+import { AREAS_MATEMATICA, matematicaDoDia } from '../dados/matematicaDoDia';
 import { NaoEncontrado } from './Modulo';
 
 const dataCurta = (d: Date) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
@@ -17,6 +19,18 @@ function useSessoes(area: AreaCap): SessaoDatada[] {
     .map((e) => ({ em: e.em, s: lerSessao(e.texto) }))
     .filter((x) => x.s)
     .map((x) => ({ ...x.s!, em: x.em }));
+}
+
+/** A aula ou o treino de matemática de hoje. */
+export function useMatematicaDoDia(fezEnemHoje = false) {
+  const { versoes } = useEstado();
+  return matematicaDoDia(AREAS_MATEMATICA.map((area) => ({
+    area,
+    sessoes: versoes(MODULO_CAP, 'questionario', area.indice).flatMap((e) => {
+      const s = lerSessao(e.texto);
+      return s ? [{ ...s, em: e.em }] : [];
+    }),
+  })), new Date(), fezEnemHoje);
 }
 
 /** A página principal: o mapa das duas áreas. */
@@ -158,6 +172,9 @@ export function HabilidadeTela({ area: idArea, habilidade }: { area?: string; ha
         <h1>{h.nome}</h1>
         <p className="subtitulo">{h.resumo}</p>
       </header>
+      {aulaMatematicaPorId.has(h.id) && (
+        <p className="acoes"><a className="botao" href={`#/capacidades/${area.id}/${h.id}/aula`}>Aula explicada, passo a passo</a></p>
+      )}
       <section aria-labelledby="t-explica">
         <h2 id="t-explica" className="titulo-secao">Como funciona</h2>
         {h.explica.map((p, k) => <p key={k} className="texto-leitura">{p}</p>)}
@@ -177,9 +194,11 @@ export function HabilidadeTela({ area: idArea, habilidade }: { area?: string; ha
   );
 }
 
-function Sessao({ area, modo, habilidade, criar, denovo }: {
+export function Sessao({ area, modo, habilidade, criar, denovo, aula, aoTerminar }: {
   /** sem área: treino do dia, com as duas áreas misturadas */
   area?: AreaCap; modo: 'teste' | 'treino'; habilidade?: Habilidade; criar: () => Questao[]; denovo?: () => void;
+  /** o treino do fim de uma aula explicada */
+  aula?: boolean; aoTerminar?: () => void;
 }) {
   const { escrever, estados, responderCartao } = useEstado();
   const questoes = useMemo(criar, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -208,7 +227,7 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
     for (const a of porArea) {
       const delas = area ? todas : todas.filter((r) => areaDaHabilidade(r.h).id === a.id);
       await escrever(MODULO_CAP, 'questionario', a.indice, JSON.stringify({
-        modo, ...(habilidade ? { habilidade: habilidade.id } : {}), ...(area ? {} : { diario: true }),
+        modo, ...(habilidade ? { habilidade: habilidade.id } : {}), ...(area ? {} : { diario: true }), ...(aula ? { aula: true } : {}),
         respostas: delas.map(({ h, q: qid, ok }) => ({ h, q: qid, ok })),
       }));
     }
@@ -219,6 +238,7 @@ function Sessao({ area, modo, habilidade, criar, denovo }: {
       const id = qq && cartaoDaQuestao(qq);
       if (id && !estados.has(id)) await responderCartao(id, Rating.Again, r.dada);
     }
+    aoTerminar?.();
   }
 
   function registrar(ok: boolean, dada: string) {
