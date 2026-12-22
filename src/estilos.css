@@ -1703,3 +1703,97 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .lista-resumo-guiada li.ajuda { border-left-color: var(--ouro); }
 .lista-resumo-guiada li.resposta { border-left-color: var(--terracota); }
 .lista-resumo-guiada li span { color: var(--suave); font-size: 0.92rem; }
+
+/* ================= Vivo: som, movimento e celebração (dez/2026) ================= */
+
+/* Botões que afundam ao tocar. */
+.botao, .botao-secundario, .botao-perigo { border-radius: 12px; transition: transform 0.08s ease, box-shadow 0.08s ease; }
+.botao { box-shadow: 0 4px 0 color-mix(in srgb, var(--destaque) 62%, black); }
+.botao-secundario { box-shadow: 0 4px 0 color-mix(in srgb, var(--azul) 45%, transparent); }
+.botao-perigo { box-shadow: 0 4px 0 color-mix(in srgb, var(--perigo) 45%, transparent); }
+.botao:active:not(:disabled), .botao-secundario:active:not(:disabled), .botao-perigo:active:not(:disabled) { transform: translateY(4px); box-shadow: none; }
+.botao:disabled, .botao-secundario:disabled, .botao-perigo:disabled { box-shadow: none; }
+.botao-grande { border-radius: 14px; box-shadow: 0 5px 0 color-mix(in srgb, var(--destaque) 62%, black); }
+.botao-grande:active { transform: translateY(5px); }
+.nota { border-radius: 12px; box-shadow: 0 4px 0 var(--borda); transition: transform 0.08s ease, box-shadow 0.08s ease; }
+.nota:active:not(:disabled) { transform: translateY(4px); box-shadow: none; }
+
+/* Faixa de resposta que sobe do rodapé depois de cada cartão. */
+.faixa-resposta {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 16px clamp(16px, 4vw, 56px) max(18px, env(safe-area-inset-bottom));
+  border-top: 3px solid; animation: faixa-sobe 0.22s ease-out;
+}
+.faixa-acerto { background: #e3efd9; border-color: #3d7a46; color: #1f4a26; --faixa: #3d7a46; }
+.faixa-erro { background: #f6e0d4; border-color: var(--terracota); color: #6b2c14; --faixa: var(--terracota); }
+@media (prefers-color-scheme: dark) {
+  .faixa-acerto { background: #1d2b1b; color: #cfe8c6; }
+  .faixa-erro { background: #2f1d14; color: #f3cdb8; }
+}
+.faixa-resposta-dentro { max-width: 960px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+.faixa-resposta-texto { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.faixa-resposta-texto strong { font-family: var(--fonte-titulo); font-size: 1.6rem; line-height: 1.1; }
+.faixa-resposta-texto span { font-size: 0.92rem; }
+.botao-faixa { background: var(--faixa); color: #fff; min-width: 150px; box-shadow: 0 4px 0 color-mix(in srgb, var(--faixa) 60%, black); }
+.botao-faixa:hover { background: var(--faixa); color: #fff; filter: brightness(1.08); }
+.faixa-resposta .coruja { flex-shrink: 0; animation: coruja-pula 0.5s ease-out; }
+@keyframes faixa-sobe { from { transform: translateY(100%); } }
+@keyframes coruja-pula { 30% { transform: translateY(-8px) rotate(-6deg); } 60% { transform: translateY(0) rotate(4deg); } }
+@media (max-width: 700px) {
+  .faixa-resposta { bottom: 66px; padding-bottom: 16px; }
+  .faixa-resposta-dentro { flex-wrap: wrap; }
+  .faixa-resposta .coruja { width: 40px; height: 40px; }
+  .botao-faixa { flex-basis: 100%; }
+}
+
+/* Barra de progresso da rodada. */
+.barra-sessao { display: flex; flex-direction: column; gap: 6px; }
+.barra-sessao-trilho { height: 14px; border-radius: 99px; background: var(--superficie-2); border: 1px solid var(--borda); overflow: hidden; }
+.barra-sessao-trilho span { display: block; height: 100%; border-radius: 99px; background: var(--terracota); transition: width 0.35s ease;
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.28) 0 35%, transparent 35%); }
+.barra-sessao-trilho.em-sequencia span { background-color: #c9a24a; box-shadow: 0 0 12px rgba(201, 162, 74, 0.8); }
+.seguidos { color: #b8892c; }
+
+/* Fim de sessão. */
+.fim-sessao { align-items: center; text-align: center; gap: 14px; padding-top: 28px; }
+.fim-sessao .titulo-secao { margin: 0; font-size: 2.2rem; }
+.fim-coruja { animation: coruja-pula 0.7s ease-out 0.15s; }
+.fim-numeros { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.fim-numeros li { display: flex; flex-direction: column; align-items: center; min-width: 110px; padding: 12px 14px; border: 2px solid var(--borda); border-radius: 14px; background: var(--superficie-2); }
+.fim-numeros strong { font-family: var(--fonte-titulo); font-size: 2rem; line-height: 1; color: var(--destaque); }
+.fim-numeros span { font-size: 0.82rem; color: var(--suave); }
+.fim-sessao .acoes, .fim-sessao > .botao { align-self: center; }
+
+/* Os 7 dias da semana. */
+.semana-dias { list-style: none; margin: 4px 0 0; padding: 0; display: flex; justify-content: center; gap: 8px; }
+.semana-dias li { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 0.78rem; font-weight: 700;
+  border: 2px solid #4a3a2c; color: var(--escuro-suave); }
+.semana-dias li.aceso { background: #c9a24a; border-color: #c9a24a; color: #14100d; box-shadow: 0 0 10px rgba(201, 162, 74, 0.5); }
+.semana-dias li.hoje { border-color: #e2825a; }
+.subiu { color: #e9b95a; }
+
+/* Templo que se ergue quando um nível sobe. */
+.templo-subindo .templo-cheio { animation: pedra-sobe 1.1s cubic-bezier(.2, .9, .3, 1.2) both; transform-box: fill-box; transform-origin: bottom; }
+.templo-subindo .sol { animation: sol-brilha 1.6s ease-out; }
+@keyframes pedra-sobe { from { transform: translateY(14px) scaleY(0.6); opacity: 0.2; } }
+@keyframes sol-brilha { 40% { transform: translateX(-50%) scale(1.35); filter: brightness(1.3); } }
+
+/* Trilha das matérias: círculos em zigue-zague. */
+.trilha-materia { position: relative; gap: 14px; }
+.trilha-materia .aula-trilha { position: relative; grid-template-columns: 56px 1fr auto; border-radius: 14px; border-width: 2px; margin-left: calc(var(--lado, 0) * 14px + 28px); margin-right: calc(28px - var(--lado, 0) * 14px); }
+.trilha-materia .aula-trilha .num { width: 48px; height: 44px; font-size: 1rem; font-weight: 700; background: var(--pedra); color: var(--suave); border: 0;
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--pedra) 65%, black); }
+.trilha-materia .aula-feita .num { background: #c9a24a; color: #14100d; box-shadow: 0 5px 0 #8a6a22; }
+.trilha-materia .aula-comecada .num { background: var(--superficie); color: var(--destaque); box-shadow: 0 5px 0 var(--destaque); }
+.trilha-materia .aula-atual { border-color: var(--destaque); }
+.trilha-materia .aula-atual .num { background: var(--destaque); color: var(--sobre-destaque); box-shadow: 0 5px 0 color-mix(in srgb, var(--destaque) 62%, black);
+  outline: 4px solid color-mix(in srgb, var(--destaque) 28%, transparent); outline-offset: 4px; animation: pulsar 1.8s ease-in-out infinite; }
+.balao-trilha { top: -16px; left: 6px; z-index: 2; }
+@keyframes pulsar { 50% { outline-offset: 8px; outline-color: color-mix(in srgb, var(--destaque) 10%, transparent); } }
+@media (max-width: 560px) {
+  .trilha-materia .aula-trilha { margin-left: calc(var(--lado, 0) * 6px + 12px); margin-right: calc(12px - var(--lado, 0) * 6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faixa-resposta, .faixa-resposta .coruja, .fim-coruja, .templo-subindo .templo-cheio, .templo-subindo .sol, .trilha-materia .aula-atual .num, .balao-trilha { animation: none; }
+  .botao, .botao-secundario, .botao-perigo, .nota { transition: none; }
+}

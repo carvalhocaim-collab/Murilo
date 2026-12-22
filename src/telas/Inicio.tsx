@@ -1,5 +1,6 @@
 import { NIVEIS } from '../conteudo';
 import { Templo } from '../componentes/Templo';
+import { SemanaDias, useNivelSubiu } from '../componentes/Celebrar';
 import { HojeRelacoes } from './Relacoes';
 import { frasePlano } from '../dados/calendario';
 import { useEstado } from '../dados/estado';
@@ -79,11 +80,13 @@ export function Inicio() {
   // "Começar" leva ao primeiro passo que falta; com tudo feito, leva às revisões extras.
   const proximo = passos.find((s) => !s.feito && !(s.href === '#/revisoes' && vencidas === 0));
   const feitos = passos.filter((s) => s.feito).length;
+  const nivelTemplo = doDia.tipo === 'aulas' ? degrauAtual(escadaDoDia) : nivel;
+  const subiu = useNivelSubiu(doDia.tipo === 'aulas' ? doDia.id : `modulo-${atual.id}`, nivelTemplo);
 
   return (
     <div className="pagina pagina-inicio">
       <section className="cena" aria-labelledby="saudacao">
-        <a className="cena-templo" href={`#/materia/${doDia.id}`} aria-label={`${doDia.nome}: ver a matéria de hoje`}>
+        <a className={`cena-templo${subiu ? ' templo-subindo' : ''}`} href={`#/materia/${doDia.id}`} aria-label={`${doDia.nome}: ver a matéria de hoje`}>
           <span className="sol" aria-hidden="true" />
           <Templo situacao={doDia.tipo === 'aulas' ? escadaDoDia : sit} rotulo={`Templo de ${doDia.nome}`} />
           <svg className="lama" viewBox="0 0 320 30" preserveAspectRatio="none" aria-hidden="true">
@@ -98,9 +101,10 @@ export function Inicio() {
             {doDia.tipo === 'aulas'
               ? (degrauAtual(escadaDoDia) > 0 ? `${doDia.nome}: degrau ${degrauAtual(escadaDoDia)} de 5` : `${doDia.nome}: começando a escada`)
               : `Módulo ${atual.numero} · ${nivel > 0 ? `erguido até ${NIVEIS[nivel - 1].nome}` : 'nenhum nível erguido ainda'}`}
-            {' · '}
-            <strong>{esta.dias} de {meta}</strong> dias de estudo esta semana
+            {subiu && <strong className="subiu"> · subiu um nível!</strong>}
           </p>
+          <SemanaDias datas={datasEstudo} agora={agora} />
+          <p className="cena-legenda"><strong>{esta.dias} de {meta}</strong> dias de estudo esta semana</p>
         </div>
       </section>
 

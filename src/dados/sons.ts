@@ -36,7 +36,7 @@ function nota(a: AudioContext, freq: number, inicio: number, dur: number, tipo: 
   o.stop(t + dur + 0.02);
 }
 
-export type Som = 'acerto' | 'erro' | 'licao' | 'conquista' | 'toque';
+export type Som = 'acerto' | 'erro' | 'licao' | 'conquista' | 'toque' | 'pedra';
 
 export function tocar(som: Som) {
   if (!sonsLigados()) return;
@@ -46,9 +46,19 @@ export function tocar(som: Som) {
     if (som === 'toque') nota(a, 660, 0, 0.06, 'triangle', 0.08);
     else if (som === 'acerto') { nota(a, 784, 0, 0.12, 'triangle'); nota(a, 1175, 0.09, 0.22, 'triangle'); }
     else if (som === 'erro') { nota(a, 330, 0, 0.14, 'sine', 0.14); nota(a, 262, 0.1, 0.22, 'sine', 0.12); }
+    else if (som === 'pedra') { nota(a, 110, 0, 0.32, 'triangle', 0.2); nota(a, 165, 0.05, 0.28, 'sine', 0.12); nota(a, 880, 0.3, 0.3, 'triangle', 0.08); }
     else if (som === 'licao') [523, 659, 784, 1047].forEach((f, i) => nota(a, f, i * 0.09, 0.28, 'triangle'));
     else [392, 523, 659, 784, 1047, 1319].forEach((f, i) => nota(a, f, i * 0.07, 0.35, 'triangle', 0.15));
   } catch { /* sem áudio: segue em silêncio */ }
+  vibrar(som);
+}
+
+/** Vibração curta no celular (Android). O iPhone não vibra pelo navegador: lá fica só o som. */
+export function vibrar(som: Som) {
+  const padrao: Partial<Record<Som, number | number[]>> = { acerto: 18, erro: [30, 60, 30], licao: [20, 40, 20, 40, 60], conquista: [20, 40, 20, 40, 80], pedra: 50 };
+  const v = padrao[som];
+  if (v === undefined) return;
+  try { (navigator as Navigator & { vibrate?: (p: number | number[]) => boolean }).vibrate?.(v); } catch { /* sem vibração */ }
 }
 
 const poucoMovimento = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;

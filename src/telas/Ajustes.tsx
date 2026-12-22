@@ -266,7 +266,7 @@ function SonsLigados() {
           if (e.target.checked) tocar('acerto');
         }}
       />
-      Sons nas lições e jogos (acerto, erro, conquista)
+      Sons e vibração nas lições, revisões e jogos
     </label>
   );
 }
