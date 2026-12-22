@@ -1,4 +1,5 @@
 import { GUIAS, type TipoVinculo } from './vinculos';
+import type { Retrato } from './retrato';
 // Relações: fichas dos amigos. Tudo fica só no aparelho.
 
 /** Algo que a pessoa disse (fato) ou que você supõe (a confirmar). */
@@ -26,6 +27,16 @@ export type DataImportante = { id: string; titulo: string; dia: string; ano?: nu
 /** Uma conversa: o plano antes e o que você aprendeu depois. */
 export type Conversa = { id: string; em: Date; plano: string; reflexao: string; /** de 1 (distante) a 5 (muito próximo) */ proximidade?: number };
 
+export type Previsao = {
+  id: string;
+  pergunta: string;
+  previsao: string;
+  em: Date;
+  resposta?: string;
+  resultado?: 'acertei' | 'quase' | 'errei';
+  conferidaEm?: Date;
+};
+
 export type MissaoFeita = { id: string; em: Date; nota?: string };
 
 export type Pessoa = {
@@ -51,6 +62,10 @@ export type Pessoa = {
   gratidao?: Nota[];
   /** limites que você quer combinar com a pessoa */
   limites?: Nota[];
+  /** retrato de personalidade: a sua hipótese sobre a pessoa */
+  retrato?: Retrato;
+  /** jogo "Prever e conferir" */
+  previsoes?: Previsao[];
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -302,6 +317,12 @@ export function lerFicha(texto: string, agora = new Date()): Pessoa {
   p.disse = lista(e.disse).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.acho = lista(e.acho).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
   p.evitar = lista(e.evitar).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
+  if (e.retrato && Array.isArray(e.retrato.respostas)) {
+    p.retrato = { respostas: e.retrato.respostas.map((v: unknown) => (typeof v === 'number' && v >= 0 && v <= 5 ? v : 0)), pistas: e.retrato.pistas ?? {}, em: e.retrato.em ? new Date(e.retrato.em) : agora };
+  }
+  if (Array.isArray(e.previsoes)) {
+    p.previsoes = e.previsoes.filter((x: Previsao) => x?.pergunta && x?.previsao).map((x: Previsao) => ({ ...x, id: novoId(), em: x.em ? new Date(x.em) : agora, ...(x.conferidaEm ? { conferidaEm: new Date(x.conferidaEm) } : {}) }));
+  }
   for (const k of ['gratidao', 'limites'] as const) {
     const notas = lista(e[k]).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
     if (notas.length) p[k] = notas;
@@ -337,6 +358,8 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     evitar: junta(atual.evitar, nova.evitar),
     gratidao: junta(atual.gratidao ?? [], nova.gratidao ?? []),
     limites: junta(atual.limites ?? [], nova.limites ?? []),
+    retrato: atual.retrato ?? nova.retrato,
+    previsoes: [...(atual.previsoes ?? []), ...(nova.previsoes ?? []).filter((x) => !(atual.previsoes ?? []).some((y) => y.pergunta === x.pergunta && y.previsao === x.previsao))],
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
     conversas: [...atual.conversas, ...nova.conversas],

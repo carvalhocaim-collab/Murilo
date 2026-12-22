@@ -8,6 +8,7 @@ import {
 import { apagarTudo, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
+import { ligarSons, sonsLigados, tocar } from '../dados/sons';
 import { MINUTOS_ATE_PAUSA, pausasDesligadas, religarPausas } from '../componentes/Pausas';
 
 export function Ajustes() {
@@ -115,6 +116,7 @@ export function Ajustes() {
           value={ajustes.escala}
           onChange={(e) => mudarAjustes({ escala: +e.target.value })}
         />
+        <SonsLigados />
       </section>
 
       <section className="painel">
@@ -248,5 +250,23 @@ function LembretePausaAjuste() {
         Sugerir uma pausa de 5 minutos depois de {MINUTOS_ATE_PAUSA} minutos seguidos de estudo
       </label>
     </section>
+  );
+}
+
+function SonsLigados() {
+  const [ligados, setLigados] = useState(sonsLigados);
+  return (
+    <label className="linha-check">
+      <input
+        type="checkbox"
+        checked={ligados}
+        onChange={(e) => {
+          ligarSons(e.target.checked);
+          setLigados(e.target.checked);
+          if (e.target.checked) tocar('acerto');
+        }}
+      />
+      Sons nas lições e jogos (acerto, erro, conquista)
+    </label>
   );
 }

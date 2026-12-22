@@ -245,7 +245,7 @@ export function CorujaTela({ tipo, id, modoInicial }: { tipo?: string; id?: stri
   );
 }
 
-function ConfigurarCoruja({ aoSalvar }: { aoSalvar: (c: string) => void }) {
+export function ConfigurarCoruja({ aoSalvar }: { aoSalvar: (c: string) => void }) {
   const [c, setC] = useState('');
   return (
     <div className="pagina estreita coruja">

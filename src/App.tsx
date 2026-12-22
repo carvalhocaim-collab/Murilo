@@ -11,6 +11,7 @@ import { Ajustes } from './telas/Ajustes';
 import { Aulas, AulaTela } from './telas/Aula';
 import { Marcos, PaisTela } from './telas/Mundo';
 
+const AulaGuiada = lazy(() => import('./telas/AulaGuiada').then((m) => ({ default: m.AulaGuiada })));
 const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
 const Assistente = lazy(() => import('./telas/Assistente').then((m) => ({ default: m.Assistente })));
 const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default: m.Responder })));
@@ -26,6 +27,7 @@ import { Modulo, NaoEncontrado } from './telas/Modulo';
 import { PessoaTela, Relacoes } from './telas/Relacoes';
 import { AulaPsicologia, TrilhaPsicologia } from './telas/RelacoesPsicologia';
 import { MeConhecer } from './telas/MeConhecer';
+import { LicaoRelacao, TrilhaRelacoes } from './telas/RelacoesTrilha';
 import { Capacidades, HabilidadeTela, TesteCapacidade, TreinoDoDia } from './telas/Capacidades';
 import { Personagens, PersonagemTela } from './telas/Personagens';
 import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
@@ -122,6 +124,14 @@ export function App() {
       tela = <AulaTela id={arg} key={arg} />;
       ativa = 'materias';
       break;
+    case 'guiada':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
+          <AulaGuiada id={arg} key={arg} />
+        </Suspense>
+      );
+      ativa = 'materias';
+      break;
     case 'mundo':
       tela = (
         <Suspense fallback={<div className="carregando" role="status">Abrindo o mapa…</div>}>
@@ -173,7 +183,9 @@ export function App() {
       tela =
         arg === 'aprender' ? (partes[2] ? <AulaPsicologia id={partes[2]} key={partes[2]} /> : <TrilhaPsicologia />)
           : arg === 'eu' ? <MeConhecer />
-            : <Relacoes />;
+            : arg === 'trilha' ? <TrilhaRelacoes />
+              : arg === 'licao' ? <LicaoRelacao id={partes[2]} key={partes[2]} />
+                : <Relacoes />;
       break;
     case 'pessoa':
       tela = <PessoaTela id={arg} key={arg} />;

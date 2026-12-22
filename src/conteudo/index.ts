@@ -2,6 +2,7 @@ import dados from './trilha.json';
 import dadosAulas from './aulas.json';
 import dadosMundo from './mundo.json';
 import { CARTOES_RELACOES } from '../dados/relacoes';
+import { CARTOES_TRILHA_REL } from '../dados/trilhaRelacoes';
 import type { Selo } from '../dados/evidencia';
 import { CARTOES_PSI, MODULO_PSI } from '../dados/psicologiaRelacoes';
 import { CARTOES_CAP, MODULO_CAP } from '../dados/capacidades';
@@ -67,7 +68,22 @@ export type Aula = {
   ligacao: string;
   leia: string;
   cartoes: CartaoConteudo[];
+  /** roteiro da aula guiada pela Coruja (por enquanto, só nas aulas de Filosofia) */
+  guiada?: Guiada;
 };
+
+/** Um passo da aula guiada: um conceito, a pergunta de verificação e o que a Coruja usa para corrigir. */
+export type PassoGuiado = {
+  conceito: string;
+  pergunta: string;
+  /** o que uma boa resposta precisa conter */
+  esperadas: string[];
+  /** equívocos comuns e a correção de cada um */
+  erros: { erro: string; correcao: string }[];
+  /** a palavra-chave pedida no terceiro degrau de ajuda */
+  palavra: string;
+};
+export type Guiada = { passos: PassoGuiado[]; pratica: { pergunta: string; esperadas: string[] } };
 
 /** Aulas dos pensadores, em ordem cronológica. Os cartões delas entram nas revisões, mas não no templo. */
 export const aulas = (dadosAulas as Aula[]).slice().sort((a, b) => a.ano - b.ano);
@@ -137,7 +153,7 @@ export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.incl
 export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
 
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
 /** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Relações, de Capacidades e de Línguas. */
 export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
 /** O país de onde veio um cartão, se ele for de país. */
