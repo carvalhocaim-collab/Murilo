@@ -1,3 +1,4 @@
+import { AbasArea } from '../componentes/Dividir';
 import { useMemo, useState } from 'react';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
@@ -79,6 +80,7 @@ export function MapaMundo() {
 
   return (
     <div className="pagina larga">
+      <AbasArea area="mundo" atual="mundo" />
       <header className="cabeca-pagina">
         <span className="sobretitulo">Mundo · história e geografia</span>
         <h1>Mapa do mundo</h1>

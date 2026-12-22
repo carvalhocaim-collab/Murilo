@@ -1,0 +1,48 @@
+{
+  "maquiavel": [
+    {"tipo":"comparar","titulo":"Metade a metade","colunas":["Fortuna","Virtù"],"linhas":[{"rotulo":"É","valores":["o acaso, as circunstâncias","a capacidade de agir na hora certa"]},{"rotulo":"Na imagem dele","valores":["um rio que transborda","os diques feitos antes"]}]},
+    {"tipo":"eixo","titulo":"Que imagem o príncipe deve ter?","itens":[{"t":"Odiado","d":"o pior: evite sempre"},{"t":"Temido","d":"mais seguro, se for preciso escolher"},{"t":"Amado e temido","d":"o ideal, difícil de juntar"}]}
+  ],
+  "hobbes": [
+    {"tipo":"fluxo","titulo":"Do medo ao Leviatã","itens":[{"t":"Todos são parecidos em força e desejos"},{"t":"Competição, desconfiança e glória"},{"t":"Guerra de todos contra todos"},{"t":"Pacto","d":"cada um abre mão do direito de se governar"},{"t":"Soberano absoluto","d":"em troca de paz"}]}
+  ],
+  "locke": [
+    {"tipo":"fluxo","titulo":"O governo como confiança","itens":[{"t":"Direitos naturais","d":"vida, liberdade e propriedade"},{"t":"Falta um juiz imparcial"},{"t":"Governo por consentimento"},{"t":"Se ele viola os direitos, quebra a confiança"},{"t":"O povo pode resistir"}]}
+  ],
+  "rousseau": [
+    {"tipo":"comparar","titulo":"Duas vontades","colunas":["Vontade de todos","Vontade geral"],"linhas":[{"rotulo":"É","valores":["a soma dos interesses de cada um","o que busca o bem comum"]},{"rotulo":"Gera","valores":["acordos entre interesses","a lei legítima"]}]},
+    {"tipo":"fluxo","titulo":"A origem da desigualdade","itens":[{"t":"Vida simples e isolada"},{"t":"Alguém cerca a terra: “isto é meu”"},{"t":"A propriedade gera desigualdade"},{"t":"As leis a consolidam"}]}
+  ],
+  "tocqueville": [
+    {"tipo":"fluxo","titulo":"O risco escondido na igualdade","itens":[{"t":"Igualdade de condições"},{"t":"Cada um se fecha na vida privada"},{"t":"O Estado cuida de tudo"},{"t":"Despotismo brando","d":"cidadãos perdem o hábito de agir"}]},
+    {"tipo":"rede","titulo":"O que protege a liberdade","centro":"Cidadãos que agem juntos","itens":[{"t":"Associações civis"},{"t":"Governo local"},{"t":"Jornais e debate"}]}
+  ],
+  "arendt": [
+    {"tipo":"comparar","titulo":"Três atividades humanas","colunas":["Trabalho","Obra","Ação"],"linhas":[{"rotulo":"Faz","valores":["o que mantém a vida","objetos que duram","política, entre pessoas"]},{"rotulo":"Exemplo","valores":["cozinhar","construir uma mesa","debater na assembleia"]}]}
+  ],
+  "rawls": [
+    {"tipo":"fluxo","titulo":"O véu da ignorância","itens":[{"t":"Imagine que você vai criar as regras da sociedade"},{"t":"Mas não sabe quem será nela","d":"rico ou pobre, talentoso ou não"},{"t":"Você protege quem pode ficar na pior posição"},{"t":"Surgem regras justas para todos"}]},
+    {"tipo":"camadas","titulo":"A ordem dos princípios","itens":[{"t":"1º Liberdades iguais","d":"vêm antes de tudo"},{"t":"2º Oportunidades iguais","d":"cargos abertos a todos"},{"t":"2º Diferença","d":"desigualdade só se ajudar os menos favorecidos"}]}
+  ],
+  "bobbio": [
+    {"tipo":"quadro","titulo":"Igualdade e liberdade, segundo Bobbio","colunas":["Mais igualitário","Menos igualitário"],"linhas":["Aceita a liberdade","Rejeita a liberdade"],"celulas":[["Centro-esquerda","Centro-direita"],["Extrema-esquerda","Extrema-direita"]],"nota":"É uma classificação de Bobbio, discutida por outros autores."}
+  ],
+  "constituicao-1988": [
+    {"tipo":"rede","titulo":"Freios e contrapesos","centro":"Cada poder limita os outros","itens":[{"t":"Legislativo","d":"faz as leis e fiscaliza"},{"t":"Executivo","d":"governa e pode vetar leis"},{"t":"Judiciário","d":"julga e pode anular leis inconstitucionais"}]},
+    {"tipo":"camadas","titulo":"Os níveis da federação","itens":[{"t":"União","d":"o país inteiro"},{"t":"Estados e Distrito Federal"},{"t":"Municípios","d":"o mais perto de você"}]}
+  ],
+  "democracia": [
+    {"tipo":"comparar","titulo":"Formas de decidir","colunas":["Direta","Representativa","Semidireta"],"linhas":[{"rotulo":"Quem decide","valores":["os cidadãos","os eleitos","os eleitos, com consultas ao povo"]},{"rotulo":"Exemplo","valores":["assembleia em Atenas","eleger deputados","plebiscito e referendo"]}]},
+    {"tipo":"fluxo","titulo":"Como uma democracia se desgasta por dentro","itens":[{"t":"Ataques à imprensa e aos juízes"},{"t":"Mudança das regras do jogo"},{"t":"Perseguição à oposição"},{"t":"Eleições que já não são justas"}]}
+  ],
+  "direitos-humanos": [
+    {"tipo":"camadas","titulo":"As gerações se somam","itens":[{"t":"Terceira","d":"direitos coletivos: paz, meio ambiente"},{"t":"Segunda","d":"direitos sociais: saúde, educação, trabalho"},{"t":"Primeira","d":"liberdades civis e políticas: voto, expressão"}]}
+  ],
+  "geopolitica": [
+    {"tipo":"linha","titulo":"Quantos polos de poder?","itens":[{"t":"1947 a 1991","d":"bipolar: EUA e URSS"},{"t":"Anos 1990","d":"unipolar: EUA"},{"t":"Hoje","d":"multipolar: vários centros"}]},
+    {"tipo":"comparar","titulo":"Dois tipos de poder","colunas":["Hard power","Soft power"],"linhas":[{"rotulo":"Usa","valores":["armas e dinheiro","cultura, valores e prestígio"]},{"rotulo":"Exemplo","valores":["sanções e tropas","cinema, música, universidades"]}]}
+  ],
+  "poder-legitimidade": [
+    {"tipo":"comparar","titulo":"Por que obedecemos?","colunas":["Tradicional","Carismática","Racional-legal"],"linhas":[{"rotulo":"Porque","valores":["sempre foi assim","o líder parece extraordinário","a regra manda"]},{"rotulo":"Obedece-se a","valores":["herdeiros e costumes","uma pessoa","um cargo"]},{"rotulo":"Exemplo","valores":["rei","profeta ou líder de massas","servidor público"]}]}
+  ]
+}

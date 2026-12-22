@@ -5,6 +5,8 @@ Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módul
 ## O que tem nesta versão (0.1)
 
 - **Início**: revisões do dia, módulo atual e placar honesto (quanto você lembrou nas revisões dos últimos 30 dias).
+- **Menu**: 4 itens fixos (Início, Matérias, Revisões, ENEM) e o “Mais”, em três grupos: Estudar, Vida real e Seu espaço. O Templo fica dentro da Filosofia do Rascunho; o Método, em Ajustes; a coruja do alto da tela abre a assistente, a professora e o Responder. Os endereços antigos continuam valendo.
+- **Páginas em partes**: as páginas longas mostram uma parte por vez (`src/componentes/Dividir.tsx`).
 - **Templo**: as 4 etapas e os 13 módulos, cada um com os 5 níveis (Vocabulário, Mapa, Argumento, Crítica, Autoria).
 - **Lição**: pergunta de abertura → texto-base → explicar de memória → fechamento.
 - **Revisões**: cartões com resposta escrita, agendados pelo FSRS (o algoritmo do Anki), com módulos intercalados.
@@ -51,6 +53,7 @@ O workflow `android.yml` gera o APK e, na `main`, publica em Releases. Para o An
 - `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
 - `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
 - `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/`, `conteudo/marcos/`, `conteudo/pessoas/` e `conteudo/enem/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
+- `conteudo/esquemas/`: os esquemas visuais das aulas, um arquivo por área, com a aula como chave. Os tipos (fluxo, ciclo, camadas, linha, eixo, rede, comparar, quadro e desenho) estão em `src/componentes/Esquema.tsx`. O app lê esses arquivos direto, sem gerar nada; `tests/esquemas.test.ts` confere se cada esquema pertence a uma aula e está completo. Aula nova sem esquema funciona normalmente. **Ainda a revisar.**
 - `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json`, `mundo.json` e `enem.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
 
 ## Desenvolvimento

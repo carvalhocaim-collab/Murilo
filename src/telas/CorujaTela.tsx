@@ -1,3 +1,4 @@
+import { AbasArea } from '../componentes/Dividir';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Coruja } from '../componentes/Templo';
 import {
@@ -147,6 +148,7 @@ export function CorujaTela({ tipo, id, modoInicial }: { tipo?: string; id?: stri
   const modoAtual = MODOS.find((m) => m.id === modo)!;
   return (
     <div className="pagina estreita coruja">
+      <AbasArea area="coruja" atual="coruja" />
       <header className="cabeca-pagina coruja-cabeca">
         <Coruja tamanho={54} />
         <div>
@@ -249,6 +251,7 @@ export function ConfigurarCoruja({ aoSalvar }: { aoSalvar: (c: string) => void }
   const [c, setC] = useState('');
   return (
     <div className="pagina estreita coruja">
+      <AbasArea area="coruja" atual="coruja" />
       <header className="cabeca-pagina coruja-cabeca">
         <Coruja tamanho={54} />
         <div>

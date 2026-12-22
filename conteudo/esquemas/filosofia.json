@@ -1,0 +1,58 @@
+{
+  "pre-socraticos": [
+    {"tipo":"comparar","titulo":"Do mito ao logos","colunas":["Mito","Logos"],"linhas":[{"rotulo":"Explica por","valores":["histórias de deuses","causas naturais"]},{"rotulo":"Aceita-se por","valores":["tradição","argumento que se pode discutir"]}]},
+    {"tipo":"comparar","titulo":"Tudo muda ou nada muda?","colunas":["Heráclito","Parmênides"],"linhas":[{"rotulo":"A realidade","valores":["é mudança: tudo flui","é uma só: o ser é"]},{"rotulo":"A outra ideia","valores":["a permanência engana","a mudança é aparência"]}]}
+  ],
+  "socrates": [
+    {"tipo":"ciclo","titulo":"O método socrático","itens":[{"t":"Pedir uma definição","d":"“o que é a coragem?”"},{"t":"Fazer perguntas"},{"t":"Achar a contradição"},{"t":"Reconhecer que não sabia, e tentar de novo"}]}
+  ],
+  "platao": [
+    {"tipo":"camadas","titulo":"A saída da caverna","itens":[{"t":"O Sol","d":"o Bem, visto por quem saiu"},{"t":"As coisas fora da caverna","d":"as Formas, conhecidas pela razão"},{"t":"Os objetos e o fogo","d":"o que produz as sombras"},{"t":"As sombras na parede","d":"o que os sentidos mostram"}]},
+    {"tipo":"comparar","titulo":"Alma e cidade têm a mesma ordem","colunas":["Na alma","Na cidade"],"linhas":[{"rotulo":"Governa","valores":["razão","filósofos"]},{"rotulo":"Apoia","valores":["ânimo","guardiões"]},{"rotulo":"Produz e deseja","valores":["apetite","produtores"]}]}
+  ],
+  "aristoteles": [
+    {"tipo":"eixo","titulo":"A virtude é o meio-termo","itens":[{"t":"Covardia","d":"falta"},{"t":"Coragem","d":"a medida certa para a pessoa e a situação"},{"t":"Temeridade","d":"excesso"}]},
+    {"tipo":"fluxo","titulo":"Como o caráter se forma","itens":[{"t":"Um ato justo"},{"t":"Repetição"},{"t":"Hábito"},{"t":"Caráter"},{"t":"Vida boa (eudaimonia)"}]}
+  ],
+  "epicteto": [
+    {"tipo":"comparar","titulo":"Dicotomia do controle","colunas":["Depende de mim","Não depende de mim"],"linhas":[{"rotulo":"O quê","valores":["juízos, desejos, escolhas","corpo, bens, reputação, cargos"]},{"rotulo":"O que fazer","valores":["cuidar e treinar","aceitar, sem tratar como seu"]}]},
+    {"tipo":"fluxo","titulo":"Onde fica a liberdade","itens":[{"t":"Acontece algo"},{"t":"Surge uma impressão"},{"t":"Eu dou ou nego meu acordo","d":"aqui está a escolha"},{"t":"Vêm a emoção e a ação"}]}
+  ],
+  "seneca": [
+    {"tipo":"rede","titulo":"Para onde vai o tempo","centro":"O tempo, único bem nosso","itens":[{"t":"Ambição"},{"t":"Negócios dos outros"},{"t":"Agradar"},{"t":"Adiar"},{"t":"Viver","d":"o único uso que não é perda"}]}
+  ],
+  "filosofia-medieval": [
+    {"tipo":"comparar","titulo":"Dois caminhos entre fé e razão","colunas":["Agostinho","Tomás de Aquino"],"linhas":[{"rotulo":"Ideia central","valores":["crer para compreender","fé e razão em harmonia"]},{"rotulo":"A razão","valores":["é iluminada pela fé","chega sozinha a algumas verdades"]},{"rotulo":"Inspiração","valores":["Platão","Aristóteles"]}]}
+  ],
+  "descartes": [
+    {"tipo":"fluxo","titulo":"A dúvida metódica","itens":[{"t":"Os sentidos já me enganaram","d":"duvido deles"},{"t":"Posso estar sonhando","d":"duvido do mundo"},{"t":"Um gênio maligno poderia me enganar","d":"duvido até da matemática"},{"t":"Mas, se duvido, penso"},{"t":"Penso, logo existo","d":"a primeira certeza"}]}
+  ],
+  "hume": [
+    {"tipo":"fluxo","titulo":"De onde vem a ideia de causa","itens":[{"t":"Vemos a bola A bater"},{"t":"Vemos a bola B andar"},{"t":"Isso se repete muitas vezes"},{"t":"O hábito nos faz esperar"},{"t":"Chamamos de “causa”","d":"mas a conexão nunca foi vista"}]},
+    {"tipo":"comparar","titulo":"O salto que precisa de justificativa","colunas":["É","Deve ser"],"linhas":[{"rotulo":"Fala de","valores":["fatos","valores"]},{"rotulo":"Exemplo","valores":["“as pessoas mentem”","“não se deve mentir”"]}]}
+  ],
+  "utilitarismo": [
+    {"tipo":"comparar","titulo":"O que decide se a ação é certa?","colunas":["Utilitarismo","Ética do dever (Kant)"],"linhas":[{"rotulo":"Olha para","valores":["as consequências","a regra e a intenção"]},{"rotulo":"Pergunta","valores":["gera a maior felicidade?","poderia valer para todos?"]}]},
+    {"tipo":"comparar","titulo":"Princípio do dano","colunas":["Só me afeta","Prejudica outros"],"linhas":[{"rotulo":"O Estado","valores":["não deve proibir","pode limitar"]},{"rotulo":"Exemplo","valores":["escolher a minha religião","dirigir bêbado"]}]}
+  ],
+  "kant": [
+    {"tipo":"fluxo","titulo":"O teste da lei universal","itens":[{"t":"Qual é a regra da minha ação?","d":"“prometo sem intenção de cumprir”"},{"t":"E se todos agissem assim?"},{"t":"Ninguém acreditaria em promessas"},{"t":"A regra se destrói: a ação é errada"}]},
+    {"tipo":"quadro","titulo":"Conforme o dever ou por dever?","colunas":["O que faz","Por que faz"],"linhas":["Comerciante A","Comerciante B"],"celulas":[["Não engana o cliente","Medo de perder a freguesia"],["Não engana o cliente","Porque é o certo"]],"destaque":[[1,1]],"nota":"As duas ações são iguais por fora. Só a segunda tem valor moral para Kant."}
+  ],
+  "nietzsche": [
+    {"tipo":"fluxo","titulo":"Depois da morte de Deus","itens":[{"t":"A fé deixa de sustentar os valores"},{"t":"Niilismo","d":"nada parece ter valor"},{"t":"Atravessar","d":"perguntar de onde vieram os valores"},{"t":"Criar novos valores"}]},
+    {"tipo":"comparar","titulo":"Duas morais","colunas":["Dos senhores","Dos escravos"],"linhas":[{"rotulo":"Nasce","valores":["da afirmação de si","do ressentimento"]},{"rotulo":"Chama de bom","valores":["o forte e nobre","o humilde"]}]}
+  ],
+  "camus": [
+    {"tipo":"rede","titulo":"O absurdo nasce do encontro","centro":"O absurdo","itens":[{"t":"O ser humano pede sentido"},{"t":"O mundo responde com silêncio"}]},
+    {"tipo":"comparar","titulo":"Três respostas ao absurdo","colunas":["Suicídio","Salto de fé","Revolta"],"linhas":[{"rotulo":"O que faz","valores":["elimina quem pergunta","inventa uma resposta","mantém a pergunta e vive"]},{"rotulo":"Para Camus","valores":["fuga","fuga","a resposta lúcida"]}]}
+  ],
+  "sartre": [
+    {"tipo":"comparar","titulo":"O que vem primeiro?","colunas":["Um objeto","Uma pessoa"],"linhas":[{"rotulo":"Primeiro","valores":["a ideia: para que serve","a existência"]},{"rotulo":"Depois","valores":["a existência","o que ela faz de si"]}]},
+    {"tipo":"fluxo","titulo":"Má-fé","itens":[{"t":"Sou livre para escolher"},{"t":"Isso dá angústia"},{"t":"Finjo que não tenho escolha","d":"“eu sou assim”"},{"t":"Escondo de mim a minha liberdade"}]}
+  ],
+  "beauvoir": [
+    {"tipo":"comparar","titulo":"Transcendência e imanência","colunas":["Transcendência","Imanência"],"linhas":[{"rotulo":"É","valores":["projetar, criar, escolher","repetir e conservar"]},{"rotulo":"Foi reservada","valores":["aos homens","às mulheres"]}]},
+    {"tipo":"fluxo","titulo":"“Torna-se mulher”","itens":[{"t":"Nasce uma menina"},{"t":"Educação, costumes, instituições"},{"t":"Papéis apresentados como naturais"},{"t":"O que se chama de “feminino”"}]}
+  ]
+}

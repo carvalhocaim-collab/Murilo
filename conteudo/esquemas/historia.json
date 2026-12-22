@@ -1,0 +1,47 @@
+{
+  "herodoto": [
+    {"tipo":"fluxo","titulo":"A história como investigação","itens":[{"t":"Ouvir testemunhos"},{"t":"Comparar as versões"},{"t":"Relatar o que se diz"},{"t":"Avisar quando duvida"}]}
+  ],
+  "tucidides": [
+    {"tipo":"camadas","titulo":"Pretexto e causa verdadeira","itens":[{"t":"O que se diz","d":"os pretextos imediatos"},{"t":"O que está por baixo","d":"medo, honra e interesse"},{"t":"A causa mais verdadeira","d":"o poder de Atenas cresce, e Esparta teme"}]}
+  ],
+  "bloch": [
+    {"tipo":"ciclo","titulo":"Presente e passado se explicam","itens":[{"t":"Uma pergunta do presente"},{"t":"Procurar vestígios"},{"t":"Interrogar os vestígios"},{"t":"Entender melhor o passado, e o presente"}]}
+  ],
+  "braudel": [
+    {"tipo":"camadas","titulo":"Os três tempos, da superfície ao fundo","itens":[{"t":"Acontecimentos","d":"dias e anos: batalhas, governos (a espuma)"},{"t":"Conjunturas","d":"décadas: ciclos da economia"},{"t":"Longa duração","d":"séculos: relevo, clima, mentalidades"}]}
+  ],
+  "hobsbawm": [
+    {"tipo":"linha","titulo":"As eras de Hobsbawm","itens":[{"t":"1789","d":"Revolução Francesa: começa o longo século XIX"},{"t":"1914","d":"Primeira Guerra: começa o breve século XX"},{"t":"1945 a 1973","d":"era de ouro"},{"t":"1991","d":"fim da URSS: termina o breve século XX"}]},
+    {"tipo":"comparar","titulo":"A dupla revolução","colunas":["Industrial","Francesa"],"linhas":[{"rotulo":"Onde","valores":["Grã-Bretanha","França"]},{"rotulo":"Mudou","valores":["a economia","a política"]},{"rotulo":"Deixou","valores":["fábricas e capitalismo industrial","nação, cidadania e direitos"]}]}
+  ],
+  "thompson": [
+    {"tipo":"fluxo","titulo":"Como uma classe se faz","itens":[{"t":"Experiências comuns","d":"trabalho, fome, disciplina do relógio"},{"t":"Perceber interesses iguais"},{"t":"Organizar-se contra outros interesses"},{"t":"A classe","d":"um processo, e não uma coisa"}]}
+  ],
+  "ginzburg": [
+    {"tipo":"comparar","titulo":"Duas escalas de observação","colunas":["História de grandes sínteses","Micro-história"],"linhas":[{"rotulo":"Olha para","valores":["séculos e países","uma pessoa ou aldeia"]},{"rotulo":"Mostra","valores":["o quadro geral","o que o quadro geral esconde"]}]},
+    {"tipo":"ciclo","titulo":"Circularidade cultural","itens":[{"t":"Cultura das elites","d":"livros"},{"t":"Menocchio lê e reinterpreta"},{"t":"Cultura camponesa oral"}]}
+  ],
+  "sergio-buarque": [
+    {"tipo":"comparar","titulo":"Semeador e ladrilhador","colunas":["Portugueses: semeador","Espanhóis: ladrilhador"],"linhas":[{"rotulo":"Cidades","valores":["crescem sem plano rígido","planejadas em xadrez"]},{"rotulo":"Ocupação","valores":["mais no litoral","entra pelo interior"]}]},
+    {"tipo":"comparar","titulo":"Duas formas de tratar o cargo público","colunas":["Patrimonialismo","Estado impessoal"],"linhas":[{"rotulo":"O cargo é","valores":["propriedade de quem ocupa","uma função com regras"]},{"rotulo":"Escolha por","valores":["amizade e confiança","competência"]}]}
+  ],
+  "brasil-colonia": [
+    {"tipo":"comparar","titulo":"O pacto colonial","colunas":["Colônia","Metrópole"],"linhas":[{"rotulo":"Vende","valores":["açúcar, ouro, matérias-primas","produtos manufaturados"]},{"rotulo":"Pode comerciar com","valores":["só a metrópole","outros países"]},{"rotulo":"Fica com","valores":["a dependência","o lucro"]}]},
+    {"tipo":"rede","titulo":"O tripé da plantation","centro":"Plantation","itens":[{"t":"Grande propriedade"},{"t":"Um só produto, para exportar"},{"t":"Trabalho escravizado"}]}
+  ],
+  "brasil-imperio": [
+    {"tipo":"linha","titulo":"Uma abolição a conta-gotas","itens":[{"t":"1822","d":"Independência, com a escravidão mantida"},{"t":"1850","d":"Lei Eusébio de Queirós: fim do tráfico. Lei de Terras: só se tem terra comprando"},{"t":"1871","d":"Lei do Ventre Livre"},{"t":"1885","d":"Lei dos Sexagenários"},{"t":"1888","d":"Lei Áurea: abolição sem terra nem indenização"}]},
+    {"tipo":"rede","titulo":"Os quatro poderes de 1824","centro":"Poder Moderador | só do imperador, acima dos outros","itens":[{"t":"Legislativo"},{"t":"Executivo"},{"t":"Judiciário"}]}
+  ],
+  "era-vargas": [
+    {"tipo":"ciclo","titulo":"A troca do coronelismo","itens":[{"t":"O coronel controla os votos da região"},{"t":"O governo estadual se elege"},{"t":"O governo devolve favores e cargos"}]},
+    {"tipo":"linha","titulo":"De 1889 a 1945","itens":[{"t":"1889","d":"Proclamação da República"},{"t":"1930","d":"Vargas chega ao poder"},{"t":"1934","d":"nova Constituição"},{"t":"1937","d":"Estado Novo: ditadura"},{"t":"1943","d":"Consolidação das Leis do Trabalho"},{"t":"1945","d":"Vargas é deposto"}]}
+  ],
+  "ditadura-militar": [
+    {"tipo":"linha","titulo":"Da ditadura à democracia","itens":[{"t":"1964","d":"golpe civil-militar"},{"t":"1968","d":"AI-5: Congresso fechado, garantias suspensas"},{"t":"1968 a 1973","d":"milagre econômico, com concentração de renda"},{"t":"1979","d":"Anistia"},{"t":"1985","d":"eleição indireta de Tancredo Neves"},{"t":"1988","d":"nova Constituição"}]}
+  ],
+  "revolucoes-guerras": [
+    {"tipo":"linha","titulo":"Dois séculos de rupturas","itens":[{"t":"Séc. XVIII","d":"Revolução Industrial na Inglaterra"},{"t":"1789","d":"Revolução Francesa"},{"t":"1914 a 1918","d":"Primeira Guerra"},{"t":"1917","d":"Revolução Russa"},{"t":"1939 a 1945","d":"Segunda Guerra"},{"t":"1947 a 1991","d":"Guerra Fria"}]}
+  ]
+}

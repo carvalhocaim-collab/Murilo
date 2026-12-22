@@ -1,3 +1,4 @@
+import { Partes } from '../componentes/Dividir';
 import { useState } from 'react';
 import { Conferido, Fontes, useRolarAte } from '../componentes/PecasDireitos';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
@@ -129,6 +130,8 @@ function ComoFunciona() {
       </header>
       <Conferido em={c.conferido} />
 
+      <Partes seguir chave="politica:leis" rotulo="Partes desta página" partes={[
+        { id: 'piramide', nome: 'Qual vale mais', conteudo: <>
       <section aria-labelledby="t-piramide">
         <h2 id="t-piramide" className="titulo-secao">Qual regra vale mais</h2>
         <p className="nota-lateral">Todas devem respeitar a Constituição. A emenda passa a fazer parte dela, e a medida provisória tem a mesma força de uma lei. Decretos e portarias ficam abaixo das leis.</p>
@@ -137,6 +140,8 @@ function ComoFunciona() {
         </ol>
       </section>
 
+</> },
+        { id: 'caminho', nome: 'O caminho', conteudo: <>
       <section aria-labelledby="t-caminho">
         <h2 id="t-caminho" className="titulo-secao">O caminho de uma lei</h2>
         <p className="nota-lateral">O exemplo é a lei de 2026 que pôs educação política na escola.</p>
@@ -151,6 +156,8 @@ function ComoFunciona() {
         </ol>
       </section>
 
+</> },
+        { id: 'ler', nome: 'Como ler', conteudo: <>
       <section className="painel" aria-labelledby="t-regras">
         <h2 id="t-regras" className="titulo-secao">Quatro regras que valem para todas</h2>
         <dl className="ficha-lei">{c.regras.map((x) => <div key={x.nome}><dt>{x.nome}</dt><dd>{x.texto}</dd></div>)}</dl>
@@ -162,10 +169,14 @@ function ComoFunciona() {
         <Fontes ids={c.fontes} />
       </section>
 
+</> },
+        { id: 'lembrar', nome: 'Lembrar', conteudo: <>
       <section aria-labelledby="t-cartoes-leis">
         <h2 id="t-cartoes-leis" className="titulo-secao">Lembrar sem olhar</h2>
         <SessaoCartoes id="t-cartoes-leis" cartoes={c.cartoes} />
       </section>
+</> },
+      ]} />
       <PerguntarCoruja tipo="direito" id="leis" texto="Tirar dúvidas com a Coruja" />
     </div>
   );
@@ -199,6 +210,8 @@ function Judiciario() {
       </header>
       <Conferido em={j.conferido} />
 
+      <Partes seguir chave="politica:judiciario" rotulo="Partes desta página" partes={[
+        { id: 'quem', nome: 'Quem é quem', conteudo: <>
       <section className="painel" aria-labelledby="t-tipos">
         <h2 id="t-tipos" className="titulo-secao">Civil ou criminal?</h2>
         <Lista itens={j.tipos} />
@@ -209,6 +222,8 @@ function Judiciario() {
         <Lista itens={j.quem} />
       </section>
 
+</> },
+        { id: 'caminho', nome: 'O caminho', conteudo: <>
       <section aria-labelledby="t-caminho-caso">
         <h2 id="t-caminho-caso" className="titulo-secao">O caminho de um caso criminal</h2>
         <ol className="caminho-lei">
@@ -222,6 +237,8 @@ function Judiciario() {
         </ol>
       </section>
 
+</> },
+        { id: 'tribunais', nome: 'Tribunais', conteudo: <>
       <section className="painel" aria-labelledby="t-degraus">
         <h2 id="t-degraus" className="titulo-secao">Os degraus da Justiça</h2>
         <Lista itens={j.degraus} />
@@ -232,16 +249,22 @@ function Judiciario() {
         <Lista itens={j.ramos} />
       </section>
 
+</> },
+        { id: 'penas', nome: 'Penas', conteudo: <>
       <section className="painel" aria-labelledby="t-palavras">
         <h2 id="t-palavras" className="titulo-secao">Como entender uma pena</h2>
         <Lista itens={j.palavras} />
         <Fontes ids={j.fontes} />
       </section>
 
+</> },
+        { id: 'lembrar', nome: 'Lembrar', conteudo: <>
       <section aria-labelledby="t-cartoes-judiciario">
         <h2 id="t-cartoes-judiciario" className="titulo-secao">Lembrar sem olhar</h2>
         <SessaoCartoes id="t-cartoes-judiciario" cartoes={j.cartoes} />
       </section>
+</> },
+      ]} />
       <p>Precisa usar a Justiça? Veja <a href="#/direitos/justica">como fazer um direito valer</a>, até sem dinheiro.</p>
       <PerguntarCoruja tipo="direito" id="judiciario" texto="Tirar dúvidas com a Coruja" />
     </div>
