@@ -143,6 +143,15 @@ export function AulaTela({ id }: { id: string }) {
         <p className="subtitulo">{a.datas}</p>
       </header>
       <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      {a.guiada && (
+        <a className="ensinar-coruja guiada-entrada" href={`#/guiada/${a.id}`}>
+          <Coruja tamanho={28} />
+          <span>
+            <strong>{versoes(`aula:${a.id}`, 'guiada').length ? 'Refazer a aula com a Coruja' : 'Aula com a Coruja, passo a passo'}</strong>
+            <small>Ela explica cada ideia, pergunta e só avança quando você acerta, com ajuda em degraus. Cerca de 25 minutos.</small>
+          </span>
+        </a>
+      )}
       <PerguntarCoruja tipo="aula" id={a.id} texto={`Tirar dúvidas sobre ${a.nome} com a Coruja`} />
 
       <section className="painel painel-faixa">

@@ -3,8 +3,8 @@ import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { EstadoCartao, RegistroRevisao } from './srs';
 import type { Pessoa } from './relacoes';
 
-/** 'questionario': respostas do Me conhecer, em JSON. 'rascunho': escrita da área Filosofia do Rascunho. 'decisao': decisão sobre um conceito ou princípio, em JSON. 'redacao': redação do ENEM, em JSON. */
-export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario' | 'rascunho' | 'decisao' | 'redacao';
+/** 'guiada': resultado de uma aula guiada pela Coruja, em JSON. 'questionario': respostas do Me conhecer, em JSON. 'rascunho': escrita da área Filosofia do Rascunho. 'decisao': decisão sobre um conceito ou princípio, em JSON. 'redacao': redação do ENEM, em JSON. */
+export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario' | 'rascunho' | 'decisao' | 'redacao' | 'guiada';
 
 /** Cada salvamento é uma nova versão datada; nada é sobrescrito. */
 export type Escrita = {
@@ -142,7 +142,37 @@ export async function salvarLeitura(l: Leitura) {
 }
 
 export async function carregarPessoas() {
+  await (semente ??= semearPessoas());
   return (await banco()).getAll('pessoas');
+}
+
+let semente: Promise<void> | null = null;
+const nomeNormal = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+
+/**
+ * Fichas que acompanham uma cópia do app (o arquivo relacoes-semente.json, que não fica no repositório).
+ * Cada ficha entra uma vez só: se já existe alguém com o mesmo nome, as anotações novas se juntam às suas,
+ * sem apagar nada. Sem o arquivo, não faz nada.
+ */
+async function semearPessoas() {
+  try {
+    const r = await fetch(`${import.meta.env.BASE_URL}relacoes-semente.json`, { cache: 'no-store' });
+    if (!r.ok) return;
+    const fichas = (await r.json()) as unknown[];
+    if (!Array.isArray(fichas)) return;
+    const { lerFicha, juntarFichas } = await import('./relacoes');
+    const b = await banco();
+    for (const f of fichas) {
+      const nova = lerFicha(JSON.stringify(f));
+      const marca = `semente-ficha:${nomeNormal(nova.nome)}`;
+      if (localStorage.getItem(marca)) continue;
+      const atual = (await b.getAll('pessoas')).find((x) => nomeNormal(x.nome) === nomeNormal(nova.nome));
+      await b.put('pessoas', atual ? juntarFichas(atual, nova) : nova);
+      localStorage.setItem(marca, new Date().toISOString());
+    }
+  } catch {
+    // Sem semente (ou arquivo inválido): segue com o que já está no aparelho.
+  }
 }
 
 export async function salvarPessoa(p: Pessoa) {
