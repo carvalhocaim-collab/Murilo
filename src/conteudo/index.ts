@@ -67,7 +67,22 @@ export type Aula = {
   ligacao: string;
   leia: string;
   cartoes: CartaoConteudo[];
+  /** roteiro da aula guiada pela Coruja (por enquanto, só nas aulas de Filosofia) */
+  guiada?: Guiada;
 };
+
+/** Um passo da aula guiada: um conceito, a pergunta de verificação e o que a Coruja usa para corrigir. */
+export type PassoGuiado = {
+  conceito: string;
+  pergunta: string;
+  /** o que uma boa resposta precisa conter */
+  esperadas: string[];
+  /** equívocos comuns e a correção de cada um */
+  erros: { erro: string; correcao: string }[];
+  /** a palavra-chave pedida no terceiro degrau de ajuda */
+  palavra: string;
+};
+export type Guiada = { passos: PassoGuiado[]; pratica: { pergunta: string; esperadas: string[] } };
 
 /** Aulas dos pensadores, em ordem cronológica. Os cartões delas entram nas revisões, mas não no templo. */
 export const aulas = (dadosAulas as Aula[]).slice().sort((a, b) => a.ano - b.ano);

@@ -2489,7 +2489,85 @@
     "verso": "Porque a filosofia grega deve muito a saberes da Babilônia e do Egito."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Passagem do mito ao logos",
+     "pergunta": "Qual é a diferença entre explicar um trovão pelo mito e explicá-lo pelo logos?",
+     "esperadas": [
+      "O mito explica pela vontade ou ação de deuses",
+      "O logos explica por causas naturais",
+      "A explicação pelo logos pode ser discutida e examinada por qualquer um com argumentos"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que os gregos abandonaram os mitos de uma vez",
+       "correcao": "Mito e razão conviveram por muito tempo; o próprio Platão usa mitos. A mudança foi no tipo de explicação aceita no debate."
+      },
+      {
+       "erro": "Dizer que logos é só 'ciência moderna'",
+       "correcao": "Logos é explicação racional que pode ser discutida; não havia ainda experimento nem método científico moderno."
+      }
+     ],
+     "palavra": "causas naturais"
+    },
+    {
+     "conceito": "Arché",
+     "pergunta": "O que os pré-socráticos procuravam quando perguntavam pela arché? Dê um exemplo.",
+     "esperadas": [
+      "Arché é o princípio ou origem de que tudo é feito",
+      "Cada pensador propôs um: água (Tales), ar (Anaxímenes), fogo (Heráclito), átomos (Demócrito)"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir arché com o deus criador do mundo",
+       "correcao": "A arché é um princípio natural, não uma divindade que cria por vontade."
+      }
+     ],
+     "palavra": "princípio"
+    },
+    {
+     "conceito": "Devir e ser",
+     "pergunta": "Em que Heráclito e Parmênides discordavam sobre a mudança?",
+     "esperadas": [
+      "Heráclito: tudo flui, a realidade é mudança",
+      "Parmênides: o ser é uno e imóvel, a mudança é aparência",
+      "O rio em que ninguém se banha duas vezes é imagem de Heráclito"
+     ],
+     "erros": [
+      {
+       "erro": "Trocar os dois: atribuir a Parmênides a ideia de que tudo flui",
+       "correcao": "'Tudo flui' é Heráclito. Parmênides é o que nega a mudança."
+      }
+     ],
+     "palavra": "mudança"
+    },
+    {
+     "conceito": "Relativismo sofista",
+     "pergunta": "O que Protágoras quis dizer com 'o homem é a medida de todas as coisas', e por que Sócrates e Platão criticavam os sofistas?",
+     "esperadas": [
+      "A verdade depende de quem julga",
+      "Os sofistas ensinavam retórica, a arte de convencer, e cobravam por isso",
+      "Sócrates e Platão os acusavam de trocar a busca da verdade pela persuasão"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que 'sofista' significava enganador desde o início",
+       "correcao": "Sofista queria dizer sábio ou mestre; o sentido negativo vem em boa parte das críticas de Platão."
+      }
+     ],
+     "palavra": "convencer"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Pense numa explicação que circula hoje nas redes sobre algum fenômeno (doença, clima, economia). Ela está mais perto do mito ou do logos? Por quê?",
+    "esperadas": [
+     "Aplica o critério: a explicação pode ser examinada e discutida com argumentos e evidências?",
+     "Reconhece que algo pode parecer racional e ainda ser só persuasão, como criticavam no caso dos sofistas"
+    ]
+   }
+  }
  },
  {
   "id": "socrates",
@@ -2588,7 +2666,84 @@
     "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Elenco (o método socrático)",
+     "pergunta": "Como funciona o método de Sócrates numa conversa? Descreva os passos.",
+     "esperadas": [
+      "Pede uma definição ('o que é a coragem?')",
+      "Faz perguntas que mostram que a definição contradiz outras crenças da própria pessoa",
+      "Muitas vezes termina sem resposta final, mas com a pessoa reconhecendo que não sabia"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Sócrates ensinava a resposta certa no fim",
+       "correcao": "Os diálogos socráticos costumam terminar em aporia, sem resposta. O ganho é descobrir a própria ignorância."
+      }
+     ],
+     "palavra": "contradição"
+    },
+    {
+     "conceito": "Ignorância reconhecida",
+     "pergunta": "Por que Sócrates se considerava 'mais sábio' que os outros, segundo a Apologia?",
+     "esperadas": [
+      "O oráculo de Delfos disse que ninguém era mais sábio que ele",
+      "Ao interrogar políticos, poetas e artesãos, viu que eles achavam saber o que não sabiam",
+      "Sua vantagem era não pensar que sabe o que não sabe"
+     ],
+     "erros": [
+      {
+       "erro": "Citar 'só sei que nada sei' como frase literal de Sócrates",
+       "correcao": "A frase é um resumo posterior; não aparece assim nos textos de Platão."
+      }
+     ],
+     "palavra": "oráculo"
+    },
+    {
+     "conceito": "Cuidado da alma",
+     "pergunta": "O que Sócrates queria dizer com 'uma vida sem exame não vale a pena ser vivida'?",
+     "esperadas": [
+      "O mais importante é tornar a alma (caráter, razão) a melhor possível",
+      "Dinheiro, fama e corpo valem menos que isso",
+      "Examinar as próprias crenças e ações é parte de viver bem"
+     ],
+     "erros": [
+      {
+       "erro": "Entender 'alma' só no sentido religioso de vida após a morte",
+       "correcao": "Aqui alma é sobretudo o caráter e a razão da pessoa, o que ela é como agente."
+      }
+     ],
+     "palavra": "exame"
+    },
+    {
+     "conceito": "Ninguém erra de propósito",
+     "pergunta": "O que é o intelectualismo moral de Sócrates, e qual a principal objeção a ele?",
+     "esperadas": [
+      "Quem sabe de verdade o que é bom faz o bem",
+      "O erro vem da ignorância",
+      "Objeção: a fraqueza da vontade (acrasia), quando a pessoa sabe e age contra, como aponta Aristóteles"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a tese diz que ninguém é responsável pelos erros",
+       "correcao": "A tese é sobre a causa do erro (ignorância), não uma desculpa. A saída que Sócrates propõe é buscar o conhecimento."
+      }
+     ],
+     "palavra": "acrasia"
+    }
+   ],
+   "pratica": {
+    "pergunta": "No Críton, Sócrates recusa fugir da prisão. Reconstrua o argumento dele em três passos e diga qual premissa você acha mais fraca.",
+    "esperadas": [
+     "Nunca se deve cometer injustiça, nem em resposta a injustiça",
+     "Viver em Atenas a vida toda foi aceitar um acordo de obedecer às leis",
+     "Fugir seria quebrar o acordo; logo, não deve fugir",
+     "Aponta uma premissa discutível, por exemplo: ninguém escolheu de fato esse acordo"
+    ]
+   }
+  }
  },
  {
   "id": "platao",
@@ -2686,7 +2841,82 @@
     "verso": "Em A sociedade aberta e seus inimigos (1945), vê nela um projeto autoritário: censura e uma elite de filósofos decidindo por todos."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Teoria das Formas (ou Ideias)",
+     "pergunta": "Por que Platão achava que as Formas existem, se nunca vemos um círculo perfeito?",
+     "esperadas": [
+      "As coisas sensíveis mudam e são imperfeitas",
+      "Mesmo assim pensamos com noções perfeitas e estáveis, como o círculo perfeito ou a justiça em si",
+      "Essas Formas existem fora do tempo; as coisas participam delas, e conhecer é chegar a elas pela razão"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que as Formas são ideias na cabeça de cada pessoa",
+       "correcao": "Para Platão as Formas existem de verdade, independentemente de quem pensa nelas."
+      }
+     ],
+     "palavra": "perfeito"
+    },
+    {
+     "conceito": "Alegoria da caverna",
+     "pergunta": "O que representam as sombras, a saída da caverna e a volta do prisioneiro?",
+     "esperadas": [
+      "As sombras são o que se toma por realidade sem examinar, o mundo sensível ou as opiniões",
+      "Sair até o sol é a educação, a conversão do olhar ao inteligível",
+      "Voltar e ser ridicularizado mostra a dificuldade de quem tenta ensinar (lembra a morte de Sócrates)"
+     ],
+     "erros": [
+      {
+       "erro": "Ler a caverna só como crítica à mídia ou à tecnologia",
+       "correcao": "A aplicação moderna é possível, mas o texto fala de conhecimento e educação em geral, no livro VII da República."
+      }
+     ],
+     "palavra": "educação"
+    },
+    {
+     "conceito": "Alma tripartida",
+     "pergunta": "Quais são as três partes da alma, e o que é a justiça na pessoa?",
+     "esperadas": [
+      "Razão, ânimo e apetite",
+      "Justiça é cada parte cumprir sua função, com a razão governando, o ânimo apoiando e o apetite obedecendo"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Platão quer eliminar o apetite",
+       "correcao": "O apetite deve ser governado, não eliminado; cada parte tem seu lugar."
+      }
+     ],
+     "palavra": "razão governa"
+    },
+    {
+     "conceito": "Filósofo-rei",
+     "pergunta": "Por que Platão defende que os filósofos governem, e que crítica isso recebeu?",
+     "esperadas": [
+      "A cidade justa espelha a alma justa e deve ser governada por quem conhece o Bem",
+      "Desconfiava de que a maioria, guiada por opiniões, governasse bem",
+      "Popper acusa o projeto de autoritário (censura, elite que decide por todos)"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que Platão defendia a democracia de Atenas",
+       "correcao": "Platão era crítico da democracia ateniense, que condenou Sócrates."
+      }
+     ],
+     "palavra": "conhece o Bem"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Use o argumento de Platão sobre as partes da alma para explicar uma situação sua em que você quis e não quis a mesma coisa ao mesmo tempo.",
+    "esperadas": [
+     "Identifica dois impulsos opostos ao mesmo tempo",
+     "Usa o princípio de que uma mesma parte não pode querer coisas opostas ao mesmo tempo",
+     "Conclui que há partes diferentes, por exemplo, apetite e razão"
+    ]
+   }
+  }
  },
  {
   "id": "aristoteles",
@@ -2797,7 +3027,97 @@
     "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Eudaimonia",
+     "pergunta": "Por que traduzir eudaimonia só como 'felicidade' pode enganar?",
+     "esperadas": [
+      "Não é um sentimento passageiro",
+      "É viver bem e agir bem, uma atividade ao longo de uma vida inteira",
+      "'Uma andorinha só não faz verão'"
+     ],
+     "erros": [
+      {
+       "erro": "Igualar eudaimonia a prazer ou bem-estar do momento",
+       "correcao": "Para Aristóteles, o prazer acompanha a boa atividade, mas eudaimonia é a própria vida bem vivida."
+      }
+     ],
+     "palavra": "vida inteira"
+    },
+    {
+     "conceito": "Virtude como meio-termo",
+     "pergunta": "O que é a virtude como meio-termo? Dê o exemplo da coragem.",
+     "esperadas": [
+      "Disposição de escolher o meio-termo entre dois vícios, um por excesso e outro por falta",
+      "Coragem fica entre a covardia (falta) e a temeridade (excesso)",
+      "O meio-termo não é média matemática: depende da pessoa e da situação"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que meio-termo é sempre a opção morna ou o 'nem tanto ao céu nem tanto à terra'",
+       "correcao": "Às vezes o certo é uma reação forte, como uma raiva justa. O meio-termo é o adequado à situação, não o mais fraco."
+      }
+     ],
+     "palavra": "excesso e falta"
+    },
+    {
+     "conceito": "Hábito (hexis)",
+     "pergunta": "Como alguém se torna virtuoso, segundo Aristóteles?",
+     "esperadas": [
+      "Ninguém nasce virtuoso",
+      "Tornamo-nos justos praticando atos justos, como o tocador de cítara aprende tocando",
+      "O caráter se forma pela repetição"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que basta saber o que é certo para ser virtuoso",
+       "correcao": "Essa é mais a posição de Sócrates. Para Aristóteles é preciso prática e hábito."
+      }
+     ],
+     "palavra": "prática"
+    },
+    {
+     "conceito": "Sabedoria prática (phronesis)",
+     "pergunta": "Para que serve a phronesis, se já temos regras morais?",
+     "esperadas": [
+      "É a capacidade de deliberar bem em casos concretos",
+      "Regras gerais não bastam, porque cada situação tem detalhes"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir phronesis com inteligência teórica ou esperteza",
+       "correcao": "Phronesis é sabedoria para agir bem, ligada à virtude; esperteza pode servir a fins ruins."
+      }
+     ],
+     "palavra": "deliberar"
+    },
+    {
+     "conceito": "Animal político",
+     "pergunta": "O que significa dizer que o ser humano é um animal político?",
+     "esperadas": [
+      "Por natureza vive na pólis, numa comunidade com leis",
+      "Só em comunidade realiza plenamente sua natureza e desenvolve as virtudes"
+     ],
+     "erros": [
+      {
+       "erro": "Entender 'político' como gostar de partidos ou eleições",
+       "correcao": "Político vem de pólis: é viver em comunidade organizada."
+      }
+     ],
+     "palavra": "pólis"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Escolha um hábito que você quer criar (por exemplo, estudar todo dia). Explique-o com três conceitos de Aristóteles.",
+    "esperadas": [
+     "Usa o hábito: a virtude vem da repetição",
+     "Usa o meio-termo: evitar excesso e falta",
+     "Usa a phronesis ou a eudaimonia: deliberar no caso concreto ou ligar à vida bem vivida"
+    ]
+   }
+  }
  },
  {
   "id": "epicteto",
@@ -2896,7 +3216,83 @@
     "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Dicotomia do controle",
+     "pergunta": "O que, segundo Epicteto, depende de nós e o que não depende? Por que isso importa?",
+     "esperadas": [
+      "Dependem de nós: juízos, desejos e escolhas",
+      "Não dependem: corpo, bens, reputação, cargos",
+      "Sofremos quando tratamos como nosso o que não é"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Epicteto manda não se importar com nada externo",
+       "correcao": "Ele manda pôr o bem e a tranquilidade no que depende de nós; agir no mundo continua sendo dever, inclusive nos papéis que temos."
+      }
+     ],
+     "palavra": "juízos"
+    },
+    {
+     "conceito": "Os juízos sobre as coisas",
+     "pergunta": "Explique a frase 'não são as coisas que perturbam as pessoas, mas os juízos sobre as coisas' com um exemplo seu.",
+     "esperadas": [
+      "A emoção depende da interpretação que fazemos do fato",
+      "Mudar o juízo muda a reação",
+      "Exemplo concreto com um fato e duas interpretações possíveis"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a frase diz que nada de ruim acontece de verdade",
+       "correcao": "Os fatos acontecem; o que está em jogo é o peso que nosso juízo dá a eles."
+      }
+     ],
+     "palavra": "interpretação"
+    },
+    {
+     "conceito": "Prohairesis (faculdade de escolha)",
+     "pergunta": "Por que Epicteto, que foi escravizado, dizia que mesmo um escravizado é livre em algo?",
+     "esperadas": [
+      "A prohairesis é a faculdade de dar ou negar assentimento às impressões",
+      "É a única coisa verdadeiramente nossa",
+      "Nela está a liberdade, que ninguém pode tirar"
+     ],
+     "erros": [
+      {
+       "erro": "Concluir que Epicteto achava a escravidão aceitável",
+       "correcao": "Ele fala de onde está a liberdade interior; não é uma defesa da escravidão, embora críticos apontem o risco de conformismo."
+      }
+     ],
+     "palavra": "assentimento"
+    },
+    {
+     "conceito": "Papéis",
+     "pergunta": "Como a ideia de papéis completa a dicotomia do controle?",
+     "esperadas": [
+      "Cada pessoa tem papéis (filho, cidadão, amigo, profissional)",
+      "Não escolhemos o papel, mas escolhemos como vivê-lo",
+      "Mostra que o estoico age no mundo, não se isola"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que papéis são máscaras falsas",
+       "correcao": "Para Epicteto, os papéis são deveres reais que devemos cumprir bem."
+      }
+     ],
+     "palavra": "como viver"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Pegue uma preocupação real sua desta semana. Separe o que depende de você e o que não depende, e diga qual objeção a Epicteto poderia valer no seu caso.",
+    "esperadas": [
+     "Separa com clareza as duas listas",
+     "Propõe uma ação no que depende de si",
+     "Considera uma objeção: condições sociais que podem e devem ser mudadas, ou emoções que não estão totalmente sob controle"
+    ]
+   }
+  }
  },
  {
   "id": "seneca",
@@ -2995,7 +3391,82 @@
     "verso": "Trata o tempo como escolha pessoal e ignora quem não controla a própria agenda: trabalhadores, escravizados, cuidadores."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "A vida não é curta: nós a desperdiçamos",
+     "pergunta": "Por que, para Sêneca, a vida só parece curta?",
+     "esperadas": [
+      "Recebemos tempo suficiente",
+      "Gastamos em ambição, em negócios alheios, em agradar os outros e em adiar",
+      "Tempo assim não é vivido, só passado"
+     ],
+     "erros": [
+      {
+       "erro": "Ler Sêneca como guru de produtividade: fazer mais coisas",
+       "correcao": "Para Sêneca, usar bem o tempo é viver e pensar, não encher a agenda."
+      }
+     ],
+     "palavra": "desperdício"
+    },
+    {
+     "conceito": "O tempo como único bem nosso",
+     "pergunta": "O que Sêneca quer dizer quando pede a Lucílio que 'reivindique a si mesmo'?",
+     "esperadas": [
+      "Tudo é alheio, só o tempo é nosso",
+      "Deixamos que nos tirem tempo sem perceber",
+      "Guardar o tempo é retomar a própria vida"
+     ],
+     "erros": [
+      {
+       "erro": "Ignorar o limite social da ideia",
+       "correcao": "Críticos lembram que muitos não controlam a própria agenda; a ideia vale mais para quem tem margem de escolha."
+      }
+     ],
+     "palavra": "só o tempo é nosso"
+    },
+    {
+     "conceito": "Preparação para a adversidade",
+     "pergunta": "Para que serve imaginar perdas antes que aconteçam?",
+     "esperadas": [
+      "Para não ser pego de surpresa",
+      "Para valorizar o presente",
+      "Sêneca chegava a viver alguns dias com o mínimo de propósito"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir com pessimismo ou ruminação ansiosa",
+       "correcao": "É um exercício feito com calma e com plano; críticos notam que para algumas pessoas pode virar ansiedade."
+      }
+     ],
+     "palavra": "não ser pego de surpresa"
+    },
+    {
+     "conceito": "Filosofia como terapia",
+     "pergunta": "Em que sentido a filosofia é 'remédio' para Sêneca? Dê um exercício.",
+     "esperadas": [
+      "Filosofia é prática diária, não jogo de palavras",
+      "Exemplo: exame de consciência à noite (que defeito corrigi hoje?)"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que filosofia como terapia substitui tratamento psicológico ou médico",
+       "correcao": "É um exercício de vida; sofrimento sério pede ajuda profissional."
+      }
+     ],
+     "palavra": "exame de consciência"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Faça a conta de Sêneca para a sua semana: quanto do seu tempo foi escolhido e quanto foi tomado? Ligue a resposta a um conceito da aula e a uma crítica.",
+    "esperadas": [
+     "Estima o tempo escolhido e o tomado",
+     "Usa um conceito, como o tempo como único bem nosso",
+     "Considera a crítica social: parte do tempo é confiscado por condições que não se escolhem"
+    ]
+   }
+  }
  },
  {
   "id": "filosofia-medieval",
@@ -3091,7 +3562,81 @@
     "verso": "Por que a cadeia infinita seria impossível, e por que o primeiro motor seria o Deus cristão."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Crer para compreender",
+     "pergunta": "O que Agostinho quer dizer com 'creio para compreender'?",
+     "esperadas": [
+      "A fé vem antes e ilumina a razão",
+      "Para as verdades mais altas, é preciso crer para entender"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Agostinho desprezava a razão",
+       "correcao": "Agostinho usa muito a razão; ele a coloca a serviço da fé, não contra ela."
+      }
+     ],
+     "palavra": "fé ilumina"
+    },
+    {
+     "conceito": "Livre-arbítrio e o mal",
+     "pergunta": "Como Agostinho explica o mal sem culpar Deus?",
+     "esperadas": [
+      "O mal é ausência de bem, não uma coisa criada",
+      "Vem do mau uso da liberdade humana"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Agostinho resolve todo o problema do mal",
+       "correcao": "A resposta trata do mal moral (escolhas); males naturais, como doenças, continuam em debate."
+      }
+     ],
+     "palavra": "ausência de bem"
+    },
+    {
+     "conceito": "Harmonia entre fé e razão",
+     "pergunta": "Qual a diferença entre Tomás de Aquino e Agostinho sobre fé e razão?",
+     "esperadas": [
+      "Para Tomás, a razão chega sozinha a algumas verdades, como a existência de Deus",
+      "A fé completa o que a razão não alcança",
+      "Agostinho põe mais peso na fé como ponto de partida"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que para Tomás fé e razão se contradizem",
+       "correcao": "Tomás defende que não podem se contradizer de verdade, porque vêm da mesma fonte."
+      }
+     ],
+     "palavra": "a fé completa"
+    },
+    {
+     "conceito": "Escolástica",
+     "pergunta": "Como era o método escolástico das universidades medievais?",
+     "esperadas": [
+      "Ler autoridades",
+      "Levantar objeções contra a tese",
+      "Responder às objeções com argumentos"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a Idade Média foi 'idade das trevas' sem pensamento",
+       "correcao": "Historiadores rejeitam essa ideia; o termo veio de autores do Renascimento e do Iluminismo, e as universidades nasceram nesse período."
+      }
+     ],
+     "palavra": "objeções"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Reconstrua a primeira via de Tomás (o movimento) e escreva a objeção mais forte a ela.",
+    "esperadas": [
+     "As coisas se movem; tudo que se move é movido por outro",
+     "Não pode haver cadeia infinita; logo, há um primeiro motor",
+     "Objeção: por que a cadeia infinita é impossível, ou por que o primeiro motor seria o Deus cristão (Hume, Kant)"
+    ]
+   }
+  }
  },
  {
   "id": "descartes",
@@ -3187,7 +3732,82 @@
     "verso": "Como algo imaterial, a mente, pode mover o corpo."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Dúvida metódica",
+     "pergunta": "Por que Descartes decide duvidar de tudo? Dê dois dos motivos de dúvida que ele usa.",
+     "esperadas": [
+      "Para encontrar algo absolutamente certo, duvidando de tudo que não for",
+      "Os sentidos às vezes enganam",
+      "Posso estar sonhando",
+      "Um gênio maligno poderia me enganar até na matemática"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Descartes era cético e queria provar que nada pode ser conhecido",
+       "correcao": "A dúvida é um método para chegar à certeza, não o ponto de chegada."
+      }
+     ],
+     "palavra": "certeza"
+    },
+    {
+     "conceito": "Cogito",
+     "pergunta": "Por que o 'penso, logo existo' resiste até ao gênio maligno?",
+     "esperadas": [
+      "Mesmo enganado, quem é enganado está pensando",
+      "Para pensar é preciso existir",
+      "Logo, 'eu existo' é certo enquanto penso"
+     ],
+     "erros": [
+      {
+       "erro": "Ler o cogito como 'quem pensa muito existe mais'",
+       "correcao": "O ponto é lógico: o próprio ato de duvidar prova a existência de quem duvida."
+      }
+     ],
+     "palavra": "quem duvida"
+    },
+    {
+     "conceito": "Racionalismo",
+     "pergunta": "O que separa o racionalismo de Descartes do empirismo?",
+     "esperadas": [
+      "Para o racionalismo, a razão é a fonte segura do conhecimento",
+      "Para o empirismo (Locke, Hume), todo conhecimento começa nos sentidos"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que racionalistas desprezavam totalmente a experiência",
+       "correcao": "Descartes fez ciência e observações; o ponto é qual fonte garante a certeza."
+      }
+     ],
+     "palavra": "razão"
+    },
+    {
+     "conceito": "Dualismo",
+     "pergunta": "O que é o dualismo de Descartes, e que pergunta Elisabeth da Boêmia fez a ele?",
+     "esperadas": [
+      "Mente (coisa que pensa) e corpo (coisa extensa) são substâncias diferentes",
+      "Elisabeth perguntou como algo imaterial pode mover o corpo"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a neurociência já resolveu a questão",
+       "correcao": "A relação mente-corpo segue em debate na filosofia e na neurociência."
+      }
+     ],
+     "palavra": "mente e corpo"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Imagine que você está num sonho muito realista. O que você ainda poderia saber com certeza, segundo Descartes, e por quê?",
+    "esperadas": [
+     "Que existe enquanto pensa (o cogito)",
+     "Explica que sonhar ou ser enganado ainda é pensar",
+     "Reconhece que os conteúdos dos sentidos ficam em dúvida"
+    ]
+   }
+  }
  },
  {
   "id": "hume",
@@ -3306,7 +3926,100 @@
     "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Impressões e ideias",
+     "pergunta": "Qual a diferença entre impressão e ideia para Hume, e que teste ele tira disso?",
+     "esperadas": [
+      "Impressão é o que sentimos agora, vivo e forte",
+      "Ideia é cópia mais fraca de uma impressão",
+      "Uma ideia sem impressão de origem é suspeita de ser palavra sem sentido"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que para Hume ideias são inatas",
+       "correcao": "Hume é empirista: toda ideia vem de alguma impressão."
+      }
+     ],
+     "palavra": "cópia"
+    },
+    {
+     "conceito": "O problema da causalidade",
+     "pergunta": "Quando uma bola de bilhar bate em outra, o que vemos e o que não vemos, segundo Hume?",
+     "esperadas": [
+      "Vemos um movimento seguido de outro",
+      "Não vemos a força ou conexão necessária entre eles",
+      "Só vemos que um costuma vir depois do outro"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Hume dizia que causas não existem",
+       "correcao": "Ele questiona de onde vem nossa ideia de conexão necessária, não que o mundo seja caótico."
+      }
+     ],
+     "palavra": "conexão necessária"
+    },
+    {
+     "conceito": "O problema da indução e o hábito",
+     "pergunta": "Por que não podemos provar pela razão que o sol vai nascer amanhã?",
+     "esperadas": [
+      "Esperamos que o futuro seja como o passado",
+      "Provar isso pela experiência já supõe o que se quer provar (círculo)",
+      "Não é verdade lógica: o contrário é imaginável",
+      "O que nos leva a esperar é o hábito"
+     ],
+     "erros": [
+      {
+       "erro": "Concluir que Hume mandava não confiar em nada",
+       "correcao": "Hume diz que o hábito é natural e útil; a lição é a modéstia, não a paralisia."
+      }
+     ],
+     "palavra": "hábito"
+    },
+    {
+     "conceito": "A razão é escrava das paixões",
+     "pergunta": "O que significa 'a razão é escrava das paixões'?",
+     "esperadas": [
+      "A razão mostra fatos e meios, mas não move ninguém sozinha",
+      "O que nos faz agir são desejos e sentimentos",
+      "Por isso a moral nasce do sentimento (simpatia, aprovação)"
+     ],
+     "erros": [
+      {
+       "erro": "Ler como 'devemos agir por impulso'",
+       "correcao": "É uma descrição de como a ação funciona, não um conselho de abandonar a razão."
+      }
+     ],
+     "palavra": "desejos movem"
+    },
+    {
+     "conceito": "A lei de Hume (ser e dever ser)",
+     "pergunta": "Qual é o salto que Hume denuncia entre 'é' e 'deve ser'? Dê um exemplo.",
+     "esperadas": [
+      "Passar de frases sobre como as coisas são para como devem ser sem justificar",
+      "O dever não decorre só dos fatos",
+      "Exemplo como 'sempre foi assim, logo deve continuar'"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a lei de Hume proíbe toda opinião moral",
+       "correcao": "Ela exige que o salto seja justificado, não que a moral seja impossível."
+      }
+     ],
+     "palavra": "dever ser"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Encontre um argumento comum (em política, família ou redes) que salta do 'é' para o 'deve ser'. Mostre onde está o salto e o que faltaria para justificá-lo.",
+    "esperadas": [
+     "Identifica a premissa de fato e a conclusão normativa",
+     "Mostra que falta uma premissa de valor",
+     "Propõe qual premissa de valor seria necessária"
+    ]
+   }
+  }
  },
  {
   "id": "utilitarismo",
@@ -3402,7 +4115,80 @@
     "verso": "Pessoas não podem ser usadas só como meio, mesmo para um bem maior."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Princípio de utilidade",
+     "pergunta": "Qual é o critério do utilitarismo para decidir se uma ação é certa?",
+     "esperadas": [
+      "A ação certa produz a maior felicidade para o maior número de afetados",
+      "Todos os afetados contam igualmente"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que utilitarismo é egoísmo: buscar a própria felicidade",
+       "correcao": "A felicidade de todos os afetados conta, e a sua não vale mais que a dos outros."
+      }
+     ],
+     "palavra": "maior número"
+    },
+    {
+     "conceito": "Consequencialismo",
+     "pergunta": "O que é julgar uma ação pelas consequências? Dê um exemplo em que isso muda o veredito.",
+     "esperadas": [
+      "O que importa são os resultados, não a intenção ou regras fixas",
+      "Exemplo: mentir para salvar uma vida seria certo se as consequências forem melhores"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir com 'os fins justificam os meios' em qualquer caso",
+       "correcao": "Os meios também têm consequências e entram na conta; o utilitarista pesa todas elas."
+      }
+     ],
+     "palavra": "resultados"
+    },
+    {
+     "conceito": "Prazeres superiores e inferiores",
+     "pergunta": "Que mudança Mill fez no utilitarismo de Bentham?",
+     "esperadas": [
+      "Distinguiu prazeres de qualidade maior (pensamento, arte) de prazeres inferiores",
+      "'Melhor ser um Sócrates insatisfeito do que um tolo satisfeito'",
+      "Bentham contava só a quantidade de prazer"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Mill desprezava os prazeres do corpo",
+       "correcao": "Ele os reconhece; só diz que quem conhece os dois tipos prefere os superiores."
+      }
+     ],
+     "palavra": "qualidade"
+    },
+    {
+     "conceito": "Princípio do dano",
+     "pergunta": "Segundo Mill, quando o Estado pode limitar a liberdade de alguém?",
+     "esperadas": [
+      "Só para evitar dano a outros",
+      "Não para proteger a pessoa de si mesma nem por opinião impopular"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que 'dano' inclui ficar ofendido com uma opinião",
+       "correcao": "Para Mill, a liberdade de opinião é amplamente protegida; o debate sobre onde começa o dano continua."
+      }
+     ],
+     "palavra": "dano a outros"
+    }
+   ],
+   "pratica": {
+    "pergunta": "No problema do bonde, puxar a alavanca e empurrar uma pessoa dão a mesma conta (5 contra 1). Por que muita gente julga diferente, e o que isso mostra sobre o utilitarismo?",
+    "esperadas": [
+     "Reconhece que a conta é igual",
+     "Explica a diferença sentida: usar a pessoa como meio, ou matar diretamente",
+     "Liga à crítica de Kant ou aos limites do cálculo"
+    ]
+   }
+  }
  },
  {
   "id": "kant",
@@ -3528,7 +4314,97 @@
     "verso": "É formal demais: mostra o que é contraditório, mas não dá o conteúdo concreto do que fazer."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "A revolução copernicana",
+     "pergunta": "O que Kant inverteu na relação entre a mente e os objetos?",
+     "esperadas": [
+      "Em vez de a mente se ajustar aos objetos, os objetos como os conhecemos se ajustam às formas da mente",
+      "Espaço, tempo e categorias como causa vêm da mente",
+      "Conhecemos fenômenos, não as coisas em si"
+     ],
+     "erros": [
+      {
+       "erro": "Concluir que para Kant o mundo é inventado pela mente",
+       "correcao": "As coisas em si existem; só não as conhecemos fora das formas da nossa experiência."
+      }
+     ],
+     "palavra": "fenômenos"
+    },
+    {
+     "conceito": "Esclarecimento e autonomia",
+     "pergunta": "O que é sair da 'menoridade', e o que é autonomia para Kant?",
+     "esperadas": [
+      "Menoridade é não usar o próprio entendimento sem a direção de outro, por preguiça ou covardia",
+      "Autonomia é dar a si mesmo a lei moral pela razão, não obedecer por medo ou interesse"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir autonomia com fazer o que se quer",
+       "correcao": "Autonomia é seguir a lei que a própria razão dá, válida para todos; não é seguir desejos."
+      }
+     ],
+     "palavra": "próprio entendimento"
+    },
+    {
+     "conceito": "Imperativo categórico: a lei universal",
+     "pergunta": "Aplique o teste da lei universal à promessa falsa. O que acontece?",
+     "esperadas": [
+      "Formula a máxima: prometer sabendo que não vai cumprir",
+      "Universalizada, ninguém mais acreditaria em promessas",
+      "A máxima se destrói; logo a ação é proibida"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o teste é 'e se todo mundo fizesse isso, seria ruim?' pelas consequências",
+       "correcao": "O teste é de contradição: a máxima universalizada se anula ou não pode ser querida. Não é cálculo de consequências."
+      }
+     ],
+     "palavra": "contradição"
+    },
+    {
+     "conceito": "Imperativo categórico: a humanidade",
+     "pergunta": "O que significa tratar alguém 'nunca apenas como meio'?",
+     "esperadas": [
+      "Pessoas têm dignidade, não preço",
+      "É errado usar alguém só como instrumento, por exemplo enganando-o",
+      "Contratar um serviço honestamente não é usar 'apenas' como meio"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Kant proíbe usar qualquer pessoa como meio",
+       "correcao": "A palavra é 'apenas': podemos depender uns dos outros, desde que respeitando cada um também como fim."
+      }
+     ],
+     "palavra": "apenas"
+    },
+    {
+     "conceito": "Dever e boa vontade",
+     "pergunta": "Qual a diferença entre agir conforme o dever e agir por dever? Use o exemplo do comerciante.",
+     "esperadas": [
+      "O valor moral está na intenção de cumprir o dever",
+      "O comerciante honesto só por medo de perder clientes age conforme o dever, mas não por dever"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que para Kant uma ação feita com prazer não tem valor",
+       "correcao": "O ponto é o motivo decisivo; sentir prazer não tira o valor se o motivo é o dever."
+      }
+     ],
+     "palavra": "intenção"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Um assassino pergunta onde seu amigo está escondido. O que Kant diria, e qual a melhor objeção a ele?",
+    "esperadas": [
+     "Kant mantém que não há direito de mentir (resposta a Benjamin Constant)",
+     "Usa a lei universal ou a dignidade para explicar",
+     "Apresenta a objeção: a conclusão parece inaceitável; ou o teste é formal demais (Hegel); ou a ética do cuidado"
+    ]
+   }
+  }
  },
  {
   "id": "nietzsche",
@@ -3647,7 +4523,98 @@
     "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "A morte de Deus",
+     "pergunta": "Quando Nietzsche escreve 'Deus está morto', ele está provando que Deus não existe? O que ele quer dizer?",
+     "esperadas": [
+      "Não é uma prova",
+      "É um diagnóstico cultural: a Europa deixou de viver pela fé que sustentava seus valores",
+      "E ainda não percebeu o tamanho dessa mudança"
+     ],
+     "erros": [
+      {
+       "erro": "Ler a frase como comemoração",
+       "correcao": "No texto, o louco anuncia com espanto; Nietzsche vê nisso uma crise grave."
+      }
+     ],
+     "palavra": "diagnóstico"
+    },
+    {
+     "conceito": "Niilismo",
+     "pergunta": "Nietzsche era niilista? Explique.",
+     "esperadas": [
+      "Niilismo é a sensação de que nada tem valor, quando os valores antigos perdem a base",
+      "Nietzsche não o defende: quer atravessá-lo e criar novos valores"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que Nietzsche defendia que nada importa",
+       "correcao": "Ele diagnostica o niilismo como problema a superar."
+      }
+     ],
+     "palavra": "atravessar"
+    },
+    {
+     "conceito": "Genealogia, moral de senhores e moral de escravos",
+     "pergunta": "Como nasce a 'moral de escravos', segundo a Genealogia da moral?",
+     "esperadas": [
+      "Os nobres chamavam de bom a si mesmos, fortes",
+      "Os dominados acumularam ressentimento",
+      "O ressentimento inverteu os valores: humildade vira virtude, o forte vira mau"
+     ],
+     "erros": [
+      {
+       "erro": "Falácia genética: concluir que um valor é falso só por causa da origem",
+       "correcao": "Mostrar de onde um valor veio não prova que ele seja falso; é uma crítica que os próprios leitores fazem a Nietzsche."
+      }
+     ],
+     "palavra": "ressentimento"
+    },
+    {
+     "conceito": "Perspectivismo",
+     "pergunta": "O que é o perspectivismo, e ele significa que qualquer opinião vale o mesmo?",
+     "esperadas": [
+      "Todo conhecimento é a partir de uma perspectiva, ligada a interesses e afetos",
+      "Quanto mais perspectivas, mais completo o entendimento",
+      "Não é dizer que tudo vale igual"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir perspectivismo com relativismo do 'cada um tem sua verdade'",
+       "correcao": "Nietzsche propõe somar perspectivas para ver melhor, não abrir mão de julgar."
+      }
+     ],
+     "palavra": "mais perspectivas"
+    },
+    {
+     "conceito": "Eterno retorno e amor fati",
+     "pergunta": "Como funciona o teste do eterno retorno?",
+     "esperadas": [
+      "Imaginar viver esta mesma vida infinitas vezes",
+      "Serve de teste: viver de modo a querer que tudo volte",
+      "Amor fati é amar o próprio destino"
+     ],
+     "erros": [
+      {
+       "erro": "Tratar o eterno retorno só como tese de física sobre o universo",
+       "correcao": "Na Gaia Ciência §341 ele aparece como experimento de pensamento ético."
+      }
+     ],
+     "palavra": "repetir"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Escolha um valor que você tem (por exemplo, humildade ou trabalho duro). Faça uma pequena genealogia dele: de onde pode ter vindo e a quem serve? Depois diga por que isso, sozinho, não prova que o valor é ruim.",
+    "esperadas": [
+     "Propõe uma origem histórica ou psicológica",
+     "Pergunta a quem o valor serve",
+     "Reconhece a falácia genética"
+    ]
+   }
+  }
  },
  {
   "id": "camus",
@@ -3766,7 +4733,99 @@
     "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "O absurdo",
+     "pergunta": "Onde está o absurdo para Camus: no mundo, em nós ou em outro lugar?",
+     "esperadas": [
+      "No confronto entre os dois",
+      "O ser humano pede sentido e clareza",
+      "O mundo responde com silêncio"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que para Camus o mundo é absurdo em si",
+       "correcao": "O absurdo nasce da relação: sem alguém que pede sentido, não haveria absurdo."
+      }
+     ],
+     "palavra": "confronto"
+    },
+    {
+     "conceito": "Recusar as duas fugas",
+     "pergunta": "Quais são as duas fugas diante do absurdo, e por que Camus recusa ambas?",
+     "esperadas": [
+      "O suicídio físico",
+      "O suicídio filosófico: saltar para uma esperança que dá sentido fora desta vida",
+      "Ambas eliminam um dos lados do confronto em vez de enfrentá-lo"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Camus defende o suicídio",
+       "correcao": "Ele faz a pergunta para recusar o suicídio e defender viver com lucidez."
+      }
+     ],
+     "palavra": "lucidez"
+    },
+    {
+     "conceito": "Revolta, liberdade e paixão",
+     "pergunta": "Qual é a resposta de Camus ao absurdo, e como ela vira coletiva?",
+     "esperadas": [
+      "Revolta: viver lúcido, sem esperança de recompensa, com intensidade e liberdade",
+      "Em O homem revoltado: 'Eu me revolto, logo nós somos'",
+      "Exemplo do médico Rieux em A peste"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir revolta com raiva ou violência",
+       "correcao": "Revolta é recusa lúcida de aceitar o absurdo e a injustiça; tem limites."
+      }
+     ],
+     "palavra": "nós somos"
+    },
+    {
+     "conceito": "Sísifo feliz",
+     "pergunta": "Por que Camus diz que é preciso imaginar Sísifo feliz?",
+     "esperadas": [
+      "Sísifo sabe que a tarefa não tem fim",
+      "Na descida, ele está consciente do destino",
+      "A dignidade está na consciência e no modo de fazer, não no fim da tarefa"
+     ],
+     "erros": [
+      {
+       "erro": "Ler como 'aceite qualquer trabalho repetitivo sem reclamar'",
+       "correcao": "Camus fala de lucidez diante do absurdo; a revolta contra injustiças continua (veja o limite da revolta)."
+      }
+     ],
+     "palavra": "consciência"
+    },
+    {
+     "conceito": "Limite da revolta",
+     "pergunta": "Por que Camus desconfia de revoluções que prometem um paraíso futuro?",
+     "esperadas": [
+      "A revolta sem limites acaba matando em nome do futuro",
+      "Nenhum fim justifica qualquer meio",
+      "Recusa sacrificar inocentes hoje por promessas de amanhã"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Camus era contra toda luta política",
+       "correcao": "Ele defende a revolta, inclusive coletiva; critica a que perde a medida."
+      }
+     ],
+     "palavra": "medida"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Pense numa rotina sua que às vezes parece não ter porquê. Como Camus olharia para ela, e onde você concorda ou discorda dele?",
+    "esperadas": [
+     "Usa o absurdo como confronto entre pedido de sentido e silêncio",
+     "Usa Sísifo ou a revolta",
+     "Toma posição própria com um argumento"
+    ]
+   }
+  }
  },
  {
   "id": "sartre",
@@ -3862,7 +4921,81 @@
     "verso": "Pobreza, opressão e hábitos limitam muito as escolhas reais."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "A existência precede a essência",
+     "pergunta": "O que significa dizer que, no ser humano, a existência precede a essência?",
+     "esperadas": [
+      "Primeiro existimos, depois nos definimos pelo que fazemos",
+      "Não há natureza humana pronta ou 'manual' de quem devemos ser"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que vale também para objetos",
+       "correcao": "Para Sartre, num objeto fabricado a essência vem antes (o projeto da faca). A inversão é própria do ser humano."
+      }
+     ],
+     "palavra": "fazemos"
+    },
+    {
+     "conceito": "Condenados à liberdade",
+     "pergunta": "Por que Sartre diz que estamos 'condenados' a ser livres?",
+     "esperadas": [
+      "Somos livres mesmo sem querer",
+      "Até não escolher é uma escolha"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que liberdade para Sartre é poder fazer qualquer coisa",
+       "correcao": "Liberdade é ter de escolher diante das situações, não ausência de limites."
+      }
+     ],
+     "palavra": "não escolher"
+    },
+    {
+     "conceito": "Má-fé",
+     "pergunta": "O que é má-fé no sentido de Sartre? Dê um exemplo do dia a dia.",
+     "esperadas": [
+      "Fingir para si mesmo que não é livre",
+      "Esconder-se atrás de papéis ou circunstâncias",
+      "Exemplo como 'não tive escolha, todo mundo faz assim'"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir má-fé com mentir para os outros",
+       "correcao": "Má-fé é um autoengano: mentir para si sobre a própria liberdade."
+      }
+     ],
+     "palavra": "autoengano"
+    },
+    {
+     "conceito": "Responsabilidade",
+     "pergunta": "Por que, para Sartre, escolher é escolher também para toda a humanidade?",
+     "esperadas": [
+      "Ao escolher, propomos uma imagem do que o ser humano deve ser",
+      "Respondemos por essa escolha",
+      "Daí a angústia e também a dignidade"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a angústia é um defeito a eliminar",
+       "correcao": "Para Sartre, a angústia é a consciência da liberdade e da responsabilidade."
+      }
+     ],
+     "palavra": "imagem do ser humano"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Escolha uma desculpa comum ('não tenho tempo', 'é meu jeito'). Analise-a com a má-fé de Sartre e depois com a crítica de Beauvoir sobre os limites da situação.",
+    "esperadas": [
+     "Mostra onde a desculpa esconde uma escolha",
+     "Reconhece limites reais (pobreza, opressão, história)",
+     "Conclui com uma posição equilibrada"
+    ]
+   }
+  }
  },
  {
   "id": "beauvoir",
@@ -3981,7 +5114,96 @@
     "verso": "Beauvoir separa sexo biológico e gênero construído; Butler pergunta se o próprio sexo também não é lido por normas sociais."
    }
   ],
-  "area": "filosofia"
+  "area": "filosofia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "“Ninguém nasce mulher: torna-se mulher”",
+     "pergunta": "O que Beauvoir quer dizer com 'ninguém nasce mulher: torna-se mulher'?",
+     "esperadas": [
+      "Nenhum destino biológico, psíquico ou econômico define a mulher",
+      "A sociedade, pela educação, costumes e instituições, produz o 'feminino'"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Beauvoir nega que existam diferenças biológicas",
+       "correcao": "Ela reconhece diferenças; o ponto é que a biologia não diz o que elas significam nem que lugar social cada um deve ter."
+      }
+     ],
+     "palavra": "sociedade produz"
+    },
+    {
+     "conceito": "A mulher como o Outro",
+     "pergunta": "O que significa dizer que a mulher foi tratada como 'o Outro'?",
+     "esperadas": [
+      "O homem foi tomado como sujeito, padrão e neutro",
+      "A mulher aparece definida em relação a ele, como desvio ou complemento"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir com a ideia de que homens e mulheres são opostos naturais",
+       "correcao": "Beauvoir critica justamente essa construção desigual; não a defende."
+      }
+     ],
+     "palavra": "padrão"
+    },
+    {
+     "conceito": "Transcendência e imanência",
+     "pergunta": "Explique transcendência e imanência e como a opressão as distribuiu.",
+     "esperadas": [
+      "Transcendência: projetar-se, criar, escolher",
+      "Imanência: repetição, conservação da vida",
+      "A opressão confinou as mulheres à imanência e reservou a transcendência aos homens"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Beauvoir despreza o cuidado e o trabalho doméstico em si",
+       "correcao": "A crítica é ao confinamento: ser presa só à repetição, sem acesso a projetos."
+      }
+     ],
+     "palavra": "repetição"
+    },
+    {
+     "conceito": "Situação",
+     "pergunta": "Em que Beauvoir corrige a ideia de liberdade de Sartre?",
+     "esperadas": [
+      "A liberdade é sempre exercida numa situação concreta: corpo, classe, época, leis",
+      "Sem mudar as condições materiais, a liberdade fica no papel"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Beauvoir nega a liberdade",
+       "correcao": "A liberdade é real, mas situada; por isso é preciso mudar as condições."
+      }
+     ],
+     "palavra": "condições materiais"
+    },
+    {
+     "conceito": "Moral da ambiguidade",
+     "pergunta": "Por que, para Beauvoir, querer ser livre exige querer a liberdade dos outros?",
+     "esperadas": [
+      "Somos ao mesmo tempo livres e limitados",
+      "Ninguém se liberta sozinho",
+      "Beneficiar-se da opressão de outro contradiz querer a liberdade"
+     ],
+     "erros": [
+      {
+       "erro": "Ler 'ambiguidade' como indecisão",
+       "correcao": "Ambiguidade aqui é a condição humana de ser sujeito e objeto ao mesmo tempo."
+      }
+     ],
+     "palavra": "liberdade dos outros"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Escolha um exemplo atual de divisão de tarefas entre homens e mulheres. Analise-o com 'situação' ou 'imanência', e acrescente a crítica do feminismo negro ao modelo de mulher de O segundo sexo.",
+    "esperadas": [
+     "Aplica um conceito ao exemplo",
+     "Mostra como condições materiais limitam a liberdade",
+     "Inclui a crítica de bell hooks ou Lélia Gonzalez sobre raça e classe"
+    ]
+   }
+  }
  },
  {
   "id": "herodoto",

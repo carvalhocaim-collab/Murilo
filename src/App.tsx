@@ -11,6 +11,7 @@ import { Ajustes } from './telas/Ajustes';
 import { Aulas, AulaTela } from './telas/Aula';
 import { Marcos, PaisTela } from './telas/Mundo';
 
+const AulaGuiada = lazy(() => import('./telas/AulaGuiada').then((m) => ({ default: m.AulaGuiada })));
 const CorujaTela = lazy(() => import('./telas/CorujaTela').then((m) => ({ default: m.CorujaTela })));
 const Assistente = lazy(() => import('./telas/Assistente').then((m) => ({ default: m.Assistente })));
 const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default: m.Responder })));
@@ -120,6 +121,14 @@ export function App() {
       break;
     case 'aula':
       tela = <AulaTela id={arg} key={arg} />;
+      ativa = 'materias';
+      break;
+    case 'guiada':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
+          <AulaGuiada id={arg} key={arg} />
+        </Suspense>
+      );
       ativa = 'materias';
       break;
     case 'mundo':
