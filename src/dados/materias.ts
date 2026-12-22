@@ -5,7 +5,7 @@
  */
 import { aulas, aulaPorId, cartaoPorId, ehCartaoDaTrilha, moduloPorId, temaBrasilPorId, type Aula } from '../conteudo';
 import type { Escrita } from './db';
-import type { Estados, RegistroRevisao } from './srs';
+import { State, type Estados, type RegistroRevisao } from './srs';
 
 export type TipoMateria = 'aulas' | 'capacidade' | 'rascunho';
 export type Materia = {
@@ -83,6 +83,13 @@ export function atividadePorMateria(revisoes: RegistroRevisao[], escritas: Escri
   return out;
 }
 
+/**
+ * Só o estudo de matéria nova (cartões vistos pela primeira vez e textos). É o que decide o rodízio:
+ * as revisões misturam todas as matérias e não podem escolher a lição do dia.
+ */
+export const atividadeDeLicoes = (revisoes: RegistroRevisao[], escritas: Escrita[]): Atividade =>
+  atividadePorMateria(revisoes.filter((r) => r.estadoAntes === State.New), escritas);
+
 export const ultimaVez = (datas: Date[] = []) =>
   datas.length ? new Date(Math.max(...datas.map((d) => d.getTime()))) : undefined;
 
@@ -137,4 +144,17 @@ export const aulasDaMateria = (id: string): Aula[] => aulas.filter((a) => a.area
 /** A próxima aula da matéria: a primeira, em ordem, que ainda tem cartões nunca estudados. */
 export function proximaAula(id: string, estados: Estados): Aula | undefined {
   return aulasDaMateria(id).find((a) => a.cartoes.some((c) => !estados.has(c.id)));
+}
+
+/** A última aula da matéria terminada hoje: todos os cartões já vistos, e algum deles visto hoje pela primeira vez. */
+export function aulaFeitaHoje(id: string, estados: Estados, agora: Date): Aula | undefined {
+  const hoje = diaDe(agora);
+  let melhor: { a: Aula; em: number } | undefined;
+  for (const a of aulasDaMateria(id)) {
+    const vistos = a.cartoes.flatMap((c) => estados.get(c.id)?.introduzidoEm.getTime() ?? []);
+    if (!vistos.length || vistos.length < a.cartoes.length) continue;
+    const em = Math.max(...vistos);
+    if (em >= hoje && (!melhor || em > melhor.em)) melhor = { a, em };
+  }
+  return melhor?.a;
 }

@@ -7,14 +7,19 @@ def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
+// Na geração automática, o número da versão sobe sozinho e a assinatura é sempre a mesma:
+// é o que deixa o Android atualizar o app por cima do antigo. Sem isso, usa a assinatura de teste.
+def arquivoAssinatura = System.getenv("ANDROID_ASSINATURA_ARQUIVO")
+def versao = (System.getenv("VITE_VERSAO_ANDROID") ?: "1").toInteger()
+
 android {
     namespace = "br.rascunho.centro"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId "br.rascunho.centro"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode versao
+        versionName "1.0.${versao}"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -22,7 +27,21 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        fixa {
+            if (arquivoAssinatura) {
+                storeFile file(arquivoAssinatura)
+                storeType "pkcs12"
+                storePassword System.getenv("ANDROID_ASSINATURA_SENHA")
+                keyAlias "rascunho"
+                keyPassword System.getenv("ANDROID_ASSINATURA_SENHA")
+            }
+        }
+    }
     buildTypes {
+        debug {
+            if (arquivoAssinatura) signingConfig signingConfigs.fixa
+        }
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'

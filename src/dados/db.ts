@@ -1,4 +1,4 @@
-// Armazenamento local (IndexedDB). Nada sai do aparelho.
+// Armazenamento local (IndexedDB). Só sai do aparelho o que o usuário mandar (veja sincronia.ts).
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { EstadoCartao, RegistroRevisao } from './srs';
 import type { Pessoa } from './relacoes';
@@ -111,6 +111,8 @@ export function banco() {
   return conexao;
 }
 
+export const ajustesDoBanco = (a: Ajustes | undefined): Ajustes => ({ ...AJUSTES_PADRAO, ...a });
+
 export async function carregarTudo() {
   const db = await banco();
   const [cartoes, revisoes, escritas, ajustes, leituras] = await Promise.all([
@@ -120,7 +122,7 @@ export async function carregarTudo() {
     db.get('ajustes', 'ajustes'),
     db.getAll('leituras'),
   ]);
-  return { cartoes, revisoes, escritas, leituras, ajustes: { ...AJUSTES_PADRAO, ...ajustes } };
+  return { cartoes, revisoes, escritas, leituras, ajustes: ajustesDoBanco(ajustes) };
 }
 
 export async function salvarRevisao(estado: EstadoCartao, registro: RegistroRevisao | null) {
@@ -212,10 +214,13 @@ export async function exportar() {
   return JSON.stringify({ app: 'centro-de-estudos-do-rascunho', versao: VERSAO_COPIA, exportadoEm: new Date(), ...dados, pessoas, enem }, null, 1);
 }
 
-const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm', 'criadaEm', 'atualizadaEm']);
+const CAMPOS_DATA = new Set(['due', 'last_review', 'introduzidoEm', 'em', 'exportadoEm', 'criadaEm', 'atualizadaEm', 'conferidaEm']);
+
+export const comDatas = (texto: string) =>
+  JSON.parse(texto, (k, v) => (CAMPOS_DATA.has(k) && typeof v === 'string' ? new Date(v) : v));
 
 export function lerCopia(texto: string) {
-  const d = JSON.parse(texto, (k, v) => (CAMPOS_DATA.has(k) && typeof v === 'string' ? new Date(v) : v));
+  const d = comDatas(texto);
   if (d?.app !== 'centro-de-estudos-do-rascunho') throw new Error('Este arquivo não é uma cópia do Centro de Estudos do Rascunho.');
   if (!Array.isArray(d.cartoes) || !Array.isArray(d.revisoes) || !Array.isArray(d.escritas))
     throw new Error('A cópia está incompleta.');

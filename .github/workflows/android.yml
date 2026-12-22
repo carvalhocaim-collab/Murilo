@@ -1,6 +1,7 @@
 name: App Android
 
 # Gera o APK do Rascunho (com os avisos do WhatsApp) a cada mudança.
+# A assinatura fixa vem do segredo ANDROID_ASSINATURA, no formato senha:arquivo-em-base64.
 # Na main, publica o APK em Releases → "android", para baixar direto no celular.
 
 on:
@@ -15,6 +16,9 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    env:
+      VITE_VERSAO_ANDROID: ${{ github.run_number }}
+      VITE_ASSINATURA_FIXA: ${{ secrets.ANDROID_ASSINATURA != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,10 +34,32 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npx cap sync android
+      - name: Preparar a assinatura fixa
+        env:
+          ASSINATURA: ${{ secrets.ANDROID_ASSINATURA }}
+        run: |
+          arquivo="$RUNNER_TEMP/rascunho.p12"
+          if [ -n "$ASSINATURA" ]; then
+            senha="${ASSINATURA%%:*}"
+            echo "::add-mask::$senha"
+            printf '%s' "${ASSINATURA#*:}" | base64 -d > "$arquivo"
+          else
+            echo "::warning::Sem o segredo ANDROID_ASSINATURA: o APK sai com uma assinatura descartável e não atualiza por cima do antigo."
+            senha=descartavel
+            keytool -genkeypair -keystore "$arquivo" -storetype PKCS12 -storepass "$senha" -alias rascunho -keyalg EC -groupname secp256r1 -validity 10000 -dname "CN=Rascunho teste"
+          fi
+          echo "ANDROID_ASSINATURA_ARQUIVO=$arquivo" >> "$GITHUB_ENV"
+          echo "ANDROID_ASSINATURA_SENHA=$senha" >> "$GITHUB_ENV"
       - name: Gerar o APK
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
       - run: cp android/app/build/outputs/apk/debug/app-debug.apk rascunho.apk
+      - name: Conferir a assinatura e a versão
+        run: |
+          ferramentas=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$ferramentas/apksigner" verify --print-certs rascunho.apk | tee certificado.txt
+          grep -q "CN=Rascunho" certificado.txt
+          "$ferramentas/aapt2" dump badging rascunho.apk | grep "versionCode='$VITE_VERSAO_ANDROID'"
       - uses: actions/upload-artifact@v4
         with:
           name: rascunho-apk
@@ -43,5 +69,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # O app só avisa de versão nova quando o título traz o número: sem a assinatura fixa, a atualização falharia.
+          titulo="App Android do Rascunho"
+          if [ "$VITE_ASSINATURA_FIXA" = true ]; then titulo="$titulo, versão $GITHUB_RUN_NUMBER"; fi
           gh release delete android --yes --cleanup-tag || true
-          gh release create android rascunho.apk --title "App Android do Rascunho" --notes "APK de teste, gerado automaticamente a partir da main ($GITHUB_SHA). No celular: baixe, abra e permita instalar de fontes desconhecidas."
+          gh release create android rascunho.apk --title "$titulo" --notes "APK gerado automaticamente a partir da main ($GITHUB_SHA). No celular: baixe, abra e permita instalar de fontes desconhecidas."

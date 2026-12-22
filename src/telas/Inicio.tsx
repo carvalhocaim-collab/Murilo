@@ -11,9 +11,9 @@ import { AvisoCopia } from '../componentes/AvisoCopia';
 import { AntesDeDormir } from '../componentes/Pausas';
 import { useTreinosDoDia } from './Capacidades';
 import { treinouHoje } from '../dados/capacidades';
-import { MATERIAS, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
+import { MATERIAS, aulaFeitaHoje, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
 import { degrauAtual } from '../dados/escada';
-import { AvisoEsquecidas, CartaoMateria, useAtividade } from './Materias';
+import { AvisoEsquecidas, CartaoMateria, useAtividade, useAtividadeLicoes } from './Materias';
 import { useEscadaDaArea } from './Biblioteca';
 
 export function Inicio() {
@@ -34,9 +34,12 @@ export function Inicio() {
   const minLicao = Math.round((minutos - minRevisoes - 5) * 0.7);
   const minEscrita = Math.max(3, minutos - minRevisoes - minLicao - 5);
   const atv = useAtividade();
-  const doDia = materiaDoDia(atv, agora);
-  const estudouDoDiaHoje = diasSem(atv.get(doDia.id), agora) === 0;
-  const aula = doDia.tipo === 'aulas' ? proximaAula(doDia.id, estados) : undefined;
+  const licoes = useAtividadeLicoes();
+  const doDia = materiaDoDia(licoes, agora);
+  // Terminou uma aula hoje? Então é ela que aparece como feita, e não a próxima da fila.
+  const feitaHoje = doDia.tipo === 'aulas' ? aulaFeitaHoje(doDia.id, estados, agora) : undefined;
+  const aula = doDia.tipo === 'aulas' ? feitaHoje ?? proximaAula(doDia.id, estados) : undefined;
+  const estudouDoDiaHoje = aula ? !!feitaHoje : diasSem(licoes.get(doDia.id), agora) === 0;
   const escadaDoDia = useEscadaDaArea(doDia.tipo === 'aulas' ? doDia.id : 'psicologia');
   const escreveuHoje = escritas.some((e) => e.em.getTime() >= hoje && materiaDaEscrita(e) === doDia.id && e.tipo !== 'abertura' && e.tipo !== 'questionario');
   const licao =

@@ -341,6 +341,19 @@ input[type='radio'] { accent-color: var(--destaque); width: 18px; height: 18px; 
   display: flex; flex-direction: column; gap: 2px; font-size: 0.82rem;
 }
 .nota strong { font-size: 1rem; }
+.nota-sugerida { outline: 2px solid var(--destaque); outline-offset: 2px; }
+.correcao {
+  display: flex; gap: 12px; align-items: flex-start; margin: 14px 0; padding: 12px 14px; border-radius: 12px;
+  background: var(--superficie-2); border: 1px solid var(--borda); line-height: 1.5;
+}
+.correcao p { margin: 4px 0; }
+#codigo-sincronia {
+  display: block; width: 100%; min-height: 44px; margin-bottom: 14px; padding: 8px 12px; font: inherit;
+  background: var(--campo); color: var(--texto); border: 1px solid var(--campo-borda); border-radius: 8px;
+}
+.codigo-sincronia { width: 100%; margin-top: 12px; word-break: break-all; font-size: 0.8rem; }
+.passos-sincronia { padding-left: 20px; line-height: 1.6; }
+.passos-sincronia li { margin-bottom: 6px; }
 .nota:hover { background: var(--superficie-2); }
 .nota-1 { border-top-color: #a3261b; }
 .nota-2 { border-top-color: #c9a24a; }
@@ -634,6 +647,7 @@ input[type='text'] {
 .pagina [id] { scroll-margin-top: 110px; }
 .perguntas ul.lista-principios { padding-left: 0; margin-top: 8px; }
 .perguntas-claras summary { color: #A84F2C; }
+.avisos-whatsapp summary { color: var(--destaque); }
 
 /* Plano de aproximação */
 .plano { margin-bottom: 20px; border-top: 4px solid var(--terracota); }
@@ -1322,6 +1336,8 @@ input[type='text'] {
 .placar .numero-grande { color: #e2825a; }
 .aula-sugerida { text-decoration: none; color: var(--texto); gap: 6px; }
 .aula-sugerida:hover { border-color: var(--terracota); color: var(--texto); }
+.painel-escuro.aula-sugerida, .painel-escuro.aula-sugerida:hover { color: var(--escuro-texto); }
+.painel-escuro.aula-sugerida .marco-pergunta { color: var(--escuro-suave); }
 
 .pagina > section.explorar, .explorar { display: flex; flex-direction: column; gap: 14px; }
 .ladrilhos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }

@@ -4,7 +4,7 @@ import { AREAS_CAP } from '../dados/capacidades';
 import { degrauAtual } from '../dados/escada';
 import { useEstado } from '../dados/estado';
 import {
-  MATERIAS, aulasDaMateria, atividadePorMateria, diasNaSemana, diasSem, esquecidas, materiaDoDia, materiaPorId,
+  MATERIAS, atividadeDeLicoes, aulasDaMateria, atividadePorMateria, diasNaSemana, diasSem, esquecidas, materiaDoDia, materiaPorId,
   proximaAula, type Atividade, type Materia,
 } from '../dados/materias';
 import { moduloAtual, nivelAtual, situacaoModulo } from '../dados/srs';
@@ -23,6 +23,12 @@ export function quando(d: number | undefined): string {
   if (d === 0) return 'estudou hoje';
   if (d === 1) return 'estudou ontem';
   return `há ${d} dias sem estudar`;
+}
+
+/** O estudo de matéria nova, que decide a matéria do dia. */
+export function useAtividadeLicoes(): Atividade {
+  const { revisoes, escritas } = useEstado();
+  return useMemo(() => atividadeDeLicoes(revisoes, escritas), [revisoes, escritas]);
 }
 
 function NivelAulas({ id }: { id: string }) {
@@ -103,8 +109,9 @@ export function AvisoEsquecidas({ atv }: { atv: Atividade }) {
 /** #/materias: todas as matérias, com a semana de cada uma. */
 export function MateriasTela() {
   const atv = useAtividade();
+  const licoes = useAtividadeLicoes();
   const agora = new Date();
-  const doDia = materiaDoDia(atv, agora);
+  const doDia = materiaDoDia(licoes, agora);
   const total = MATERIAS.filter((m) => diasNaSemana(atv.get(m.id), agora) > 0).length;
   return (
     <div className="pagina">
