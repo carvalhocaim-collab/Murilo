@@ -70,7 +70,7 @@ export type Aula = {
   ligacao: string;
   leia: string;
   cartoes: CartaoConteudo[];
-  /** roteiro da aula guiada pela Coruja (por enquanto, só nas aulas de Filosofia) */
+  /** roteiro da aula guiada pela Coruja (conteudo/guiadas; uma aula nova pode ainda não ter) */
   guiada?: Guiada;
 };
 

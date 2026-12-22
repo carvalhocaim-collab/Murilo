@@ -18,15 +18,24 @@ const filosofia = aulas.filter((a) => a.area === 'filosofia');
 const kant = aulas.find((a) => a.id === 'kant')!;
 
 describe('conteúdo da aula guiada', () => {
-  it('todas as aulas de filosofia têm roteiro guiado com conceitos da própria aula', () => {
-    expect(filosofia.length).toBe(15);
-    for (const a of filosofia) {
-      expect(a.guiada, a.id).toBeTruthy();
+  const guiadas = aulas.filter((a) => a.guiada);
+
+  it('há aula guiada nas sete matérias', () => {
+    const porArea = (area: string) => guiadas.filter((a) => a.area === area).length;
+    // Mínimos, e não totais: uma aula nova pode entrar antes do seu roteiro guiado.
+    const minimos = { filosofia: 15, historia: 13, sociologia: 12, politica: 13, economia: 11, ciencias: 12, psicologia: 15 };
+    for (const [area, n] of Object.entries(minimos)) expect(porArea(area), area).toBeGreaterThanOrEqual(n);
+  });
+
+  it('cada roteiro percorre todos os conceitos da própria aula, na ordem', () => {
+    for (const a of guiadas) {
+      expect(a.guiada!.passos.map((p) => p.conceito), a.id).toEqual(a.conceitos.map((c) => c.nome));
       const nomes = new Set(a.conceitos.map((c) => c.nome));
       for (const p of a.guiada!.passos) {
         expect(nomes.has(p.conceito), `${a.id}: ${p.conceito}`).toBe(true);
         expect(p.esperadas.length).toBeGreaterThanOrEqual(2);
         expect(p.erros.length).toBeGreaterThanOrEqual(1);
+        expect(p.pergunta.toLowerCase(), `${a.id}: a palavra-chave entrega a resposta`).not.toContain(p.palavra.toLowerCase());
       }
     }
   });
@@ -106,5 +115,11 @@ describe('papel da Coruja', () => {
     expect(s).toContain('Nunca dê a resposta');
     expect(s).toContain('[[avaliação: completa]]');
     for (const p of kant.guiada!.passos) expect(s).toContain(p.pergunta);
+  });
+
+  it('avisa quando a ideia tem evidência fraca ou é mito', () => {
+    const s = sistemaGuiada(aulas.find((a) => a.id === 'baumeister')!);
+    expect(s).toContain('Quanto se sustenta hoje: ');
+    expect(sistemaGuiada(kant)).not.toContain('Quanto se sustenta hoje: ');
   });
 });

@@ -7,6 +7,7 @@
  * Assim a Coruja nunca entrega a resposta antes de o estudante tentar algumas vezes.
  */
 import type { Aula, CartaoConteudo, PassoGuiado } from '../conteudo';
+import { SELOS } from './evidencia';
 import type { Estados } from './srs';
 
 export type Avaliacao = 'completa' | 'parcial' | 'errada';
@@ -92,6 +93,7 @@ export function sistemaGuiada(a: Aula): string {
       return [
         `Passo ${i + 1}: ${p.conceito}`,
         c ? `Explicação do app: ${c.explicacao} Exemplo do app: ${c.exemplo}` : '',
+        c?.selo ? `Quanto se sustenta hoje: ${SELOS[c.selo].nome}.${c.seloNota ? ` ${c.seloNota}` : ''}` : '',
         `Pergunta de verificação: ${p.pergunta}`,
         `Ideias esperadas na resposta:\n${lista(p.esperadas)}`,
         `Erros comuns e correções:\n${lista(p.erros.map((e) => `${e.erro} → ${e.correcao}`))}`,
@@ -109,7 +111,8 @@ Regras da aula guiada:
 - Use como base o conteúdo da aula abaixo. Não invente datas, citações ou referências. Se algo não estiver aqui e você não tiver certeza, diga que não tem certeza.
 - Marque "Fato:", "Hipótese:" ou "Em debate:" quando a diferença importar, e "Correção:" ao corrigir um erro.
 - Seja breve: no máximo cerca de 120 palavras por mensagem. Parágrafos curtos. Pode usar **negrito** e listas com "- ". Sem títulos, tabelas ou emojis.
-- Quando a instrução pedir uma avaliação, termine a mensagem com uma linha só com a etiqueta [[avaliação: completa]], [[avaliação: parcial]] ou [[avaliação: errada]]. "completa": a resposta cobre o essencial das ideias esperadas, mesmo com outras palavras. "errada": contém um dos erros comuns ou uma afirmação falsa. "parcial": o resto. Seja justa: não exija as palavras exatas, exija as ideias.
+- Quando a instrução pedir uma avaliação, termine a mensagem com uma linha só com a etiqueta [[avaliação: completa]], [[avaliação: parcial]] ou [[avaliação: errada]]. "completa": a resposta cobre o essencial das ideias esperadas, mesmo com outras palavras. "errada": contém um dos erros comuns ou uma afirmação falsa. "parcial": o resto. Seja justa: não exija as palavras exatas, exija as ideias. Não cobre o que a pergunta não pediu: se ela pede dois itens, dois certos bastam, e exemplos ou detalhes não perguntados são um extra que você pode acrescentar.
+- Quando a aula trouxer "Quanto se sustenta hoje", diga isso ao explicar: não ensine como fato uma ideia fraca ou um mito.
 - Se o estudante falar de algo pessoal difícil, acolha com cuidado e, se for sério, sugira conversar com alguém de confiança ou o CVV (188).
 
 Aula: ${a.nome} (${a.datas})

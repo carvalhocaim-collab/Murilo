@@ -1,0 +1,899 @@
+{
+  "smith": {
+    "passos": [
+      {
+        "conceito": "Divisão do trabalho",
+        "pergunta": "Por que dez trabalhadores juntos faziam muito mais alfinetes do que dez trabalhando sozinhos?",
+        "esperadas": [
+          "Cada um fazia só uma parte da tarefa",
+          "Ganham destreza, não perdem tempo trocando de tarefa e surgem máquinas",
+          "Isso aumenta muito a produtividade"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o ganho vem só de trabalhar mais horas",
+            "correcao": "Vem da organização: com o mesmo tempo se produz mais."
+          }
+        ],
+        "palavra": "especializadas"
+      },
+      {
+        "conceito": "Interesse próprio e mercado",
+        "pergunta": "O que Smith quer mostrar com o açougueiro e o padeiro?",
+        "esperadas": [
+          "Eles nos servem pensando no próprio ganho, não por bondade",
+          "No mercado, cada um ganha ao atender o outro"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que Smith dizia que só existe egoísmo",
+            "correcao": "Ele escreveu um livro inteiro sobre a simpatia e o julgamento moral."
+          }
+        ],
+        "palavra": "troca"
+      },
+      {
+        "conceito": "Mão invisível",
+        "pergunta": "O que é a \"mão invisível\"?",
+        "esperadas": [
+          "Quem busca o próprio ganho pode promover o interesse da sociedade",
+          "Isso acontece sem que a pessoa planeje"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é a tese central do livro e prova que o mercado acerta sempre",
+            "correcao": "A expressão aparece uma só vez em A riqueza das nações, e Smith apontava falhas do mercado."
+          }
+        ],
+        "palavra": "intenção"
+      },
+      {
+        "conceito": "Crítica aos monopólios e aos comerciantes",
+        "pergunta": "Por que Smith, defensor do mercado, desconfiava dos comerciantes?",
+        "esperadas": [
+          "Eles tendem a combinar preços contra o público",
+          "Monopólios e privilégios prejudicam os consumidores",
+          "O remédio seria haver disputa entre eles"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que defender o mercado é defender os empresários",
+            "correcao": "Smith defendia a disputa entre eles, não os seus privilégios."
+          }
+        ],
+        "palavra": "concorrência"
+      },
+      {
+        "conceito": "O embrutecimento do trabalhador",
+        "pergunta": "Que efeito ruim da divisão do trabalho Smith aponta, e o que ele propõe?",
+        "esperadas": [
+          "Repetir sempre a mesma tarefa embrutece o trabalhador",
+          "Defende ensino público para o povo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que essa crítica só apareceu com Marx",
+            "correcao": "Smith já a fazia em 1776, embora sem a teoria da exploração."
+          }
+        ],
+        "palavra": "escolas"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Todos os postos da sua cidade têm quase o mesmo preço da gasolina. Dê duas explicações, uma favorável e uma desfavorável, usando Smith. Como descobrir qual vale?",
+      "esperadas": [
+        "Favorável: concorrência aproxima os preços",
+        "Desfavorável: combinação entre donos (cartel)",
+        "Propõe evidência: custos, margens, preços em cidades vizinhas, reajustes simultâneos"
+      ]
+    }
+  },
+  "keynes": {
+    "passos": [
+      {
+        "conceito": "Demanda efetiva",
+        "pergunta": "O que determina o nível de emprego, segundo Keynes?",
+        "esperadas": [
+          "A demanda da economia como um todo",
+          "Ela soma consumo, investimento, governo e exportações",
+          "Se todos compram pouco, as empresas produzem e empregam pouco"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o desemprego vem sempre de preguiça ou salário alto",
+            "correcao": "Para Keynes pode faltar demanda, mesmo com gente querendo trabalhar."
+          }
+        ],
+        "palavra": "gasto total"
+      },
+      {
+        "conceito": "Equilíbrio com desemprego",
+        "pergunta": "Em que Keynes discorda da ideia de que o mercado corrige o desemprego sozinho?",
+        "esperadas": [
+          "A economia pode ficar parada por muito tempo com muita gente sem trabalho",
+          "Nada garante a volta ao pleno emprego por conta própria"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele era contra o capitalismo",
+            "correcao": "Ele queria salvá-lo das crises, não substituí-lo."
+          }
+        ],
+        "palavra": "automaticamente"
+      },
+      {
+        "conceito": "Paradoxo da poupança",
+        "pergunta": "Por que poupar pode ser bom para uma família e ruim se todos fizerem isso numa crise?",
+        "esperadas": [
+          "Se todos cortam gastos, o comércio vende menos e demite",
+          "As pessoas passam a ganhar menos",
+          "No fim, a poupança total pode até cair"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que poupar é sempre ruim",
+            "correcao": "O efeito é o de todos ao mesmo tempo, com demanda fraca. Para cada família a reserva segue útil."
+          }
+        ],
+        "palavra": "renda"
+      },
+      {
+        "conceito": "Política fiscal anticíclica",
+        "pergunta": "O que o governo deve fazer na crise e nos tempos bons, segundo Keynes?",
+        "esperadas": [
+          "Na crise: gastar mais ou cobrar menos impostos, para sustentar a demanda",
+          "Nos tempos bons: economizar",
+          "Cada real gasto gera mais renda ao circular"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Keynes defendia gastar sempre",
+            "correcao": "A política é anticíclica: tem os dois lados. O segundo é o que os governos costumam esquecer."
+          }
+        ],
+        "palavra": "multiplicador"
+      },
+      {
+        "conceito": "Espíritos animais e incerteza",
+        "pergunta": "Por que juros baixos podem não bastar para as empresas investirem?",
+        "esperadas": [
+          "O futuro é incerto e não dá para calcular tudo",
+          "Investir depende de confiança, os \"espíritos animais\""
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"espíritos animais\" é irracionalidade pura",
+            "correcao": "É o impulso de agir quando o cálculo não alcança, normal na vida econômica."
+          }
+        ],
+        "palavra": "expectativas"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma cidade perde sua maior fábrica. O prefeito quer fazer obras públicas com dinheiro emprestado. Defenda com Keynes e critique com Hayek ou com o argumento da dívida.",
+      "esperadas": [
+        "Keynes: a obra gera renda, que circula e sustenta empregos",
+        "Crítica: a dívida cresce, ou o gasto adia o ajuste e distorce investimentos",
+        "Diz de que dependeria a decisão, como prazo, custo e utilidade da obra"
+      ]
+    }
+  },
+  "hayek": {
+    "passos": [
+      {
+        "conceito": "Conhecimento disperso",
+        "pergunta": "Por que, para Hayek, nenhum ministério saberia tudo o que é preciso para organizar a economia?",
+        "esperadas": [
+          "O conhecimento está repartido entre milhões de pessoas",
+          "É local, muda rápido e muitas vezes não está escrito"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o problema é só falta de computador",
+            "correcao": "Para Hayek boa parte desse saber é prático e do momento. Se a tecnologia atual muda isso, é um debate."
+          }
+        ],
+        "palavra": "espalhado"
+      },
+      {
+        "conceito": "Preços como sistema de informação",
+        "pergunta": "O que o preço do estanho \"avisa\" quando uma mina fecha, e o que as pessoas fazem?",
+        "esperadas": [
+          "O preço sobe e transmite que há menos do produto",
+          "As pessoas economizam ou buscam substitutos",
+          "Fazem isso sem precisar saber o motivo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o preço mostra o quanto algo é necessário",
+            "correcao": "Ele também reflete quem tem dinheiro para pagar."
+          }
+        ],
+        "palavra": "escassez"
+      },
+      {
+        "conceito": "Ordem espontânea",
+        "pergunta": "O que é uma ordem espontânea? Dê um exemplo.",
+        "esperadas": [
+          "Uma ordem que surge da ação de muitas pessoas",
+          "Ninguém a desenhou de propósito",
+          "Exemplo: a língua ou o mercado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que espontâneo quer dizer sem regras",
+            "correcao": "Há regras, como as da gramática; só não vieram de um projetista."
+          }
+        ],
+        "palavra": "planejado"
+      },
+      {
+        "conceito": "O caminho da servidão",
+        "pergunta": "Por que planejar a economia inteira ameaçaria a liberdade, segundo Hayek?",
+        "esperadas": [
+          "É preciso impor fins comuns a todos",
+          "Para cumprir o plano, o governo junta muito poder e decide sobre a vida das pessoas",
+          "Isso ocorre mesmo com boas intenções"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele chamava qualquer ação do Estado de servidão",
+            "correcao": "O alvo principal é o planejamento central. Ele aceitava, por exemplo, uma renda mínima."
+          }
+        ],
+        "palavra": "concentra"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Num desastre, o preço da água triplica. O que Hayek diria sobre esse preço? Que crítica você faria pensando em quem não pode pagar? Que saída propõe?",
+      "esperadas": [
+        "Hayek: o preço alto sinaliza escassez, atrai oferta e reduz desperdício",
+        "Crítica: o preço atende a quem tem dinheiro, não a quem mais precisa",
+        "Propõe uma saída e reconhece o seu custo"
+      ]
+    }
+  },
+  "furtado": {
+    "passos": [
+      {
+        "conceito": "Subdesenvolvimento como formação própria",
+        "pergunta": "Por que, para Furtado, o Brasil não é só um país \"atrasado\" que ainda vai chegar lá?",
+        "esperadas": [
+          "Subdesenvolvimento não é fase pela qual todos passam",
+          "É uma formação própria, criada pelo modo de entrada na economia mundial",
+          "Tende a se reproduzir, mesmo com crescimento"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que crescer resolve por si",
+            "correcao": "O país pode crescer e se industrializar mantendo grandes bolsões de pobreza."
+          }
+        ],
+        "palavra": "etapa"
+      },
+      {
+        "conceito": "Centro e periferia",
+        "pergunta": "O que acontece com um país que vende café e compra tratores, segundo a Cepal?",
+        "esperadas": [
+          "Os produtos primários tendem a perder valor diante dos industrializados",
+          "É preciso vender cada vez mais para comprar o mesmo",
+          "A riqueza passa da periferia para o centro"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar essa queda como lei sem exceção",
+            "correcao": "É uma tendência discutida; houve períodos de alta das matérias-primas."
+          }
+        ],
+        "palavra": "termos de troca"
+      },
+      {
+        "conceito": "Ciclos econômicos do Brasil",
+        "pergunta": "O que açúcar, ouro e café tiveram em comum na economia brasileira?",
+        "esperadas": [
+          "Foram ciclos voltados para vender para fora",
+          "Enriqueceram poucos",
+          "Deixaram pouca base para um desenvolvimento interno"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que cada ciclo acabou totalmente quando o seguinte começou",
+            "correcao": "Eles se sobrepõem: o açúcar continuou depois do ouro, por exemplo."
+          }
+        ],
+        "palavra": "exportação"
+      },
+      {
+        "conceito": "Socialização das perdas",
+        "pergunta": "O que foi a \"socialização das perdas\" no café, e que efeito inesperado ela teve?",
+        "esperadas": [
+          "O governo comprava e destruía o excedente com dinheiro de todos",
+          "Os lucros ficavam com os produtores",
+          "Sem querer, sustentou a renda e ajudou a indústria nos anos 1930"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Furtado elogiava a política por ser justa",
+            "correcao": "Ele separa as coisas: era injusta na distribuição e teve um efeito econômico não planejado."
+          }
+        ],
+        "palavra": "queimava"
+      },
+      {
+        "conceito": "Modernização dos padrões de consumo",
+        "pergunta": "Por que copiar o consumo dos países ricos pode manter a desigualdade?",
+        "esperadas": [
+          "Um grupo pequeno imita esse consumo",
+          "A indústria se volta para esse grupo",
+          "A maioria continua excluída e o crescimento não se espalha"
+        ],
+        "erros": [
+          {
+            "erro": "Entender como crítica moral a quem compra",
+            "correcao": "A crítica é à estrutura: para quem a economia produz."
+          }
+        ],
+        "palavra": "elite"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma região exporta muita soja e tem PIB alto, mas falta saneamento. Explique com Furtado e depois com a resposta de um economista liberal.",
+      "esperadas": [
+        "Exportação de produto primário, com ganhos concentrados",
+        "Crescimento não é o mesmo que desenvolvimento",
+        "Liberal: planejamento e proteção também geraram ineficiência; a saída estaria em produtividade e abertura"
+      ]
+    }
+  },
+  "sen": {
+    "passos": [
+      {
+        "conceito": "Desenvolvimento como liberdade",
+        "pergunta": "Para Sen, qual é o papel da renda no desenvolvimento?",
+        "esperadas": [
+          "Ela ajuda, mas não é o fim",
+          "Desenvolver é ampliar as liberdades reais de viver a vida que se valoriza"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Sen despreza o crescimento econômico",
+            "correcao": "Ele o considera importante, pelo que permite às pessoas ser e fazer."
+          }
+        ],
+        "palavra": "meio"
+      },
+      {
+        "conceito": "Capacidades",
+        "pergunta": "Por que duas pessoas com a mesma renda podem ter capacidades diferentes?",
+        "esperadas": [
+          "Capacidade é o que a pessoa realmente consegue na vida",
+          "Saúde, deficiência, gênero ou educação mudam o que se faz com o mesmo dinheiro"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir capacidade com talento ou habilidade",
+            "correcao": "Em Sen, é uma liberdade real, que depende também das condições em volta."
+          }
+        ],
+        "palavra": "ser e fazer"
+      },
+      {
+        "conceito": "Fomes e titularidades",
+        "pergunta": "Como pode haver fome num lugar onde há comida?",
+        "esperadas": [
+          "Grupos perdem o meio de obter comida",
+          "O salário cai, o preço sobe ou o emprego some",
+          "Exemplo: Bengala em 1943"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que a falta de comida nunca importa",
+            "correcao": "Ela pode contribuir; Sen mostra que não basta para explicar."
+          }
+        ],
+        "palavra": "comprar"
+      },
+      {
+        "conceito": "Democracia e fome",
+        "pergunta": "Por que, segundo Sen, grandes fomes não ocorrem em democracias?",
+        "esperadas": [
+          "Há eleições e notícias livres",
+          "O governo é pressionado a agir"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a democracia acaba com toda forma de fome",
+            "correcao": "A tese é sobre grandes fomes coletivas. A desnutrição pode continuar, como na própria Índia."
+          }
+        ],
+        "palavra": "imprensa"
+      },
+      {
+        "conceito": "IDH",
+        "pergunta": "O que o IDH mede, e por que um país com PIB alto pode ter IDH mais baixo que outro mais pobre?",
+        "esperadas": [
+          "Renda, educação e saúde",
+          "O dinheiro pode não virar escola nem saúde para a população"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o IDH mede felicidade ou desigualdade",
+            "correcao": "Ele é uma média de três dimensões; há uma versão ajustada pela desigualdade."
+          }
+        ],
+        "palavra": "expectativa de vida"
+      }
+    ],
+    "pratica": {
+      "pergunta": "A cidade A tem renda maior; a cidade B tem escolas e postos de saúde melhores. Qual é mais desenvolvida, segundo Sen? Que informações você ainda pediria?",
+      "esperadas": [
+        "Não decide só pela renda",
+        "Compara o que as pessoas conseguem ser e fazer",
+        "Pede dados, como desigualdade, participação política, expectativa de vida"
+      ]
+    }
+  },
+  "ostrom": {
+    "passos": [
+      {
+        "conceito": "A tragédia dos comuns",
+        "pergunta": "Por que, segundo Hardin, os pastores acabam destruindo aquilo de que todos dependem?",
+        "esperadas": [
+          "Cada um ganha sozinho ao pôr mais uma vaca",
+          "O custo do esgotamento é dividido por todos",
+          "Todos exageram e o recurso acaba"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a causa é maldade dos pastores",
+            "correcao": "Cada um age de modo razoável para si; o problema está na soma e na falta de regras."
+          }
+        ],
+        "palavra": "esgotamento"
+      },
+      {
+        "conceito": "Bens comuns",
+        "pergunta": "O que faz de um recurso um bem comum? Dê um exemplo.",
+        "esperadas": [
+          "É difícil impedir alguém de usar",
+          "O que um tira diminui o que sobra para os outros",
+          "Exemplo: pesqueiro, floresta, água subterrânea"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com bem público, como a luz do poste",
+            "correcao": "No bem público, o uso de um não reduz o dos outros."
+          }
+        ],
+        "palavra": "excluir"
+      },
+      {
+        "conceito": "Autogestão comunitária",
+        "pergunta": "O que Ostrom descobriu em lugares como as aldeias suíças?",
+        "esperadas": [
+          "Comunidades cuidaram de recursos comuns por séculos",
+          "Fizeram isso com normas criadas por elas mesmas",
+          "Sem privatizar e sem o Estado mandar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Ostrom provou que a comunidade sempre dá certo",
+            "correcao": "Ela mostrou que pode dar certo, sob certas condições; também estudou fracassos."
+          }
+        ],
+        "palavra": "regras próprias"
+      },
+      {
+        "conceito": "Princípios de desenho",
+        "pergunta": "Cite três princípios que as comunidades bem-sucedidas têm em comum.",
+        "esperadas": [
+          "Limites claros de quem pode usar",
+          "Participação dos usuários e normas adaptadas ao lugar",
+          "Fiscalização, punições graduais e forma barata de resolver conflitos"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar os princípios como receita pronta",
+            "correcao": "São padrões observados nos casos de sucesso; cada lugar precisa adaptar."
+          }
+        ],
+        "palavra": "monitoramento"
+      },
+      {
+        "conceito": "Policentrismo",
+        "pergunta": "O que é policentrismo, e por que ele serve para problemas como o clima?",
+        "esperadas": [
+          "Vários centros de decisão, do local ao nacional",
+          "Não depende de uma única autoridade",
+          "Cidades, estados e empresas podem agir ao mesmo tempo"
+        ],
+        "erros": [
+          {
+            "erro": "Entender como ausência de governo",
+            "correcao": "Há muitos governos e organizações agindo, não nenhum."
+          }
+        ],
+        "palavra": "escalas"
+      }
+    ],
+    "pratica": {
+      "pergunta": "A cozinha de uma república está sempre suja. Explique com Hardin e proponha regras com pelo menos três princípios de Ostrom. Por que isso é mais fácil ali do que nos oceanos?",
+      "esperadas": [
+        "Hardin: cada um deixa a louça e o custo se divide",
+        "Usa três princípios, como limites, regras combinadas e punição gradual",
+        "Escala: grupo pequeno, que conversa e se conhece"
+      ]
+    }
+  },
+  "revolucao-industrial": {
+    "passos": [
+      {
+        "conceito": "Capitalismo industrial",
+        "pergunta": "O que caracteriza o capitalismo industrial?",
+        "esperadas": [
+          "Donos do capital possuem fábricas e máquinas",
+          "Contratam trabalhadores que recebem salário",
+          "Produzem mercadorias para ter lucro"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que capitalismo é o mesmo que comércio",
+            "correcao": "O comércio é muito mais antigo; aqui importam a fábrica e o trabalho pago por salário."
+          }
+        ],
+        "palavra": "assalariados"
+      },
+      {
+        "conceito": "Divisão do trabalho",
+        "pergunta": "O que a divisão do trabalho aumenta, e a que custo para quem trabalha?",
+        "esperadas": [
+          "Aumenta quanto cada trabalhador produz",
+          "O trabalho fica repetitivo e sem visão do todo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o ganho vai direto para o trabalhador",
+            "correcao": "No começo os ganhos ficaram sobretudo com os donos do capital."
+          }
+        ],
+        "palavra": "produtividade"
+      },
+      {
+        "conceito": "Êxodo rural e urbanização",
+        "pergunta": "Por que tanta gente saiu do campo para as cidades inglesas?",
+        "esperadas": [
+          "Terras comunais foram fechadas e as pessoas perderam o sustento",
+          "As fábricas ofereciam trabalho",
+          "As cidades cresceram rápido, com moradia precária"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que foi só escolha por uma vida melhor",
+            "correcao": "Muitos foram expulsos do campo."
+          }
+        ],
+        "palavra": "cercamentos"
+      },
+      {
+        "conceito": "Luddismo e movimento operário",
+        "pergunta": "Como os trabalhadores reagiram às condições das fábricas?",
+        "esperadas": [
+          "Primeiro, houve quebra de máquinas, os luditas",
+          "Depois, organização e luta por leis, como a jornada de 8 horas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os luditas odiavam a tecnologia em si",
+            "correcao": "Defendiam salários e ofícios ameaçados."
+          }
+        ],
+        "palavra": "sindicatos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "A inteligência artificial é chamada de nova revolução industrial. Compare: o que se repete, o que muda, e de que depende quem vai ficar com os ganhos?",
+      "esperadas": [
+        "Semelhança: mais produção por pessoa e ofícios ameaçados",
+        "Diferença bem apontada, como atingir tarefas intelectuais",
+        "A distribuição depende de política: leis, organização, educação"
+      ]
+    }
+  },
+  "inflacao-plano-real": {
+    "passos": [
+      {
+        "conceito": "Inflação",
+        "pergunta": "O que é inflação? Se só o tomate ficou mais caro, isso é inflação?",
+        "esperadas": [
+          "É a alta contínua e geral dos preços",
+          "O dinheiro passa a comprar menos",
+          "Um produto sozinho não basta"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que inflação caindo quer dizer preços caindo",
+            "correcao": "Quer dizer que os preços sobem mais devagar."
+          }
+        ],
+        "palavra": "poder de compra"
+      },
+      {
+        "conceito": "Causas da inflação",
+        "pergunta": "Cite duas causas da inflação e explique uma delas.",
+        "esperadas": [
+          "Procura maior que a produção, ou custos mais altos",
+          "Moeda em excesso, ou a expectativa de alta",
+          "Explica o mecanismo de uma delas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a causa é sempre imprimir dinheiro",
+            "correcao": "É uma das causas; custos e expectativas também pesam."
+          }
+        ],
+        "palavra": "demanda"
+      },
+      {
+        "conceito": "Juros e Banco Central",
+        "pergunta": "Como subir a Selic ajuda a segurar os preços?",
+        "esperadas": [
+          "Empréstimos e financiamentos ficam mais caros",
+          "As pessoas compram menos",
+          "A pressão sobre os preços diminui"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que juro alto não tem custo",
+            "correcao": "Freia o crescimento e encarece a dívida pública."
+          }
+        ],
+        "palavra": "crédito"
+      },
+      {
+        "conceito": "Indexação",
+        "pergunta": "O que é indexação, e por que ela faz a inflação continuar?",
+        "esperadas": [
+          "Reajustar preços e salários de forma automática pela inflação que já houve",
+          "Protege no curto prazo",
+          "Leva a alta antiga para os preços novos"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir indexação com congelamento de preços",
+            "correcao": "Congelar proíbe o aumento; indexar o torna automático."
+          }
+        ],
+        "palavra": "passada"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Dona Rita ganha um salário mínimo e gasta quase tudo em comida; Paulo tem dinheiro aplicado. Explique por que a mesma inflação atinge os dois de modo diferente e como a URV ajudou em 1994.",
+      "esperadas": [
+        "Dona Rita não tem como proteger o dinheiro até o próximo reajuste",
+        "Paulo recebe rendimentos que podem compensar a alta",
+        "A URV alinhou preços e salários antes da troca de moeda, quebrando a inércia"
+      ]
+    }
+  },
+  "financas-pessoais": {
+    "passos": [
+      {
+        "conceito": "Orçamento",
+        "pergunta": "Para que serve um orçamento, além de anotar gastos?",
+        "esperadas": [
+          "Mostra o que entra e o que sai, por tipo",
+          "Permite decidir antes, em vez de só reagir"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que orçamento é só para quem ganha muito",
+            "correcao": "Com renda apertada, ver para onde vai o dinheiro pesa ainda mais, embora não substitua renda suficiente."
+          }
+        ],
+        "palavra": "categoria"
+      },
+      {
+        "conceito": "Juros compostos",
+        "pergunta": "Por que uma dívida com juros compostos cresce cada vez mais rápido?",
+        "esperadas": [
+          "A taxa incide sobre o saldo que já inclui juros anteriores",
+          "O mesmo efeito ajuda quem aplica e prejudica quem deve"
+        ],
+        "erros": [
+          {
+            "erro": "Somar as taxas, achando que 10% ao mês dão 120% ao ano",
+            "correcao": "Compostos, 10% ao mês dão cerca de 214% ao ano."
+          }
+        ],
+        "palavra": "juros sobre juros"
+      },
+      {
+        "conceito": "Reserva de emergência",
+        "pergunta": "Onde guardar a reserva de emergência, e por que não num investimento arriscado?",
+        "esperadas": [
+          "Em aplicação segura, de onde se tira rápido",
+          "Serve para imprevistos, sem precisar de dívida cara",
+          "Algo arriscado pode estar em baixa justo quando você precisa"
+        ],
+        "erros": [
+          {
+            "erro": "Escolher só pelo maior rendimento",
+            "correcao": "Aqui a segurança e a rapidez valem mais."
+          }
+        ],
+        "palavra": "resgate"
+      },
+      {
+        "conceito": "Viés do presente",
+        "pergunta": "O que é o viés do presente? Dê um exemplo com parcelas.",
+        "esperadas": [
+          "Dar valor demais ao imediato e de menos ao futuro",
+          "Exemplo: comprar parcelado sem pensar nos próximos meses"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só cai nele quem não sabe matemática",
+            "correcao": "É uma tendência comum, mesmo entre quem conhece as contas."
+          }
+        ],
+        "palavra": "agora"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Ana não consegue pagar a fatura inteira do cartão. Monte um plano em três passos e explique o motivo de cada um. Depois diga o que o plano não resolve se a renda for muito baixa.",
+      "esperadas": [
+        "Evitar o rotativo e trocar por uma dívida mais barata",
+        "Rever o orçamento e não fazer novas parcelas",
+        "Montar aos poucos uma reserva",
+        "Limite: disciplina não substitui renda suficiente"
+      ]
+    }
+  },
+  "desenvolvimento": {
+    "passos": [
+      {
+        "conceito": "PIB e PIB per capita",
+        "pergunta": "Qual é a diferença entre PIB e PIB per capita? O segundo mostra quanto cada pessoa ganha?",
+        "esperadas": [
+          "PIB: valor do que se produz num ano",
+          "Per capita: esse valor repartido pela população, uma média",
+          "Não mostra quanto cada um recebe"
+        ],
+        "erros": [
+          {
+            "erro": "Ler o PIB per capita como renda de cada pessoa",
+            "correcao": "É média: pode ser alto com muita desigualdade."
+          }
+        ],
+        "palavra": "dividido"
+      },
+      {
+        "conceito": "IDH",
+        "pergunta": "Que três dimensões o IDH combina, e o que ele deixa de fora?",
+        "esperadas": [
+          "Renda, ensino e saúde (expectativa de vida)",
+          "Deixa de fora desigualdade, liberdade política e meio ambiente"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que IDH alto quer dizer que todos vivem bem",
+            "correcao": "É uma média nacional; o Brasil tem IDH alto e muita desigualdade."
+          }
+        ],
+        "palavra": "educação"
+      },
+      {
+        "conceito": "Desenvolvimento sustentável",
+        "pergunta": "O que é desenvolvimento sustentável, segundo o Relatório Brundtland?",
+        "esperadas": [
+          "Atender às necessidades de hoje",
+          "Sem tirar de quem vem depois a chance de atender às suas"
+        ],
+        "erros": [
+          {
+            "erro": "Reduzir a ideia a plantar árvores ou reciclar",
+            "correcao": "Ela junta economia, sociedade e ambiente."
+          }
+        ],
+        "palavra": "gerações futuras"
+      },
+      {
+        "conceito": "Externalidade",
+        "pergunta": "O que é uma externalidade? Dê uma negativa e uma positiva.",
+        "esperadas": [
+          "Efeito sobre quem não participa da atividade, que o preço não mostra",
+          "Negativa: a poluição de uma fábrica",
+          "Positiva: por exemplo, a vacina que protege também os outros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda externalidade é ruim",
+            "correcao": "Há também as positivas."
+          }
+        ],
+        "palavra": "vizinhos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um município pode derrubar uma floresta para vender madeira e o PIB vai subir. Avalie a decisão com três ideias da aula.",
+      "esperadas": [
+        "O PIB conta a venda e não desconta a perda",
+        "Externalidade: quem paga o custo ambiental",
+        "Sustentabilidade ou IDH: o que sobra para as gerações futuras e se a vida melhora"
+      ]
+    }
+  },
+  "questao-agraria": {
+    "passos": [
+      {
+        "conceito": "Latifúndio e minifúndio",
+        "pergunta": "O que são latifúndio e minifúndio, e o que os dois juntos mostram sobre o Brasil?",
+        "esperadas": [
+          "Latifúndio: propriedade muito grande, muitas vezes com uma só cultura",
+          "Minifúndio: propriedade de poucos hectares",
+          "Juntos mostram terra muito concentrada"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a concentração é recente",
+            "correcao": "Vem das sesmarias e da Lei de Terras de 1850."
+          }
+        ],
+        "palavra": "pequenas"
+      },
+      {
+        "conceito": "Agronegócio",
+        "pergunta": "O que o termo agronegócio inclui, além da fazenda?",
+        "esperadas": [
+          "A produção em grande escala ligada à indústria e à exportação",
+          "Tudo isso forma um conjunto conectado, do campo ao porto"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar o agronegócio só como vilão ou só como herói",
+            "correcao": "Traz divisas e tecnologia, e é criticado por desmatamento, agrotóxicos e conflitos."
+          }
+        ],
+        "palavra": "cadeia"
+      },
+      {
+        "conceito": "Agricultura familiar",
+        "pergunta": "O que caracteriza a agricultura familiar, e por que ela importa para a sua comida?",
+        "esperadas": [
+          "Pequena propriedade com trabalho da família",
+          "Produz boa parte dos alimentos consumidos no país, como mandioca e hortaliças"
+        ],
+        "erros": [
+          {
+            "erro": "Repetir que ela produz exatamente 70% dos alimentos",
+            "correcao": "Esse número é muito citado e contestado. O seguro é dizer \"boa parte\", conforme o produto."
+          }
+        ],
+        "palavra": "mercado interno"
+      },
+      {
+        "conceito": "Reforma agrária",
+        "pergunta": "O que é reforma agrária, e em que ela se apoia na Constituição?",
+        "esperadas": [
+          "Redistribuir terras improdutivas para famílias sem terra",
+          "Baseia-se na ideia de que a propriedade precisa cumprir um papel para a sociedade"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é tomar qualquer fazenda",
+            "correcao": "A Constituição trata da terra que não cumpre a função social e prevê indenização."
+          }
+        ],
+        "palavra": "função social"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Explique, em uma cadeia de causas, como a concentração de terra ajuda a formar as periferias das cidades. Depois escreva o que um defensor do agronegócio acrescentaria.",
+      "esperadas": [
+        "Terra concentrada e mecanização reduzem o trabalho no campo",
+        "Famílias migram e as cidades crescem sem infraestrutura",
+        "Defensor: tecnologia, divisas e alimentos mais baratos"
+      ]
+    }
+  }
+}
