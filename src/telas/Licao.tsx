@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { moduloPorId, type CartaoConteudo } from '../conteudo';
 import { CartaoEstudo } from '../componentes/CartaoEstudo';
+import { BarraProgresso, FimDeSessao } from '../componentes/Celebrar';
 import { Escrita } from '../componentes/Escrita';
 import { TextoBase } from '../componentes/TextoBase';
 import { Coruja, Templo } from '../componentes/Templo';
@@ -117,21 +118,22 @@ export function Licao({ id }: { id: string }) {
           <section>
             {indice < sessao.length ? (
               <>
-                <p className="nota-lateral">
-                  Cartão {indice + 1} de {sessao.length}
-                  {sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}. Responda sem olhar o
-                  texto.
-                </p>
+                <BarraProgresso
+                  feitos={indice}
+                  total={sessao.length}
+                  rotulo={<>Cartão {indice + 1} de {sessao.length}{sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}. Responda sem olhar o texto.</>}
+                />
                 <CartaoEstudo key={indice} cartao={sessao[indice]} onFeito={depoisDeResponder} />
               </>
             ) : (
+              sessao.length > 0 ? (
+                <FimDeSessao titulo="Lição lembrada!" numeros={[{ valor: unicos, rotulo: unicos === 1 ? 'cartão novo nas revisões' : 'cartões novos nas revisões' }]}>
+                  <p className="nota-lateral">Todos acertados ao menos uma vez. Eles voltam quando estiverem perto de ser esquecidos.</p>
+                  <button type="button" className="botao" onClick={() => irPara(3)}>Ir para o fechamento</button>
+                </FimDeSessao>
+              ) : (
               <div className="painel">
-                {sessao.length > 0 ? (
-                  <p>
-                    Pronto: {unicos} {unicos === 1 ? 'cartão entrou' : 'cartões entraram'} nas suas revisões, todos
-                    acertados ao menos uma vez. Eles voltam quando estiverem perto de ser esquecidos.
-                  </p>
-                ) : restamHoje === 0 ? (
+                {restamHoje === 0 ? (
                   <p>
                     Você já estudou {ajustes.novosPorDia} cartões novos hoje, o limite que escolheu. Mais que isso costuma
                     virar revisão demais nos dias seguintes. Você pode mudar o limite em <a href="#/ajustes">Ajustes</a>.
@@ -147,6 +149,7 @@ export function Licao({ id }: { id: string }) {
                   Ir para o fechamento
                 </button>
               </div>
+              )
             )}
           </section>
         )}

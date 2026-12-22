@@ -77,15 +77,27 @@ export function Meandro({ className = '' }: { className?: string }) {
   );
 }
 
-export function Coruja({ tamanho = 30 }: { tamanho?: number }) {
+export type Humor = 'atenta' | 'feliz' | 'pensando' | 'consolando';
+
+/** A Coruja do app. O humor muda só os olhos e o bico: feliz (olhos em arco), pensando (olhar para o lado), consolando (olhos suaves). */
+export function Coruja({ tamanho = 30, humor = 'atenta' }: { tamanho?: number; humor?: Humor }) {
   return (
-    <svg width={tamanho} height={tamanho} viewBox="0 0 64 64" aria-hidden="true">
+    <svg width={tamanho} height={tamanho} viewBox="0 0 64 64" aria-hidden="true" className={`coruja coruja-${humor}`}>
       <path d="M16 15l7 6h18l7-6v22a16 16 0 0 1-32 0z" fill="#C8643B" />
       <circle cx="26" cy="31" r="6" fill="#F1E5CE" />
       <circle cx="38" cy="31" r="6" fill="#F1E5CE" />
-      <circle cx="26" cy="31" r="2.6" fill="#14100D" />
-      <circle cx="38" cy="31" r="2.6" fill="#14100D" />
+      {humor === 'feliz' ? (
+        <path d="M22.5 32.5q3.5-4.5 7 0M34.5 32.5q3.5-4.5 7 0" fill="none" stroke="#14100D" strokeWidth="2.2" strokeLinecap="round" />
+      ) : humor === 'consolando' ? (
+        <path d="M22.8 30.5q3.2 3 6.4 0M34.8 30.5q3.2 3 6.4 0" fill="none" stroke="#14100D" strokeWidth="2.2" strokeLinecap="round" />
+      ) : (
+        <>
+          <circle cx={humor === 'pensando' ? 28 : 26} cy={humor === 'pensando' ? 29 : 31} r="2.6" fill="#14100D" />
+          <circle cx={humor === 'pensando' ? 40 : 38} cy={humor === 'pensando' ? 29 : 31} r="2.6" fill="#14100D" />
+        </>
+      )}
       <path d="M30 39l2 3.4 2-3.4z" fill="#C9A24A" />
+      {humor === 'feliz' && <path d="M21 38.5h3M40 38.5h3" stroke="#E2825A" strokeWidth="2" strokeLinecap="round" />}
     </svg>
   );
 }

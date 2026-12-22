@@ -1,3 +1,4 @@
+import { BarraProgresso, FimDeSessao } from './Celebrar';
 import { useState, type ReactNode } from 'react';
 import { NIVEIS, type CartaoConteudo } from '../conteudo';
 import { useEstado } from '../dados/estado';
@@ -76,22 +77,20 @@ export function SessaoCartoes({
   if (indice < sessao.length) {
     return (
       <>
-        <p className="nota-lateral">
-          Cartão {indice + 1} de {sessao.length}
-          {sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}.
-        </p>
+        <BarraProgresso
+          feitos={indice}
+          total={sessao.length}
+          rotulo={<>Cartão {indice + 1} de {sessao.length}{sessao.length > unicos && ` (${sessao.length - unicos} de volta para reaprender)`}.</>}
+        />
         <CartaoEstudo key={indice} cartao={sessao[indice]} onFeito={depoisDeResponder} />
       </>
     );
   }
 
   return (
-    <div className="painel">
-      <p>
-        Pronto: {unicos} {unicos === 1 ? 'cartão entrou' : 'cartões entraram'} nas suas revisões, todos acertados ao
-        menos uma vez.
-      </p>
+    <FimDeSessao titulo="Pronto!" numeros={[{ valor: unicos, rotulo: unicos === 1 ? 'cartão novo nas revisões' : 'cartões novos nas revisões' }]}>
+      <p className="nota-lateral">Todos acertados ao menos uma vez.</p>
       {depois}
-    </div>
+    </FimDeSessao>
   );
 }

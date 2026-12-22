@@ -7,6 +7,8 @@ import { BotaoOuvir } from './Ouvir';
 import { useEstado } from '../dados/estado';
 import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } from '../dados/srs';
 import { intervalo } from '../formatos';
+import { tocar } from '../dados/sons';
+import { Coruja } from './Templo';
 
 const CONFIANCAS: { valor: Confianca; rotulo: string }[] = [
   { valor: 1, rotulo: 'Chute' },
@@ -41,6 +43,10 @@ export function CartaoEstudo({
   const [conferindo, setConferindo] = useState(false);
   const [confianca, setConfianca] = useState<Confianca | undefined>();
   const [salvando, setSalvando] = useState(false);
+  // Depois de marcar a nota, uma faixa sobe do rodapé com o resultado e o botão Continuar.
+  const [marcada, setMarcada] = useState<Grade | null>(null);
+  const continuar = useRef<HTMLButtonElement>(null);
+  const secao = useRef<HTMLElement>(null);
   const campo = useRef<HTMLTextAreaElement>(null);
   const titulo = useRef<HTMLHeadingElement>(null);
 
@@ -48,7 +54,11 @@ export function CartaoEstudo({
     setResposta('');
     setConferindo(false);
     setConfianca(undefined);
-    campo.current?.focus();
+    setMarcada(null);
+    // Cartão novo: volta ao topo dele (com a barra de progresso à vista) sem pular para o campo.
+    const topo = secao.current?.getBoundingClientRect().top;
+    if (topo !== undefined && topo < 0) window.scrollTo({ top: Math.max(0, window.scrollY + topo - 120) });
+    campo.current?.focus({ preventScroll: true });
   }, [cartao.id]);
 
   useEffect(() => {
@@ -91,14 +101,20 @@ export function CartaoEstudo({
     setSalvando(true);
     try {
       await responderCartao(cartao.id, nota, resposta, confianca);
-      onFeito(nota);
+      tocar(nota === Rating.Again ? 'erro' : 'acerto');
+      setMarcada(nota);
     } finally {
       setSalvando(false);
     }
   }
 
+  useEffect(() => {
+    if (marcada !== null) continuar.current?.focus();
+  }, [marcada]);
+
   return (
-    <section className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
+    <>
+    <section ref={secao} className="cartao painel painel-faixa" aria-labelledby={`frente-${cartao.id}`}>
       <span className="sobretitulo">
         {mostrarModulo && origem && <>{origem} · </>}
         {pais ? 'História e geografia' : pessoa ? 'Pessoa da história' : cartao.modulo === 'relacoes' ? 'Relações · boas conversas' : cartao.modulo === MODULO_CAP ? 'Português · ortografia' : lingua ? (ehFraseMinha(cartao.id) ? 'Frase que você guardou' : ehEscuta(cartao.id) ? 'Escuta' : ehDeLicao(cartao.id) ? 'Gramática' : 'Frase do baralho') : cartao.modulo === MODULO_PSI ? <>Nível {cartao.nivel} · {NIVEIS_PSI[cartao.nivel - 1].nome}</> : <>Nível {cartao.nivel} · {nivel.nome}</>}
@@ -194,7 +210,7 @@ export function CartaoEstudo({
                 key={n.nota}
                 type="button"
                 className={`nota nota-${n.nota}`}
-                disabled={salvando}
+                disabled={salvando || marcada !== null}
                 onClick={() => marcar(n.nota)}
               >
                 <strong>{n.rotulo}</strong>
@@ -206,5 +222,33 @@ export function CartaoEstudo({
         </>
       )}
     </section>
+    {marcada !== null && <FaixaResposta nota={marcada} intervaloTexto={previsao ? intervalo(previsao[marcada]) : ''} botao={continuar} onContinuar={() => onFeito(marcada)} />}
+    </>
+  );
+}
+
+const FRASES: Record<Grade, { titulo: string; texto: string }> = {
+  [Rating.Again]: { titulo: 'Quase. Ele volta já já', texto: 'O cartão volta no fim desta sessão. Errar e conferir é o que faz lembrar.' },
+  [Rating.Hard]: { titulo: 'Lembrou, com esforço', texto: 'Esse esforço é o que firma a memória.' },
+  [Rating.Good]: { titulo: 'Lembrou!', texto: 'Mais uma pedra no templo.' },
+  [Rating.Easy]: { titulo: 'Fácil!', texto: 'Esse já está firme.' },
+};
+
+function FaixaResposta({ nota, intervaloTexto, botao, onContinuar }: { nota: Grade; intervaloTexto: string; botao: React.RefObject<HTMLButtonElement | null>; onContinuar: () => void }) {
+  const f = FRASES[nota];
+  const errou = nota === Rating.Again;
+  return (
+    <div className={`faixa-resposta ${errou ? 'faixa-erro' : 'faixa-acerto'}`} role="status">
+      <div className="faixa-resposta-dentro">
+        <Coruja tamanho={52} humor={errou ? 'consolando' : 'feliz'} />
+        <div className="faixa-resposta-texto">
+          <strong>{f.titulo}</strong>
+          <span>{f.texto}{intervaloTexto && !errou ? ` Volta em ${intervaloTexto}.` : ''}</span>
+        </div>
+        <button type="button" ref={botao} className="botao botao-faixa" onClick={() => { tocar('toque'); onContinuar(); }}>
+          Continuar
+        </button>
+      </div>
+    </div>
   );
 }

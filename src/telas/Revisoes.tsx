@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { cartaoPorId } from '../conteudo';
 import { CartaoEstudo } from '../componentes/CartaoEstudo';
 import { useEstado } from '../dados/estado';
@@ -6,6 +6,7 @@ import { filaRevisoes, Rating, type Grade } from '../dados/srs';
 import { cartoesEscapando, enemVencidas } from '../dados/esquecendo';
 import { carregarRespostasEnem } from '../dados/db';
 import { Vazio } from '../componentes/Templo';
+import { BarraProgresso, FimDeSessao, useMinutos } from '../componentes/Celebrar';
 import { Progresso } from '../componentes/Progresso';
 import { MATERIAS, materiaDoCartao } from '../dados/materias';
 
@@ -27,10 +28,17 @@ export function Revisoes() {
   const [indice, setIndice] = useState(0);
   const atual = fila[indice] ? cartaoPorId.get(fila[indice]) : undefined;
   const unicos = new Set(fila).size;
+  const [errados, setErrados] = useState<Set<string>>(() => new Set());
+  const [seguidos, setSeguidos] = useState(0);
+  const minutos = useMinutos();
 
   // Reaprendizagem: o cartão errado volta para o fim da fila desta sessão até você acertar.
   function depoisDeResponder(nota: Grade) {
-    if (nota === Rating.Again) setFila((f) => [...f, f[indice]]);
+    if (nota === Rating.Again) {
+      setFila((f) => [...f, f[indice]]);
+      setErrados((e) => new Set(e).add(fila[indice]));
+      setSeguidos(0);
+    } else setSeguidos((n) => n + 1);
     setIndice((i) => i + 1);
   }
   const voltaram = !atual ? filaRevisoes(estados, new Date(), grupoDoCartao) : [];
@@ -50,26 +58,16 @@ export function Revisoes() {
       </header>
       {atual ? (
         <>
-          <p className="nota-lateral">
-            {reforco && 'Reforço · '}{indice + 1} de {fila.length}
-            {fila.length > unicos && ` (${fila.length - unicos} de volta para reaprender)`}
-          </p>
+          <BarraProgresso
+            feitos={indice}
+            total={fila.length}
+            seguidos={seguidos}
+            rotulo={<>{reforco && 'Reforço · '}{indice + 1} de {fila.length}{fila.length > unicos && ` (${fila.length - unicos} de volta para reaprender)`}</>}
+          />
           <CartaoEstudo key={indice} cartao={atual} mostrarModulo onFeito={depoisDeResponder} />
         </>
       ) : (
-        <div className="painel">
-          {fila.length === 0 ? (
-            <Vazio titulo="Nenhuma ânfora para encher agora">
-              <p className="nota-lateral">
-                As revisões voltam quando um cartão está perto de ser esquecido. Enquanto isso, a lição de hoje ergue mais
-                uma parte do templo.
-              </p>
-            </Vazio>
-          ) : (
-            <Vazio titulo="Revisões de agora concluídas">
-              <p className="nota-lateral">O que você lembrou hoje ficou mais firme. Volte quando as próximas vencerem.</p>
-            </Vazio>
-          )}
+        <FimOuVazio vazio={fila.length === 0} lembrados={unicos - errados.size} total={unicos} minutos={minutos}>
           {voltaram.length > 0 ? (
             <>
               <p>
@@ -92,7 +90,7 @@ export function Revisoes() {
               Voltar ao início
             </a>
           )}
-        </div>
+        </FimOuVazio>
       )}
       {!atual && (escapando.length > 0 || enemHoje > 0) && (
         <section className="painel painel-faixa escapando" aria-labelledby="t-escapando">
@@ -137,5 +135,35 @@ export function Revisoes() {
       )}
       {!atual && <Progresso />}
     </div>
+  );
+}
+
+function FimOuVazio({ vazio, lembrados, total, minutos, children }: { vazio: boolean; lembrados: number; total: number; minutos: () => number; children: ReactNode }) {
+  const [min] = useState(minutos);
+  if (vazio) {
+    return (
+      <div className="painel">
+        <Vazio titulo="Nenhuma ânfora para encher agora">
+          <p className="nota-lateral">
+            As revisões voltam quando um cartão está perto de ser esquecido. Enquanto isso, a lição de hoje ergue mais
+            uma parte do templo.
+          </p>
+        </Vazio>
+        {children}
+      </div>
+    );
+  }
+  return (
+    <FimDeSessao
+      titulo={lembrados === total ? 'Rodada perfeita!' : 'Revisões de agora concluídas'}
+      numeros={[
+        { valor: `${lembrados}/${total}`, rotulo: 'lembrados de primeira' },
+        { valor: min, rotulo: min === 1 ? 'minuto' : 'minutos' },
+        { valor: total, rotulo: total === 1 ? 'cartão mais firme' : 'cartões mais firmes' },
+      ]}
+    >
+      <p className="nota-lateral">O que você lembrou hoje ficou mais firme. Os que errou voltaram até você acertar.</p>
+      {children}
+    </FimDeSessao>
   );
 }

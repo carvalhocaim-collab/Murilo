@@ -131,13 +131,14 @@ export function MateriasTela() {
   );
 }
 
-function LinhaAula({ a, n }: { a: Aula; n: number }) {
+function LinhaAula({ a, n, atual = false, lado = 0 }: { a: Aula; n: number; atual?: boolean; lado?: number }) {
   const { estados } = useEstado();
   const feitos = a.cartoes.filter((c) => estados.has(c.id)).length;
   const estado = feitos === 0 ? 'nova' : feitos < a.cartoes.length ? 'comecada' : 'feita';
   return (
-    <li className={`aula-trilha aula-${estado}`}>
+    <li className={`aula-trilha aula-${estado}${atual ? ' aula-atual' : ''}`} style={{ '--lado': lado } as React.CSSProperties}>
       <span className="num" aria-hidden="true">{estado === 'feita' ? '✓' : n}</span>
+      {atual && <span className="balao-comecar balao-trilha" aria-hidden="true">{estado === 'nova' ? 'Começar' : 'Continuar'}</span>}
       <a href={`#/aula/${a.id}`} className="aula-trilha-link">
         <Retrato chave={retratoDaAula(a)} nome={a.nome} tamanho="pequeno" />
         <span className="aula-trilha-texto">
@@ -184,7 +185,7 @@ function MateriaAulas({ m }: { m: Materia }) {
       <section aria-labelledby="t-trilha">
         <h2 id="t-trilha" className="titulo-secao">Trilha · {lista.length} aulas</h2>
         <p className="nota-lateral">Em ordem histórica. Cada aula: a pergunta, a vida, as ideias, um argumento, as críticas e cartões para lembrar.</p>
-        <ol className="trilha-materia">{lista.map((a, i) => <LinhaAula key={a.id} a={a} n={i + 1} />)}</ol>
+        <ol className="trilha-materia">{lista.map((a, i) => <LinhaAula key={a.id} a={a} n={i + 1} atual={a.id === prox?.id} lado={[0, 1, 2, 1, 0, -1, -2, -1][i % 8]} />)}</ol>
       </section>
 
       <section className="painel" aria-labelledby="t-mais">
