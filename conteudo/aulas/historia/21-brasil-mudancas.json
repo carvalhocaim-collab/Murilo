@@ -1,0 +1,319 @@
+{
+  "id": "brasil-mudancas",
+  "nome": "De 1994 a 2026: o que mudou na vida das pessoas",
+  "datas": "1994–2026",
+  "ano": 2026,
+  "contexto": [
+    "A história de um país não é só a dos presidentes. Esta aula olha para o que mudou na vida comum: preços, escola, renda, floresta e direitos.",
+    "Muitas mudanças atravessaram governos de partidos diferentes. Outras vieram do Judiciário ou da pressão de movimentos sociais. E algumas andaram para a frente e para trás.",
+    "Use esta aula para juntar as sete anteriores. Os números sobre pobreza, escola e violência de hoje estão explicados em Brasil hoje."
+  ],
+  "comparacao": [
+    {
+      "tema": "Inflação em um ano",
+      "antes": "quase 2.500%",
+      "quandoAntes": "antes do real",
+      "depois": "4,82%",
+      "quandoDepois": "até novembro de 2026",
+      "fontes": [
+        "arquivos",
+        "ipca"
+      ]
+    },
+    {
+      "tema": "Adultos com faculdade completa",
+      "antes": "6,8%",
+      "quandoAntes": "2000",
+      "depois": "18,4%",
+      "quandoDepois": "2022",
+      "fontes": [
+        "superior"
+      ]
+    },
+    {
+      "tema": "Adultos pretos com faculdade completa",
+      "antes": "2,1%",
+      "quandoAntes": "2000",
+      "depois": "11,7%",
+      "quandoDepois": "2022",
+      "fontes": [
+        "superior"
+      ]
+    },
+    {
+      "tema": "Pessoas que não sabem ler nem escrever",
+      "antes": "9,6%",
+      "quandoAntes": "2010",
+      "depois": "7,0%",
+      "quandoDepois": "2022",
+      "fontes": [
+        "analf"
+      ]
+    },
+    {
+      "tema": "Pretos, pardos e indígenas nas universidades federais",
+      "antes": "42%",
+      "quandoAntes": "2010",
+      "depois": "53%",
+      "quandoDepois": "2020",
+      "fontes": [
+        "cotas"
+      ]
+    },
+    {
+      "tema": "Floresta amazônica derrubada em um ano",
+      "antes": "29.059 km²",
+      "quandoAntes": "1995",
+      "depois": "3.335 km²",
+      "quandoDepois": "2026, estimativa",
+      "fontes": [
+        "prodes"
+      ]
+    }
+  ],
+  "linha": [
+    {
+      "data": "Agosto de 2006",
+      "titulo": "Lei Maria da Penha",
+      "texto": "Criou medidas de proteção e punição mais dura para a violência contra a mulher dentro de casa.",
+      "fontes": [
+        "mp"
+      ]
+    },
+    {
+      "data": "Maio de 2011",
+      "titulo": "União entre pessoas do mesmo sexo",
+      "texto": "O STF reconheceu por unanimidade essas uniões como família, com os mesmos direitos das demais. A mudança veio do tribunal, não do Congresso.",
+      "fontes": [
+        "homo"
+      ]
+    },
+    {
+      "data": "2012",
+      "titulo": "Lei de Cotas",
+      "texto": "Metade das vagas nas universidades federais passou a ser reservada a quem fez todo o ensino médio em escola pública, com critérios de renda e raça.",
+      "fontes": [
+        "cotas"
+      ]
+    },
+    {
+      "data": "2014, 2021 e 2025",
+      "titulo": "Fome: saída, volta e nova saída",
+      "texto": "O Brasil saiu do Mapa da Fome da ONU em 2014, voltou em 2021 e saiu de novo em 2025.",
+      "fontes": [
+        "fao"
+      ]
+    },
+    {
+      "data": "2023–2026",
+      "titulo": "A disputa do marco temporal",
+      "texto": "O STF rejeitou, em 2023 e de novo em 2025, a tese de que os indígenas só têm direito às terras que ocupavam em 1988. O Congresso aprovou uma lei com a tese e discute colocá-la na Constituição. Em dezembro de 2026, os recursos ainda seriam julgados.",
+      "fontes": [
+        "marco",
+        "marco26"
+      ]
+    }
+  ],
+  "pergunta": "O Brasil de hoje é melhor que o de 1994? Para quem?",
+  "conceitos": [
+    {
+      "nome": "Continuidade e ruptura",
+      "explicacao": "Continuidade é o que atravessa governos diferentes. Ruptura é o que muda a direção.",
+      "exemplo": "O controle da inflação passou por seis presidentes. A política ambiental mudou de rumo várias vezes."
+    },
+    {
+      "nome": "Ação afirmativa",
+      "explicacao": "Medida que dá prioridade a grupos que foram excluídos, para corrigir uma desigualdade.",
+      "exemplo": "A Lei de Cotas, de 2012."
+    },
+    {
+      "nome": "Judicialização",
+      "explicacao": "Quando uma questão política acaba decidida por tribunais.",
+      "exemplo": "A união homoafetiva e o marco temporal foram decididos primeiro no STF."
+    },
+    {
+      "nome": "Média que esconde",
+      "explicacao": "Um número nacional pode melhorar enquanto um grupo fica para trás.",
+      "exemplo": "Em 2022, 25,8% dos adultos brancos tinham faculdade completa, contra 11,7% dos pretos."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "O que melhorou o país desde 1994?",
+      "itens": [
+        {
+          "nome": "A estabilidade e as reformas",
+          "quem": "Leitura liberal",
+          "texto": "Moeda estável, contas controladas e abertura permitiram crédito, investimento e queda da pobreza.",
+          "limite": "Estabilidade sozinha não reduziu a desigualdade nos anos 1990 no mesmo ritmo da década seguinte.",
+          "fontes": [
+            "ibre25"
+          ]
+        },
+        {
+          "nome": "As políticas sociais",
+          "quem": "Leitura social-democrata e de esquerda",
+          "texto": "Salário mínimo, Bolsa Família, SUS e cotas levaram o crescimento a quem sempre ficou de fora.",
+          "limite": "Quando a economia parou, parte dos ganhos se perdeu, como mostra a volta ao Mapa da Fome.",
+          "fontes": [
+            "neri",
+            "fao"
+          ]
+        },
+        {
+          "nome": "A Constituição e a pressão da sociedade",
+          "quem": "Leitura institucional",
+          "texto": "Os direitos de 1988, os tribunais e os movimentos sociais empurraram governos de todos os lados.",
+          "limite": "Não explica por que os mesmos direitos avançam em alguns anos e recuam em outros.",
+          "fontes": [
+            "homo",
+            "marco"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Como avaliar 30 anos sem torcida",
+    "passos": [
+      "Escolha o que importa para você: renda, liberdade, segurança, meio ambiente.",
+      "Procure um número medido do mesmo jeito no começo e no fim.",
+      "Veja quando a curva mudou, e não só quem governava.",
+      "Pergunte quem ficou fora da média.",
+      "Só então julgue. Com esse caminho, duas pessoas podem discordar nos valores e concordar nos fatos."
+    ],
+    "fonte": "Método desta aula, com dados do IBGE, do Inpe e da Andifes."
+  },
+  "criticas": [
+    {
+      "quem": "Escolher os anos muda a história",
+      "texto": "O desmatamento de 1995 é o recorde da série, então quase qualquer comparação com ele parece ótima. De 2012 para 2021, por exemplo, a taxa quase triplicou."
+    },
+    {
+      "quem": "O que falta nesta aula",
+      "texto": "Trabalho, moradia, religião, cultura e tecnologia também mudaram muito e quase não aparecem aqui."
+    }
+  ],
+  "ligacao": "Pergunte a alguém que era adulto em 1994 o que melhorou e o que piorou. Compare a resposta com os números. Isso é história oral, e é um método de verdade.",
+  "leia": "Brasil: uma biografia, de Lilia Schwarcz e Heloisa Starling (Companhia das Letras), para ver esse período dentro de 500 anos.",
+  "ver": [
+    {
+      "texto": "Brasil hoje: Pobreza",
+      "rota": "#/brasil/pobreza"
+    },
+    {
+      "texto": "Brasil hoje: Educação",
+      "rota": "#/brasil/educacao"
+    },
+    {
+      "texto": "Brasil hoje: Violência",
+      "rota": "#/brasil/violencia"
+    },
+    {
+      "texto": "Direitos e leis",
+      "rota": "#/direitos"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é judicialização?",
+      "verso": "Quando uma questão política acaba decidida pelos tribunais, como a união homoafetiva em 2011."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é ação afirmativa? Dê um exemplo.",
+      "verso": "Medida que dá prioridade a grupos excluídos para corrigir uma desigualdade. Exemplo: a Lei de Cotas, de 2012."
+    },
+    {
+      "nivel": 2,
+      "frente": "Como mudou a parcela de adultos com faculdade completa entre 2000 e 2022?",
+      "verso": "Foi de 6,8% para 18,4%. Entre os pretos, de 2,1% para 11,7%."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que é o marco temporal?",
+      "verso": "A tese de que os indígenas só têm direito às terras que ocupavam em 5 de outubro de 1988. O STF a rejeitou, e o Congresso a defende."
+    },
+    {
+      "nivel": 3,
+      "frente": "Quais são três explicações para a melhora do Brasil desde 1994?",
+      "verso": "Estabilidade e reformas, políticas sociais, e a Constituição com a pressão da sociedade."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como a escolha do ano inicial pode enganar numa comparação?",
+      "verso": "Começar num recorde faz qualquer queda parecer enorme. O desmatamento caiu muito desde 1995, mas quase triplicou de 2012 a 2021."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "mp",
+      "nome": "Planalto, Lei Maria da Penha (Lei 11.340, de 2006)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+    },
+    {
+      "id": "homo",
+      "nome": "STF, 15 anos do reconhecimento da união homoafetiva",
+      "url": "https://noticias.stf.jus.br/postsnoticias/decisao-do-stf-que-reconheceu-uniao-homoafetiva-completa-15-anos/"
+    },
+    {
+      "id": "cotas",
+      "nome": "CNN Brasil, dez anos da Lei de Cotas, com dados da Andifes e do Inep",
+      "url": "https://www.cnnbrasil.com.br/nacional/negros-e-pardos-em-universidades-federais-passam-de-41-para-52-em-dez-anos/"
+    },
+    {
+      "id": "fao",
+      "nome": "FAO, Brasil e o Mapa da Fome (2025)",
+      "url": "https://www.fao.org/brasil/news/detail/Brasil-voltou-a-sair-do-Mapa-da-Fome/pt"
+    },
+    {
+      "id": "marco",
+      "nome": "Agência Brasil, STF e o marco temporal (dezembro de 2025)",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-12/stf-derruba-tese-do-marco-temporal-para-demarcacao-de-terras-indigenas"
+    },
+    {
+      "id": "marco26",
+      "nome": "Conjur, o julgamento do marco temporal recomeça (dezembro de 2026)",
+      "url": "https://conjur.com.br/2026-dez-17/stf-vai-reiniciar-julgamento-sobre-marco-temporal-em-plenario-presencial/"
+    },
+    {
+      "id": "ibre25",
+      "nome": "FGV Ibre, 25 anos do Plano Real",
+      "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+    },
+    {
+      "id": "neri",
+      "nome": "Marcelo Neri, A década inclusiva, 2001–2011 (Ipea e FGV)",
+      "url": "https://www.cps.fgv.br/cps/bd/papers/es107-A-Decada-Inclusiva-2001-2011-Marcelo-Neri.pdf"
+    },
+    {
+      "id": "arquivos",
+      "nome": "Agência Senado, a inflação antes do Plano Real",
+      "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+    },
+    {
+      "id": "ipca",
+      "nome": "IBGE, IPCA de novembro de 2026",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+    },
+    {
+      "id": "superior",
+      "nome": "Agência Gov, ensino superior no Censo 2022",
+      "url": "https://agenciagov.ebc.com.br/noticias/202502/censo-2022-proporcao-da-populacao-com-nivel-superior-completo-aumenta-de-6-8-em-2000-para-18-4-em-2022"
+    },
+    {
+      "id": "analf",
+      "nome": "IBGE, analfabetismo no Censo 2022",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-denoticias/40098-censo-2022-taxa-de-analfabetismo-cai-de-9-6-para-7-0-em-12-anos-mas-desifualdades-persistem"
+    },
+    {
+      "id": "prodes",
+      "nome": "Política por Inteiro, série do desmatamento do Inpe (outubro de 2026)",
+      "url": "https://politicaporinteiro.org/2026/10/16/amazonia-e-cerrado-tem-menor-desmatamento-da-historia/"
+    }
+  ]
+}

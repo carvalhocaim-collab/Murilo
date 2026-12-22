@@ -1,0 +1,310 @@
+{
+  "id": "brasil-2011-2016",
+  "nome": "Brasil de 2011 a 2016: protestos, Lava Jato e impeachment",
+  "datas": "2011–2016",
+  "ano": 2011,
+  "contexto": [
+    "Dilma Rousseff, ex-ministra de Lula, foi a primeira mulher a presidir o Brasil. Assumiu em 2011 com a economia crescendo e apoio alto.",
+    "Em poucos anos o quadro virou. Os preços dos produtos exportados caíram, a economia perdeu força, milhões foram às ruas em 2013 e a Operação Lava Jato revelou um grande esquema de corrupção na Petrobras.",
+    "Reeleita por margem pequena em 2014, Dilma perdeu a base no Congresso e foi afastada em 2016. Se aquilo foi um processo legítimo ou um golpe é uma das maiores disputas de memória do Brasil recente."
+  ],
+  "linha": [
+    {
+      "data": "Outubro de 2010",
+      "titulo": "Dilma é eleita",
+      "texto": "Venceu no segundo turno com 56,05% dos votos válidos.",
+      "fontes": [
+        "votos"
+      ]
+    },
+    {
+      "data": "Junho de 2013",
+      "titulo": "As jornadas de junho",
+      "texto": "Começaram contra um aumento de 20 centavos na passagem em São Paulo. Depois da repressão policial do dia 13, cresceram. No dia 20, mais de 1 milhão de pessoas foram às ruas em 388 cidades, com pautas muito variadas.",
+      "fontes": [
+        "junho"
+      ]
+    },
+    {
+      "data": "Março de 2014",
+      "titulo": "Começa a Operação Lava Jato",
+      "texto": "A investigação apontou um cartel de empreiteiras que pagava propina sobre contratos da Petrobras. Teve 79 fases em sete anos e prendeu empresários e políticos de vários partidos.",
+      "fontes": [
+        "lavajato"
+      ]
+    },
+    {
+      "data": "Outubro de 2014",
+      "titulo": "Reeleição apertada",
+      "texto": "Dilma venceu com 51,64% dos votos válidos.",
+      "fontes": [
+        "votos"
+      ]
+    },
+    {
+      "data": "2015 e 2016",
+      "titulo": "A recessão",
+      "texto": "O PIB caiu 3,5% em 2015 e 3,3% em 2016.",
+      "fontes": [
+        "pib15",
+        "pib16"
+      ]
+    },
+    {
+      "data": "17 de abril de 2016",
+      "titulo": "A Câmara autoriza o processo",
+      "texto": "Foram 367 votos a favor, 137 contra e 7 abstenções. O pedido tinha sido aceito em dezembro de 2015 pelo presidente da Câmara, Eduardo Cunha, que era alvo da Lava Jato e adversário do governo.",
+      "fontes": [
+        "impcron"
+      ]
+    },
+    {
+      "data": "31 de agosto de 2016",
+      "titulo": "Dilma perde o mandato",
+      "texto": "O Senado aprovou o impeachment por 61 a 20. Em outra votação, ela manteve o direito de ocupar cargos públicos. O vice, Michel Temer, assumiu.",
+      "fontes": [
+        "impvoto"
+      ]
+    }
+  ],
+  "pergunta": "Um processo pode seguir as regras e mesmo assim ser injusto?",
+  "conceitos": [
+    {
+      "nome": "Crime de responsabilidade",
+      "explicacao": "Falta grave no exercício do cargo, definida em lei, que pode tirar o presidente. Quem julga é o Senado, não um tribunal comum.",
+      "exemplo": "No caso de Dilma, a acusação tratava de decretos de gasto sem autorização do Congresso e de atrasos em pagamentos a banco público."
+    },
+    {
+      "nome": "Pedaladas fiscais",
+      "explicacao": "Atrasar repasses do governo a bancos públicos, que pagam os programas com dinheiro próprio. As contas parecem melhores do que estão.",
+      "exemplo": "Atrasos no pagamento ao Banco do Brasil pelos juros do Plano Safra."
+    },
+    {
+      "nome": "Delação premiada",
+      "explicacao": "Acordo em que o investigado conta o que sabe em troca de pena menor. Precisa de provas que confirmem o relato.",
+      "exemplo": "Foi muito usada na Lava Jato, o que gerou avanços e críticas."
+    },
+    {
+      "nome": "Polarização",
+      "explicacao": "Quando a política se divide em dois campos que se veem como ameaça, e não só como adversários.",
+      "exemplo": "Os atos contra e a favor do governo em 2015 e 2016."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "O impeachment de 2016 foi golpe?",
+      "itens": [
+        {
+          "nome": "Foi legítimo",
+          "quem": "Os autores do pedido, Hélio Bicudo, Miguel Reale Júnior e Janaína Paschoal, e a maioria do Congresso",
+          "texto": "Houve decretos sem autorização e uma dívida escondida com bancos públicos. A Constituição prevê a pena, e o rito foi fixado pelo STF e seguido.",
+          "limite": "Atrasos parecidos já tinham ocorrido em outros governos sem essa consequência, e muitos votos na Câmara nem citaram a acusação.",
+          "fontes": [
+            "impcron",
+            "impvoto"
+          ]
+        },
+        {
+          "nome": "Foi um golpe parlamentar",
+          "quem": "Dilma, o PT e parte dos cientistas políticos",
+          "texto": "Os atos não configuravam crime de responsabilidade. A regra teria sido usada como pretexto para tirar um governo impopular e mudar a política econômica sem eleição.",
+          "limite": "Não houve militares nem quebra formal das regras, e a defesa foi ouvida em todas as etapas.",
+          "fontes": [
+            "impcron",
+            "golpe"
+          ]
+        },
+        {
+          "nome": "Legal na forma, discutível no fundo",
+          "quem": "O cientista político Aníbal Pérez-Liñán",
+          "texto": "As acusações talvez não fossem crime de responsabilidade e a decisão foi política. Dá para questionar a legitimidade sem igualar o caso ao golpe de 1964.",
+          "limite": "Para os dois lados, essa posição evita a pergunta principal: havia crime ou não havia?",
+          "fontes": [
+            "golpe"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "O que causou a recessão?",
+      "itens": [
+        {
+          "nome": "Erros da política econômica",
+          "quem": "Fernando de Holanda Barbosa Filho, da FGV",
+          "texto": "Subsídios, controle de preços e gastos altos, a chamada Nova Matriz Econômica, reduziram a produtividade e ameaçaram as contas públicas.",
+          "limite": "Dá pouco peso à queda dos preços internacionais e ao efeito do corte de gastos de 2015.",
+          "fontes": [
+            "barbosa"
+          ]
+        },
+        {
+          "nome": "Lucros em queda e um ajuste brusco",
+          "quem": "José Luis Oreiro, da UnB",
+          "texto": "O real valorizado e o custo do trabalho apertaram os lucros e o investimento caiu. O corte de gastos e o aumento repentino de tarifas em 2015 pioraram a queda.",
+          "limite": "Também reconhece que o governo já tinha perdido espaço nas contas públicas antes de 2015.",
+          "fontes": [
+            "oreiro"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "O que foi junho de 2013?",
+      "itens": [
+        {
+          "nome": "Uma revolta por direitos",
+          "quem": "O pesquisador Breno Bringel e outros",
+          "texto": "Pedia transporte, saúde e escola. Culpar 2013 por tudo o que veio depois seria injusto.",
+          "limite": "As pautas mudaram ao longo do mês, e o combate à corrupção ganhou espaço.",
+          "fontes": [
+            "junhocc"
+          ]
+        },
+        {
+          "nome": "O início da virada à direita",
+          "quem": "O cientista político Cláudio André de Souza e outros",
+          "texto": "Ali teria começado um ciclo que passa pela Lava Jato e pelo antipetismo e chega a 2018.",
+          "limite": "Vir antes não é o mesmo que causar. Outros pesquisadores do mesmo debate discordam dessa linha direta.",
+          "fontes": [
+            "junhocc",
+            "junhoint"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Como um governo reeleito cai em menos de dois anos",
+    "passos": [
+      "A economia entrou em recessão, e o governo reeleito adotou cortes que tinha criticado na campanha.",
+      "A Lava Jato atingiu partidos da base e da oposição, e a confiança nos políticos caiu.",
+      "Sem popularidade, o governo perdeu aliados no Congresso.",
+      "A acusação sobre as contas públicas deu a base jurídica para o pedido.",
+      "O impeachment juntou, então, uma causa jurídica discutida e uma maioria política. As duas coisas foram necessárias."
+    ],
+    "fonte": "Agência Senado, cronologia de 2016; Estudos Avançados (USP), n. 89, 2017."
+  },
+  "criticas": [
+    {
+      "quem": "“Dilma foi absolvida das pedaladas”?",
+      "texto": "Não é bem isso. Em 2023, o tribunal federal (TRF-1) manteve arquivada uma ação contra ela sem julgar se houve ou não irregularidade. Entendeu que ela não podia responder de novo pelo mesmo caso."
+    },
+    {
+      "quem": "As palavras já tomam partido",
+      "texto": "“Golpe” e “impeachment” carregam uma conclusão. Num texto de prova, descreva o que aconteceu e depois diga quem usa cada nome e por quê."
+    }
+  ],
+  "ligacao": "Você provavelmente vai ouvir “foi golpe” e “não foi golpe” a vida toda. Saber o melhor argumento de cada lado permite pensar por conta própria.",
+  "leia": "Uma opção curta é o dossiê de Estudos Avançados (USP) sobre a crise, com autores que discordam entre si. Os dois artigos estão nas fontes.",
+  "ver": [
+    {
+      "texto": "Como a Justiça funciona",
+      "rota": "#/politica/judiciario"
+    },
+    {
+      "texto": "Quem faz o quê na política",
+      "rota": "#/politica/poderes"
+    },
+    {
+      "texto": "Aula: Democracia",
+      "rota": "#/aula/democracia"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que são pedaladas fiscais?",
+      "verso": "Atrasos nos repasses do governo a bancos públicos, que fazem as contas parecerem melhores do que estão."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é crime de responsabilidade e quem julga o presidente por ele?",
+      "verso": "Falta grave no cargo, definida em lei. A Câmara autoriza e o Senado julga."
+    },
+    {
+      "nivel": 2,
+      "frente": "Como começaram e como cresceram as jornadas de junho de 2013?",
+      "verso": "Começaram contra 20 centavos a mais na passagem em São Paulo. Cresceram depois da repressão policial e ganharam pautas muito variadas."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual foi o placar final do impeachment de Dilma no Senado?",
+      "verso": "61 a 20, em 31 de agosto de 2016. Ela manteve o direito de ocupar cargos públicos."
+    },
+    {
+      "nivel": 3,
+      "frente": "Qual é o melhor argumento de quem chama o impeachment de 2016 de golpe e o de quem nega?",
+      "verso": "Golpe: não havia crime de responsabilidade, só perda de apoio. Não golpe: a Constituição prevê o processo, o STF fixou o rito e houve defesa."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que “junho de 2013 causou a eleição de 2018” é uma afirmação frágil?",
+      "verso": "Porque vir antes não prova causa. Entre os dois houve recessão, Lava Jato e impeachment, e os pesquisadores discordam sobre o peso de cada um."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "votos",
+      "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+    },
+    {
+      "id": "junho",
+      "nome": "IstoÉ e Deutsche Welle, cronologia de junho de 2013",
+      "url": "https://istoe.com.br/10-anos-de-junho-de-2013-a-cronologia-do-mes-que-mudou-o-brasil/"
+    },
+    {
+      "id": "lavajato",
+      "nome": "IstoÉ, Lava Jato faz 10 anos (2024)",
+      "url": "https://istoe.com.br/lava-jato-faz-10-anos-sem-politicos-presos"
+    },
+    {
+      "id": "pib15",
+      "nome": "IBGE, PIB de 2015",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/17902-pib-cai-3-5-em-2015-e-registra-r-6-trilhoes.html"
+    },
+    {
+      "id": "pib16",
+      "nome": "IBGE, PIB de 2016",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/22936-em-2016-pib-chega-a-r-6-3-trilhoes-e-cai-3-3-em-volume.html"
+    },
+    {
+      "id": "impcron",
+      "nome": "Agência Senado, a cronologia do impeachment (2016)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2016/12/28/impeachment-de-dilma-rousseff-marca-ano-de-2016-no-congresso-e-no-brasil"
+    },
+    {
+      "id": "impvoto",
+      "nome": "Agência Senado, a votação final do impeachment (2016)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2016/08/31/dilma-rousseff-perde-o-mandato-de-presidente-da-republica-mas-mantem-direitos-politicos"
+    },
+    {
+      "id": "golpe",
+      "nome": "Diário de Notícias (Portugal), Impeachment de Dilma foi ou não golpe?",
+      "url": "https://www.dn.pt/mundo/impeachment-de-dilma-foi-ou-nao-golpe-5482013.html"
+    },
+    {
+      "id": "barbosa",
+      "nome": "Fernando de Holanda Barbosa Filho, A crise econômica de 2014/2017, Estudos Avançados (2017)",
+      "url": "https://revistas.usp.br/eav/article/view/132416"
+    },
+    {
+      "id": "oreiro",
+      "nome": "José Luis Oreiro, A grande recessão brasileira, Estudos Avançados (2017)",
+      "url": "https://revistas.usp.br/eav/article/view/132419"
+    },
+    {
+      "id": "junhocc",
+      "nome": "CartaCapital, junho de 2013 visto por quatro pesquisadores",
+      "url": "https://www.cartacapital.com.br/?p=351541"
+    },
+    {
+      "id": "junhoint",
+      "nome": "O Povo, por que junho de 2013 desafia interpretações (2023)",
+      "url": "https://mais.opovo.com.br/jornal/politica/2023/06/11/por-que-junho-de-2013-continua-a-desafiar-interpretacoes.html"
+    }
+  ]
+}

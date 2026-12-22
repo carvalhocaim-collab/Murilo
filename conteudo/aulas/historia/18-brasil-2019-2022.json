@@ -1,0 +1,262 @@
+{
+  "id": "brasil-2019-2022",
+  "nome": "Brasil de 2019 a 2022: Bolsonaro, a pandemia e o conflito entre os Poderes",
+  "datas": "2019–2022",
+  "ano": 2019,
+  "contexto": [
+    "Jair Bolsonaro assumiu com uma agenda econômica liberal, conduzida por Paulo Guedes, e uma agenda conservadora nos costumes. Levou muitos militares para o governo e se comunicava direto pelas redes.",
+    "Em março de 2020 veio a pandemia de covid-19. O país discutiu isolamento, remédios e vacinas em meio a brigas entre o presidente, governadores, ministros da Saúde e o Supremo Tribunal Federal (STF).",
+    "O período terminou com a eleição mais apertada desde 1989. Bolsonaro questionou por anos as urnas eletrônicas sem apresentar prova de fraude, e uma parte dos apoiadores não aceitou o resultado."
+  ],
+  "linha": [
+    {
+      "data": "12 de novembro de 2019",
+      "titulo": "Reforma da Previdência",
+      "texto": "A Emenda Constitucional 103 fixou idade mínima de 65 anos para homens e 62 para mulheres que começam a trabalhar, com regras de transição para os demais.",
+      "fontes": [
+        "prev"
+      ]
+    },
+    {
+      "data": "2020",
+      "titulo": "Pandemia e auxílio emergencial",
+      "texto": "O Congresso e o governo criaram um pagamento mensal a trabalhadores informais e famílias pobres. Com os programas sociais, a extrema pobreza ficou em 5,7%. Sem eles, teria sido de 12,9%, segundo o IBGE.",
+      "fontes": [
+        "sis2020"
+      ]
+    },
+    {
+      "data": "17 de janeiro de 2021",
+      "titulo": "Começa a vacinação",
+      "texto": "A Anvisa liberou as duas primeiras vacinas, e a enfermeira Mônica Calazans foi a primeira vacinada no país. Em um ano foram aplicadas 339 milhões de doses. A covid-19 matou cerca de 700 mil pessoas no Brasil.",
+      "fontes": [
+        "vacina"
+      ]
+    },
+    {
+      "data": "Junho de 2021",
+      "titulo": "O STF confirma que Moro foi parcial",
+      "texto": "Por 7 a 4, o plenário manteve a decisão de que o ex-juiz Sergio Moro não foi imparcial ao julgar Lula no caso do tríplex. Moro tinha sido ministro da Justiça de Bolsonaro. Lula pôde voltar a concorrer.",
+      "fontes": [
+        "moro"
+      ]
+    },
+    {
+      "data": "26 de outubro de 2021",
+      "titulo": "Relatório da CPI da Pandemia",
+      "texto": "A comissão do Senado aprovou, por 7 a 4, um texto que pedia 80 indiciamentos, inclusive o de Bolsonaro. O pedido contra ele foi arquivado em 2022. Em 2025, o ministro do STF Flávio Dino mandou a Polícia Federal investigar.",
+      "fontes": [
+        "cpi",
+        "vacina"
+      ]
+    },
+    {
+      "data": "2021",
+      "titulo": "O desmatamento sobe",
+      "texto": "A perda de floresta na Amazônia chegou a 13.038 km² em um ano. Em 2012 tinha sido de 4.571 km².",
+      "fontes": [
+        "prodes"
+      ]
+    },
+    {
+      "data": "30 de outubro de 2022",
+      "titulo": "Lula vence por pouco",
+      "texto": "Teve 50,90% dos votos válidos, a menor vantagem de um eleito desde 1989. Foi a primeira vez que um presidente perdeu ao tentar a reeleição.",
+      "fontes": [
+        "votos"
+      ]
+    }
+  ],
+  "pergunta": "Numa crise, quem deve decidir: o governo eleito, os cientistas ou os tribunais?",
+  "conceitos": [
+    {
+      "nome": "Federalismo",
+      "explicacao": "Divisão do poder entre União, estados e municípios. Na saúde, os três têm responsabilidade.",
+      "exemplo": "Na pandemia, o STF reconheceu que prefeitos e governadores também podiam decretar medidas de isolamento."
+    },
+    {
+      "nome": "Autonomia do Banco Central",
+      "explicacao": "Desde 2021, o presidente do Banco Central tem mandato fixo, que não coincide com o do presidente da República.",
+      "exemplo": "Em 2023, Lula assumiu com um presidente do Banco Central indicado por Bolsonaro."
+    },
+    {
+      "nome": "Guerra cultural",
+      "explicacao": "Quando valores, como família, religião, armas e gênero, viram o centro da disputa política, no lugar da economia.",
+      "exemplo": "Debates sobre livros escolares e sobre a compra de armas."
+    },
+    {
+      "nome": "Desinformação",
+      "explicacao": "Informação falsa ou enganosa espalhada de propósito ou sem conferir.",
+      "exemplo": "Mensagens que diziam, sem prova, que as urnas eletrônicas eram fraudadas ou que vacinas alteravam o DNA."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "Como avaliar o governo Bolsonaro na economia?",
+      "itens": [
+        {
+          "nome": "Deixou reformas importantes",
+          "quem": "Samuel Pessôa, da FGV, em coluna de opinião",
+          "texto": "Previdência, autonomia do Banco Central e a lei do saneamento são avanços que ficam. O desemprego caiu para 8,3% em outubro de 2022 e as contas melhoraram.",
+          "limite": "Parte da melhora foi passageira, e o próprio autor avalia mal o governo em saúde, educação e meio ambiente.",
+          "fontes": [
+            "pessoa"
+          ]
+        },
+        {
+          "nome": "Prometeu mais do que entregou",
+          "quem": "Sérgio Vale e Rafael Cortez, consultores",
+          "texto": "Houve boas concessões e leis, mas poucas privatizações, pouca articulação com o Congresso e desmonte do teto de gastos.",
+          "limite": "A pandemia atingiu em cheio dois dos quatro anos e mudou as prioridades de qualquer governo.",
+          "fontes": [
+            "acertos"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "Como avaliar a resposta à pandemia?",
+      "itens": [
+        {
+          "nome": "O governo falhou e isso custou vidas",
+          "quem": "A maioria da CPI e estudos sobre a vacinação",
+          "texto": "O governo não respondeu a ofertas de vacina em 2020 e desestimulou o isolamento. Um estudo da UFMG calculou que vacinar 40 dias antes poderia ter evitado cerca de 400 mil mortes.",
+          "limite": "Estimativas assim dependem de suposições. Outro estudo, só com idosos e outro método, chegou a 47 mil mortes evitáveis.",
+          "fontes": [
+            "vacina",
+            "cpi"
+          ]
+        },
+        {
+          "nome": "O governo protegeu renda e vacinou muito",
+          "quem": "Bolsonaro e seus aliados, que votaram contra o relatório",
+          "texto": "O auxílio emergencial segurou a pobreza, os empregos formais tiveram apoio e o país aplicou centenas de milhões de doses.",
+          "limite": "O atraso na compra e a defesa de remédios sem eficácia contra a covid estão documentados. O valor maior do auxílio foi aprovado no Congresso.",
+          "fontes": [
+            "sis2020",
+            "vacina"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que dizer “o auxílio reduziu a pobreza” exige comparação",
+    "passos": [
+      "Em 2020 a economia encolheu e milhões perderam renda.",
+      "Mesmo assim, a pobreza medida pelo IBGE caiu de 25,9% para 24,1%.",
+      "Para saber se foi o auxílio, é preciso imaginar o mesmo ano sem ele.",
+      "O IBGE fez essa conta: sem os programas sociais, a pobreza seria de 32,1%.",
+      "A conclusão é que o auxílio segurou a queda. Ela depende de supor que nada mais mudaria sem ele."
+    ],
+    "fonte": "IBGE, Síntese de Indicadores Sociais (2021)."
+  },
+  "criticas": [
+    {
+      "quem": "As urnas e a prova",
+      "texto": "Quem afirma que houve fraude precisa mostrar a prova. As urnas são usadas desde 1996, e nenhuma investigação comprovou fraude nelas. Pedir mais transparência é legítimo. Afirmar fraude sem prova é outra coisa."
+    },
+    {
+      "quem": "História recente ainda está quente",
+      "texto": "Processos, documentos e memórias continuam a aparecer. O que você lê aqui foi conferido em dezembro de 2026 e pode mudar."
+    }
+  ],
+  "ligacao": "Você viveu esse período. Anote o que lembra e compare com as datas: assim se percebe a diferença entre memória e história.",
+  "leia": "Para ver dois olhares sobre a economia do período, leia o texto de Samuel Pessôa e o balanço da Gazeta do Povo, que estão nas fontes.",
+  "ver": [
+    {
+      "texto": "Aula: Vacinas e saúde pública",
+      "rota": "#/aula/vacinas-saude-publica"
+    },
+    {
+      "texto": "Direitos e leis: Saúde",
+      "rota": "#/direitos/saude"
+    },
+    {
+      "texto": "Quem faz o quê: STF",
+      "rota": "#/politica/poderes/stf"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que mudou com a reforma da Previdência de 2019?",
+      "verso": "Passou a haver idade mínima para se aposentar: 65 anos para homens e 62 para mulheres, com transição para quem já trabalhava."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é autonomia do Banco Central?",
+      "verso": "O presidente do banco tem mandato fixo, separado do mandato do presidente da República. Vale desde 2021."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que o auxílio emergencial fez com a extrema pobreza em 2020?",
+      "verso": "Ficou em 5,7%. Sem os programas sociais seria de 12,9%, segundo o IBGE."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a eleição de 2022 teve de inédito?",
+      "verso": "Pela primeira vez um presidente perdeu ao tentar a reeleição, e a diferença foi a menor desde 1989 (50,90% a 49,10%)."
+    },
+    {
+      "nivel": 3,
+      "frente": "Pandemia: qual é a principal crítica ao governo e qual é a principal defesa?",
+      "verso": "Crítica: demorou a comprar vacinas e desestimulou o isolamento. Defesa: pagou o auxílio e aplicou centenas de milhões de doses."
+    },
+    {
+      "nivel": 4,
+      "frente": "Dois estudos dão 47 mil e 400 mil mortes evitáveis. Como isso é possível?",
+      "verso": "Eles medem coisas diferentes: um só idosos, outro a população, com métodos e suposições diferentes. É preciso ler o que cada um calculou."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "prev",
+      "nome": "Câmara dos Deputados, promulgação da reforma da Previdência (2019)",
+      "url": "https://www.camara.leg.br/noticias/613230-congresso-promulga-reforma-da-previdencia-novas-regras-da-aposentadoria-estao-em-vigor/"
+    },
+    {
+      "id": "sis2020",
+      "nome": "IBGE, Síntese de Indicadores Sociais, dados de 2020",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/32418-sintese-de-indicadores-sociais-em-2020-sem-programas-sociais-32-1-da-populacao-do-pais-estariam-em-situacao-de-pobreza.html"
+    },
+    {
+      "id": "vacina",
+      "nome": "Agência Brasil, cinco anos das primeiras vacinas contra a covid-19 (2026)",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-01/ha-5-anos-brasil-aplicava-primeiras-doses-de-vacina-contra-covid-19"
+    },
+    {
+      "id": "moro",
+      "nome": "Conjur, o STF e a suspeição de Sergio Moro (2021)",
+      "url": "https://www.conjur.com.br/2021-jun-23/moro-suspeito-julgar-lula-decide-stf-votos//?print=1"
+    },
+    {
+      "id": "cpi",
+      "nome": "CNN Brasil, relatório final da CPI da Pandemia (2021)",
+      "url": "https://www.cnnbrasil.com.br/politica/senadores-aprovam-relatorio-final-da-cpi-da-pandemia/"
+    },
+    {
+      "id": "prodes",
+      "nome": "Política por Inteiro, série do desmatamento do Inpe (outubro de 2026)",
+      "url": "https://politicaporinteiro.org/2026/10/16/amazonia-e-cerrado-tem-menor-desmatamento-da-historia/"
+    },
+    {
+      "id": "votos",
+      "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+    },
+    {
+      "id": "pessoa",
+      "nome": "Samuel Pessôa, Blog do Ibre (dezembro de 2022, coluna de opinião)",
+      "url": "https://blogdoibre.fgv.br/posts/por-que-heranca-de-bolsonaro-na-economia-nao-e-tao-ruim-assim"
+    },
+    {
+      "id": "acertos",
+      "nome": "Gazeta do Povo, acertos e erros de Bolsonaro na economia, com três analistas",
+      "url": "https://www.gazetadopovo.com.br/economia/quais-os-acertos-e-os-erros-de-bolsonaro-na-economia/"
+    }
+  ]
+}

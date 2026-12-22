@@ -1,0 +1,240 @@
+{
+  "id": "brasil-2003-2010",
+  "nome": "Brasil de 2003 a 2010: crescimento, inclusão e mensalão",
+  "datas": "2003–2010",
+  "ano": 2003,
+  "contexto": [
+    "Luiz Inácio Lula da Silva, ex-metalúrgico e fundador do Partido dos Trabalhadores (PT), venceu em 2002 depois de três derrotas. Foi a primeira vez que um líder operário chegou à Presidência.",
+    "O mercado temia uma ruptura. Na Carta ao Povo Brasileiro, Lula prometeu respeitar contratos e controlar as contas. No governo, manteve as regras econômicas de 1999 e ampliou os programas sociais e o salário mínimo.",
+    "A economia mundial ajudou: a China comprava muito minério, soja e petróleo, os produtos que o Brasil exporta. O período uniu crescimento, queda da pobreza e um grande escândalo de corrupção, o mensalão."
+  ],
+  "linha": [
+    {
+      "data": "22 de junho de 2002",
+      "titulo": "Carta ao Povo Brasileiro",
+      "texto": "Ainda candidato, Lula se comprometeu a respeitar os contratos, controlar a inflação e poupar o necessário para a dívida não crescer.",
+      "fontes": [
+        "carta"
+      ]
+    },
+    {
+      "data": "Outubro de 2002",
+      "titulo": "Lula é eleito",
+      "texto": "Venceu no segundo turno com 61,27% dos votos válidos, o maior percentual de um presidente eleito desde 1989.",
+      "fontes": [
+        "votos"
+      ]
+    },
+    {
+      "data": "20 de outubro de 2003",
+      "titulo": "Nasce o Bolsa Família",
+      "texto": "O programa juntou ações já existentes, várias criadas no governo anterior, como o Bolsa Escola, o Bolsa Alimentação e o Auxílio-Gás.",
+      "fontes": [
+        "bolsa"
+      ]
+    },
+    {
+      "data": "2005",
+      "titulo": "O mensalão",
+      "texto": "Denúncias apontaram pagamentos a parlamentares em troca de apoio ao governo. Em dezembro de 2012, o Supremo Tribunal Federal (STF) terminou o julgamento com 25 condenados.",
+      "fontes": [
+        "mensalao"
+      ]
+    },
+    {
+      "data": "Outubro de 2006",
+      "titulo": "Lula é reeleito",
+      "texto": "Mesmo depois do escândalo, venceu no segundo turno com 60,83% dos votos válidos.",
+      "fontes": [
+        "votos"
+      ]
+    },
+    {
+      "data": "2010",
+      "titulo": "O PIB cresce 7,5%",
+      "texto": "Foi o maior crescimento anual desde 1986, logo após a queda causada pela crise mundial de 2008.",
+      "fontes": [
+        "pib2010"
+      ]
+    },
+    {
+      "data": "2001–2011",
+      "titulo": "A desigualdade de renda cai",
+      "texto": "O índice de Gini foi de 0,594 para 0,527. A renda dos 10% mais pobres subiu 91,2%, e a dos 10% mais ricos, 16,6%, já descontada a inflação. A queda começou ainda no governo FHC.",
+      "fontes": [
+        "neri"
+      ]
+    }
+  ],
+  "pergunta": "Quando a vida melhora durante um governo, como saber o que foi mérito dele?",
+  "conceitos": [
+    {
+      "nome": "Transferência de renda com condições",
+      "explicacao": "O governo paga um valor mensal a famílias pobres e pede em troca, por exemplo, frequência escolar e vacinação.",
+      "exemplo": "O Bolsa Família."
+    },
+    {
+      "nome": "Boom das commodities",
+      "explicacao": "Alta forte dos preços de produtos básicos vendidos no mercado mundial.",
+      "exemplo": "A China comprava minério de ferro e soja, e entravam mais dólares e impostos no Brasil."
+    },
+    {
+      "nome": "Presidencialismo de coalizão",
+      "explicacao": "O presidente raramente tem maioria sozinho no Congresso. Ele governa reunindo vários partidos, em troca de cargos, verbas e políticas.",
+      "exemplo": "PT e PMDB, partidos bem diferentes, governaram juntos."
+    },
+    {
+      "nome": "Lulismo",
+      "explicacao": "Nome dado pelo cientista político André Singer à base eleitoral formada em torno de Lula, sobretudo entre os mais pobres, com mudança gradual e sem confronto.",
+      "exemplo": "Em 2006, Lula perdeu apoio na classe média escolarizada do Sudeste e ganhou entre os beneficiados por programas sociais."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "O que explica a melhora dos anos 2000?",
+      "itens": [
+        {
+          "nome": "As políticas de inclusão",
+          "quem": "Economistas como Marcelo Neri e defensores do governo",
+          "texto": "Salário mínimo, aposentadorias e Bolsa Família fizeram a renda dos pobres crescer mais que a dos ricos.",
+          "limite": "Pela conta do próprio Neri, 58% da queda da desigualdade veio do trabalho. O Bolsa Família respondeu por 13%, com custo baixo.",
+          "fontes": [
+            "neri"
+          ]
+        },
+        {
+          "nome": "A base herdada e a sorte externa",
+          "quem": "Economistas liberais",
+          "texto": "Lula manteve o tripé de FHC e aproveitou preços altos lá fora. No fim do mandato, gastou mais e usou manobras contábeis que cobrariam a conta depois.",
+          "limite": "Outros países também se beneficiaram da alta dos preços e nem todos reduziram a desigualdade. A escolha do que fazer com o dinheiro contou.",
+          "fontes": [
+            "ibre2010"
+          ]
+        },
+        {
+          "nome": "Reformas fracas, sem mexer no topo",
+          "quem": "André Singer, cientista político ligado ao PT, e críticos à esquerda",
+          "texto": "O governo melhorou a vida dos pobres sem enfrentar os interesses financeiros nem a grande propriedade. Ele chama isso de reformismo fraco.",
+          "limite": "É difícil provar que um confronto maior seria possível ou daria certo, porque o governo dependia de um Congresso de maioria conservadora.",
+          "fontes": [
+            "singer"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a renda dos mais pobres cresceu mais",
+    "passos": [
+      "A economia cresceu e criou empregos com carteira.",
+      "O salário mínimo subiu acima da inflação e puxou salários baixos e aposentadorias.",
+      "O Bolsa Família chegou às famílias que o emprego e a aposentadoria não alcançavam.",
+      "Assim, as rendas de baixo cresceram mais rápido que as de cima, e a desigualdade caiu.",
+      "Quando o crescimento parou, depois de 2014, uma parte desse avanço ficou vulnerável."
+    ],
+    "fonte": "Marcelo Neri, A década inclusiva (2012)."
+  },
+  "criticas": [
+    {
+      "quem": "Pobreza e desigualdade medidas pela pesquisa",
+      "texto": "As pesquisas domiciliares captam mal a renda dos muito ricos. Estudos com dados do imposto de renda, como os de Marcelo Medeiros e Pedro Souza, mostram um topo que quase não perdeu espaço."
+    },
+    {
+      "quem": "Corrupção e política social não se anulam",
+      "texto": "A queda da pobreza não absolve o mensalão, e o mensalão não apaga a queda da pobreza. São perguntas diferentes, com provas diferentes."
+    }
+  ],
+  "ligacao": "O Bolsa Família continua até hoje. Saber de onde ele veio ajuda a fugir da briga sobre quem é o “dono” do programa.",
+  "leia": "Os sentidos do lulismo, de André Singer (Companhia das Letras). É uma leitura de dentro do campo da esquerda, então compare com os textos da FGV nas fontes.",
+  "ver": [
+    {
+      "texto": "Brasil hoje: Pobreza e desigualdade",
+      "rota": "#/brasil/pobreza"
+    },
+    {
+      "texto": "Aula: Desigualdade",
+      "rota": "#/aula/desigualdade"
+    },
+    {
+      "texto": "Quem faz o quê na política",
+      "rota": "#/politica/poderes"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é presidencialismo de coalizão?",
+      "verso": "O presidente governa montando uma aliança de vários partidos no Congresso, porque não tem maioria sozinho."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi o mensalão?",
+      "verso": "Esquema de pagamentos a parlamentares em troca de apoio ao governo, denunciado em 2005. O STF condenou 25 réus em 2012."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a Carta ao Povo Brasileiro, de 2002, prometia?",
+      "verso": "Respeitar contratos, controlar a inflação e cuidar das contas públicas."
+    },
+    {
+      "nivel": 2,
+      "frente": "O Bolsa Família surgiu do zero em 2003?",
+      "verso": "Não. Ele juntou programas que já existiam, como Bolsa Escola, Bolsa Alimentação e Auxílio-Gás, e depois cresceu muito."
+    },
+    {
+      "nivel": 3,
+      "frente": "Cite três explicações para a queda da desigualdade entre 2001 e 2011.",
+      "verso": "Mais emprego e renda do trabalho (a maior parte), salário mínimo e aposentadorias, e Bolsa Família. O cenário externo favorável ajudou."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual é a crítica de esquerda e qual é a crítica liberal aos governos Lula de 2003 a 2010?",
+      "verso": "Esquerda: reformas fracas, sem mexer no topo. Liberal: aproveitou a base herdada e o bom momento externo, e gastou demais no fim."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "carta",
+      "nome": "Fundação Perseu Abramo, Carta ao Povo Brasileiro (2002)",
+      "url": "https://fpabramo.org.br/carta-ao-povo-brasileiro-por-luiz-inacio-lula-da-silva/"
+    },
+    {
+      "id": "votos",
+      "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+    },
+    {
+      "id": "bolsa",
+      "nome": "Planalto, Medida Provisória 132, de 20 de outubro de 2003",
+      "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2003/132.htm"
+    },
+    {
+      "id": "mensalao",
+      "nome": "Migalhas, fim do julgamento do mensalão (2012)",
+      "url": "https://www.migalhas.com.br/quentes/169687/supremo-conclui-julgamento-do-mensalao"
+    },
+    {
+      "id": "pib2010",
+      "nome": "Exame, PIB de 2010 segundo o IBGE",
+      "url": "https://exame.com/brasil/alta-do-pib-mostra-potencial-da-economia-diz-mantega-2"
+    },
+    {
+      "id": "neri",
+      "nome": "Marcelo Neri, A década inclusiva, 2001–2011 (Ipea e FGV)",
+      "url": "https://www.cps.fgv.br/cps/bd/papers/es107-A-Decada-Inclusiva-2001-2011-Marcelo-Neri.pdf"
+    },
+    {
+      "id": "ibre2010",
+      "nome": "Revista da FGV Ibre, balanço da economia na passagem de Lula para Dilma (dezembro de 2010)",
+      "url": "https://periodicos.fgv.br/rce/article/download/24178/22953/43961"
+    },
+    {
+      "id": "singer",
+      "nome": "Tempo Social (USP), resenha de Os sentidos do lulismo, de André Singer",
+      "url": "https://www.scielo.br/j/ts/a/PgCMSDxKyq3785qdr6LN4Lt/?lang=pt"
+    }
+  ]
+}
