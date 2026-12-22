@@ -1,0 +1,53 @@
+{
+  "conferido": "2026-12-22",
+  "tipos": [
+    { "nome": "Causa civil", "texto": "Uma pessoa contra outra, ou contra uma empresa ou o governo: dívida, aluguel, divórcio, indenização. Quem perde paga ou cumpre algo. Só a dívida de pensão pode levar à prisão." },
+    { "nome": "Causa criminal", "texto": "O Estado contra quem é acusado de um crime. Quem perde pode receber multa, serviço à comunidade ou prisão. Na dúvida, o acusado deve ser absolvido." },
+    { "nome": "As duas ao mesmo tempo", "texto": "Um motorista bêbado que atropela alguém pode ser condenado na área criminal e ainda ter de pagar indenização na civil." }
+  ],
+  "ramos": [
+    { "nome": "Justiça Estadual", "texto": "A que mais aparece na vida das pessoas: família, aluguel, consumo, heranças e a maioria dos crimes." },
+    { "nome": "Justiça Federal", "texto": "Causas com a União, como o INSS e a Caixa, e crimes federais." },
+    { "nome": "Justiça do Trabalho", "texto": "Brigas entre trabalhador e patrão." },
+    { "nome": "Justiça Eleitoral", "texto": "Organiza as eleições e julga o que acontece nelas." },
+    { "nome": "Justiça Militar", "texto": "Crimes militares." }
+  ],
+  "degraus": [
+    { "nome": "1º degrau: o juiz", "texto": "O caso começa aqui. Um juiz ouve os lados, vê as provas e dá a sentença. Nos crimes intencionais contra a vida, quem decide são 7 jurados." },
+    { "nome": "2º degrau: o tribunal", "texto": "Quem perdeu pode recorrer. Um grupo de desembargadores olha o caso de novo e pode mudar a decisão." },
+    { "nome": "Tribunais superiores", "texto": "O STJ garante que a lei federal seja lida do mesmo jeito no país todo. O TST cuida do trabalho e o TSE, das eleições. Eles não julgam tudo de novo: olham se a lei foi bem aplicada." },
+    { "nome": "STF", "texto": "Guarda a Constituição. São 11 ministros, e contra a decisão final deles não há outro tribunal no Brasil." }
+  ],
+  "quem": [
+    { "nome": "Delegado", "texto": "Comanda a investigação da polícia, o inquérito. Não condena ninguém." },
+    { "nome": "Promotor", "texto": "É do Ministério Público. Lê a investigação e decide se acusa. Também defende direitos de todos, como o meio ambiente, e pode pedir a absolvição." },
+    { "nome": "Defensor público", "texto": "Advogado pago pelo Estado para quem não pode pagar." },
+    { "nome": "Advogado", "texto": "Defende o lado de quem o contratou. Todo acusado tem direito a defesa, até quem fez algo terrível." },
+    { "nome": "Juiz", "texto": "Não acusa nem defende. Só age quando alguém pede, ouve os dois lados e precisa explicar por que decidiu assim." },
+    { "nome": "CNJ", "texto": "Fiscaliza juízes e tribunais. Não muda sentenças, mas pode punir um juiz que agiu mal." }
+  ],
+  "caminho": [
+    { "passo": "Alguém conta o que houve", "texto": "A vítima registra o boletim de ocorrência. Em crimes como a ameaça, ela também precisa dizer que quer o processo.", "exemplo": "O boletim avisa a polícia, mas ainda não acusa ninguém na Justiça." },
+    { "passo": "A polícia investiga", "texto": "O inquérito junta provas e ouve testemunhas.", "exemplo": "Nesta fase, a pessoa é investigada, não culpada." },
+    { "passo": "O promotor decide se acusa", "texto": "Se há provas, ele apresenta a denúncia. Se não há, pode pedir para arquivar.", "exemplo": "Em alguns crimes, como a calúnia, quem acusa é a própria vítima, com advogado. O nome é queixa-crime." },
+    { "passo": "O juiz aceita ou recusa", "texto": "Se aceitar, o investigado vira réu e tem 10 dias para responder.", "exemplo": "Virar réu não é ser condenado." },
+    { "passo": "Audiência", "texto": "São ouvidas a vítima, as testemunhas e, por último, o réu.", "exemplo": "O réu pode ficar calado, e isso não pode ser usado contra ele." },
+    { "passo": "Sentença e recursos", "texto": "O juiz absolve ou condena e explica por quê. Quem perdeu pode recorrer.", "exemplo": "Quando não cabe mais recurso, diz-se que a decisão transitou em julgado. Só então a pessoa é considerada culpada." },
+    { "passo": "A pena é cumprida", "texto": "Um juiz acompanha o cumprimento, até o fim.", "exemplo": "A pena é da pessoa: não passa para a família." }
+  ],
+  "palavras": [
+    { "nome": "“De 1 a 5 anos”", "texto": "É o mínimo e o máximo. O juiz escolhe dentro dessa faixa, conforme o caso e a vida da pessoa." },
+    { "nome": "Reclusão e detenção", "texto": "São dois tipos de prisão. A reclusão é para crimes mais graves e pode começar em regime fechado. A detenção, em regra, começa no semiaberto ou no aberto." },
+    { "nome": "Condenado vai sempre preso?", "texto": "Não. Em penas de até 4 anos, sem violência, o juiz pode trocar a prisão por serviço à comunidade ou outra medida, em geral para quem não é reincidente." },
+    { "nome": "Infração", "texto": "Falta administrativa, como uma multa de trânsito. Não é crime nem gera ficha criminal." },
+    { "nome": "Jurisprudência", "texto": "O modo como os tribunais vêm decidindo casos parecidos. Ajuda a prever o resultado, mas pode mudar." }
+  ],
+  "fontes": ["cnj", "instancias", "conhecendo", "etapas", "acaopenal", "juri", "cp"],
+  "cartoes": [
+    { "nivel": 1, "frente": "Qual a diferença entre uma causa civil e uma criminal?", "verso": "Na civil, uma pessoa cobra algo de outra, e quem perde paga ou cumpre. Na criminal, o Estado acusa alguém de um crime, e a pena pode ser a prisão." },
+    { "nivel": 1, "frente": "Quem investiga, quem acusa e quem julga um crime?", "verso": "A polícia investiga, o Ministério Público acusa e o juiz julga. São pessoas diferentes para que ninguém tenha poder demais." },
+    { "nivel": 1, "frente": "O que faz a segunda instância?", "verso": "Um grupo de desembargadores revê a decisão do juiz quando alguém recorre." },
+    { "nivel": 2, "frente": "Qual a diferença entre o STJ e o STF?", "verso": "O STJ cuida de como as leis federais são lidas. O STF guarda a Constituição e dá a última palavra sobre ela." },
+    { "nivel": 1, "frente": "Quando alguém é considerado culpado de um crime?", "verso": "Só quando não cabe mais recurso, ou seja, quando a condenação transita em julgado." }
+  ]
+}

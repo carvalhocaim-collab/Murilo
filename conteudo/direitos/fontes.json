@@ -1,0 +1,326 @@
+{
+  "cf": {
+    "nome": "Constituição Federal, texto atualizado (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  "ec141": {
+    "nome": "Emenda Constitucional 141/2026 (Câmara)",
+    "url": "https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-141-16-outubro-2026-800062-publicacaooriginal-181622-pl.html"
+  },
+  "mte": {
+    "nome": "Fim da escala 6x1 (Ministério do Trabalho)",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1"
+  },
+  "ec142": {
+    "nome": "O que muda com a Emenda 142/2026 (Jusdocs)",
+    "url": "https://jusdocs.com/blog/pec-seguranca-publica-ec-142-2026-o-que-muda"
+  },
+  "edupol": {
+    "nome": "Lei 15.468/2026, educação política (Senado)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/07/14/lei-inclui-educacao-politica-e-cidadania-no-curriculo-da-educacao-basica"
+  },
+  "ldb": {
+    "nome": "Lei 9.394/1996, LDB (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/LEIS/L9394compilado.htm"
+  },
+  "cotas": {
+    "nome": "Lei 12.711/2012, Lei de Cotas (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/Lei/L12711.htm"
+  },
+  "enem": {
+    "nome": "Quem tem direito à isenção do Enem (Inep)",
+    "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-do-ensino-medio-enem/antes-do-exame-justificativa-de-ausencia-inscricoes-e-acompanhamento/quem-tem-direito-a-isencao"
+  },
+  "juventude": {
+    "nome": "Lei 12.852/2013, Estatuto da Juventude (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12852.htm"
+  },
+  "cdc": {
+    "nome": "Lei 8.078/1990, Código de Defesa do Consumidor (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  "lai": {
+    "nome": "Lei 12.527/2011, Lei de Acesso à Informação (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/Lei/L12527.htm"
+  },
+  "ouvidoria": {
+    "nome": "Lei 13.460/2017, usuário do serviço público (Planalto)",
+    "url": "https://planalto.gov.br/ccivil%5F03/_Ato2015-2018/2017/Lei/L13460.htm"
+  },
+  "juizado": {
+    "nome": "Lei 9.099/1995, Juizados Especiais (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/leis/L9099.htm"
+  },
+  "abuso": {
+    "nome": "Lei 13.869/2019, abuso de autoridade (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+  },
+  "stj236": {
+    "nome": "Jurisprudência em Teses 236, busca pessoal (STJ)",
+    "url": "https://stj.jus.br/publicacaoinstitucional/index.php/JuriTeses/article/download/13066/13166"
+  },
+  "silencio": {
+    "nome": "STF suspende julgamento sobre direito ao silêncio na abordagem (Conjur, abr. 2026)",
+    "url": "https://conjur.com.br/2026-abr-15/alexandre-pede-vista-e-suspende-julgamento-sobre-direito-ao-silencio-em-abordagem-policial-2/"
+  },
+  "penha": {
+    "nome": "Lei 11.340/2006, Lei Maria da Penha (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11340.htm"
+  },
+  "racismo": {
+    "nome": "Lei 14.532/2023, injúria racial como racismo (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14532.htm"
+  },
+  "sus": {
+    "nome": "Lei 8.080/1990, Lei do SUS (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/leis/l8080.htm"
+  },
+  "paciente": {
+    "nome": "Lei 15.378/2026, Estatuto dos Direitos do Paciente (Senado)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/07/sancionado-estatuto-dos-direitos-do-paciente-entra-em-vigor"
+  },
+  "paternidade": {
+    "nome": "Licença-paternidade, Lei 15.371/2026 (Barbieri Advogados)",
+    "url": "https://www.barbieriadvogados.com/licenca-paternidade/"
+  },
+  "tse": {
+    "nome": "O que acontece com quem não vota nem justifica (TSE)",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Julho/veja-as-consequencias-para-o-eleitor-que-nao-votou-nao-justificou-nem-pagou-multa"
+  },
+  "cargos": {
+    "nome": "O que faz cada cargo das eleições 2026 (TRE-SP)",
+    "url": "https://www.tre-sp.jus.br/comunicacao/noticias/2026/Setembro/saiba-o-que-faz-cada-representante-dos-cargos-em-disputa-nas-eleicoes-2026"
+  },
+  "ficha": {
+    "nome": "Lei da Ficha Limpa completa 15 anos (Senado)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/02/lei-da-ficha-limpa-completa-15-anos"
+  },
+  "reeleicao": {
+    "nome": "PEC da reeleição deve ficar para 2027 (Agenda do Poder, dez. 2026)",
+    "url": "https://agendadopoder.com.br/pec-que-acaba-com-a-reeleicao-deve-ficar-para-2027-por-falta-de-acordo-no-senado/"
+  },
+  "processo": {
+    "nome": "Constituição, arts. 59 a 69, processo legislativo (Justia)",
+    "url": "https://brasil.justia.com/nacionales/constituicao-da-republica-federativa-do-brasil-de-1988/titulo-iv/capitulo-i/secao-viii"
+  },
+  "apps": {
+    "nome": "STF deixa vínculo em aplicativos para 2027 (Enfoque MS)",
+    "url": "https://www.enfoquems.com.br/vinculo-de-emprego-em-aplicativos-fica-sem-decisao-do-stf-e-julgamento-segue-para-2027/"
+  },
+  "stf": {
+    "nome": "Constituição, art. 101, composição do STF (Jurídico AI)",
+    "url": "https://juridico.ai/leis/constituicao-federal/art-101/"
+  },
+  "senado": {
+    "nome": "Constituição, art. 52, o que só o Senado faz (Jurídico AI)",
+    "url": "https://juridico.ai/leis/constituicao-federal/art-52/"
+  },
+  "cp": {
+    "nome": "Código Penal, texto atualizado (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  "honra": {
+    "nome": "Crimes contra a honra (Barbieri Advogados)",
+    "url": "https://www.barbieriadvogados.com/crimes-contra-a-honra-entenda-a-diferenca/"
+  },
+  "l15280": {
+    "nome": "Lei 15.280/2025, penas maiores (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm"
+  },
+  "l15487": {
+    "nome": "Lei 15.487/2026, violência sexual digital (Smargiassi)",
+    "url": "https://smargiassi.com.br/blog/lei-15487-2026-violencia-sexual-digital/"
+  },
+  "deepfake": {
+    "nome": "Deepfake e montagem íntima (Barbieri Advogados)",
+    "url": "https://www.barbieriadvogados.com/deepfake-o-que-e-como-funciona-brasil/"
+  },
+  "l15397": {
+    "nome": "Lei 15.397/2026, furto, roubo e golpes (Senado)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/05/04/sancionado-aumento-de-penas-para-furto-roubo-e-receptacao"
+  },
+  "l15397b": {
+    "nome": "Lei 15.397/2026 explicada (Jurídico AI)",
+    "url": "https://juridico.ai/blog/direito-penal/lei-15397-2026/"
+  },
+  "invasao": {
+    "nome": "Código Penal, art. 154-A, invasão de dispositivo (Jurídico AI)",
+    "url": "https://juridico.ai/leis/codigo-penal/art-154-a/"
+  },
+  "stalking": {
+    "nome": "Stalking, crime de perseguição (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/stalking-1"
+  },
+  "ameaca": {
+    "nome": "Violência na internet e ameaça (CNN Brasil)",
+    "url": "https://www.cnnbrasil.com.br/nacional/brasil/direito-delas-o-que-muda-quando-a-violencia-acontece-na-internet/"
+  },
+  "bullying": {
+    "nome": "Lei 14.811/2024, bullying e cyberbullying (Migalhas)",
+    "url": "https://www.migalhas.com.br/depeso/400904/nova-lei-faz-o-enfrentamento-ao-bullying-e-cyberbullying"
+  },
+  "lesao": {
+    "nome": "Lesão corporal e penas (Jurídico AI)",
+    "url": "https://juridico.ai/direito-penal/lesao-corporal-artigo-129-cp/"
+  },
+  "armas": {
+    "nome": "Posse e porte de arma (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/posse-x-porte-de-arma"
+  },
+  "socorro": {
+    "nome": "Omissão de socorro (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/omissao-de-socorro"
+  },
+  "ambiental": {
+    "nome": "Lei 9.605/1998, crimes ambientais (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+  },
+  "atestado": {
+    "nome": "Condenação por atestado médico falso (AASP)",
+    "url": "https://www.aasp.org.br/?p=37512"
+  },
+  "identidade": {
+    "nome": "Falsa identidade (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/falsa-identidade"
+  },
+  "autoridade": {
+    "nome": "Desobediência, resistência e desacato (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/desobediencia-x-resistencia-x-desacato"
+  },
+  "desacato": {
+    "nome": "STF mantém o crime de desacato (Migalhas)",
+    "url": "https://www.migalhas.com.br/quentes/329333/stf-e-constitucional-tipo-penal-do-delito-de-desacato-a-agente-publico"
+  },
+  "droga506": {
+    "nome": "Porte para uso e a decisão do STF (Zimmermann)",
+    "url": "https://www.zimmermanncriminal.com.br/crimes/porte-de-drogas-para-uso"
+  },
+  "trafico": {
+    "nome": "Tráfico de drogas (TJDFT)",
+    "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/trafico-ilicito-de-drogas"
+  },
+  "eca243": {
+    "nome": "Bebida para menores, Lei 15.234/2025 (Amdepol)",
+    "url": "https://amdepol.org/sindepo/2025/10/bebidas-alcoolicas-para-menores-aumento-de-pena-pela-lei-15-234-25/"
+  },
+  "vape": {
+    "nome": "Cigarros eletrônicos, nota técnica (Ministério Público do Ceará)",
+    "url": "https://mpce.mp.br/wp-content/uploads/2026/05/2026-Nota-Tecnica-0001.2026.CAOPIJ.CAOEDUC-Cigarros-eletronicos-e-Escolas.pdf"
+  },
+  "semcnh": {
+    "nome": "Multa por dirigir sem CNH em 2026 (CNH Simulado)",
+    "url": "https://cnhsimulado.com.br/blog/multa-dirigir-sem-cnh-2026"
+  },
+  "cnhnova": {
+    "nome": "Regras novas da CNH (Estuda CNH)",
+    "url": "https://www.estudacnh.com.br/blog/nova-lei-cnh"
+  },
+  "leiseca": {
+    "nome": "Lei seca, Resolução Contran 1.031/2026 (Jacobi)",
+    "url": "https://advocaciajacobi.com.br/nova-lei-seca-2026-o-que-mudou-na-resolucao-contran-no-1-031/"
+  },
+  "crimestransito": {
+    "nome": "Infrações que são crimes de trânsito (AutoPapo)",
+    "url": "https://autopapo.com.br/noticia/cadeia-10-infracoes-crimes-de-transito/"
+  },
+  "celular": {
+    "nome": "Celular ao volante (Doutor Multas)",
+    "url": "https://doutormultas.com.br/celular-ao-volante-quando-o-uso-do-telefone-gera-multa-gravissima/"
+  },
+  "estupro": {
+    "nome": "Código Penal, art. 213 (Jurídico AI)",
+    "url": "https://juridico.ai/leis/codigo-penal/art-213/"
+  },
+  "estuproPl": {
+    "nome": "Projeto de Lei 3.984/2025 vai ao Senado (Gran Cursos)",
+    "url": "https://blog.grancursosonline.com.br/camara-aprova-aumento-de-pena-para-estupro-2026/"
+  },
+  "vulneravel": {
+    "nome": "Lei 15.353/2026, vulnerabilidade absoluta (Agência Gov)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202603/presidente-lula-sanciona-lei-que-torna-explicita-a-presuncao-absoluta-de-vulnerabilidade-em-casos-de-estupro"
+  },
+  "importunacao": {
+    "nome": "Importunação sexual e como denunciar (3ou4)",
+    "url": "https://3ou4.com/blog/importunacao-sexual-o-que-e"
+  },
+  "maioridade": {
+    "nome": "PEC da maioridade penal (O Tempo, dez. 2026)",
+    "url": "https://www.otempo.com.br/politica/congresso/2026/12/14/reducao-da-maioridade-penal-entenda-o-que-pode-mudar-com-a-pec-em-discussao-no-congresso"
+  },
+  "infracional": {
+    "nome": "O que o ECA prevê para adolescentes (Jornal de Brasília)",
+    "url": "https://jornaldebrasilia.com.br/noticias/brasil/entenda-o-que-a-lei-brasileira-preve-hoje-para-adolescentes-envolvidos-em-atos-infracionais/"
+  },
+  "alistamento": {
+    "nome": "Alistamento militar atrasado (Eu Militar)",
+    "url": "https://eumilitar.com/blog/alistamento-militar-atrasado-o-que-fazer/"
+  },
+  "ir": {
+    "nome": "Imposto de renda 2027 (IstoÉ)",
+    "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao"
+  },
+  "juri": {
+    "nome": "Cartilha do Jurado (TJSC)",
+    "url": "https://tjsc.jus.br/documents/728949/1224441/Tribunal+do+Juri+-+Cartilha+do+Jurado/57bc982b-6f14-4575-8d77-e1384e137ffc"
+  },
+  "inquilinato": {
+    "nome": "Lei 8.245/1991, Lei do Inquilinato (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm"
+  },
+  "inquilinatoB": {
+    "nome": "Lei do Inquilinato explicada (Apartamento Livre)",
+    "url": "https://apartamentolivre.com.br/lei-do-inquilinato"
+  },
+  "uniao": {
+    "nome": "União estável sem registro (IstoÉ)",
+    "url": "https://istoe.com.br/uniao-estavel-sem-registro-direito-heranca-imovel"
+  },
+  "heranca-uniao": {
+    "nome": "Herança na união estável (Ribeiro Cavalcante)",
+    "url": "https://www.ribeirocavalcante.com.br/?p=334306"
+  },
+  "divorcio": {
+    "nome": "Divórcio e inventário em cartório (Migalhas)",
+    "url": "https://www.migalhas.com.br/depeso/414555/cnj-autoriza-inventario-partilha-e-divorcio-pela-via-extrajudicial"
+  },
+  "pensao": {
+    "nome": "Prisão por dívida de pensão (Explica Lei)",
+    "url": "https://explicalei.com.br/prisao-por-divida-de-pensao-alimenticia/"
+  },
+  "pensao18": {
+    "nome": "Pensão depois dos 18 anos (TJDFT)",
+    "url": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-perguntas/direito-civil-e-processual-civil/alimentos/a-maioridade-civil-do-alimentando-por-si-so-extingue-o-dever-de-prestacao-de-alimentos"
+  },
+  "inventario": {
+    "nome": "Inventário: prazos, cartório e dívidas (Barbieri Advogados)",
+    "url": "https://www.barbieriadvogados.com/inventario/"
+  },
+  "herdeiros": {
+    "nome": "Herdeiros necessários (Rocket Lawyer)",
+    "url": "https://www.rocketlawyer.com/br/pt/duvidas-juridicas/duvidas-legais/guia-legal/herdeiros-necessarios"
+  },
+  "codigocivil": {
+    "nome": "Regras atuais valem enquanto o Código Civil é revisto (Terra Brasil, dez. 2026)",
+    "url": "https://terrabrasilnoticias.com/2026/12/familias-seguem-regras-atuais-enquanto-codigo-civil-e-revisto/"
+  },
+  "cnj": {
+    "nome": "Como funciona o Judiciário? (CNJ)",
+    "url": "https://www.cnj.jus.br/como-funciona-o-judiciario/"
+  },
+  "instancias": {
+    "nome": "Instâncias da Justiça (Politize)",
+    "url": "https://www.politize.com.br/instancias-da-justica-conheca-os-tao-famosos-graus-de-jurisdicao/"
+  },
+  "conhecendo": {
+    "nome": "Conhecendo a Justiça, cartilha (TJDFT)",
+    "url": "https://www.tjdft.jus.br/publicacoes/edicoes/manuais-e-cartilhas/conhecendo_justica.pdf"
+  },
+  "etapas": {
+    "nome": "Etapas de um processo criminal (Âmbito Jurídico)",
+    "url": "https://ambitojuridico.com.br/quais-sao-as-etapas-de-um-processo-criminal/"
+  },
+  "acaopenal": {
+    "nome": "Ação penal pública e privada (Politize)",
+    "url": "https://www.politize.com.br/acao-penal-publica/"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "drogas", "tipo": "dever", "titulo": "Drogas, bebida e vape", "pergunta": "O que mudou com a decisão do STF sobre a maconha, e o que continua proibido?", "conferido": "2026-12-22",
+  "resumo": "O que é crime, o que deixou de ser e o que muita gente acha que pode, mas não pode.",
+  "leis": [
+    { "id": "uso", "nome": "Usar ou carregar droga para uso próprio", "norma": "Lei 11.343/2006, art. 28, e STF, Tema 506", "nova": "O STF mudou a regra da maconha em 2024",
+      "diz": "Ter droga para uso próprio não leva à prisão. As medidas são advertência, serviço à comunidade ou curso. Para a maconha, o STF decidiu em 2024 que até 40 gramas ou 6 plantas fêmeas para uso próprio não é crime, mas continua proibido, e a droga é apreendida.",
+      "porque": "A lei de 2006 quis separar quem usa de quem vende. Como não dizia a quantidade, a mesma porção virava uso para uns e tráfico para outros. O STF criou um número para diminuir essa injustiça.",
+      "exemplos": [ { "caso": "A polícia acha 10 gramas de maconha com uma pessoa.", "vale": "Em princípio, é uso. A droga fica apreendida, e não há ficha criminal por isso." }, { "caso": "Alguém tem 20 gramas, mas em pacotinhos, com balança e lista de nomes.", "vale": "Pode ser tráfico. A quantidade é só um ponto de partida." }, { "caso": "A droga é cocaína.", "vale": "A decisão do STF não vale para ela. Continua sendo crime, embora sem prisão para quem usa." } ],
+      "limites": "Descriminalizar não é liberar. Fumar em público e vender seguem proibidos, e o trabalho ou a escola podem ter regras próprias.",
+      "usar": ["Se for parado, fique calmo. Você tem direito de ficar em silêncio e de ter defensor.", "Quer parar ou ajudar alguém? O CAPS, do SUS, atende de graça e não chama a polícia."],
+      "fontes": ["droga506"] },
+    { "id": "trafico", "nome": "Vender, guardar ou levar para alguém", "norma": "Lei 11.343/2006, art. 33",
+      "diz": "Tráfico dá de 5 a 15 anos de prisão e multa. Não é só vender: guardar, transportar, entregar ou dar também conta, mesmo de graça. Oferecer de vez em quando a um amigo, sem lucro e para usarem juntos, dá de 6 meses a 1 ano e multa.",
+      "porque": "A lei quis atingir toda a cadeia, e não só quem vende na ponta. Na prática, quem mais vai preso é jovem, pobre e com pouca droga, e isso é muito criticado.",
+      "exemplos": [ { "caso": "Pagam R$ 100 para você levar um pacote “sem perguntar o que é”.", "vale": "Se for droga, é tráfico. Não perguntar não livra: pode mostrar que você desconfiou." }, { "caso": "A pessoa guarda a droga do namorado em casa.", "vale": "Guardar para outro também é tráfico." } ],
+      "limites": "Quem é réu primário, tem bons antecedentes e não faz parte de grupo criminoso pode ter a pena reduzida de um sexto a dois terços.",
+      "usar": ["Não leve pacote, mochila ou mala dos outros.", "Se for preso, peça a Defensoria Pública e não assine o que não leu."],
+      "fontes": ["trafico"] },
+    { "id": "menor", "nome": "Dar bebida, cigarro ou vape a menor de 18", "norma": "ECA, art. 243, com a Lei 15.234/2025", "nova": "Pena aumentada em 2025",
+      "diz": "Vender, servir ou dar bebida alcoólica, cigarro ou outro produto que vicia a menor de 18 anos é crime: de 2 a 4 anos e multa. Se o menor consumir, a pena sobe de um terço até a metade.",
+      "porque": "O cérebro ainda está se formando, e quem começa cedo tem mais chance de dependência. A lei põe a culpa no adulto, não no adolescente.",
+      "exemplos": [ { "caso": "Você tem 19 anos e compra cerveja para um amigo de 16.", "vale": "O crime é seu, mesmo que ele tenha pedido e pago." }, { "caso": "O tio serve vinho ao sobrinho de 15 anos no Natal.", "vale": "A lei não abre exceção para festa de família." } ],
+      "limites": "O adolescente que bebe não comete crime. Quem responde é quem deu ou vendeu.",
+      "usar": ["Na festa, não compre nem sirva para quem tem menos de 18.", "Se alguém passar mal de tanto beber, ligue 192 e não deixe a pessoa sozinha."],
+      "fontes": ["eca243"] },
+    { "id": "vape", "nome": "Cigarro eletrônico", "norma": "Resolução 855/2024 da Anvisa",
+      "diz": "Fabricar, importar, vender, guardar para venda, transportar e fazer propaganda de vape é proibido no Brasil. Isso vale também para refil e acessórios.",
+      "porque": "A Anvisa concluiu que ele faz mal, vicia e atrai jovens com sabor e aparência de brinquedo. Está proibido desde 2009, e a regra foi reforçada em 2024.",
+      "exemplos": [ { "caso": "Alguém vende vape pelo Instagram.", "vale": "É ilegal. A venda pode ser tratada como contrabando." }, { "caso": "A pessoa só fuma o seu, em casa.", "vale": "Não há crime específico para o uso. Mas promotores alertam que comprar um produto contrabandeado pode ser visto como receptação." } ],
+      "limites": "A venda acontece à vista de todos, porque a fiscalização é fraca. Isso não torna o produto legal nem seguro: ninguém confere o que há dentro.",
+      "usar": ["Quer parar de fumar? O SUS trata de graça. Pergunte no posto de saúde."],
+      "fontes": ["vape"] }
+  ],
+  "debate": { "pergunta": "A maconha deveria ser legalizada no Brasil?", "lados": [ { "nome": "Sim", "texto": "A proibição não acabou com o uso, enriquece o crime e enche as prisões de jovens pobres. Com regra e imposto, daria para controlar e tratar." }, { "nome": "Não", "texto": "Legalizar pode aumentar o consumo, sobretudo entre jovens, com risco para a saúde mental. O mercado ilegal pode continuar, vendendo mais barato." } ], "pensar": "O que você precisaria saber sobre países que legalizaram antes de decidir?", "fontes": [] },
+  "ligacoes": { "aulas": ["durkheim", "desigualdade"], "temas": ["desigualdade", "etica"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "O que o STF decidiu sobre a maconha em 2024?", "verso": "Até 40 gramas ou 6 plantas fêmeas para uso próprio deixou de ser crime. Continua proibido, e a droga é apreendida." },
+    { "nivel": 1, "frente": "Guardar droga para outra pessoa é o quê?", "verso": "Tráfico, com pena de 5 a 15 anos. Não é preciso vender nem ganhar dinheiro." },
+    { "nivel": 1, "frente": "Quem responde quando um menor de 18 bebe: ele ou quem deu a bebida?", "verso": "Quem deu ou vendeu. É crime, de 2 a 4 anos e multa." },
+    { "nivel": 2, "frente": "Por que 40 gramas é só um ponto de partida?", "verso": "Porque outros sinais, como balança e porções separadas, podem mostrar tráfico mesmo com menos." }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {"texto": "A polícia me parou e quer me revistar", "ir": "liberdade/abordagem"},
+  {"texto": "Comprei pela internet e me arrependi", "ir": "consumo/arrependimento"},
+  {"texto": "O produto veio com defeito", "ir": "consumo/defeito"},
+  {"texto": "Trabalho seis dias por semana", "ir": "trabalho/jornada"},
+  {"texto": "Sofri ou vi racismo", "ir": "protecao/racismo"},
+  {"texto": "Uma mulher que conheço corre perigo em casa", "ir": "protecao/maria-da-penha"},
+  {"texto": "Não consigo atendimento no SUS", "ir": "saude/sus"},
+  {"texto": "Preciso de advogado e não posso pagar", "ir": "justica/defensoria"},
+  {"texto": "Quero saber como a prefeitura gasta o dinheiro", "ir": "participar/informacao"},
+  {"texto": "Quero entrar na faculdade vindo da escola pública", "ir": "educacao/cotas"},
+  {"texto": "Espalharam uma foto íntima minha", "ir": "internet/nudes"},
+  {"texto": "Me xingaram ou inventaram algo sobre mim", "ir": "internet/ofensa"},
+  {"texto": "Pediram minha conta para receber um Pix", "ir": "internet/conta-laranja"},
+  {"texto": "Alguém não para de me perseguir", "ir": "internet/perseguir"},
+  {"texto": "Sofri abuso ou alguém passou a mão em mim", "ir": "consentimento/importunacao"},
+  {"texto": "Me ofereceram um celular barato demais", "ir": "patrimonio/receptacao"},
+  {"texto": "Não me alistei no Exército", "ir": "deveres/alistamento"},
+  {"texto": "Vou alugar uma casa", "ir": "casa/alugar"},
+  {"texto": "O dono quer me tirar da casa", "ir": "casa/despejo"},
+  {"texto": "Preciso pedir ou pagar pensão", "ir": "casa/pensao"}
+]

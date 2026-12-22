@@ -1,0 +1,3918 @@
+{
+ "temas": [
+  {
+   "id": "liberdade",
+   "titulo": "Liberdade, polícia e prisão",
+   "pergunta": "Até onde a polícia e o governo podem ir com você?",
+   "conferido": "2026-12-22",
+   "resumo": "Os direitos que limitam o poder do Estado. Valem para todos, inclusive para quem é acusado de um crime.",
+   "leis": [
+    {
+     "id": "abordagem",
+     "nome": "A polícia só pode revistar com motivo",
+     "norma": "Código de Processo Penal, art. 244, e decisões do STJ",
+     "diz": "Para revistar você sem mandado, a polícia precisa de fundada suspeita: um motivo concreto, que dê para explicar, de que você está com arma ou com algo ligado a crime.",
+     "porque": "Sem essa regra, qualquer pessoa poderia ser parada pela cor da pele, pela roupa ou pelo bairro. A lei troca a impressão do policial por um motivo que um juiz possa conferir depois.",
+     "exemplos": [
+      {
+       "caso": "O policial diz que revistou porque a pessoa “parecia nervosa”.",
+       "vale": "Só nervosismo não basta, segundo o STJ. A prova achada nessa revista pode ser anulada."
+      },
+      {
+       "caso": "A pessoa joga um pacote no chão quando vê a viatura.",
+       "vale": "Aí há fundada suspeita, e a revista é válida."
+      }
+     ],
+     "limites": "Revista de segurança em aeroporto ou estádio segue outra regra. E o direito se discute depois, na Justiça: reagir na hora é perigoso e pode virar outro crime.",
+     "usar": [
+      "Mantenha a calma, as mãos à vista e não reaja.",
+      "Guarde o nome do policial, o número da viatura, o lugar e a hora.",
+      "Depois, procure a corregedoria da polícia, o Ministério Público ou a Defensoria."
+     ],
+     "fontes": [
+      "stj236"
+     ]
+    },
+    {
+     "id": "casa",
+     "nome": "A sua casa é inviolável",
+     "norma": "Constituição, art. 5º, XI",
+     "diz": "Ninguém entra na sua casa sem a sua permissão. As exceções são flagrante de crime, desastre, prestar socorro ou, durante o dia, ordem de um juiz.",
+     "porque": "A casa é o lugar da vida privada. A regra impede que o governo entre para procurar qualquer coisa. Vale igual para mansão, barraco e quarto alugado.",
+     "exemplos": [
+      {
+       "caso": "A polícia quer entrar à noite com um mandado de busca.",
+       "vale": "Sem a sua permissão, a ordem do juiz só autoriza a entrada durante o dia."
+      },
+      {
+       "caso": "Alguém grita por socorro dentro de uma casa.",
+       "vale": "Pode entrar a qualquer hora, sem mandado, para socorrer."
+      }
+     ],
+     "limites": "No flagrante a polícia pode entrar sem mandado, mas precisa mostrar depois que tinha razões concretas. Invadir casa fora dessas regras pode ser crime de abuso de autoridade, com pena de 1 a 4 anos.",
+     "usar": [
+      "Peça para ver o mandado e leia o endereço e o nome.",
+      "Se não concorda com a entrada, diga isso com clareza, sem impedir com o corpo.",
+      "Anote quem viu e procure a Defensoria."
+     ],
+     "fontes": [
+      "cf",
+      "abuso"
+     ]
+    },
+    {
+     "id": "silencio",
+     "nome": "Quem é preso pode ficar calado e ter advogado",
+     "norma": "Constituição, art. 5º, LXI a LXIII",
+     "diz": "Só há prisão em flagrante ou por ordem escrita de um juiz. Quem é preso pode ficar calado, avisar a família e ter um advogado.",
+     "porque": "Quem acusa é que tem de provar. O silêncio evita confissão arrancada por medo ou violência, algo comum em ditaduras.",
+     "exemplos": [
+      {
+       "caso": "Uma pessoa presa diz: “só falo com advogado”.",
+       "vale": "Ela tem esse direito, e o silêncio não pode ser usado como prova de culpa."
+      },
+      {
+       "caso": "Alguém é levado à delegacia “para averiguação”, sem flagrante nem mandado.",
+       "vale": "A Constituição não permite essa prisão. Cabe habeas corpus."
+      }
+     ],
+     "limites": "Ainda se discute se a polícia deve avisar do silêncio já na abordagem, na rua. O STF julgava isso em abril de 2026 e parou por um pedido de vista. Não encontrei decisão final até a data desta conferência.",
+     "usar": [
+      "Diga o seu nome e peça para avisar a família.",
+      "Peça um advogado ou a Defensoria antes de responder sobre os fatos.",
+      "Não assine o que não leu ou não entendeu."
+     ],
+     "fontes": [
+      "cf",
+      "silencio"
+     ]
+    },
+    {
+     "id": "inocencia",
+     "nome": "Todos são inocentes até o fim do processo",
+     "norma": "Constituição, art. 5º, LVII",
+     "diz": "Ninguém pode ser considerado culpado antes de a condenação ser definitiva, sem mais recursos.",
+     "porque": "Investigação erra. A regra existe porque é pior tratar um inocente como culpado do que esperar a prova.",
+     "exemplos": [
+      {
+       "caso": "Um vídeo na internet acusa uma pessoa de roubo.",
+       "vale": "Ela é suspeita, não culpada. Quem espalha a acusação falsa pode responder por isso."
+      },
+      {
+       "caso": "Um político é investigado e quer ser candidato.",
+       "vale": "Só estar investigado não impede. A Ficha Limpa barra quem foi condenado por um tribunal, nos casos que ela lista."
+      }
+     ],
+     "limites": "A pessoa pode ficar presa antes da condenação se um juiz justificar o risco. É a prisão preventiva, que é exceção.",
+     "usar": [
+      "Antes de compartilhar uma acusação, veja em que fase está: suspeita, denúncia ou condenação."
+     ],
+     "fontes": [
+      "cf",
+      "ficha"
+     ]
+    },
+    {
+     "id": "habeas",
+     "nome": "Habeas corpus contra prisão ilegal",
+     "norma": "Constituição, art. 5º, LXVIII e LXXVII",
+     "diz": "É um pedido ao juiz para proteger quem está preso, ou pode ser preso, de forma ilegal. É gratuito.",
+     "porque": "É a forma mais rápida de defender a liberdade. A ditadura restringiu esse direito em 1968, com o AI-5, e por isso a Constituição de 1988 fez questão de garanti-lo.",
+     "exemplos": [
+      {
+       "caso": "Um jovem está preso há dias sem ordem de juiz.",
+       "vale": "A mãe pode pedir o habeas corpus por ele. Não precisa de advogado."
+      }
+     ],
+     "limites": "Só serve para a liberdade de ir e vir. Para outros direitos há outros pedidos, como o mandado de segurança.",
+     "usar": [
+      "Procure a Defensoria. Ela escreve o pedido certo e acompanha."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Proteger direitos de acusados atrapalha a segurança?",
+    "lados": [
+     {
+      "nome": "Atrapalha",
+      "texto": "Provas anuladas por erro de forma soltam culpados, e a vítima fica sem resposta. A Emenda 142, de dezembro de 2026, seguiu essa preocupação ao pôr direitos das vítimas na Constituição."
+     },
+     {
+      "nome": "Protege",
+      "texto": "Regra clara melhora a polícia e evita prender inocentes. Quem mais sofre com abuso é o jovem pobre e negro, que tem menos defesa."
+     }
+    ],
+    "pensar": "Que dado faria você mudar de opinião sobre isso?",
+    "fontes": [
+     "ec142"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "constituicao-1988",
+     "ditadura-militar"
+    ],
+    "temas": [
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.liberdade-1",
+     "modulo": "direito:liberdade",
+     "nivel": 1,
+     "frente": "O que é preciso para a polícia revistar alguém sem mandado?",
+     "verso": "Fundada suspeita: um motivo concreto, que possa ser explicado. Só nervosismo ou intuição não bastam."
+    },
+    {
+     "id": "d.liberdade-2",
+     "modulo": "direito:liberdade",
+     "nivel": 1,
+     "frente": "Quando alguém pode entrar na sua casa sem a sua permissão?",
+     "verso": "Em flagrante, desastre ou para prestar socorro, a qualquer hora. Com ordem de juiz, só durante o dia."
+    },
+    {
+     "id": "d.liberdade-3",
+     "modulo": "direito:liberdade",
+     "nivel": 1,
+     "frente": "Quais são as duas formas legais de prender alguém?",
+     "verso": "Em flagrante ou por ordem escrita e fundamentada de um juiz."
+    },
+    {
+     "id": "d.liberdade-4",
+     "modulo": "direito:liberdade",
+     "nivel": 2,
+     "frente": "Para que serve o habeas corpus e quem pode pedir?",
+     "verso": "Protege contra prisão ilegal ou ameaça dela. Qualquer pessoa pode pedir, de graça e sem advogado."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "participar",
+   "titulo": "Votar, participar e fiscalizar",
+   "pergunta": "O que você pode fazer além de votar?",
+   "conferido": "2026-12-22",
+   "resumo": "O voto é só uma parte. A lei também deixa você pedir documentos do governo, protestar, propor leis e processar quem usa mal o dinheiro público.",
+   "leis": [
+    {
+     "id": "voto",
+     "nome": "Votar e ser votado",
+     "norma": "Constituição, art. 14",
+     "diz": "O voto é direto, secreto e vale igual para todos. É obrigatório dos 18 aos 70 anos e opcional para quem tem 16 ou 17, mais de 70 ou é analfabeto.",
+     "porque": "O voto já foi negado a mulheres, a pobres e a quem não sabia ler. O analfabeto só recuperou esse direito em 1985. O voto igual faz a vontade do pobre pesar o mesmo que a do rico.",
+     "exemplos": [
+      {
+       "caso": "O patrão manda votar em alguém e pede foto da urna.",
+       "vale": "O voto é secreto, e pressionar é crime eleitoral. Dá para denunciar à Justiça Eleitoral ou ao Ministério Público."
+      },
+      {
+       "caso": "Uma pessoa não votou no 1º nem no 2º turno.",
+       "vale": "Ela tem 60 dias depois de cada turno para justificar no e-Título. Depois disso, paga multa."
+      }
+     ],
+     "limites": "Três ausências seguidas sem justificar nem pagar cancelam o título, e cada turno conta como uma eleição. Para ser candidato há idade mínima: 18 anos para vereador, 21 para deputado e prefeito, 30 para governador, 35 para senador e presidente.",
+     "usar": [
+      "Veja a sua situação no aplicativo e-Título ou no site do TSE.",
+      "Anote em quem votou para deputado e senador. É deles que você vai cobrar."
+     ],
+     "fontes": [
+      "cf",
+      "tse"
+     ]
+    },
+    {
+     "id": "informacao",
+     "nome": "Pedir informação ao governo",
+     "norma": "Lei 12.527/2011, Lei de Acesso à Informação",
+     "diz": "Qualquer pessoa pode pedir dados e documentos públicos, sem dizer o motivo e sem pagar pela busca. A resposta deve vir em até 20 dias, que podem virar 30.",
+     "porque": "O dinheiro e os atos do governo são do povo. A lei fez da transparência a regra e do segredo a exceção.",
+     "exemplos": [
+      {
+       "caso": "Você quer saber quanto a prefeitura gastou na reforma da sua escola.",
+       "vale": "Pode pedir o contrato e os pagamentos. A prefeitura não pode exigir que você explique por quê."
+      },
+      {
+       "caso": "O órgão nega sem explicar.",
+       "vale": "Você pode recorrer em até 10 dias, e o chefe do órgão deve decidir em 5."
+      }
+     ],
+     "limites": "Dados pessoais de outras pessoas e assuntos de segurança podem ficar em segredo, com prazo.",
+     "usar": [
+      "No governo federal, use o Fala.BR. Estados e cidades têm páginas próprias.",
+      "Peça uma coisa de cada vez, com data e lugar.",
+      "Guarde o número do protocolo."
+     ],
+     "fontes": [
+      "lai"
+     ]
+    },
+    {
+     "id": "protesto",
+     "nome": "Reunir-se e protestar",
+     "norma": "Constituição, art. 5º, IV e XVI",
+     "diz": "Todos podem se reunir em lugar público, em paz e sem armas, sem pedir autorização. Só é preciso avisar antes. A opinião é livre, mas o anonimato é proibido.",
+     "porque": "Muitos direitos nasceram de protestos. Se fosse preciso autorização, o governo criticado escolheria quem pode criticá-lo.",
+     "exemplos": [
+      {
+       "caso": "Alunos marcam um ato na praça por falta de professores.",
+       "vale": "Podem fazer. Avisam a prefeitura ou a polícia para organizar o trânsito, sem pedir licença."
+      },
+      {
+       "caso": "Alguém ameaça uma pessoa e diz que é liberdade de expressão.",
+       "vale": "Não é. Ameaça, calúnia e racismo são crimes."
+      }
+     ],
+     "limites": "O ato não pode atrapalhar outra reunião já marcada para o mesmo lugar.",
+     "usar": [
+      "Avise por escrito, com data, hora e lugar, e guarde uma cópia."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    },
+    {
+     "id": "iniciativa",
+     "nome": "O povo pode propor uma lei",
+     "norma": "Constituição, art. 61, § 2º",
+     "diz": "Com assinaturas de 1% dos eleitores do país, de pelo menos 5 estados e com 0,3% dos eleitores em cada um, o povo leva um projeto à Câmara.",
+     "porque": "O poder vem do povo, que o exerce por representantes “ou diretamente”, como diz o art. 1º. Esta é uma das formas diretas, junto com o plebiscito e o referendo.",
+     "exemplos": [
+      {
+       "caso": "A campanha da Ficha Limpa juntou mais de 1,5 milhão de assinaturas.",
+       "vale": "Virou lei em 2010 e barra a candidatura de políticos condenados por um tribunal em vários crimes."
+      }
+     ],
+     "limites": "O Congresso pode mudar ou rejeitar o projeto. E juntar tantas assinaturas é difícil: aconteceu poucas vezes.",
+     "usar": [
+      "Comece perto: estados e cidades também aceitam projeto popular. Na cidade, são 5% dos eleitores.",
+      "Outra saída é levar a ideia a um vereador ou a uma comissão."
+     ],
+     "fontes": [
+      "cf",
+      "processo",
+      "ficha"
+     ]
+    },
+    {
+     "id": "acao-popular",
+     "nome": "Processar quem lesa o que é de todos",
+     "norma": "Constituição, art. 5º, LXXIII",
+     "diz": "Todo cidadão, ou seja, quem tem título de eleitor, pode pedir ao juiz que anule um ato que prejudique o dinheiro público, a moralidade, o meio ambiente ou o patrimônio histórico.",
+     "porque": "Fiscalizar o governo não é só tarefa de autoridade. A lei dá essa força a uma pessoa comum.",
+     "exemplos": [
+      {
+       "caso": "A prefeitura vende um terreno público por um preço muito baixo a um amigo do prefeito.",
+       "vale": "Um eleitor pode entrar com a ação para anular a venda."
+      }
+     ],
+     "limites": "Precisa de advogado. Quem age de boa-fé não paga custas, mesmo se perder.",
+     "usar": [
+      "Junte documentos, com um pedido de informação.",
+      "Se preferir, leve tudo ao Ministério Público, que pode agir de graça."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "O voto deveria ser obrigatório?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "Todos votam, inclusive os mais pobres, e os políticos precisam olhar para todos. Onde o voto é livre, os mais ricos e escolarizados costumam votar mais."
+     },
+     {
+      "nome": "Não",
+      "texto": "Votar é um direito, e direito não se impõe. Quem vota só por obrigação pode votar sem se informar."
+     }
+    ],
+    "pensar": "Faltou educação política ou faltou interesse? Dá para separar as duas coisas?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "democracia",
+     "cidadania-movimentos"
+    ],
+    "temas": [
+     "cidadania",
+     "politica-filo"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.participar-1",
+     "modulo": "direito:participar",
+     "nivel": 1,
+     "frente": "Para quem o voto é opcional no Brasil?",
+     "verso": "Para quem tem 16 ou 17 anos, mais de 70 anos ou é analfabeto."
+    },
+    {
+     "id": "d.participar-2",
+     "modulo": "direito:participar",
+     "nivel": 1,
+     "frente": "Qual o prazo de resposta de um pedido pela Lei de Acesso à Informação?",
+     "verso": "Até 20 dias, que podem ser prorrogados por mais 10. Não é preciso dizer o motivo."
+    },
+    {
+     "id": "d.participar-3",
+     "modulo": "direito:participar",
+     "nivel": 1,
+     "frente": "Precisa de autorização para fazer um protesto em lugar público?",
+     "verso": "Não. Precisa ser pacífico, sem armas e avisado antes às autoridades."
+    },
+    {
+     "id": "d.participar-4",
+     "modulo": "direito:participar",
+     "nivel": 2,
+     "frente": "O que é a ação popular?",
+     "verso": "Um processo que qualquer cidadão pode abrir para anular ato que lese o patrimônio público, a moralidade, o meio ambiente ou o patrimônio histórico."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "trabalho",
+   "titulo": "Trabalho",
+   "pergunta": "O que o patrão deve a você, mesmo que ele não conte?",
+   "conferido": "2026-12-22",
+   "resumo": "Os direitos de quem tem carteira assinada. A jornada mudou este mês, então muita informação na internet está velha.",
+   "leis": [
+    {
+     "id": "jornada",
+     "nome": "Dois dias de folga e jornada menor",
+     "norma": "Constituição, art. 7º, XIII e XV, mudados pela Emenda 141/2026",
+     "nova": "Vale desde 16 de dezembro de 2026",
+     "diz": "O trabalhador tem dois dias de folga pagos por semana, um deles de preferência no domingo. O limite é de 8 horas por dia e 42 por semana, e cai para 40 a partir de 16 de dezembro de 2027. O salário não pode diminuir por isso.",
+     "porque": "Antes, o limite era de 44 horas com uma folga, a escala 6x1. A mudança veio de uma campanha de trabalhadores por mais descanso, estudo e tempo com a família.",
+     "exemplos": [
+      {
+       "caso": "Uma loja mantém você seis dias por semana, com uma folga.",
+       "vale": "Em regra, isso não pode mais. Uma exceção precisa vir de convenção ou acordo coletivo, com a folga compensada no mesmo mês."
+      },
+      {
+       "caso": "O patrão reduz as horas e quer baixar o salário.",
+       "vale": "Não pode. A emenda proíbe a redução por esse motivo."
+      }
+     ],
+     "limites": "Escala 12x36, telemarketing, motoristas e outras categorias têm regras próprias. Quem tem curso superior e salário muito alto pode ter outro controle de horário. Sem carteira, essas regras não protegem sozinhas: primeiro é preciso provar o vínculo.",
+     "usar": [
+      "Anote os seus horários de entrada e saída.",
+      "Pergunte ao sindicato o que diz a convenção da sua categoria.",
+      "Denuncie ao Ministério do Trabalho se a regra não for cumprida."
+     ],
+     "fontes": [
+      "ec141",
+      "mte",
+      "cf"
+     ]
+    },
+    {
+     "id": "basico",
+     "nome": "Férias, 13º, FGTS e hora extra",
+     "norma": "Constituição, art. 7º, III, VIII, XVI e XVII",
+     "diz": "Quem tem carteira assinada recebe 13º salário, férias com um terço a mais, FGTS e hora extra com pelo menos 50% a mais.",
+     "porque": "Sozinho, o empregado tem menos força que a empresa para negociar. A lei põe um mínimo que nem um contrato assinado pode tirar.",
+     "exemplos": [
+      {
+       "caso": "O contrato diz: “o funcionário abre mão do 13º”.",
+       "vale": "Essa parte não vale nada. O 13º continua devido."
+      },
+      {
+       "caso": "Você saiu do emprego depois de seis meses.",
+       "vale": "Em regra, tem direito a metade do 13º e a férias proporcionais. Se a demissão foi por justa causa, isso muda."
+      }
+     ],
+     "limites": "Quem trabalha por conta própria, sem vínculo, não tem esses direitos. No caso dos aplicativos, o STF ainda não decidiu se há vínculo e deixou o julgamento para 2027.",
+     "usar": [
+      "Confira o contrato na Carteira de Trabalho Digital e os depósitos no aplicativo FGTS.",
+      "O prazo para cobrar na Justiça é de 2 anos depois de sair, e vale para os últimos 5 anos."
+     ],
+     "fontes": [
+      "cf",
+      "apps"
+     ]
+    },
+    {
+     "id": "idade",
+     "nome": "Idade para trabalhar",
+     "norma": "Constituição, art. 7º, XXXIII",
+     "diz": "Antes dos 16 anos é proibido trabalhar, menos como aprendiz, a partir dos 14. Antes dos 18, nada de trabalho noturno, perigoso ou insalubre.",
+     "porque": "O trabalho cedo tira a criança da escola e mantém a pobreza na família. Quem para de estudar costuma ganhar menos a vida toda.",
+     "exemplos": [
+      {
+       "caso": "Um jovem de 15 anos é contratado como aprendiz, com curso e carteira.",
+       "vale": "Pode. O contrato de aprendiz junta trabalho e formação."
+      },
+      {
+       "caso": "Uma jovem de 17 anos é chamada para o turno da madrugada.",
+       "vale": "Não pode, mesmo que ela queira e que os pais autorizem."
+      }
+     ],
+     "limites": "A lei existe, mas a necessidade da família empurra muita criança para o trabalho. Só proibir não resolve.",
+     "usar": [
+      "Procure vagas de jovem aprendiz, com carteira assinada.",
+      "Denuncie trabalho infantil pelo Disque 100."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    },
+    {
+     "id": "filhos",
+     "nome": "Licença para quem tem filho",
+     "norma": "Constituição, art. 7º, XVIII e XIX, e Lei 15.371/2026",
+     "nova": "Muda em 1º de janeiro de 2027",
+     "diz": "A mãe tem 120 dias de licença, com salário. O pai tem 5 dias até o fim de 2026 e 10 dias a partir de janeiro de 2027. A lei prevê 15 dias em 2028 e 20 em 2029.",
+     "porque": "O bebê precisa de cuidado, e ninguém deve perder o emprego por isso. A licença maior do pai também divide melhor o cuidado, que hoje pesa mais sobre a mãe.",
+     "exemplos": [
+      {
+       "caso": "O bebê nasce em fevereiro de 2027 e o pai tem carteira assinada.",
+       "vale": "Ele tem direito a 10 dias, com o salário integral."
+      }
+     ],
+     "limites": "Os 20 dias em 2029 dependem de o governo cumprir a meta das contas públicas. Empresas do programa Empresa Cidadã dão mais tempo.",
+     "usar": [
+      "Avise a empresa e entregue a certidão de nascimento.",
+      "Quem é autônomo ou MEI deve olhar as regras no INSS."
+     ],
+     "fontes": [
+      "cf",
+      "paternidade"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Mais direitos no trabalho ajudam ou tiram empregos?",
+    "lados": [
+     {
+      "nome": "Ajudam",
+      "texto": "Descanso melhora a saúde e o rendimento, e o trabalhador com tempo e renda estuda e consome mais."
+     },
+     {
+      "nome": "Podem tirar",
+      "texto": "O custo sobe, e pequenas empresas podem contratar menos, subir preços ou empurrar gente para a informalidade."
+     }
+    ],
+    "pensar": "A nova jornada acabou de começar. O que você mediria daqui a um ano para saber se deu certo?",
+    "fontes": [
+     "mte"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "mundo-do-trabalho",
+     "era-vargas"
+    ],
+    "temas": [
+     "trabalho"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.trabalho-1",
+     "modulo": "direito:trabalho",
+     "nivel": 1,
+     "frente": "O que a Emenda 141/2026 mudou na folga e na jornada?",
+     "verso": "Dois dias de folga por semana, em vez de um. O limite caiu de 44 para 42 horas em dezembro de 2026 e cai para 40 em dezembro de 2027, sem redução de salário."
+    },
+    {
+     "id": "d.trabalho-2",
+     "modulo": "direito:trabalho",
+     "nivel": 1,
+     "frente": "Quanto a mais vale, no mínimo, a hora extra?",
+     "verso": "50% a mais que a hora normal."
+    },
+    {
+     "id": "d.trabalho-3",
+     "modulo": "direito:trabalho",
+     "nivel": 1,
+     "frente": "Com que idade se pode trabalhar no Brasil?",
+     "verso": "A partir dos 16 anos, ou dos 14 como aprendiz. Trabalho noturno, perigoso ou insalubre, só a partir dos 18."
+    },
+    {
+     "id": "d.trabalho-4",
+     "modulo": "direito:trabalho",
+     "nivel": 3,
+     "frente": "Se o empregado assinou que abre mão do 13º, por que isso não vale?",
+     "verso": "Porque a lei fixa um mínimo que o contrato não pode tirar. Ela protege quem tem menos força para negociar."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "educacao",
+   "titulo": "Educação e juventude",
+   "pergunta": "O que a lei garante para você estudar, chegar à faculdade e circular pelo país?",
+   "conferido": "2026-12-22",
+   "resumo": "O direito à escola, as cotas para quem veio da escola pública e os benefícios para jovens de 15 a 29 anos.",
+   "leis": [
+    {
+     "id": "escola",
+     "nome": "Vaga na escola é direito que se cobra",
+     "norma": "LDB, Lei 9.394/1996, arts. 4º e 5º",
+     "diz": "O Estado deve oferecer escola gratuita dos 4 aos 17 anos. Quem passou da idade também pode terminar o ensino fundamental e o médio, de graça.",
+     "porque": "A lei chama isso de direito público subjetivo: não é favor nem depende da boa vontade do governo. Se faltar vaga, a pessoa pode exigir na Justiça.",
+     "exemplos": [
+      {
+       "caso": "A mãe ouve que não há vaga para a filha de 6 anos.",
+       "vale": "Ela pode exigir a vaga, e na escola pública mais perto de casa. A ação é gratuita."
+      },
+      {
+       "caso": "Um adulto de 30 anos quer terminar o ensino médio.",
+       "vale": "Ele tem direito à EJA, a educação de jovens e adultos, inclusive à noite."
+      }
+     ],
+     "limites": "Vaga garantida não é aprendizado garantido. Veja os números em Brasil hoje, no tema Educação.",
+     "usar": [
+      "Peça a recusa por escrito na secretaria de educação.",
+      "Leve ao Conselho Tutelar, à Defensoria ou ao Ministério Público."
+     ],
+     "fontes": [
+      "ldb"
+     ]
+    },
+    {
+     "id": "cotas",
+     "nome": "Cotas para a escola pública",
+     "norma": "Lei 12.711/2012, Lei de Cotas",
+     "diz": "Pelo menos metade das vagas das universidades e dos institutos federais é de quem fez todo o ensino médio em escola pública. Metade delas é para famílias com renda de até um salário mínimo por pessoa.",
+     "porque": "A maioria dos jovens faz o ensino médio na rede pública, mas os cursos mais disputados eram ocupados por quem vinha da rede particular. A cota tenta corrigir o ponto de partida.",
+     "exemplos": [
+      {
+       "caso": "Você fez todo o ensino médio em escola pública e tira uma nota que passa na ampla concorrência.",
+       "vale": "Você entra pela ampla concorrência, e a vaga de cota fica para outra pessoa. É assim desde a mudança de 2023."
+      },
+      {
+       "caso": "Um aluno fez o 1º ano em escola particular, com bolsa.",
+       "vale": "Em regra, ele perde o direito: a lei pede o ensino médio todo na rede pública."
+      }
+     ],
+     "limites": "Dentro das cotas há vagas para pretos, pardos, indígenas, quilombolas e pessoas com deficiência, conforme a população de cada estado. Universidades estaduais têm regras próprias.",
+     "usar": [
+      "Guarde o histórico escolar dos três anos.",
+      "Junte os comprovantes de renda antes do Sisu, porque o prazo é curto."
+     ],
+     "fontes": [
+      "cotas"
+     ]
+    },
+    {
+     "id": "isencao",
+     "nome": "Fazer o Enem sem pagar",
+     "norma": "Regras do Inep para a isenção da taxa",
+     "diz": "Não paga quem está no último ano do ensino médio público, quem é de família de baixa renda no CadÚnico, ou quem fez todo o ensino médio na rede pública e tem renda de até um salário mínimo e meio por pessoa.",
+     "porque": "A taxa afastaria justamente quem mais precisa da prova para mudar de vida.",
+     "exemplos": [
+      {
+       "caso": "Você saiu da escola pública em 2025 e quer fazer o Enem 2027.",
+       "vale": "Não entra mais como aluno do último ano. Pode pedir pela renda ou pelo CadÚnico."
+      },
+      {
+       "caso": "A pessoa ganhou a isenção em 2026, faltou e quer de novo.",
+       "vale": "Precisa justificar a falta, no prazo do edital."
+      }
+     ],
+     "limites": "O pedido vem antes da inscrição, num prazo próprio. As datas de 2027 dependem do edital, que ainda não encontrei publicado.",
+     "usar": [
+      "Atualize o CadÚnico no CRAS da sua cidade.",
+      "Fique de olho na Página do Participante, no site do Inep."
+     ],
+     "fontes": [
+      "enem"
+     ]
+    },
+    {
+     "id": "id-jovem",
+     "nome": "Meia-entrada e viagem de graça",
+     "norma": "Lei 12.852/2013, Estatuto da Juventude",
+     "diz": "Jovem de 15 a 29 anos, no CadÚnico e com renda da família de até dois salários mínimos, paga meia-entrada mesmo sem estudar. Cada ônibus entre estados tem 2 lugares grátis para esses jovens e mais 2 com 50% de desconto.",
+     "porque": "Cultura e viagem também formam uma pessoa. A lei tenta impedir que só quem tem dinheiro conheça outros lugares, shows, museus e cinemas.",
+     "exemplos": [
+      {
+       "caso": "Você quer viajar de ônibus para outro estado e fazer uma prova.",
+       "vale": "Com a ID Jovem, peça um dos dois lugares gratuitos com antecedência."
+      }
+     ],
+     "limites": "As vagas são poucas e valem no ônibus convencional. Taxas e pedágio podem ser cobrados. A meia-entrada vai até 40% dos ingressos.",
+     "usar": [
+      "Emita a ID Jovem de graça, no aplicativo ou no site do governo.",
+      "Leve também um documento com foto."
+     ],
+     "fontes": [
+      "juventude"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "As cotas são justas?",
+    "lados": [
+     {
+      "nome": "São",
+      "texto": "Tratar igual quem largou de lugares muito diferentes mantém a desigualdade. A nota mede também a escola e a renda, não só o esforço."
+     },
+     {
+      "nome": "Não resolvem",
+      "texto": "O certo seria melhorar a escola pública. A cota age no fim do caminho e pode ser injusta com quem ficou de fora por pouco."
+     }
+    ],
+    "pensar": "Melhorar a escola e ter cotas são ideias opostas ou dá para defender as duas?",
+    "fontes": [
+     "cotas"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "bourdieu",
+     "desigualdade"
+    ],
+    "temas": [
+     "desigualdade",
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.educacao-1",
+     "modulo": "direito:educacao",
+     "nivel": 1,
+     "frente": "Dos quantos aos quantos anos a escola é obrigatória e gratuita?",
+     "verso": "Dos 4 aos 17 anos. Quem passou da idade também tem direito a terminar."
+    },
+    {
+     "id": "d.educacao-2",
+     "modulo": "direito:educacao",
+     "nivel": 2,
+     "frente": "Como a Lei de Cotas usa a ampla concorrência desde 2023?",
+     "verso": "O candidato concorre primeiro na ampla concorrência. Só vai para a vaga reservada se a nota não bastar."
+    },
+    {
+     "id": "d.educacao-3",
+     "modulo": "direito:educacao",
+     "nivel": 1,
+     "frente": "Quem pode ter a ID Jovem?",
+     "verso": "Jovens de 15 a 29 anos, no CadÚnico, com renda da família de até dois salários mínimos."
+    },
+    {
+     "id": "d.educacao-4",
+     "modulo": "direito:educacao",
+     "nivel": 2,
+     "frente": "O que quer dizer que a educação básica é um “direito público subjetivo”?",
+     "verso": "Que a pessoa pode exigir a vaga do governo, até na Justiça. Não é favor."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "saude",
+   "titulo": "Saúde",
+   "pergunta": "O que você pode exigir no posto, no hospital e do médico?",
+   "conferido": "2026-12-22",
+   "resumo": "O SUS é para todos, e desde abril de 2026 há uma lei só para os direitos do paciente.",
+   "leis": [
+    {
+     "id": "sus",
+     "nome": "Saúde de graça para todos",
+     "norma": "Constituição, art. 196, e Lei 8.080/1990, a Lei do SUS",
+     "diz": "“A saúde é direito de todos e dever do Estado.” O SUS atende qualquer pessoa, de graça, da vacina ao transplante.",
+     "porque": "Antes de 1988, o atendimento público era sobretudo para quem tinha carteira assinada. Os outros dependiam de caridade ou de pagar. O SUS nasceu para acabar com essa divisão.",
+     "exemplos": [
+      {
+       "caso": "Uma pessoa sem carteira assinada sofre um acidente.",
+       "vale": "Ela é atendida pelo SUS sem pagar nada."
+      },
+      {
+       "caso": "O posto cobra uma “taxa” pela consulta.",
+       "vale": "Não pode. Denuncie à ouvidoria do SUS, no telefone 136."
+      }
+     ],
+     "limites": "O direito existe, mas há filas e falta de médicos e remédios. Às vezes a pessoa vai à Justiça para conseguir um tratamento, e isso gera outro debate: o caso dela anda, e a fila dos outros?",
+     "usar": [
+      "Comece pelo posto de saúde do bairro.",
+      "Peça o número do protocolo e o seu lugar na fila.",
+      "Se negarem, ligue 136. Se for urgente, procure a Defensoria."
+     ],
+     "fontes": [
+      "cf",
+      "sus"
+     ]
+    },
+    {
+     "id": "paciente",
+     "nome": "Os direitos do paciente",
+     "norma": "Lei 15.378/2026, Estatuto dos Direitos do Paciente",
+     "nova": "Lei de abril de 2026",
+     "diz": "Na rede pública e na particular, você pode entender o seu diagnóstico, aceitar ou recusar um tratamento, ter acompanhante, ver o prontuário, buscar segunda opinião e ter os seus dados em sigilo.",
+     "porque": "Quem está doente fica em posição frágil diante do médico e do hospital. A lei troca o “o doutor sabe” por uma decisão tomada em conjunto.",
+     "exemplos": [
+      {
+       "caso": "O médico fala difícil e manda assinar um papel.",
+       "vale": "Você pode pedir que ele explique os riscos, os benefícios e as alternativas antes de assinar."
+      },
+      {
+       "caso": "O hospital se recusa a mostrar o prontuário.",
+       "vale": "O acesso ao prontuário é direito do paciente. Peça por escrito."
+      }
+     ],
+     "limites": "O paciente também tem deveres: contar a verdade sobre a sua saúde e respeitar as regras do hospital. A lei é nova, e muita gente que atende ainda não a conhece.",
+     "usar": [
+      "Leve as perguntas anotadas para a consulta.",
+      "Cite a Lei 15.378 com educação, se negarem.",
+      "Reclame na ouvidoria do hospital ou no 136."
+     ],
+     "fontes": [
+      "paciente"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "O juiz deve mandar o SUS pagar um tratamento muito caro?",
+    "lados": [
+     {
+      "nome": "Deve",
+      "texto": "A Constituição garante a saúde, e uma vida não pode esperar o orçamento."
+     },
+     {
+      "nome": "Com muito limite",
+      "texto": "O dinheiro é o mesmo de todos. Quem consegue advogado pode passar à frente de quem está na fila em silêncio."
+     }
+    ],
+    "pensar": "Se você fosse a juíza ou o juiz, que perguntas faria antes de decidir?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "constituicao-1988",
+     "vacinas-saude-publica"
+    ],
+    "temas": [
+     "cidadania",
+     "desigualdade"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.saude-1",
+     "modulo": "direito:saude",
+     "nivel": 1,
+     "frente": "Quem pode usar o SUS?",
+     "verso": "Todos, de graça. A saúde é direito de todos e dever do Estado (art. 196)."
+    },
+    {
+     "id": "d.saude-2",
+     "modulo": "direito:saude",
+     "nivel": 1,
+     "frente": "Cite três direitos do paciente pela Lei 15.378/2026.",
+     "verso": "Por exemplo: informação clara, aceitar ou recusar tratamento, acompanhante, acesso ao prontuário, segunda opinião e sigilo."
+    },
+    {
+     "id": "d.saude-3",
+     "modulo": "direito:saude",
+     "nivel": 1,
+     "frente": "Para que telefone se reclama do SUS?",
+     "verso": "136, a ouvidoria do SUS."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "consumo",
+   "titulo": "Compras e dívidas",
+   "pergunta": "O que fazer quando a loja, o banco ou o aplicativo passa você para trás?",
+   "conferido": "2026-12-22",
+   "resumo": "O Código de Defesa do Consumidor é uma das leis mais úteis no dia a dia. Toda loja deve ter um exemplar para consulta.",
+   "leis": [
+    {
+     "id": "arrependimento",
+     "nome": "Desistir da compra feita pela internet",
+     "norma": "Código de Defesa do Consumidor, art. 49",
+     "diz": "Comprou fora da loja, pela internet ou por telefone? Você pode desistir em 7 dias depois de receber, sem explicar, e recebe tudo de volta.",
+     "porque": "Pela tela você não vê nem experimenta o produto. O prazo dá a chance de conferir o que teria visto na loja.",
+     "exemplos": [
+      {
+       "caso": "O tênis chegou perfeito, mas você não gostou.",
+       "vale": "Pela internet, pode devolver em 7 dias, sem defeito nenhum."
+      },
+      {
+       "caso": "Você comprou na loja física e se arrependeu.",
+       "vale": "A loja não é obrigada a trocar se não há defeito. Se ela prometeu trocar, tem de cumprir."
+      }
+     ],
+     "limites": "O prazo é curto e conta do dia em que você recebeu. Peça por escrito.",
+     "usar": [
+      "Avise pelo site ou por e-mail e guarde a prova.",
+      "Se não resolver, reclame no Consumidor.gov.br ou no Procon."
+     ],
+     "fontes": [
+      "cdc"
+     ]
+    },
+    {
+     "id": "defeito",
+     "nome": "Produto com defeito",
+     "norma": "Código de Defesa do Consumidor, arts. 18 e 26",
+     "diz": "Você tem 30 dias para reclamar de produto que se gasta logo, como comida, e 90 dias para o que dura, como celular. A empresa tem 30 dias para consertar. Se não conseguir, você escolhe: outro produto, o dinheiro ou um desconto.",
+     "porque": "Quem fabrica e quem vende conhece o produto melhor que você. Por isso os dois respondem juntos, e a loja não pode só mandar você “procurar a fábrica”.",
+     "exemplos": [
+      {
+       "caso": "O celular parou com um mês, e a loja diz que a garantia é só com o fabricante.",
+       "vale": "A loja também responde. Você escolhe de quem cobrar."
+      },
+      {
+       "caso": "Um defeito escondido aparece depois de um ano.",
+       "vale": "O prazo começa a contar quando o defeito aparece, não na compra."
+      }
+     ],
+     "limites": "Mau uso, como celular molhado, não é defeito.",
+     "usar": [
+      "Guarde a nota fiscal e o número da ordem de serviço.",
+      "Depois de 30 dias sem conserto, escreva o que você escolheu."
+     ],
+     "fontes": [
+      "cdc"
+     ]
+    },
+    {
+     "id": "cobranca",
+     "nome": "Cobrança errada e venda casada",
+     "norma": "Código de Defesa do Consumidor, arts. 30, 39 e 42",
+     "diz": "Se você pagou uma cobrança indevida, recebe em dobro o que pagou a mais, salvo engano justificável. A loja deve cumprir a oferta que anunciou. E não pode obrigar você a levar uma coisa para comprar outra.",
+     "porque": "Um erro pequeno, cobrado de milhões de clientes, dá muito lucro. O valor em dobro tira a vantagem de errar.",
+     "exemplos": [
+      {
+       "caso": "O banco cobra um seguro que você nunca pediu.",
+       "vale": "Peça o cancelamento e a devolução do que pagou, em dobro."
+      },
+      {
+       "caso": "O cartaz diz R$ 50, e o caixa cobra R$ 70.",
+       "vale": "Vale o preço anunciado, a não ser em erro muito evidente, como uma TV por R$ 5."
+      }
+     ],
+     "limites": "O dobro é só do que foi pago a mais, não do valor todo.",
+     "usar": [
+      "Tire foto da oferta e guarde a fatura.",
+      "Reclame primeiro na empresa e anote o protocolo."
+     ],
+     "fontes": [
+      "cdc"
+     ]
+    },
+    {
+     "id": "nome-sujo",
+     "nome": "Nome negativado",
+     "norma": "Código de Defesa do Consumidor, arts. 42 e 43",
+     "diz": "O nome não pode ficar negativado por mais de 5 anos pela mesma dívida. E ninguém pode humilhar ou ameaçar você para cobrar.",
+     "porque": "Dever não é crime. Uma marca para sempre impediria a pessoa de alugar, comprar e recomeçar.",
+     "exemplos": [
+      {
+       "caso": "O cobrador liga para o seu trabalho e conta da dívida aos colegas.",
+       "vale": "Não pode expor nem constranger. Você pode pedir indenização."
+      },
+      {
+       "caso": "A dívida tem seis anos e o nome continua sujo.",
+       "vale": "O registro tem de sair. A empresa ainda pode pedir o pagamento, mas sem essa pressão."
+      }
+     ],
+     "limites": "Tirar o nome da lista não apaga a dívida. E golpistas usam falsas promessas de “limpar o nome”.",
+     "usar": [
+      "Consulte o CPF de graça nos sites oficiais do Serasa e do SPC.",
+      "Negocie só pelos canais oficiais."
+     ],
+     "fontes": [
+      "cdc"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "A lei protege demais o consumidor?",
+    "lados": [
+     {
+      "nome": "Não",
+      "texto": "Uma pessoa sozinha não tem advogado nem tempo para enfrentar uma empresa grande. Sem a lei, ela desiste."
+     },
+     {
+      "nome": "Às vezes",
+      "texto": "Regras rígidas custam dinheiro, e esse custo pode voltar no preço. O pequeno comerciante sofre mais que a grande rede."
+     }
+    ],
+    "pensar": "Você já deixou de reclamar de algo por achar que não valia a pena? Quem ganhou com isso?",
+    "fontes": [
+     "cdc"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "financas-pessoais"
+    ],
+    "temas": [
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.consumo-1",
+     "modulo": "direito:consumo",
+     "nivel": 1,
+     "frente": "Em quantos dias dá para desistir de uma compra pela internet?",
+     "verso": "7 dias depois de receber, sem explicar o motivo e com o dinheiro de volta."
+    },
+    {
+     "id": "d.consumo-2",
+     "modulo": "direito:consumo",
+     "nivel": 1,
+     "frente": "Qual o prazo para reclamar de defeito em produto durável?",
+     "verso": "90 dias. Se o defeito é escondido, o prazo começa quando ele aparece."
+    },
+    {
+     "id": "d.consumo-3",
+     "modulo": "direito:consumo",
+     "nivel": 1,
+     "frente": "Por quanto tempo o nome pode ficar negativado?",
+     "verso": "No máximo 5 anos pela mesma dívida."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "protecao",
+   "titulo": "Racismo e violência em casa",
+   "pergunta": "Como a lei protege quem é atacado por ser quem é, ou por quem devia cuidar?",
+   "conferido": "2026-12-22",
+   "resumo": "Duas leis que nasceram da luta de quem sofria a violência, e o que fazer quando ela acontece com você ou com alguém próximo.",
+   "leis": [
+    {
+     "id": "racismo",
+     "nome": "Racismo é crime sem fiança e sem prazo",
+     "norma": "Constituição, art. 5º, XLII, e Lei 7.716/1989",
+     "diz": "Racismo não tem fiança e não prescreve: a pessoa pode ser processada mesmo anos depois. Desde 2023, ofender alguém pela raça, cor, etnia ou origem também é racismo, com pena de 2 a 5 anos de prisão e multa.",
+     "porque": "O Brasil foi o último país das Américas a abolir a escravidão, em 1888, e não reparou quem foi libertado. Antes de 2023, a ofensa racial era tratada como crime mais leve.",
+     "exemplos": [
+      {
+       "caso": "Um torcedor xinga um jogador pela cor da pele.",
+       "vale": "É crime de racismo. Além da pena, ele pode ser proibido de ir a estádios por 3 anos."
+      },
+      {
+       "caso": "O segurança segue só os clientes negros da loja.",
+       "vale": "Pode ser discriminação. Vale guardar vídeo e nomes de testemunhas."
+      },
+      {
+       "caso": "A pessoa diz que “era só brincadeira”.",
+       "vale": "Não livra. A lei aumenta a pena quando a ofensa vem como diversão."
+      }
+     ],
+     "limites": "A lei existe, mas provar é difícil, e muitos casos param no caminho. Por isso a prova logo no começo conta tanto.",
+     "usar": [
+      "Em perigo, ligue 190.",
+      "Guarde vídeo, prints com data e nomes de testemunhas.",
+      "Registre o boletim de ocorrência e peça que conste “racismo”.",
+      "O Disque 100 recebe denúncias, de graça."
+     ],
+     "fontes": [
+      "cf",
+      "racismo"
+     ]
+    },
+    {
+     "id": "maria-da-penha",
+     "nome": "Lei Maria da Penha",
+     "norma": "Lei 11.340/2006",
+     "nova": "Mudou várias vezes em 2026",
+     "diz": "Protege a mulher contra violência em casa, na família ou em relação amorosa. A violência pode ser física, psicológica, sexual, patrimonial, moral ou vicária, que é ferir filhos ou parentes para atingir a mulher.",
+     "porque": "Maria da Penha ficou paraplégica depois que o marido atirou nela, em 1983. A demora da Justiça levou o Brasil a ser responsabilizado pela Comissão Interamericana de Direitos Humanos em 2001. A lei veio em 2006.",
+     "exemplos": [
+      {
+       "caso": "O namorado controla o celular e o dinheiro e ameaça, mas nunca bateu.",
+       "vale": "Já é violência, psicológica e patrimonial. Ela pode pedir proteção."
+      },
+      {
+       "caso": "Ela tem medo de registrar um boletim de ocorrência.",
+       "vale": "A medida protetiva não depende do boletim. O juiz decide em até 48 horas."
+      },
+      {
+       "caso": "O agressor volta a procurar a vítima, mesmo com a ordem de distância.",
+       "vale": "Isso é crime, com pena de 2 a 5 anos de prisão."
+      }
+     ],
+     "limites": "A medida é um papel: precisa de fiscalização para proteger. Desde 2026, o juiz pode mandar o agressor usar tornozeleira, com alerta para a vítima.",
+     "usar": [
+      "Em perigo agora, ligue 190.",
+      "O Ligue 180 orienta de graça, 24 horas por dia.",
+      "Se for com alguém que você conhece, ouça, acredite e não pressione. Ajude a achar um lugar seguro."
+     ],
+     "fontes": [
+      "penha"
+     ]
+    },
+    {
+     "id": "vitimas",
+     "nome": "Os direitos de quem foi vítima",
+     "norma": "Constituição, art. 5º, LXXX, criado pela Emenda 142/2026",
+     "nova": "Vale desde dezembro de 2026",
+     "diz": "A vítima de um crime tem direito a proteção, informação, assistência, acesso à Justiça e participação no processo.",
+     "porque": "O processo penal é uma disputa entre o Estado e o acusado. A vítima muitas vezes nem sabia o que tinha acontecido com o caso dela.",
+     "exemplos": [
+      {
+       "caso": "Uma pessoa foi assaltada e quer saber se o processo andou.",
+       "vale": "Ela tem direito a essa informação. Pode pedir na delegacia, no Ministério Público ou pela Defensoria."
+      }
+     ],
+     "limites": "É muito novo. Outras leis ainda devem detalhar como isso funciona na prática.",
+     "usar": [
+      "Guarde o número do boletim de ocorrência.",
+      "Pergunte pelo inquérito na delegacia ou no Ministério Público."
+     ],
+     "fontes": [
+      "cf",
+      "ec142"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Pena maior diminui esse tipo de violência?",
+    "lados": [
+     {
+      "nome": "Diminui",
+      "texto": "A pena alta mostra que a sociedade leva o crime a sério e tira o agressor de perto da vítima."
+     },
+     {
+      "nome": "Sozinha, não",
+      "texto": "Muitos estudos indicam que a certeza de ser punido pesa mais que o tamanho da pena. Sem denúncia, investigação e prevenção na escola, a lei fica no papel."
+     }
+    ],
+    "pensar": "O que faria uma pessoa que hoje se cala denunciar?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "lelia-gonzalez",
+     "direitos-humanos"
+    ],
+    "temas": [
+     "cidadania",
+     "desigualdade"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.protecao-1",
+     "modulo": "direito:protecao",
+     "nivel": 1,
+     "frente": "O que quer dizer que o racismo é inafiançável e imprescritível?",
+     "verso": "Que não se paga fiança para sair da prisão e que o crime pode ser julgado a qualquer tempo."
+    },
+    {
+     "id": "d.protecao-2",
+     "modulo": "direito:protecao",
+     "nivel": 1,
+     "frente": "Quais formas de violência a Lei Maria da Penha reconhece?",
+     "verso": "Física, psicológica, sexual, patrimonial, moral e, desde 2026, vicária."
+    },
+    {
+     "id": "d.protecao-3",
+     "modulo": "direito:protecao",
+     "nivel": 2,
+     "frente": "É preciso boletim de ocorrência para pedir medida protetiva?",
+     "verso": "Não. O pedido independe do boletim, e o juiz decide em até 48 horas."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "justica",
+   "titulo": "Como fazer um direito valer",
+   "pergunta": "O direito foi negado. E agora, para onde ir sem dinheiro?",
+   "conferido": "2026-12-22",
+   "resumo": "Os caminhos de graça para reclamar, processar e se defender. É o que transforma lei escrita em direito de verdade.",
+   "leis": [
+    {
+     "id": "defensoria",
+     "nome": "Advogado de graça",
+     "norma": "Constituição, art. 5º, LXXIV, e art. 134",
+     "diz": "Quem não pode pagar tem direito a advogado gratuito do Estado, para se defender e também para processar.",
+     "porque": "Sem isso, a Justiça seria só para quem tem dinheiro. A igualdade perante a lei ficaria no papel.",
+     "exemplos": [
+      {
+       "caso": "A família foi ameaçada de despejo e não pode pagar advogado.",
+       "vale": "Pode procurar a Defensoria Pública do estado."
+      },
+      {
+       "caso": "O problema é com o INSS.",
+       "vale": "Aí é a Defensoria Pública da União, a DPU."
+      }
+     ],
+     "limites": "Cada Defensoria define o seu limite de renda, e nem toda cidade tem uma. Onde não há, peça ao juiz um advogado gratuito ou procure a faculdade de Direito mais perto.",
+     "usar": [
+      "Leve documento, comprovante de renda e de endereço e tudo o que prova o caso.",
+      "Conte os fatos em ordem, com datas."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    },
+    {
+     "id": "pequenas-causas",
+     "nome": "Juizado de pequenas causas",
+     "norma": "Lei 9.099/1995, Juizados Especiais",
+     "diz": "Para casos simples de até 40 salários mínimos. Até 20 salários, você entra sem advogado. Na primeira fase, não paga nada.",
+     "porque": "Um processo comum custa caro e demora. Muita gente desistia de cobrar um valor pequeno, e quem devia contava com isso.",
+     "exemplos": [
+      {
+       "caso": "A loja não devolve R$ 400 de uma compra cancelada.",
+       "vale": "Você vai ao juizado, conta o caso e entrega as provas. Primeiro há uma tentativa de acordo."
+      }
+     ],
+     "limites": "Quem perde e quer recorrer precisa de advogado e, em regra, paga custas. Causa trabalhista vai para a Justiça do Trabalho, não para o juizado.",
+     "usar": [
+      "Tente resolver antes e guarde os protocolos.",
+      "Procure o Juizado Especial Cível da sua cidade.",
+      "Não falte à audiência, ou o caso é encerrado."
+     ],
+     "fontes": [
+      "juizado"
+     ]
+    },
+    {
+     "id": "servico-publico",
+     "nome": "Reclamar do serviço público",
+     "norma": "Lei 13.460/2017",
+     "diz": "Você tem direito a ser bem atendido, sem discriminação e sem exigência inútil. A ouvidoria não pode recusar a sua reclamação e deve responder em até 30 dias, que podem virar 60.",
+     "porque": "O serviço público é pago com o imposto de todos, até do mais pobre, que paga imposto em cada compra. Atender bem é obrigação.",
+     "exemplos": [
+      {
+       "caso": "O atendente do posto grita com a sua avó.",
+       "vale": "Ela pode reclamar na ouvidoria e pedir providência."
+      },
+      {
+       "caso": "A luz vai ser cortada por falta de pagamento, numa sexta-feira.",
+       "vale": "O corte não pode começar em sexta, sábado, domingo, feriado ou véspera de feriado, e exige aviso antes."
+      }
+     ],
+     "limites": "A ouvidoria cobra e responde, mas não julga. Se não resolver, vá ao Ministério Público ou à Justiça.",
+     "usar": [
+      "Use o Fala.BR ou a ouvidoria do estado ou da cidade.",
+      "Escreva o quê, onde, quando e quem.",
+      "Guarde o protocolo."
+     ],
+     "fontes": [
+      "ouvidoria"
+     ]
+    },
+    {
+     "id": "acesso",
+     "nome": "Nenhum direito fica fora da Justiça",
+     "norma": "Constituição, art. 5º, XXXV e XXXVI",
+     "diz": "Nenhuma lei pode impedir você de levar ao juiz uma lesão ou uma ameaça a direito. E uma lei nova não tira o direito que você já tinha conquistado.",
+     "porque": "Se o governo pudesse proibir uma queixa, ele escaparia de qualquer controle. E ninguém planeja a vida se a regra muda para trás.",
+     "exemplos": [
+      {
+       "caso": "Um contrato diz que você “não poderá entrar na Justiça”.",
+       "vale": "Num contrato de consumo ou de adesão, em regra essa parte não vale."
+      },
+      {
+       "caso": "Uma pessoa já cumpriu tudo para se aposentar, e a regra muda.",
+       "vale": "Ela mantém o direito pela regra antiga."
+      }
+     ],
+     "limites": "Poder pedir não é ganhar. É preciso provar, respeitar os prazos e ter paciência com a demora.",
+     "usar": [
+      "Não deixe para depois: muitos direitos têm prazo para cobrar."
+     ],
+     "fontes": [
+      "cf"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "A Justiça no Brasil é igual para ricos e pobres?",
+    "lados": [
+     {
+      "nome": "Na lei, sim",
+      "texto": "Todos são iguais perante a lei, e há Defensoria, juizado e gratuidade para quem não pode pagar."
+     },
+     {
+      "nome": "Na prática, não",
+      "texto": "Quem tem bons advogados recorre mais e espera melhor. Quem é pobre muitas vezes nem sabe que tinha um direito."
+     }
+    ],
+    "pensar": "O que ajudaria mais: mais defensores, processos mais rápidos ou ensinar direitos na escola? Por quê?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "constituicao-1988",
+     "rawls"
+    ],
+    "temas": [
+     "cidadania",
+     "desigualdade"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.justica-1",
+     "modulo": "direito:justica",
+     "nivel": 1,
+     "frente": "Até que valor dá para ir ao Juizado Especial sem advogado?",
+     "verso": "Até 20 salários mínimos. O juizado aceita casos de até 40."
+    },
+    {
+     "id": "d.justica-2",
+     "modulo": "direito:justica",
+     "nivel": 1,
+     "frente": "Em quanto tempo a ouvidoria deve responder?",
+     "verso": "Em até 30 dias, que podem ser prorrogados uma vez por mais 30."
+    },
+    {
+     "id": "d.justica-3",
+     "modulo": "direito:justica",
+     "nivel": 2,
+     "frente": "O que é um direito adquirido?",
+     "verso": "Um direito que a pessoa já conquistou pela regra em vigor. Uma lei nova não pode tirá-lo."
+    }
+   ],
+   "tipo": "direito"
+  },
+  {
+   "id": "casa",
+   "tipo": "direito",
+   "titulo": "Aluguel e família",
+   "pergunta": "Quais são os seus direitos quando você aluga, junta, separa ou perde alguém?",
+   "conferido": "2026-12-22",
+   "resumo": "A lei dentro de casa: alugar sem ser enganado, morar junto, separar, pedir pensão e receber uma herança.",
+   "leis": [
+    {
+     "id": "alugar",
+     "nome": "Alugar uma casa",
+     "norma": "Lei 8.245/1991, Lei do Inquilinato",
+     "diz": "O dono só pode pedir um tipo de garantia: ou fiador, ou depósito, ou seguro. O depósito é de no máximo três aluguéis. O aumento só pode acontecer a cada 12 meses. O conserto da estrutura é do dono, e o cuidado do dia a dia é de quem mora.",
+     "porque": "Quem precisa de um teto aceita quase tudo. A lei põe limites para o lado mais fraco não assinar um abuso.",
+     "exemplos": [
+      {
+       "caso": "O dono pede fiador e mais três meses de depósito.",
+       "vale": "Não pode. É uma garantia só, e pedir duas é contravenção."
+      },
+      {
+       "caso": "O telhado, que já era velho, começou a pingar.",
+       "vale": "Quem paga é o dono. Se foi você quem quebrou, paga você."
+      },
+      {
+       "caso": "Você precisa sair antes do fim do contrato.",
+       "vale": "Paga multa proporcional ao tempo que falta. Se o emprego transferiu você de cidade, avise com 30 dias e não paga."
+      }
+     ],
+     "limites": "O contrato só de boca vale, mas é difícil de provar. O dinheiro do depósito deve voltar para você no fim, com o rendimento da poupança, se a casa estiver em ordem.",
+     "usar": [
+      "Tire fotos e vídeos de tudo no primeiro dia e peça que o dono assine a vistoria.",
+      "Pague por Pix ou transferência e guarde os comprovantes.",
+      "Leia a parte da multa e do reajuste antes de assinar."
+     ],
+     "fontes": [
+      "inquilinato",
+      "inquilinatoB"
+     ]
+    },
+    {
+     "id": "despejo",
+     "nome": "Ninguém pode ser posto na rua à força",
+     "norma": "Lei 8.245/1991 e Constituição, art. 5º, XI",
+     "diz": "Só a Justiça pode mandar alguém sair de um imóvel alugado. Quem é processado por atraso tem 15 dias para pagar tudo e continuar na casa. Se a casa for vendida, em regra o novo dono precisa dar 90 dias.",
+     "porque": "Perder a casa de um dia para o outro destrói a vida de uma família. O juiz existe para ouvir os dois lados antes.",
+     "exemplos": [
+      {
+       "caso": "O dono troca a fechadura enquanto você trabalha.",
+       "vale": "É ilegal, mesmo com aluguel atrasado. Chame a polícia e procure a Defensoria."
+      },
+      {
+       "caso": "O dono corta a água para você sair.",
+       "vale": "Também não pode."
+      }
+     ],
+     "limites": "Em alguns casos, o juiz pode mandar sair em 15 dias antes de ouvir você, como quando o contrato não tem garantia e há atraso. Pagar para evitar o despejo só vale uma vez a cada 24 meses.",
+     "usar": [
+      "Recebeu um papel da Justiça? Não ignore. O prazo começa a correr.",
+      "Procure a Defensoria Pública no mesmo dia."
+     ],
+     "fontes": [
+      "inquilinato",
+      "inquilinatoB",
+      "cf"
+     ]
+    },
+    {
+     "id": "uniao",
+     "nome": "Morar junto: a união estável",
+     "norma": "Constituição, art. 226, e Código Civil",
+     "diz": "Um casal que vive junto em público, de forma contínua e como família tem união estável, mesmo sem papel e sem prazo mínimo. Em regra, o que os dois compram durante a união é metade de cada um. Vale também para casais do mesmo sexo.",
+     "porque": "Milhões de casais nunca foram ao cartório. Antes, quem ficava viúvo ou se separava podia sair sem nada, e quase sempre era a mulher.",
+     "exemplos": [
+      {
+       "caso": "Moraram juntos cinco anos e compraram uma moto no nome dele.",
+       "vale": "Em regra, metade é dela, mesmo sem o nome no documento."
+      },
+      {
+       "caso": "Namoram há seis anos, cada um na sua casa.",
+       "vale": "Pode ser só namoro. O que decide é se vivem como uma família."
+      }
+     ],
+     "limites": "Sem papel, é preciso provar: contas no mesmo endereço, fotos, plano de saúde, testemunhas. Isso costuma aparecer no pior momento, que é a morte ou a briga.",
+     "usar": [
+      "Dá para registrar a união no cartório e escolher como dividir os bens.",
+      "Quer regra diferente da metade? Só por escrito."
+     ],
+     "fontes": [
+      "uniao",
+      "heranca-uniao",
+      "cf"
+     ]
+    },
+    {
+     "id": "separar",
+     "nome": "Separar",
+     "norma": "Constituição, art. 226, § 6º, e Resolução 571/2024 do CNJ",
+     "diz": "Qualquer um dos dois pode pedir o divórcio, sem dar motivo e sem esperar prazo. Se estão de acordo, dá para fazer no cartório. Se há filhos menores, a guarda e a pensão precisam ser resolvidas antes na Justiça.",
+     "porque": "Até 1977 não existia divórcio no Brasil. Depois, era preciso esperar anos. Desde 2010, basta a vontade de um.",
+     "exemplos": [
+      {
+       "caso": "Ele diz: “eu não dou o divórcio”.",
+       "vale": "Ele não pode impedir. Sem acordo, o juiz decreta."
+      },
+      {
+       "caso": "Os pais brigam e um proíbe o outro de ver o filho.",
+       "vale": "Não pode decidir sozinho. Conviver com os dois é direito da criança."
+      }
+     ],
+     "limites": "O divórcio pode sair rápido, mas a divisão dos bens pode demorar bem mais.",
+     "usar": [
+      "Junte documentos dos bens e dos filhos.",
+      "Sem dinheiro para advogado, procure a Defensoria.",
+      "Se há violência, peça primeiro a medida protetiva."
+     ],
+     "fontes": [
+      "divorcio",
+      "cf"
+     ]
+    },
+    {
+     "id": "pensao",
+     "nome": "Pensão alimentícia",
+     "norma": "Código Civil e Código de Processo Civil, art. 528",
+     "diz": "Pai e mãe devem sustentar os filhos, morando junto ou não. O valor depende do que o filho precisa e do que cada um pode pagar. Quem deve recebe 3 dias para pagar ou se explicar e pode ficar preso de 1 a 3 meses.",
+     "porque": "A criança não pode esperar. É a única dívida comum que ainda leva à prisão no Brasil, porque dela depende a comida.",
+     "exemplos": [
+      {
+       "caso": "O filho fez 18 anos.",
+       "vale": "A pensão não acaba sozinha. Se ele estuda e precisa, em regra segue até por volta dos 24, e só o juiz pode encerrar."
+      },
+      {
+       "caso": "O pai perdeu o emprego.",
+       "vale": "Ele não pode simplesmente parar. Precisa pedir ao juiz para rever o valor e provar a situação."
+      }
+     ],
+     "limites": "A prisão cobra as três últimas parcelas antes do processo e as que vencerem depois. Dívida mais antiga se cobra tirando dinheiro ou bens. Ficar preso não apaga a dívida.",
+     "usar": [
+      "Combine sempre por escrito, com decisão do juiz. Acordo de boca é difícil de cobrar.",
+      "Guarde os gastos com o filho: escola, remédio, comida.",
+      "A Defensoria Pública entra com o pedido de graça."
+     ],
+     "fontes": [
+      "pensao",
+      "pensao18"
+     ]
+    },
+    {
+     "id": "heranca",
+     "nome": "Herança",
+     "norma": "Código Civil, arts. 1.829, 1.845 e 1.846",
+     "diz": "Metade dos bens de quem morre é reservada por lei aos filhos e netos, aos pais e avós, e ao marido, esposa ou companheiro. A outra metade pode ir para quem a pessoa quiser, por testamento. As dívidas são pagas com os bens que ela deixou.",
+     "porque": "A lei quis impedir que a família fosse deixada sem nada, mas manteve uma parte para a vontade de quem morreu.",
+     "exemplos": [
+      {
+       "caso": "O pai morreu devendo R$ 50 mil e deixou só uma moto de R$ 8 mil.",
+       "vale": "A dívida é paga até o valor da moto. O resto não passa para os filhos."
+      },
+      {
+       "caso": "O banco liga cobrando da filha a dívida da mãe que morreu.",
+       "vale": "Ela não paga do próprio bolso. O banco deve cobrar dentro do inventário."
+      }
+     ],
+     "limites": "Para passar os bens é preciso fazer o inventário, que deve começar em até 2 meses. Atrasar pode gerar multa no imposto do estado. O Congresso discute um novo Código Civil, mas em dezembro de 2026 valiam estas regras.",
+     "usar": [
+      "Se todos estão de acordo, o inventário pode ser feito em cartório, com advogado.",
+      "Não assine confissão de dívida de quem morreu.",
+      "A Defensoria ajuda quem não pode pagar."
+     ],
+     "fontes": [
+      "inventario",
+      "herdeiros",
+      "heranca-uniao",
+      "codigocivil"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "O governo deveria limitar o preço do aluguel?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "Morar é direito, não luxo. Quando o aluguel sobe mais que o salário, o pobre é empurrado para longe do trabalho e da escola."
+     },
+     {
+      "nome": "Não",
+      "texto": "Com preço preso, donos podem deixar de alugar ou de cuidar da casa, e faltaria moradia. Seria melhor construir mais e ajudar quem precisa."
+     }
+    ],
+    "pensar": "Qual dos dois lados explica melhor o que acontece na sua cidade?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "desigualdade",
+     "financas-pessoais"
+    ],
+    "temas": [
+     "urbanizacao",
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.casa-1",
+     "modulo": "direito:casa",
+     "nivel": 1,
+     "frente": "O dono pode pedir fiador e depósito ao mesmo tempo?",
+     "verso": "Não. A lei permite só uma garantia. O depósito é de no máximo três aluguéis."
+    },
+    {
+     "id": "d.casa-2",
+     "modulo": "direito:casa",
+     "nivel": 1,
+     "frente": "O dono pode trocar a fechadura se o aluguel atrasar?",
+     "verso": "Não. Só a Justiça pode mandar sair, e há 15 dias para pagar e ficar."
+    },
+    {
+     "id": "d.casa-3",
+     "modulo": "direito:casa",
+     "nivel": 1,
+     "frente": "Quanto tempo é preciso morar junto para ter união estável?",
+     "verso": "Não há prazo mínimo. É preciso viver em público, de forma contínua, como família."
+    },
+    {
+     "id": "d.casa-4",
+     "modulo": "direito:casa",
+     "nivel": 2,
+     "frente": "Filho herda a dívida dos pais?",
+     "verso": "Não do próprio bolso. A dívida é paga só até o valor dos bens deixados."
+    },
+    {
+     "id": "d.casa-5",
+     "modulo": "direito:casa",
+     "nivel": 1,
+     "frente": "A pensão acaba sozinha aos 18 anos?",
+     "verso": "Não. É preciso uma decisão do juiz, e quem estuda pode continuar recebendo."
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "tipo": "dever",
+   "titulo": "Internet e celular",
+   "pergunta": "O que você faz atrás de uma tela pode virar crime?",
+   "conferido": "2026-12-22",
+   "resumo": "O que não pode nas redes e no celular, o que acontece com quem faz e como agir quando fazem com você. A internet não é terra sem lei, e em 2025 e 2026 várias penas subiram.",
+   "leis": [
+    {
+     "id": "ofensa",
+     "nome": "Acusar, difamar ou xingar",
+     "norma": "Código Penal, arts. 138 a 141",
+     "diz": "São três crimes. Calúnia é acusar alguém de um crime sabendo que é mentira. Difamação é espalhar um fato que suja a reputação, mesmo que seja verdade. Injúria é xingar. Se for em rede social, a pena pode triplicar.",
+     "porque": "A sua liberdade de falar é protegida, mas a honra da outra pessoa também é. A lei tenta segurar os dois lados.",
+     "exemplos": [
+      {
+       "caso": "Alguém posta “fulano roubou o caixa da loja” sem que isso tenha acontecido.",
+       "vale": "É calúnia: de 6 meses a 2 anos de detenção e multa, antes do aumento por ser na internet."
+      },
+      {
+       "caso": "Você escreve que achou ruim o serviço de uma loja e conta o que houve.",
+       "vale": "Isso é crítica, e pode. Conte só o que aconteceu e o que você consegue provar."
+      },
+      {
+       "caso": "A pessoa só compartilhou a acusação falsa.",
+       "vale": "Quem espalha a calúnia sabendo que é mentira também responde."
+      }
+     ],
+     "limites": "Criticar ideias, governos e serviços é permitido. Se a ofensa for por raça, cor ou origem, deixa de ser injúria comum e vira racismo, com pena maior.",
+     "usar": [
+      "Antes de postar uma acusação, pergunte: eu consigo provar?",
+      "Se errou, apague e se retrate. Na calúnia e na difamação, voltar atrás por completo antes da sentença livra da pena.",
+      "Se foi com você, salve prints com data e o link do perfil. O prazo é de 6 meses depois de saber quem foi."
+     ],
+     "fontes": [
+      "honra",
+      "cp"
+     ]
+    },
+    {
+     "id": "nudes",
+     "nome": "Compartilhar foto íntima ou fazer montagem",
+     "norma": "Código Penal, arts. 216-B e 218-C, e ECA, arts. 241-A a 241-C",
+     "nova": "Penas maiores desde dezembro de 2025 e agosto de 2026",
+     "diz": "Mandar para outros a foto ou o vídeo íntimo de alguém sem a permissão da pessoa é crime, com pena de 4 a 10 anos. Montagem íntima, inclusive com inteligência artificial, também é crime. Se a pessoa tem menos de 18 anos, até guardar no celular é crime.",
+     "porque": "Quem confiou em mandar uma foto a uma pessoa não autorizou o mundo inteiro a ver. O dano é enorme e quase não dá para desfazer.",
+     "exemplos": [
+      {
+       "caso": "Chega num grupo o vídeo íntimo de uma colega, e alguém repassa.",
+       "vale": "Quem repassa também comete o crime, não só o primeiro que mandou."
+      },
+      {
+       "caso": "O ex divulga as fotos por vingança.",
+       "vale": "A pena sobe de um terço a dois terços."
+      },
+      {
+       "caso": "A foto é de alguém com 16 anos, e a própria pessoa enviou.",
+       "vale": "Guardar dá de 3 a 6 anos e repassar dá de 4 a 10, mesmo que ela tenha enviado por vontade própria."
+      }
+     ],
+     "limites": "Entre adultos, trocar fotos por vontade dos dois não é crime. O crime está em registrar, montar ou espalhar sem permissão.",
+     "usar": [
+      "Recebeu no grupo? Não repasse. Apague e saia.",
+      "Se é a vítima, a culpa não é sua. Guarde prints e links antes de tudo.",
+      "Avise a plataforma: pelas regras de 2026, ela deve tirar o conteúdo íntimo em até 2 horas depois do aviso.",
+      "Registre na delegacia. Se estiver sofrendo muito, o CVV atende no 188, de graça."
+     ],
+     "fontes": [
+      "l15280",
+      "l15487",
+      "deepfake"
+     ]
+    },
+    {
+     "id": "conta-laranja",
+     "nome": "Emprestar a conta e outros golpes",
+     "norma": "Código Penal, art. 171, com a Lei 15.397/2026",
+     "nova": "Emprestar a conta virou crime próprio em 2026",
+     "diz": "Enganar alguém para tirar vantagem é estelionato: de 1 a 5 anos. Se for por rede social, mensagem ou e-mail falso, de 4 a 8 anos. E emprestar a sua conta para passar dinheiro de crime, de graça ou por pagamento, dá de 1 a 5 anos e multa.",
+     "porque": "Todo golpe precisa de uma conta para receber o dinheiro. Os golpistas procuram jovens e pessoas sem dinheiro para usar o nome delas.",
+     "exemplos": [
+      {
+       "caso": "Um conhecido oferece R$ 200 para receber um Pix na sua conta e passar adiante.",
+       "vale": "É o golpe da conta laranja. O seu nome é o primeiro que a polícia encontra."
+      },
+      {
+       "caso": "Você caiu num golpe do Pix.",
+       "vale": "Peça a devolução no aplicativo do seu banco na mesma hora e registre o boletim de ocorrência."
+      }
+     ],
+     "limites": "Para ser crime, a pessoa precisa saber ou aceitar o risco de o dinheiro ser sujo. Mas provar que não sabia pode ser difícil e demorado.",
+     "usar": [
+      "Nunca empreste conta, cartão, senha nem chip.",
+      "Desconfie de dinheiro fácil e de pressa.",
+      "Se já emprestou, avise o banco e procure a Defensoria Pública antes de falar com a polícia."
+     ],
+     "fontes": [
+      "l15397",
+      "l15397b"
+     ]
+    },
+    {
+     "id": "invasao",
+     "nome": "Entrar no celular ou na conta dos outros",
+     "norma": "Código Penal, art. 154-A",
+     "diz": "Invadir o celular, o computador ou a conta de outra pessoa para pegar, mudar ou apagar dados sem permissão é crime, com pena de 1 a 4 anos e multa. Se a pessoa ler conversas privadas ou controlar o aparelho de longe, de 2 a 5 anos.",
+     "porque": "A vida inteira de alguém cabe no celular: conversas, fotos, banco, saúde. A Constituição protege essa intimidade.",
+     "exemplos": [
+      {
+       "caso": "O namorado instala um aplicativo espião no celular da namorada.",
+       "vale": "É crime, mesmo dentro de um relacionamento."
+      },
+      {
+       "caso": "Alguém descobre a senha do Instagram do colega e entra para fazer uma brincadeira.",
+       "vale": "Também pode ser crime. Brincadeira não é permissão."
+      }
+     ],
+     "limites": "Se a dona do aparelho deixou você usar, não é invasão. Mas a permissão vale só para o que ela deixou.",
+     "usar": [
+      "Use senha diferente em cada conta e ligue a verificação em duas etapas.",
+      "Ciúme não dá direito de vigiar. Se vigiam você, conte a alguém de confiança."
+     ],
+     "fontes": [
+      "invasao",
+      "cf"
+     ]
+    },
+    {
+     "id": "perseguir",
+     "nome": "Ameaçar e perseguir",
+     "norma": "Código Penal, arts. 147 e 147-A",
+     "diz": "Ameaçar alguém com um mal sério é crime, com pena de 1 a 6 meses ou multa. Perseguir, ou seja, insistir muitas vezes até tirar o sossego ou a liberdade da pessoa, dá de 6 meses a 2 anos e multa. Vale na rua e na internet.",
+     "porque": "Até 2021, perseguir alguém era tratado como falta pequena. Muitas vítimas pediam ajuda e só eram levadas a sério depois de uma agressão.",
+     "exemplos": [
+      {
+       "caso": "A pessoa terminou, e o ex manda mensagem todo dia, cria perfis novos e aparece no trabalho dela.",
+       "vale": "É perseguição, também chamada de stalking."
+      },
+      {
+       "caso": "“Se você contar, eu acabo com você.”",
+       "vale": "É ameaça, mesmo que ele diga depois que estava nervoso."
+      }
+     ],
+     "limites": "Uma mensagem só, sem ameaça, não é perseguição: é preciso repetir. Nos dois crimes, em regra, a vítima precisa dizer que quer o processo.",
+     "usar": [
+      "Ouviu um não? Pare. Insistir não é romance.",
+      "Se é com você, não responda, salve tudo e registre a ocorrência.",
+      "Em perigo, ligue 190. Mulheres também podem ligar 180."
+     ],
+     "fontes": [
+      "stalking",
+      "ameaca"
+     ]
+    },
+    {
+     "id": "bullying",
+     "nome": "Bullying e cyberbullying",
+     "norma": "Código Penal, art. 146-A, criado pela Lei 14.811/2024",
+     "diz": "Humilhar ou intimidar alguém de propósito e várias vezes virou crime. A pena é multa. Quando é pela internet, por jogo ou aplicativo, vai de 2 a 4 anos de prisão e multa.",
+     "porque": "O bullying era visto como coisa de criança. A lei veio depois de casos graves em escolas, porque a humilhação repetida adoece e pode matar.",
+     "exemplos": [
+      {
+       "caso": "Um grupo cria uma página para zombar de um aluno todos os dias.",
+       "vale": "É cyberbullying. Quem tem de 12 a 17 anos responde pelo ECA, com medidas próprias."
+      }
+     ],
+     "limites": "Uma briga ou uma piada isolada não entra aqui, embora possa ser outra coisa, como injúria.",
+     "usar": [
+      "Se você participa rindo ou curtindo, saia e fale que não achou graça.",
+      "Se é com você ou com um amigo, guarde provas e procure um adulto ou a direção da escola."
+     ],
+     "fontes": [
+      "bullying"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Mais regras para a internet protegem ou ameaçam a liberdade?",
+    "lados": [
+     {
+      "nome": "Protegem",
+      "texto": "Sem regra, quem grita mais alto cala os outros, e a vítima fica sozinha contra uma empresa enorme. Liberdade não inclui destruir a vida de alguém."
+     },
+     {
+      "nome": "Podem ameaçar",
+      "texto": "Com medo de multa, as plataformas podem apagar também crítica e denúncia verdadeira. E alguém terá o poder de decidir o que pode ser dito."
+     }
+    ],
+    "pensar": "Quem deveria decidir o que sai do ar: a empresa, um juiz ou os próprios usuários?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "goffman",
+     "direitos-humanos"
+    ],
+    "temas": [
+     "etica",
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.internet-1",
+     "modulo": "direito:internet",
+     "nivel": 1,
+     "frente": "Qual a diferença entre calúnia, difamação e injúria?",
+     "verso": "Calúnia é acusar falsamente de um crime. Difamação é espalhar um fato que suja a reputação. Injúria é xingar."
+    },
+    {
+     "id": "d.internet-2",
+     "modulo": "direito:internet",
+     "nivel": 1,
+     "frente": "Quem só repassa uma foto íntima que recebeu no grupo comete crime?",
+     "verso": "Sim. Repassar sem a permissão da pessoa é crime, com pena de 4 a 10 anos."
+    },
+    {
+     "id": "d.internet-3",
+     "modulo": "direito:internet",
+     "nivel": 1,
+     "frente": "O que é conta laranja?",
+     "verso": "Emprestar a conta para passar dinheiro de crime. Desde 2026, dá de 1 a 5 anos e multa, mesmo de graça."
+    },
+    {
+     "id": "d.internet-4",
+     "modulo": "direito:internet",
+     "nivel": 2,
+     "frente": "O que transforma mensagens insistentes em crime de perseguição?",
+     "verso": "A repetição que ameaça a pessoa, tira a liberdade dela ou perturba a sua privacidade."
+    }
+   ]
+  },
+  {
+   "id": "violencia",
+   "tipo": "dever",
+   "titulo": "Violência, armas e animais",
+   "pergunta": "Quando se defender é um direito, e quando já é agressão?",
+   "conferido": "2026-12-22",
+   "resumo": "O que a lei proíbe quando o assunto é machucar alguém, andar armado, virar as costas para quem precisa e maltratar um animal.",
+   "leis": [
+    {
+     "id": "agressao",
+     "nome": "Bater em alguém e a legítima defesa",
+     "norma": "Código Penal, arts. 25 e 129",
+     "diz": "Machucar alguém é crime. A lesão leve dá de 3 meses a 1 ano. A grave, de 1 a 5 anos, e a gravíssima, de 2 a 8. Se a pessoa morre sem que essa fosse a intenção, de 4 a 12 anos. Quem se defende de um ataque injusto não comete crime, desde que use só a força necessária.",
+     "porque": "Se cada um resolvesse no soco, venceria o mais forte. O Estado proíbe a vingança, mas não pode exigir que você apanhe parado.",
+     "exemplos": [
+      {
+       "caso": "Alguém parte para cima de você, você empurra e foge.",
+       "vale": "É legítima defesa."
+      },
+      {
+       "caso": "O agressor já caiu, e a pessoa continua chutando.",
+       "vale": "Passou do limite. A partir dali, é crime."
+      },
+      {
+       "caso": "Você foi agredido ontem e hoje vai lá devolver.",
+       "vale": "É vingança, não defesa. A defesa só vale contra um ataque que está acontecendo ou vai acontecer já."
+      }
+     ],
+     "limites": "Xingamento não autoriza um soco. Se a agressão é contra mulher em casa ou em relação amorosa, vale a Lei Maria da Penha e a pena é maior.",
+     "usar": [
+      "Se der para sair, saia. Ir embora não é covardia.",
+      "Se foi agredido, vá ao médico, peça o registro das lesões e faça o boletim de ocorrência."
+     ],
+     "fontes": [
+      "lesao",
+      "cp"
+     ]
+    },
+    {
+     "id": "armas",
+     "nome": "Ter ou carregar arma de fogo",
+     "norma": "Lei 10.826/2003, Estatuto do Desarmamento",
+     "diz": "Guardar arma em casa sem registro é posse irregular: de 1 a 3 anos e multa. Andar com ela na rua sem autorização é porte ilegal: de 2 a 4 anos e multa. Vale também só para a munição e para quem guarda para outra pessoa.",
+     "porque": "Uma arma transforma uma discussão boba em morte. A lei tentou controlar quem tem e quem circula armado.",
+     "exemplos": [
+      {
+       "caso": "Um amigo pede para você guardar uma mochila com um revólver por uma noite.",
+       "vale": "Guardar já é crime, mesmo que a arma não seja sua."
+      },
+      {
+       "caso": "A pessoa tem o registro da arma e sai com ela na cintura.",
+       "vale": "O registro permite ter em casa. Para andar com ela, é preciso ter porte, que é outra autorização."
+      }
+     ],
+     "limites": "Policiais e algumas profissões têm porte por lei. Armas de uso restrito têm pena maior.",
+     "usar": [
+      "Não guarde nem segure arma dos outros, nem para foto.",
+      "Viu uma arma onde não devia? Afaste-se e ligue 190."
+     ],
+     "fontes": [
+      "armas"
+     ]
+    },
+    {
+     "id": "socorro",
+     "nome": "Deixar alguém sem socorro",
+     "norma": "Código Penal, art. 135",
+     "diz": "Quem vê uma pessoa ferida, em perigo grave ou uma criança perdida e não ajuda comete crime, se podia ajudar sem se arriscar. A pena é de 1 a 6 meses ou multa, e triplica se a pessoa morre.",
+     "porque": "É uma das poucas leis que punem por não fazer nada. A ideia é que viver em sociedade cria um dever mínimo com quem está ao lado.",
+     "exemplos": [
+      {
+       "caso": "Alguém passa mal na rua, e as pessoas só filmam.",
+       "vale": "Filmar no lugar de chamar ajuda pode ser omissão de socorro."
+      },
+      {
+       "caso": "Uma pessoa se afoga, e você não sabe nadar.",
+       "vale": "Você não é obrigado a entrar na água. Mas precisa chamar os bombeiros."
+      }
+     ],
+     "limites": "Ninguém é obrigado a arriscar a própria vida. Nesse caso, ligar já cumpre o dever.",
+     "usar": [
+      "SAMU: 192. Bombeiros: 193. Polícia: 190.",
+      "Diga onde está, o que houve e quantas pessoas são.",
+      "Não mexa em quem caiu ou bateu forte, a menos que haja fogo ou outro perigo."
+     ],
+     "fontes": [
+      "socorro"
+     ]
+    },
+    {
+     "id": "animais",
+     "nome": "Maltratar animais",
+     "norma": "Lei 9.605/1998, art. 32",
+     "diz": "Ferir, abandonar ou deixar um animal sem cuidado é crime. A pena geral é de 3 meses a 1 ano e multa. Se for cão ou gato, de 2 a 5 anos, multa e proibição de ter a guarda.",
+     "porque": "O animal sente dor e não tem como se defender nem denunciar. A pena para cães e gatos subiu em 2020, porque antes quase ninguém era punido.",
+     "exemplos": [
+      {
+       "caso": "O vizinho deixa o cachorro preso no sol, sem água.",
+       "vale": "Pode ser maus-tratos. Vídeo e foto ajudam na denúncia."
+      },
+      {
+       "caso": "A família muda de casa e larga o gato na rua.",
+       "vale": "O abandono é tratado como maus-tratos."
+      }
+     ],
+     "limites": "A lei é dura com quem maltrata cão e gato, e bem mais leve com outros animais. Isso também é criticado.",
+     "usar": [
+      "Em flagrante, ligue 190.",
+      "Registre na delegacia, com fotos, endereço e datas.",
+      "Não pode mais cuidar do seu? Procure adoção, nunca o abandono."
+     ],
+     "fontes": [
+      "ambiental"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Mais pessoas armadas deixam o país mais seguro?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "O criminoso já anda armado. O cidadão honesto, treinado e com registro teria como se defender quando a polícia não chega."
+     },
+     {
+      "nome": "Não",
+      "texto": "Mais armas em casa trazem mais brigas que terminam em morte, mais suicídios e acidentes, e mais armas roubadas que vão parar no crime."
+     }
+    ],
+    "pensar": "Que tipo de dado convenceria você a mudar de lado?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "hobbes",
+     "arendt"
+    ],
+    "temas": [
+     "etica",
+     "politica-filo"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.violencia-1",
+     "modulo": "direito:violencia",
+     "nivel": 1,
+     "frente": "Quais são as condições da legítima defesa?",
+     "verso": "O ataque precisa ser injusto e estar acontecendo ou prestes a acontecer, e a reação deve usar só a força necessária."
+    },
+    {
+     "id": "d.violencia-2",
+     "modulo": "direito:violencia",
+     "nivel": 1,
+     "frente": "Qual a diferença entre posse e porte de arma?",
+     "verso": "Posse é ter em casa ou no próprio trabalho. Porte é andar com ela. São autorizações diferentes."
+    },
+    {
+     "id": "d.violencia-3",
+     "modulo": "direito:violencia",
+     "nivel": 2,
+     "frente": "Quem não ajuda uma pessoa ferida sempre comete crime?",
+     "verso": "Não. Só se podia ajudar sem se arriscar. Se há risco, chamar o socorro já cumpre o dever."
+    }
+   ]
+  },
+  {
+   "id": "patrimonio",
+   "tipo": "dever",
+   "titulo": "Furto, documentos e autoridade",
+   "pergunta": "Comprar algo muito barato pode me dar problema com a polícia?",
+   "conferido": "2026-12-22",
+   "resumo": "Regras sobre o que é dos outros, documentos falsos, muros e a relação com quem trabalha para o Estado. As penas de furto e roubo subiram em maio de 2026.",
+   "leis": [
+    {
+     "id": "furto",
+     "nome": "Furto e roubo",
+     "norma": "Código Penal, arts. 155 e 157, com a Lei 15.397/2026",
+     "nova": "Penas maiores desde maio de 2026",
+     "diz": "Furto é levar o que é dos outros sem violência: de 1 a 6 anos. Se for celular, de 4 a 10. Roubo é levar com violência ou ameaça: de 6 a 10 anos, e mais se for celular ou se houver arma. Se a vítima do roubo é morta, de 24 a 30 anos.",
+     "porque": "O celular hoje guarda banco, documentos e trabalho. O Congresso aumentou a pena porque o furto dele abre a porta para outros golpes.",
+     "exemplos": [
+      {
+       "caso": "Alguém pega um celular esquecido na mesa do bar e vai embora.",
+       "vale": "É furto. Não houve violência, mas a pena é alta."
+      },
+      {
+       "caso": "Você achou uma carteira na rua.",
+       "vale": "Ficar com ela também é crime. A lei dá 15 dias para devolver ao dono ou entregar à polícia."
+      },
+      {
+       "caso": "Um amigo rouba, e o outro só dirige o carro.",
+       "vale": "Quem ajuda responde pelo crime também."
+      }
+     ],
+     "limites": "A Justiça às vezes não pune o furto de algo de valor mínimo, mas isso depende do juiz e do caso. Não é um direito garantido.",
+     "usar": [
+      "Se você foi a vítima, bloqueie o aparelho e o banco primeiro, e depois faça o boletim de ocorrência.",
+      "Não reaja a um roubo. A vida vale mais que o celular."
+     ],
+     "fontes": [
+      "l15397",
+      "l15397b",
+      "cp"
+     ]
+    },
+    {
+     "id": "receptacao",
+     "nome": "Comprar coisa roubada",
+     "norma": "Código Penal, art. 180, com a Lei 15.397/2026",
+     "nova": "Pena maior desde maio de 2026",
+     "diz": "Comprar, receber ou esconder algo que você sabe que veio de crime é receptação: de 2 a 6 anos e multa.",
+     "porque": "Só existe tanto roubo de celular porque existe quem compre. A lei tenta secar esse mercado.",
+     "exemplos": [
+      {
+       "caso": "Vendem um celular de R$ 4 mil por R$ 500, sem nota e sem caixa.",
+       "vale": "O preço já é um aviso. Comprar sem se importar com a origem também pode ser crime."
+      },
+      {
+       "caso": "Você comprou usado, com recibo, e depois soube que era roubado.",
+       "vale": "Procure a polícia e mostre o recibo e as conversas. Você pode perder o aparelho, mas mostra que agiu de boa-fé."
+      }
+     ],
+     "limites": "Comprar usado é permitido. O crime depende de saber da origem ou de ter tido todos os sinais para desconfiar.",
+     "usar": [
+      "Peça nota ou recibo com nome e documento de quem vende.",
+      "Consulte o IMEI, o número do aparelho, no site da Anatel antes de pagar.",
+      "Se está barato demais, não compre."
+     ],
+     "fontes": [
+      "l15397",
+      "l15397b"
+     ]
+    },
+    {
+     "id": "documento",
+     "nome": "Documento falso e identidade dos outros",
+     "norma": "Código Penal, arts. 297, 304, 307 e 308",
+     "diz": "Fazer ou usar documento falso é crime. Passar-se por outra pessoa para tirar vantagem dá de 3 meses a 1 ano ou multa. Usar o documento de outra pessoa, ou emprestar o seu, dá de 4 meses a 2 anos e multa.",
+     "porque": "O documento é o que permite confiar em quem não se conhece: no banco, no trabalho, no hospital.",
+     "exemplos": [
+      {
+       "caso": "Uma pessoa compra um atestado médico por R$ 50 para justificar faltas.",
+       "vale": "Um caso assim terminou em 2 anos de prisão no Distrito Federal, trocados por outras penas, como serviço à comunidade. E o trabalho pode demitir por justa causa."
+      },
+      {
+       "caso": "Você empresta a sua identidade para um amigo menor de idade entrar na festa.",
+       "vale": "Os dois cometem crime."
+      }
+     ],
+     "limites": "Usar apelido ou nome social não é falsidade. O problema é enganar para tirar vantagem ou causar dano.",
+     "usar": [
+      "Não empreste documento nem mande foto dele para qualquer um.",
+      "Perdeu? Registre o boletim de ocorrência no mesmo dia, para se proteger de fraude."
+     ],
+     "fontes": [
+      "atestado",
+      "identidade",
+      "cp"
+     ]
+    },
+    {
+     "id": "autoridade",
+     "nome": "Desobedecer, resistir e desacatar",
+     "norma": "Código Penal, arts. 329 a 331",
+     "diz": "Não cumprir uma ordem legal de um servidor é desobediência: 15 dias a 6 meses e multa. Impedir com violência ou ameaça é resistência: 2 meses a 2 anos. Humilhar o servidor no trabalho dele é desacato: 6 meses a 2 anos ou multa.",
+     "porque": "A lei quer que o serviço público funcione. Vale para o policial, mas também para a atendente do posto e a professora da escola pública.",
+     "exemplos": [
+      {
+       "caso": "O policial manda parar, e a pessoa foge.",
+       "vale": "Pode ser desobediência. O melhor é parar e reclamar depois, se ele agiu mal."
+      },
+      {
+       "caso": "Você filma a abordagem de longe, sem atrapalhar.",
+       "vale": "Filmar não é desacato. Mantenha distância e não atrapalhe."
+      },
+      {
+       "caso": "Você diz que vai denunciar o servidor na ouvidoria.",
+       "vale": "Reclamar é direito seu, não é desacato."
+      }
+     ],
+     "limites": "Só vale para ordem legal. O STF manteve o crime de desacato em 2020, mas disse que ele cabe apenas em casos graves e evidentes de menosprezo, não em crítica.",
+     "usar": [
+      "Fale baixo, mostre as mãos e não discuta na hora.",
+      "Guarde nome, número da viatura, hora e lugar, e denuncie depois."
+     ],
+     "fontes": [
+      "autoridade",
+      "desacato"
+     ]
+    },
+    {
+     "id": "pichacao",
+     "nome": "Pichação, grafite e balão",
+     "norma": "Lei 9.605/1998, arts. 42 e 65",
+     "diz": "Pichar muro ou prédio dá de 3 meses a 1 ano e multa. Em monumento, no mínimo 6 meses. Grafite não é crime quando valoriza o lugar e o dono autoriza. Soltar balão que pode causar incêndio dá de 1 a 3 anos, multa ou os dois.",
+     "porque": "O muro tem dono, e a cidade é de todos. Já o balão cai aceso em casa, mata e rede elétrica.",
+     "exemplos": [
+      {
+       "caso": "Um artista pinta a parede da escola com autorização da direção.",
+       "vale": "É grafite, e pode. Em prédio público, a autorização precisa ser do órgão responsável."
+      },
+      {
+       "caso": "O bairro solta balão na festa junina.",
+       "vale": "É tradição, mas é crime. Quem fabrica, vende e transporta também responde."
+      }
+     ],
+     "limites": "A diferença entre pichação e grafite está na autorização, não em ser bonito ou feio.",
+     "usar": [
+      "Quer pintar? Peça a autorização por escrito."
+     ],
+     "fontes": [
+      "ambiental"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Desacato deveria continuar sendo crime?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "Foi o que decidiu a maioria do STF. O servidor precisa de respeito para trabalhar, e a liberdade de falar não cobre a humilhação grave."
+     },
+     {
+      "nome": "Não",
+      "texto": "Foi a posição da OAB e de dois ministros. O crime pode ser usado para calar quem critica uma abordagem, e a injúria já protege qualquer pessoa."
+     }
+    ],
+    "pensar": "Como proteger o servidor sem calar o cidadão?",
+    "fontes": [
+     "desacato"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "locke",
+     "poder-legitimidade"
+    ],
+    "temas": [
+     "politica-filo",
+     "urbanizacao"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.patrimonio-1",
+     "modulo": "direito:patrimonio",
+     "nivel": 1,
+     "frente": "Qual a diferença entre furto e roubo?",
+     "verso": "No furto não há violência nem ameaça. No roubo há, e por isso a pena é bem maior."
+    },
+    {
+     "id": "d.patrimonio-2",
+     "modulo": "direito:patrimonio",
+     "nivel": 1,
+     "frente": "O que é receptação?",
+     "verso": "Comprar, receber ou esconder algo que veio de crime. Desde maio de 2026, dá de 2 a 6 anos e multa."
+    },
+    {
+     "id": "d.patrimonio-3",
+     "modulo": "direito:patrimonio",
+     "nivel": 2,
+     "frente": "Criticar um servidor público é desacato?",
+     "verso": "Não. Para o STF, desacato é só o menosprezo grave e evidente. Criticar e reclamar é direito."
+    },
+    {
+     "id": "d.patrimonio-4",
+     "modulo": "direito:patrimonio",
+     "nivel": 1,
+     "frente": "Quando o grafite não é crime?",
+     "verso": "Quando valoriza o lugar e tem autorização do dono ou, em bem público, do órgão responsável."
+    }
+   ]
+  },
+  {
+   "id": "drogas",
+   "tipo": "dever",
+   "titulo": "Drogas, bebida e vape",
+   "pergunta": "O que mudou com a decisão do STF sobre a maconha, e o que continua proibido?",
+   "conferido": "2026-12-22",
+   "resumo": "O que é crime, o que deixou de ser e o que muita gente acha que pode, mas não pode.",
+   "leis": [
+    {
+     "id": "uso",
+     "nome": "Usar ou carregar droga para uso próprio",
+     "norma": "Lei 11.343/2006, art. 28, e STF, Tema 506",
+     "nova": "O STF mudou a regra da maconha em 2024",
+     "diz": "Ter droga para uso próprio não leva à prisão. As medidas são advertência, serviço à comunidade ou curso. Para a maconha, o STF decidiu em 2024 que até 40 gramas ou 6 plantas fêmeas para uso próprio não é crime, mas continua proibido, e a droga é apreendida.",
+     "porque": "A lei de 2006 quis separar quem usa de quem vende. Como não dizia a quantidade, a mesma porção virava uso para uns e tráfico para outros. O STF criou um número para diminuir essa injustiça.",
+     "exemplos": [
+      {
+       "caso": "A polícia acha 10 gramas de maconha com uma pessoa.",
+       "vale": "Em princípio, é uso. A droga fica apreendida, e não há ficha criminal por isso."
+      },
+      {
+       "caso": "Alguém tem 20 gramas, mas em pacotinhos, com balança e lista de nomes.",
+       "vale": "Pode ser tráfico. A quantidade é só um ponto de partida."
+      },
+      {
+       "caso": "A droga é cocaína.",
+       "vale": "A decisão do STF não vale para ela. Continua sendo crime, embora sem prisão para quem usa."
+      }
+     ],
+     "limites": "Descriminalizar não é liberar. Fumar em público e vender seguem proibidos, e o trabalho ou a escola podem ter regras próprias.",
+     "usar": [
+      "Se for parado, fique calmo. Você tem direito de ficar em silêncio e de ter defensor.",
+      "Quer parar ou ajudar alguém? O CAPS, do SUS, atende de graça e não chama a polícia."
+     ],
+     "fontes": [
+      "droga506"
+     ]
+    },
+    {
+     "id": "trafico",
+     "nome": "Vender, guardar ou levar para alguém",
+     "norma": "Lei 11.343/2006, art. 33",
+     "diz": "Tráfico dá de 5 a 15 anos de prisão e multa. Não é só vender: guardar, transportar, entregar ou dar também conta, mesmo de graça. Oferecer de vez em quando a um amigo, sem lucro e para usarem juntos, dá de 6 meses a 1 ano e multa.",
+     "porque": "A lei quis atingir toda a cadeia, e não só quem vende na ponta. Na prática, quem mais vai preso é jovem, pobre e com pouca droga, e isso é muito criticado.",
+     "exemplos": [
+      {
+       "caso": "Pagam R$ 100 para você levar um pacote “sem perguntar o que é”.",
+       "vale": "Se for droga, é tráfico. Não perguntar não livra: pode mostrar que você desconfiou."
+      },
+      {
+       "caso": "A pessoa guarda a droga do namorado em casa.",
+       "vale": "Guardar para outro também é tráfico."
+      }
+     ],
+     "limites": "Quem é réu primário, tem bons antecedentes e não faz parte de grupo criminoso pode ter a pena reduzida de um sexto a dois terços.",
+     "usar": [
+      "Não leve pacote, mochila ou mala dos outros.",
+      "Se for preso, peça a Defensoria Pública e não assine o que não leu."
+     ],
+     "fontes": [
+      "trafico"
+     ]
+    },
+    {
+     "id": "menor",
+     "nome": "Dar bebida, cigarro ou vape a menor de 18",
+     "norma": "ECA, art. 243, com a Lei 15.234/2025",
+     "nova": "Pena aumentada em 2025",
+     "diz": "Vender, servir ou dar bebida alcoólica, cigarro ou outro produto que vicia a menor de 18 anos é crime: de 2 a 4 anos e multa. Se o menor consumir, a pena sobe de um terço até a metade.",
+     "porque": "O cérebro ainda está se formando, e quem começa cedo tem mais chance de dependência. A lei põe a culpa no adulto, não no adolescente.",
+     "exemplos": [
+      {
+       "caso": "Você tem 19 anos e compra cerveja para um amigo de 16.",
+       "vale": "O crime é seu, mesmo que ele tenha pedido e pago."
+      },
+      {
+       "caso": "O tio serve vinho ao sobrinho de 15 anos no Natal.",
+       "vale": "A lei não abre exceção para festa de família."
+      }
+     ],
+     "limites": "O adolescente que bebe não comete crime. Quem responde é quem deu ou vendeu.",
+     "usar": [
+      "Na festa, não compre nem sirva para quem tem menos de 18.",
+      "Se alguém passar mal de tanto beber, ligue 192 e não deixe a pessoa sozinha."
+     ],
+     "fontes": [
+      "eca243"
+     ]
+    },
+    {
+     "id": "vape",
+     "nome": "Cigarro eletrônico",
+     "norma": "Resolução 855/2024 da Anvisa",
+     "diz": "Fabricar, importar, vender, guardar para venda, transportar e fazer propaganda de vape é proibido no Brasil. Isso vale também para refil e acessórios.",
+     "porque": "A Anvisa concluiu que ele faz mal, vicia e atrai jovens com sabor e aparência de brinquedo. Está proibido desde 2009, e a regra foi reforçada em 2024.",
+     "exemplos": [
+      {
+       "caso": "Alguém vende vape pelo Instagram.",
+       "vale": "É ilegal. A venda pode ser tratada como contrabando."
+      },
+      {
+       "caso": "A pessoa só fuma o seu, em casa.",
+       "vale": "Não há crime específico para o uso. Mas promotores alertam que comprar um produto contrabandeado pode ser visto como receptação."
+      }
+     ],
+     "limites": "A venda acontece à vista de todos, porque a fiscalização é fraca. Isso não torna o produto legal nem seguro: ninguém confere o que há dentro.",
+     "usar": [
+      "Quer parar de fumar? O SUS trata de graça. Pergunte no posto de saúde."
+     ],
+     "fontes": [
+      "vape"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "A maconha deveria ser legalizada no Brasil?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "A proibição não acabou com o uso, enriquece o crime e enche as prisões de jovens pobres. Com regra e imposto, daria para controlar e tratar."
+     },
+     {
+      "nome": "Não",
+      "texto": "Legalizar pode aumentar o consumo, sobretudo entre jovens, com risco para a saúde mental. O mercado ilegal pode continuar, vendendo mais barato."
+     }
+    ],
+    "pensar": "O que você precisaria saber sobre países que legalizaram antes de decidir?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "durkheim",
+     "desigualdade"
+    ],
+    "temas": [
+     "desigualdade",
+     "etica"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.drogas-1",
+     "modulo": "direito:drogas",
+     "nivel": 1,
+     "frente": "O que o STF decidiu sobre a maconha em 2024?",
+     "verso": "Até 40 gramas ou 6 plantas fêmeas para uso próprio deixou de ser crime. Continua proibido, e a droga é apreendida."
+    },
+    {
+     "id": "d.drogas-2",
+     "modulo": "direito:drogas",
+     "nivel": 1,
+     "frente": "Guardar droga para outra pessoa é o quê?",
+     "verso": "Tráfico, com pena de 5 a 15 anos. Não é preciso vender nem ganhar dinheiro."
+    },
+    {
+     "id": "d.drogas-3",
+     "modulo": "direito:drogas",
+     "nivel": 1,
+     "frente": "Quem responde quando um menor de 18 bebe: ele ou quem deu a bebida?",
+     "verso": "Quem deu ou vendeu. É crime, de 2 a 4 anos e multa."
+    },
+    {
+     "id": "d.drogas-4",
+     "modulo": "direito:drogas",
+     "nivel": 2,
+     "frente": "Por que 40 gramas é só um ponto de partida?",
+     "verso": "Porque outros sinais, como balança e porções separadas, podem mostrar tráfico mesmo com menos."
+    }
+   ]
+  },
+  {
+   "id": "transito",
+   "tipo": "dever",
+   "titulo": "Trânsito",
+   "pergunta": "O que muda quando você assume a direção?",
+   "conferido": "2026-12-22",
+   "resumo": "O que não pode antes, durante e depois de dirigir. Algumas coisas dão multa, outras são crime. Os valores são de 2026.",
+   "leis": [
+    {
+     "id": "habilitacao",
+     "nome": "Dirigir sem carteira ou emprestar o veículo",
+     "norma": "Código de Trânsito, arts. 162, 163, 309 e 310",
+     "nova": "Tirar a carteira mudou",
+     "diz": "Dirigir sem CNH dá multa de R$ 880,41, e o veículo fica retido. Se você põe alguém em perigo, vira crime: de 6 meses a 1 ano ou multa. Quem empresta o carro ou a moto para quem não tem carteira paga a mesma multa e também comete crime.",
+     "porque": "O veículo pesa muito e mata rápido. A prova existe para garantir um mínimo de preparo.",
+     "exemplos": [
+      {
+       "caso": "O pai deixa o filho de 17 dirigir no bairro.",
+       "vale": "O pai comete crime, mesmo que nada aconteça."
+      },
+      {
+       "caso": "Você quer tirar a primeira CNH e acha caro.",
+       "vale": "A autoescola deixou de ser obrigatória. O curso teórico é gratuito no aplicativo do governo, com no mínimo 2 horas de prática. As provas continuam."
+      }
+     ],
+     "limites": "A partir dos 18 anos. A prova teórica tem 30 questões, e é preciso acertar 20. Também se exige exame toxicológico.",
+     "usar": [
+      "Comece pelo aplicativo CNH do Brasil.",
+      "Pergunte no Detran do seu estado se há CNH social, que é gratuita para quem tem baixa renda."
+     ],
+     "fontes": [
+      "semcnh",
+      "cnhnova",
+      "crimestransito"
+     ]
+    },
+    {
+     "id": "alcool",
+     "nome": "Beber e dirigir",
+     "norma": "Código de Trânsito, arts. 165, 165-A e 306",
+     "nova": "Regra nova desde agosto de 2026",
+     "diz": "A multa é de R$ 2.934,70, com 12 meses sem dirigir, a partir de 0,05 mg no bafômetro. A partir de 0,34 mg, é crime, com pena de 6 meses a 3 anos. Recusar o teste dá a mesma multa.",
+     "porque": "O álcool tira o reflexo antes de a pessoa se sentir bêbada. Quem paga muitas vezes é outra pessoa, que não bebeu.",
+     "exemplos": [
+      {
+       "caso": "“Foi só uma latinha.”",
+       "vale": "Uma já pode passar de 0,05. Não existe dose segura."
+      },
+      {
+       "caso": "O motorista bebeu e matou alguém no acidente.",
+       "vale": "A pena vai de 5 a 8 anos de prisão."
+      },
+      {
+       "caso": "A pessoa se recusa a soprar, mas está visivelmente bêbada.",
+       "vale": "Além da multa, o agente pode provar o crime por vídeo, testemunhas e sinais."
+      }
+     ],
+     "limites": "Os números são os medidos no aparelho e já contam a margem de erro.",
+     "usar": [
+      "Combine antes quem volta dirigindo, ou use ônibus ou aplicativo.",
+      "Não entre no carro de quem bebeu. Segure a chave do amigo."
+     ],
+     "fontes": [
+      "leiseca",
+      "crimestransito"
+     ]
+    },
+    {
+     "id": "celular",
+     "nome": "Celular na mão",
+     "norma": "Código de Trânsito, art. 252",
+     "diz": "Segurar ou mexer no celular dirigindo é infração gravíssima: R$ 293,47 e 7 pontos na carteira. Vale também parado no semáforo.",
+     "porque": "Ler uma mensagem tira os olhos da rua por alguns segundos. A 60 km/h, o carro anda quase 17 metros por segundo.",
+     "exemplos": [
+      {
+       "caso": "O motorista responde no sinal vermelho.",
+       "vale": "Leva multa do mesmo jeito, porque ainda está no trânsito."
+      },
+      {
+       "caso": "O entregador confere o mapa na moto em movimento.",
+       "vale": "Segurar o aparelho é infração. O mapa deve ficar num suporte, já programado."
+      }
+     ],
+     "limites": "Com o carro estacionado e desligado, pode usar.",
+     "usar": [
+      "Programe o mapa antes de sair.",
+      "Ligue o modo “dirigindo”, que segura as mensagens."
+     ],
+     "fontes": [
+      "celular"
+     ]
+    },
+    {
+     "id": "racha",
+     "nome": "Racha, grau e fuga do acidente",
+     "norma": "Código de Trânsito, arts. 304, 305 e 308",
+     "diz": "Disputar corrida ou fazer manobra perigosa na rua é crime: de 6 meses a 3 anos. Com lesão grave, de 3 a 6. Com morte, de 5 a 10. Fugir do acidente ou não socorrer também é crime: de 6 meses a 1 ano ou multa.",
+     "porque": "A rua é de todos. Quem está no ponto de ônibus não aceitou participar da corrida.",
+     "exemplos": [
+      {
+       "caso": "O motociclista empina a moto numa avenida cheia.",
+       "vale": "Pode ser o mesmo crime do racha, por causa do perigo."
+      },
+      {
+       "caso": "Bateu, ficou com medo e foi embora.",
+       "vale": "Fugir cria mais um crime. Ficar e chamar o SAMU protege a vítima e também você."
+      }
+     ],
+     "limites": "Em pista fechada e autorizada, corrida e manobra são esporte.",
+     "usar": [
+      "Num acidente: pare, sinalize, ligue 192 ou 193 e espere.",
+      "Troque dados, tire fotos e registre a ocorrência."
+     ],
+     "fontes": [
+      "crimestransito"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "Facilitar a carteira de motorista foi bom?",
+    "lados": [
+     {
+      "nome": "Foi",
+      "texto": "A autoescola custava caro, e muita gente dirigia sem carteira. Baratear traz essas pessoas para dentro da regra, e as provas continuam."
+     },
+     {
+      "nome": "Foi arriscado",
+      "texto": "Com poucas horas de prática obrigatória, pode haver mais motoristas despreparados num país que já perde muita gente no trânsito."
+     }
+    ],
+    "pensar": "Que número mostraria, daqui a dois anos, quem tinha razão?",
+    "fontes": [
+     "cnhnova"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "evidencia"
+    ],
+    "temas": [
+     "urbanizacao",
+     "etica"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.transito-1",
+     "modulo": "direito:transito",
+     "nivel": 1,
+     "frente": "Emprestar a moto para quem não tem carteira dá só multa?",
+     "verso": "Não. Também é crime, de 6 meses a 1 ano ou multa, mesmo que nada aconteça."
+    },
+    {
+     "id": "d.transito-2",
+     "modulo": "direito:transito",
+     "nivel": 1,
+     "frente": "Quem recusa o bafômetro escapa da multa?",
+     "verso": "Não. A multa é a mesma, e o crime pode ser provado de outras formas."
+    },
+    {
+     "id": "d.transito-3",
+     "modulo": "direito:transito",
+     "nivel": 1,
+     "frente": "Pode mexer no celular com o carro parado no semáforo?",
+     "verso": "Não. É infração gravíssima, com 7 pontos. Só com o carro estacionado."
+    }
+   ]
+  },
+  {
+   "id": "consentimento",
+   "tipo": "dever",
+   "titulo": "Sexo e consentimento",
+   "pergunta": "Como saber que a outra pessoa realmente quer?",
+   "conferido": "2026-12-22",
+   "resumo": "Consentir é querer de verdade, com liberdade para dizer não a qualquer momento. Aqui estão os limites da lei e o que fazer se aconteceu com você.",
+   "leis": [
+    {
+     "id": "estupro",
+     "nome": "Forçar alguém",
+     "norma": "Código Penal, art. 213",
+     "diz": "Obrigar alguém, com violência ou ameaça grave, a qualquer ato sexual é estupro. Não precisa haver penetração. A pena é de 6 a 10 anos. Se a vítima tem de 14 a 17 anos, de 8 a 12.",
+     "porque": "O corpo é da própria pessoa. Durante séculos, a lei brasileira se preocupou mais com a “honra da família” do que com a vontade da mulher. Hoje, o que ela protege é a liberdade de cada um.",
+     "exemplos": [
+      {
+       "caso": "Os dois começaram, e um deles pede para parar.",
+       "vale": "Parar é obrigação. Quem força a partir dali pode responder por estupro."
+      },
+      {
+       "caso": "Aconteceu dentro do namoro ou do casamento.",
+       "vale": "É crime igual. Relação não é permissão permanente."
+      },
+      {
+       "caso": "A vítima é homem.",
+       "vale": "A lei protege qualquer pessoa."
+      }
+     ],
+     "limites": "A lei fala em violência ou ameaça grave, e muita gente defende que a falta de consentimento já bastasse. Um projeto que aumenta estas penas passou na Câmara em maio de 2026 e foi para o Senado.",
+     "usar": [
+      "Na dúvida, pergunte. Se a resposta não é um sim claro, pare.",
+      "Se aconteceu com você, a culpa não é sua. Vá a um hospital do SUS, de preferência em até 72 horas, para receber remédios que evitam doenças. O atendimento não depende de boletim de ocorrência.",
+      "Ligue 180, 190 em perigo, ou 188 se precisar conversar."
+     ],
+     "fontes": [
+      "estupro",
+      "estuproPl"
+     ]
+    },
+    {
+     "id": "vulneravel",
+     "nome": "Menor de 14 anos e quem não pode consentir",
+     "norma": "Código Penal, art. 217-A",
+     "nova": "Reforçada em dezembro de 2025 e março de 2026",
+     "diz": "Qualquer ato sexual com menor de 14 anos é crime, com pena de 10 a 18 anos, mesmo que a pessoa tenha dito sim. Também vale para quem não consegue entender ou reagir, como alguém desacordado ou muito bêbado.",
+     "porque": "Uma criança não tem como consentir em igualdade com alguém mais velho. A lei de 2026 deixou isso escrito porque alguns juízes ainda absolviam por causa de “namoro”.",
+     "exemplos": [
+      {
+       "caso": "Um jovem de 19 namora uma menina de 13, e a família aceita.",
+       "vale": "É crime. O sim dela, o da família e até uma gravidez não mudam isso."
+      },
+      {
+       "caso": "A pessoa bebeu tanto que apagou.",
+       "vale": "Quem não pode resistir não consente. É estupro de vulnerável."
+      }
+     ],
+     "limites": "De 14 anos em diante, a lei admite o consentimento, mas não se houver violência, ameaça, pagamento ou exploração.",
+     "usar": [
+      "Pergunte a idade. Na dúvida, não aconteça nada.",
+      "Se um amigo ou amiga está bêbado demais, leve para casa em segurança.",
+      "Suspeita de abuso de criança? Disque 100, de graça e sem dizer o nome."
+     ],
+     "fontes": [
+      "l15280",
+      "vulneravel"
+     ]
+    },
+    {
+     "id": "importunacao",
+     "nome": "Passar a mão, encostar, beijar à força",
+     "norma": "Código Penal, arts. 215-A e 216-A",
+     "diz": "Fazer um ato sexual contra alguém sem a permissão da pessoa é importunação sexual, com pena de 1 a 5 anos. Quando um chefe usa o cargo para conseguir favor sexual, é assédio sexual.",
+     "porque": "A lei é de 2018. Antes, casos no ônibus e no metrô acabavam em multa pequena, e o agressor saía no mesmo dia.",
+     "exemplos": [
+      {
+       "caso": "No ônibus cheio, um homem se esfrega em alguém.",
+       "vale": "É importunação sexual. Pode ser preso em flagrante."
+      },
+      {
+       "caso": "No Carnaval, alguém puxa outra pessoa e beija à força.",
+       "vale": "Também é crime. Festa não muda a regra."
+      },
+      {
+       "caso": "Você se aproxima, conversa, ouve um não e vai embora.",
+       "vale": "Isso é paquera, e pode. O limite é o não."
+      }
+     ],
+     "limites": "Se houve violência ou ameaça grave, o crime é outro e mais pesado.",
+     "usar": [
+      "Viu acontecer? Fique ao lado da vítima, chame o motorista ou o segurança e ligue 190.",
+      "Anote hora, linha e lugar. As câmeras podem ajudar, mas o vídeo costuma ser apagado em poucos dias."
+     ],
+     "fontes": [
+      "importunacao"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "A escola deveria ensinar sobre consentimento?",
+    "lados": [
+     {
+      "nome": "Deveria",
+      "texto": "Boa parte dos abusos acontece dentro de casa. A escola pode ser o único lugar em que a criança aprende que aquilo é errado e a quem contar."
+     },
+     {
+      "nome": "Com cuidado",
+      "texto": "É um assunto de família e de valores. Quem critica quer saber o que será ensinado, em que idade, e poder participar."
+     }
+    ],
+    "pensar": "Com que idade e de que jeito você gostaria de ter aprendido isso?",
+    "fontes": []
+   },
+   "ligacoes": {
+    "aulas": [
+     "direitos-humanos",
+     "lelia-gonzalez"
+    ],
+    "temas": [
+     "etica",
+     "cidadania"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.consentimento-1",
+     "modulo": "direito:consentimento",
+     "nivel": 1,
+     "frente": "Alguém de 13 anos pode consentir com um ato sexual?",
+     "verso": "Não. Para a lei, menor de 14 nunca consente, mesmo que diga sim, namore ou a família aceite."
+    },
+    {
+     "id": "d.consentimento-2",
+     "modulo": "direito:consentimento",
+     "nivel": 1,
+     "frente": "É possível mudar de ideia no meio?",
+     "verso": "Sim, a qualquer momento. Quem força depois do não pode responder por estupro."
+    },
+    {
+     "id": "d.consentimento-3",
+     "modulo": "direito:consentimento",
+     "nivel": 2,
+     "frente": "Qual a diferença entre importunação e assédio sexual?",
+     "verso": "Importunação é o ato sexual sem permissão, feito por qualquer pessoa. No assédio, quem faz usa o cargo de chefe para conseguir vantagem sexual."
+    }
+   ]
+  },
+  {
+   "id": "deveres",
+   "tipo": "dever",
+   "titulo": "Deveres de quem fez 18 anos",
+   "pergunta": "O que passa a ser obrigação sua quando você vira adulto?",
+   "conferido": "2026-12-22",
+   "resumo": "O que muda aos 18 anos: responder como adulto, o serviço militar, o imposto e o júri. O voto está em outro tema, o de participar da política.",
+   "leis": [
+    {
+     "id": "maioridade",
+     "nome": "Responder como adulto, e não saber a lei não livra",
+     "norma": "Constituição, art. 228, e Código Penal, arts. 21 e 27",
+     "nova": "Uma proposta quer mudar a idade para 16 anos",
+     "diz": "A partir dos 18 anos, quem comete crime é julgado como adulto. Dos 12 aos 17, responde pelo ECA, com medidas que vão da advertência à internação de até 3 anos. E ninguém pode se livrar dizendo “eu não sabia que era crime”.",
+     "porque": "A lei considera que o adolescente ainda está se formando. Já a regra de que todos devem conhecer a lei existe porque, sem ela, bastaria dizer que não sabia. É dura num país onde a escola quase não ensina leis.",
+     "exemplos": [
+      {
+       "caso": "Um jovem de 17 comete um roubo um dia antes do aniversário.",
+       "vale": "Vale a idade do dia do ato. Ele responde pelo ECA."
+      },
+      {
+       "caso": "Alguém fez algo proibido sem ter como saber que era.",
+       "vale": "Se o erro era mesmo inevitável, o juiz pode não punir. Se dava para saber, no máximo diminui a pena."
+      }
+     ],
+     "limites": "Em 8 de dezembro de 2026, uma comissão da Câmara aprovou a proposta de baixar a idade penal para 16 anos. Ainda faltava votar duas vezes no plenário da Câmara e duas no Senado, então a regra dos 18 continuava valendo quando esta página foi conferida.",
+     "usar": [
+      "Na dúvida se algo pode, procure a lei antes, aqui ou no site do Planalto."
+     ],
+     "fontes": [
+      "cf",
+      "cp",
+      "maioridade",
+      "infracional"
+     ]
+    },
+    {
+     "id": "alistamento",
+     "nome": "Alistamento militar",
+     "norma": "Constituição, art. 143, e Lei 4.375/1964",
+     "diz": "Todo homem brasileiro deve se alistar no ano em que faz 18 anos. A partir de 1º de janeiro do ano em que faz 19, quem não se alistou está em débito, e isso vai até o ano dos 45. As mulheres não são obrigadas.",
+     "porque": "O país mantém uma reserva de pessoas que pode chamar para a defesa. A maioria se alista e é dispensada.",
+     "exemplos": [
+      {
+       "caso": "Um rapaz de 19 anos nunca se alistou.",
+       "vale": "Ele não consegue tirar passaporte, assumir vaga de concurso nem se matricular em alguns lugares. Resolve na Junta Militar, com uma multa pequena."
+      },
+      {
+       "caso": "A pessoa tem uma convicção religiosa ou filosófica contra as armas.",
+       "vale": "Pode pedir para fazer um serviço alternativo. É a objeção de consciência, garantida na Constituição."
+      }
+     ],
+     "limites": "Atrasar o alistamento não é crime. Já ser convocado e não aparecer é, com pena de 3 meses a 1 ano.",
+     "usar": [
+      "Passou do prazo? Vá em pessoa à Junta Militar da sua cidade, com identidade, CPF e comprovante de endereço.",
+      "Guarde o certificado. Ele é pedido em concurso, passaporte e emprego público."
+     ],
+     "fontes": [
+      "alistamento",
+      "cf"
+     ]
+    },
+    {
+     "id": "imposto",
+     "nome": "Imposto de renda",
+     "norma": "Lei 15.270/2025 e regras da Receita Federal",
+     "nova": "Quem ganha até R$ 5 mil por mês não paga desde janeiro de 2026",
+     "diz": "Quem ganha até R$ 5 mil por mês não paga imposto de renda. De R$ 5.000,01 a R$ 7.350, paga com desconto. Declarar é outra coisa: a Receita diz a cada ano quem precisa entregar.",
+     "porque": "O imposto paga o SUS, a escola e as estradas. A mudança quis aliviar quem ganha menos, já que o pobre também paga imposto em cada compra.",
+     "exemplos": [
+      {
+       "caso": "Você tem o primeiro emprego e ganha R$ 2.200.",
+       "vale": "Não paga imposto de renda. O INSS continua sendo descontado do salário."
+      },
+      {
+       "caso": "A pessoa ganha R$ 4.500, mas vendeu um imóvel ou teve outra renda.",
+       "vale": "Pode não pagar e mesmo assim precisar declarar. Convém conferir a lista da Receita."
+      }
+     ],
+     "limites": "As regras da declaração de 2027 ainda não tinham saído quando esta página foi conferida. Mentir na declaração gera multa e pode virar crime.",
+     "usar": [
+      "Guarde os informes de renda, que o trabalho e o banco entregam até o fim de fevereiro.",
+      "Declare pelo site ou aplicativo da Receita, de graça.",
+      "Muitas faculdades têm um núcleo que ajuda de graça, o NAF."
+     ],
+     "fontes": [
+      "ir"
+     ]
+    },
+    {
+     "id": "juri",
+     "nome": "Ser jurado",
+     "norma": "Constituição, art. 5º, XXXVIII, e Código de Processo Penal",
+     "diz": "Pessoas comuns julgam os crimes intencionais contra a vida, como o homicídio. Para cada julgamento, 25 são chamadas e 7 decidem. Quem é maior de 18 anos pode ser jurado, sem precisar entender de leis.",
+     "porque": "A ideia é que a morte de alguém fere a comunidade, e por isso a própria comunidade julga.",
+     "exemplos": [
+      {
+       "caso": "Você recebe uma carta do fórum chamando para o júri.",
+       "vale": "É obrigatório ir. O trabalho não pode descontar o dia."
+      },
+      {
+       "caso": "Você conhece o réu ou a vítima.",
+       "vale": "Avise o juiz. Quem tem ligação com o caso não pode julgar."
+      }
+     ],
+     "limites": "Faltar sem motivo pode dar multa. Acima dos 70 anos, a pessoa pode pedir dispensa.",
+     "usar": [
+      "Quer ver como é? Os julgamentos em geral são abertos ao público. Pergunte no fórum da sua cidade."
+     ],
+     "fontes": [
+      "juri",
+      "cf"
+     ]
+    }
+   ],
+   "debate": {
+    "pergunta": "A idade penal deveria baixar para 16 anos?",
+    "lados": [
+     {
+      "nome": "Sim",
+      "texto": "Quem tem 16 já pode votar e sabe o que faz. Para quem defende, três anos de internação é pouco diante de um crime grave, e a impunidade atrai o adolescente para o crime."
+     },
+     {
+      "nome": "Não",
+      "texto": "O adolescente já é punido pelo ECA. Colocá-lo na prisão de adultos o aproxima das facções. E muitos juristas dizem que a idade de 18 é cláusula pétrea, que nem emenda pode mudar."
+     }
+    ],
+    "pensar": "Se a proposta for a votação, o que você diria ao deputado que elegeu?",
+    "fontes": [
+     "maioridade"
+    ]
+   },
+   "ligacoes": {
+    "aulas": [
+     "constituicao-1988",
+     "cidadania-movimentos"
+    ],
+    "temas": [
+     "cidadania",
+     "politica-filo"
+    ]
+   },
+   "cartoes": [
+    {
+     "id": "d.deveres-1",
+     "modulo": "direito:deveres",
+     "nivel": 1,
+     "frente": "Dizer “eu não sabia que era crime” livra a pessoa?",
+     "verso": "Em regra, não. Só se o erro era mesmo inevitável."
+    },
+    {
+     "id": "d.deveres-2",
+     "modulo": "direito:deveres",
+     "nivel": 1,
+     "frente": "Com que idade se responde a um crime como adulto no Brasil?",
+     "verso": "Aos 18 anos. Dos 12 aos 17, vale o ECA. Uma proposta para baixar a 16 estava na Câmara em dezembro de 2026."
+    },
+    {
+     "id": "d.deveres-3",
+     "modulo": "direito:deveres",
+     "nivel": 1,
+     "frente": "Até quanto por mês não se paga imposto de renda desde 2026?",
+     "verso": "Até R$ 5 mil. De R$ 5.000,01 a R$ 7.350 há desconto."
+    },
+    {
+     "id": "d.deveres-4",
+     "modulo": "direito:deveres",
+     "nivel": 1,
+     "frente": "O que o tribunal do júri julga, e quem decide?",
+     "verso": "Os crimes intencionais contra a vida. Quem decide são 7 jurados, pessoas comuns."
+    }
+   ]
+  }
+ ],
+ "poderes": {
+  "conferido": "2026-12-22",
+  "cargos": [
+   {
+    "id": "presidente",
+    "nome": "Presidente da República",
+    "nivel": "País",
+    "poder": "Executivo",
+    "chega": "Voto direto. Precisa de mais da metade dos votos válidos; se ninguém consegue, há 2º turno.",
+    "tempo": "4 anos, com uma reeleição seguida.",
+    "faz": [
+     "Governa o país e escolhe os ministros de Estado",
+     "Sanciona ou veta as leis aprovadas pelo Congresso",
+     "Propõe o orçamento e edita medidas provisórias",
+     "Comanda as Forças Armadas e representa o Brasil lá fora",
+     "Indica ministros do STF, que o Senado aprova ou não"
+    ],
+    "naoFaz": "Não faz lei sozinho, não manda no Congresso nem nos juízes e não comanda a polícia do seu estado.",
+    "recente": "O próximo mandato começa em 5 de janeiro de 2027, e não mais no dia 1º. Uma proposta para acabar com a reeleição está no Senado, mas a votação deve ficar para 2027.",
+    "fontes": [
+     "cf",
+     "cargos",
+     "reeleicao"
+    ]
+   },
+   {
+    "id": "ministro-estado",
+    "nome": "Ministro de Estado",
+    "nivel": "País",
+    "poder": "Executivo",
+    "chega": "O presidente escolhe. Não há voto nem concurso.",
+    "tempo": "Até o presidente trocar.",
+    "faz": [
+     "Cuida de uma área, como Saúde, Educação ou Fazenda",
+     "Assina portarias que dizem como cumprir as leis",
+     "Pode ser chamado pelo Congresso para dar explicações"
+    ],
+    "naoFaz": "Não julga ninguém. Quem julga é o ministro do STF ou de outro tribunal, que é outro cargo com o mesmo nome.",
+    "fontes": [
+     "cf"
+    ]
+   },
+   {
+    "id": "deputado-federal",
+    "nome": "Deputado federal",
+    "nivel": "País",
+    "poder": "Legislativo",
+    "chega": "Voto direto, no sistema proporcional: o seu voto também conta para o partido.",
+    "tempo": "4 anos, sem limite de reeleição.",
+    "faz": [
+     "Propõe e vota as leis do país",
+     "Vota o orçamento e apresenta emendas",
+     "Fiscaliza o governo e pode criar CPI",
+     "Autoriza, com 2/3 da Câmara, abrir processo contra o presidente"
+    ],
+    "naoFaz": "Não constrói escola nem asfalta rua. Pode mandar dinheiro por emenda, mas quem executa é o governo ou a prefeitura.",
+    "recente": "São 513 no país. Cada estado tem de 8 a 70.",
+    "fontes": [
+     "cf",
+     "cargos"
+    ]
+   },
+   {
+    "id": "senador",
+    "nome": "Senador",
+    "nivel": "País",
+    "poder": "Legislativo",
+    "chega": "Voto direto: ganha o mais votado no estado.",
+    "tempo": "8 anos.",
+    "faz": [
+     "Propõe e vota as leis do país, junto com a Câmara",
+     "Aprova ou recusa quem o presidente indica para o STF e o Banco Central",
+     "Julga o presidente e os ministros do STF por crime de responsabilidade",
+     "Autoriza empréstimos externos de estados e municípios"
+    ],
+    "naoFaz": "Não governa o estado. Ele representa o estado em Brasília.",
+    "recente": "São 81: três por estado e três pelo Distrito Federal.",
+    "fontes": [
+     "senado",
+     "cargos"
+    ]
+   },
+   {
+    "id": "governador",
+    "nome": "Governador",
+    "nivel": "Estado",
+    "poder": "Executivo",
+    "chega": "Voto direto, com 2º turno se preciso.",
+    "tempo": "4 anos, com uma reeleição seguida.",
+    "faz": [
+     "Comanda as polícias Militar, Civil e Penal do estado",
+     "Cuida da maior parte das escolas de ensino médio",
+     "Mantém hospitais estaduais e estradas estaduais",
+     "Sanciona ou veta as leis do estado"
+    ],
+    "naoFaz": "Não muda o Código Penal: crime e pena são assunto de lei federal.",
+    "recente": "Os próximos tomam posse em 6 de janeiro de 2027.",
+    "fontes": [
+     "cf",
+     "cargos"
+    ]
+   },
+   {
+    "id": "deputado-estadual",
+    "nome": "Deputado estadual",
+    "nivel": "Estado",
+    "poder": "Legislativo",
+    "chega": "Voto direto, no sistema proporcional.",
+    "tempo": "4 anos, sem limite de reeleição.",
+    "faz": [
+     "Faz as leis do estado",
+     "Vota o orçamento do estado",
+     "Fiscaliza o governador"
+    ],
+    "naoFaz": "Não vota as leis do país.",
+    "fontes": [
+     "cf",
+     "cargos"
+    ]
+   },
+   {
+    "id": "prefeito",
+    "nome": "Prefeito",
+    "nivel": "Cidade",
+    "poder": "Executivo",
+    "chega": "Voto direto. Só há 2º turno em cidades com mais de 200 mil eleitores.",
+    "tempo": "4 anos, com uma reeleição seguida.",
+    "faz": [
+     "Cuida de creches e do ensino fundamental",
+     "Mantém os postos de saúde",
+     "Cuida de rua, lixo, iluminação e ônibus da cidade",
+     "Decide o uso do solo: o que pode ser construído e onde"
+    ],
+    "naoFaz": "Não comanda a Polícia Militar. Pode ter guarda municipal.",
+    "recente": "A Emenda 142, de dezembro de 2026, permite polícia municipal, mas com exigências e aval do estado. Ela não é criada sozinha.",
+    "fontes": [
+     "cf",
+     "ec142"
+    ]
+   },
+   {
+    "id": "vereador",
+    "nome": "Vereador",
+    "nivel": "Cidade",
+    "poder": "Legislativo",
+    "chega": "Voto direto, no sistema proporcional.",
+    "tempo": "4 anos, sem limite de reeleição.",
+    "faz": [
+     "Faz as leis da cidade",
+     "Vota o orçamento da cidade",
+     "Fiscaliza o prefeito"
+    ],
+    "naoFaz": "Não tapa buraco nem marca consulta. O trabalho dele é cobrar quem faz.",
+    "recente": "É o único cargo que aceita candidatos de 18 anos. A próxima eleição é em 2028.",
+    "fontes": [
+     "cf"
+    ]
+   },
+   {
+    "id": "stf",
+    "nome": "Ministro do STF",
+    "nivel": "Justiça e controle",
+    "poder": "Judiciário",
+    "chega": "O presidente indica alguém com mais de 35 e menos de 70 anos, e o Senado aprova por maioria absoluta.",
+    "tempo": "Até se aposentar, no máximo aos 75 anos. São 11.",
+    "faz": [
+     "Diz se uma lei respeita ou não a Constituição",
+     "Julga o presidente, deputados e senadores por crimes comuns",
+     "Dá a última palavra sobre os direitos da Constituição"
+    ],
+    "naoFaz": "Não cria leis e não pode agir em tudo por conta própria: em regra, precisa ser provocado.",
+    "debate": "Há críticas de que o STF decide coisas que caberiam ao Congresso, e as decisões tomadas por um único ministro são muito questionadas. Quem defende responde que ele age quando a lei fere direitos ou quando o Congresso se omite. Há propostas de mandato fixo, ainda não aprovadas.",
+    "fontes": [
+     "cf",
+     "stf"
+    ]
+   },
+   {
+    "id": "juiz",
+    "nome": "Juízes e tribunais",
+    "nivel": "Justiça e controle",
+    "poder": "Judiciário",
+    "chega": "O juiz entra por concurso público.",
+    "tempo": "Cargo vitalício, até a aposentadoria.",
+    "faz": [
+     "Decide conflitos aplicando a lei ao caso",
+     "Autoriza prisão e entrada em casa",
+     "Garante um direito negado, até contra o governo"
+    ],
+    "naoFaz": "Não investiga no lugar da polícia nem acusa no lugar do Ministério Público.",
+    "recente": "Não concorda com a decisão? Quase sempre dá para recorrer a um tribunal acima.",
+    "fontes": [
+     "cf"
+    ]
+   },
+   {
+    "id": "justica-eleitoral",
+    "nome": "Justiça Eleitoral (TSE e TREs)",
+    "nivel": "Justiça e controle",
+    "poder": "Judiciário",
+    "chega": "É formada por juízes de outros tribunais e por advogados.",
+    "tempo": "2 anos, com uma renovação.",
+    "faz": [
+     "Organiza a eleição e apura os votos",
+     "Cuida do seu título de eleitor",
+     "Julga abuso, compra de voto e registro de candidatos"
+    ],
+    "naoFaz": "Não escolhe quem ganha: conta os votos e julga as regras.",
+    "fontes": [
+     "cf",
+     "tse"
+    ]
+   },
+   {
+    "id": "mp",
+    "nome": "Ministério Público",
+    "nivel": "Justiça e controle",
+    "poder": "Independente",
+    "chega": "Promotores e procuradores entram por concurso. O procurador-geral da República é indicado pelo presidente e aprovado pelo Senado.",
+    "tempo": "Cargo vitalício, até a aposentadoria.",
+    "faz": [
+     "Acusa na Justiça quem cometeu crime",
+     "Defende direitos de todos, como escola, saúde e meio ambiente",
+     "Fiscaliza a polícia"
+    ],
+    "naoFaz": "Não é o seu advogado. Para um caso só seu, procure a Defensoria.",
+    "fontes": [
+     "cf"
+    ]
+   },
+   {
+    "id": "defensoria",
+    "nome": "Defensoria Pública",
+    "nivel": "Justiça e controle",
+    "poder": "Independente",
+    "chega": "Defensores entram por concurso.",
+    "tempo": "Cargo permanente.",
+    "faz": [
+     "Dá advogado de graça a quem não pode pagar",
+     "Atende casos de família, moradia, saúde, consumo e crime",
+     "Entra com ações por grupos inteiros"
+    ],
+    "naoFaz": "Não atende em todas as cidades, e cada estado tem o seu limite de renda.",
+    "fontes": [
+     "cf"
+    ]
+   },
+   {
+    "id": "tcu",
+    "nome": "Tribunal de Contas",
+    "nivel": "Justiça e controle",
+    "poder": "Ajuda o Legislativo",
+    "chega": "Na União são 9 ministros: um terço é escolhido pelo presidente, com aprovação do Senado, e dois terços pelo Congresso.",
+    "tempo": "Até a aposentadoria.",
+    "faz": [
+     "Confere como o dinheiro público foi gasto",
+     "Aplica multa e cobra a devolução",
+     "Dá parecer sobre as contas do governo"
+    ],
+    "naoFaz": "Não prende ninguém. Apesar do nome, não faz parte do Judiciário.",
+    "fontes": [
+     "cf"
+    ]
+   }
+  ],
+  "quem": [
+   {
+    "situacao": "O poste da sua rua está apagado há um mês.",
+    "opcoes": [
+     "prefeito",
+     "governador",
+     "senador"
+    ],
+    "certa": "prefeito",
+    "porque": "Iluminação da rua é serviço local, da cidade. O vereador pode cobrar o prefeito por você."
+   },
+   {
+    "situacao": "Falta professor na sua escola estadual de ensino médio.",
+    "opcoes": [
+     "prefeito",
+     "governador",
+     "presidente"
+    ],
+    "certa": "governador",
+    "porque": "A escola é da rede estadual, então quem contrata é o governo do estado."
+   },
+   {
+    "situacao": "Um policial militar tratou você com violência.",
+    "opcoes": [
+     "mp",
+     "prefeito",
+     "senador"
+    ],
+    "certa": "mp",
+    "porque": "O Ministério Público fiscaliza a polícia. Você também pode procurar a corregedoria, a ouvidoria e a Defensoria."
+   },
+   {
+    "situacao": "Você quer que uma pena do Código Penal mude.",
+    "opcoes": [
+     "governador",
+     "deputado-federal",
+     "stf"
+    ],
+    "certa": "deputado-federal",
+    "porque": "Só lei federal trata de crime e pena. Quem vota são os deputados federais e os senadores."
+   },
+   {
+    "situacao": "O presidente indicou um nome para o STF. Quem pode dizer não?",
+    "opcoes": [
+     "deputado-federal",
+     "senador",
+     "governador"
+    ],
+    "certa": "senador",
+    "porque": "A aprovação é só do Senado, por maioria absoluta."
+   },
+   {
+    "situacao": "Uma lei nova parece ferir a Constituição. Quem decide se ela cai?",
+    "opcoes": [
+     "presidente",
+     "stf",
+     "ministro-estado"
+    ],
+    "certa": "stf",
+    "porque": "O STF guarda a Constituição. Alguém autorizado precisa levar o caso até ele."
+   },
+   {
+    "situacao": "Você precisa de um advogado e não pode pagar.",
+    "opcoes": [
+     "defensoria",
+     "mp",
+     "juiz"
+    ],
+    "certa": "defensoria",
+    "porque": "A Defensoria é o advogado gratuito de quem não pode pagar. O Ministério Público defende a sociedade, não um caso só seu."
+   },
+   {
+    "situacao": "O posto de saúde do bairro está sem médico.",
+    "opcoes": [
+     "prefeito",
+     "deputado-estadual",
+     "stf"
+    ],
+    "certa": "prefeito",
+    "porque": "O posto costuma ser da prefeitura. O dinheiro do SUS vem dos três: União, estado e cidade."
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "d.poderes-1",
+    "modulo": "direito:poderes",
+    "nivel": 2,
+    "frente": "Qual a diferença entre um ministro de Estado e um ministro do STF?",
+    "verso": "O ministro de Estado ajuda o presidente a governar uma área e sai quando ele quiser. O ministro do STF é juiz: julga se leis e atos respeitam a Constituição e fica até a aposentadoria."
+   },
+   {
+    "id": "d.poderes-2",
+    "modulo": "direito:poderes",
+    "nivel": 1,
+    "frente": "Cite duas coisas que só o Senado faz.",
+    "verso": "Aprovar ou recusar indicados para o STF, e julgar o presidente e ministros do STF por crime de responsabilidade."
+   },
+   {
+    "id": "d.poderes-3",
+    "modulo": "direito:poderes",
+    "nivel": 1,
+    "frente": "Quem comanda a Polícia Militar?",
+    "verso": "O governador do estado."
+   },
+   {
+    "id": "d.poderes-4",
+    "modulo": "direito:poderes",
+    "nivel": 1,
+    "frente": "Quais são as duas funções principais de um vereador ou deputado?",
+    "verso": "Fazer leis e fiscalizar o governo (prefeito, governador ou presidente)."
+   },
+   {
+    "id": "d.poderes-5",
+    "modulo": "direito:poderes",
+    "nivel": 2,
+    "frente": "Quando procurar a Defensoria e quando procurar o Ministério Público?",
+    "verso": "Defensoria: caso seu, quando você não pode pagar advogado. Ministério Público: crime, ou problema que atinge muita gente, como falta de vaga em escola."
+   }
+  ]
+ },
+ "comoFunciona": {
+  "conferido": "2026-12-22",
+  "piramide": [
+   {
+    "nome": "Constituição",
+    "texto": "A lei mais alta. Diz quem pode fazer o quê e quais são os seus direitos básicos. Nenhuma outra regra pode ir contra ela."
+   },
+   {
+    "nome": "Emenda à Constituição",
+    "texto": "Muda um pedaço da Constituição. Precisa de 3/5 dos votos, em dois turnos, na Câmara e no Senado. O presidente não sanciona nem veta."
+   },
+   {
+    "nome": "Leis",
+    "texto": "Feitas pelo Congresso, pelas assembleias dos estados ou pelas câmaras municipais, cada uma nos seus assuntos. A lei complementar exige maioria absoluta; a ordinária, maioria dos presentes."
+   },
+   {
+    "nome": "Medida provisória",
+    "texto": "O presidente edita e ela já vale como lei, em casos de relevância e urgência. Dura 60 dias, prorrogáveis por mais 60. Se o Congresso não aprovar, perde a validade."
+   },
+   {
+    "nome": "Decretos e portarias",
+    "texto": "Explicam como cumprir uma lei. Não podem criar obrigação que a lei não criou."
+   }
+  ],
+  "caminho": [
+   {
+    "passo": "Alguém propõe",
+    "texto": "Deputados, senadores, comissões, o presidente, tribunais, o procurador-geral ou o povo, com assinaturas.",
+    "exemplo": "Em 2023 foi apresentado o PL 4.088, para pôr educação política na escola."
+   },
+   {
+    "passo": "As comissões analisam",
+    "texto": "Elas veem se o projeto respeita a Constituição e se é bom no mérito. Muitos projetos param aqui.",
+    "exemplo": "Cada comissão tem um relator, que escreve um parecer a favor ou contra."
+   },
+   {
+    "passo": "Uma casa vota e a outra revisa",
+    "texto": "O projeto passa pela Câmara e pelo Senado. Se a segunda casa muda o texto, a mudança volta para a primeira.",
+    "exemplo": "O PL 4.088 foi aprovado no Senado em junho de 2026."
+   },
+   {
+    "passo": "O presidente sanciona ou veta",
+    "texto": "Ele tem 15 dias úteis. Se ficar calado, a lei está sancionada. O veto pode ser de tudo ou de uma parte.",
+    "exemplo": "O projeto foi sancionado sem vetos."
+   },
+   {
+    "passo": "O Congresso pode derrubar o veto",
+    "texto": "Precisa da maioria absoluta dos deputados e dos senadores. A última palavra sobre o texto é do Congresso.",
+    "exemplo": "Aqui não houve veto para derrubar."
+   },
+   {
+    "passo": "A lei é publicada e começa a valer",
+    "texto": "Ela sai no Diário Oficial. Pode valer na hora ou depois de um prazo escrito na própria lei.",
+    "exemplo": "A Lei 15.468 saiu em 14 de julho de 2026. Já a lei da nova licença-paternidade saiu em abril de 2026 e só vale a partir de janeiro de 2027."
+   },
+   {
+    "passo": "A Justiça pode ser chamada",
+    "texto": "Se a lei ferir a Constituição, o STF pode derrubá-la, mas só quando alguém autorizado entra com uma ação ou um processo chega até lá.",
+    "exemplo": "Partidos, a OAB e o procurador-geral estão entre os que podem pedir isso."
+   }
+  ],
+  "ler": [
+   {
+    "nome": "Artigo (art.)",
+    "texto": "A unidade da lei. “Art. 5º” é o artigo quinto."
+   },
+   {
+    "nome": "Caput",
+    "texto": "A frase principal do artigo, antes das divisões."
+   },
+   {
+    "nome": "Parágrafo (§)",
+    "texto": "Completa o caput ou traz uma exceção. Leia sempre: a exceção costuma estar aqui."
+   },
+   {
+    "nome": "Inciso (I, II, III)",
+    "texto": "Item de uma lista, em número romano. O direito de ficar calado está no art. 5º, inciso LXIII (63)."
+   },
+   {
+    "nome": "Alínea (a, b, c)",
+    "texto": "Divisão de um inciso, em letras."
+   },
+   {
+    "nome": "“Na forma da lei”",
+    "texto": "Aviso de que outra lei detalha aquele direito. Procure qual é."
+   }
+  ],
+  "regras": [
+   {
+    "nome": "Só a lei obriga",
+    "texto": "Ninguém é obrigado a fazer ou deixar de fazer algo senão por causa da lei (art. 5º, II). Já o governo só pode fazer o que a lei autoriza."
+   },
+   {
+    "nome": "Não há crime sem lei anterior",
+    "texto": "Se algo virou crime hoje, quem fez ontem não pode ser punido (art. 5º, XXXIX e XL). Mas uma lei penal mais leve volta para beneficiar quem já foi condenado."
+   },
+   {
+    "nome": "Alguns direitos não podem ser abolidos",
+    "texto": "Voto direto e secreto, separação dos poderes, federação e direitos individuais são cláusulas pétreas: nem uma emenda pode acabar com eles (art. 60, § 4º)."
+   },
+   {
+    "nome": "Lei escrita não é lei cumprida",
+    "texto": "Ter o direito é o começo. Para ele valer, é preciso serviço funcionando, fiscalização e gente que saiba cobrar."
+   }
+  ],
+  "escola": {
+   "titulo": "A escola devia ter ensinado isso?",
+   "texto": [
+    "Sim, em parte já devia. A LDB, a lei geral da educação, manda estudar a “realidade social e política, especialmente do Brasil”. O que a sua experiência mostra é a distância entre a lei e a sala de aula. Para saber se é assim na maioria das escolas públicas, seria preciso uma pesquisa, porque uma experiência sozinha não prova o geral.",
+    "E isso mudou depois que você saiu. A Lei 15.468, publicada em 14 de julho de 2026, tornou educação política e direitos da cidadania conteúdo obrigatório da educação básica. Falta ver como cada escola vai cumprir."
+   ],
+   "debate": "Quem defende diz que sem isso o voto fica no escuro e o mais pobre perde mais. Quem critica teme aula com lado político, ou mais um conteúdo sem professor preparado e sem tempo no horário.",
+   "fontes": [
+    "edupol",
+    "ldb"
+   ]
+  },
+  "fontes": [
+   "cf",
+   "processo",
+   "edupol",
+   "paternidade"
+  ],
+  "cartoes": [
+   {
+    "id": "d.leis-1",
+    "modulo": "direito:leis",
+    "nivel": 1,
+    "frente": "O que acontece com uma lei que vai contra a Constituição?",
+    "verso": "O STF pode declará-la inconstitucional, e ela deixa de valer. A Constituição está acima de todas as outras regras."
+   },
+   {
+    "id": "d.leis-2",
+    "modulo": "direito:leis",
+    "nivel": 2,
+    "frente": "Qual a diferença entre uma emenda à Constituição e uma lei comum?",
+    "verso": "A emenda muda a Constituição: exige 3/5 dos votos, em dois turnos, nas duas casas, e não passa pela sanção do presidente. A lei comum exige menos votos e vai para sanção ou veto."
+   },
+   {
+    "id": "d.leis-3",
+    "modulo": "direito:leis",
+    "nivel": 2,
+    "frente": "O presidente vetou um projeto. Acabou?",
+    "verso": "Não. O Congresso pode derrubar o veto com a maioria absoluta dos deputados e dos senadores."
+   },
+   {
+    "id": "d.leis-4",
+    "modulo": "direito:leis",
+    "nivel": 1,
+    "frente": "O que é uma cláusula pétrea?",
+    "verso": "Uma parte da Constituição que nem uma emenda pode abolir: federação, voto direto e secreto, separação dos poderes e direitos individuais."
+   }
+  ]
+ },
+ "judiciario": {
+  "conferido": "2026-12-22",
+  "tipos": [
+   {
+    "nome": "Causa civil",
+    "texto": "Uma pessoa contra outra, ou contra uma empresa ou o governo: dívida, aluguel, divórcio, indenização. Quem perde paga ou cumpre algo. Só a dívida de pensão pode levar à prisão."
+   },
+   {
+    "nome": "Causa criminal",
+    "texto": "O Estado contra quem é acusado de um crime. Quem perde pode receber multa, serviço à comunidade ou prisão. Na dúvida, o acusado deve ser absolvido."
+   },
+   {
+    "nome": "As duas ao mesmo tempo",
+    "texto": "Um motorista bêbado que atropela alguém pode ser condenado na área criminal e ainda ter de pagar indenização na civil."
+   }
+  ],
+  "ramos": [
+   {
+    "nome": "Justiça Estadual",
+    "texto": "A que mais aparece na vida das pessoas: família, aluguel, consumo, heranças e a maioria dos crimes."
+   },
+   {
+    "nome": "Justiça Federal",
+    "texto": "Causas com a União, como o INSS e a Caixa, e crimes federais."
+   },
+   {
+    "nome": "Justiça do Trabalho",
+    "texto": "Brigas entre trabalhador e patrão."
+   },
+   {
+    "nome": "Justiça Eleitoral",
+    "texto": "Organiza as eleições e julga o que acontece nelas."
+   },
+   {
+    "nome": "Justiça Militar",
+    "texto": "Crimes militares."
+   }
+  ],
+  "degraus": [
+   {
+    "nome": "1º degrau: o juiz",
+    "texto": "O caso começa aqui. Um juiz ouve os lados, vê as provas e dá a sentença. Nos crimes intencionais contra a vida, quem decide são 7 jurados."
+   },
+   {
+    "nome": "2º degrau: o tribunal",
+    "texto": "Quem perdeu pode recorrer. Um grupo de desembargadores olha o caso de novo e pode mudar a decisão."
+   },
+   {
+    "nome": "Tribunais superiores",
+    "texto": "O STJ garante que a lei federal seja lida do mesmo jeito no país todo. O TST cuida do trabalho e o TSE, das eleições. Eles não julgam tudo de novo: olham se a lei foi bem aplicada."
+   },
+   {
+    "nome": "STF",
+    "texto": "Guarda a Constituição. São 11 ministros, e contra a decisão final deles não há outro tribunal no Brasil."
+   }
+  ],
+  "quem": [
+   {
+    "nome": "Delegado",
+    "texto": "Comanda a investigação da polícia, o inquérito. Não condena ninguém."
+   },
+   {
+    "nome": "Promotor",
+    "texto": "É do Ministério Público. Lê a investigação e decide se acusa. Também defende direitos de todos, como o meio ambiente, e pode pedir a absolvição."
+   },
+   {
+    "nome": "Defensor público",
+    "texto": "Advogado pago pelo Estado para quem não pode pagar."
+   },
+   {
+    "nome": "Advogado",
+    "texto": "Defende o lado de quem o contratou. Todo acusado tem direito a defesa, até quem fez algo terrível."
+   },
+   {
+    "nome": "Juiz",
+    "texto": "Não acusa nem defende. Só age quando alguém pede, ouve os dois lados e precisa explicar por que decidiu assim."
+   },
+   {
+    "nome": "CNJ",
+    "texto": "Fiscaliza juízes e tribunais. Não muda sentenças, mas pode punir um juiz que agiu mal."
+   }
+  ],
+  "caminho": [
+   {
+    "passo": "Alguém conta o que houve",
+    "texto": "A vítima registra o boletim de ocorrência. Em crimes como a ameaça, ela também precisa dizer que quer o processo.",
+    "exemplo": "O boletim avisa a polícia, mas ainda não acusa ninguém na Justiça."
+   },
+   {
+    "passo": "A polícia investiga",
+    "texto": "O inquérito junta provas e ouve testemunhas.",
+    "exemplo": "Nesta fase, a pessoa é investigada, não culpada."
+   },
+   {
+    "passo": "O promotor decide se acusa",
+    "texto": "Se há provas, ele apresenta a denúncia. Se não há, pode pedir para arquivar.",
+    "exemplo": "Em alguns crimes, como a calúnia, quem acusa é a própria vítima, com advogado. O nome é queixa-crime."
+   },
+   {
+    "passo": "O juiz aceita ou recusa",
+    "texto": "Se aceitar, o investigado vira réu e tem 10 dias para responder.",
+    "exemplo": "Virar réu não é ser condenado."
+   },
+   {
+    "passo": "Audiência",
+    "texto": "São ouvidas a vítima, as testemunhas e, por último, o réu.",
+    "exemplo": "O réu pode ficar calado, e isso não pode ser usado contra ele."
+   },
+   {
+    "passo": "Sentença e recursos",
+    "texto": "O juiz absolve ou condena e explica por quê. Quem perdeu pode recorrer.",
+    "exemplo": "Quando não cabe mais recurso, diz-se que a decisão transitou em julgado. Só então a pessoa é considerada culpada."
+   },
+   {
+    "passo": "A pena é cumprida",
+    "texto": "Um juiz acompanha o cumprimento, até o fim.",
+    "exemplo": "A pena é da pessoa: não passa para a família."
+   }
+  ],
+  "palavras": [
+   {
+    "nome": "“De 1 a 5 anos”",
+    "texto": "É o mínimo e o máximo. O juiz escolhe dentro dessa faixa, conforme o caso e a vida da pessoa."
+   },
+   {
+    "nome": "Reclusão e detenção",
+    "texto": "São dois tipos de prisão. A reclusão é para crimes mais graves e pode começar em regime fechado. A detenção, em regra, começa no semiaberto ou no aberto."
+   },
+   {
+    "nome": "Condenado vai sempre preso?",
+    "texto": "Não. Em penas de até 4 anos, sem violência, o juiz pode trocar a prisão por serviço à comunidade ou outra medida, em geral para quem não é reincidente."
+   },
+   {
+    "nome": "Infração",
+    "texto": "Falta administrativa, como uma multa de trânsito. Não é crime nem gera ficha criminal."
+   },
+   {
+    "nome": "Jurisprudência",
+    "texto": "O modo como os tribunais vêm decidindo casos parecidos. Ajuda a prever o resultado, mas pode mudar."
+   }
+  ],
+  "fontes": [
+   "cnj",
+   "instancias",
+   "conhecendo",
+   "etapas",
+   "acaopenal",
+   "juri",
+   "cp"
+  ],
+  "cartoes": [
+   {
+    "id": "d.judiciario-1",
+    "modulo": "direito:judiciario",
+    "nivel": 1,
+    "frente": "Qual a diferença entre uma causa civil e uma criminal?",
+    "verso": "Na civil, uma pessoa cobra algo de outra, e quem perde paga ou cumpre. Na criminal, o Estado acusa alguém de um crime, e a pena pode ser a prisão."
+   },
+   {
+    "id": "d.judiciario-2",
+    "modulo": "direito:judiciario",
+    "nivel": 1,
+    "frente": "Quem investiga, quem acusa e quem julga um crime?",
+    "verso": "A polícia investiga, o Ministério Público acusa e o juiz julga. São pessoas diferentes para que ninguém tenha poder demais."
+   },
+   {
+    "id": "d.judiciario-3",
+    "modulo": "direito:judiciario",
+    "nivel": 1,
+    "frente": "O que faz a segunda instância?",
+    "verso": "Um grupo de desembargadores revê a decisão do juiz quando alguém recorre."
+   },
+   {
+    "id": "d.judiciario-4",
+    "modulo": "direito:judiciario",
+    "nivel": 2,
+    "frente": "Qual a diferença entre o STJ e o STF?",
+    "verso": "O STJ cuida de como as leis federais são lidas. O STF guarda a Constituição e dá a última palavra sobre ela."
+   },
+   {
+    "id": "d.judiciario-5",
+    "modulo": "direito:judiciario",
+    "nivel": 1,
+    "frente": "Quando alguém é considerado culpado de um crime?",
+    "verso": "Só quando não cabe mais recurso, ou seja, quando a condenação transita em julgado."
+   }
+  ]
+ },
+ "situacoes": [
+  {
+   "texto": "A polícia me parou e quer me revistar",
+   "ir": "liberdade/abordagem"
+  },
+  {
+   "texto": "Comprei pela internet e me arrependi",
+   "ir": "consumo/arrependimento"
+  },
+  {
+   "texto": "O produto veio com defeito",
+   "ir": "consumo/defeito"
+  },
+  {
+   "texto": "Trabalho seis dias por semana",
+   "ir": "trabalho/jornada"
+  },
+  {
+   "texto": "Sofri ou vi racismo",
+   "ir": "protecao/racismo"
+  },
+  {
+   "texto": "Uma mulher que conheço corre perigo em casa",
+   "ir": "protecao/maria-da-penha"
+  },
+  {
+   "texto": "Não consigo atendimento no SUS",
+   "ir": "saude/sus"
+  },
+  {
+   "texto": "Preciso de advogado e não posso pagar",
+   "ir": "justica/defensoria"
+  },
+  {
+   "texto": "Quero saber como a prefeitura gasta o dinheiro",
+   "ir": "participar/informacao"
+  },
+  {
+   "texto": "Quero entrar na faculdade vindo da escola pública",
+   "ir": "educacao/cotas"
+  },
+  {
+   "texto": "Espalharam uma foto íntima minha",
+   "ir": "internet/nudes"
+  },
+  {
+   "texto": "Me xingaram ou inventaram algo sobre mim",
+   "ir": "internet/ofensa"
+  },
+  {
+   "texto": "Pediram minha conta para receber um Pix",
+   "ir": "internet/conta-laranja"
+  },
+  {
+   "texto": "Alguém não para de me perseguir",
+   "ir": "internet/perseguir"
+  },
+  {
+   "texto": "Sofri abuso ou alguém passou a mão em mim",
+   "ir": "consentimento/importunacao"
+  },
+  {
+   "texto": "Me ofereceram um celular barato demais",
+   "ir": "patrimonio/receptacao"
+  },
+  {
+   "texto": "Não me alistei no Exército",
+   "ir": "deveres/alistamento"
+  },
+  {
+   "texto": "Vou alugar uma casa",
+   "ir": "casa/alugar"
+  },
+  {
+   "texto": "O dono quer me tirar da casa",
+   "ir": "casa/despejo"
+  },
+  {
+   "texto": "Preciso pedir ou pagar pensão",
+   "ir": "casa/pensao"
+  }
+ ],
+ "fontes": {
+  "cf": {
+   "nome": "Constituição Federal, texto atualizado (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  "ec141": {
+   "nome": "Emenda Constitucional 141/2026 (Câmara)",
+   "url": "https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-141-16-outubro-2026-800062-publicacaooriginal-181622-pl.html"
+  },
+  "mte": {
+   "nome": "Fim da escala 6x1 (Ministério do Trabalho)",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1"
+  },
+  "ec142": {
+   "nome": "O que muda com a Emenda 142/2026 (Jusdocs)",
+   "url": "https://jusdocs.com/blog/pec-seguranca-publica-ec-142-2026-o-que-muda"
+  },
+  "edupol": {
+   "nome": "Lei 15.468/2026, educação política (Senado)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/07/14/lei-inclui-educacao-politica-e-cidadania-no-curriculo-da-educacao-basica"
+  },
+  "ldb": {
+   "nome": "Lei 9.394/1996, LDB (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/LEIS/L9394compilado.htm"
+  },
+  "cotas": {
+   "nome": "Lei 12.711/2012, Lei de Cotas (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/Lei/L12711.htm"
+  },
+  "enem": {
+   "nome": "Quem tem direito à isenção do Enem (Inep)",
+   "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-do-ensino-medio-enem/antes-do-exame-justificativa-de-ausencia-inscricoes-e-acompanhamento/quem-tem-direito-a-isencao"
+  },
+  "juventude": {
+   "nome": "Lei 12.852/2013, Estatuto da Juventude (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12852.htm"
+  },
+  "cdc": {
+   "nome": "Lei 8.078/1990, Código de Defesa do Consumidor (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  "lai": {
+   "nome": "Lei 12.527/2011, Lei de Acesso à Informação (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/Lei/L12527.htm"
+  },
+  "ouvidoria": {
+   "nome": "Lei 13.460/2017, usuário do serviço público (Planalto)",
+   "url": "https://planalto.gov.br/ccivil%5F03/_Ato2015-2018/2017/Lei/L13460.htm"
+  },
+  "juizado": {
+   "nome": "Lei 9.099/1995, Juizados Especiais (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/leis/L9099.htm"
+  },
+  "abuso": {
+   "nome": "Lei 13.869/2019, abuso de autoridade (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+  },
+  "stj236": {
+   "nome": "Jurisprudência em Teses 236, busca pessoal (STJ)",
+   "url": "https://stj.jus.br/publicacaoinstitucional/index.php/JuriTeses/article/download/13066/13166"
+  },
+  "silencio": {
+   "nome": "STF suspende julgamento sobre direito ao silêncio na abordagem (Conjur, abr. 2026)",
+   "url": "https://conjur.com.br/2026-abr-15/alexandre-pede-vista-e-suspende-julgamento-sobre-direito-ao-silencio-em-abordagem-policial-2/"
+  },
+  "penha": {
+   "nome": "Lei 11.340/2006, Lei Maria da Penha (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11340.htm"
+  },
+  "racismo": {
+   "nome": "Lei 14.532/2023, injúria racial como racismo (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14532.htm"
+  },
+  "sus": {
+   "nome": "Lei 8.080/1990, Lei do SUS (Planalto)",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l8080.htm"
+  },
+  "paciente": {
+   "nome": "Lei 15.378/2026, Estatuto dos Direitos do Paciente (Senado)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/04/07/sancionado-estatuto-dos-direitos-do-paciente-entra-em-vigor"
+  },
+  "paternidade": {
+   "nome": "Licença-paternidade, Lei 15.371/2026 (Barbieri Advogados)",
+   "url": "https://www.barbieriadvogados.com/licenca-paternidade/"
+  },
+  "tse": {
+   "nome": "O que acontece com quem não vota nem justifica (TSE)",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Julho/veja-as-consequencias-para-o-eleitor-que-nao-votou-nao-justificou-nem-pagou-multa"
+  },
+  "cargos": {
+   "nome": "O que faz cada cargo das eleições 2026 (TRE-SP)",
+   "url": "https://www.tre-sp.jus.br/comunicacao/noticias/2026/Setembro/saiba-o-que-faz-cada-representante-dos-cargos-em-disputa-nas-eleicoes-2026"
+  },
+  "ficha": {
+   "nome": "Lei da Ficha Limpa completa 15 anos (Senado)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2025/06/02/lei-da-ficha-limpa-completa-15-anos"
+  },
+  "reeleicao": {
+   "nome": "PEC da reeleição deve ficar para 2027 (Agenda do Poder, dez. 2026)",
+   "url": "https://agendadopoder.com.br/pec-que-acaba-com-a-reeleicao-deve-ficar-para-2027-por-falta-de-acordo-no-senado/"
+  },
+  "processo": {
+   "nome": "Constituição, arts. 59 a 69, processo legislativo (Justia)",
+   "url": "https://brasil.justia.com/nacionales/constituicao-da-republica-federativa-do-brasil-de-1988/titulo-iv/capitulo-i/secao-viii"
+  },
+  "apps": {
+   "nome": "STF deixa vínculo em aplicativos para 2027 (Enfoque MS)",
+   "url": "https://www.enfoquems.com.br/vinculo-de-emprego-em-aplicativos-fica-sem-decisao-do-stf-e-julgamento-segue-para-2027/"
+  },
+  "stf": {
+   "nome": "Constituição, art. 101, composição do STF (Jurídico AI)",
+   "url": "https://juridico.ai/leis/constituicao-federal/art-101/"
+  },
+  "senado": {
+   "nome": "Constituição, art. 52, o que só o Senado faz (Jurídico AI)",
+   "url": "https://juridico.ai/leis/constituicao-federal/art-52/"
+  },
+  "cp": {
+   "nome": "Código Penal, texto atualizado (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  "honra": {
+   "nome": "Crimes contra a honra (Barbieri Advogados)",
+   "url": "https://www.barbieriadvogados.com/crimes-contra-a-honra-entenda-a-diferenca/"
+  },
+  "l15280": {
+   "nome": "Lei 15.280/2025, penas maiores (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm"
+  },
+  "l15487": {
+   "nome": "Lei 15.487/2026, violência sexual digital (Smargiassi)",
+   "url": "https://smargiassi.com.br/blog/lei-15487-2026-violencia-sexual-digital/"
+  },
+  "deepfake": {
+   "nome": "Deepfake e montagem íntima (Barbieri Advogados)",
+   "url": "https://www.barbieriadvogados.com/deepfake-o-que-e-como-funciona-brasil/"
+  },
+  "l15397": {
+   "nome": "Lei 15.397/2026, furto, roubo e golpes (Senado)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/05/04/sancionado-aumento-de-penas-para-furto-roubo-e-receptacao"
+  },
+  "l15397b": {
+   "nome": "Lei 15.397/2026 explicada (Jurídico AI)",
+   "url": "https://juridico.ai/blog/direito-penal/lei-15397-2026/"
+  },
+  "invasao": {
+   "nome": "Código Penal, art. 154-A, invasão de dispositivo (Jurídico AI)",
+   "url": "https://juridico.ai/leis/codigo-penal/art-154-a/"
+  },
+  "stalking": {
+   "nome": "Stalking, crime de perseguição (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/stalking-1"
+  },
+  "ameaca": {
+   "nome": "Violência na internet e ameaça (CNN Brasil)",
+   "url": "https://www.cnnbrasil.com.br/nacional/brasil/direito-delas-o-que-muda-quando-a-violencia-acontece-na-internet/"
+  },
+  "bullying": {
+   "nome": "Lei 14.811/2024, bullying e cyberbullying (Migalhas)",
+   "url": "https://www.migalhas.com.br/depeso/400904/nova-lei-faz-o-enfrentamento-ao-bullying-e-cyberbullying"
+  },
+  "lesao": {
+   "nome": "Lesão corporal e penas (Jurídico AI)",
+   "url": "https://juridico.ai/direito-penal/lesao-corporal-artigo-129-cp/"
+  },
+  "armas": {
+   "nome": "Posse e porte de arma (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/posse-x-porte-de-arma"
+  },
+  "socorro": {
+   "nome": "Omissão de socorro (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/omissao-de-socorro"
+  },
+  "ambiental": {
+   "nome": "Lei 9.605/1998, crimes ambientais (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+  },
+  "atestado": {
+   "nome": "Condenação por atestado médico falso (AASP)",
+   "url": "https://www.aasp.org.br/?p=37512"
+  },
+  "identidade": {
+   "nome": "Falsa identidade (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/falsa-identidade"
+  },
+  "autoridade": {
+   "nome": "Desobediência, resistência e desacato (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/desobediencia-x-resistencia-x-desacato"
+  },
+  "desacato": {
+   "nome": "STF mantém o crime de desacato (Migalhas)",
+   "url": "https://www.migalhas.com.br/quentes/329333/stf-e-constitucional-tipo-penal-do-delito-de-desacato-a-agente-publico"
+  },
+  "droga506": {
+   "nome": "Porte para uso e a decisão do STF (Zimmermann)",
+   "url": "https://www.zimmermanncriminal.com.br/crimes/porte-de-drogas-para-uso"
+  },
+  "trafico": {
+   "nome": "Tráfico de drogas (TJDFT)",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/trafico-ilicito-de-drogas"
+  },
+  "eca243": {
+   "nome": "Bebida para menores, Lei 15.234/2025 (Amdepol)",
+   "url": "https://amdepol.org/sindepo/2025/10/bebidas-alcoolicas-para-menores-aumento-de-pena-pela-lei-15-234-25/"
+  },
+  "vape": {
+   "nome": "Cigarros eletrônicos, nota técnica (Ministério Público do Ceará)",
+   "url": "https://mpce.mp.br/wp-content/uploads/2026/05/2026-Nota-Tecnica-0001.2026.CAOPIJ.CAOEDUC-Cigarros-eletronicos-e-Escolas.pdf"
+  },
+  "semcnh": {
+   "nome": "Multa por dirigir sem CNH em 2026 (CNH Simulado)",
+   "url": "https://cnhsimulado.com.br/blog/multa-dirigir-sem-cnh-2026"
+  },
+  "cnhnova": {
+   "nome": "Regras novas da CNH (Estuda CNH)",
+   "url": "https://www.estudacnh.com.br/blog/nova-lei-cnh"
+  },
+  "leiseca": {
+   "nome": "Lei seca, Resolução Contran 1.031/2026 (Jacobi)",
+   "url": "https://advocaciajacobi.com.br/nova-lei-seca-2026-o-que-mudou-na-resolucao-contran-no-1-031/"
+  },
+  "crimestransito": {
+   "nome": "Infrações que são crimes de trânsito (AutoPapo)",
+   "url": "https://autopapo.com.br/noticia/cadeia-10-infracoes-crimes-de-transito/"
+  },
+  "celular": {
+   "nome": "Celular ao volante (Doutor Multas)",
+   "url": "https://doutormultas.com.br/celular-ao-volante-quando-o-uso-do-telefone-gera-multa-gravissima/"
+  },
+  "estupro": {
+   "nome": "Código Penal, art. 213 (Jurídico AI)",
+   "url": "https://juridico.ai/leis/codigo-penal/art-213/"
+  },
+  "estuproPl": {
+   "nome": "Projeto de Lei 3.984/2025 vai ao Senado (Gran Cursos)",
+   "url": "https://blog.grancursosonline.com.br/camara-aprova-aumento-de-pena-para-estupro-2026/"
+  },
+  "vulneravel": {
+   "nome": "Lei 15.353/2026, vulnerabilidade absoluta (Agência Gov)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202603/presidente-lula-sanciona-lei-que-torna-explicita-a-presuncao-absoluta-de-vulnerabilidade-em-casos-de-estupro"
+  },
+  "importunacao": {
+   "nome": "Importunação sexual e como denunciar (3ou4)",
+   "url": "https://3ou4.com/blog/importunacao-sexual-o-que-e"
+  },
+  "maioridade": {
+   "nome": "PEC da maioridade penal (O Tempo, dez. 2026)",
+   "url": "https://www.otempo.com.br/politica/congresso/2026/12/14/reducao-da-maioridade-penal-entenda-o-que-pode-mudar-com-a-pec-em-discussao-no-congresso"
+  },
+  "infracional": {
+   "nome": "O que o ECA prevê para adolescentes (Jornal de Brasília)",
+   "url": "https://jornaldebrasilia.com.br/noticias/brasil/entenda-o-que-a-lei-brasileira-preve-hoje-para-adolescentes-envolvidos-em-atos-infracionais/"
+  },
+  "alistamento": {
+   "nome": "Alistamento militar atrasado (Eu Militar)",
+   "url": "https://eumilitar.com/blog/alistamento-militar-atrasado-o-que-fazer/"
+  },
+  "ir": {
+   "nome": "Imposto de renda 2027 (IstoÉ)",
+   "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao"
+  },
+  "juri": {
+   "nome": "Cartilha do Jurado (TJSC)",
+   "url": "https://tjsc.jus.br/documents/728949/1224441/Tribunal+do+Juri+-+Cartilha+do+Jurado/57bc982b-6f14-4575-8d77-e1384e137ffc"
+  },
+  "inquilinato": {
+   "nome": "Lei 8.245/1991, Lei do Inquilinato (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm"
+  },
+  "inquilinatoB": {
+   "nome": "Lei do Inquilinato explicada (Apartamento Livre)",
+   "url": "https://apartamentolivre.com.br/lei-do-inquilinato"
+  },
+  "uniao": {
+   "nome": "União estável sem registro (IstoÉ)",
+   "url": "https://istoe.com.br/uniao-estavel-sem-registro-direito-heranca-imovel"
+  },
+  "heranca-uniao": {
+   "nome": "Herança na união estável (Ribeiro Cavalcante)",
+   "url": "https://www.ribeirocavalcante.com.br/?p=334306"
+  },
+  "divorcio": {
+   "nome": "Divórcio e inventário em cartório (Migalhas)",
+   "url": "https://www.migalhas.com.br/depeso/414555/cnj-autoriza-inventario-partilha-e-divorcio-pela-via-extrajudicial"
+  },
+  "pensao": {
+   "nome": "Prisão por dívida de pensão (Explica Lei)",
+   "url": "https://explicalei.com.br/prisao-por-divida-de-pensao-alimenticia/"
+  },
+  "pensao18": {
+   "nome": "Pensão depois dos 18 anos (TJDFT)",
+   "url": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-perguntas/direito-civil-e-processual-civil/alimentos/a-maioridade-civil-do-alimentando-por-si-so-extingue-o-dever-de-prestacao-de-alimentos"
+  },
+  "inventario": {
+   "nome": "Inventário: prazos, cartório e dívidas (Barbieri Advogados)",
+   "url": "https://www.barbieriadvogados.com/inventario/"
+  },
+  "herdeiros": {
+   "nome": "Herdeiros necessários (Rocket Lawyer)",
+   "url": "https://www.rocketlawyer.com/br/pt/duvidas-juridicas/duvidas-legais/guia-legal/herdeiros-necessarios"
+  },
+  "codigocivil": {
+   "nome": "Regras atuais valem enquanto o Código Civil é revisto (Terra Brasil, dez. 2026)",
+   "url": "https://terrabrasilnoticias.com/2026/12/familias-seguem-regras-atuais-enquanto-codigo-civil-e-revisto/"
+  },
+  "cnj": {
+   "nome": "Como funciona o Judiciário? (CNJ)",
+   "url": "https://www.cnj.jus.br/como-funciona-o-judiciario/"
+  },
+  "instancias": {
+   "nome": "Instâncias da Justiça (Politize)",
+   "url": "https://www.politize.com.br/instancias-da-justica-conheca-os-tao-famosos-graus-de-jurisdicao/"
+  },
+  "conhecendo": {
+   "nome": "Conhecendo a Justiça, cartilha (TJDFT)",
+   "url": "https://www.tjdft.jus.br/publicacoes/edicoes/manuais-e-cartilhas/conhecendo_justica.pdf"
+  },
+  "etapas": {
+   "nome": "Etapas de um processo criminal (Âmbito Jurídico)",
+   "url": "https://ambitojuridico.com.br/quais-sao-as-etapas-de-um-processo-criminal/"
+  },
+  "acaopenal": {
+   "nome": "Ação penal pública e privada (Politize)",
+   "url": "https://www.politize.com.br/acao-penal-publica/"
+  }
+ }
+}

@@ -9,6 +9,7 @@ import { CARTOES_CAP, MODULO_CAP } from '../dados/capacidades';
 import { CARTOES_LINGUAS, ehFraseMinha } from '../dados/linguas';
 import dadosEnem from './enem.json';
 import dadosBrasil from './brasil.json';
+import dadosDireitos from './direitos.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -180,10 +181,63 @@ export const temasBrasil = dadosBrasil as TemaBrasil[];
 export const temaBrasilPorId = new Map(temasBrasil.map((t) => [t.id, t]));
 export const cartoesDoBrasil = temasBrasil.flatMap((t) => t.cartoes);
 
+/** Uma lei explicada: o que diz, por que existe, exemplos, limites e como usar. */
+export type LeiExplicada = {
+  id: string;
+  nome: string;
+  norma: string;
+  /** quando a regra mudou há pouco, o que o leitor precisa saber */
+  nova?: string;
+  diz: string;
+  porque: string;
+  exemplos: { caso: string; vale: string }[];
+  limites: string;
+  usar: string[];
+  fontes: string[];
+};
+export type TemaDireito = {
+  id: string;
+  /** "dever": o que a lei proíbe ou obriga. "direito": o que a pessoa pode exigir */
+  tipo: 'direito' | 'dever';
+  titulo: string;
+  pergunta: string;
+  /** dia em que as leis foram conferidas (AAAA-MM-DD) */
+  conferido: string;
+  resumo: string;
+  leis: LeiExplicada[];
+  debate: { pergunta: string; lados: { nome: string; texto: string }[]; pensar: string; fontes: string[] };
+  ligacoes: { aulas: string[]; temas: string[] };
+  cartoes: CartaoConteudo[];
+};
+export type Cargo = {
+  id: string; nome: string; nivel: string; poder: string; chega: string; tempo: string;
+  faz: string[]; naoFaz: string; recente?: string; debate?: string; fontes: string[];
+};
+type Rotulo = { nome: string; texto: string };
+export type Direitos = {
+  temas: TemaDireito[];
+  poderes: { conferido: string; cargos: Cargo[]; quem: { situacao: string; opcoes: string[]; certa: string; porque: string }[]; cartoes: CartaoConteudo[] };
+  comoFunciona: {
+    conferido: string; piramide: Rotulo[]; caminho: { passo: string; texto: string; exemplo: string }[]; ler: Rotulo[]; regras: Rotulo[];
+    escola: { titulo: string; texto: string[]; debate: string; fontes: string[] }; fontes: string[]; cartoes: CartaoConteudo[];
+  };
+  judiciario: {
+    conferido: string; tipos: Rotulo[]; ramos: Rotulo[]; degraus: Rotulo[]; quem: Rotulo[];
+    caminho: { passo: string; texto: string; exemplo: string }[]; palavras: Rotulo[]; fontes: string[]; cartoes: CartaoConteudo[];
+  };
+  /** "Aconteceu comigo": leva da situação à lei, no formato tema/lei */
+  situacoes: { texto: string; ir: string }[];
+  fontes: Record<string, { nome: string; url: string }>;
+};
+export const direitos = dadosDireitos as Direitos;
+export const temaDireitoPorId = new Map(direitos.temas.map((t) => [t.id, t]));
+export const cargoPorId = new Map(direitos.poderes.cargos.map((c) => [c.id, c]));
+export const cartoesDeDireitos = [...direitos.temas.flatMap((t) => t.cartoes), ...direitos.poderes.cartoes, ...direitos.comoFunciona.cartoes, ...direitos.judiciario.cartoes];
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Brasil hoje, de Relações, de Capacidades e de Línguas. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('b.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...cartoesDeDireitos, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Brasil hoje, de Direitos, de Relações, de Capacidades e de Línguas. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('b.') && !id.startsWith('d.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
@@ -193,6 +247,14 @@ export const pessoaDoCartao = (c: CartaoConteudo) =>
 /** O tema de Brasil hoje de onde veio um cartão, se ele for de lá. */
 export const temaBrasilDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('brasil:') ? temaBrasilPorId.get(c.modulo.slice(7)) : undefined;
+/** O nome da parte de Direitos de onde veio um cartão, se ele for de lá. */
+/** Páginas de Política que ficam em conteudo/direitos, mas não são temas de lei. */
+const NOME_DA_POLITICA: Record<string, string> = { poderes: 'Quem faz o quê', leis: 'Como a lei funciona', judiciario: 'Como a Justiça funciona' };
+export const direitoDoCartao = (c: CartaoConteudo) => {
+  if (!c.modulo.startsWith('direito:')) return undefined;
+  const id = c.modulo.slice(8);
+  return NOME_DA_POLITICA[id] ?? temaDireitoPorId.get(id)?.titulo;
+};
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
@@ -207,7 +269,7 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
-  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || !!temaBrasilDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP || (c.modulo.startsWith('lingua:') && !ehFraseMinha(c.id));
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || !!temaBrasilDoCartao(c) || !!direitoDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP || (c.modulo.startsWith('lingua:') && !ehFraseMinha(c.id));
 
 // ---- ENEM ----
 

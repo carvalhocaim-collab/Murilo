@@ -1,0 +1,27 @@
+{
+  "id": "saude", "titulo": "Saúde", "pergunta": "O que você pode exigir no posto, no hospital e do médico?", "conferido": "2026-12-22",
+  "resumo": "O SUS é para todos, e desde abril de 2026 há uma lei só para os direitos do paciente.",
+  "leis": [
+    { "id": "sus", "nome": "Saúde de graça para todos", "norma": "Constituição, art. 196, e Lei 8.080/1990, a Lei do SUS",
+      "diz": "“A saúde é direito de todos e dever do Estado.” O SUS atende qualquer pessoa, de graça, da vacina ao transplante.",
+      "porque": "Antes de 1988, o atendimento público era sobretudo para quem tinha carteira assinada. Os outros dependiam de caridade ou de pagar. O SUS nasceu para acabar com essa divisão.",
+      "exemplos": [ { "caso": "Uma pessoa sem carteira assinada sofre um acidente.", "vale": "Ela é atendida pelo SUS sem pagar nada." }, { "caso": "O posto cobra uma “taxa” pela consulta.", "vale": "Não pode. Denuncie à ouvidoria do SUS, no telefone 136." } ],
+      "limites": "O direito existe, mas há filas e falta de médicos e remédios. Às vezes a pessoa vai à Justiça para conseguir um tratamento, e isso gera outro debate: o caso dela anda, e a fila dos outros?",
+      "usar": ["Comece pelo posto de saúde do bairro.", "Peça o número do protocolo e o seu lugar na fila.", "Se negarem, ligue 136. Se for urgente, procure a Defensoria."],
+      "fontes": ["cf", "sus"] },
+    { "id": "paciente", "nome": "Os direitos do paciente", "norma": "Lei 15.378/2026, Estatuto dos Direitos do Paciente", "nova": "Lei de abril de 2026",
+      "diz": "Na rede pública e na particular, você pode entender o seu diagnóstico, aceitar ou recusar um tratamento, ter acompanhante, ver o prontuário, buscar segunda opinião e ter os seus dados em sigilo.",
+      "porque": "Quem está doente fica em posição frágil diante do médico e do hospital. A lei troca o “o doutor sabe” por uma decisão tomada em conjunto.",
+      "exemplos": [ { "caso": "O médico fala difícil e manda assinar um papel.", "vale": "Você pode pedir que ele explique os riscos, os benefícios e as alternativas antes de assinar." }, { "caso": "O hospital se recusa a mostrar o prontuário.", "vale": "O acesso ao prontuário é direito do paciente. Peça por escrito." } ],
+      "limites": "O paciente também tem deveres: contar a verdade sobre a sua saúde e respeitar as regras do hospital. A lei é nova, e muita gente que atende ainda não a conhece.",
+      "usar": ["Leve as perguntas anotadas para a consulta.", "Cite a Lei 15.378 com educação, se negarem.", "Reclame na ouvidoria do hospital ou no 136."],
+      "fontes": ["paciente"] }
+  ],
+  "debate": { "pergunta": "O juiz deve mandar o SUS pagar um tratamento muito caro?", "lados": [ { "nome": "Deve", "texto": "A Constituição garante a saúde, e uma vida não pode esperar o orçamento." }, { "nome": "Com muito limite", "texto": "O dinheiro é o mesmo de todos. Quem consegue advogado pode passar à frente de quem está na fila em silêncio." } ], "pensar": "Se você fosse a juíza ou o juiz, que perguntas faria antes de decidir?", "fontes": [] },
+  "ligacoes": { "aulas": ["constituicao-1988", "vacinas-saude-publica"], "temas": ["cidadania", "desigualdade"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Quem pode usar o SUS?", "verso": "Todos, de graça. A saúde é direito de todos e dever do Estado (art. 196)." },
+    { "nivel": 1, "frente": "Cite três direitos do paciente pela Lei 15.378/2026.", "verso": "Por exemplo: informação clara, aceitar ou recusar tratamento, acompanhante, acesso ao prontuário, segunda opinião e sigilo." },
+    { "nivel": 1, "frente": "Para que telefone se reclama do SUS?", "verso": "136, a ouvidoria do SUS." }
+  ]
+}

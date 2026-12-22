@@ -3,7 +3,8 @@
 // e abre a tela certa. Regra de ouro: ela sugere, você decide. Nada é enviado ou guardado sem
 // você tocar no botão.
 
-import { aulas, paises, pessoas as pessoasHistoria, temasBrasil, temasEnem } from '../conteudo';
+import { PAGINAS_POLITICA } from './direitos';
+import { aulas, direitos, paises, pessoas as pessoasHistoria, temasBrasil, temasEnem } from '../conteudo';
 import { contextoPessoa, extrairJson, limparPrivado } from './ia';
 import { diasDesde, proximaData, ultimaConversa, type Pessoa } from './relacoes';
 import { guiaDe, tipoDe } from './vinculos';
@@ -193,7 +194,7 @@ Regras:
 - Sobre pessoas: nada de manipulação, vigiar, ciúme controlador. Se aparecer risco, violência ou crise, oriente a procurar um adulto de confiança ou o CVV (188).
 
 Ações. Você pode escrever comandos entre colchetes duplos, cada um numa linha própria. O app transforma em botões ou busca o que você pediu:
-[[abrir|#/rota|Texto do botão]]  abre uma tela. Rotas: #/revisoes, #/estudar, #/enem, #/enem/erros, #/enem/redacao, #/capacidades/hoje, #/relacoes, #/relacoes/eu, #/mundo, #/brasil (problemas do Brasil atual), #/biblioteca, #/rascunho, #/rascunho/caderno, #/coruja (professora), #/responder, #/metodo. Também as rotas que a busca devolver.
+[[abrir|#/rota|Texto do botão]]  abre uma tela. Rotas: #/revisoes, #/estudar, #/enem, #/enem/erros, #/enem/redacao, #/capacidades/hoje, #/relacoes, #/relacoes/eu, #/mundo, #/brasil (problemas do Brasil atual), #/direitos (leis explicadas: o que não pode fazer e os direitos do cidadão), #/politica/poderes (quem faz o quê na política), #/politica/leis (como uma lei funciona), #/politica/judiciario (como a Justiça funciona), #/biblioteca, #/rascunho, #/rascunho/caderno, #/coruja (professora), #/responder, #/metodo. Também as rotas que a busca devolver.
 [[ficha|Nome]]  pede a ficha completa de uma pessoa. O app responde com a ficha e você continua. Use antes de dar conselho sobre alguém.
 [[buscar|termo]]  procura aulas, países, temas do ENEM e pessoas da história no app. O app devolve títulos e rotas, e você continua.
 [[responder|Nome]]  botão que abre "Responder com a Coruja" para aquela pessoa.
@@ -257,6 +258,12 @@ export function buscarNoApp(termo: string): { titulo: string; rota: string; tipo
     ...aulas.filter((a) => bate(a.nome) || bate(a.pergunta)).map((a) => ({ titulo: a.nome, rota: `#/aula/${a.id}`, tipo: 'aula' })),
     ...temasEnem.filter((x) => bate(x.titulo)).map((x) => ({ titulo: x.titulo, rota: `#/enem/tema/${x.id}`, tipo: 'tema do ENEM' })),
     ...temasBrasil.filter((x) => bate(x.titulo) || bate(x.pergunta)).map((x) => ({ titulo: x.titulo, rota: `#/brasil/${x.id}`, tipo: 'Brasil hoje' })),
+    ...direitos.temas.flatMap((x) => [
+      ...(bate(x.titulo) ? [{ titulo: x.titulo, rota: `#/direitos/${x.id}`, tipo: 'direitos' }] : []),
+      ...x.leis.filter((l) => bate(l.nome) || bate(l.norma)).map((l) => ({ titulo: l.nome, rota: `#/direitos/${x.id}/${l.id}`, tipo: 'lei explicada' })),
+    ]),
+    ...direitos.poderes.cargos.filter((c) => bate(c.nome)).map((c) => ({ titulo: `O que faz: ${c.nome}`, rota: `#/politica/poderes/${c.id}`, tipo: 'quem faz o quê' })),
+    ...PAGINAS_POLITICA.filter((x) => bate(x.titulo) || bate(x.resumo)).map((x) => ({ titulo: x.titulo, rota: x.rota, tipo: 'política' })),
     ...paises.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/pais/${p.id}`, tipo: 'país' })),
     ...pessoasHistoria.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/personagem/${p.id}`, tipo: 'pessoa da história' })),
   ];

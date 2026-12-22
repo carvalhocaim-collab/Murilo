@@ -1,0 +1,34 @@
+{
+  "id": "consentimento", "tipo": "dever", "titulo": "Sexo e consentimento", "pergunta": "Como saber que a outra pessoa realmente quer?", "conferido": "2026-12-22",
+  "resumo": "Consentir é querer de verdade, com liberdade para dizer não a qualquer momento. Aqui estão os limites da lei e o que fazer se aconteceu com você.",
+  "leis": [
+    { "id": "estupro", "nome": "Forçar alguém", "norma": "Código Penal, art. 213",
+      "diz": "Obrigar alguém, com violência ou ameaça grave, a qualquer ato sexual é estupro. Não precisa haver penetração. A pena é de 6 a 10 anos. Se a vítima tem de 14 a 17 anos, de 8 a 12.",
+      "porque": "O corpo é da própria pessoa. Durante séculos, a lei brasileira se preocupou mais com a “honra da família” do que com a vontade da mulher. Hoje, o que ela protege é a liberdade de cada um.",
+      "exemplos": [ { "caso": "Os dois começaram, e um deles pede para parar.", "vale": "Parar é obrigação. Quem força a partir dali pode responder por estupro." }, { "caso": "Aconteceu dentro do namoro ou do casamento.", "vale": "É crime igual. Relação não é permissão permanente." }, { "caso": "A vítima é homem.", "vale": "A lei protege qualquer pessoa." } ],
+      "limites": "A lei fala em violência ou ameaça grave, e muita gente defende que a falta de consentimento já bastasse. Um projeto que aumenta estas penas passou na Câmara em maio de 2026 e foi para o Senado.",
+      "usar": ["Na dúvida, pergunte. Se a resposta não é um sim claro, pare.", "Se aconteceu com você, a culpa não é sua. Vá a um hospital do SUS, de preferência em até 72 horas, para receber remédios que evitam doenças. O atendimento não depende de boletim de ocorrência.", "Ligue 180, 190 em perigo, ou 188 se precisar conversar."],
+      "fontes": ["estupro", "estuproPl"] },
+    { "id": "vulneravel", "nome": "Menor de 14 anos e quem não pode consentir", "norma": "Código Penal, art. 217-A", "nova": "Reforçada em dezembro de 2025 e março de 2026",
+      "diz": "Qualquer ato sexual com menor de 14 anos é crime, com pena de 10 a 18 anos, mesmo que a pessoa tenha dito sim. Também vale para quem não consegue entender ou reagir, como alguém desacordado ou muito bêbado.",
+      "porque": "Uma criança não tem como consentir em igualdade com alguém mais velho. A lei de 2026 deixou isso escrito porque alguns juízes ainda absolviam por causa de “namoro”.",
+      "exemplos": [ { "caso": "Um jovem de 19 namora uma menina de 13, e a família aceita.", "vale": "É crime. O sim dela, o da família e até uma gravidez não mudam isso." }, { "caso": "A pessoa bebeu tanto que apagou.", "vale": "Quem não pode resistir não consente. É estupro de vulnerável." } ],
+      "limites": "De 14 anos em diante, a lei admite o consentimento, mas não se houver violência, ameaça, pagamento ou exploração.",
+      "usar": ["Pergunte a idade. Na dúvida, não aconteça nada.", "Se um amigo ou amiga está bêbado demais, leve para casa em segurança.", "Suspeita de abuso de criança? Disque 100, de graça e sem dizer o nome."],
+      "fontes": ["l15280", "vulneravel"] },
+    { "id": "importunacao", "nome": "Passar a mão, encostar, beijar à força", "norma": "Código Penal, arts. 215-A e 216-A",
+      "diz": "Fazer um ato sexual contra alguém sem a permissão da pessoa é importunação sexual, com pena de 1 a 5 anos. Quando um chefe usa o cargo para conseguir favor sexual, é assédio sexual.",
+      "porque": "A lei é de 2018. Antes, casos no ônibus e no metrô acabavam em multa pequena, e o agressor saía no mesmo dia.",
+      "exemplos": [ { "caso": "No ônibus cheio, um homem se esfrega em alguém.", "vale": "É importunação sexual. Pode ser preso em flagrante." }, { "caso": "No Carnaval, alguém puxa outra pessoa e beija à força.", "vale": "Também é crime. Festa não muda a regra." }, { "caso": "Você se aproxima, conversa, ouve um não e vai embora.", "vale": "Isso é paquera, e pode. O limite é o não." } ],
+      "limites": "Se houve violência ou ameaça grave, o crime é outro e mais pesado.",
+      "usar": ["Viu acontecer? Fique ao lado da vítima, chame o motorista ou o segurança e ligue 190.", "Anote hora, linha e lugar. As câmeras podem ajudar, mas o vídeo costuma ser apagado em poucos dias."],
+      "fontes": ["importunacao"] }
+  ],
+  "debate": { "pergunta": "A escola deveria ensinar sobre consentimento?", "lados": [ { "nome": "Deveria", "texto": "Boa parte dos abusos acontece dentro de casa. A escola pode ser o único lugar em que a criança aprende que aquilo é errado e a quem contar." }, { "nome": "Com cuidado", "texto": "É um assunto de família e de valores. Quem critica quer saber o que será ensinado, em que idade, e poder participar." } ], "pensar": "Com que idade e de que jeito você gostaria de ter aprendido isso?", "fontes": [] },
+  "ligacoes": { "aulas": ["direitos-humanos", "lelia-gonzalez"], "temas": ["etica", "cidadania"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Alguém de 13 anos pode consentir com um ato sexual?", "verso": "Não. Para a lei, menor de 14 nunca consente, mesmo que diga sim, namore ou a família aceite." },
+    { "nivel": 1, "frente": "É possível mudar de ideia no meio?", "verso": "Sim, a qualquer momento. Quem força depois do não pode responder por estupro." },
+    { "nivel": 2, "frente": "Qual a diferença entre importunação e assédio sexual?", "verso": "Importunação é o ato sexual sem permissão, feito por qualquer pessoa. No assédio, quem faz usa o cargo de chefe para conseguir vantagem sexual." }
+  ]
+}

@@ -51,6 +51,7 @@ function ListaTemas() {
           );
         })}
       </ul>
+      <p><a href="#/direitos">Direitos e leis</a>: o que você pode exigir e quem cobrar em cada um destes problemas.</p>
       <p className="nota-lateral">Próximos temas: {PROXIMOS.join(', ').toLowerCase().replace('sus', 'SUS')}.</p>
       <section className="painel" aria-labelledby="t-como-ler">
         <h2 id="t-como-ler" className="titulo-secao">Como ler esta área</h2>
