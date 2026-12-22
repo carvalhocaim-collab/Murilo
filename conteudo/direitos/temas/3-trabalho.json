@@ -1,0 +1,42 @@
+{
+  "id": "trabalho", "titulo": "Trabalho", "pergunta": "O que o patrão deve a você, mesmo que ele não conte?", "conferido": "2026-12-22",
+  "resumo": "Os direitos de quem tem carteira assinada. A jornada mudou este mês, então muita informação na internet está velha.",
+  "leis": [
+    { "id": "jornada", "nome": "Dois dias de folga e jornada menor", "norma": "Constituição, art. 7º, XIII e XV, mudados pela Emenda 141/2026", "nova": "Vale desde 16 de dezembro de 2026",
+      "diz": "O trabalhador tem dois dias de folga pagos por semana, um deles de preferência no domingo. O limite é de 8 horas por dia e 42 por semana, e cai para 40 a partir de 16 de dezembro de 2027. O salário não pode diminuir por isso.",
+      "porque": "Antes, o limite era de 44 horas com uma folga, a escala 6x1. A mudança veio de uma campanha de trabalhadores por mais descanso, estudo e tempo com a família.",
+      "exemplos": [ { "caso": "Uma loja mantém você seis dias por semana, com uma folga.", "vale": "Em regra, isso não pode mais. Uma exceção precisa vir de convenção ou acordo coletivo, com a folga compensada no mesmo mês." }, { "caso": "O patrão reduz as horas e quer baixar o salário.", "vale": "Não pode. A emenda proíbe a redução por esse motivo." } ],
+      "limites": "Escala 12x36, telemarketing, motoristas e outras categorias têm regras próprias. Quem tem curso superior e salário muito alto pode ter outro controle de horário. Sem carteira, essas regras não protegem sozinhas: primeiro é preciso provar o vínculo.",
+      "usar": ["Anote os seus horários de entrada e saída.", "Pergunte ao sindicato o que diz a convenção da sua categoria.", "Denuncie ao Ministério do Trabalho se a regra não for cumprida."],
+      "fontes": ["ec141", "mte", "cf"] },
+    { "id": "basico", "nome": "Férias, 13º, FGTS e hora extra", "norma": "Constituição, art. 7º, III, VIII, XVI e XVII",
+      "diz": "Quem tem carteira assinada recebe 13º salário, férias com um terço a mais, FGTS e hora extra com pelo menos 50% a mais.",
+      "porque": "Sozinho, o empregado tem menos força que a empresa para negociar. A lei põe um mínimo que nem um contrato assinado pode tirar.",
+      "exemplos": [ { "caso": "O contrato diz: “o funcionário abre mão do 13º”.", "vale": "Essa parte não vale nada. O 13º continua devido." }, { "caso": "Você saiu do emprego depois de seis meses.", "vale": "Em regra, tem direito a metade do 13º e a férias proporcionais. Se a demissão foi por justa causa, isso muda." } ],
+      "limites": "Quem trabalha por conta própria, sem vínculo, não tem esses direitos. No caso dos aplicativos, o STF ainda não decidiu se há vínculo e deixou o julgamento para 2027.",
+      "usar": ["Confira o contrato na Carteira de Trabalho Digital e os depósitos no aplicativo FGTS.", "O prazo para cobrar na Justiça é de 2 anos depois de sair, e vale para os últimos 5 anos."],
+      "fontes": ["cf", "apps"] },
+    { "id": "idade", "nome": "Idade para trabalhar", "norma": "Constituição, art. 7º, XXXIII",
+      "diz": "Antes dos 16 anos é proibido trabalhar, menos como aprendiz, a partir dos 14. Antes dos 18, nada de trabalho noturno, perigoso ou insalubre.",
+      "porque": "O trabalho cedo tira a criança da escola e mantém a pobreza na família. Quem para de estudar costuma ganhar menos a vida toda.",
+      "exemplos": [ { "caso": "Um jovem de 15 anos é contratado como aprendiz, com curso e carteira.", "vale": "Pode. O contrato de aprendiz junta trabalho e formação." }, { "caso": "Uma jovem de 17 anos é chamada para o turno da madrugada.", "vale": "Não pode, mesmo que ela queira e que os pais autorizem." } ],
+      "limites": "A lei existe, mas a necessidade da família empurra muita criança para o trabalho. Só proibir não resolve.",
+      "usar": ["Procure vagas de jovem aprendiz, com carteira assinada.", "Denuncie trabalho infantil pelo Disque 100."],
+      "fontes": ["cf"] },
+    { "id": "filhos", "nome": "Licença para quem tem filho", "norma": "Constituição, art. 7º, XVIII e XIX, e Lei 15.371/2026", "nova": "Muda em 1º de janeiro de 2027",
+      "diz": "A mãe tem 120 dias de licença, com salário. O pai tem 5 dias até o fim de 2026 e 10 dias a partir de janeiro de 2027. A lei prevê 15 dias em 2028 e 20 em 2029.",
+      "porque": "O bebê precisa de cuidado, e ninguém deve perder o emprego por isso. A licença maior do pai também divide melhor o cuidado, que hoje pesa mais sobre a mãe.",
+      "exemplos": [ { "caso": "O bebê nasce em fevereiro de 2027 e o pai tem carteira assinada.", "vale": "Ele tem direito a 10 dias, com o salário integral." } ],
+      "limites": "Os 20 dias em 2029 dependem de o governo cumprir a meta das contas públicas. Empresas do programa Empresa Cidadã dão mais tempo.",
+      "usar": ["Avise a empresa e entregue a certidão de nascimento.", "Quem é autônomo ou MEI deve olhar as regras no INSS."],
+      "fontes": ["cf", "paternidade"] }
+  ],
+  "debate": { "pergunta": "Mais direitos no trabalho ajudam ou tiram empregos?", "lados": [ { "nome": "Ajudam", "texto": "Descanso melhora a saúde e o rendimento, e o trabalhador com tempo e renda estuda e consome mais." }, { "nome": "Podem tirar", "texto": "O custo sobe, e pequenas empresas podem contratar menos, subir preços ou empurrar gente para a informalidade." } ], "pensar": "A nova jornada acabou de começar. O que você mediria daqui a um ano para saber se deu certo?", "fontes": ["mte"] },
+  "ligacoes": { "aulas": ["mundo-do-trabalho", "era-vargas"], "temas": ["trabalho"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "O que a Emenda 141/2026 mudou na folga e na jornada?", "verso": "Dois dias de folga por semana, em vez de um. O limite caiu de 44 para 42 horas em dezembro de 2026 e cai para 40 em dezembro de 2027, sem redução de salário." },
+    { "nivel": 1, "frente": "Quanto a mais vale, no mínimo, a hora extra?", "verso": "50% a mais que a hora normal." },
+    { "nivel": 1, "frente": "Com que idade se pode trabalhar no Brasil?", "verso": "A partir dos 16 anos, ou dos 14 como aprendiz. Trabalho noturno, perigoso ou insalubre, só a partir dos 18." },
+    { "nivel": 3, "frente": "Se o empregado assinou que abre mão do 13º, por que isso não vale?", "verso": "Porque a lei fixa um mínimo que o contrato não pode tirar. Ela protege quem tem menos força para negociar." }
+  ]
+}

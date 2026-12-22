@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { aulaDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, temaBrasilDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
+import { aulaDoCartao, direitoDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, temaBrasilDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
 import { MODULO_PSI, NIVEIS_PSI } from '../dados/psicologiaRelacoes';
 import { MODULO_CAP } from '../dados/capacidades';
 import { ehDeLicao, ehErro, ehEscuta, ehFraseMinha, falaDoCartao, linguaDoCartao, linguaPorId } from '../dados/linguas';
@@ -75,6 +75,7 @@ export function CartaoEstudo({
   const pais = paisDoCartao(cartao);
   const pessoa = pessoaDoCartao(cartao);
   const brasil = temaBrasilDoCartao(cartao);
+  const direito = direitoDoCartao(cartao);
   const modulo = moduloPorId.get(cartao.modulo);
   const lingua = linguaPorId.get(linguaDoCartao(cartao.id)!);
   const fala = lingua && falaDoCartao(cartao.id);
@@ -86,6 +87,8 @@ export function CartaoEstudo({
         ? `Pessoas da história · ${pessoa.nome}`
         : brasil
         ? `Brasil hoje · ${brasil.titulo}`
+        : direito
+        ? `Direitos · ${direito}`
         : modulo
         ? `Módulo ${modulo.numero} · ${modulo.titulo}`
         : cartao.modulo === 'relacoes'
@@ -97,7 +100,7 @@ export function CartaoEstudo({
               : lingua
                 ? `Línguas · ${lingua.nome}`
                 : '';
-  const deClaude = !!(aula || pais || pessoa || brasil || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_CAP || (lingua && !ehFraseMinha(cartao.id)));
+  const deClaude = !!(aula || pais || pessoa || brasil || direito || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_CAP || (lingua && !ehFraseMinha(cartao.id)));
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {

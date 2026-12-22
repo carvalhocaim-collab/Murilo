@@ -193,6 +193,7 @@ function MateriaAulas({ m }: { m: Materia }) {
         <ul className="lista">
           <li><a href={`#/biblioteca/${m.id}`}>Livros de {m.nome}, do mais fácil ao mais difícil</a>, e as fichas dos pensadores</li>
           {nMarcos > 0 && <li><a href={`#/marcos/${m.id}`}>{nMarcos} momentos que marcaram {m.nome}</a></li>}
+          {m.id === 'politica' && <li><a href="#/direitos">Direitos e leis</a>: os seus direitos, quem faz o quê e como uma lei funciona</li>}
           {temasBrasil.filter((t) => t.area === m.id).map((t) => (
             <li key={t.id}><a href={`#/brasil/${t.id}`}>Brasil hoje: {t.titulo}</a>, com números, causas e soluções em disputa</li>
           ))}

@@ -1,0 +1,12 @@
+[
+  { "texto": "A polícia me parou e quer me revistar", "ir": "liberdade/abordagem" },
+  { "texto": "Comprei pela internet e me arrependi", "ir": "consumo/arrependimento" },
+  { "texto": "O produto veio com defeito", "ir": "consumo/defeito" },
+  { "texto": "Trabalho seis dias por semana", "ir": "trabalho/jornada" },
+  { "texto": "Sofri ou vi racismo", "ir": "protecao/racismo" },
+  { "texto": "Uma mulher que conheço corre perigo em casa", "ir": "protecao/maria-da-penha" },
+  { "texto": "Não consigo atendimento no SUS", "ir": "saude/sus" },
+  { "texto": "Preciso de advogado e não posso pagar", "ir": "justica/defensoria" },
+  { "texto": "Quero saber como a prefeitura gasta o dinheiro", "ir": "participar/informacao" },
+  { "texto": "Quero entrar na faculdade vindo da escola pública", "ir": "educacao/cotas" }
+]

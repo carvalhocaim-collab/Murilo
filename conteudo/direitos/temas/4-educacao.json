@@ -1,0 +1,42 @@
+{
+  "id": "educacao", "titulo": "Educação e juventude", "pergunta": "O que a lei garante para você estudar, chegar à faculdade e circular pelo país?", "conferido": "2026-12-22",
+  "resumo": "O direito à escola, as cotas para quem veio da escola pública e os benefícios para jovens de 15 a 29 anos.",
+  "leis": [
+    { "id": "escola", "nome": "Vaga na escola é direito que se cobra", "norma": "LDB, Lei 9.394/1996, arts. 4º e 5º",
+      "diz": "O Estado deve oferecer escola gratuita dos 4 aos 17 anos. Quem passou da idade também pode terminar o ensino fundamental e o médio, de graça.",
+      "porque": "A lei chama isso de direito público subjetivo: não é favor nem depende da boa vontade do governo. Se faltar vaga, a pessoa pode exigir na Justiça.",
+      "exemplos": [ { "caso": "A mãe ouve que não há vaga para a filha de 6 anos.", "vale": "Ela pode exigir a vaga, e na escola pública mais perto de casa. A ação é gratuita." }, { "caso": "Um adulto de 30 anos quer terminar o ensino médio.", "vale": "Ele tem direito à EJA, a educação de jovens e adultos, inclusive à noite." } ],
+      "limites": "Vaga garantida não é aprendizado garantido. Veja os números em Brasil hoje, no tema Educação.",
+      "usar": ["Peça a recusa por escrito na secretaria de educação.", "Leve ao Conselho Tutelar, à Defensoria ou ao Ministério Público."],
+      "fontes": ["ldb"] },
+    { "id": "cotas", "nome": "Cotas para a escola pública", "norma": "Lei 12.711/2012, Lei de Cotas",
+      "diz": "Pelo menos metade das vagas das universidades e dos institutos federais é de quem fez todo o ensino médio em escola pública. Metade delas é para famílias com renda de até um salário mínimo por pessoa.",
+      "porque": "A maioria dos jovens faz o ensino médio na rede pública, mas os cursos mais disputados eram ocupados por quem vinha da rede particular. A cota tenta corrigir o ponto de partida.",
+      "exemplos": [ { "caso": "Você fez todo o ensino médio em escola pública e tira uma nota que passa na ampla concorrência.", "vale": "Você entra pela ampla concorrência, e a vaga de cota fica para outra pessoa. É assim desde a mudança de 2023." }, { "caso": "Um aluno fez o 1º ano em escola particular, com bolsa.", "vale": "Em regra, ele perde o direito: a lei pede o ensino médio todo na rede pública." } ],
+      "limites": "Dentro das cotas há vagas para pretos, pardos, indígenas, quilombolas e pessoas com deficiência, conforme a população de cada estado. Universidades estaduais têm regras próprias.",
+      "usar": ["Guarde o histórico escolar dos três anos.", "Junte os comprovantes de renda antes do Sisu, porque o prazo é curto."],
+      "fontes": ["cotas"] },
+    { "id": "isencao", "nome": "Fazer o Enem sem pagar", "norma": "Regras do Inep para a isenção da taxa",
+      "diz": "Não paga quem está no último ano do ensino médio público, quem é de família de baixa renda no CadÚnico, ou quem fez todo o ensino médio na rede pública e tem renda de até um salário mínimo e meio por pessoa.",
+      "porque": "A taxa afastaria justamente quem mais precisa da prova para mudar de vida.",
+      "exemplos": [ { "caso": "Você saiu da escola pública em 2025 e quer fazer o Enem 2027.", "vale": "Não entra mais como aluno do último ano. Pode pedir pela renda ou pelo CadÚnico." }, { "caso": "A pessoa ganhou a isenção em 2026, faltou e quer de novo.", "vale": "Precisa justificar a falta, no prazo do edital." } ],
+      "limites": "O pedido vem antes da inscrição, num prazo próprio. As datas de 2027 dependem do edital, que ainda não encontrei publicado.",
+      "usar": ["Atualize o CadÚnico no CRAS da sua cidade.", "Fique de olho na Página do Participante, no site do Inep."],
+      "fontes": ["enem"] },
+    { "id": "id-jovem", "nome": "Meia-entrada e viagem de graça", "norma": "Lei 12.852/2013, Estatuto da Juventude",
+      "diz": "Jovem de 15 a 29 anos, no CadÚnico e com renda da família de até dois salários mínimos, paga meia-entrada mesmo sem estudar. Cada ônibus entre estados tem 2 lugares grátis para esses jovens e mais 2 com 50% de desconto.",
+      "porque": "Cultura e viagem também formam uma pessoa. A lei tenta impedir que só quem tem dinheiro conheça outros lugares, shows, museus e cinemas.",
+      "exemplos": [ { "caso": "Você quer viajar de ônibus para outro estado e fazer uma prova.", "vale": "Com a ID Jovem, peça um dos dois lugares gratuitos com antecedência." } ],
+      "limites": "As vagas são poucas e valem no ônibus convencional. Taxas e pedágio podem ser cobrados. A meia-entrada vai até 40% dos ingressos.",
+      "usar": ["Emita a ID Jovem de graça, no aplicativo ou no site do governo.", "Leve também um documento com foto."],
+      "fontes": ["juventude"] }
+  ],
+  "debate": { "pergunta": "As cotas são justas?", "lados": [ { "nome": "São", "texto": "Tratar igual quem largou de lugares muito diferentes mantém a desigualdade. A nota mede também a escola e a renda, não só o esforço." }, { "nome": "Não resolvem", "texto": "O certo seria melhorar a escola pública. A cota age no fim do caminho e pode ser injusta com quem ficou de fora por pouco." } ], "pensar": "Melhorar a escola e ter cotas são ideias opostas ou dá para defender as duas?", "fontes": ["cotas"] },
+  "ligacoes": { "aulas": ["bourdieu", "desigualdade"], "temas": ["desigualdade", "cidadania"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Dos quantos aos quantos anos a escola é obrigatória e gratuita?", "verso": "Dos 4 aos 17 anos. Quem passou da idade também tem direito a terminar." },
+    { "nivel": 2, "frente": "Como a Lei de Cotas usa a ampla concorrência desde 2023?", "verso": "O candidato concorre primeiro na ampla concorrência. Só vai para a vaga reservada se a nota não bastar." },
+    { "nivel": 1, "frente": "Quem pode ter a ID Jovem?", "verso": "Jovens de 15 a 29 anos, no CadÚnico, com renda da família de até dois salários mínimos." },
+    { "nivel": 2, "frente": "O que quer dizer que a educação básica é um “direito público subjetivo”?", "verso": "Que a pessoa pode exigir a vaga do governo, até na Justiça. Não é favor." }
+  ]
+}

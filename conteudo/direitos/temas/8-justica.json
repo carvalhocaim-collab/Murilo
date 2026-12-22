@@ -1,0 +1,41 @@
+{
+  "id": "justica", "titulo": "Como fazer um direito valer", "pergunta": "O direito foi negado. E agora, para onde ir sem dinheiro?", "conferido": "2026-12-22",
+  "resumo": "Os caminhos de graça para reclamar, processar e se defender. É o que transforma lei escrita em direito de verdade.",
+  "leis": [
+    { "id": "defensoria", "nome": "Advogado de graça", "norma": "Constituição, art. 5º, LXXIV, e art. 134",
+      "diz": "Quem não pode pagar tem direito a advogado gratuito do Estado, para se defender e também para processar.",
+      "porque": "Sem isso, a Justiça seria só para quem tem dinheiro. A igualdade perante a lei ficaria no papel.",
+      "exemplos": [ { "caso": "A família foi ameaçada de despejo e não pode pagar advogado.", "vale": "Pode procurar a Defensoria Pública do estado." }, { "caso": "O problema é com o INSS.", "vale": "Aí é a Defensoria Pública da União, a DPU." } ],
+      "limites": "Cada Defensoria define o seu limite de renda, e nem toda cidade tem uma. Onde não há, peça ao juiz um advogado gratuito ou procure a faculdade de Direito mais perto.",
+      "usar": ["Leve documento, comprovante de renda e de endereço e tudo o que prova o caso.", "Conte os fatos em ordem, com datas."],
+      "fontes": ["cf"] },
+    { "id": "pequenas-causas", "nome": "Juizado de pequenas causas", "norma": "Lei 9.099/1995, Juizados Especiais",
+      "diz": "Para casos simples de até 40 salários mínimos. Até 20 salários, você entra sem advogado. Na primeira fase, não paga nada.",
+      "porque": "Um processo comum custa caro e demora. Muita gente desistia de cobrar um valor pequeno, e quem devia contava com isso.",
+      "exemplos": [ { "caso": "A loja não devolve R$ 400 de uma compra cancelada.", "vale": "Você vai ao juizado, conta o caso e entrega as provas. Primeiro há uma tentativa de acordo." } ],
+      "limites": "Quem perde e quer recorrer precisa de advogado e, em regra, paga custas. Causa trabalhista vai para a Justiça do Trabalho, não para o juizado.",
+      "usar": ["Tente resolver antes e guarde os protocolos.", "Procure o Juizado Especial Cível da sua cidade.", "Não falte à audiência, ou o caso é encerrado."],
+      "fontes": ["juizado"] },
+    { "id": "servico-publico", "nome": "Reclamar do serviço público", "norma": "Lei 13.460/2017",
+      "diz": "Você tem direito a ser bem atendido, sem discriminação e sem exigência inútil. A ouvidoria não pode recusar a sua reclamação e deve responder em até 30 dias, que podem virar 60.",
+      "porque": "O serviço público é pago com o imposto de todos, até do mais pobre, que paga imposto em cada compra. Atender bem é obrigação.",
+      "exemplos": [ { "caso": "O atendente do posto grita com a sua avó.", "vale": "Ela pode reclamar na ouvidoria e pedir providência." }, { "caso": "A luz vai ser cortada por falta de pagamento, numa sexta-feira.", "vale": "O corte não pode começar em sexta, sábado, domingo, feriado ou véspera de feriado, e exige aviso antes." } ],
+      "limites": "A ouvidoria cobra e responde, mas não julga. Se não resolver, vá ao Ministério Público ou à Justiça.",
+      "usar": ["Use o Fala.BR ou a ouvidoria do estado ou da cidade.", "Escreva o quê, onde, quando e quem.", "Guarde o protocolo."],
+      "fontes": ["ouvidoria"] },
+    { "id": "acesso", "nome": "Nenhum direito fica fora da Justiça", "norma": "Constituição, art. 5º, XXXV e XXXVI",
+      "diz": "Nenhuma lei pode impedir você de levar ao juiz uma lesão ou uma ameaça a direito. E uma lei nova não tira o direito que você já tinha conquistado.",
+      "porque": "Se o governo pudesse proibir uma queixa, ele escaparia de qualquer controle. E ninguém planeja a vida se a regra muda para trás.",
+      "exemplos": [ { "caso": "Um contrato diz que você “não poderá entrar na Justiça”.", "vale": "Num contrato de consumo ou de adesão, em regra essa parte não vale." }, { "caso": "Uma pessoa já cumpriu tudo para se aposentar, e a regra muda.", "vale": "Ela mantém o direito pela regra antiga." } ],
+      "limites": "Poder pedir não é ganhar. É preciso provar, respeitar os prazos e ter paciência com a demora.",
+      "usar": ["Não deixe para depois: muitos direitos têm prazo para cobrar."],
+      "fontes": ["cf"] }
+  ],
+  "debate": { "pergunta": "A Justiça no Brasil é igual para ricos e pobres?", "lados": [ { "nome": "Na lei, sim", "texto": "Todos são iguais perante a lei, e há Defensoria, juizado e gratuidade para quem não pode pagar." }, { "nome": "Na prática, não", "texto": "Quem tem bons advogados recorre mais e espera melhor. Quem é pobre muitas vezes nem sabe que tinha um direito." } ], "pensar": "O que ajudaria mais: mais defensores, processos mais rápidos ou ensinar direitos na escola? Por quê?", "fontes": [] },
+  "ligacoes": { "aulas": ["constituicao-1988", "rawls"], "temas": ["cidadania", "desigualdade"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Até que valor dá para ir ao Juizado Especial sem advogado?", "verso": "Até 20 salários mínimos. O juizado aceita casos de até 40." },
+    { "nivel": 1, "frente": "Em quanto tempo a ouvidoria deve responder?", "verso": "Em até 30 dias, que podem ser prorrogados uma vez por mais 30." },
+    { "nivel": 2, "frente": "O que é um direito adquirido?", "verso": "Um direito que a pessoa já conquistou pela regra em vigor. Uma lei nova não pode tirá-lo." }
+  ]
+}

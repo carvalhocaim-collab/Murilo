@@ -1,0 +1,34 @@
+{
+  "id": "protecao", "titulo": "Racismo e violência em casa", "pergunta": "Como a lei protege quem é atacado por ser quem é, ou por quem devia cuidar?", "conferido": "2026-12-22",
+  "resumo": "Duas leis que nasceram da luta de quem sofria a violência, e o que fazer quando ela acontece com você ou com alguém próximo.",
+  "leis": [
+    { "id": "racismo", "nome": "Racismo é crime sem fiança e sem prazo", "norma": "Constituição, art. 5º, XLII, e Lei 7.716/1989",
+      "diz": "Racismo não tem fiança e não prescreve: a pessoa pode ser processada mesmo anos depois. Desde 2023, ofender alguém pela raça, cor, etnia ou origem também é racismo, com pena de 2 a 5 anos de prisão e multa.",
+      "porque": "O Brasil foi o último país das Américas a abolir a escravidão, em 1888, e não reparou quem foi libertado. Antes de 2023, a ofensa racial era tratada como crime mais leve.",
+      "exemplos": [ { "caso": "Um torcedor xinga um jogador pela cor da pele.", "vale": "É crime de racismo. Além da pena, ele pode ser proibido de ir a estádios por 3 anos." }, { "caso": "O segurança segue só os clientes negros da loja.", "vale": "Pode ser discriminação. Vale guardar vídeo e nomes de testemunhas." }, { "caso": "A pessoa diz que “era só brincadeira”.", "vale": "Não livra. A lei aumenta a pena quando a ofensa vem como diversão." } ],
+      "limites": "A lei existe, mas provar é difícil, e muitos casos param no caminho. Por isso a prova logo no começo conta tanto.",
+      "usar": ["Em perigo, ligue 190.", "Guarde vídeo, prints com data e nomes de testemunhas.", "Registre o boletim de ocorrência e peça que conste “racismo”.", "O Disque 100 recebe denúncias, de graça."],
+      "fontes": ["cf", "racismo"] },
+    { "id": "maria-da-penha", "nome": "Lei Maria da Penha", "norma": "Lei 11.340/2006", "nova": "Mudou várias vezes em 2026",
+      "diz": "Protege a mulher contra violência em casa, na família ou em relação amorosa. A violência pode ser física, psicológica, sexual, patrimonial, moral ou vicária, que é ferir filhos ou parentes para atingir a mulher.",
+      "porque": "Maria da Penha ficou paraplégica depois que o marido atirou nela, em 1983. A demora da Justiça levou o Brasil a ser responsabilizado pela Comissão Interamericana de Direitos Humanos em 2001. A lei veio em 2006.",
+      "exemplos": [ { "caso": "O namorado controla o celular e o dinheiro e ameaça, mas nunca bateu.", "vale": "Já é violência, psicológica e patrimonial. Ela pode pedir proteção." }, { "caso": "Ela tem medo de registrar um boletim de ocorrência.", "vale": "A medida protetiva não depende do boletim. O juiz decide em até 48 horas." }, { "caso": "O agressor volta a procurar a vítima, mesmo com a ordem de distância.", "vale": "Isso é crime, com pena de 2 a 5 anos de prisão." } ],
+      "limites": "A medida é um papel: precisa de fiscalização para proteger. Desde 2026, o juiz pode mandar o agressor usar tornozeleira, com alerta para a vítima.",
+      "usar": ["Em perigo agora, ligue 190.", "O Ligue 180 orienta de graça, 24 horas por dia.", "Se for com alguém que você conhece, ouça, acredite e não pressione. Ajude a achar um lugar seguro."],
+      "fontes": ["penha"] },
+    { "id": "vitimas", "nome": "Os direitos de quem foi vítima", "norma": "Constituição, art. 5º, LXXX, criado pela Emenda 142/2026", "nova": "Vale desde dezembro de 2026",
+      "diz": "A vítima de um crime tem direito a proteção, informação, assistência, acesso à Justiça e participação no processo.",
+      "porque": "O processo penal é uma disputa entre o Estado e o acusado. A vítima muitas vezes nem sabia o que tinha acontecido com o caso dela.",
+      "exemplos": [ { "caso": "Uma pessoa foi assaltada e quer saber se o processo andou.", "vale": "Ela tem direito a essa informação. Pode pedir na delegacia, no Ministério Público ou pela Defensoria." } ],
+      "limites": "É muito novo. Outras leis ainda devem detalhar como isso funciona na prática.",
+      "usar": ["Guarde o número do boletim de ocorrência.", "Pergunte pelo inquérito na delegacia ou no Ministério Público."],
+      "fontes": ["cf", "ec142"] }
+  ],
+  "debate": { "pergunta": "Pena maior diminui esse tipo de violência?", "lados": [ { "nome": "Diminui", "texto": "A pena alta mostra que a sociedade leva o crime a sério e tira o agressor de perto da vítima." }, { "nome": "Sozinha, não", "texto": "Muitos estudos indicam que a certeza de ser punido pesa mais que o tamanho da pena. Sem denúncia, investigação e prevenção na escola, a lei fica no papel." } ], "pensar": "O que faria uma pessoa que hoje se cala denunciar?", "fontes": [] },
+  "ligacoes": { "aulas": ["lelia-gonzalez", "direitos-humanos"], "temas": ["cidadania", "desigualdade"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "O que quer dizer que o racismo é inafiançável e imprescritível?", "verso": "Que não se paga fiança para sair da prisão e que o crime pode ser julgado a qualquer tempo." },
+    { "nivel": 1, "frente": "Quais formas de violência a Lei Maria da Penha reconhece?", "verso": "Física, psicológica, sexual, patrimonial, moral e, desde 2026, vicária." },
+    { "nivel": 2, "frente": "É preciso boletim de ocorrência para pedir medida protetiva?", "verso": "Não. O pedido independe do boletim, e o juiz decide em até 48 horas." }
+  ]
+}

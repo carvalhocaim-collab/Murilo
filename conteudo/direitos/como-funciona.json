@@ -1,0 +1,49 @@
+{
+  "conferido": "2026-12-22",
+  "piramide": [
+    { "nome": "Constituição", "texto": "A lei mais alta. Diz quem pode fazer o quê e quais são os seus direitos básicos. Nenhuma outra regra pode ir contra ela." },
+    { "nome": "Emenda à Constituição", "texto": "Muda um pedaço da Constituição. Precisa de 3/5 dos votos, em dois turnos, na Câmara e no Senado. O presidente não sanciona nem veta." },
+    { "nome": "Leis", "texto": "Feitas pelo Congresso, pelas assembleias dos estados ou pelas câmaras municipais, cada uma nos seus assuntos. A lei complementar exige maioria absoluta; a ordinária, maioria dos presentes." },
+    { "nome": "Medida provisória", "texto": "O presidente edita e ela já vale como lei, em casos de relevância e urgência. Dura 60 dias, prorrogáveis por mais 60. Se o Congresso não aprovar, perde a validade." },
+    { "nome": "Decretos e portarias", "texto": "Explicam como cumprir uma lei. Não podem criar obrigação que a lei não criou." }
+  ],
+  "caminho": [
+    { "passo": "Alguém propõe", "texto": "Deputados, senadores, comissões, o presidente, tribunais, o procurador-geral ou o povo, com assinaturas.", "exemplo": "Em 2023 foi apresentado o PL 4.088, para pôr educação política na escola." },
+    { "passo": "As comissões analisam", "texto": "Elas veem se o projeto respeita a Constituição e se é bom no mérito. Muitos projetos param aqui.", "exemplo": "Cada comissão tem um relator, que escreve um parecer a favor ou contra." },
+    { "passo": "Uma casa vota e a outra revisa", "texto": "O projeto passa pela Câmara e pelo Senado. Se a segunda casa muda o texto, a mudança volta para a primeira.", "exemplo": "O PL 4.088 foi aprovado no Senado em junho de 2026." },
+    { "passo": "O presidente sanciona ou veta", "texto": "Ele tem 15 dias úteis. Se ficar calado, a lei está sancionada. O veto pode ser de tudo ou de uma parte.", "exemplo": "O projeto foi sancionado sem vetos." },
+    { "passo": "O Congresso pode derrubar o veto", "texto": "Precisa da maioria absoluta dos deputados e dos senadores. A última palavra sobre o texto é do Congresso.", "exemplo": "Aqui não houve veto para derrubar." },
+    { "passo": "A lei é publicada e começa a valer", "texto": "Ela sai no Diário Oficial. Pode valer na hora ou depois de um prazo escrito na própria lei.", "exemplo": "A Lei 15.468 saiu em 14 de julho de 2026. Já a lei da nova licença-paternidade saiu em abril de 2026 e só vale a partir de janeiro de 2027." },
+    { "passo": "A Justiça pode ser chamada", "texto": "Se a lei ferir a Constituição, o STF pode derrubá-la, mas só quando alguém autorizado entra com uma ação ou um processo chega até lá.", "exemplo": "Partidos, a OAB e o procurador-geral estão entre os que podem pedir isso." }
+  ],
+  "ler": [
+    { "nome": "Artigo (art.)", "texto": "A unidade da lei. “Art. 5º” é o artigo quinto." },
+    { "nome": "Caput", "texto": "A frase principal do artigo, antes das divisões." },
+    { "nome": "Parágrafo (§)", "texto": "Completa o caput ou traz uma exceção. Leia sempre: a exceção costuma estar aqui." },
+    { "nome": "Inciso (I, II, III)", "texto": "Item de uma lista, em número romano. O direito de ficar calado está no art. 5º, inciso LXIII (63)." },
+    { "nome": "Alínea (a, b, c)", "texto": "Divisão de um inciso, em letras." },
+    { "nome": "“Na forma da lei”", "texto": "Aviso de que outra lei detalha aquele direito. Procure qual é." }
+  ],
+  "regras": [
+    { "nome": "Só a lei obriga", "texto": "Ninguém é obrigado a fazer ou deixar de fazer algo senão por causa da lei (art. 5º, II). Já o governo só pode fazer o que a lei autoriza." },
+    { "nome": "Não há crime sem lei anterior", "texto": "Se algo virou crime hoje, quem fez ontem não pode ser punido (art. 5º, XXXIX e XL). Mas uma lei penal mais leve volta para beneficiar quem já foi condenado." },
+    { "nome": "Alguns direitos não podem ser abolidos", "texto": "Voto direto e secreto, separação dos poderes, federação e direitos individuais são cláusulas pétreas: nem uma emenda pode acabar com eles (art. 60, § 4º)." },
+    { "nome": "Lei escrita não é lei cumprida", "texto": "Ter o direito é o começo. Para ele valer, é preciso serviço funcionando, fiscalização e gente que saiba cobrar." }
+  ],
+  "escola": {
+    "titulo": "A escola devia ter ensinado isso?",
+    "texto": [
+      "Sim, em parte já devia. A LDB, a lei geral da educação, manda estudar a “realidade social e política, especialmente do Brasil”. O que a sua experiência mostra é a distância entre a lei e a sala de aula. Para saber se é assim na maioria das escolas públicas, seria preciso uma pesquisa, porque uma experiência sozinha não prova o geral.",
+      "E isso mudou depois que você saiu. A Lei 15.468, publicada em 14 de julho de 2026, tornou educação política e direitos da cidadania conteúdo obrigatório da educação básica. Falta ver como cada escola vai cumprir."
+    ],
+    "debate": "Quem defende diz que sem isso o voto fica no escuro e o mais pobre perde mais. Quem critica teme aula com lado político, ou mais um conteúdo sem professor preparado e sem tempo no horário.",
+    "fontes": ["edupol", "ldb"]
+  },
+  "fontes": ["cf", "processo", "edupol", "paternidade"],
+  "cartoes": [
+    { "nivel": 1, "frente": "O que acontece com uma lei que vai contra a Constituição?", "verso": "O STF pode declará-la inconstitucional, e ela deixa de valer. A Constituição está acima de todas as outras regras." },
+    { "nivel": 2, "frente": "Qual a diferença entre uma emenda à Constituição e uma lei comum?", "verso": "A emenda muda a Constituição: exige 3/5 dos votos, em dois turnos, nas duas casas, e não passa pela sanção do presidente. A lei comum exige menos votos e vai para sanção ou veto." },
+    { "nivel": 2, "frente": "O presidente vetou um projeto. Acabou?", "verso": "Não. O Congresso pode derrubar o veto com a maioria absoluta dos deputados e dos senadores." },
+    { "nivel": 1, "frente": "O que é uma cláusula pétrea?", "verso": "Uma parte da Constituição que nem uma emenda pode abolir: federação, voto direto e secreto, separação dos poderes e direitos individuais." }
+  ]
+}

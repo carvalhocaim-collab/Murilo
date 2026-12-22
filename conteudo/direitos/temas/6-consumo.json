@@ -1,0 +1,41 @@
+{
+  "id": "consumo", "titulo": "Compras e dívidas", "pergunta": "O que fazer quando a loja, o banco ou o aplicativo passa você para trás?", "conferido": "2026-12-22",
+  "resumo": "O Código de Defesa do Consumidor é uma das leis mais úteis no dia a dia. Toda loja deve ter um exemplar para consulta.",
+  "leis": [
+    { "id": "arrependimento", "nome": "Desistir da compra feita pela internet", "norma": "Código de Defesa do Consumidor, art. 49",
+      "diz": "Comprou fora da loja, pela internet ou por telefone? Você pode desistir em 7 dias depois de receber, sem explicar, e recebe tudo de volta.",
+      "porque": "Pela tela você não vê nem experimenta o produto. O prazo dá a chance de conferir o que teria visto na loja.",
+      "exemplos": [ { "caso": "O tênis chegou perfeito, mas você não gostou.", "vale": "Pela internet, pode devolver em 7 dias, sem defeito nenhum." }, { "caso": "Você comprou na loja física e se arrependeu.", "vale": "A loja não é obrigada a trocar se não há defeito. Se ela prometeu trocar, tem de cumprir." } ],
+      "limites": "O prazo é curto e conta do dia em que você recebeu. Peça por escrito.",
+      "usar": ["Avise pelo site ou por e-mail e guarde a prova.", "Se não resolver, reclame no Consumidor.gov.br ou no Procon."],
+      "fontes": ["cdc"] },
+    { "id": "defeito", "nome": "Produto com defeito", "norma": "Código de Defesa do Consumidor, arts. 18 e 26",
+      "diz": "Você tem 30 dias para reclamar de produto que se gasta logo, como comida, e 90 dias para o que dura, como celular. A empresa tem 30 dias para consertar. Se não conseguir, você escolhe: outro produto, o dinheiro ou um desconto.",
+      "porque": "Quem fabrica e quem vende conhece o produto melhor que você. Por isso os dois respondem juntos, e a loja não pode só mandar você “procurar a fábrica”.",
+      "exemplos": [ { "caso": "O celular parou com um mês, e a loja diz que a garantia é só com o fabricante.", "vale": "A loja também responde. Você escolhe de quem cobrar." }, { "caso": "Um defeito escondido aparece depois de um ano.", "vale": "O prazo começa a contar quando o defeito aparece, não na compra." } ],
+      "limites": "Mau uso, como celular molhado, não é defeito.",
+      "usar": ["Guarde a nota fiscal e o número da ordem de serviço.", "Depois de 30 dias sem conserto, escreva o que você escolheu."],
+      "fontes": ["cdc"] },
+    { "id": "cobranca", "nome": "Cobrança errada e venda casada", "norma": "Código de Defesa do Consumidor, arts. 30, 39 e 42",
+      "diz": "Se você pagou uma cobrança indevida, recebe em dobro o que pagou a mais, salvo engano justificável. A loja deve cumprir a oferta que anunciou. E não pode obrigar você a levar uma coisa para comprar outra.",
+      "porque": "Um erro pequeno, cobrado de milhões de clientes, dá muito lucro. O valor em dobro tira a vantagem de errar.",
+      "exemplos": [ { "caso": "O banco cobra um seguro que você nunca pediu.", "vale": "Peça o cancelamento e a devolução do que pagou, em dobro." }, { "caso": "O cartaz diz R$ 50, e o caixa cobra R$ 70.", "vale": "Vale o preço anunciado, a não ser em erro muito evidente, como uma TV por R$ 5." } ],
+      "limites": "O dobro é só do que foi pago a mais, não do valor todo.",
+      "usar": ["Tire foto da oferta e guarde a fatura.", "Reclame primeiro na empresa e anote o protocolo."],
+      "fontes": ["cdc"] },
+    { "id": "nome-sujo", "nome": "Nome negativado", "norma": "Código de Defesa do Consumidor, arts. 42 e 43",
+      "diz": "O nome não pode ficar negativado por mais de 5 anos pela mesma dívida. E ninguém pode humilhar ou ameaçar você para cobrar.",
+      "porque": "Dever não é crime. Uma marca para sempre impediria a pessoa de alugar, comprar e recomeçar.",
+      "exemplos": [ { "caso": "O cobrador liga para o seu trabalho e conta da dívida aos colegas.", "vale": "Não pode expor nem constranger. Você pode pedir indenização." }, { "caso": "A dívida tem seis anos e o nome continua sujo.", "vale": "O registro tem de sair. A empresa ainda pode pedir o pagamento, mas sem essa pressão." } ],
+      "limites": "Tirar o nome da lista não apaga a dívida. E golpistas usam falsas promessas de “limpar o nome”.",
+      "usar": ["Consulte o CPF de graça nos sites oficiais do Serasa e do SPC.", "Negocie só pelos canais oficiais."],
+      "fontes": ["cdc"] }
+  ],
+  "debate": { "pergunta": "A lei protege demais o consumidor?", "lados": [ { "nome": "Não", "texto": "Uma pessoa sozinha não tem advogado nem tempo para enfrentar uma empresa grande. Sem a lei, ela desiste." }, { "nome": "Às vezes", "texto": "Regras rígidas custam dinheiro, e esse custo pode voltar no preço. O pequeno comerciante sofre mais que a grande rede." } ], "pensar": "Você já deixou de reclamar de algo por achar que não valia a pena? Quem ganhou com isso?", "fontes": ["cdc"] },
+  "ligacoes": { "aulas": ["financas-pessoais"], "temas": ["cidadania"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Em quantos dias dá para desistir de uma compra pela internet?", "verso": "7 dias depois de receber, sem explicar o motivo e com o dinheiro de volta." },
+    { "nivel": 1, "frente": "Qual o prazo para reclamar de defeito em produto durável?", "verso": "90 dias. Se o defeito é escondido, o prazo começa quando ele aparece." },
+    { "nivel": 1, "frente": "Por quanto tempo o nome pode ficar negativado?", "verso": "No máximo 5 anos pela mesma dívida." }
+  ]
+}

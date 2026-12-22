@@ -9,6 +9,7 @@ import {
   temaEnemPorId,
 } from '../conteudo';
 import { textoDoTema } from './brasil';
+import { contextoDireito } from './direitos';
 import { conceitoPorId, CONEXOES, criticaPorId, ORIGENS } from '../conteudo/rascunho';
 
 /**
@@ -130,6 +131,7 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
       texto: `${textoDoTema(t)}\nEm temas políticos, não tome partido nem diga em quem votar: apresente os melhores argumentos de cada lado e diga o que as evidências mostram.`,
     };
   }
+  if (tipo === 'direito') return contextoDireito(id);
   if (tipo === 'critica' || tipo === 'conceito' || tipo === 'conexao') return contextoRascunho(tipo, id);
   if (tipo === 'questao') {
     const q = questaoEnemPorId.get(id);
