@@ -1,0 +1,40 @@
+[
+ {
+  "id": "america-navegacoes",
+  "disciplina": "historia",
+  "titulo": "Grandes Navegações e povos da América",
+  "peso": "",
+  "competencia": "C1: elementos culturais que constituem as identidades",
+  "comoCai": "Traz um texto de historiador sobre a virada para a Idade Moderna ou sobre os povos que já viviam na América, e pede a relação com a expansão europeia ou com o modo de vida desses povos.",
+  "saber": [
+   "Crise do feudalismo e crescimento do comércio e das cidades nos séculos XIV a XVI.",
+   "Por que Portugal e Espanha saíram na frente: Estado centralizado cedo, posição no Atlântico e interesse no comércio com o Oriente.",
+   "Incas, astecas e maias: impérios e cidades com tributo, agricultura avançada e religião própria, antes da chegada dos europeus.",
+   "A conquista: alianças com povos rivais, doenças, armas e trabalho forçado (mita e encomienda)."
+  ],
+  "armadilhas": [
+   "Tratar os povos indígenas como um grupo só: eram muitos povos, com línguas e formas de governo diferentes.",
+   "Achar que os incas apagavam a cultura dos povos dominados: eles exigiam tributo e culto ao Inca, mas toleravam deuses e línguas locais."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-1453",
+    "his-1492",
+    "his-1500",
+    "eco-potosi"
+   ],
+   "pessoas": [
+    "malinche",
+    "las-casas",
+    "atahualpa"
+   ],
+   "paises": [
+    "espanha",
+    "portugal",
+    "peru",
+    "mexico"
+   ],
+   "aulas": []
+  }
+ }
+]

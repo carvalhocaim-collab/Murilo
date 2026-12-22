@@ -99,7 +99,7 @@ export function Enem() {
 
       <section aria-labelledby="t-areas" className="disciplina-enem">
         <h2 id="t-areas" className="titulo-secao">Escolha uma área</h2>
-        <ul className="grade-temas">
+        <ul className="grade-temas grade-areas-enem">
           {AREAS_ENEM.map((a) => {
             const qs = questoesDaAreaEnem(a.id);
             const rs = qs.flatMap((q) => ult.get(q.id) ?? []);
@@ -240,7 +240,7 @@ export function TemaEnemTela({ id }: { id?: string }) {
       <header className="cabeca-pagina">
         <span className="sobretitulo">ENEM · {disc.nome}</span>
         <h1>{t.titulo}</h1>
-        <p className="peso">{t.peso}</p>
+        {t.peso && <p className="peso">{t.peso}</p>}
         {t.competencia && <p className="nota-lateral">Competência da matriz do ENEM: {t.competencia}</p>}
       </header>
       <PerguntarCoruja tipo="tema" id={t.id} texto="Estudar este tema com a Coruja" />
@@ -440,7 +440,7 @@ function Rodada({ lista, titulo, cronometro, prova = false }: { lista: QuestaoEn
       <article className="questao-enem">
         {(q.texto || q.imagem) && (
           <blockquote className="texto-base">
-            {q.texto && q.texto.split('\n').map((p, k) => <p key={k}>{p}</p>)}
+            {q.texto && q.texto.split('\n').map((p, k) => <p key={k} className={p.length < 70 || p.startsWith('•') ? 'linha-curta' : ''}>{p}</p>)}
             {q.imagem && <img className="figura-enem" src={`${import.meta.env.BASE_URL}${q.imagem.arquivo}`} alt={q.imagem.descricao} />}
             {q.fonte && <cite>{q.fonte}</cite>}
           </blockquote>
@@ -466,7 +466,7 @@ function Rodada({ lista, titulo, cronometro, prova = false }: { lista: QuestaoEn
         ) : (
           <div className={`painel resultado-questao ${escolha === q.correta ? 'acertou' : 'errou'}`} role="status">
             <strong>{escolha === q.correta ? 'Você acertou.' : `Resposta certa: ${LETRAS[q.correta]}.`}</strong>
-            <p className="texto-leitura">{q.explicacao}</p>
+            <p className="texto-leitura explicacao-enem">{q.explicacao}</p>
             <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
             <a className="link-aula" href={`#/enem/tema/${q.tema}`}>Tema: {temaEnemPorId.get(q.tema)?.titulo}</a>
             <button className="botao" type="button" onClick={proxima}>{i + 1 < lista.length ? 'Próxima questão' : 'Ver resultado'}</button>
@@ -564,7 +564,7 @@ function Resultado({ feitas, titulo, totalSeg, prova = false, semResposta = 0 }:
                 {prova && (
                   <details>
                     <summary>Ver explicação</summary>
-                    <p className="texto-leitura">{f.questao.explicacao}</p>
+                    <p className="texto-leitura explicacao-enem">{f.questao.explicacao}</p>
                   </details>
                 )}
                 <SeletorMotivo idResposta={f.idResposta} />
@@ -621,7 +621,7 @@ export function CadernoErros() {
                   <p>Você marcou {LETRAS[r.escolha]}. Certa: {LETRAS[q.correta]}, {q.alternativas[q.correta]}</p>
                   <details>
                     <summary>Ver explicação</summary>
-                    <p className="texto-leitura">{q.explicacao}</p>
+                    <p className="texto-leitura explicacao-enem">{q.explicacao}</p>
             <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
                   </details>
                   <SeletorMotivo idResposta={r.id} inicial={r.motivo} />
