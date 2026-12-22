@@ -1,6 +1,7 @@
 import { Capitulos, Partes } from '../componentes/Dividir';
 import { useEffect, useRef, useState } from 'react';
 import { Escrita } from '../componentes/Escrita';
+import { Fontes } from '../componentes/Fontes';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { LegendaSelos, Selo } from '../componentes/Selo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
@@ -52,6 +53,7 @@ function ListaTemas() {
           );
         })}
       </ul>
+      <p><a href="#/aula/brasil-1995-2002">Como chegamos até aqui</a>: a história do Brasil de 1995 a 2026, em oito aulas.</p>
       <p><a href="#/direitos">Direitos e leis</a>: o que você pode exigir e quem cobrar em cada um destes problemas.</p>
       <p className="nota-lateral">Próximos temas: {PROXIMOS.join(', ').toLowerCase().replace('sus', 'SUS')}.</p>
       <section className="painel" aria-labelledby="t-como-ler">
@@ -63,23 +65,6 @@ function ListaTemas() {
         </ul>
       </section>
     </div>
-  );
-}
-
-function Fontes({ t, ids }: { t: TemaBrasil; ids: string[] }) {
-  return (
-    <span className="fonte-brasil">
-      {ids.length > 1 ? 'Fontes: ' : 'Fonte: '}
-      {ids.map((id, i) => {
-        const f = t.fontes.find((x) => x.id === id)!;
-        return (
-          <span key={id}>
-            {i > 0 && '; '}
-            <a href={f.url} target="_blank" rel="noreferrer">{f.nome}</a>
-          </span>
-        );
-      })}
-    </span>
   );
 }
 

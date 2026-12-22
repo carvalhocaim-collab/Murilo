@@ -25,7 +25,7 @@ export type AreaCap = {
 
 export const AREAS_CAP: AreaCap[] = [
   { id: 'matematica', indice: 0, materia: 'matematica', nome: 'Matemática básica', resumo: 'Das quatro operações às equações do 1º grau, em oito degraus.', habilidades: MATEMATICA },
-  { id: 'matematica-enem', indice: 3, materia: 'matematica', nome: 'Matemática do ENEM', resumo: 'Estatística, probabilidade, geometria, escalas, funções e juros: o que mais cai na prova.', habilidades: MATEMATICA_ENEM },
+  { id: 'matematica-enem', indice: 3, materia: 'matematica', nome: 'Matemática do ENEM', resumo: 'Estatística, contagem, probabilidade, geometria, escalas, funções e juros: o que mais cai na prova.', habilidades: MATEMATICA_ENEM },
   { id: 'portugues', indice: 1, materia: 'portugues', nome: 'Português: ortografia', resumo: 'Acento, letras que confundem, porquês, palavras parecidas e crase.', habilidades: PORTUGUES },
   { id: 'portugues-enem', indice: 4, materia: 'portugues', nome: 'Português do ENEM: leitura e linguagem', resumo: 'Inferência, gêneros, funções e figuras de linguagem, variação, coesão, concordância e literatura.', habilidades: PORTUGUES_ENEM },
   { id: 'estudo', indice: 2, materia: 'estudo', nome: 'Como estudar', resumo: 'Estudar do jeito que funciona, ler texto difícil, achar a ideia principal, resumir, argumentar e escrever um parágrafo.', habilidades: ESTUDO },
@@ -88,7 +88,7 @@ export function confere(q: Questao, resposta: string | number): boolean {
 // ---- Sessões guardadas e o mapa ----
 
 export type Resposta = { h: string; q: string; ok: boolean };
-export type Sessao = { modo: 'teste' | 'treino'; habilidade?: string; /** veio do treino do dia */ diario?: boolean; respostas: Resposta[] };
+export type Sessao = { modo: 'teste' | 'treino'; habilidade?: string; /** veio do treino do dia */ diario?: boolean; /** veio de uma aula explicada */ aula?: boolean; respostas: Resposta[] };
 export type SessaoDatada = Sessao & { em: Date };
 
 export function lerSessao(texto: string): Sessao | null {

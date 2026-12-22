@@ -17,6 +17,7 @@ const Assistente = lazy(() => import('./telas/Assistente').then((m) => ({ defaul
 const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default: m.Responder })));
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
+const AulaMatematicaTela = lazy(() => import('./telas/AulaMatematica').then((m) => ({ default: m.AulaMatematicaTela })));
 const BrasilHoje = lazy(() => import('./telas/BrasilHoje').then((m) => ({ default: m.BrasilHoje })));
 const Direitos = lazy(() => import('./telas/Direitos').then((m) => ({ default: m.Direitos })));
 const Politica = lazy(() => import('./telas/Politica').then((m) => ({ default: m.Politica })));
@@ -33,7 +34,7 @@ import { MeConhecer } from './telas/MeConhecer';
 import { LicaoRelacao, TrilhaRelacoes } from './telas/RelacoesTrilha';
 import { Capacidades, HabilidadeTela, TesteCapacidade, TreinoDoDia } from './telas/Capacidades';
 import { Personagens, PersonagemTela } from './telas/Personagens';
-import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
+import { AreaEnemTela, CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
 import { Fontes } from './telas/Fontes';
 import { RedacaoInicio, RedacaoTela } from './telas/Redacao';
@@ -188,6 +189,8 @@ export function App() {
       const terceiro = partes[2];
       if (!arg) tela = <Enem />;
       else if (arg === 'tema') tela = <TemaEnemTela id={terceiro} key={terceiro} />;
+      else if (arg === 'area') tela = <AreaEnemTela id={terceiro} key={terceiro} />;
+      else if (arg === 'simulado' && terceiro === 'area') tela = <Simulado area={partes[3]} key={`area-${partes[3]}`} />;
       else if (arg === 'simulado') tela = <Simulado tema={terceiro} key={terceiro ?? 'geral'} />;
       else if (arg === 'refazer') tela = <Simulado deErros key="erros" />;
       else if (arg === 'erros') tela = <CadernoErros />;
@@ -218,6 +221,11 @@ export function App() {
     case 'capacidades':
       tela = !arg ? <Capacidades />
         : arg === 'hoje' ? <TreinoDoDia key="hoje" />
+        : partes[3] === 'aula' ? (
+          <Suspense fallback={<div className="carregando" role="status">Abrindo a aula…</div>}>
+            <AulaMatematicaTela area={arg} habilidade={partes[2]} key={`${arg}-${partes[2]}-aula`} />
+          </Suspense>
+        )
         : partes[2] === 'teste' ? <TesteCapacidade area={arg} key={`${arg}-teste`} />
           : <HabilidadeTela area={arg} habilidade={partes[2]} key={`${arg}-${partes[2]}`} />;
       ativa = 'materias';

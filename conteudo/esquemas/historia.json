@@ -43,5 +43,29 @@
   ],
   "revolucoes-guerras": [
     {"tipo":"linha","titulo":"Dois séculos de rupturas","itens":[{"t":"Séc. XVIII","d":"Revolução Industrial na Inglaterra"},{"t":"1789","d":"Revolução Francesa"},{"t":"1914 a 1918","d":"Primeira Guerra"},{"t":"1917","d":"Revolução Russa"},{"t":"1939 a 1945","d":"Segunda Guerra"},{"t":"1947 a 1991","d":"Guerra Fria"}]}
+  ],
+  "brasil-1995-2002": [
+    {"tipo":"rede","titulo":"O tripé macroeconômico, desde 1999","centro":"Economia estável","itens":[{"t":"Câmbio flutuante","d":"o preço do dólar varia"},{"t":"Meta de inflação","d":"o Banco Central mexe nos juros"},{"t":"Meta fiscal","d":"o governo limita o que gasta"}]}
+  ],
+  "brasil-2003-2010": [
+    {"tipo":"ciclo","titulo":"Uma explicação para o crescimento com menos desigualdade","itens":[{"t":"Salário mínimo e Bolsa Família sobem","d":"a renda dos mais pobres cresce"},{"t":"As famílias compram mais"},{"t":"As empresas vendem e contratam"},{"t":"O governo arrecada mais"}]}
+  ],
+  "brasil-2011-2016": [
+    {"tipo":"fluxo","titulo":"O caminho do impeachment","itens":[{"t":"Pedido aceito na Câmara","d":"dezembro de 2015"},{"t":"A Câmara autoriza","d":"17 de abril de 2016: 367 a 137"},{"t":"O Senado julga","d":"31 de agosto de 2016: 61 a 20"},{"t":"O vice assume","d":"Michel Temer"}]}
+  ],
+  "brasil-2016-2018": [
+    {"tipo":"comparar","titulo":"Três regras para as contas públicas","colunas":["Lei de Responsabilidade Fiscal","Teto de gastos","Arcabouço fiscal"],"linhas":[{"rotulo":"Ano","valores":["2000","2016","2023"]},{"rotulo":"Ideia","valores":["limitar dívida e gasto com pessoal","despesa cresce só com a inflação","despesa cresce menos que a receita"]}]}
+  ],
+  "brasil-2019-2022": [
+    {"tipo":"comparar","titulo":"Pobreza em 2020, segundo o IBGE","colunas":["Com os programas sociais","Sem os programas (cálculo)"],"linhas":[{"rotulo":"Pobreza","valores":["24,1%","32,1%"]},{"rotulo":"Extrema pobreza","valores":["5,7%","12,9%"]}]}
+  ],
+  "brasil-2023-2026": [
+    {"tipo":"comparar","titulo":"Dois retratos da mesma economia, em 2026","colunas":["O que melhorou","O que preocupa"],"linhas":[{"rotulo":"Agora","valores":["desemprego de 5,1%","juros de 13,75% ao ano"]},{"rotulo":"Tendência","valores":["pobreza em queda desde 2021","dívida pública em alta"]}]}
+  ],
+  "brasil-eleicoes-2026": [
+    {"tipo":"comparar","titulo":"A virada de 2026, em votos válidos","colunas":["Lula (PT)","Flávio Bolsonaro (PL)"],"linhas":[{"rotulo":"Primeiro turno","valores":["45,16%","47,03%"]},{"rotulo":"Segundo turno","valores":["51,79%","48,21%"]}]}
+  ],
+  "brasil-mudancas": [
+    {"tipo":"rede","titulo":"De onde vieram as mudanças","centro":"O Brasil desde 1994","itens":[{"t":"Governos","d":"Plano Real, Bolsa Família"},{"t":"Congresso","d":"Lei de Cotas, fim da 6x1"},{"t":"Tribunais","d":"união homoafetiva"},{"t":"Sociedade","d":"movimentos e protestos"}]}
   ]
 }

@@ -7,6 +7,7 @@ import {
   questaoEnemPorId,
   temaBrasilPorId,
   temaEnemPorId,
+  type Aula,
 } from '../conteudo';
 import { textoDoTema } from './brasil';
 import { contextoDireito } from './direitos';
@@ -91,6 +92,19 @@ Formato: parágrafos curtos, no máximo cerca de 250 palavras por resposta, a me
 
 Se o estudante falar de algo pessoal difícil, acolha com cuidado e, se for sério, sugira conversar com alguém de confiança ou o CVV (188).`;
 
+const SEM_PARTIDO =
+  'Em temas políticos, não tome partido nem diga em quem votar: apresente os melhores argumentos de cada lado e diga o que as evidências mostram.';
+
+/** Fatos e leituras das aulas de história recente, com a regra de não tomar partido. */
+export function historiaRecente(a: Aula): string {
+  if (!a.linha && !a.leituras) return '';
+  const fatos = (a.linha ?? []).map((f) => `${f.data}: ${f.titulo}. ${f.texto}`).join('\n');
+  const leituras = (a.leituras ?? [])
+    .map((l) => `${l.pergunta}\n${l.itens.map((x) => `- ${x.nome} (${x.quem}): ${x.texto} O que pesa contra: ${x.limite}`).join('\n')}`)
+    .join('\n');
+  return `\nFatos, pesquisados até ${a.conferido}:\n${fatos}\nLeituras em disputa:\n${leituras}\nEstes fatos são mais recentes que o seu treino: use os do app e diga quando não souber o que veio depois. ${SEM_PARTIDO}`;
+}
+
 /** Monta um texto sobre o que o estudante estava vendo, para a Coruja partir dali. */
 export function descreverContexto(tipo?: string, id?: string): { titulo: string; texto: string } | null {
   if (!tipo || !id) return null;
@@ -115,7 +129,7 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     if (!a) return null;
     return {
       titulo: a.nome,
-      texto: `Aula sobre ${a.nome} (${a.datas}). Pergunta central: ${a.pergunta}\nConceitos: ${a.conceitos.map((c) => `${c.nome}: ${c.explicacao}`).join(' ')}`,
+      texto: `Aula sobre ${a.nome} (${a.datas}). Pergunta central: ${a.pergunta}\nConceitos: ${a.conceitos.map((c) => `${c.nome}: ${c.explicacao}`).join(' ')}${historiaRecente(a)}`,
     };
   }
   if (tipo === 'tema') {
@@ -128,7 +142,7 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     if (!t) return null;
     return {
       titulo: t.titulo,
-      texto: `${textoDoTema(t)}\nEm temas políticos, não tome partido nem diga em quem votar: apresente os melhores argumentos de cada lado e diga o que as evidências mostram.`,
+      texto: `${textoDoTema(t)}\n${SEM_PARTIDO}`,
     };
   }
   if (tipo === 'direito') return contextoDireito(id);
@@ -138,8 +152,8 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
     if (!q) return null;
     const letras = 'ABCDE';
     return {
-      titulo: 'Questão de treino',
-      texto: `Questão de treino no estilo do ENEM.\nTexto: ${q.texto}\nEnunciado: ${q.enunciado}\n${q.alternativas
+      titulo: q.oficial ? `Questão ${q.oficial.numero} do ENEM ${q.oficial.ano}` : 'Questão de treino',
+      texto: `${q.oficial ? `Questão oficial do ENEM ${q.oficial.ano}.` : 'Questão de treino no estilo do ENEM.'}\nTexto: ${q.texto}\n${q.imagem ? `Figura: ${q.imagem.descricao}\n` : ''}Enunciado: ${q.enunciado}\n${q.alternativas
         .map((a, i) => `${letras[i]}) ${a}`)
         .join('\n')}\nGabarito: ${letras[q.correta]}. Explicação do app: ${q.explicacao}`,
     };

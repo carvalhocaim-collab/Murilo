@@ -1,0 +1,725 @@
+[
+ {
+  "id": "of-2024-108",
+  "tema": "bio-ecologia",
+  "oficial": {
+   "ano": 2024,
+   "numero": 108,
+   "caderno": "azul"
+  },
+  "texto": "Sistemas agroflorestais (SAFs)\nOs sistemas agroflorestais alinham os interesses econômicos aos ecológicos. Esses sistemas podem ser usados na recuperação ambiental de áreas degradadas que se tornaram pouco produtivas, como as utilizadas por muito tempo para pastagem. Para isso, num primeiro momento, as árvores nativas são plantadas em conjunto com culturas agrícolas anuais, como feijão, mandioca, milho e abóbora, que geram renda para os proprietários da terra e incentivam a manutenção do sistema. Em um segundo momento, são introduzidas outras espécies, como trepadeiras e arbustos, de acordo com um arranjo espacial e temporal preestabelecido. Nesse processo, ocorrerão mudanças graduais na estrutura e composição das comunidades vegetais ao longo do tempo, que culminarão no aumento da diversidade do ambiente.",
+  "fonte": "Disponível em: www.embrapa.br. Acesso em: 9 dez. 2021 (adaptado).",
+  "enunciado": "O conjunto dessas mudanças graduais é análogo ao processo natural denominado",
+  "alternativas": [
+   "rotação de culturas.",
+   "sucessão ecológica.",
+   "coevolução específica.",
+   "adaptação por seleção.",
+   "convergência adaptativa."
+  ],
+  "correta": 1,
+  "explicacao": "A troca gradual de espécies, com aumento da diversidade até um ambiente mais estável, se chama sucessão ecológica. Rotação de culturas é alternar plantações para poupar o solo, sem formar uma comunidade nova."
+ },
+ {
+  "id": "of-2023-91",
+  "tema": "bio-ecologia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 91,
+   "caderno": "azul"
+  },
+  "texto": "O número de abelhas encontra-se em declínio em várias regiões do mundo, inclusive no Brasil, sendo que vários fatores contribuem para o colapso de suas colmeias. Nos Estados Unidos, bombas de sementes de espécies vegetais nativas têm sido utilizadas para combater o desaparecimento desses insetos. Elas são pequenas bolinhas recheadas com sementes, adubo e argila. Quando são arremessadas e ficam expostas ao sol e à chuva, germinam até mesmo em solo pouco fértil.",
+  "fonte": "DARAYA, V. Disponível em: http://planetasustentavel.abril.com.br. Acesso em: 2 fev. 2015 (adaptado).",
+  "enunciado": "Esse método contribui para a preservação das abelhas porque",
+  "alternativas": [
+   "reduz sua predação.",
+   "reduz o uso de pesticidas.",
+   "reduz a competição por abrigo.",
+   "aumenta a oferta de alimento.",
+   "aumenta os locais de reprodução."
+  ],
+  "correta": 3,
+  "explicacao": "As sementes viram plantas com flores, e as abelhas comem néctar e pólen. Mais flores, mais alimento. O método não mexe com predadores nem com pesticidas."
+ },
+ {
+  "id": "of-2024-105",
+  "tema": "bio-ecologia",
+  "oficial": {
+   "ano": 2024,
+   "numero": 105,
+   "caderno": "azul"
+  },
+  "texto": "Impactos do microplástico\nA ação de fatores abióticos aliada à biodeterioração contribuem para a formação de microplásticos, os quais se aderem a outros poluentes orgânicos apolares persistentes, como os derivados de pesticidas lipossolúveis. Há uma proporcionalidade direta entre a solubilidade desses tipos de poluentes e sua concentração nos tecidos dos organismos expostos a eles.",
+  "fonte": "Disponível em: www.ecycle.com.br. Acesso em: 9 dez. 2021 (adaptado).",
+  "enunciado": "Em animais vertebrados, essa associação de poluentes será preferencialmente acumulada no tecido",
+  "alternativas": [
+   "ósseo.",
+   "nervoso.",
+   "epitelial.",
+   "adiposo.",
+   "sanguíneo."
+  ],
+  "correta": 3,
+  "explicacao": "Substância lipossolúvel se dissolve em gordura. O tecido que guarda gordura é o adiposo. Pista do texto: “apolares” e “lipossolúveis”."
+ },
+ {
+  "id": "of-2023-115",
+  "tema": "bio-ecologia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 115,
+   "caderno": "azul"
+  },
+  "texto": "A biorremediação designa tratamentos que usam organismos para reduzir a quantidade de substâncias tóxicas no ambiente ou degradá-las em substâncias não tóxicas ou de menor toxicidade. Uma planta aquática, o aguapé, tem sido utilizada para a biorremediação de ambientes contaminados por metais tóxicos. Sabe-se que esses poluentes serão captados para dentro do corpo do vegetal.",
+  "enunciado": "Dentro do corpo do vegetal, esses contaminantes serão",
+  "alternativas": [
+   "digeridos por enzimas.",
+   "acumulados nos tecidos.",
+   "eliminados pelos estômatos.",
+   "metabolizados por glândulas.",
+   "utilizados como fonte energética."
+  ],
+  "correta": 1,
+  "explicacao": "Metais são elementos químicos: enzimas não conseguem quebrá-los, nem eles servem de energia. A planta só os absorve e guarda nos tecidos. Por isso ela depois precisa ser retirada do local."
+ },
+ {
+  "id": "of-2023-116",
+  "tema": "bio-ecologia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 116,
+   "caderno": "azul"
+  },
+  "texto": "O ciclo do nitrogênio é composto por várias etapas, conforme a figura, sendo cada uma desempenhada por um grupo específico de microrganismos.",
+  "imagem": {
+   "arquivo": "imagens/enem/2023-116.png",
+   "descricao": "Esquema do ciclo do nitrogênio. Seta 1: de gás nitrogênio para amônia. Seta 2: de detritos para amônia. Seta 3: de amônia para nitrito. Seta 4: de nitrito para nitrato. Seta 5: de nitrato para gás nitrogênio."
+  },
+  "enunciado": "Se o grupo dos microrganismos decompositores fosse exterminado, qual etapa não ocorreria?",
+  "alternativas": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correta": 1,
+  "explicacao": "Os decompositores transformam restos de seres vivos (detritos) em amônia. Na figura, a seta que vai de Detritos para Amônia é a 2. As etapas 3 e 4 são da nitrificação, e a 5 é a desnitrificação."
+ },
+ {
+  "id": "of-2024-95",
+  "tema": "bio-celula",
+  "oficial": {
+   "ano": 2024,
+   "numero": 95,
+   "caderno": "azul"
+  },
+  "texto": "O desenvolvimento da biotecnologia e da clonagem gênica em procariotos fez com que a produção de proteínas se tornasse mais intensa, rápida e econômica. Para a produção de hormônios, enzimas e proteínas de resistência a drogas, uma variação da técnica de reação em cadeia pela polimerase (PCR, na sigla em inglês) utiliza a enzima transcriptase reversa (RT-PCR), que sintetiza moléculas de DNA complementares a partir de fitas de RNA.",
+  "enunciado": "Nesse contexto, essa técnica é importante para detectar genes",
+  "alternativas": [
+   "expressos.",
+   "plasmidiais.",
+   "bacterianos.",
+   "dominantes.",
+   "autossômicos."
+  ],
+  "correta": 0,
+  "explicacao": "A transcriptase reversa faz DNA a partir de RNA. Só existe RNA de um gene quando ele está sendo usado, isto é, expresso. Por isso a técnica detecta genes expressos."
+ },
+ {
+  "id": "of-2023-106",
+  "tema": "bio-celula",
+  "oficial": {
+   "ano": 2023,
+   "numero": 106,
+   "caderno": "azul"
+  },
+  "texto": "A tecnologia de vacinas de RNA mensageiro (RNAm) é investigada há anos. Avanços científicos em genética molecular permitiram desenvolver uma vacina para controle da pandemia da covid-19 causada pelo vírus de RNA SARS-CoV-2. A vacina de RNAm tem sequências de genes do vírus. Entretanto, por ser muito instável, o RNAm deve ser recoberto por uma capa de lipídios que evita sua degradação e favorece sua ação. Dessa forma, o RNAm desempenhará sua função específica atuando no mesmo compartimento celular de sempre.",
+  "fonte": "Disponível em: https://sbim.org.br. Acesso em: 29 nov. 2021 (adaptado).",
+  "enunciado": "A imunização produzida por esse tipo de vacina é alcançada por meio da",
+  "alternativas": [
+   "estimulação de leucócitos induzida pela capa lipídica contendo RNAm.",
+   "atuação do RNAm como sequestrador do vírus para o meio extracelular.",
+   "tradução do RNAm em proteína viral, desencadeando a resposta antigênica.",
+   "competição entre o RNAm vacinal e o RNA viral pelos sítios dos ribossomos.",
+   "incorporação do RNAm viral ao genoma do hospedeiro, gerando novo fenótipo."
+  ],
+  "correta": 2,
+  "explicacao": "O RNAm vai ao ribossomo, no citoplasma, e é traduzido em proteína. Aqui é a proteína do vírus, que o corpo reconhece como estranha e combate. O RNAm não entra no nosso DNA, por isso a alternativa E está errada."
+ },
+ {
+  "id": "of-2024-126",
+  "tema": "bio-celula",
+  "oficial": {
+   "ano": 2024,
+   "numero": 126,
+   "caderno": "azul"
+  },
+  "texto": "Indústrias farmacêuticas e instituições científicas têm trabalhado no desenvolvimento de diferentes vacinas contra a covid-19. Em algumas dessas vacinas, a principal estrutura antigênica é uma proteína de superfície viral chamada espícula (spike, em inglês). Essa proteína só existe em coronavírus, incluindo o SARS-CoV-2. Ela se liga a receptores de membrana específicos das células humanas por um mecanismo do tipo “chave-fechadura”. Dessa forma, os vírus entram nas células, podendo se multiplicar e acarretar a doença.",
+  "fonte": "O que são vacinas? Disponível em: www.cienciaviva.pt. Acesso em: 30 nov. 2021 (adaptado).",
+  "enunciado": "Nessas vacinas, essa proteína viral induz a",
+  "alternativas": [
+   "produção de anticorpos específicos contra os vírus.",
+   "imunidade passiva contra o desenvolvimento da doença.",
+   "alteração genômica para formação da memória imunológica.",
+   "neutralização direta dos vírus presentes na circulação sanguínea.",
+   "modificação dos receptores de membrana específicos para o vírus."
+  ],
+  "correta": 0,
+  "explicacao": "A vacina apresenta o antígeno, e o corpo fabrica os próprios anticorpos: é imunidade ativa. Imunidade passiva (B) é receber anticorpos prontos, como no soro. A vacina não altera o genoma."
+ },
+ {
+  "id": "of-2023-107",
+  "tema": "bio-celula",
+  "oficial": {
+   "ano": 2023,
+   "numero": 107,
+   "caderno": "azul"
+  },
+  "texto": "Na fertilização in vitro, espermatozoides são adicionados aos gametas femininos retirados de uma mulher. Após o período de incubação, a fecundação é favorecida pela ação de enzimas. Em um procedimento realizado, observou-se que nenhum dos gametas femininos foi fertilizado e, posteriormente, verificou-se que havia sido adicionado, equivocadamente, um coquetel de inibidores das enzimas do acrossomo, no lugar de um dos nutrientes constituintes do meio de cultura.",
+  "enunciado": "O coquetel de inibidores impediu o(a)",
+  "alternativas": [
+   "formação do pronúcleo masculino.",
+   "início da divisão mitótica do zigoto.",
+   "término da segunda divisão meiótica do ovócito.",
+   "passagem do espermatozoide pela corona radiata e zona pelúcida.",
+   "fusão das membranas plasmáticas do ovócito e do espermatozoide."
+  ],
+  "correta": 3,
+  "explicacao": "O acrossomo é a bolsa de enzimas na cabeça do espermatozoide. Essas enzimas abrem caminho pela corona radiata e pela zona pelúcida, que envolvem o ovócito. Sem elas, o espermatozoide não passa, e as etapas seguintes nem começam."
+ },
+ {
+  "id": "of-2024-107",
+  "tema": "bio-corpo",
+  "oficial": {
+   "ano": 2024,
+   "numero": 107,
+   "caderno": "azul"
+  },
+  "texto": "Com base em testes realizados em ratos, concluiu-se que os compostos nitrosos são substâncias mutagênicas, ou seja, produzem mutações nas células e possivelmente câncer. Esses compostos podem ser obtidos pela reação entre o nitrito de sódio, que é um conservante adicionado às carnes, e o ácido clorídrico. O ácido nitroso produzido irá reagir com compostos nitrogenados, como as aminas, dando origem aos compostos nitrosos.",
+  "enunciado": "Em qual órgão esse processo será iniciado?",
+  "alternativas": [
+   "Rim.",
+   "Fígado.",
+   "Intestino.",
+   "Pâncreas.",
+   "Estômago."
+  ],
+  "correta": 4,
+  "explicacao": "O ácido clorídrico faz parte do suco gástrico, produzido no estômago. É lá que o nitrito das carnes encontra o ácido. A pista é o nome do ácido no texto."
+ },
+ {
+  "id": "of-2023-92",
+  "tema": "bio-corpo",
+  "oficial": {
+   "ano": 2023,
+   "numero": 92,
+   "caderno": "azul"
+  },
+  "texto": "Os mais antigos cozinhavam o feijão na panela de ferro a fim de acabar com a palidez de seus filhos. Alguns chegavam até a colocar um prego enferrujado nesse cozimento para liberar o ferro contido nele. Sabe-se que esse elemento pode ser encontrado na sua forma metálica ou iônica, sendo essencial para a manutenção da vida humana.",
+  "enunciado": "As estratégias citadas eram utilizadas com o objetivo de",
+  "alternativas": [
+   "tratar a diarreia.",
+   "prevenir a anemia.",
+   "evitar as verminoses.",
+   "remediar o raquitismo.",
+   "combater a febre amarela."
+  ],
+  "correta": 1,
+  "explicacao": "O ferro faz parte da hemoglobina, que leva oxigênio no sangue. Falta de ferro causa anemia, e a palidez é um sinal dela. Raquitismo é falta de vitamina D ou de cálcio."
+ },
+ {
+  "id": "of-2023-99",
+  "tema": "bio-corpo",
+  "oficial": {
+   "ano": 2023,
+   "numero": 99,
+   "caderno": "azul"
+  },
+  "texto": "A leishmaniose visceral é uma zoonose causada por um protozoário do gênero Leishmania que é encontrado em diversos tecidos. Ela é transmitida ao homem de forma indireta, por vetores do ambiente doméstico. O cão é considerado um importante hospedeiro desse protozoário, podendo ou não apresentar os sintomas da doença, como perda de peso, anemia, ferimentos na pele, diarreia, conjuntivite e insuficiência renal. Em uma região que sofre com alta incidência dessa doença, uma campanha do centro de zoonoses buscou verificar a presença desse protozoário nos cães para tentar controlar a doença.",
+  "enunciado": "Em qual material biológico dos cães a presença desse protozoário representa risco de transmissão dessa zoonose?",
+  "alternativas": [
+   "Urina.",
+   "Saliva.",
+   "Fezes.",
+   "Sangue.",
+   "Secreção ocular."
+  ],
+  "correta": 3,
+  "explicacao": "A leishmaniose é transmitida pela picada do mosquito-palha, que se alimenta de sangue. Se o protozoário está no sangue do cão, o mosquito pode levá-lo a uma pessoa. Contato com saliva, urina ou fezes não transmite."
+ },
+ {
+  "id": "of-2024-109",
+  "tema": "bio-corpo",
+  "oficial": {
+   "ano": 2024,
+   "numero": 109,
+   "caderno": "azul"
+  },
+  "texto": "As fibras musculares esqueléticas não são todas iguais. As fibras lentas, também conhecidas como fibras vermelhas, apresentam muitas mitocôndrias e são bem supridas por vasos sanguíneos. Já as fibras rápidas, ou fibras brancas, apresentam poucas mitocôndrias e recebem menor suprimento sanguíneo. Dessa forma, a distribuição das fibras nos músculos esqueléticos do corpo auxilia de forma diferenciada no desempenho físico de um atleta.",
+  "fonte": "SADAVA, D. et al. Vida: a ciência da biologia — volume III: plantas e animais. Porto Alegre: Artmed, 2009 (adaptado).",
+  "enunciado": "Um atleta que sonha em disputar os Jogos Olímpicos e tem uma maior proporção de fibras brancas que fibras vermelhas teria mais vantagens na realização da prova de:",
+  "alternativas": [
+   "Triatlo.",
+   "Salto em altura.",
+   "Marcha atlética.",
+   "Maratona aquática.",
+   "Ciclismo em estrada."
+  ],
+  "correta": 1,
+  "explicacao": "Fibras brancas têm poucas mitocôndrias: servem para esforço curto e explosivo, como o salto em altura. As outras provas são longas e dependem de fibras vermelhas, que usam oxigênio."
+ },
+ {
+  "id": "of-2023-101",
+  "tema": "bio-corpo",
+  "oficial": {
+   "ano": 2023,
+   "numero": 101,
+   "caderno": "azul"
+  },
+  "texto": "Muitas mulheres sofrem com desconfortos nos dias que antecedem a menstruação, a chamada tensão pré-menstrual. Entre outros sintomas, podem ocorrer alterações de humor. Atualmente, acredita-se que os sintomas são resultado da queda na concentração do neurotransmissor serotonina, que, por sua vez, está relacionado com a diminuição na produção dos hormônios ovarianos estrógeno e progesterona, observada nessa fase do ciclo feminino.",
+  "fonte": "DIMMOCK, P. W. et al. Efficacy of Selective Serotonin-Reuptake Inhibitors in Premenstrual Syndrome: a Systematic Review. The Lancet, n. 9 236, 2000 (adaptado).",
+  "enunciado": "A redução da produção desses hormônios nessa fase está relacionada com o(a)",
+  "alternativas": [
+   "regressão do corpo lúteo ovariano.",
+   "diminuição na produção de ocitocina.",
+   "liberação do gameta feminino na ovulação.",
+   "aumento nos níveis dos hormônios LH e FSH.",
+   "elevação nos níveis sorológicos de adrenalina."
+  ],
+  "correta": 0,
+  "explicacao": "Depois da ovulação, o corpo lúteo produz progesterona e estrógeno. Se não há gravidez, ele regride, e esses hormônios caem. É essa queda que antecede a menstruação."
+ },
+ {
+  "id": "of-2023-105",
+  "tema": "bio-plantas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 105,
+   "caderno": "azul"
+  },
+  "texto": "Barbatimão é o nome popular de uma árvore cuja casca é utilizada para fins medicinais. Essa casca é constituída principalmente de dois tecidos vegetais: periderme e floema. A extração da casca tem levado à morte muitos indivíduos dessa espécie, quando o corte retira um anel completo ao longo da circunferência do tronco. Aqueles que têm parte da casca retirada sem completar essa circunferência podem sobreviver.",
+  "enunciado": "A morte desses indivíduos, decorrente da retirada do anel completo da casca, é provocada pela interrupção da",
+  "alternativas": [
+   "fotossíntese.",
+   "transpiração.",
+   "troca de gases.",
+   "formação de brotos.",
+   "nutrição das raízes."
+  ],
+  "correta": 4,
+  "explicacao": "O floema leva a seiva elaborada (açúcares) das folhas até as raízes. Tirar um anel completo da casca corta esse caminho, e as raízes morrem sem alimento. A fotossíntese continua por um tempo, porque a água sobe pelo xilema, mais interno."
+ },
+ {
+  "id": "of-2023-103",
+  "tema": "bio-plantas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 103,
+   "caderno": "azul"
+  },
+  "texto": "Durante a evolução das plantas, ocorreu uma transição do ambiente aquático para o ambiente terrestre graças ao surgimento de algumas estruturas que as tornaram independentes da água. Esse fato permitiu maior dispersão desse grupo de seres vivos, sendo possível observá-los em diferentes ambientes na atualidade.",
+  "enunciado": "Qual estrutura possibilitou a independência da água para a fecundação dos seres vivos citados acima?",
+  "alternativas": [
+   "Fruto.",
+   "Esporo.",
+   "Semente.",
+   "Tubo polínico.",
+   "Vaso condutor."
+  ],
+  "correta": 3,
+  "explicacao": "O tubo polínico leva o gameta masculino até o óvulo, sem precisar de água para nadar. A semente protege o embrião depois da fecundação, e os vasos condutores transportam seiva. Leia com atenção: a pergunta é sobre a fecundação."
+ },
+ {
+  "id": "of-2023-97",
+  "tema": "bio-plantas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 97,
+   "caderno": "azul"
+  },
+  "texto": "Um garoto comprou vários abacates na feira, mas descobriu que eles não estavam maduros o suficiente para serem consumidos. Sua mãe recomendou que ele colocasse os abacates em um recipiente fechado, pois isso aceleraria seu amadurecimento. Com certa dúvida, o garoto realizou esta experiência: colocou alguns abacates no recipiente e deixou os demais em uma fruteira aberta. Surpreendendo-se, ele percebeu que os frutos que estavam no recipiente fechado amadureceram mais rapidamente.",
+  "enunciado": "A aceleração desse processo é causada por",
+  "alternativas": [
+   "acúmulo de gás etileno.",
+   "redução da umidade do ar.",
+   "aumento da concentração de CO₂.",
+   "diminuição da intensidade luminosa.",
+   "isolamento do contato com O₂ atmosférico."
+  ],
+  "correta": 0,
+  "explicacao": "Frutos soltam etileno, um gás que funciona como hormônio e acelera o amadurecimento. No recipiente fechado o gás se acumula. É por isso que se embrulha banana em jornal."
+ },
+ {
+  "id": "of-2024-111",
+  "tema": "bio-plantas",
+  "oficial": {
+   "ano": 2024,
+   "numero": 111,
+   "caderno": "azul"
+  },
+  "texto": "O exoesqueleto dos crustáceos é formado por quitina e impregnações de sais calcários e, por isso, é mais duro quando comparado com o exoesqueleto de outros artrópodes. Esse revestimento externo confere proteção, mas, por ser duro, limita o crescimento desses animais.",
+  "enunciado": "Para superar essa limitação, o exoesqueleto deve ser",
+  "alternativas": [
+   "formado somente na fase adulta do animal.",
+   "fragmentado para expansão nas áreas de articulação.",
+   "modelado continuamente para ajuste ao tamanho do corpo.",
+   "substituído por meio de mudas que ocorrem periodicamente.",
+   "impregnado por pequena quantidade de sais para sua distensão."
+  ],
+  "correta": 3,
+  "explicacao": "Artrópodes crescem por mudas, também chamadas de ecdises: largam o exoesqueleto velho e formam um maior. O exoesqueleto não estica nem é remodelado aos poucos."
+ },
+ {
+  "id": "of-2023-100",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2023,
+   "numero": 100,
+   "caderno": "azul"
+  },
+  "texto": "Um professor lança uma esfera verticalmente para cima, a qual retorna, depois de alguns segundos, ao ponto de lançamento. Em seguida, lista em um quadro todas as possibilidades para as grandezas cinemáticas.\n• Velocidade: v ≠ 0, para cima ou para baixo; ou v = 0, sentido indefinido*\n• Aceleração: a ≠ 0, para cima ou para baixo; ou a = 0, sentido indefinido*\n*Grandezas com módulo nulo não têm sentido definido.\nEle solicita aos alunos que analisem as grandezas cinemáticas no instante em que a esfera atinge a altura máxima, escolhendo uma combinação para os módulos e sentidos da velocidade e da aceleração.",
+  "enunciado": "A escolha que corresponde à combinação correta é",
+  "alternativas": [
+   "v = 0 e a ≠ 0 para cima.",
+   "v ≠ 0 para cima e a = 0.",
+   "v = 0 e a ≠ 0 para baixo.",
+   "v ≠ 0 para cima e a ≠ 0 para cima.",
+   "v ≠ 0 para baixo e a ≠ 0 para baixo."
+  ],
+  "correta": 2,
+  "explicacao": "No ponto mais alto a esfera para por um instante, então v = 0. A gravidade não desliga: a aceleração continua para baixo, com cerca de 10 m/s². Se a aceleração fosse zero, a esfera ficaria parada no ar."
+ },
+ {
+  "id": "of-2024-96",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2024,
+   "numero": 96,
+   "caderno": "azul"
+  },
+  "texto": "Nos automóveis, é importante garantir que o centro de massa (CM) de cada conjunto roda/pneu coincida com o seu centro geométrico. Esse processo é realizado em uma máquina de balanceamento, na qual o conjunto roda e pneu é colocado para girar a uma velocidade de valor constante. Com base nas oscilações medidas, a máquina indica a posição do centro de massa do conjunto, e pequenas peças de chumbo são fixadas em lugares específicos da roda até que as vibrações diminuam. Durante o treinamento de sua equipe, a fim de corrigir a posição do centro de massa indicada pela máquina, um mecânico apresenta o esquema a seguir, com cinco possíveis pontos da roda para posicionar uma peça de chumbo.",
+  "imagem": {
+   "arquivo": "imagens/enem/2024-96.png",
+   "descricao": "Roda com pneu. O centro de massa (CM) está um pouco acima e à direita do centro. Pontos: 1 em cima, 2 à esquerda, 3 embaixo à esquerda, 4 embaixo e 5 em cima à direita."
+  },
+  "enunciado": "Em qual ponto deve ser fixada a peça de chumbo para corrigir a posição do centro de massa desse conjunto roda/pneu?",
+  "alternativas": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correta": 2,
+  "explicacao": "O centro de massa está deslocado para cima e para a direita do centro da roda. Para trazê-lo de volta, o peso vai do lado oposto, embaixo e à esquerda: é o ponto 3."
+ },
+ {
+  "id": "of-2024-99",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2024,
+   "numero": 99,
+   "caderno": "azul"
+  },
+  "texto": "Uma ambulância em alta velocidade com a sirene ligada desloca-se em direção a um radar operado por uma pessoa. O radar emite ondas de rádio com frequência f₀ que são refletidas pela dianteira da ambulância, retornando para o detector com frequência f_r. A percepção do operador do radar, em relação ao som emitido pela sirene, é de que este se altera à medida que a ambulância se aproxima ou se afasta.",
+  "enunciado": "Durante a aproximação, como o operador percebe o som da sirene e qual é a relação entre as frequências f_r e f₀ medidas pelo radar?",
+  "alternativas": [
+   "Mais grave do que o som emitido e f_r < f₀.",
+   "Mais agudo do que o som emitido e f_r < f₀.",
+   "Mais agudo do que o som emitido e f_r = f₀.",
+   "Mais agudo do que o som emitido e f_r > f₀.",
+   "Mais grave do que o som emitido e f_r > f₀."
+  ],
+  "correta": 3,
+  "explicacao": "É o efeito Doppler: quando a fonte se aproxima, a frequência recebida aumenta. Som de frequência maior é mais agudo. O mesmo vale para a onda do radar refletida pela ambulância, então f_r > f₀."
+ },
+ {
+  "id": "of-2024-106",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2024,
+   "numero": 106,
+   "caderno": "azul"
+  },
+  "texto": "Em aeroportos, por razões de segurança, os passageiros devem ter suas bagagens de mão examinadas antes do embarque, passando-as em esteiras para sua inspeção por aparelhos de raios X. Nessas inspeções, os passageiros são orientados a retirar seus computadores portáteis (notebooks ou laptops) de malas, mochilas ou bolsas para passá-los isoladamente pela esteira.",
+  "enunciado": "Que explicação física justifica esse procedimento?",
+  "alternativas": [
+   "Os raios X não interagem com os componentes metálicos do computador, o que impede a formação de imagens.",
+   "Os raios X desmagnetizam o disco rígido do computador, quando refratados pelos componentes metálicos das bagagens de mão.",
+   "Os raios X aquecem os materiais metálicos encontrados em bagagens de mão, quando refletidos pelos componentes do computador.",
+   "Os raios X não atravessam os componentes densos do computador, o que impede a visualização de objetos que estão à frente ou atrás deles.",
+   "Os raios X ionizam os materiais metálicos normalmente encontrados em bagagens de mão, quando difratados pelos componentes do computador."
+  ],
+  "correta": 3,
+  "explicacao": "Raios X atravessam bem materiais pouco densos e são barrados pelos densos. O computador faz sombra e esconde o que está na frente ou atrás. Sozinho na esteira, ele não atrapalha a imagem do resto."
+ },
+ {
+  "id": "of-2023-128",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 128,
+   "caderno": "azul"
+  },
+  "texto": "É comum em viagens de avião sermos solicitados a desligar aparelhos cujo funcionamento envolva a emissão ou a recepção de ondas eletromagnéticas, como celulares. A justificativa dada para esse procedimento é, entre outras coisas, a necessidade de eliminar fontes de sinais eletromagnéticos que possam interferir nas comunicações, via rádio, dos pilotos com a torre de controle.",
+  "enunciado": "Essa interferência poderá ocorrer somente se as ondas emitidas pelo celular e as recebidas pelo rádio do avião",
+  "alternativas": [
+   "forem ambas audíveis.",
+   "tiverem a mesma potência.",
+   "tiverem a mesma frequência.",
+   "tiverem a mesma intensidade.",
+   "propagarem-se com velocidades diferentes."
+  ],
+  "correta": 2,
+  "explicacao": "Um rádio capta a frequência em que está sintonizado. Só há interferência se a outra onda tiver a mesma frequência. No ar, todas essas ondas têm praticamente a mesma velocidade, e nenhuma é audível."
+ },
+ {
+  "id": "of-2023-108",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 108,
+   "caderno": "azul"
+  },
+  "texto": "O fogão por indução funciona a partir do surgimento de uma corrente elétrica induzida no fundo da panela, com consequente transformação de energia elétrica em calor por efeito Joule. A principal vantagem desses fogões é a eficiência energética, que é substancialmente maior que a dos fogões convencionais.",
+  "enunciado": "A corrente elétrica mencionada é induzida por",
+  "alternativas": [
+   "radiação.",
+   "condução.",
+   "campo elétrico variável.",
+   "campo magnético variável.",
+   "ressonância eletromagnética."
+  ],
+  "correta": 3,
+  "explicacao": "Pela lei de Faraday, um campo magnético que varia no tempo cria corrente elétrica em um metal. A corrente que circula no fundo da panela esquenta o metal (efeito Joule)."
+ },
+ {
+  "id": "of-2023-93",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 93,
+   "caderno": "azul"
+  },
+  "texto": "A utilização de tecnologia nuclear é um tema bastante controverso, por causa do risco de acidentes graves, como aqueles ocorridos em Chernobyl (1986), em Goiânia (1987) e em Fukushima (2011). Apesar de muitas desvantagens, como a geração de resíduos tóxicos, a descontaminação ambiental dispendiosa em caso de acidentes e a utilização em armas nucleares, a geração de energia nuclear apresenta vantagens em comparação a outras fontes de energia.",
+  "enunciado": "A geração dessa energia tem como característica:",
+  "alternativas": [
+   "Formar resíduos facilmente recicláveis.",
+   "Promover o aumento do desmatamento.",
+   "Contribuir para a produção de chuva ácida.",
+   "Emitir gases tóxicos que são lançados no ambiente.",
+   "Produzir calor sem o consumo de combustíveis fósseis."
+  ],
+  "correta": 4,
+  "explicacao": "O calor vem da fissão do urânio, não da queima de carvão, petróleo ou gás. Por isso a usina quase não emite CO₂ nem gases da chuva ácida ao funcionar. O problema são os resíduos radioativos, difíceis de tratar."
+ },
+ {
+  "id": "of-2024-103",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2024,
+   "numero": 103,
+   "caderno": "azul"
+  },
+  "texto": "Aquecedores solares são equipamentos utilizados para o aquecimento de água pelo calor do Sol. São compostos por coletores solares, nos quais ocorre o aquecimento da água, e por um reservatório térmico, em que é armazenada a água quente para ser utilizada posteriormente. A figura ilustra esquematicamente como funciona esse equipamento.",
+  "fonte": "5 dicas de instalação de aquecedor solar. Disponível em: https://instaline.com.br. Acesso em: 3 nov. 2023 (adaptado).",
+  "imagem": {
+   "arquivo": "imagens/enem/2024-103.png",
+   "descricao": "Aquecedor solar: a radiação chega ao coletor de tubo a vácuo, a água quente sobe do coletor para o reservatório e a água fria desce do reservatório para o coletor."
+  },
+  "enunciado": "O processo pelo qual ocorre transferência de calor dos coletores solares para o reservatório térmico é a",
+  "alternativas": [
+   "difusão.",
+   "absorção.",
+   "condução.",
+   "irradiação.",
+   "convecção."
+  ],
+  "correta": 4,
+  "explicacao": "A água aquecida fica menos densa e sobe para o reservatório, e a fria desce para o coletor. Calor levado pelo movimento do próprio líquido é convecção. A irradiação é como o calor chega do Sol ao coletor, outra etapa."
+ },
+ {
+  "id": "of-2023-130",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 130,
+   "caderno": "azul"
+  },
+  "texto": "Uma cafeteria adotou copos fabricados a partir de uma composição de 50% de plástico reciclado não biodegradável e 50% de casca de café. O copo é reutilizável e retornável, pois o material, semelhante a uma cerâmica, suporta a lavagem. Embora ele seja comercializado por um preço considerado alto quando comparado ao de um copo de plástico descartável, essa cafeteria possibilita aos clientes retornarem o copo sujo e levarem o café quente servido em outro copo já limpo e higienizado. O material desse copo oferece também o conforto de não esquentar na parte externa.",
+  "fonte": "Cafeteria adota copo reutilizável feito com casca de café. Disponível em: www.gazetadopovo.com.br. Acesso em: 5 dez. 2019 (adaptado).",
+  "enunciado": "Quais duas vantagens esse copo apresenta em comparação ao copo descartável?",
+  "alternativas": [
+   "Ter a durabilidade de uma cerâmica e ser totalmente biodegradável.",
+   "Ser tão durável quanto uma cerâmica e ter alta condutividade térmica.",
+   "Ser um mau condutor térmico e aumentar o resíduo biodegradável na natureza.",
+   "Ter baixa condutividade térmica e reduzir o resíduo não biodegradável na natureza.",
+   "Ter alta condutividade térmica e possibilitar a degradação do material no meio ambiente."
+  ],
+  "correta": 3,
+  "explicacao": "Não esquentar por fora quer dizer conduzir mal o calor: baixa condutividade térmica. E o copo reutilizável troca muitos descartáveis por um só, com menos plástico no lixo. Ele não é totalmente biodegradável, porque metade é plástico."
+ },
+ {
+  "id": "of-2024-97",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2024,
+   "numero": 97,
+   "caderno": "azul"
+  },
+  "texto": "O soro caseiro serve para combater a desidratação por meio da reposição da água e sais minerais perdidos, por exemplo, por diarreia. Uma receita simples para a sua preparação consiste em utilizar duas colheres grandes (de sopa) de açúcar e duas colheres pequenas (de café) de sal de cozinha, dissolvidos em 2 L de água fervida, obtendo-se uma solução com concentração de íon sódio de 1,4 mg/mL. Considere as massas molares: NaCl = 58,5 g/mol; Na = 23 g/mol.",
+  "enunciado": "Qual é o valor mais próximo da massa, em grama, de cloreto de sódio presente em uma única colher pequena?",
+  "alternativas": [
+   "0,7 g",
+   "1,8 g",
+   "2,8 g",
+   "3,6 g",
+   "7,0 g"
+  ],
+  "correta": 3,
+  "explicacao": "1. Sódio total: 1,4 mg/mL × 2 000 mL = 2 800 mg = 2,8 g.\n2. Passar para NaCl: 23 g de Na estão em 58,5 g de NaCl, então 2,8 × 58,5 ÷ 23 ≈ 7,1 g.\n3. São duas colheres: 7,1 ÷ 2 ≈ 3,6 g em cada uma.\nQuem para no passo 2 marca 7,0 g."
+ },
+ {
+  "id": "of-2023-96",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 96,
+   "caderno": "azul"
+  },
+  "texto": "Existe no comércio um produto antimofo constituído por uma embalagem com tampa perfurada contendo cloreto de cálcio anidro, CaCl₂. Uma vez aberto o lacre, essa substância absorve a umidade ambiente, transformando-se em cloreto de cálcio di-hidratado, CaCl₂ · 2H₂O. Considere a massa molar da água igual a 18 g mol⁻¹, e a massa molar do cloreto de cálcio anidro igual a 111 g mol⁻¹.",
+  "enunciado": "Na hidratação da substância presente no antimofo, o ganho percentual, em massa, é mais próximo de",
+  "alternativas": [
+   "14%",
+   "16%",
+   "24%",
+   "32%",
+   "75%"
+  ],
+  "correta": 3,
+  "explicacao": "Cada mol de CaCl₂ (111 g) ganha 2 mol de água: 2 × 18 = 36 g. O ganho percentual compara com a massa inicial: 36 ÷ 111 ≈ 0,32, ou 32%. Quem conta uma água só encontra 16%."
+ },
+ {
+  "id": "of-2023-119",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2023,
+   "numero": 119,
+   "caderno": "azul"
+  },
+  "texto": "De acordo com a Constituição Federal, é competência dos municípios o gerenciamento dos serviços de limpeza e coleta dos resíduos urbanos (lixo). No entanto, há relatos de que parte desse lixo acaba sendo incinerado, liberando substâncias tóxicas para o ambiente e causando acidentes por explosões, principalmente quando ocorre a incineração de frascos de aerossóis (por exemplo: desodorantes, inseticidas e repelentes). A temperatura elevada provoca a vaporização de todo o conteúdo dentro desse tipo de frasco, aumentando a pressão em seu interior até culminar na explosão da embalagem.",
+  "fonte": "ZVEIBIL, V. Z. et al. Cartilha de limpeza urbana. Disponível em: www.ibam.org.br. Acesso em: 6 jul. 2015 (adaptado).",
+  "enunciado": "Suponha um frasco metálico de um aerossol de capacidade igual a 100 mL, contendo 0,1 mol de produtos gasosos à temperatura de 650 °C, no momento da explosão. Considere: R = 0,082 L · atm/(mol · K). A pressão, em atm, dentro do frasco, no momento da explosão, é mais próxima de",
+  "alternativas": [
+   "756.",
+   "533.",
+   "76.",
+   "53.",
+   "13."
+  ],
+  "correta": 2,
+  "explicacao": "1. Temperatura em kelvin: 650 + 273 = 923 K.\n2. Volume em litros: 100 mL = 0,1 L.\n3. P = nRT ÷ V = 0,1 × 0,082 × 923 ÷ 0,1 ≈ 76 atm.\nUsar 650 em vez de 923 leva a 53, que está nas alternativas."
+ },
+ {
+  "id": "of-2024-133",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2024,
+   "numero": 133,
+   "caderno": "azul"
+  },
+  "texto": "O biogás é uma alternativa energética muito importante, pois, além de reduzir a dependência por combustíveis fósseis, sua obtenção pode ser realizada a partir de resíduos da produção agroindustrial. Considere que o biogás produzido em um empreendimento de suinocultura contém 70% em volume de metano (massa molar 16 g/mol; volume molar 22 L/mol). Ele será utilizado para geração de energia em substituição ao etanol (massa molar 46 g/mol) em um gerador no qual 1 m³ de biogás de origem suína substitui 0,59 L de etanol anidro (densidade 0,78 g/mL).",
+  "enunciado": "Nessas condições, a massa de metano necessária para substituir 10 mol de etanol na produção de energia é mais próxima de",
+  "alternativas": [
+   "300 g.",
+   "400 g.",
+   "510 g.",
+   "590 g.",
+   "720 g."
+  ],
+  "correta": 2,
+  "explicacao": "1. 10 mol de etanol = 460 g. Em volume: 460 ÷ 0,78 ≈ 590 mL = 0,59 L.\n2. Isso equivale a 1 m³ de biogás, que tem 70% de metano: 700 L.\n3. Mols de metano: 700 ÷ 22 ≈ 31,8. Massa: 31,8 × 16 ≈ 510 g."
+ },
+ {
+  "id": "of-2023-131",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2023,
+   "numero": 131,
+   "caderno": "azul"
+  },
+  "texto": "O consumo exagerado de refrigerantes é preocupante, pois contribui para o aumento de casos de obesidade e diabetes. Considere dois refrigerantes enlatados, um comum e um diet, e que ambos possuam a mesma quantidade de aditivos, exceto pela presença de açúcar. O refrigerante comum contém basicamente água carbonatada e grande quantidade de açúcar; já o refrigerante diet tem água carbonatada e adoçantes, cujas massas são muito pequenas.",
+  "fonte": "CAVAGIS, A. D. M.; PEREIRA, E. A.; OLIVEIRA, L. C. Um método simples para avaliar o teor de sacarose e CO₂ em refrigerantes. Química Nova na Escola, n. 3, ago. 2014 (adaptado).",
+  "enunciado": "Entre as duas versões apresentadas, o refrigerante comum possui",
+  "alternativas": [
+   "maior densidade.",
+   "menor viscosidade.",
+   "maior volume de gás dissolvido.",
+   "menor massa de solutos dissolvidos.",
+   "maior temperatura de congelamento."
+  ],
+  "correta": 0,
+  "explicacao": "O açúcar tem massa grande e quase não aumenta o volume da lata. Mesma lata com mais massa é maior densidade. Por isso a lata comum afunda na água e a diet boia. Mais soluto também baixa o ponto de congelamento, então a E está errada."
+ },
+ {
+  "id": "of-2024-116",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2024,
+   "numero": 116,
+   "caderno": "azul"
+  },
+  "texto": "O magnésio metálico utilizado em ligas leves é produzido em um processo que envolve várias etapas e utiliza água do mar como matéria-prima. A primeira etapa desse processo consiste na reação entre o íon Mg²⁺ e hidróxido de cálcio, Ca(OH)₂, obtendo uma mistura que contém hidróxido de magnésio, pouco solúvel, e íons Ca²⁺, de acordo com a equação química: Mg²⁺ (aq) + Ca(OH)₂ (aq) → Mg(OH)₂ (s) + Ca²⁺ (aq)",
+  "enunciado": "O método adequado para separar o Mg(OH)₂ dessa mistura é a",
+  "alternativas": [
+   "filtração.",
+   "catação.",
+   "destilação.",
+   "dissolução.",
+   "evaporação."
+  ],
+  "correta": 0,
+  "explicacao": "O Mg(OH)₂ é um sólido pouco solúvel no meio de um líquido. Para separar sólido de líquido, filtra-se. Destilação separa líquidos ou sais dissolvidos."
+ },
+ {
+  "id": "of-2023-118",
+  "tema": "qui-organica",
+  "oficial": {
+   "ano": 2023,
+   "numero": 118,
+   "caderno": "azul"
+  },
+  "texto": "A gasolina é uma mistura de hidrocarbonetos de cadeias saturadas contendo de 8 a 12 átomos de carbono. Além disso, a gasolina de alto desempenho deve conter elevados teores de hidrocarbonetos de cadeias ramificadas, de forma a resistir à compressão e entrar em ignição apenas quando a vela aciona uma centelha elétrica no motor. No quadro, estão apresentados compostos que podem ser utilizados como combustíveis.\n• I: n-decano\n• II: n-heptano\n• III: 2,2,4-trimetilpentano\n• IV: 3-etil-4-metilex-1-eno\n• V: 3-etil-2-metilpentan-1-ol",
+  "enunciado": "Entre esses compostos, aquele que conferirá maior desempenho como combustível é o",
+  "alternativas": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "correta": 2,
+  "explicacao": "O texto pede hidrocarboneto saturado, com 8 a 12 carbonos e muito ramificado. O 2,2,4-trimetilpentano tem 8 carbonos e três ramificações. I e II não têm ramos, IV tem ligação dupla (“en”) e V é álcool (“ol”)."
+ },
+ {
+  "id": "of-2023-102",
+  "tema": "qui-organica",
+  "oficial": {
+   "ano": 2023,
+   "numero": 102,
+   "caderno": "azul"
+  },
+  "texto": "As cetonas fazem parte de famílias olfativas encontradas em muitos alimentos. A molécula de hexan-3-ona é um exemplo desses compostos voláteis responsáveis pelo aroma, podendo ser obtida por processos energéticos realizados em meio ácido, na presença de oxidantes como o permanganato de potássio.",
+  "enunciado": "Para se produzir esse composto volátil em laboratório, deve-se oxidar a molécula de",
+  "alternativas": [
+   "hexanal.",
+   "hexan-1-ol.",
+   "hexan-3-ol.",
+   "hex-1-en-1-ol.",
+   "ácido hexanoico."
+  ],
+  "correta": 2,
+  "explicacao": "Oxidar um álcool secundário dá uma cetona. O grupo precisa estar no mesmo carbono, o 3: hexan-3-ol vira hexan-3-ona. Um álcool primário, como o hexan-1-ol, dá aldeído e depois ácido."
+ }
+]

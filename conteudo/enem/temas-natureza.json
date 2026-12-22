@@ -1,0 +1,287 @@
+[
+ {
+  "id": "bio-ecologia",
+  "disciplina": "biologia",
+  "titulo": "Ecologia: ciclos, cadeias e poluição",
+  "peso": "",
+  "competencia": "C3: intervenções que degradam ou conservam o ambiente",
+  "comoCai": "Uma situação ambiental (poluente, espécie ameaçada, área recuperada) e a pergunta sobre o que acontece no ecossistema ou por que uma medida funciona.",
+  "saber": [
+   "Cadeia alimentar: produtores, consumidores e decompositores. A energia diminui a cada nível.",
+   "Substâncias que não se degradam (metais, alguns pesticidas) se acumulam nos organismos e ficam mais concentradas no topo da cadeia.",
+   "Sucessão ecológica: a comunidade muda aos poucos e a diversidade cresce.",
+   "Ciclo do nitrogênio: fixação, decomposição (amônia), nitrificação (nitrito e nitrato) e desnitrificação."
+  ],
+  "armadilhas": [
+   "Confundir efeito estufa (retém calor) com buraco na camada de ozônio (deixa passar ultravioleta).",
+   "Achar que os decompositores são dispensáveis: sem eles os nutrientes não voltam ao solo."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "mudanca-climatica",
+    "evidencia"
+   ]
+  }
+ },
+ {
+  "id": "bio-celula",
+  "disciplina": "biologia",
+  "titulo": "Célula, genética e vacinas",
+  "peso": "",
+  "competencia": "C4: interações entre organismos e ambiente, saúde e herança; C8: biologia aplicada",
+  "comoCai": "Uma tecnologia (vacina, teste genético, fertilização) e a pergunta sobre a etapa da célula que explica por que ela funciona.",
+  "saber": [
+   "Do DNA à proteína: o DNA é copiado em RNA (transcrição), e o ribossomo lê o RNA e monta a proteína (tradução).",
+   "Vacina apresenta o antígeno, e o corpo produz anticorpos e memória. Soro já traz os anticorpos prontos.",
+   "Heredograma e cruzamento: monte o quadro com os genes de cada um dos pais.",
+   "Mitose faz células iguais. Meiose faz gametas, com metade dos cromossomos."
+  ],
+  "armadilhas": [
+   "Achar que a vacina de RNA muda o nosso DNA: o RNAm atua no citoplasma e se degrada.",
+   "Trocar transcrição (DNA para RNA) por tradução (RNA para proteína)."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "cie-dna",
+    "his-covid-brasil"
+   ],
+   "pessoas": [
+    "rosalind-franklin"
+   ],
+   "paises": [],
+   "aulas": [
+    "genetica",
+    "vacinas-saude-publica",
+    "darwin"
+   ]
+  }
+ },
+ {
+  "id": "bio-corpo",
+  "disciplina": "biologia",
+  "titulo": "Corpo humano e saúde",
+  "peso": "",
+  "competencia": "C4: interações entre organismos e ambiente, em particular a saúde humana",
+  "comoCai": "Um sintoma, uma doença ou um hábito, e a pergunta quer o órgão, o hormônio, o nutriente ou o modo de transmissão envolvido.",
+  "saber": [
+   "Sangue: hemácias levam oxigênio (precisam de ferro), leucócitos defendem, plaquetas ajudam a coagular.",
+   "Digestão: boca (amido), estômago (ácido e proteínas), intestino delgado (fim da digestão e absorção).",
+   "Ciclo menstrual: o corpo lúteo mantém estrógeno e progesterona; quando regride, vem a menstruação.",
+   "Doenças por vetor: dengue, zika e chikungunya (Aedes), leishmaniose (mosquito-palha), malária (Anopheles), Chagas (barbeiro)."
+  ],
+  "armadilhas": [
+   "Confundir quem causa a doença (vírus, bactéria, protozoário) com quem transmite (o mosquito).",
+   "Tratar infecção por vírus com antibiótico: antibiótico age contra bactérias."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "cie-penicilina"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "vacinas-saude-publica"
+   ]
+  }
+ },
+ {
+  "id": "bio-plantas",
+  "disciplina": "biologia",
+  "titulo": "Plantas e animais: formas de viver",
+  "peso": "",
+  "competencia": "C8: conhecimentos da biologia para interpretar situações",
+  "comoCai": "Uma característica do ser vivo (casca, exoesqueleto, fruto) e a pergunta sobre a função dela ou a vantagem que ela dá.",
+  "saber": [
+   "Xilema leva água e sais da raiz às folhas. Floema leva o açúcar das folhas ao resto da planta.",
+   "Conquista da terra firme: cutícula, vasos, tubo polínico e semente.",
+   "Etileno é o hormônio gasoso que amadurece os frutos.",
+   "Artrópodes têm exoesqueleto e crescem por mudas."
+  ],
+  "armadilhas": [
+   "Trocar fecundação (tubo polínico) por dispersão (semente e fruto).",
+   "Dizer que o ser vivo “desenvolveu para” algo: a seleção natural favorece variações que já existem."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "cie-darwin"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "darwin"
+   ]
+  }
+ },
+ {
+  "id": "fis-movimento",
+  "disciplina": "fisica",
+  "titulo": "Movimento, forças e equilíbrio",
+  "peso": "",
+  "competencia": "C6: conhecimentos da física para interpretar situações",
+  "comoCai": "Uma situação do dia a dia (carro, bola, ponte, roda) e a pergunta sobre velocidade, força ou equilíbrio. Muitas pedem raciocínio, sem conta longa.",
+  "saber": [
+   "Velocidade é distância ÷ tempo. Para passar de km/h a m/s, divida por 3,6.",
+   "Aceleração é a mudança da velocidade. Na queda livre vale cerca de 10 m/s², sempre para baixo.",
+   "Leis de Newton: inércia, F = m × a, ação e reação.",
+   "Centro de massa e alavanca: o que está mais longe do apoio faz mais efeito."
+  ],
+  "armadilhas": [
+   "Achar que velocidade zero significa aceleração zero: no ponto mais alto a bola para, mas a gravidade continua.",
+   "Confundir massa (kg) com peso (força, em newton)."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "cie-newton",
+    "cie-galileu"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "galileu",
+    "feynman"
+   ],
+   "capacidades": [
+    "me-funcao"
+   ]
+  }
+ },
+ {
+  "id": "fis-ondas",
+  "disciplina": "fisica",
+  "titulo": "Ondas: som, luz e rádio",
+  "peso": "",
+  "competencia": "C1: ciências naturais e tecnologias; C6: física aplicada",
+  "comoCai": "Um aparelho ou fenômeno (radar, raio X, rádio, eco) e a pergunta sobre frequência, velocidade ou o que a onda faz ao encontrar um obstáculo.",
+  "saber": [
+   "Velocidade = comprimento de onda × frequência.",
+   "Som: frequência maior é mais agudo; amplitude maior é mais forte. Som precisa de matéria para se propagar, luz não.",
+   "Efeito Doppler: fonte que se aproxima é percebida com frequência maior.",
+   "Reflexão, refração, difração, interferência e absorção: saiba reconhecer cada uma em um exemplo."
+  ],
+  "armadilhas": [
+   "Trocar altura (agudo ou grave) por volume (forte ou fraco).",
+   "Achar que onda de rádio é som: é onda eletromagnética, como a luz."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "feynman",
+    "galileu"
+   ]
+  }
+ },
+ {
+  "id": "fis-energia",
+  "disciplina": "fisica",
+  "titulo": "Energia, calor e eletricidade",
+  "peso": "",
+  "competencia": "C2: tecnologias associadas às ciências; C6: física aplicada",
+  "comoCai": "Um equipamento (usina, chuveiro, fogão, aquecedor) e a pergunta sobre como a energia se transforma ou como o calor passa de um lugar a outro.",
+  "saber": [
+   "A energia não some: muda de forma. Eficiência é a parte que vira o que você queria.",
+   "Calor passa por condução (contato), convecção (o líquido ou gás se move) e irradiação (ondas).",
+   "Eletricidade: V = R × i e P = V × i. Energia da conta de luz: potência (kW) × horas.",
+   "Campo magnético que varia gera corrente: é o princípio do gerador e do fogão de indução."
+  ],
+  "armadilhas": [
+   "Confundir calor (energia que passa) com temperatura (agitação das partículas).",
+   "Chamar de “limpa” uma fonte sem olhar todos os impactos: nuclear não queima combustível fóssil, mas deixa resíduo."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "cie-curie"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "energia",
+    "curie"
+   ]
+  }
+ },
+ {
+  "id": "qui-contas",
+  "disciplina": "quimica",
+  "titulo": "Contas da química: massa, mol e concentração",
+  "peso": "",
+  "competencia": "C7: conhecimentos da química para interpretar situações",
+  "comoCai": "Uma situação concreta (soro caseiro, combustível, aerossol) com massas molares dadas. É regra de três com nomes diferentes.",
+  "saber": [
+   "Mol é uma quantidade, como dúzia. Massa molar é quanto pesa 1 mol, em gramas.",
+   "Concentração é massa ÷ volume. Densidade é massa ÷ volume do próprio material.",
+   "Estequiometria: a equação balanceada diz a proporção entre os mols. Depois, regra de três.",
+   "Gases: PV = nRT, com temperatura em kelvin (°C + 273)."
+  ],
+  "armadilhas": [
+   "Esquecer de passar mL para L ou °C para K.",
+   "Parar uma conta antes: leia de novo o que a pergunta quer (uma colher ou duas, massa ou volume)."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "curie"
+   ],
+   "capacidades": [
+    "m-proporcao",
+    "me-razao"
+   ]
+  }
+ },
+ {
+  "id": "qui-materia",
+  "disciplina": "quimica",
+  "titulo": "Matéria, misturas e separações",
+  "peso": "",
+  "competencia": "C7: conhecimentos da química; C5: métodos das ciências",
+  "comoCai": "Um processo da indústria ou de casa, e a pergunta sobre a propriedade que explica o que se vê ou o método que separa os componentes.",
+  "saber": [
+   "Densidade decide o que boia. Mais soluto na mesma água, maior densidade.",
+   "Separar: filtração (sólido e líquido), decantação (densidades diferentes), destilação (pontos de ebulição diferentes), evaporação (recuperar o sal).",
+   "Polar dissolve polar, apolar dissolve apolar: por isso água e óleo não se misturam.",
+   "Transformação química forma substância nova. Mudança de estado, não."
+  ],
+  "armadilhas": [
+   "Chamar de química uma transformação física, como ferver ou dissolver.",
+   "Usar filtro para separar o que já está dissolvido: sal dissolvido passa pelo filtro."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": []
+  }
+ },
+ {
+  "id": "qui-organica",
+  "disciplina": "quimica",
+  "titulo": "Química do carbono e combustíveis",
+  "peso": "",
+  "competencia": "C7: conhecimentos da química para interpretar situações",
+  "comoCai": "Um aroma, remédio ou combustível, com nome ou fórmula, e a pergunta sobre o grupo funcional ou sobre a reação que o produz.",
+  "saber": [
+   "Terminação do nome: -ano (só ligação simples), -eno (dupla), -ol (álcool), -al (aldeído), -ona (cetona), -oico (ácido).",
+   "O prefixo conta os carbonos: met 1, et 2, prop 3, but 4, pent 5, hex 6, hept 7, oct 8.",
+   "Oxidação: álcool primário vira aldeído e depois ácido; álcool secundário vira cetona.",
+   "Gasolina boa resiste à compressão: cadeias ramificadas."
+  ],
+  "armadilhas": [
+   "Contar os carbonos só da cadeia principal e esquecer os ramos.",
+   "Achar que “orgânico” quer dizer “natural”: em química, quer dizer composto de carbono."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "energia"
+   ]
+  }
+ }
+]

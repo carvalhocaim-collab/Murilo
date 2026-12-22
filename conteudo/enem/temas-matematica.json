@@ -1,0 +1,176 @@
+[
+ {
+  "id": "mat-proporcao",
+  "disciplina": "matematica",
+  "titulo": "Razão, proporção, porcentagem e escala",
+  "peso": "",
+  "competencia": "C3: grandezas e medidas; C4: variação de grandezas",
+  "comoCai": "Uma situação de compra, receita, mapa, torneira ou divisão de dinheiro. O segredo é montar a relação certa antes de fazer a conta.",
+  "saber": [
+   "Regra de três: se uma grandeza dobra e a outra também, é direta. Se dobra e a outra cai pela metade, é inversa.",
+   "Aumentar 20% é multiplicar por 1,2. Diminuir 20% é multiplicar por 0,8.",
+   "Escala 1 : 200 quer dizer que 1 cm no desenho vale 200 cm no real. Para área, use a escala duas vezes.",
+   "Dividir em partes proporcionais: some as partes, descubra quanto vale uma e multiplique."
+  ],
+  "armadilhas": [
+   "Somar porcentagens de totais diferentes: 30% a menos que 75% não é 45%.",
+   "Esquecer de arredondar para cima quando não dá para comprar meio pacote."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "m-proporcao",
+    "m-porcentagem",
+    "m-decimais",
+    "me-escala",
+    "me-razao"
+   ]
+  }
+ },
+ {
+  "id": "mat-estatistica",
+  "disciplina": "matematica",
+  "titulo": "Média, mediana, moda e gráficos",
+  "peso": "",
+  "competencia": "C6: informações de gráficos e tabelas; C7: caráter aleatório dos fenômenos",
+  "comoCai": "Um gráfico ou uma tabela com dados reais, e a pergunta pede uma leitura, uma média ou uma comparação.",
+  "saber": [
+   "Média: some tudo e divida pela quantidade. Se os grupos têm tamanhos diferentes, cada valor pesa pela quantidade.",
+   "Mediana: coloque em ordem e pegue o do meio; com número par de dados, a média dos dois do meio.",
+   "Moda: o valor que mais aparece.",
+   "Antes de ler o gráfico, leia o título, os eixos e a unidade."
+  ],
+  "armadilhas": [
+   "Achar a mediana sem colocar os números em ordem.",
+   "Tirar a média das médias quando os grupos têm tamanhos diferentes."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "me-estatistica"
+   ]
+  }
+ },
+ {
+  "id": "mat-probabilidade",
+  "disciplina": "matematica",
+  "titulo": "Contagem e probabilidade",
+  "peso": "",
+  "competencia": "C1: números naturais, inteiros e contagem; C7: caráter aleatório dos fenômenos",
+  "comoCai": "Senhas, sorteios, urnas e semáforos. Primeiro conte as possibilidades, depois compare com o total.",
+  "saber": [
+   "Princípio multiplicativo: uma escolha e depois outra, multiplique as opções.",
+   "Se não pode repetir, a cada escolha sobra uma opção a menos.",
+   "Probabilidade = casos que servem ÷ casos possíveis. Fica sempre entre 0 e 1.",
+   "“Um e outro”, independentes: multiplique. “Um ou outro”, sem casos em comum: some."
+  ],
+  "armadilhas": [
+   "Esquecer se a ordem importa: em senha importa, em grupo de pessoas não.",
+   "Responder o novo valor quando a pergunta quer a diferença (quanto adicionar, quanto reduzir)."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "me-contagem",
+    "me-probabilidade"
+   ]
+  }
+ },
+ {
+  "id": "mat-geometria",
+  "disciplina": "matematica",
+  "titulo": "Geometria: área, volume e sólidos",
+  "peso": "",
+  "competencia": "C2: geometria e representação da realidade; C3: grandezas e medidas",
+  "comoCai": "Uma planta, uma embalagem ou uma peça, com medidas, e a pergunta sobre área, volume ou a forma que aparece quando algo gira ou é visto de cima.",
+  "saber": [
+   "Áreas: retângulo b × h, triângulo b × h ÷ 2, círculo π × r².",
+   "Volumes: caixa, comprimento × largura × altura; cilindro, π × r² × altura; cone, um terço do cilindro.",
+   "Pitágoras: em triângulo retângulo, hipotenusa² = cateto² + cateto².",
+   "1 m³ = 1 000 L e 1 L = 1 000 cm³. 1 m² = 10 000 cm²."
+  ],
+  "armadilhas": [
+   "Usar o diâmetro no lugar do raio.",
+   "Somar a borda uma vez só: uma calçada em volta aumenta os dois lados."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "me-area",
+    "me-pitagoras",
+    "me-volume"
+   ]
+  }
+ },
+ {
+  "id": "mat-funcoes",
+  "disciplina": "matematica",
+  "titulo": "Funções: do táxi à parábola",
+  "peso": "",
+  "competencia": "C5: modelar e resolver problemas com ferramentas algébricas",
+  "comoCai": "Um preço com parte fixa e parte que varia, uma população que se multiplica ou um valor máximo ou mínimo, e a pergunta quer a expressão ou o valor.",
+  "saber": [
+   "Função do 1º grau: y = a × x + b. O b é a parte fixa, e o a é quanto cresce a cada unidade.",
+   "Para achar o a: quanto y mudou ÷ quanto x mudou.",
+   "Função do 2º grau: o máximo ou o mínimo está no vértice, em x = −b ÷ (2a).",
+   "Exponencial: multiplica sempre pelo mesmo número a cada período."
+  ],
+  "armadilhas": [
+   "Trocar a parte fixa pela que varia: “taxa única” não multiplica x.",
+   "Somar em vez de multiplicar em crescimento exponencial."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "m-equacoes",
+    "me-funcao",
+    "me-quadratica"
+   ]
+  }
+ },
+ {
+  "id": "mat-dinheiro",
+  "disciplina": "matematica",
+  "titulo": "Dinheiro: preços, juros e decisões",
+  "peso": "",
+  "competencia": "C1: números e operações; C5: ferramentas algébricas",
+  "comoCai": "Duas ou mais opções de compra, pagamento ou contratação, e a pergunta quer a mais vantajosa. Calcule o total de cada uma antes de escolher.",
+  "saber": [
+   "Juros simples: a mesma quantia todo mês. Juros compostos: a porcentagem incide sobre o valor já aumentado.",
+   "Lucro = receita − custo. O custo pode ter parte fixa e parte por unidade.",
+   "Compare sempre o total, e não o preço de um item.",
+   "Prestações que crescem: as últimas são as mais caras."
+  ],
+  "armadilhas": [
+   "Escolher pelo item mais barato ou pela fila mais curta, sem fazer a conta toda.",
+   "Esquecer a taxa fixa (entrega, bombeamento, bandeirada)."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "financas-pessoais"
+   ],
+   "capacidades": [
+    "me-juros",
+    "m-porcentagem"
+   ]
+  }
+ }
+]

@@ -1,0 +1,136 @@
+[
+ {
+  "id": "lin-interpretacao",
+  "disciplina": "portugues",
+  "titulo": "Interpretação de texto e argumentação",
+  "peso": "",
+  "competencia": "C7: confrontar opiniões e pontos de vista; C6: organização dos textos",
+  "comoCai": "Um texto de jornal, crônica ou campanha, e a pergunta quer o objetivo do texto, o efeito de um recurso (dado, citação, repetição) ou a ideia que se pode concluir dele.",
+  "saber": [
+   "Tese e argumentos: a tese é o que o autor defende; dado, exemplo e citação servem para sustentá-la.",
+   "Funções da linguagem: referencial (informa), apelativa (convence), emotiva (expressa), poética (trabalha a forma), metalinguística (fala da própria língua) e fática (testa o contato).",
+   "Coesão: repetição, sinônimos, pronomes e conectivos ligam as partes do texto. Coerência: as ideias não se contradizem.",
+   "Gêneros: notícia informa, artigo de opinião defende uma ideia, crônica comenta o cotidiano, campanha quer mudar uma atitude."
+  ],
+  "armadilhas": [
+   "Marcar uma alternativa verdadeira que não responde à pergunta. Volte ao comando antes de marcar.",
+   "Usar a sua opinião. Vale o que o texto permite concluir.",
+   "Escolher a alternativa que repete palavras do texto, mas muda a ideia."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": []
+  }
+ },
+ {
+  "id": "lin-variacao",
+  "disciplina": "portugues",
+  "titulo": "Variação linguística e preconceito",
+  "peso": "",
+  "competencia": "C8: a língua portuguesa como língua materna, geradora de significação",
+  "comoCai": "Uma reportagem ou um diálogo mostra jeitos diferentes de falar e pergunta que tipo de variação aparece ou que atitude diante dela o texto revela.",
+  "saber": [
+   "Variação regional (lugar), social (grupo), histórica (tempo) e situacional (contexto formal ou informal).",
+   "Jargão: palavras próprias de uma profissão.",
+   "Não há jeito de falar melhor que outro: há uso adequado ou não para cada situação. Desprezar uma variedade é preconceito linguístico.",
+   "Libras é uma língua, com gramática própria e variação, como as outras."
+  ],
+  "armadilhas": [
+   "Marcar “erro” ou “fala incorreta”: o ENEM trata a variação como parte normal da língua.",
+   "Confundir variedade regional com social. Pergunte: o que muda aqui é o lugar ou o grupo?"
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": []
+  }
+ },
+ {
+  "id": "lin-artes",
+  "disciplina": "portugues",
+  "titulo": "Artes, música e práticas corporais",
+  "peso": "",
+  "competencia": "C3: linguagem corporal; C4: arte como saber cultural",
+  "comoCai": "Um texto sobre música, artes visuais, dança ou esporte, e a pergunta liga aquela prática à cultura, à saúde ou à sociedade.",
+  "saber": [
+   "Arte e cultura mudam quando viajam: um instrumento ou uma dança ganha identidade nova em cada lugar.",
+   "Matrizes africanas, indígenas e europeias na arte brasileira.",
+   "Saúde ampliada: praticar exercício depende também de renda, tempo e espaço, e não só de vontade.",
+   "Esporte como fenômeno social: mídia, pressão por resultado, inclusão e valores."
+  ],
+  "armadilhas": [
+   "Procurar nome de obra ou regra de esporte: quase sempre a resposta está no texto.",
+   "Escolher alternativas que falam em “padronizar” ou “manter puro”: cultura costuma ser tratada como mistura e mudança."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "cultura",
+    "estresse",
+    "saude-mental"
+   ]
+  }
+ },
+ {
+  "id": "lin-literatura",
+  "disciplina": "literatura",
+  "titulo": "Literatura brasileira",
+  "peso": "",
+  "competencia": "C5: textos literários e seu contexto",
+  "comoCai": "Um trecho de romance, conto ou poema, e a pergunta quer o efeito do modo de contar, a crítica social ou a ligação com a época. Raramente é preciso ter lido o livro.",
+  "saber": [
+   "Quem conta: narrador em 1ª pessoa participa da história; em 3ª, observa. O ponto de vista muda o que você fica sabendo.",
+   "Eu lírico é a voz do poema, e não o poeta.",
+   "Movimentos em uma linha: Barroco (contrastes), Arcadismo (campo e simplicidade), Romantismo (emoção e nação), Realismo (crítica social), Modernismo (ruptura e fala brasileira).",
+   "Autoras e autores negros, como Maria Firmina dos Reis, Machado de Assis, Carolina Maria de Jesus e Conceição Evaristo: memória, raça e desigualdade."
+  ],
+  "armadilhas": [
+   "Confundir a opinião de um personagem com a do autor.",
+   "Marcar pelo nome da escola literária sem conferir se o trecho mostra aquela característica."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-1888"
+   ],
+   "pessoas": [
+    "luis-gama"
+   ],
+   "paises": [],
+   "aulas": [
+    "lelia-gonzalez"
+   ]
+  }
+ },
+ {
+  "id": "lin-ingles",
+  "disciplina": "ingles",
+  "titulo": "Inglês: ler para entender a ideia",
+  "peso": "",
+  "competencia": "C2: língua estrangeira moderna como acesso a informações e culturas",
+  "comoCai": "São 5 questões com texto em inglês e pergunta em português: letra de música, poema, tirinha, notícia. Quem escolhe espanhol na inscrição responde a outras 5 no lugar.",
+  "saber": [
+   "Leia primeiro a pergunta, em português. Ela já conta o assunto do texto.",
+   "Use palavras parecidas com o português (continent, music, problem) e o contexto.",
+   "Conectivos decidem questões: but (mas), instead of (em vez de), although (embora), because (porque), however (no entanto).",
+   "Temas frequentes nas provas recentes: imigração, identidade, guerra e paz, ambiente e tecnologia."
+  ],
+  "armadilhas": [
+   "Falsos cognatos: actually é “na verdade”, pretend é “fingir”, parents é “pais”.",
+   "Travar em uma palavra. Quase sempre dá para responder sem ela."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [
+    "estados-unidos",
+    "reino-unido"
+   ],
+   "aulas": []
+  }
+ }
+]

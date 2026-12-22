@@ -9460,6 +9460,3018 @@
   }
  },
  {
+  "id": "brasil-1995-2002",
+  "nome": "Brasil de 1995 a 2002: governo FHC",
+  "datas": "1995–2002 · moeda estável, privatizações e apagão",
+  "ano": 1995,
+  "contexto": [
+   "Fernando Henrique Cardoso, o FHC, tinha sido ministro da Fazenda quando o Plano Real foi preparado. Com a inflação em queda, ele ganhou a eleição de 1994 já no primeiro turno e governou por dois mandatos.",
+   "O desafio era manter a inflação baixa. Para isso o governo segurou o valor do real perto do dólar, manteve juros altos e mudou o papel do Estado: vendeu empresas públicas e criou agências para fiscalizar os setores privatizados.",
+   "O preço apareceu em crises vindas de fora, em desemprego alto e em dívida maior. Em 1999 o país trocou de regime econômico, e boa parte das regras criadas ali orientou os governos seguintes."
+  ],
+  "linha": [
+   {
+    "data": "Outubro de 1994",
+    "titulo": "FHC é eleito no primeiro turno",
+    "texto": "Teve 54,28% dos votos válidos. Em 1998 seria reeleito, também no primeiro turno, com 53,06%. São as duas únicas eleições presidenciais desde 1989 decididas sem segundo turno.",
+    "fontes": [
+     "votos"
+    ]
+   },
+   {
+    "data": "1995",
+    "titulo": "A inflação despenca",
+    "texto": "A inflação de 12 meses, que tinha passado de 2.000% antes do real, terminou 1995 em 22,4%. Em 1998 ficou abaixo de 2%.",
+    "fontes": [
+     "arquivos",
+     "ibre25"
+    ]
+   },
+   {
+    "data": "17 de abril de 1996",
+    "titulo": "Massacre de Eldorado do Carajás",
+    "texto": "No Pará, policiais militares atiraram contra trabalhadores sem-terra que bloqueavam uma estrada. Dezenove morreram no local e dois depois, por causa dos ferimentos. Só os dois comandantes foram condenados.",
+    "fontes": [
+     "eldorado"
+    ]
+   },
+   {
+    "data": "Maio de 1997",
+    "titulo": "A Vale é vendida",
+    "texto": "O controle da Companhia Vale do Rio Doce foi a leilão por R$ 3,338 bilhões. O preço foi contestado em dezenas de ações na Justiça.",
+    "fontes": [
+     "vale"
+    ]
+   },
+   {
+    "data": "4 de junho de 1997",
+    "titulo": "A reeleição é aprovada",
+    "texto": "O Senado concluiu a votação por 62 a 14. Semanas antes, a Folha de S.Paulo tinha publicado gravações em que um deputado dizia ter recebido R$ 200 mil para votar a favor. FHC sempre negou participação; o caso não foi esclarecido na Justiça.",
+    "fontes": [
+     "reeleicao",
+     "fhcerro"
+    ]
+   },
+   {
+    "data": "Julho de 1998",
+    "titulo": "Venda do sistema Telebrás",
+    "texto": "As telefônicas públicas foram divididas em 12 empresas e vendidas por cerca de R$ 22 bilhões.",
+    "fontes": [
+     "bndes"
+    ]
+   },
+   {
+    "data": "Janeiro de 1999",
+    "titulo": "O real se desvaloriza e a política muda",
+    "texto": "Depois das crises da Ásia (1997) e da Rússia (1998), o governo deixou de segurar o dólar. No lugar entraram o câmbio flutuante, as metas de inflação e as metas para as contas públicas.",
+    "fontes": [
+     "ibre25"
+    ]
+   },
+   {
+    "data": "4 de maio de 2000",
+    "titulo": "Lei de Responsabilidade Fiscal",
+    "texto": "A lei passou a limitar gastos com pessoal e dívidas de governos federal, estaduais e municipais.",
+    "fontes": [
+     "lrf"
+    ]
+   },
+   {
+    "data": "2001–2002",
+    "titulo": "O racionamento de energia",
+    "texto": "Com reservatórios baixos e pouco investimento em geração e transmissão, o país teve de cortar cerca de 20% do consumo por mais de nove meses.",
+    "fontes": [
+     "apagao"
+    ]
+   }
+  ],
+  "pergunta": "Vale a pena manter a inflação baixa a qualquer custo? Quem ganha e quem paga?",
+  "conceitos": [
+   {
+    "nome": "Privatização",
+    "explicacao": "Venda de empresas do Estado para donos privados. Pode render dinheiro ao governo e atrair investimento, mas transfere decisões e lucros.",
+    "exemplo": "A Vale (1997) e as telefônicas do sistema Telebrás (1998)."
+   },
+   {
+    "nome": "Agência reguladora",
+    "explicacao": "Órgão público que fixa regras e fiscaliza um setor em que empresas privadas prestam serviço essencial.",
+    "exemplo": "A Anatel cuida das telecomunicações e a Aneel, da energia elétrica."
+   },
+   {
+    "nome": "Tripé macroeconômico",
+    "explicacao": "As três regras adotadas em 1999: câmbio flutuante, meta de inflação e meta para as contas públicas.",
+    "exemplo": "Quando o dólar sobe, o Banco Central não promete mais um preço fixo. Ele usa os juros para manter a inflação perto da meta."
+   },
+   {
+    "nome": "Reeleição",
+    "explicacao": "Desde 1997, presidente, governadores e prefeitos podem disputar um segundo mandato seguido.",
+    "exemplo": "FHC, Lula e Dilma se reelegeram no cargo. Bolsonaro, em 2022, foi o primeiro presidente a tentar e perder."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "O governo FHC modernizou o país ou enfraqueceu o Estado?",
+    "itens": [
+     {
+      "nome": "Modernizou e deu estabilidade",
+      "quem": "Economistas que participaram ou se aproximam do plano, como Gustavo Franco e Fabio Giambiagi",
+      "texto": "Sem acabar com a inflação, nada mais seria possível. A abertura, as privatizações e as metas de 1999 criaram uma base que os governos seguintes usaram.",
+      "limite": "O déficit nas contas externas foi alto e o ajuste das contas públicas só apareceu em 1998, já perto da crise.",
+      "fontes": [
+       "ibre25"
+      ]
+     },
+     {
+      "nome": "A estabilidade custou caro demais",
+      "quem": "O sociólogo Brasilio Sallum Jr., da USP, e críticos à esquerda",
+      "texto": "Real valorizado e juros altos trouxeram crescimento fraco, desemprego, venda de empresas ao capital estrangeiro e renda para quem tinha títulos da dívida.",
+      "limite": "O texto é de 1999 e não pôde avaliar o que veio depois. A inflação baixa também protegeu a renda dos pobres, que não tinham como se defender dela.",
+      "fontes": [
+       "sallum"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "A privatização foi um bom negócio?",
+    "itens": [
+     {
+      "nome": "As empresas melhoraram",
+      "quem": "Anuatti-Neto, Barossi-Filho, Carvalho e Macedo",
+      "texto": "Ao comparar as empresas antes e depois da venda, o estudo achou mais eficiência e mais lucro.",
+      "limite": "Os próprios autores avisam que parte do ganho pode vir de preços maiores. Outros estudos citados por eles acharam menos empregos diretos.",
+      "fontes": [
+       "rbe"
+      ]
+     },
+     {
+      "nome": "O patrimônio saiu barato",
+      "quem": "Nomes como Luiz Pinguelli Rosa e Carlos Lessa",
+      "texto": "No caso da Vale, dizem que as reservas de minério foram subestimadas e que a empresa valia muito mais.",
+      "limite": "O valor cresceu muito depois também por causa da alta do minério e de investimentos feitos após a venda. Comparar o preço de 1997 com o de 2006 não prova, sozinho, que o leilão foi errado.",
+      "fontes": [
+       "vale"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que o Brasil trocou de regime econômico em 1999",
+   "passos": [
+    "Para derrubar a inflação, o governo manteve o real forte, perto do dólar.",
+    "Com o real forte, importar ficou barato e exportar ficou caro. Passaram a faltar dólares nas contas do país.",
+    "Para atrair dólares, os juros subiram, e a dívida e o desemprego também.",
+    "Quando as crises da Ásia e da Rússia assustaram investidores, defender o real ficou impossível.",
+    "Por isso o país deixou o dólar flutuar e passou a controlar a inflação com metas e juros."
+   ],
+   "fonte": "FGV Ibre, 25 anos do Plano Real; Brasilio Sallum Jr., O Brasil sob Cardoso (1999)."
+  },
+  "criticas": [
+   {
+    "quem": "Cuidado com o antes e depois",
+    "texto": "Que algo tenha acontecido durante um governo não prova que foi causado por ele. As crises da Ásia e da Rússia, por exemplo, vieram de fora."
+   },
+   {
+    "quem": "Neoliberalismo é um rótulo disputado",
+    "texto": "Críticos chamam assim as reformas dos anos 1990. Muitos dos que as fizeram recusam o nome. Ao usar a palavra, diga o que ela descreve: abertura, privatização e menos Estado na produção."
+   }
+  ],
+  "ligacao": "A conta de luz, o celular e os juros do cartão ainda funcionam com regras criadas nesses anos.",
+  "leia": "Saga brasileira, de Miriam Leitão (Record), sobre a inflação e o real. Para o lado crítico, leia o artigo de Brasilio Sallum Jr., que está em Leituras.",
+  "ver": [
+   {
+    "texto": "Aula: Inflação e o Plano Real",
+    "rota": "#/aula/inflacao-plano-real"
+   },
+   {
+    "texto": "Aula: Questão agrária",
+    "rota": "#/aula/questao-agraria"
+   },
+   {
+    "texto": "Quem faz o quê na política",
+    "rota": "#/politica/poderes"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-1995-2002-1",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 1,
+    "frente": "O que é o tripé macroeconômico de 1999?",
+    "verso": "Câmbio flutuante, metas de inflação e metas para as contas públicas."
+   },
+   {
+    "id": "p.brasil-1995-2002-2",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 1,
+    "frente": "Para que serve uma agência reguladora?",
+    "verso": "Para criar regras e fiscalizar setores essenciais prestados por empresas privadas, como energia e telefonia."
+   },
+   {
+    "id": "p.brasil-1995-2002-3",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 2,
+    "frente": "Quais foram duas grandes privatizações do governo FHC?",
+    "verso": "A Vale do Rio Doce (1997) e o sistema Telebrás (1998)."
+   },
+   {
+    "id": "p.brasil-1995-2002-4",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 2,
+    "frente": "O que mudou nas eleições com a emenda de 1997?",
+    "verso": "Presidente, governadores e prefeitos passaram a poder disputar a reeleição."
+   },
+   {
+    "id": "p.brasil-1995-2002-5",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 3,
+    "frente": "Privatizações: qual é o melhor argumento de cada lado?",
+    "verso": "A favor: as empresas vendidas ficaram mais eficientes e lucrativas. Contra: houve patrimônio vendido por preço contestado, e parte do ganho pode ter vindo de tarifas maiores."
+   },
+   {
+    "id": "p.brasil-1995-2002-6",
+    "modulo": "aula:brasil-1995-2002",
+    "nivel": 4,
+    "frente": "Por que não basta dizer “a dívida subiu, então o governo foi ruim”?",
+    "verso": "Porque é preciso separar o efeito das decisões do governo do efeito de crises externas e do custo de baixar a inflação."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   },
+   {
+    "id": "arquivos",
+    "nome": "Agência Senado, a inflação antes do Plano Real",
+    "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+   },
+   {
+    "id": "ibre25",
+    "nome": "FGV Ibre, 25 anos do Plano Real",
+    "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+   },
+   {
+    "id": "eldorado",
+    "nome": "Agência Gov, Eldorado do Carajás 30 anos depois (2026)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202604/caminhos-da-reportagem-revisita-massacre-de-eldorado-do-carajas-tres-decadas-depois"
+   },
+   {
+    "id": "vale",
+    "nome": "Congresso em Foco, a venda da Vale na Justiça (2006)",
+    "url": "https://www.congressoemfoco.com.br/noticia/74162/privatizacao-sub-judice"
+   },
+   {
+    "id": "reeleicao",
+    "nome": "Agência Senado, aprovação da reeleição (4 de junho de 1997)",
+    "url": "https://www12.senado.leg.br/noticias/materias/1997/06/04/reeleicao-tem-aprovacao-final-62-votos-a-favor-e-14-contra"
+   },
+   {
+    "id": "fhcerro",
+    "nome": "Folha de Pernambuco, FHC sobre a reeleição e a compra de votos (2020)",
+    "url": "https://www.folhape.com.br/politica/fhc-faz-mea-culpa-e-afirma-que-emenda-que-permitiu-reeleicao-foi-um/153848/"
+   },
+   {
+    "id": "bndes",
+    "nome": "BNDES, histórico das privatizações",
+    "url": "https://www.bndes.gov.br/wps/portal/site/home/transparencia/desestatizacao/processos-encerrados/Historico"
+   },
+   {
+    "id": "lrf",
+    "nome": "Agência Senado, sanção da Lei de Responsabilidade Fiscal (2000)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2000/05/04/sancionada-lei-de-responsabilidade-fiscal"
+   },
+   {
+    "id": "apagao",
+    "nome": "Canal Solar, 25 anos do racionamento de 2001",
+    "url": "https://canalsolar.com.br/apagao-de-2001-completa-vinte-cinco-anos-anos/"
+   },
+   {
+    "id": "sallum",
+    "nome": "Brasilio Sallum Jr., O Brasil sob Cardoso, Tempo Social (USP, 1999)",
+    "url": "https://revistas.usp.br/ts/article/download/12305/14082/15188"
+   },
+   {
+    "id": "rbe",
+    "nome": "Anuatti-Neto, Barossi-Filho, Carvalho e Macedo, Revista Brasileira de Economia (2005)",
+    "url": "https://periodicos.fgv.br/rbe/article/download/898/72/320"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Privatização",
+     "pergunta": "O que o Estado ganha e o que ele perde quando vende uma empresa pública?",
+     "esperadas": [
+      "Ganha dinheiro com a venda e pode atrair investimento",
+      "Perde o controle das decisões e os lucros futuros"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a venda é sempre boa ou sempre ruim",
+       "correcao": "Depende do preço, das regras e da fiscalização. A Telebrás e a Vale são avaliadas de formas diferentes."
+      }
+     ],
+     "palavra": "patrimônio"
+    },
+    {
+     "conceito": "Agência reguladora",
+     "pergunta": "Por que criar um órgão para fiscalizar a telefonia depois de vender as telefônicas?",
+     "esperadas": [
+      "Empresas privadas passaram a prestar um serviço de que todos dependem",
+      "O órgão fixa regras e fiscaliza as empresas"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a agência é dona das empresas",
+       "correcao": "Ela só regula e fiscaliza. As empresas são privadas."
+      }
+     ],
+     "palavra": "serviço essencial"
+    },
+    {
+     "conceito": "Tripé macroeconômico",
+     "pergunta": "Quais são as três regras que passaram a guiar a economia em 1999?",
+     "esperadas": [
+      "Câmbio flutuante",
+      "Meta para a alta dos preços, perseguida com os juros",
+      "Meta para as contas públicas"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir o tripé com o Plano Real",
+       "correcao": "O Plano Real é de 1994 e trocou a moeda. O tripé veio em 1999, quando o governo deixou de segurar o dólar."
+      }
+     ],
+     "palavra": "meta de inflação"
+    },
+    {
+     "conceito": "Reeleição",
+     "pergunta": "O que mudou em 1997 para quem ocupa a Presidência, e por que a mudança foi polêmica?",
+     "esperadas": [
+      "Passou a ser possível concorrer de novo logo em seguida",
+      "A regra valeu já para o presidente da época",
+      "Houve denúncia de compra de votos de deputados"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que ficou provado que FHC comprou votos",
+       "correcao": "As gravações foram publicadas e FHC negou participação. O caso não foi esclarecido na Justiça."
+      }
+     ],
+     "palavra": "segundo mandato"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Um colega diz: \"FHC só vendeu o país\". Outro responde: \"FHC salvou o país\". Escreva uma resposta que use um fato a favor de cada um e diga o que falta nas duas frases.",
+    "esperadas": [
+     "Um fato favorável, como a queda da inflação ou a Lei de Responsabilidade Fiscal",
+     "Um fato crítico, como o racionamento de energia ou a disputa sobre o preço da Vale",
+     "Mostrar que as duas frases escolhem só uma parte dos fatos"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-2003-2010",
+  "nome": "Brasil de 2003 a 2010: governos Lula",
+  "datas": "2003–2010 · crescimento, inclusão e mensalão",
+  "ano": 2003,
+  "contexto": [
+   "Luiz Inácio Lula da Silva, ex-metalúrgico e fundador do Partido dos Trabalhadores (PT), venceu em 2002 depois de três derrotas. Foi a primeira vez que um líder operário chegou à Presidência.",
+   "O mercado temia uma ruptura. Na Carta ao Povo Brasileiro, Lula prometeu respeitar contratos e controlar as contas. No governo, manteve as regras econômicas de 1999 e ampliou os programas sociais e o salário mínimo.",
+   "A economia mundial ajudou: a China comprava muito minério, soja e petróleo, os produtos que o Brasil exporta. O período uniu crescimento, queda da pobreza e um grande escândalo de corrupção, o mensalão."
+  ],
+  "linha": [
+   {
+    "data": "22 de junho de 2002",
+    "titulo": "Carta ao Povo Brasileiro",
+    "texto": "Ainda candidato, Lula se comprometeu a respeitar os contratos, controlar a inflação e poupar o necessário para a dívida não crescer.",
+    "fontes": [
+     "carta"
+    ]
+   },
+   {
+    "data": "Outubro de 2002",
+    "titulo": "Lula é eleito",
+    "texto": "Venceu no segundo turno com 61,27% dos votos válidos, o maior percentual de um presidente eleito desde 1989.",
+    "fontes": [
+     "votos"
+    ]
+   },
+   {
+    "data": "20 de outubro de 2003",
+    "titulo": "Nasce o Bolsa Família",
+    "texto": "O programa juntou ações já existentes, várias criadas no governo anterior, como o Bolsa Escola, o Bolsa Alimentação e o Auxílio-Gás.",
+    "fontes": [
+     "bolsa"
+    ]
+   },
+   {
+    "data": "2005",
+    "titulo": "O mensalão",
+    "texto": "Denúncias apontaram pagamentos a parlamentares em troca de apoio ao governo. Em dezembro de 2012, o Supremo Tribunal Federal (STF) terminou o julgamento com 25 condenados.",
+    "fontes": [
+     "mensalao"
+    ]
+   },
+   {
+    "data": "Outubro de 2006",
+    "titulo": "Lula é reeleito",
+    "texto": "Mesmo depois do escândalo, venceu no segundo turno com 60,83% dos votos válidos.",
+    "fontes": [
+     "votos"
+    ]
+   },
+   {
+    "data": "2010",
+    "titulo": "O PIB cresce 7,5%",
+    "texto": "Foi o maior crescimento anual desde 1986, logo após a queda causada pela crise mundial de 2008.",
+    "fontes": [
+     "pib2010"
+    ]
+   },
+   {
+    "data": "2001–2011",
+    "titulo": "A desigualdade de renda cai",
+    "texto": "O índice de Gini foi de 0,594 para 0,527. A renda dos 10% mais pobres subiu 91,2%, e a dos 10% mais ricos, 16,6%, já descontada a inflação. A queda começou ainda no governo FHC.",
+    "fontes": [
+     "neri"
+    ]
+   }
+  ],
+  "pergunta": "Quando a vida melhora durante um governo, como saber o que foi mérito dele?",
+  "conceitos": [
+   {
+    "nome": "Transferência de renda com condições",
+    "explicacao": "O governo paga um valor mensal a famílias pobres e pede em troca, por exemplo, frequência escolar e vacinação.",
+    "exemplo": "O Bolsa Família."
+   },
+   {
+    "nome": "Boom das commodities",
+    "explicacao": "Alta forte dos preços de produtos básicos vendidos no mercado mundial.",
+    "exemplo": "A China comprava minério de ferro e soja, e entravam mais dólares e impostos no Brasil."
+   },
+   {
+    "nome": "Presidencialismo de coalizão",
+    "explicacao": "O presidente raramente tem maioria sozinho no Congresso. Ele governa reunindo vários partidos, em troca de cargos, verbas e políticas.",
+    "exemplo": "PT e PMDB, partidos bem diferentes, governaram juntos."
+   },
+   {
+    "nome": "Lulismo",
+    "explicacao": "Nome dado pelo cientista político André Singer à base eleitoral formada em torno de Lula, sobretudo entre os mais pobres, com mudança gradual e sem confronto.",
+    "exemplo": "Em 2006, Lula perdeu apoio na classe média escolarizada do Sudeste e ganhou entre os beneficiados por programas sociais."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "O que explica a melhora dos anos 2000?",
+    "itens": [
+     {
+      "nome": "As políticas de inclusão",
+      "quem": "Economistas como Marcelo Neri e defensores do governo",
+      "texto": "Salário mínimo, aposentadorias e Bolsa Família fizeram a renda dos pobres crescer mais que a dos ricos.",
+      "limite": "Pela conta do próprio Neri, 58% da queda da desigualdade veio do trabalho. O Bolsa Família respondeu por 13%, com custo baixo.",
+      "fontes": [
+       "neri"
+      ]
+     },
+     {
+      "nome": "A base herdada e a sorte externa",
+      "quem": "Economistas liberais",
+      "texto": "Lula manteve o tripé de FHC e aproveitou preços altos lá fora. No fim do mandato, gastou mais e usou manobras contábeis que cobrariam a conta depois.",
+      "limite": "Outros países também se beneficiaram da alta dos preços e nem todos reduziram a desigualdade. A escolha do que fazer com o dinheiro contou.",
+      "fontes": [
+       "ibre2010"
+      ]
+     },
+     {
+      "nome": "Reformas fracas, sem mexer no topo",
+      "quem": "André Singer, cientista político ligado ao PT, e críticos à esquerda",
+      "texto": "O governo melhorou a vida dos pobres sem enfrentar os interesses financeiros nem a grande propriedade. Ele chama isso de reformismo fraco.",
+      "limite": "É difícil provar que um confronto maior seria possível ou daria certo, porque o governo dependia de um Congresso de maioria conservadora.",
+      "fontes": [
+       "singer"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a renda dos mais pobres cresceu mais",
+   "passos": [
+    "A economia cresceu e criou empregos com carteira.",
+    "O salário mínimo subiu acima da inflação e puxou salários baixos e aposentadorias.",
+    "O Bolsa Família chegou às famílias que o emprego e a aposentadoria não alcançavam.",
+    "Assim, as rendas de baixo cresceram mais rápido que as de cima, e a desigualdade caiu.",
+    "Quando o crescimento parou, depois de 2014, uma parte desse avanço ficou vulnerável."
+   ],
+   "fonte": "Marcelo Neri, A década inclusiva (2012)."
+  },
+  "criticas": [
+   {
+    "quem": "Pobreza e desigualdade medidas pela pesquisa",
+    "texto": "As pesquisas domiciliares captam mal a renda dos muito ricos. Estudos com dados do imposto de renda, como os de Marcelo Medeiros e Pedro Souza, mostram um topo que quase não perdeu espaço."
+   },
+   {
+    "quem": "Corrupção e política social não se anulam",
+    "texto": "A queda da pobreza não absolve o mensalão, e o mensalão não apaga a queda da pobreza. São perguntas diferentes, com provas diferentes."
+   }
+  ],
+  "ligacao": "O Bolsa Família continua até hoje. Saber de onde ele veio ajuda a fugir da briga sobre quem é o “dono” do programa.",
+  "leia": "Os sentidos do lulismo, de André Singer (Companhia das Letras). É uma leitura de dentro do campo da esquerda, então compare com os textos da FGV nas fontes.",
+  "ver": [
+   {
+    "texto": "Brasil hoje: Pobreza e desigualdade",
+    "rota": "#/brasil/pobreza"
+   },
+   {
+    "texto": "Aula: Desigualdade",
+    "rota": "#/aula/desigualdade"
+   },
+   {
+    "texto": "Quem faz o quê na política",
+    "rota": "#/politica/poderes"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-2003-2010-1",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 1,
+    "frente": "O que é presidencialismo de coalizão?",
+    "verso": "O presidente governa montando uma aliança de vários partidos no Congresso, porque não tem maioria sozinho."
+   },
+   {
+    "id": "p.brasil-2003-2010-2",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 1,
+    "frente": "O que foi o mensalão?",
+    "verso": "Esquema de pagamentos a parlamentares em troca de apoio ao governo, denunciado em 2005. O STF condenou 25 réus em 2012."
+   },
+   {
+    "id": "p.brasil-2003-2010-3",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 2,
+    "frente": "O que a Carta ao Povo Brasileiro, de 2002, prometia?",
+    "verso": "Respeitar contratos, controlar a inflação e cuidar das contas públicas."
+   },
+   {
+    "id": "p.brasil-2003-2010-4",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 2,
+    "frente": "O Bolsa Família surgiu do zero em 2003?",
+    "verso": "Não. Ele juntou programas que já existiam, como Bolsa Escola, Bolsa Alimentação e Auxílio-Gás, e depois cresceu muito."
+   },
+   {
+    "id": "p.brasil-2003-2010-5",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 3,
+    "frente": "Cite três explicações para a queda da desigualdade entre 2001 e 2011.",
+    "verso": "Mais emprego e renda do trabalho (a maior parte), salário mínimo e aposentadorias, e Bolsa Família. O cenário externo favorável ajudou."
+   },
+   {
+    "id": "p.brasil-2003-2010-6",
+    "modulo": "aula:brasil-2003-2010",
+    "nivel": 4,
+    "frente": "Qual é a crítica de esquerda e qual é a crítica liberal aos governos Lula de 2003 a 2010?",
+    "verso": "Esquerda: reformas fracas, sem mexer no topo. Liberal: aproveitou a base herdada e o bom momento externo, e gastou demais no fim."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "carta",
+    "nome": "Fundação Perseu Abramo, Carta ao Povo Brasileiro (2002)",
+    "url": "https://fpabramo.org.br/carta-ao-povo-brasileiro-por-luiz-inacio-lula-da-silva/"
+   },
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   },
+   {
+    "id": "bolsa",
+    "nome": "Planalto, Medida Provisória 132, de 20 de outubro de 2003",
+    "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2003/132.htm"
+   },
+   {
+    "id": "mensalao",
+    "nome": "Migalhas, fim do julgamento do mensalão (2012)",
+    "url": "https://www.migalhas.com.br/quentes/169687/supremo-conclui-julgamento-do-mensalao"
+   },
+   {
+    "id": "pib2010",
+    "nome": "Exame, PIB de 2010 segundo o IBGE",
+    "url": "https://exame.com/brasil/alta-do-pib-mostra-potencial-da-economia-diz-mantega-2"
+   },
+   {
+    "id": "neri",
+    "nome": "Marcelo Neri, A década inclusiva, 2001–2011 (Ipea e FGV)",
+    "url": "https://www.cps.fgv.br/cps/bd/papers/es107-A-Decada-Inclusiva-2001-2011-Marcelo-Neri.pdf"
+   },
+   {
+    "id": "ibre2010",
+    "nome": "Revista da FGV Ibre, balanço da economia na passagem de Lula para Dilma (dezembro de 2010)",
+    "url": "https://periodicos.fgv.br/rce/article/download/24178/22953/43961"
+   },
+   {
+    "id": "singer",
+    "nome": "Tempo Social (USP), resenha de Os sentidos do lulismo, de André Singer",
+    "url": "https://www.scielo.br/j/ts/a/PgCMSDxKyq3785qdr6LN4Lt/?lang=pt"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Transferência de renda com condições",
+     "pergunta": "O que uma família precisa fazer para receber o Bolsa Família, e para que serve essa exigência?",
+     "esperadas": [
+      "Manter os filhos na escola e a vacinação em dia",
+      "Aliviar a pobreza agora e melhorar a vida da próxima geração"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o programa surgiu do zero em 2003",
+       "correcao": "Ele juntou programas que já existiam, vários do governo anterior."
+      }
+     ],
+     "palavra": "frequência escolar"
+    },
+    {
+     "conceito": "Boom das commodities",
+     "pergunta": "Como a China ajudou o crescimento do Brasil nos anos 2000?",
+     "esperadas": [
+      "Comprou muitos produtos básicos, e os preços subiram",
+      "Entraram mais dólares e impostos no Brasil"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que só a China explica a melhora",
+       "correcao": "O salário mínimo, os programas sociais e o crédito também pesaram. O quanto de cada um é debatido."
+      }
+     ],
+     "palavra": "minério de ferro"
+    },
+    {
+     "conceito": "Presidencialismo de coalizão",
+     "pergunta": "Por que o presidente do Brasil costuma governar com partidos bem diferentes do dele?",
+     "esperadas": [
+      "O partido do presidente quase nunca tem votos suficientes no Congresso",
+      "Ele oferece cargos, verbas e políticas em troca de apoio"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que toda coalizão é corrupção",
+       "correcao": "Negociar cargos e políticas é parte do sistema. Pagar por votos, como no mensalão, é crime."
+      }
+     ],
+     "palavra": "maioria"
+    },
+    {
+     "conceito": "Lulismo",
+     "pergunta": "Segundo André Singer, que grupo passou a formar a base eleitoral de Lula em 2006, e por quê?",
+     "esperadas": [
+      "Pessoas de baixa renda, beneficiadas por salário mínimo e programas sociais",
+      "Apoiavam mudanças aos poucos, sem confronto"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que lulismo é o mesmo que PT",
+       "correcao": "Singer fala de uma base ligada a Lula, diferente da base antiga do partido, que era mais de classe média."
+      }
+     ],
+     "palavra": "os mais pobres"
+    }
+   ],
+   "pratica": {
+    "pergunta": "A desigualdade caiu entre 2001 e 2011. Alguém conclui: \"foi tudo obra do Lula\". Avalie a frase.",
+    "esperadas": [
+     "A queda começou ainda no governo FHC",
+     "Políticas do período ajudaram, como salário mínimo e Bolsa Família",
+     "A alta dos produtos exportados também ajudou, e separar o peso de cada causa é difícil"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-2011-2016",
+  "nome": "Brasil de 2011 a 2016: governos Dilma",
+  "datas": "2011–2016 · protestos, Lava Jato, crise e impeachment",
+  "ano": 2011,
+  "contexto": [
+   "Dilma Rousseff, ex-ministra de Lula, foi a primeira mulher a presidir o Brasil. Assumiu em 2011 com a economia crescendo e apoio alto.",
+   "Em poucos anos o quadro virou. Os preços dos produtos exportados caíram, a economia perdeu força, milhões foram às ruas em 2013 e a Operação Lava Jato revelou um grande esquema de corrupção na Petrobras.",
+   "Reeleita por margem pequena em 2014, Dilma perdeu a base no Congresso e foi afastada em 2016. Se aquilo foi um processo legítimo ou um golpe é uma das maiores disputas de memória do Brasil recente."
+  ],
+  "linha": [
+   {
+    "data": "Outubro de 2010",
+    "titulo": "Dilma é eleita",
+    "texto": "Venceu no segundo turno com 56,05% dos votos válidos.",
+    "fontes": [
+     "votos"
+    ]
+   },
+   {
+    "data": "Junho de 2013",
+    "titulo": "As jornadas de junho",
+    "texto": "Começaram contra um aumento de 20 centavos na passagem em São Paulo. Depois da repressão policial do dia 13, cresceram. No dia 20, mais de 1 milhão de pessoas foram às ruas em 388 cidades, com pautas muito variadas.",
+    "fontes": [
+     "junho"
+    ]
+   },
+   {
+    "data": "Março de 2014",
+    "titulo": "Começa a Operação Lava Jato",
+    "texto": "A investigação apontou um cartel de empreiteiras que pagava propina sobre contratos da Petrobras. Teve 79 fases em sete anos e prendeu empresários e políticos de vários partidos.",
+    "fontes": [
+     "lavajato"
+    ]
+   },
+   {
+    "data": "Outubro de 2014",
+    "titulo": "Reeleição apertada",
+    "texto": "Dilma venceu com 51,64% dos votos válidos.",
+    "fontes": [
+     "votos"
+    ]
+   },
+   {
+    "data": "2015 e 2016",
+    "titulo": "A recessão",
+    "texto": "O PIB caiu 3,5% em 2015 e 3,3% em 2016.",
+    "fontes": [
+     "pib15",
+     "pib16"
+    ]
+   },
+   {
+    "data": "17 de abril de 2016",
+    "titulo": "A Câmara autoriza o processo",
+    "texto": "Foram 367 votos a favor, 137 contra e 7 abstenções. O pedido tinha sido aceito em dezembro de 2015 pelo presidente da Câmara, Eduardo Cunha, que era alvo da Lava Jato e adversário do governo.",
+    "fontes": [
+     "impcron"
+    ]
+   },
+   {
+    "data": "31 de agosto de 2016",
+    "titulo": "Dilma perde o mandato",
+    "texto": "O Senado aprovou o impeachment por 61 a 20. Em outra votação, ela manteve o direito de ocupar cargos públicos. O vice, Michel Temer, assumiu.",
+    "fontes": [
+     "impvoto"
+    ]
+   }
+  ],
+  "pergunta": "Um processo pode seguir as regras e mesmo assim ser injusto?",
+  "conceitos": [
+   {
+    "nome": "Crime de responsabilidade",
+    "explicacao": "Falta grave no exercício do cargo, definida em lei, que pode tirar o presidente. Quem julga é o Senado, não um tribunal comum.",
+    "exemplo": "No caso de Dilma, a acusação tratava de decretos de gasto sem autorização do Congresso e de atrasos em pagamentos a banco público."
+   },
+   {
+    "nome": "Pedaladas fiscais",
+    "explicacao": "Atrasar repasses do governo a bancos públicos, que pagam os programas com dinheiro próprio. As contas parecem melhores do que estão.",
+    "exemplo": "Atrasos no pagamento ao Banco do Brasil pelos juros do Plano Safra."
+   },
+   {
+    "nome": "Delação premiada",
+    "explicacao": "Acordo em que o investigado conta o que sabe em troca de pena menor. Precisa de provas que confirmem o relato.",
+    "exemplo": "Foi muito usada na Lava Jato, o que gerou avanços e críticas."
+   },
+   {
+    "nome": "Polarização",
+    "explicacao": "Quando a política se divide em dois campos que se veem como ameaça, e não só como adversários.",
+    "exemplo": "Os atos contra e a favor do governo em 2015 e 2016."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "O impeachment de 2016 foi golpe?",
+    "itens": [
+     {
+      "nome": "Foi legítimo",
+      "quem": "Os autores do pedido, Hélio Bicudo, Miguel Reale Júnior e Janaína Paschoal, e a maioria do Congresso",
+      "texto": "Houve decretos sem autorização e uma dívida escondida com bancos públicos. A Constituição prevê a pena, e o rito foi fixado pelo STF e seguido.",
+      "limite": "Atrasos parecidos já tinham ocorrido em outros governos sem essa consequência, e muitos votos na Câmara nem citaram a acusação.",
+      "fontes": [
+       "impcron",
+       "impvoto"
+      ]
+     },
+     {
+      "nome": "Foi um golpe parlamentar",
+      "quem": "Dilma, o PT e parte dos cientistas políticos",
+      "texto": "Os atos não configuravam crime de responsabilidade. A regra teria sido usada como pretexto para tirar um governo impopular e mudar a política econômica sem eleição.",
+      "limite": "Não houve militares nem quebra formal das regras, e a defesa foi ouvida em todas as etapas.",
+      "fontes": [
+       "impcron",
+       "golpe"
+      ]
+     },
+     {
+      "nome": "Legal na forma, discutível no fundo",
+      "quem": "O cientista político Aníbal Pérez-Liñán",
+      "texto": "As acusações talvez não fossem crime de responsabilidade e a decisão foi política. Dá para questionar a legitimidade sem igualar o caso ao golpe de 1964.",
+      "limite": "Para os dois lados, essa posição evita a pergunta principal: havia crime ou não havia?",
+      "fontes": [
+       "golpe"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "O que causou a recessão?",
+    "itens": [
+     {
+      "nome": "Erros da política econômica",
+      "quem": "Fernando de Holanda Barbosa Filho, da FGV",
+      "texto": "Subsídios, controle de preços e gastos altos, a chamada Nova Matriz Econômica, reduziram a produtividade e ameaçaram as contas públicas.",
+      "limite": "Dá pouco peso à queda dos preços internacionais e ao efeito do corte de gastos de 2015.",
+      "fontes": [
+       "barbosa"
+      ]
+     },
+     {
+      "nome": "Lucros em queda e um ajuste brusco",
+      "quem": "José Luis Oreiro, da UnB",
+      "texto": "O real valorizado e o custo do trabalho apertaram os lucros e o investimento caiu. O corte de gastos e o aumento repentino de tarifas em 2015 pioraram a queda.",
+      "limite": "Também reconhece que o governo já tinha perdido espaço nas contas públicas antes de 2015.",
+      "fontes": [
+       "oreiro"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "O que foi junho de 2013?",
+    "itens": [
+     {
+      "nome": "Uma revolta por direitos",
+      "quem": "O pesquisador Breno Bringel e outros",
+      "texto": "Pedia transporte, saúde e escola. Culpar 2013 por tudo o que veio depois seria injusto.",
+      "limite": "As pautas mudaram ao longo do mês, e o combate à corrupção ganhou espaço.",
+      "fontes": [
+       "junhocc"
+      ]
+     },
+     {
+      "nome": "O início da virada à direita",
+      "quem": "O cientista político Cláudio André de Souza e outros",
+      "texto": "Ali teria começado um ciclo que passa pela Lava Jato e pelo antipetismo e chega a 2018.",
+      "limite": "Vir antes não é o mesmo que causar. Outros pesquisadores do mesmo debate discordam dessa linha direta.",
+      "fontes": [
+       "junhocc",
+       "junhoint"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Como um governo reeleito cai em menos de dois anos",
+   "passos": [
+    "A economia entrou em recessão, e o governo reeleito adotou cortes que tinha criticado na campanha.",
+    "A Lava Jato atingiu partidos da base e da oposição, e a confiança nos políticos caiu.",
+    "Sem popularidade, o governo perdeu aliados no Congresso.",
+    "A acusação sobre as contas públicas deu a base jurídica para o pedido.",
+    "O impeachment juntou, então, uma causa jurídica discutida e uma maioria política. As duas coisas foram necessárias."
+   ],
+   "fonte": "Agência Senado, cronologia de 2016; Estudos Avançados (USP), n. 89, 2017."
+  },
+  "criticas": [
+   {
+    "quem": "“Dilma foi absolvida das pedaladas”?",
+    "texto": "Não é bem isso. Em 2023, o tribunal federal (TRF-1) manteve arquivada uma ação contra ela sem julgar se houve ou não irregularidade. Entendeu que ela não podia responder de novo pelo mesmo caso."
+   },
+   {
+    "quem": "As palavras já tomam partido",
+    "texto": "“Golpe” e “impeachment” carregam uma conclusão. Num texto de prova, descreva o que aconteceu e depois diga quem usa cada nome e por quê."
+   }
+  ],
+  "ligacao": "Você provavelmente vai ouvir “foi golpe” e “não foi golpe” a vida toda. Saber o melhor argumento de cada lado permite pensar por conta própria.",
+  "leia": "Uma opção curta é o dossiê de Estudos Avançados (USP) sobre a crise, com autores que discordam entre si. Os dois artigos estão nas fontes.",
+  "ver": [
+   {
+    "texto": "Como a Justiça funciona",
+    "rota": "#/politica/judiciario"
+   },
+   {
+    "texto": "Quem faz o quê na política",
+    "rota": "#/politica/poderes"
+   },
+   {
+    "texto": "Aula: Democracia",
+    "rota": "#/aula/democracia"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-2011-2016-1",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 1,
+    "frente": "O que são pedaladas fiscais?",
+    "verso": "Atrasos nos repasses do governo a bancos públicos, que fazem as contas parecerem melhores do que estão."
+   },
+   {
+    "id": "p.brasil-2011-2016-2",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 1,
+    "frente": "O que é crime de responsabilidade e quem julga o presidente por ele?",
+    "verso": "Falta grave no cargo, definida em lei. A Câmara autoriza e o Senado julga."
+   },
+   {
+    "id": "p.brasil-2011-2016-3",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 2,
+    "frente": "Como começaram e como cresceram as jornadas de junho de 2013?",
+    "verso": "Começaram contra 20 centavos a mais na passagem em São Paulo. Cresceram depois da repressão policial e ganharam pautas muito variadas."
+   },
+   {
+    "id": "p.brasil-2011-2016-4",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 2,
+    "frente": "Qual foi o placar final do impeachment de Dilma no Senado?",
+    "verso": "61 a 20, em 31 de agosto de 2016. Ela manteve o direito de ocupar cargos públicos."
+   },
+   {
+    "id": "p.brasil-2011-2016-5",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 3,
+    "frente": "Qual é o melhor argumento de quem chama o impeachment de 2016 de golpe e o de quem nega?",
+    "verso": "Golpe: não havia crime de responsabilidade, só perda de apoio. Não golpe: a Constituição prevê o processo, o STF fixou o rito e houve defesa."
+   },
+   {
+    "id": "p.brasil-2011-2016-6",
+    "modulo": "aula:brasil-2011-2016",
+    "nivel": 4,
+    "frente": "Por que “junho de 2013 causou a eleição de 2018” é uma afirmação frágil?",
+    "verso": "Porque vir antes não prova causa. Entre os dois houve recessão, Lava Jato e impeachment, e os pesquisadores discordam sobre o peso de cada um."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   },
+   {
+    "id": "junho",
+    "nome": "IstoÉ e Deutsche Welle, cronologia de junho de 2013",
+    "url": "https://istoe.com.br/10-anos-de-junho-de-2013-a-cronologia-do-mes-que-mudou-o-brasil/"
+   },
+   {
+    "id": "lavajato",
+    "nome": "IstoÉ, Lava Jato faz 10 anos (2024)",
+    "url": "https://istoe.com.br/lava-jato-faz-10-anos-sem-politicos-presos"
+   },
+   {
+    "id": "pib15",
+    "nome": "IBGE, PIB de 2015",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/17902-pib-cai-3-5-em-2015-e-registra-r-6-trilhoes.html"
+   },
+   {
+    "id": "pib16",
+    "nome": "IBGE, PIB de 2016",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/22936-em-2016-pib-chega-a-r-6-3-trilhoes-e-cai-3-3-em-volume.html"
+   },
+   {
+    "id": "impcron",
+    "nome": "Agência Senado, a cronologia do impeachment (2016)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2016/12/28/impeachment-de-dilma-rousseff-marca-ano-de-2016-no-congresso-e-no-brasil"
+   },
+   {
+    "id": "impvoto",
+    "nome": "Agência Senado, a votação final do impeachment (2016)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2016/08/31/dilma-rousseff-perde-o-mandato-de-presidente-da-republica-mas-mantem-direitos-politicos"
+   },
+   {
+    "id": "golpe",
+    "nome": "Diário de Notícias (Portugal), Impeachment de Dilma foi ou não golpe?",
+    "url": "https://www.dn.pt/mundo/impeachment-de-dilma-foi-ou-nao-golpe-5482013.html"
+   },
+   {
+    "id": "barbosa",
+    "nome": "Fernando de Holanda Barbosa Filho, A crise econômica de 2014/2017, Estudos Avançados (2017)",
+    "url": "https://revistas.usp.br/eav/article/view/132416"
+   },
+   {
+    "id": "oreiro",
+    "nome": "José Luis Oreiro, A grande recessão brasileira, Estudos Avançados (2017)",
+    "url": "https://revistas.usp.br/eav/article/view/132419"
+   },
+   {
+    "id": "junhocc",
+    "nome": "CartaCapital, junho de 2013 visto por quatro pesquisadores",
+    "url": "https://www.cartacapital.com.br/?p=351541"
+   },
+   {
+    "id": "junhoint",
+    "nome": "O Povo, por que junho de 2013 desafia interpretações (2023)",
+    "url": "https://mais.opovo.com.br/jornal/politica/2023/06/11/por-que-junho-de-2013-continua-a-desafiar-interpretacoes.html"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Crime de responsabilidade",
+     "pergunta": "Quem julga um presidente acusado de crime de responsabilidade, e qual era a acusação contra Dilma?",
+     "esperadas": [
+      "O julgamento é político e feito por parlamentares, depois da autorização da Câmara",
+      "A acusação era sobre decretos de gasto sem autorização e atrasos em pagamentos a banco público"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que Dilma foi condenada por corrupção na Lava Jato",
+       "correcao": "O processo tratou de regras do orçamento."
+      }
+     ],
+     "palavra": "Senado"
+    },
+    {
+     "conceito": "Pedaladas fiscais",
+     "pergunta": "Por que atrasar repasses a um banco público deixa as contas do governo com aparência melhor?",
+     "esperadas": [
+      "O banco paga os programas com dinheiro próprio",
+      "O gasto do governo não aparece na hora"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que pedalada é desvio de dinheiro para uso pessoal",
+       "correcao": "É uma manobra nas contas públicas. Se ela justificava tirar a presidente é o centro do debate."
+      }
+     ],
+     "palavra": "dívida"
+    },
+    {
+     "conceito": "Delação premiada",
+     "pergunta": "O que o investigado oferece e recebe numa delação, e que cuidado ela exige?",
+     "esperadas": [
+      "Conta o que sabe em troca de pena menor",
+      "O relato sozinho não basta: precisa ser confirmado"
+     ],
+     "erros": [
+      {
+       "erro": "Tratar a delação como verdade automática",
+       "correcao": "Quem delata tem interesse em reduzir a própria pena. Por isso é preciso confirmação."
+      }
+     ],
+     "palavra": "provas"
+    },
+    {
+     "conceito": "Polarização",
+     "pergunta": "Qual é a diferença entre ter adversários na política e viver uma polarização?",
+     "esperadas": [
+      "Na polarização, os dois campos veem o outro como um perigo, e não só como alguém que pensa diferente",
+      "Isso cresceu nas ruas em 2015 e 2016"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que discordar já é polarização",
+       "correcao": "Discordar é normal na democracia. O problema é negar que o outro lado seja legítimo."
+      }
+     ],
+     "palavra": "ameaça"
+    }
+   ],
+   "pratica": {
+    "pergunta": "O impeachment de 2016 foi golpe? Apresente os dois argumentos mais fortes e diga de que definição cada um depende.",
+    "esperadas": [
+     "A favor da legitimidade: seguiu o rito, com votação nas duas Casas e acompanhamento do STF",
+     "A favor de chamar de golpe: o motivo seria um pretexto para trocar o governo",
+     "A resposta depende de olhar só para as regras ou também para a intenção e a gravidade da falta"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-2016-2018",
+  "nome": "Brasil de 2016 a 2018: governo Temer",
+  "datas": "2016–2018 · teto de gastos, prisão de Lula e eleição de Bolsonaro",
+  "ano": 2016,
+  "contexto": [
+   "Michel Temer, do então PMDB, assumiu com a missão, segundo ele, de arrumar as contas. Em pouco tempo aprovou um limite para os gastos federais e mudou as leis do trabalho.",
+   "Enquanto isso, a Lava Jato chegou ao centro da política. Lula foi condenado, preso e barrado da eleição de 2018, quando liderava as pesquisas. Anos depois, o STF anulou as condenações.",
+   "A eleição de 2018 quebrou uma regra: desde 1994, PT e PSDB disputavam a final. Venceu Jair Bolsonaro, deputado e capitão reformado do Exército, por um partido pequeno e com campanha centrada nas redes."
+  ],
+  "linha": [
+   {
+    "data": "15 de dezembro de 2016",
+    "titulo": "O teto de gastos",
+    "texto": "A Emenda Constitucional 95 limitou por 20 anos o crescimento das despesas federais à inflação do ano anterior.",
+    "fontes": [
+     "teto"
+    ]
+   },
+   {
+    "data": "Novembro de 2017",
+    "titulo": "A reforma trabalhista entra em vigor",
+    "texto": "Acordos coletivos passaram a valer mais que a lei em vários pontos, surgiu o trabalho intermitente e a contribuição sindical deixou de ser obrigatória. No primeiro ano, os processos na Justiça do Trabalho caíram cerca de 36%.",
+    "fontes": [
+     "clt"
+    ]
+   },
+   {
+    "data": "14 de março de 2018",
+    "titulo": "Marielle Franco é assassinada",
+    "texto": "A vereadora do Rio e o motorista Anderson Gomes foram mortos a tiros. Em fevereiro de 2026, o STF condenou por unanimidade os irmãos Domingos e Chiquinho Brazão como mandantes, a 76 anos e 3 meses cada um.",
+    "fontes": [
+     "marielle"
+    ]
+   },
+   {
+    "data": "Abril de 2018",
+    "titulo": "Lula é preso",
+    "texto": "Condenado em segunda instância no caso do tríplex, ficou 580 dias preso. Saiu em novembro de 2019, quando o STF decidiu, por 6 a 5, que a pena só começa depois do último recurso.",
+    "fontes": [
+     "solto"
+    ]
+   },
+   {
+    "data": "Setembro de 2018",
+    "titulo": "A facada em Bolsonaro",
+    "texto": "O candidato foi esfaqueado num ato de campanha em Juiz de Fora (MG), a um mês do primeiro turno. No mesmo mês, com Lula barrado pela Lei da Ficha Limpa, o PT lançou Fernando Haddad.",
+    "fontes": [
+     "e2018"
+    ]
+   },
+   {
+    "data": "28 de outubro de 2018",
+    "titulo": "Bolsonaro é eleito",
+    "texto": "Venceu Haddad no segundo turno com 55,13% dos votos válidos.",
+    "fontes": [
+     "votos"
+    ]
+   }
+  ],
+  "pergunta": "O que faz um país trocar de rumo numa eleição?",
+  "conceitos": [
+   {
+    "nome": "Teto de gastos",
+    "explicacao": "Regra que impedia as despesas federais de crescer acima da inflação. Valeu até 2023, quando foi trocada pelo arcabouço fiscal.",
+    "exemplo": "Se a inflação fosse 4%, o total de gastos só podia subir 4%, mesmo com a população envelhecendo."
+   },
+   {
+    "nome": "Negociado sobre o legislado",
+    "explicacao": "Em vários temas, o que sindicato e empresa combinam vale mais que o texto da lei.",
+    "exemplo": "Um acordo pode mudar o intervalo de almoço ou o banco de horas, mas não pode tirar o 13º salário."
+   },
+   {
+    "nome": "Lei da Ficha Limpa",
+    "explicacao": "Lei de 2010, nascida de iniciativa popular, que impede de concorrer quem foi condenado por um grupo de juízes em certos crimes.",
+    "exemplo": "Foi a base para barrar Lula em 2018."
+   },
+   {
+    "nome": "Antipetismo",
+    "explicacao": "Rejeição forte ao PT, que orienta o voto mesmo de quem não se identifica com outro partido.",
+    "exemplo": "Em 2018, muitos votaram em Bolsonaro para impedir a volta do PT."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "Por que Bolsonaro venceu em 2018?",
+    "itens": [
+     {
+      "nome": "Rejeição ao PT e identidade de direita",
+      "quem": "Oswaldo do Amaral, da Unicamp, com dados do Estudo Eleitoral Brasileiro",
+      "texto": "Quem rejeitava o PT tinha chance cerca de dez vezes maior de votar em Bolsonaro. Os que se diziam de direita foram de 27% em 2014 para 43% em 2018.",
+      "limite": "Mostra quem votou e o que essas pessoas pensavam, mas não explica sozinho por que a rejeição cresceu tanto.",
+      "fontes": [
+       "amaral"
+      ]
+     },
+     {
+      "nome": "Um novo eleitorado nas cidades, nas igrejas e nas redes",
+      "quem": "Jairo Nicolau, cientista político",
+      "texto": "Bolsonaro cresceu entre homens, evangélicos, moradores das grandes cidades e pessoas com acesso às redes sociais, inclusive onde o PSDB era forte.",
+      "limite": "O próprio autor trata parte das explicações como hipóteses ainda a testar.",
+      "fontes": [
+       "nicolau"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "As reformas de Temer foram necessárias?",
+    "itens": [
+     {
+      "nome": "Sim, para recuperar a confiança",
+      "quem": "Governo Temer e economistas liberais",
+      "texto": "O gasto crescia mais que a economia. O teto permitiria juros menores, e a nova lei traria para a formalidade quem trabalhava sem registro.",
+      "limite": "O desemprego geral quase não mudou no primeiro ano da reforma trabalhista, e o teto foi furado várias vezes antes de acabar.",
+      "fontes": [
+       "teto",
+       "clt"
+      ]
+     },
+     {
+      "nome": "Não, elas cobraram dos mais fracos",
+      "quem": "Oposição da época, Dieese e associação dos juízes do trabalho",
+      "texto": "O teto apertaria saúde, educação e investimento. A reforma teria reduzido a proteção e dificultado o acesso à Justiça.",
+      "limite": "Também não ofereciam uma saída simples para a dívida, que crescia rápido.",
+      "fontes": [
+       "teto",
+       "clt"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Como a Lava Jato mudou a política",
+   "passos": [
+    "A investigação revelou corrupção real e atingiu quase todos os grandes partidos.",
+    "O eleitor passou a desconfiar dos políticos tradicionais.",
+    "Lula, líder nas pesquisas, foi condenado e ficou fora da disputa.",
+    "Isso abriu espaço para quem se apresentava como alguém de fora do sistema.",
+    "Em 2021, o STF considerou parcial o juiz que condenou Lula, e por isso a operação hoje é lembrada tanto pelos crimes que achou quanto pelos erros que cometeu."
+   ],
+   "fonte": "IstoÉ, Lava Jato faz 10 anos (2024); Conjur, decisões do STF de 2019 e 2021."
+  },
+  "criticas": [
+   {
+    "quem": "Condenação anulada é absolvição?",
+    "texto": "Não. O STF anulou os processos de Lula porque o tribunal de Curitiba não era o competente e o juiz foi parcial. Isso não é uma declaração de inocência. Como a Constituição presume inocente quem não tem condenação definitiva, também é errado chamá-lo de condenado."
+   },
+   {
+    "quem": "Notícia falsa explica tudo?",
+    "texto": "Houve muita desinformação em 2018. Mas atribuir a ela toda a vitória ignora a recessão, os escândalos e as convicções dos eleitores."
+   }
+  ],
+  "ligacao": "As regras do seu primeiro emprego vêm em parte da reforma de 2017.",
+  "leia": "O Brasil dobrou à direita, de Jairo Nicolau (Zahar). É curto, cheio de dados e sem torcida.",
+  "ver": [
+   {
+    "texto": "Direitos e leis: Trabalho",
+    "rota": "#/direitos/trabalho"
+   },
+   {
+    "texto": "Aula: Mundo do trabalho",
+    "rota": "#/aula/mundo-do-trabalho"
+   },
+   {
+    "texto": "Como a Justiça funciona",
+    "rota": "#/politica/judiciario"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-2016-2018-1",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 1,
+    "frente": "O que era o teto de gastos?",
+    "verso": "Regra de 2016 que limitava o aumento das despesas federais à inflação. Foi trocada pelo arcabouço fiscal em 2023."
+   },
+   {
+    "id": "p.brasil-2016-2018-2",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 1,
+    "frente": "O que diz a Lei da Ficha Limpa?",
+    "verso": "Impede de concorrer quem foi condenado por um grupo de juízes em certos crimes."
+   },
+   {
+    "id": "p.brasil-2016-2018-3",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 2,
+    "frente": "Cite três mudanças da reforma trabalhista de 2017.",
+    "verso": "Acordo coletivo acima da lei em vários pontos, trabalho intermitente e fim da contribuição sindical obrigatória."
+   },
+   {
+    "id": "p.brasil-2016-2018-4",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 2,
+    "frente": "O que a eleição de 2018 teve de diferente das anteriores?",
+    "verso": "Quebrou a disputa entre PT e PSDB, que se repetia desde 1994, e elegeu um candidato de partido pequeno."
+   },
+   {
+    "id": "p.brasil-2016-2018-5",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 3,
+    "frente": "Que fator mais pesou no voto em Bolsonaro em 2018, segundo Oswaldo do Amaral?",
+    "verso": "O antipetismo e a identificação com a direita, mais do que a avaliação do governo da época."
+   },
+   {
+    "id": "p.brasil-2016-2018-6",
+    "modulo": "aula:brasil-2016-2018",
+    "nivel": 4,
+    "frente": "Qual é a diferença entre condenação anulada e absolvição?",
+    "verso": "Anular diz que o processo não valeu, por exemplo por juiz parcial. Absolver é julgar e concluir que não há culpa provada."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "teto",
+    "nome": "Agência Senado, promulgação do teto de gastos (2016)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2016/12/15/promulgada-emenda-constitucional-do-teto-de-gastos"
+   },
+   {
+    "id": "clt",
+    "nome": "Agência Senado, um ano da reforma trabalhista (2018)",
+    "url": "https://www12.senado.leg.br/noticias/especiais/especial-cidadania/reforma-trabalhista-formalizou-mais-empregos-mas-continua-contestada"
+   },
+   {
+    "id": "marielle",
+    "nome": "Conjur, condenação dos mandantes do caso Marielle (2026)",
+    "url": "https://conjur.com.br/2026-fev-25/stf-condena-irmaos-brazao-por-mandarem-matar-marielle-franco-2/"
+   },
+   {
+    "id": "solto",
+    "nome": "Conjur, o STF e a prisão em segunda instância (2019)",
+    "url": "https://www.conjur.com.br/2019-dez-31/novembro-prisao-instancia-derrubada-lula-solto//?print=1"
+   },
+   {
+    "id": "e2018",
+    "nome": "Agência Senado, a eleição de 2018",
+    "url": "https://www12.senado.leg.br/noticias/materias/2018/10/28/jair-bolsonaro-e-eleito-presidente-do-brasil"
+   },
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   },
+   {
+    "id": "amaral",
+    "nome": "Oswaldo do Amaral, A vitória de Jair Bolsonaro, Brazilian Political Science Review (2020)",
+    "url": "https://www.scielo.br/j/bpsr/a/LqxmCxx8pX3W448MX6dRcWP/?lang=en"
+   },
+   {
+    "id": "nicolau",
+    "nome": "Pesquisa Fapesp, resenha de O Brasil dobrou à direita, de Jairo Nicolau",
+    "url": "https://revistapesquisa.fapesp.br/afinal-quem-votou-no-presidente-da-republica/"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Teto de gastos",
+     "pergunta": "O que o teto de 2016 limitava, e qual é a principal crítica a ele?",
+     "esperadas": [
+      "O total das despesas federais só podia subir conforme a alta dos preços do ano anterior",
+      "Críticos dizem que apertava saúde, educação e investimentos quando a população crescia e envelhecia"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o teto congelava cada área",
+       "correcao": "O limite era para o total. Algumas áreas podiam subir se outras caíssem."
+      }
+     ],
+     "palavra": "inflação"
+    },
+    {
+     "conceito": "Negociado sobre o legislado",
+     "pergunta": "Depois da reforma trabalhista, o que um acordo coletivo pode mudar e o que ele não pode tirar?",
+     "esperadas": [
+      "Pode mudar, por exemplo, intervalo de almoço e banco de horas",
+      "Não pode retirar direitos garantidos na Constituição"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o patrão pode combinar qualquer coisa",
+       "correcao": "A lei lista direitos que nenhum acordo pode retirar."
+      }
+     ],
+     "palavra": "13º salário"
+    },
+    {
+     "conceito": "Lei da Ficha Limpa",
+     "pergunta": "Quem fica impedido de concorrer por essa lei, e como ela afetou a eleição de 2018?",
+     "esperadas": [
+      "Pessoas com decisão desfavorável de um tribunal em certos crimes, mesmo antes do último recurso",
+      "Barrou a candidatura de Lula, e o PT lançou Haddad"
+     ],
+     "erros": [
+      {
+       "erro": "Dizer que a lei foi feita contra Lula",
+       "correcao": "Ela é de 2010, veio de iniciativa popular e foi sancionada pelo próprio Lula."
+      }
+     ],
+     "palavra": "condenado por um grupo de juízes"
+    },
+    {
+     "conceito": "Antipetismo",
+     "pergunta": "Como alguém pode ter votado em Bolsonaro em 2018 sem se identificar com ele?",
+     "esperadas": [
+      "O voto podia ser para impedir a volta do PT",
+      "A Lava Jato e a recessão aumentaram esse sentimento"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que isso explica todos os votos de Bolsonaro",
+       "correcao": "Parte dos eleitores apoiava as ideias dele em costumes e segurança."
+      }
+     ],
+     "palavra": "rejeição"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Escolha uma causa da vitória de Bolsonaro em 2018 e diga que dado ajudaria a testar se ela pesou mesmo.",
+    "esperadas": [
+     "Uma causa clara, como rejeição ao PT, crise, segurança, igrejas ou redes",
+     "Um dado que pudesse confirmar ou enfraquecer a hipótese, como pesquisa de opinião ou voto por município",
+     "Reconhecer que várias causas agiram juntas"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-2019-2022",
+  "nome": "Brasil de 2019 a 2022: governo Bolsonaro",
+  "datas": "2019–2022 · pandemia e conflito entre os Poderes",
+  "ano": 2019,
+  "contexto": [
+   "Jair Bolsonaro assumiu com uma agenda econômica liberal, conduzida por Paulo Guedes, e uma agenda conservadora nos costumes. Levou muitos militares para o governo e se comunicava direto pelas redes.",
+   "Em março de 2020 veio a pandemia de covid-19. O país discutiu isolamento, remédios e vacinas em meio a brigas entre o presidente, governadores, ministros da Saúde e o Supremo Tribunal Federal (STF).",
+   "O período terminou com a eleição mais apertada desde 1989. Bolsonaro questionou por anos as urnas eletrônicas sem apresentar prova de fraude, e uma parte dos apoiadores não aceitou o resultado."
+  ],
+  "linha": [
+   {
+    "data": "12 de novembro de 2019",
+    "titulo": "Reforma da Previdência",
+    "texto": "A Emenda Constitucional 103 fixou idade mínima de 65 anos para homens e 62 para mulheres que começam a trabalhar, com regras de transição para os demais.",
+    "fontes": [
+     "prev"
+    ]
+   },
+   {
+    "data": "2020",
+    "titulo": "Pandemia e auxílio emergencial",
+    "texto": "O Congresso e o governo criaram um pagamento mensal a trabalhadores informais e famílias pobres. Com os programas sociais, a extrema pobreza ficou em 5,7%. Sem eles, teria sido de 12,9%, segundo o IBGE.",
+    "fontes": [
+     "sis2020"
+    ]
+   },
+   {
+    "data": "17 de janeiro de 2021",
+    "titulo": "Começa a vacinação",
+    "texto": "A Anvisa liberou as duas primeiras vacinas, e a enfermeira Mônica Calazans foi a primeira vacinada no país. Em um ano foram aplicadas 339 milhões de doses. A covid-19 matou cerca de 700 mil pessoas no Brasil.",
+    "fontes": [
+     "vacina"
+    ]
+   },
+   {
+    "data": "Junho de 2021",
+    "titulo": "O STF confirma que Moro foi parcial",
+    "texto": "Por 7 a 4, o plenário manteve a decisão de que o ex-juiz Sergio Moro não foi imparcial ao julgar Lula no caso do tríplex. Moro tinha sido ministro da Justiça de Bolsonaro. Lula pôde voltar a concorrer.",
+    "fontes": [
+     "moro"
+    ]
+   },
+   {
+    "data": "26 de outubro de 2021",
+    "titulo": "Relatório da CPI da Pandemia",
+    "texto": "A comissão do Senado aprovou, por 7 a 4, um texto que pedia 80 indiciamentos, inclusive o de Bolsonaro. O pedido contra ele foi arquivado em 2022. Em 2025, o ministro do STF Flávio Dino mandou a Polícia Federal investigar.",
+    "fontes": [
+     "cpi",
+     "vacina"
+    ]
+   },
+   {
+    "data": "2021",
+    "titulo": "O desmatamento sobe",
+    "texto": "A perda de floresta na Amazônia chegou a 13.038 km² em um ano. Em 2012 tinha sido de 4.571 km².",
+    "fontes": [
+     "prodes"
+    ]
+   },
+   {
+    "data": "30 de outubro de 2022",
+    "titulo": "Lula vence por pouco",
+    "texto": "Teve 50,90% dos votos válidos, a menor vantagem de um eleito desde 1989. Foi a primeira vez que um presidente perdeu ao tentar a reeleição.",
+    "fontes": [
+     "votos"
+    ]
+   }
+  ],
+  "pergunta": "Numa crise, quem deve decidir: o governo eleito, os cientistas ou os tribunais?",
+  "conceitos": [
+   {
+    "nome": "Federalismo",
+    "explicacao": "Divisão do poder entre União, estados e municípios. Na saúde, os três têm responsabilidade.",
+    "exemplo": "Na pandemia, o STF reconheceu que prefeitos e governadores também podiam decretar medidas de isolamento."
+   },
+   {
+    "nome": "Autonomia do Banco Central",
+    "explicacao": "Desde 2021, o presidente do Banco Central tem mandato fixo, que não coincide com o do presidente da República.",
+    "exemplo": "Em 2023, Lula assumiu com um presidente do Banco Central indicado por Bolsonaro."
+   },
+   {
+    "nome": "Guerra cultural",
+    "explicacao": "Quando valores, como família, religião, armas e gênero, viram o centro da disputa política, no lugar da economia.",
+    "exemplo": "Debates sobre livros escolares e sobre a compra de armas."
+   },
+   {
+    "nome": "Desinformação",
+    "explicacao": "Informação falsa ou enganosa espalhada de propósito ou sem conferir.",
+    "exemplo": "Mensagens que diziam, sem prova, que as urnas eletrônicas eram fraudadas ou que vacinas alteravam o DNA."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "Como avaliar o governo Bolsonaro na economia?",
+    "itens": [
+     {
+      "nome": "Deixou reformas importantes",
+      "quem": "Samuel Pessôa, da FGV, em coluna de opinião",
+      "texto": "Previdência, autonomia do Banco Central e a lei do saneamento são avanços que ficam. O desemprego caiu para 8,3% em outubro de 2022 e as contas melhoraram.",
+      "limite": "Parte da melhora foi passageira, e o próprio autor avalia mal o governo em saúde, educação e meio ambiente.",
+      "fontes": [
+       "pessoa"
+      ]
+     },
+     {
+      "nome": "Prometeu mais do que entregou",
+      "quem": "Sérgio Vale e Rafael Cortez, consultores",
+      "texto": "Houve boas concessões e leis, mas poucas privatizações, pouca articulação com o Congresso e desmonte do teto de gastos.",
+      "limite": "A pandemia atingiu em cheio dois dos quatro anos e mudou as prioridades de qualquer governo.",
+      "fontes": [
+       "acertos"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "Como avaliar a resposta à pandemia?",
+    "itens": [
+     {
+      "nome": "O governo falhou e isso custou vidas",
+      "quem": "A maioria da CPI e estudos sobre a vacinação",
+      "texto": "O governo não respondeu a ofertas de vacina em 2020 e desestimulou o isolamento. Um estudo da UFMG calculou que vacinar 40 dias antes poderia ter evitado cerca de 400 mil mortes.",
+      "limite": "Estimativas assim dependem de suposições. Outro estudo, só com idosos e outro método, chegou a 47 mil mortes evitáveis.",
+      "fontes": [
+       "vacina",
+       "cpi"
+      ]
+     },
+     {
+      "nome": "O governo protegeu renda e vacinou muito",
+      "quem": "Bolsonaro e seus aliados, que votaram contra o relatório",
+      "texto": "O auxílio emergencial segurou a pobreza, os empregos formais tiveram apoio e o país aplicou centenas de milhões de doses.",
+      "limite": "O atraso na compra e a defesa de remédios sem eficácia contra a covid estão documentados. O valor maior do auxílio foi aprovado no Congresso.",
+      "fontes": [
+       "sis2020",
+       "vacina"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que dizer “o auxílio reduziu a pobreza” exige comparação",
+   "passos": [
+    "Em 2020 a economia encolheu e milhões perderam renda.",
+    "Mesmo assim, a pobreza medida pelo IBGE caiu de 25,9% para 24,1%.",
+    "Para saber se foi o auxílio, é preciso imaginar o mesmo ano sem ele.",
+    "O IBGE fez essa conta: sem os programas sociais, a pobreza seria de 32,1%.",
+    "A conclusão é que o auxílio segurou a queda. Ela depende de supor que nada mais mudaria sem ele."
+   ],
+   "fonte": "IBGE, Síntese de Indicadores Sociais (2021)."
+  },
+  "criticas": [
+   {
+    "quem": "As urnas e a prova",
+    "texto": "Quem afirma que houve fraude precisa mostrar a prova. As urnas são usadas desde 1996, e nenhuma investigação comprovou fraude nelas. Pedir mais transparência é legítimo. Afirmar fraude sem prova é outra coisa."
+   },
+   {
+    "quem": "História recente ainda está quente",
+    "texto": "Processos, documentos e memórias continuam a aparecer. O que você lê aqui foi conferido em dezembro de 2026 e pode mudar."
+   }
+  ],
+  "ligacao": "Você viveu esse período. Anote o que lembra e compare com as datas: assim se percebe a diferença entre memória e história.",
+  "leia": "Para ver dois olhares sobre a economia do período, leia o texto de Samuel Pessôa e o balanço da Gazeta do Povo, que estão em Leituras.",
+  "ver": [
+   {
+    "texto": "Aula: Vacinas e saúde pública",
+    "rota": "#/aula/vacinas-saude-publica"
+   },
+   {
+    "texto": "Direitos e leis: Saúde",
+    "rota": "#/direitos/saude"
+   },
+   {
+    "texto": "Quem faz o quê: STF",
+    "rota": "#/politica/poderes/stf"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-2019-2022-1",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 1,
+    "frente": "O que mudou com a reforma da Previdência de 2019?",
+    "verso": "Passou a haver idade mínima para se aposentar: 65 anos para homens e 62 para mulheres, com transição para quem já trabalhava."
+   },
+   {
+    "id": "p.brasil-2019-2022-2",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 1,
+    "frente": "O que é autonomia do Banco Central?",
+    "verso": "O presidente do banco tem mandato fixo, separado do mandato do presidente da República. Vale desde 2021."
+   },
+   {
+    "id": "p.brasil-2019-2022-3",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 2,
+    "frente": "O que o auxílio emergencial fez com a extrema pobreza em 2020?",
+    "verso": "Ficou em 5,7%. Sem os programas sociais seria de 12,9%, segundo o IBGE."
+   },
+   {
+    "id": "p.brasil-2019-2022-4",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 2,
+    "frente": "O que a eleição de 2022 teve de inédito?",
+    "verso": "Pela primeira vez um presidente perdeu ao tentar a reeleição, e a diferença foi a menor desde 1989 (50,90% a 49,10%)."
+   },
+   {
+    "id": "p.brasil-2019-2022-5",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 3,
+    "frente": "Pandemia: qual é a principal crítica ao governo e qual é a principal defesa?",
+    "verso": "Crítica: demorou a comprar vacinas e desestimulou o isolamento. Defesa: pagou o auxílio e aplicou centenas de milhões de doses."
+   },
+   {
+    "id": "p.brasil-2019-2022-6",
+    "modulo": "aula:brasil-2019-2022",
+    "nivel": 4,
+    "frente": "Dois estudos dão 47 mil e 400 mil mortes evitáveis. Como isso é possível?",
+    "verso": "Eles medem coisas diferentes: um só idosos, outro a população, com métodos e suposições diferentes. É preciso ler o que cada um calculou."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "prev",
+    "nome": "Câmara dos Deputados, promulgação da reforma da Previdência (2019)",
+    "url": "https://www.camara.leg.br/noticias/613230-congresso-promulga-reforma-da-previdencia-novas-regras-da-aposentadoria-estao-em-vigor/"
+   },
+   {
+    "id": "sis2020",
+    "nome": "IBGE, Síntese de Indicadores Sociais, dados de 2020",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/32418-sintese-de-indicadores-sociais-em-2020-sem-programas-sociais-32-1-da-populacao-do-pais-estariam-em-situacao-de-pobreza.html"
+   },
+   {
+    "id": "vacina",
+    "nome": "Agência Brasil, cinco anos das primeiras vacinas contra a covid-19 (2026)",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-01/ha-5-anos-brasil-aplicava-primeiras-doses-de-vacina-contra-covid-19"
+   },
+   {
+    "id": "moro",
+    "nome": "Conjur, o STF e a suspeição de Sergio Moro (2021)",
+    "url": "https://www.conjur.com.br/2021-jun-23/moro-suspeito-julgar-lula-decide-stf-votos//?print=1"
+   },
+   {
+    "id": "cpi",
+    "nome": "CNN Brasil, relatório final da CPI da Pandemia (2021)",
+    "url": "https://www.cnnbrasil.com.br/politica/senadores-aprovam-relatorio-final-da-cpi-da-pandemia/"
+   },
+   {
+    "id": "prodes",
+    "nome": "Política por Inteiro, série do desmatamento do Inpe (outubro de 2026)",
+    "url": "https://politicaporinteiro.org/2026/10/16/amazonia-e-cerrado-tem-menor-desmatamento-da-historia/"
+   },
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   },
+   {
+    "id": "pessoa",
+    "nome": "Samuel Pessôa, Blog do Ibre (dezembro de 2022, coluna de opinião)",
+    "url": "https://blogdoibre.fgv.br/posts/por-que-heranca-de-bolsonaro-na-economia-nao-e-tao-ruim-assim"
+   },
+   {
+    "id": "acertos",
+    "nome": "Gazeta do Povo, acertos e erros de Bolsonaro na economia, com três analistas",
+    "url": "https://www.gazetadopovo.com.br/economia/quais-os-acertos-e-os-erros-de-bolsonaro-na-economia/"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Federalismo",
+     "pergunta": "Na pandemia, por que prefeitos e governadores também podiam decretar isolamento?",
+     "esperadas": [
+      "Na saúde, União, estados e municípios dividem a responsabilidade",
+      "O STF reconheceu isso em 2020"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o STF proibiu o governo federal de agir",
+       "correcao": "A decisão disse que estados e municípios também podiam agir. A União continuou responsável."
+      }
+     ],
+     "palavra": "três níveis"
+    },
+    {
+     "conceito": "Autonomia do Banco Central",
+     "pergunta": "O que mudou em 2021 para quem preside o Banco Central, e qual é a ideia por trás?",
+     "esperadas": [
+      "O tempo no cargo não coincide com o do presidente da República",
+      "A ideia é proteger a decisão sobre juros de pressão eleitoral"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o banco virou privado",
+       "correcao": "Ele continua público. Mudou a forma de nomear e demitir a direção."
+      }
+     ],
+     "palavra": "mandato fixo"
+    },
+    {
+     "conceito": "Guerra cultural",
+     "pergunta": "Dê um exemplo de tema de guerra cultural e diga o que ele tira do centro da política.",
+     "esperadas": [
+      "Exemplos: gênero, religião, armas, livros escolares",
+      "A economia e os serviços públicos perdem espaço no debate"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que só um lado faz isso",
+       "correcao": "Grupos de campos diferentes podem usar temas morais para mobilizar apoio."
+      }
+     ],
+     "palavra": "valores"
+    },
+    {
+     "conceito": "Desinformação",
+     "pergunta": "Como você verificaria uma mensagem que diz que a urna foi fraudada?",
+     "esperadas": [
+      "Procurar quem afirma e que prova apresenta",
+      "Comparar com fontes independentes e com a investigação oficial"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que repetir muito torna verdade",
+       "correcao": "Repetição não é prova. As acusações contra as urnas não foram comprovadas."
+      }
+     ],
+     "palavra": "evidência"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Em 2020 a pobreza caiu enquanto a economia encolhia. Explique como isso foi possível e o que o cálculo do IBGE supõe.",
+    "esperadas": [
+     "O auxílio emergencial e outros programas compensaram a perda de renda",
+     "Sem eles, a pobreza seria de 32,1%, e não de 24,1%",
+     "O cálculo supõe que o resto ficaria igual sem os programas"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-2023-2026",
+  "nome": "Brasil de 2023 a 2026: terceiro governo Lula",
+  "datas": "2023–2026 · 8 de janeiro, julgamento do golpe e fim da escala 6x1",
+  "ano": 2023,
+  "contexto": [
+   "Lula voltou ao governo com uma aliança ampla, que ia da esquerda ao ex-adversário Geraldo Alckmin, seu vice. Uma semana depois da posse, manifestantes invadiram e depredaram as sedes dos três Poderes.",
+   "Nos anos seguintes, o Supremo Tribunal Federal (STF) julgou os invasores e, em 2025, condenou Bolsonaro e militares por tentativa de golpe. Foi a primeira vez que um ex-presidente brasileiro recebeu pena por esse crime.",
+   "Ao mesmo tempo, o desemprego e a pobreza caíram, enquanto os juros e a dívida ficaram altos. Os Estados Unidos impuseram tarifas ao país, e o caso do Banco Master abalou a confiança em políticos e também no Supremo."
+  ],
+  "linha": [
+   {
+    "data": "8 de janeiro de 2023",
+    "titulo": "A invasão das sedes dos três Poderes",
+    "texto": "Milhares de pessoas que rejeitavam o resultado da eleição depredaram o Congresso, o Planalto e o STF. Até dezembro de 2025, eram 810 condenados entre incitadores e executores e mais de 560 acordos.",
+    "fontes": [
+     "oito"
+    ]
+   },
+   {
+    "data": "30 de junho de 2023",
+    "titulo": "Bolsonaro fica inelegível",
+    "texto": "O Tribunal Superior Eleitoral decidiu, por 5 a 2, que ele abusou do poder ao atacar as urnas numa reunião com embaixadores. A pena é de oito anos sem poder concorrer, contados de 2022.",
+    "fontes": [
+     "inel"
+    ]
+   },
+   {
+    "data": "Agosto de 2023",
+    "titulo": "Arcabouço fiscal",
+    "texto": "Nova regra substituiu o teto. A despesa pode crescer até 70% do aumento da receita, entre 0,6% e 2,5% por ano acima da inflação.",
+    "fontes": [
+     "arcab"
+    ]
+   },
+   {
+    "data": "20 de dezembro de 2023",
+    "titulo": "Reforma tributária",
+    "texto": "A Emenda 132 troca cinco impostos sobre o consumo (ICMS, ISS, IPI, PIS e Cofins) por um modelo com duas cobranças, a CBS e o IBS. A mudança é gradual.",
+    "fontes": [
+     "trib"
+    ]
+   },
+   {
+    "data": "Agosto de 2025",
+    "titulo": "O tarifaço dos Estados Unidos",
+    "texto": "Donald Trump elevou para 50% a tarifa sobre parte dos produtos brasileiros. Alguns foram liberados em novembro, e a Suprema Corte americana derrubou as tarifas em fevereiro de 2026. Em julho de 2026 vieram novas cobranças.",
+    "fontes": [
+     "tarifas"
+    ]
+   },
+   {
+    "data": "11 de setembro de 2025",
+    "titulo": "Bolsonaro é condenado",
+    "texto": "A Primeira Turma do STF fixou pena de 27 anos e 3 meses por organização criminosa, golpe de Estado e outros crimes. O ministro Luiz Fux discordou e votou pela absolvição.",
+    "fontes": [
+     "cond"
+    ]
+   },
+   {
+    "data": "28 de outubro de 2025",
+    "titulo": "A operação mais letal do Rio",
+    "texto": "Uma ação policial contra o Comando Vermelho deixou mais de 120 mortos, entre eles cinco policiais. Um ano depois, não havia conclusão sobre as circunstâncias das mortes.",
+    "fontes": [
+     "rio"
+    ]
+   },
+   {
+    "data": "Novembro de 2025",
+    "titulo": "COP30 em Belém",
+    "texto": "Na conferência do clima da ONU, 195 países aprovaram triplicar o dinheiro para adaptação até 2035. Não houve acordo sobre abandonar petróleo, gás e carvão.",
+    "fontes": [
+     "cop",
+     "copfossil"
+    ]
+   },
+   {
+    "data": "18 de novembro de 2025",
+    "titulo": "Liquidação do Banco Master",
+    "texto": "O Banco Central fechou o banco por suspeita de fraude. O fundo que protege os clientes pagou mais de R$ 50 bilhões, o maior resgate da sua história. A investigação chegou a políticos do governo e da oposição e citou ministros do STF. Os citados negam irregularidades, e um ano depois não havia conclusão.",
+    "fontes": [
+     "master"
+    ]
+   },
+   {
+    "data": "Maio e dezembro de 2026",
+    "titulo": "A Lei da Dosimetria",
+    "texto": "O Congresso derrubou o veto de Lula e aprovou uma lei que reduz penas do 8 de janeiro e da trama golpista. Em dezembro, o STF validou a lei. A pena de Bolsonaro pode cair para cerca de 22 anos. Ele cumpre prisão domiciliar por razões de saúde.",
+    "fontes": [
+     "dosim",
+     "dosimstf"
+    ]
+   },
+   {
+    "data": "16 de outubro de 2026",
+    "titulo": "O fim da escala 6x1",
+    "texto": "A Emenda 141 garante dois dias de descanso por semana sem cortar salário. A jornada máxima cai de 44 para 42 horas em 60 dias e para 40 horas um ano depois. No Senado, foram 75 votos a 1.",
+    "fontes": [
+     "ec141"
+    ]
+   }
+  ],
+  "pergunta": "Até onde uma democracia pode ir para se defender de quem quer acabar com ela?",
+  "conceitos": [
+   {
+    "nome": "Tentativa de golpe de Estado",
+    "explicacao": "A lei pune a tentativa, porque um golpe que dá certo não deixa ninguém para julgar.",
+    "exemplo": "A denúncia reuniu documentos, depoimentos e um plano para impedir a posse de Lula."
+   },
+   {
+    "nome": "Democracia militante",
+    "explicacao": "Ideia de que a democracia deve usar a lei para barrar quem tenta destruí-la. O risco é punir demais e enfraquecer direitos.",
+    "exemplo": "Bloqueio de perfis, prisões e partidos ou candidatos barrados pela Justiça."
+   },
+   {
+    "nome": "Arcabouço fiscal",
+    "explicacao": "Regra para as contas públicas que liga o aumento dos gastos ao aumento da receita.",
+    "exemplo": "Se a receita cresce 3% acima da inflação, a despesa pode crescer até 2,1%."
+   },
+   {
+    "nome": "Dosimetria",
+    "explicacao": "A conta que o juiz faz para chegar ao tamanho da pena.",
+    "exemplo": "Somar as penas de dois crimes ou aplicar só a mais grave muda muito o resultado."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "O STF defendeu a democracia ou passou dos limites?",
+    "itens": [
+     {
+      "nome": "Defendeu, e fez o que devia",
+      "quem": "Steven Levitsky, cientista político de Harvard e autor de Como as democracias morrem",
+      "texto": "Diante de uma ameaça real, o tribunal agiu com firmeza e dentro das instituições. A resposta brasileira teria sido mais eficaz que a dos Estados Unidos.",
+      "limite": "Ele mesmo admite que se pode discutir se já é hora de o tribunal dar alguns passos atrás.",
+      "fontes": [
+       "levitsky"
+      ]
+     },
+     {
+      "nome": "Passou dos limites",
+      "quem": "Dimitri Dimoulis, professor da FGV, em estudo ainda sem revisão por pares",
+      "texto": "No inquérito das fake news, o tribunal investigou, acusou e julgou. Ministros que se diziam vítimas não se afastaram, e o fim não justifica o meio.",
+      "limite": "A crítica ao procedimento não prova que os fatos julgados não aconteceram.",
+      "fontes": [
+       "dimoulis"
+      ]
+     },
+     {
+      "nome": "Foi útil na crise, mas precisa se conter",
+      "quem": "Os juristas Clèmerson Clève e Miguel Reale Júnior",
+      "texto": "O inquérito ajudou num momento grave e já cumpriu seu papel. Agora o STF precisa de menos decisões individuais e de um código de conduta.",
+      "limite": "Falta dizer quem define quando a crise acabou.",
+      "fontes": [
+       "reale"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "A economia do terceiro governo Lula foi bem?",
+    "itens": [
+     {
+      "nome": "Sim, a vida melhorou",
+      "quem": "O governo e economistas próximos",
+      "texto": "O desemprego ficou em 5,1%, igual ao menor nível da série, e a pobreza caiu a 24,8% em 2025, a menor desde 2012.",
+      "limite": "A pobreza já vinha caindo desde 2021, e em 2025 a desigualdade de renda subiu um pouco.",
+      "fontes": [
+       "desemp",
+       "sis"
+      ]
+     },
+     {
+      "nome": "Melhorou no curto prazo, com conta para pagar",
+      "quem": "A Instituição Fiscal Independente, do Senado, e economistas liberais",
+      "texto": "A dívida deve fechar 2026 em 82,8% do PIB e seguir subindo. A Selic está em 13,75%, a inflação em 4,82% e o PIB caiu 0,4% no terceiro trimestre de 2026.",
+      "limite": "Projeções para dez anos mudam muito, e parte da dívida cresce por causa dos próprios juros altos.",
+      "fontes": [
+       "ifi",
+       "selic",
+       "ipca",
+       "pibtri"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "O dilema de punir uma tentativa de golpe",
+   "passos": [
+    "Se ninguém é punido, tentar um golpe passa a valer o risco.",
+    "Se a punição ignora regras, a Justiça perde a autoridade que quer defender.",
+    "Por isso o julgamento precisa de provas públicas, direito de defesa e penas proporcionais.",
+    "Em 2025 houve defesa, voto divergente e recursos. A disputa ficou sobre quem deveria julgar e sobre o tamanho das penas.",
+    "A Lei da Dosimetria, de 2026, mostra que o Congresso também entrou nessa conta. O país ainda discute o equilíbrio."
+   ],
+   "fonte": "Migalhas (2025), Agência Senado (2026) e Jornal do Brasil (2026), com links nas fontes."
+  },
+  "criticas": [
+   {
+    "quem": "Investigado não é culpado",
+    "texto": "No caso Master há suspeitas sobre pessoas de campos opostos. Até dezembro de 2026, elas não tinham sido julgadas. Desconfie de quem só cita os nomes do outro lado."
+   },
+   {
+    "quem": "Números verdadeiros também enganam",
+    "texto": "O governo mostra emprego e pobreza. A oposição mostra juros e dívida. Os dois conjuntos são verdadeiros. Escolher só um deles é o jeito mais comum de enganar com dados corretos."
+   }
+  ],
+  "ligacao": "O fim da escala 6x1 muda a sua rotina e a da sua família. Você pode conferir o texto da emenda em Direitos e leis.",
+  "leia": "Como as democracias morrem, de Steven Levitsky e Daniel Ziblatt (Zahar). Depois leia a crítica de Dimitri Dimoulis, que está em Leituras, para ouvir o outro lado.",
+  "ver": [
+   {
+    "texto": "Brasil hoje: Pobreza",
+    "rota": "#/brasil/pobreza"
+   },
+   {
+    "texto": "Brasil hoje: Violência",
+    "rota": "#/brasil/violencia"
+   },
+   {
+    "texto": "Quem faz o quê: STF",
+    "rota": "#/politica/poderes/stf"
+   },
+   {
+    "texto": "Como uma lei nasce",
+    "rota": "#/politica/leis"
+   },
+   {
+    "texto": "Direitos e leis: Jornada",
+    "rota": "#/direitos/trabalho/jornada"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-2023-2026-1",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 1,
+    "frente": "O que aconteceu em 8 de janeiro de 2023?",
+    "verso": "Pessoas que rejeitavam o resultado da eleição invadiram e depredaram o Congresso, o Planalto e o STF."
+   },
+   {
+    "id": "p.brasil-2023-2026-2",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 1,
+    "frente": "O que é democracia militante?",
+    "verso": "A ideia de que a democracia deve usar a lei para barrar quem tenta destruí-la, com o risco de punir demais."
+   },
+   {
+    "id": "p.brasil-2023-2026-3",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 2,
+    "frente": "Qual é a diferença entre o teto de gastos e o arcabouço fiscal?",
+    "verso": "O teto limitava a despesa à inflação. O arcabouço deixa crescer até 70% do aumento da receita, entre 0,6% e 2,5% ao ano acima da inflação."
+   },
+   {
+    "id": "p.brasil-2023-2026-4",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 2,
+    "frente": "O que a reforma tributária de 2023 muda?",
+    "verso": "Troca cinco impostos sobre o consumo por um modelo com duas cobranças, CBS e IBS, aos poucos."
+   },
+   {
+    "id": "p.brasil-2023-2026-5",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 2,
+    "frente": "O que a Emenda 141, de 2026, garante?",
+    "verso": "Dois dias de descanso por semana sem corte de salário, e jornada de no máximo 42 horas e, um ano depois, 40."
+   },
+   {
+    "id": "p.brasil-2023-2026-6",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 3,
+    "frente": "Resuma o melhor argumento a favor e o melhor argumento contra a atuação do STF depois de 2022.",
+    "verso": "A favor: agiu dentro das instituições contra uma ameaça real. Contra: investigou, acusou e julgou no mesmo processo, com ministros que se diziam vítimas."
+   },
+   {
+    "id": "p.brasil-2023-2026-7",
+    "modulo": "aula:brasil-2023-2026",
+    "nivel": 4,
+    "frente": "Desemprego baixo e dívida alta: por que mostrar só um dos dois engana?",
+    "verso": "Porque os dois são verdadeiros ao mesmo tempo. Um mostra o ganho de agora; o outro, um risco para depois."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "oito",
+    "nome": "Migalhas, três anos do 8 de janeiro",
+    "url": "https://www.migalhas.com.br/quentes/447475/tres-anos-apos-8-de-janeiro-stf-ja-condenou-mais-de-800-envolvidos"
+   },
+   {
+    "id": "inel",
+    "nome": "TSE, Bolsonaro inelegível (30 de junho de 2023)",
+    "url": "https://tse.jus.br/comunicacao/noticias/2023/Junho/por-maioria-de-votos-tse-declara-bolsonaro-inelegivel-por-8-anos"
+   },
+   {
+    "id": "arcab",
+    "nome": "Agência Brasil, as regras do arcabouço fiscal (2023)",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2023-08/entenda-regras-do-novo-arcabouco-fiscal"
+   },
+   {
+    "id": "trib",
+    "nome": "Agência Senado, promulgação da reforma tributária (2023)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/20/congresso-promulga-reforma-tributaria"
+   },
+   {
+    "id": "tarifas",
+    "nome": "Aos Fatos, cronologia das tarifas dos EUA (2026)",
+    "url": "https://www.aosfatos.org/noticias/trump-nao-cancelou-tarifa/"
+   },
+   {
+    "id": "cond",
+    "nome": "Migalhas, condenação de Bolsonaro no STF (2025)",
+    "url": "https://www.migalhas.com.br/quentes/439972/stf-condena-bolsonaro-a-27-anos-e-3-meses-de-prisao"
+   },
+   {
+    "id": "rio",
+    "nome": "Brasil de Fato, um ano da operação no Rio (2026)",
+    "url": "https://www.brasildefato.com.br/2026/10/27/operacao-mais-letal-do-rio-completa-um-ano-sem-conclusao-sobre-as-121-mortes/"
+   },
+   {
+    "id": "cop",
+    "nome": "Agência Gov, as decisões da COP30 (2025)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202511/cop30-aprova-o-pacote-belem-confira-as-decisoes-e-resultados-da-conferencia"
+   },
+   {
+    "id": "copfossil",
+    "nome": "Olhar Digital, COP30 termina sem acordo sobre combustíveis fósseis (2025)",
+    "url": "https://olhardigital.com.br/2025/11/23/ciencia-e-espaco/cop30-termina-sem-acordo-sobre-fim-de-combustiveis-fosseis/"
+   },
+   {
+    "id": "master",
+    "nome": "ES Hoje e Folhapress, um ano do caso Banco Master (2026)",
+    "url": "https://eshoje.com.br/economia/2026/11/entenda-o-caso-banco-master/"
+   },
+   {
+    "id": "dosim",
+    "nome": "Agência Senado, Lei 15.402 de 2026",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/05/08/promulgada-lei-que-possibilita-reducao-de-penas-pelo-8-de-janeiro"
+   },
+   {
+    "id": "dosimstf",
+    "nome": "Jornal do Brasil, STF valida a Lei da Dosimetria (dezembro de 2026)",
+    "url": "https://www.jb.com.br/brasil/justica/2026/12/1061877-stf-valida-lei-da-dosimetria-e-permite-recalculo-de-penas-do-8-de-janeiro.html"
+   },
+   {
+    "id": "ec141",
+    "nome": "Agência Senado, promulgação do fim da escala 6x1 (2026)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"
+   },
+   {
+    "id": "levitsky",
+    "nome": "Agência Senado, Steven Levitsky sobre o STF (2025)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/08/12/no-senado-levitsky-elogia-stf-e-defende-democracia-e-regulacao-de-redes"
+   },
+   {
+    "id": "dimoulis",
+    "nome": "Dimitri Dimoulis (FGV), O STF ainda é um Tribunal?, preprint SciELO (2026)",
+    "url": "https://preprints.scielo.org/index.php/scielo/preprint/download/19012/39976/40972"
+   },
+   {
+    "id": "reale",
+    "nome": "Gazeta do Povo, juristas pedem autocontenção ao STF (2026)",
+    "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/por-que-juristas-pedem-o-fim-do-estado-de-excecao-no-stf/"
+   },
+   {
+    "id": "desemp",
+    "nome": "Agência Brasil, desemprego até outubro de 2026",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro"
+   },
+   {
+    "id": "sis",
+    "nome": "IBGE, Síntese de Indicadores Sociais 2026",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8"
+   },
+   {
+    "id": "ifi",
+    "nome": "Instituição Fiscal Independente (Senado), relatório de dezembro de 2026",
+    "url": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf//"
+   },
+   {
+    "id": "selic",
+    "nome": "O Tempo, Selic em dezembro de 2026",
+    "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
+   },
+   {
+    "id": "ipca",
+    "nome": "IBGE, IPCA de novembro de 2026",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+   },
+   {
+    "id": "pibtri",
+    "nome": "IBGE, PIB do terceiro trimestre de 2026",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Tentativa de golpe de Estado",
+     "pergunta": "Por que a lei pune a tentativa de golpe, e não só o golpe que deu certo?",
+     "esperadas": [
+      "Se o golpe dá certo, quem o deu controla o poder e a Justiça",
+      "Por isso é preciso agir antes"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que sem golpe consumado não há crime",
+       "correcao": "A lei trata a própria tentativa, com violência ou grave ameaça, como crime."
+      }
+     ],
+     "palavra": "ninguém para julgar"
+    },
+    {
+     "conceito": "Democracia militante",
+     "pergunta": "Qual é a vantagem e qual é o risco de uma democracia que usa a lei contra quem quer destruí-la?",
+     "esperadas": [
+      "Vantagem: impede que inimigos da democracia usem a liberdade para acabar com ela",
+      "Risco: punir demais e enfraquecer garantias de todos"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que quem critica o STF apoia o golpe",
+       "correcao": "Há juristas que condenam a tentativa de golpe e também criticam procedimentos do tribunal."
+      }
+     ],
+     "palavra": "direitos"
+    },
+    {
+     "conceito": "Arcabouço fiscal",
+     "pergunta": "Se a receita do governo cresce 3% acima da inflação, quanto a despesa pode crescer? Explique a conta.",
+     "esperadas": [
+      "No máximo 2,1%, porque a despesa segue uma parte do aumento da receita",
+      "Há também um piso de 0,6% e um limite de 2,5% ao ano"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o arcabouço proíbe aumentar gastos",
+       "correcao": "Ele permite, mas em ritmo menor que o da receita."
+      }
+     ],
+     "palavra": "70%"
+    },
+    {
+     "conceito": "Dosimetria",
+     "pergunta": "O que é dosimetria e como a lei de 2026 mexeu nela?",
+     "esperadas": [
+      "É o cálculo do tamanho da pena",
+      "A lei reduziu penas dos condenados pelo 8 de janeiro e pela trama golpista"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a lei anulou as condenações",
+       "correcao": "Elas continuam. O que muda é o tamanho da pena."
+      }
+     ],
+     "palavra": "soma das penas"
+    }
+   ],
+   "pratica": {
+    "pergunta": "O STF defendeu a democracia ou passou dos limites? Dê o melhor argumento de cada lado e o que pesa contra cada um.",
+    "esperadas": [
+     "Defesa: agiu dentro das instituições diante de uma ameaça real",
+     "Crítica: concentrou investigação, acusação e julgamento",
+     "Pelo menos uma ressalva para cada lado, sem tratar opinião como fato"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-eleicoes-2026",
+  "nome": "As eleições de 2026",
+  "datas": "outubro a dezembro de 2026",
+  "ano": 2026,
+  "contexto": [
+   "Em outubro de 2026, os brasileiros escolheram presidente, governadores, deputados e dois terços do Senado. Com Jair Bolsonaro condenado e inelegível, o candidato do seu grupo foi o filho mais velho, o senador Flávio Bolsonaro (PL).",
+   "Flávio terminou o primeiro turno na frente. Lula virou no segundo e conquistou o quarto mandato, algo que nenhum presidente brasileiro tinha conseguido nas urnas. O Congresso, porém, ficou mais à direita.",
+   "Flávio não reconheceu a derrota. O Tribunal Superior Eleitoral (TSE) manteve o resultado, e aliados importantes, como o governador de São Paulo, Tarcísio de Freitas, defenderam respeitar as urnas."
+  ],
+  "linha": [
+   {
+    "data": "4 de outubro",
+    "titulo": "Primeiro turno",
+    "texto": "Flávio Bolsonaro (PL) teve 47,03% dos votos válidos e Lula (PT), 45,16%. Depois vieram Augusto Cury (2,89%), Renan Santos (2,24%) e Ronaldo Caiado (2,18%). A abstenção foi de 21,08%.",
+    "fontes": [
+     "t1"
+    ]
+   },
+   {
+    "data": "4 de outubro",
+    "titulo": "Um novo Congresso",
+    "texto": "O PL elegeu a maior bancada da Câmara, com 121 dos 513 deputados. O PT elegeu 70. No Senado, o PL passa de 15 para 28 das 81 cadeiras.",
+    "fontes": [
+     "bancadas"
+    ]
+   },
+   {
+    "data": "25 de outubro",
+    "titulo": "Segundo turno",
+    "texto": "Lula venceu com 51,79% dos votos válidos (64.256.232). Flávio teve 48,21% (59.826.041). A abstenção caiu para 19,22%.",
+    "fontes": [
+     "t2"
+    ]
+   },
+   {
+    "data": "26 de outubro",
+    "titulo": "A contestação",
+    "texto": "Flávio disse que pediria a anulação, citando a ampliação do horário de votação decidida na tarde do dia 25 e a atuação de fiscais. O TSE respondeu que nada mudou na apuração: cerca de 35 mil votos entraram depois das 17h, menos de 1% da vantagem de Lula.",
+    "fontes": [
+     "contesta"
+    ]
+   },
+   {
+    "data": "Fim de outubro",
+    "titulo": "A direita se divide sobre o resultado",
+    "texto": "Flávio viajou para os Estados Unidos e publicou uma carta em que se dizia presidente eleito, apagada depois. Tarcísio afirmou que o caminho era respeitar as urnas e seguir em frente.",
+    "fontes": [
+     "nsc"
+    ]
+   },
+   {
+    "data": "10 de dezembro",
+    "titulo": "A diplomação",
+    "texto": "O TSE entregou os diplomas a Lula e ao vice, Geraldo Alckmin, e encerrou o processo eleitoral. A posse está marcada para 5 de janeiro de 2027.",
+    "fontes": [
+     "diplom"
+    ]
+   }
+  ],
+  "pergunta": "Se um lado ganha a Presidência e o outro cresce no Congresso, o que os eleitores disseram?",
+  "conceitos": [
+   {
+    "nome": "Dois turnos",
+    "explicacao": "Para vencer no primeiro turno é preciso ter mais da metade dos votos válidos. Se ninguém consegue, os dois primeiros disputam de novo.",
+    "exemplo": "Em 2026, o segundo colocado do primeiro turno virou o jogo. Isso nunca tinha acontecido numa eleição presidencial brasileira."
+   },
+   {
+    "nome": "Votos válidos",
+    "explicacao": "A conta que decide a eleição deixa de fora brancos e nulos. Quem não vai votar também não entra nela.",
+    "exemplo": "Lula teve 51,79% dos válidos, mas cerca de 40% de todos os eleitores aptos."
+   },
+   {
+    "nome": "Governo dividido",
+    "explicacao": "Quando o presidente não tem maioria no Congresso e precisa negociar cada lei.",
+    "exemplo": "Em 2027, Lula terá de aprovar leis com o PL como maior partido nas duas Casas."
+   },
+   {
+    "nome": "Diplomação",
+    "explicacao": "Ato em que a Justiça Eleitoral declara oficialmente quem foi eleito. Sem ela, não há posse.",
+    "exemplo": "Lula e Alckmin foram diplomados em 10 de dezembro de 2026."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "Por que Lula virou o jogo?",
+    "itens": [
+     {
+      "nome": "O medo de um governo Bolsonaro pesou mais",
+      "quem": "Rodrigo Prando (Mackenzie) e Carlos Pereira (FGV), cientistas políticos",
+      "texto": "O eleitor de centro, mesmo cansado do PT, viu mais risco no adversário. A queda da abstenção também ajudou Lula.",
+      "limite": "Pereira avisa que a migração de votos ainda precisa ser verificada com dados.",
+      "fontes": [
+       "prando",
+       "pereira"
+      ]
+     },
+     {
+      "nome": "Medidas do governo na reta final",
+      "quem": "Parte da análise de Prando",
+      "texto": "Fim da escala 6x1, proibição das apostas online, isenção do imposto de renda até R$ 5 mil e aumento de 15% no Bolsa Família melhoraram a avaliação do governo, com um custo que virá depois.",
+      "limite": "É difícil medir quanto cada medida rendeu em votos, porque tudo aconteceu junto.",
+      "fontes": [
+       "prando"
+      ]
+     }
+    ]
+   },
+   {
+    "pergunta": "Quem saiu mais forte?",
+    "itens": [
+     {
+      "nome": "A direita, apesar da derrota",
+      "quem": "A senadora Tereza Cristina (PP) e comentaristas da Gazeta do Povo",
+      "texto": "O grupo venceu o primeiro turno e terá a maior bancada nas duas Casas. Isso mostra um país com maioria crítica ao PT.",
+      "limite": "Bancadas mudam por muitos motivos, como dinheiro, alianças e nomes locais. E o PL, sozinho, está longe da maioria.",
+      "fontes": [
+       "neofeed",
+       "gazeta1",
+       "bancadas"
+      ]
+     },
+     {
+      "nome": "Lula, com o recorde de votos",
+      "quem": "O campo do governo",
+      "texto": "Foi a maior votação absoluta da história e a quarta vitória, contra uma direita que perdeu duas eleições presidenciais seguidas.",
+      "limite": "O recorde se explica em parte pelo eleitorado maior. Em percentual, foi uma das vitórias mais apertadas desde 1989.",
+      "fontes": [
+       "votos"
+      ]
+     },
+     {
+      "nome": "Ninguém ganhou tudo",
+      "quem": "O cientista político Tiago Borges, da UFSC, entre outros",
+      "texto": "A direita terá força no Congresso e uma disputa interna por liderança. Lula terá de negociar.",
+      "limite": "Ainda é cedo. Só os próximos anos vão mostrar se o resultado levou a acordo ou a paralisia.",
+      "fontes": [
+       "nsc"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Por que a contestação do resultado não se sustentou",
+   "passos": [
+    "A votação foi prolongada em 25 de outubro, e a campanha de Flávio disse que isso alterou o resultado.",
+    "Para anular uma eleição, seria preciso mostrar que o problema podia mudar o vencedor.",
+    "Depois das 17h, foram registrados cerca de 35 mil votos.",
+    "A vantagem de Lula foi de 4,43 milhões, mais de cem vezes isso.",
+    "Mesmo que todos esses votos fossem retirados, Lula continuaria eleito."
+   ],
+   "fonte": "TSE, em dados publicados por Metro 1 e g1 (outubro de 2026)."
+  },
+  "criticas": [
+   {
+    "quem": "Discutir a regra é diferente de negar o resultado",
+    "texto": "Dá para criticar uma decisão tomada na hora da votação e, ainda assim, reconhecer quem venceu. Foi o que alguns líderes da própria direita fizeram."
+   },
+   {
+    "quem": "Muito recente para concluir",
+    "texto": "Esta aula foi escrita dois meses depois da eleição. Os estudos com dados de voto ainda vão sair e podem mudar as explicações."
+   }
+  ],
+  "ligacao": "Guarde o que você pensa hoje sobre esta eleição. Em 2030, compare com o que aconteceu.",
+  "leia": "O relatório de dezembro de 2026 da Instituição Fiscal Independente ajuda a entender o que espera o próximo governo. Para votar melhor, veja no app quem faz o quê na política.",
+  "ver": [
+   {
+    "texto": "Quem faz o quê na política",
+    "rota": "#/politica/poderes"
+   },
+   {
+    "texto": "Direitos e leis: Votar e fiscalizar",
+    "rota": "#/direitos/participar"
+   },
+   {
+    "texto": "Brasil hoje: os problemas do país",
+    "rota": "#/brasil"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-eleicoes-2026-1",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 1,
+    "frente": "O que são votos válidos?",
+    "verso": "Os votos dados a candidatos ou partidos. Brancos e nulos ficam de fora."
+   },
+   {
+    "id": "p.brasil-eleicoes-2026-2",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 1,
+    "frente": "O que é a diplomação?",
+    "verso": "O ato em que a Justiça Eleitoral declara oficialmente quem foi eleito, antes da posse."
+   },
+   {
+    "id": "p.brasil-eleicoes-2026-3",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 2,
+    "frente": "Qual foi o resultado do segundo turno presidencial de 2026?",
+    "verso": "Lula (PT) 51,79% e Flávio Bolsonaro (PL) 48,21% dos votos válidos."
+   },
+   {
+    "id": "p.brasil-eleicoes-2026-4",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 2,
+    "frente": "O que houve de inédito na eleição presidencial de 2026?",
+    "verso": "Quem ficou em segundo no primeiro turno venceu no segundo, e uma pessoa foi eleita presidente pela quarta vez."
+   },
+   {
+    "id": "p.brasil-eleicoes-2026-5",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 3,
+    "frente": "Por que se pode dizer que a direita cresceu mesmo perdendo a Presidência?",
+    "verso": "O PL elegeu a maior bancada da Câmara (121) e vai de 15 para 28 cadeiras no Senado."
+   },
+   {
+    "id": "p.brasil-eleicoes-2026-6",
+    "modulo": "aula:brasil-eleicoes-2026",
+    "nivel": 4,
+    "frente": "Que conta mostra que a ampliação do horário não mudou o resultado de 2026?",
+    "verso": "Cerca de 35 mil votos entraram depois das 17h, e a vantagem foi de 4,43 milhões."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "t1",
+    "nome": "CartaCapital, resultado final do 1º turno de 2026",
+    "url": "https://www.cartacapital.com.br/politica/tse-encerra-apuracao-do-1o-turno/"
+   },
+   {
+    "id": "bancadas",
+    "nome": "CNN Brasil, as bancadas eleitas em 2026",
+    "url": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-como-fica-o-tamanho-das-bancadas-partidarias-do-congresso/"
+   },
+   {
+    "id": "t2",
+    "nome": "ABC Mais, resultado final do 2º turno de 2026 (dados do TSE)",
+    "url": "https://www.abcmais.com/politica/como-ficou-o-resultado-final-do-2o-turno-da-eleicao-presidencial-de-2026/"
+   },
+   {
+    "id": "contesta",
+    "nome": "Metro 1, a contestação de Flávio Bolsonaro e a resposta do TSE (2026)",
+    "url": "https://www.metro1.com.br/noticias/eleicoes-2026/190464,tse-e-stf-descartam-anulacao-da-eleicao-apos-flavio-bolsonaro-contestar-resultado"
+   },
+   {
+    "id": "nsc",
+    "nome": "NSC Total, o futuro da direita depois da derrota (2026)",
+    "url": "https://www.nsctotal.com.br/politica/derrota-e-fuga-de-flavio-bolsonaro-embaralham-futuro-da-direita-e-abrem-disputa-por-lideranca-para-2030"
+   },
+   {
+    "id": "diplom",
+    "nome": "Agência Brasil, diplomação de Lula e Alckmin (10 de dezembro de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+   },
+   {
+    "id": "prando",
+    "nome": "O Brasilianista, análise de Rodrigo Prando, do Mackenzie (2026)",
+    "url": "https://obrasilianista.com.br/2026/10/28/politica/anti-bolsonarismo-populistas-o-que-reelegeu-lula/"
+   },
+   {
+    "id": "pereira",
+    "nome": "Tribuna da Internet e O Globo, entrevista de Carlos Pereira, da FGV (2026)",
+    "url": "https://tribunadainternet.com.br/2026/10/30/lula-venceu-porque-eleitor-viu-mais-riscos-em-flavio-bolsonaro-avalia-cientista-politico/"
+   },
+   {
+    "id": "neofeed",
+    "nome": "NeoFeed, a direita depois da eleição (2026)",
+    "url": "https://neofeed.com.br/poder/o-xadrez-da-direita-os-rumos-do-bolsonarismo-apos-sua-segunda-derrota-no-planalto/"
+   },
+   {
+    "id": "gazeta1",
+    "nome": "Gazeta do Povo, análise do 1º turno de 2026",
+    "url": "https://www.gazetadopovo.com.br/ultima-analise/a-vitoria-avassaladora-de-flavio-e-o-recado-anti-pt-das-urnas/"
+   },
+   {
+    "id": "votos",
+    "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Dois turnos",
+     "pergunta": "Flávio Bolsonaro ficou na frente em 4 de outubro. Por que ele não foi eleito naquele dia?",
+     "esperadas": [
+      "Teve 47,03% dos votos válidos, e era preciso passar de 50%",
+      "Os dois primeiros disputaram de novo em 25 de outubro"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que quem lidera o primeiro turno já ganhou",
+       "correcao": "Em 2026, o segundo colocado virou o resultado."
+      }
+     ],
+     "palavra": "metade"
+    },
+    {
+     "conceito": "Votos válidos",
+     "pergunta": "Lula teve 51,79% dos votos válidos. Isso quer dizer que mais da metade dos eleitores votou nele?",
+     "esperadas": [
+      "Não: brancos, nulos e quem não foi votar ficam fora dessa conta",
+      "Entre todos os eleitores aptos, foram cerca de 40%"
+     ],
+     "erros": [
+      {
+       "erro": "Concluir que por isso a eleição não vale",
+       "correcao": "A regra dos votos válidos está na Constituição e vale para todos os candidatos."
+      }
+     ],
+     "palavra": "abstenção"
+    },
+    {
+     "conceito": "Governo dividido",
+     "pergunta": "Que dificuldade Lula terá com o Congresso eleito em 2026?",
+     "esperadas": [
+      "O PL, adversário, terá o maior número de deputados e senadores",
+      "O presidente vai precisar de acordos para aprovar leis"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que o PL sozinho controla o Congresso",
+       "correcao": "Ele tem 121 dos 513 deputados. Também precisa de aliados."
+      }
+     ],
+     "palavra": "negociar"
+    },
+    {
+     "conceito": "Diplomação",
+     "pergunta": "Qual é a função da cerimônia feita pelo TSE em dezembro?",
+     "esperadas": [
+      "Declarar quem foi eleito e encerrar o processo eleitoral",
+      "Ela vem antes da posse"
+     ],
+     "erros": [
+      {
+       "erro": "Confundir com a posse",
+       "correcao": "A posse é quando o presidente assume o cargo, em janeiro."
+      }
+     ],
+     "palavra": "oficialmente"
+    }
+   ],
+   "pratica": {
+    "pergunta": "Alguém diz que o horário ampliado de votação decidiu a eleição de 2026. Use os números para avaliar.",
+    "esperadas": [
+     "Cerca de 35 mil votos entraram depois das 17h",
+     "A diferença foi de 4,43 milhões",
+     "Mesmo sem esses votos, o vencedor seria o mesmo. Dá para criticar a decisão sem negar o resultado"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasil-mudancas",
+  "nome": "Brasil de 1994 a 2026: o que mudou na vida",
+  "datas": "1994–2026",
+  "ano": 2026,
+  "contexto": [
+   "A história de um país não é só a dos presidentes. Esta aula olha para o que mudou na vida comum: preços, escola, renda, floresta e direitos.",
+   "Muitas mudanças atravessaram governos de partidos diferentes. Outras vieram do Judiciário ou da pressão de movimentos sociais. E algumas andaram para a frente e para trás.",
+   "Use esta aula para juntar as sete anteriores. Os números sobre pobreza, escola e violência de hoje estão explicados em Brasil hoje."
+  ],
+  "comparacao": [
+   {
+    "tema": "Inflação em um ano",
+    "antes": "quase 2.500%",
+    "quandoAntes": "antes do real",
+    "depois": "4,82%",
+    "quandoDepois": "até novembro de 2026",
+    "fontes": [
+     "arquivos",
+     "ipca"
+    ]
+   },
+   {
+    "tema": "Adultos com faculdade completa",
+    "antes": "6,8%",
+    "quandoAntes": "2000",
+    "depois": "18,4%",
+    "quandoDepois": "2022",
+    "fontes": [
+     "superior"
+    ]
+   },
+   {
+    "tema": "Adultos pretos com faculdade completa",
+    "antes": "2,1%",
+    "quandoAntes": "2000",
+    "depois": "11,7%",
+    "quandoDepois": "2022",
+    "fontes": [
+     "superior"
+    ]
+   },
+   {
+    "tema": "Pessoas que não sabem ler nem escrever",
+    "antes": "9,6%",
+    "quandoAntes": "2010",
+    "depois": "7,0%",
+    "quandoDepois": "2022",
+    "fontes": [
+     "analf"
+    ]
+   },
+   {
+    "tema": "Pretos, pardos e indígenas nas universidades federais",
+    "antes": "42%",
+    "quandoAntes": "2010",
+    "depois": "53%",
+    "quandoDepois": "2020",
+    "fontes": [
+     "cotas"
+    ]
+   },
+   {
+    "tema": "Floresta amazônica derrubada em um ano",
+    "antes": "29.059 km²",
+    "quandoAntes": "1995",
+    "depois": "3.335 km²",
+    "quandoDepois": "2026, estimativa",
+    "fontes": [
+     "prodes"
+    ]
+   }
+  ],
+  "linha": [
+   {
+    "data": "Agosto de 2006",
+    "titulo": "Lei Maria da Penha",
+    "texto": "Criou medidas de proteção e punição mais dura para a violência contra a mulher dentro de casa.",
+    "fontes": [
+     "mp"
+    ]
+   },
+   {
+    "data": "Maio de 2011",
+    "titulo": "União entre pessoas do mesmo sexo",
+    "texto": "O STF reconheceu por unanimidade essas uniões como família, com os mesmos direitos das demais. A mudança veio do tribunal, não do Congresso.",
+    "fontes": [
+     "homo"
+    ]
+   },
+   {
+    "data": "2012",
+    "titulo": "Lei de Cotas",
+    "texto": "Metade das vagas nas universidades federais passou a ser reservada a quem fez todo o ensino médio em escola pública, com critérios de renda e raça.",
+    "fontes": [
+     "cotas"
+    ]
+   },
+   {
+    "data": "2014, 2021 e 2025",
+    "titulo": "Fome: saída, volta e nova saída",
+    "texto": "O Brasil saiu do Mapa da Fome da ONU em 2014, voltou em 2021 e saiu de novo em 2025.",
+    "fontes": [
+     "fao"
+    ]
+   },
+   {
+    "data": "2023–2026",
+    "titulo": "A disputa do marco temporal",
+    "texto": "O STF rejeitou, em 2023 e de novo em 2025, a tese de que os indígenas só têm direito às terras que ocupavam em 1988. O Congresso aprovou uma lei com a tese e discute colocá-la na Constituição. Em dezembro de 2026, os recursos ainda seriam julgados.",
+    "fontes": [
+     "marco",
+     "marco26"
+    ]
+   }
+  ],
+  "pergunta": "O Brasil de hoje é melhor que o de 1994? Para quem?",
+  "conceitos": [
+   {
+    "nome": "Continuidade e ruptura",
+    "explicacao": "Continuidade é o que atravessa governos diferentes. Ruptura é o que muda a direção.",
+    "exemplo": "O controle da inflação passou por seis presidentes. A política ambiental mudou de rumo várias vezes."
+   },
+   {
+    "nome": "Ação afirmativa",
+    "explicacao": "Medida que dá prioridade a grupos que foram excluídos, para corrigir uma desigualdade.",
+    "exemplo": "A Lei de Cotas, de 2012."
+   },
+   {
+    "nome": "Judicialização",
+    "explicacao": "Quando uma questão política acaba decidida por tribunais.",
+    "exemplo": "A união homoafetiva e o marco temporal foram decididos primeiro no STF."
+   },
+   {
+    "nome": "Média que esconde",
+    "explicacao": "Um número nacional pode melhorar enquanto um grupo fica para trás.",
+    "exemplo": "Em 2022, 25,8% dos adultos brancos tinham faculdade completa, contra 11,7% dos pretos."
+   }
+  ],
+  "leituras": [
+   {
+    "pergunta": "O que melhorou o país desde 1994?",
+    "itens": [
+     {
+      "nome": "A estabilidade e as reformas",
+      "quem": "Leitura liberal",
+      "texto": "Moeda estável, contas controladas e abertura permitiram crédito, investimento e queda da pobreza.",
+      "limite": "Estabilidade sozinha não reduziu a desigualdade nos anos 1990 no mesmo ritmo da década seguinte.",
+      "fontes": [
+       "ibre25"
+      ]
+     },
+     {
+      "nome": "As políticas sociais",
+      "quem": "Leitura social-democrata e de esquerda",
+      "texto": "Salário mínimo, Bolsa Família, SUS e cotas levaram o crescimento a quem sempre ficou de fora.",
+      "limite": "Quando a economia parou, parte dos ganhos se perdeu, como mostra a volta ao Mapa da Fome.",
+      "fontes": [
+       "neri",
+       "fao"
+      ]
+     },
+     {
+      "nome": "A Constituição e a pressão da sociedade",
+      "quem": "Leitura institucional",
+      "texto": "Os direitos de 1988, os tribunais e os movimentos sociais empurraram governos de todos os lados.",
+      "limite": "Não explica por que os mesmos direitos avançam em alguns anos e recuam em outros.",
+      "fontes": [
+       "homo",
+       "marco"
+      ]
+     }
+    ]
+   }
+  ],
+  "argumento": {
+   "titulo": "Como avaliar 30 anos sem torcida",
+   "passos": [
+    "Escolha o que importa para você: renda, liberdade, segurança, meio ambiente.",
+    "Procure um número medido do mesmo jeito no começo e no fim.",
+    "Veja quando a curva mudou, e não só quem governava.",
+    "Pergunte quem ficou fora da média.",
+    "Só então julgue. Com esse caminho, duas pessoas podem discordar nos valores e concordar nos fatos."
+   ],
+   "fonte": "Método desta aula, com dados do IBGE, do Inpe e da Andifes."
+  },
+  "criticas": [
+   {
+    "quem": "Escolher os anos muda a história",
+    "texto": "O desmatamento de 1995 é o recorde da série, então quase qualquer comparação com ele parece ótima. De 2012 para 2021, por exemplo, a taxa quase triplicou."
+   },
+   {
+    "quem": "O que falta nesta aula",
+    "texto": "Trabalho, moradia, religião, cultura e tecnologia também mudaram muito e quase não aparecem aqui."
+   }
+  ],
+  "ligacao": "Pergunte a alguém que era adulto em 1994 o que melhorou e o que piorou. Compare a resposta com os números. Isso é história oral, e é um método de verdade.",
+  "leia": "Brasil: uma biografia, de Lilia Schwarcz e Heloisa Starling (Companhia das Letras), para ver esse período dentro de 500 anos.",
+  "ver": [
+   {
+    "texto": "Brasil hoje: Pobreza",
+    "rota": "#/brasil/pobreza"
+   },
+   {
+    "texto": "Brasil hoje: Educação",
+    "rota": "#/brasil/educacao"
+   },
+   {
+    "texto": "Brasil hoje: Violência",
+    "rota": "#/brasil/violencia"
+   },
+   {
+    "texto": "Direitos e leis",
+    "rota": "#/direitos"
+   }
+  ],
+  "cartoes": [
+   {
+    "id": "p.brasil-mudancas-1",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 1,
+    "frente": "O que é judicialização?",
+    "verso": "Quando uma questão política acaba decidida pelos tribunais, como a união homoafetiva em 2011."
+   },
+   {
+    "id": "p.brasil-mudancas-2",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 1,
+    "frente": "O que é ação afirmativa? Dê um exemplo.",
+    "verso": "Medida que dá prioridade a grupos excluídos para corrigir uma desigualdade. Exemplo: a Lei de Cotas, de 2012."
+   },
+   {
+    "id": "p.brasil-mudancas-3",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 2,
+    "frente": "Como mudou a parcela de adultos com faculdade completa entre 2000 e 2022?",
+    "verso": "Foi de 6,8% para 18,4%. Entre os pretos, de 2,1% para 11,7%."
+   },
+   {
+    "id": "p.brasil-mudancas-4",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 2,
+    "frente": "O que é o marco temporal?",
+    "verso": "A tese de que os indígenas só têm direito às terras que ocupavam em 5 de outubro de 1988. O STF a rejeitou, e o Congresso a defende."
+   },
+   {
+    "id": "p.brasil-mudancas-5",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 3,
+    "frente": "Quais são três explicações para a melhora do Brasil desde 1994?",
+    "verso": "Estabilidade e reformas, políticas sociais, e a Constituição com a pressão da sociedade."
+   },
+   {
+    "id": "p.brasil-mudancas-6",
+    "modulo": "aula:brasil-mudancas",
+    "nivel": 4,
+    "frente": "Como a escolha do ano inicial pode enganar numa comparação?",
+    "verso": "Começar num recorde faz qualquer queda parecer enorme. O desmatamento caiu muito desde 1995, mas quase triplicou de 2012 a 2021."
+   }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+   {
+    "id": "mp",
+    "nome": "Planalto, Lei Maria da Penha (Lei 11.340, de 2006)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+   },
+   {
+    "id": "homo",
+    "nome": "STF, 15 anos do reconhecimento da união homoafetiva",
+    "url": "https://noticias.stf.jus.br/postsnoticias/decisao-do-stf-que-reconheceu-uniao-homoafetiva-completa-15-anos/"
+   },
+   {
+    "id": "cotas",
+    "nome": "CNN Brasil, dez anos da Lei de Cotas, com dados da Andifes e do Inep",
+    "url": "https://www.cnnbrasil.com.br/nacional/negros-e-pardos-em-universidades-federais-passam-de-41-para-52-em-dez-anos/"
+   },
+   {
+    "id": "fao",
+    "nome": "FAO, Brasil e o Mapa da Fome (2025)",
+    "url": "https://www.fao.org/brasil/news/detail/Brasil-voltou-a-sair-do-Mapa-da-Fome/pt"
+   },
+   {
+    "id": "marco",
+    "nome": "Agência Brasil, STF e o marco temporal (dezembro de 2025)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-12/stf-derruba-tese-do-marco-temporal-para-demarcacao-de-terras-indigenas"
+   },
+   {
+    "id": "marco26",
+    "nome": "Conjur, o julgamento do marco temporal recomeça (dezembro de 2026)",
+    "url": "https://conjur.com.br/2026-dez-17/stf-vai-reiniciar-julgamento-sobre-marco-temporal-em-plenario-presencial/"
+   },
+   {
+    "id": "ibre25",
+    "nome": "FGV Ibre, 25 anos do Plano Real",
+    "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+   },
+   {
+    "id": "neri",
+    "nome": "Marcelo Neri, A década inclusiva, 2001–2011 (Ipea e FGV)",
+    "url": "https://www.cps.fgv.br/cps/bd/papers/es107-A-Decada-Inclusiva-2001-2011-Marcelo-Neri.pdf"
+   },
+   {
+    "id": "arquivos",
+    "nome": "Agência Senado, a inflação antes do Plano Real",
+    "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+   },
+   {
+    "id": "ipca",
+    "nome": "IBGE, IPCA de novembro de 2026",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+   },
+   {
+    "id": "superior",
+    "nome": "Agência Gov, ensino superior no Censo 2022",
+    "url": "https://agenciagov.ebc.com.br/noticias/202502/censo-2022-proporcao-da-populacao-com-nivel-superior-completo-aumenta-de-6-8-em-2000-para-18-4-em-2022"
+   },
+   {
+    "id": "analf",
+    "nome": "IBGE, analfabetismo no Censo 2022",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-denoticias/40098-censo-2022-taxa-de-analfabetismo-cai-de-9-6-para-7-0-em-12-anos-mas-desifualdades-persistem"
+   },
+   {
+    "id": "prodes",
+    "nome": "Política por Inteiro, série do desmatamento do Inpe (outubro de 2026)",
+    "url": "https://politicaporinteiro.org/2026/10/16/amazonia-e-cerrado-tem-menor-desmatamento-da-historia/"
+   }
+  ],
+  "area": "historia",
+  "guiada": {
+   "passos": [
+    {
+     "conceito": "Continuidade e ruptura",
+     "pergunta": "Dê um exemplo de algo que continuou entre governos diferentes desde 1994 e um que mudou de rumo.",
+     "esperadas": [
+      "Continuou: o controle da inflação",
+      "Mudou: a política ambiental, com altas e quedas na derrubada da floresta"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que cada governo recomeça tudo",
+       "correcao": "Muitas políticas atravessam governos adversários."
+      }
+     ],
+     "palavra": "desmatamento"
+    },
+    {
+     "conceito": "Ação afirmativa",
+     "pergunta": "Por que dar prioridade a um grupo pode ser uma forma de buscar igualdade? Use um exemplo.",
+     "esperadas": [
+      "Porque o grupo partiu de uma situação pior, por exclusão no passado e no presente",
+      "Exemplo: reserva de vagas nas universidades federais para alunos de escola pública"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a lei olha só para a raça",
+       "correcao": "O primeiro critério é ter feito o ensino médio em escola pública. Renda e raça vêm dentro dele."
+      }
+     ],
+     "palavra": "cotas"
+    },
+    {
+     "conceito": "Judicialização",
+     "pergunta": "Por que alguns direitos foram decididos no STF antes de serem votados no Congresso?",
+     "esperadas": [
+      "Porque o Congresso não decidiu, ou decidiu contra, e alguém levou a questão à Justiça",
+      "Exemplos: união homoafetiva e marco temporal"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que isso é sempre bom ou sempre ruim",
+       "correcao": "Pode proteger minorias, e também pode tirar do voto uma decisão política."
+      }
+     ],
+     "palavra": "tribunais"
+    },
+    {
+     "conceito": "Média que esconde",
+     "pergunta": "A parcela de adultos com faculdade completa quase triplicou desde 2000. O que esse número sozinho não mostra?",
+     "esperadas": [
+      "As diferenças entre grupos",
+      "Em 2022 eram 25,8% dos brancos e 11,7% dos pretos"
+     ],
+     "erros": [
+      {
+       "erro": "Achar que a média é falsa",
+       "correcao": "Ela é verdadeira, mas incompleta. É preciso olhar também os grupos."
+      }
+     ],
+     "palavra": "desigualdade"
+    }
+   ],
+   "pratica": {
+    "pergunta": "O Brasil de hoje é melhor que o de 1994? Escolha um critério, use um número e diga o que ele deixa de fora.",
+    "esperadas": [
+     "Um critério claro, como renda, escola, floresta ou direitos",
+     "Um número da aula, com o ano",
+     "Uma limitação, como um grupo que ficou para trás ou o ano escolhido para comparar"
+    ]
+   }
+  }
+ },
+ {
   "id": "maquiavel",
   "nome": "Nicolau Maquiavel",
   "datas": "1469–1527",

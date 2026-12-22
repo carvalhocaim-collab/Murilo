@@ -9,9 +9,12 @@ import {
 } from '../dados/srs';
 import { AvisoCopia } from '../componentes/AvisoCopia';
 import { AntesDeDormir } from '../componentes/Pausas';
-import { useTreinosDoDia } from './Capacidades';
+import { useMatematicaDoDia, useTreinosDoDia } from './Capacidades';
+import { ROTULO_MATEMATICA } from '../dados/matematicaDoDia';
 import { treinouHoje } from '../dados/capacidades';
 import { MATERIAS, aulaFeitaHoje, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
+import { dividirSessao } from '../dados/sessaoDeHoje';
+import { useFezMatematicaEnemHoje } from './Enem';
 import { degrauAtual } from '../dados/escada';
 import { AvisoEsquecidas, CartaoMateria, useAtividade, useAtividadeLicoes } from './Materias';
 import { useEscadaDaArea } from './Biblioteca';
@@ -28,11 +31,10 @@ export function Inicio() {
   const rotina = ajustes.rotina;
   const minutos = rotina?.minutos ?? 35;
 
-  // Sessão de hoje: revisões, a aula da matéria do dia (em rodízio), a escrita e o treino de matemática e português.
+  // Sessão de hoje: revisões, matemática (todo dia), a aula da matéria do dia (em rodízio), a escrita e o treino curto.
   const revisouHoje = revisoes.some((r) => r.em.getTime() >= hoje && r.estadoAntes !== State.New);
-  const minRevisoes = Math.min(Math.round(minutos * 0.4), Math.max(vencidas ? 2 : 0, Math.ceil(vencidas * 0.75)));
-  const minLicao = Math.round((minutos - minRevisoes - 5) * 0.7);
-  const minEscrita = Math.max(3, minutos - minRevisoes - minLicao - 5);
+  const tempos = dividirSessao(minutos, vencidas);
+  const matematica = useMatematicaDoDia(useFezMatematicaEnemHoje());
   const atv = useAtividade();
   const licoes = useAtividadeLicoes();
   const doDia = materiaDoDia(licoes, agora);
@@ -54,15 +56,22 @@ export function Inicio() {
       href: '#/revisoes',
       titulo: 'Revisões',
       detalhe: vencidas ? `${vencidas} ${vencidas === 1 ? 'cartão vencido' : 'cartões vencidos'}, de todas as matérias` : 'Nada vencido agora',
-      tempo: vencidas ? `${minRevisoes} min` : '',
+      tempo: vencidas ? `${tempos.revisoes} min` : '',
     },
-    { feito: estudouDoDiaHoje, ...licao, tempo: `${minLicao} min` },
+    {
+      feito: matematica.feito,
+      href: matematica.href,
+      titulo: `Matemática${matematica.habilidade ? `: ${matematica.habilidade.nome}` : ' do ENEM'}`,
+      detalhe: ROTULO_MATEMATICA[matematica.tipo],
+      tempo: `${tempos.matematica} min`,
+    },
+    { feito: estudouDoDiaHoje, ...licao, tempo: `${tempos.licao} min` },
     {
       feito: escreveuHoje,
       href: doDia.tipo === 'rascunho' ? `#/modulo/${atual.id}#exercicios` : aula ? `#/aula/${aula.id}` : `#/materia/${doDia.id}`,
       titulo: 'Escrita',
       detalhe: doDia.tipo === 'rascunho' ? 'Um exercício do módulo, mesmo que só um parágrafo' : 'Feche a aula respondendo de novo à pergunta, com suas palavras',
-      tempo: `${minEscrita} min`,
+      tempo: `${tempos.escrita} min`,
     },
   ];
 
@@ -72,7 +81,7 @@ export function Inicio() {
     href: '#/capacidades/hoje',
     titulo: 'Treino do dia',
     detalhe: 'Matemática e português, 8 questões curtas',
-    tempo: '5 min',
+    tempo: `${tempos.treino} min`,
   });
 
   const datasEstudo = [...revisoes.map((r) => r.em), ...escritas.map((e) => e.em)];

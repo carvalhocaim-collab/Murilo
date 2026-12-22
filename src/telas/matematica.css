@@ -1,0 +1,49 @@
+/* ---------- aulas de matemática ---------- */
+.aula-mat .painel { display: flex; flex-direction: column; gap: 14px; }
+.aula-mat .painel > .botao, .mat-parte > .botao { align-self: flex-start; }
+.mat-parte { display: flex; flex-direction: column; gap: 16px; }
+.mat-etapas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; outline: none; }
+.mat-etapas button { font: inherit; font-size: 0.8rem; line-height: 1.2; text-align: left; color: var(--suave); background: none; border: 0; border-top: 5px solid var(--superficie-2); padding: 8px 0 4px; min-height: 48px; cursor: pointer; }
+.mat-etapas button:disabled { cursor: default; }
+.mat-etapas .feita { border-top-color: var(--ouro); }
+.mat-etapas .atual { border-top-color: var(--terracota); color: var(--texto); font-weight: 600; }
+@media (max-width: 520px) {
+  .mat-etapas button:not(.atual) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .mat-etapas button span { white-space: nowrap; }
+  .mat-etapas button { min-height: 44px; }
+  .mat-etapas .atual:last-child { text-align: right; direction: rtl; }
+}
+.mat-responder { display: flex; flex-direction: column; gap: 12px; }
+.mat-responder label { display: flex; flex-direction: column; gap: 8px; font-weight: 600; line-height: 1.45; }
+.mat-responder .campo-numero { width: 100%; }
+.mat-responder .acoes { align-items: center; }
+.mat-dica { background: var(--superficie-2); border: 1px solid var(--ouro); margin: 0; }
+.mat-passos { list-style: none; counter-reset: passo; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.mat-passos:empty { display: none; }
+.mat-passos li { counter-increment: passo; display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 12px; row-gap: 2px; line-height: 1.45; }
+.mat-passos li::before { content: counter(passo); grid-row: span 2; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--superficie-2); color: var(--texto); font-weight: 600; font-size: 0.9rem; }
+.mat-passos .mat-certo::before { content: '✓'; background: #3f7a2a; color: #fff; }
+.mat-passos strong { font-size: 1.05rem; padding-top: 3px; }
+.mat-passos span { color: var(--suave); grid-column: 2; }
+.mat-erros { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.mat-erros li { display: flex; flex-direction: column; gap: 4px; line-height: 1.45; }
+.mat-esquema { margin: 0; padding: 18px; background: var(--superficie); border: 1px solid var(--borda); display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.mat-esquema > div { width: 100%; display: flex; justify-content: center; }
+.mat-esquema svg { width: 100%; max-width: 420px; height: auto; font-family: var(--fonte-texto); font-size: 13px; }
+.mat-esquema text { fill: var(--texto); }
+.mat-esquema figcaption { font-size: 0.92rem; color: var(--suave); line-height: 1.45; max-width: 52ch; }
+.mat-a { fill: var(--terracota); stroke: var(--superficie); stroke-width: 1; }
+.mat-b { fill: var(--azul); stroke: var(--superficie); stroke-width: 1; }
+.mat-c { fill: var(--ouro); stroke: var(--superficie); stroke-width: 1; }
+.mat-claro { fill: var(--superficie-2); stroke: var(--terracota); stroke-width: 2; }
+.mat-vazio { fill: var(--superficie-2); stroke: var(--suave); stroke-width: 0.6; }
+.mat-eixo { stroke: var(--suave); stroke-width: 1.4; }
+.mat-media { stroke: var(--azul); stroke-width: 2; stroke-dasharray: 6 4; }
+.mat-curva { stroke: var(--terracota); stroke-width: 3; stroke-linecap: round; }
+.mat-linhas { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.mat-linhas li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 18px; }
+.mat-linhas strong { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.mat-linhas span { color: var(--suave); }
+.mat-tabela { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.mat-tabela th, .mat-tabela td { text-align: right; padding: 8px 6px; border-bottom: 1px solid var(--borda); }
+.mat-tabela th { color: var(--suave); font-size: 0.85rem; font-weight: 600; }

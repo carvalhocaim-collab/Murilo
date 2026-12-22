@@ -1,0 +1,273 @@
+{
+  "id": "brasil-eleicoes-2026",
+  "nome": "As eleições de 2026",
+  "datas": "outubro a dezembro de 2026",
+  "ano": 2026,
+  "contexto": [
+    "Em outubro de 2026, os brasileiros escolheram presidente, governadores, deputados e dois terços do Senado. Com Jair Bolsonaro condenado e inelegível, o candidato do seu grupo foi o filho mais velho, o senador Flávio Bolsonaro (PL).",
+    "Flávio terminou o primeiro turno na frente. Lula virou no segundo e conquistou o quarto mandato, algo que nenhum presidente brasileiro tinha conseguido nas urnas. O Congresso, porém, ficou mais à direita.",
+    "Flávio não reconheceu a derrota. O Tribunal Superior Eleitoral (TSE) manteve o resultado, e aliados importantes, como o governador de São Paulo, Tarcísio de Freitas, defenderam respeitar as urnas."
+  ],
+  "linha": [
+    {
+      "data": "4 de outubro",
+      "titulo": "Primeiro turno",
+      "texto": "Flávio Bolsonaro (PL) teve 47,03% dos votos válidos e Lula (PT), 45,16%. Depois vieram Augusto Cury (2,89%), Renan Santos (2,24%) e Ronaldo Caiado (2,18%). A abstenção foi de 21,08%.",
+      "fontes": [
+        "t1"
+      ]
+    },
+    {
+      "data": "4 de outubro",
+      "titulo": "Um novo Congresso",
+      "texto": "O PL elegeu a maior bancada da Câmara, com 121 dos 513 deputados. O PT elegeu 70. No Senado, o PL passa de 15 para 28 das 81 cadeiras.",
+      "fontes": [
+        "bancadas"
+      ]
+    },
+    {
+      "data": "25 de outubro",
+      "titulo": "Segundo turno",
+      "texto": "Lula venceu com 51,79% dos votos válidos (64.256.232). Flávio teve 48,21% (59.826.041). A abstenção caiu para 19,22%.",
+      "fontes": [
+        "t2"
+      ]
+    },
+    {
+      "data": "26 de outubro",
+      "titulo": "A contestação",
+      "texto": "Flávio disse que pediria a anulação, citando a ampliação do horário de votação decidida na tarde do dia 25 e a atuação de fiscais. O TSE respondeu que nada mudou na apuração: cerca de 35 mil votos entraram depois das 17h, menos de 1% da vantagem de Lula.",
+      "fontes": [
+        "contesta"
+      ]
+    },
+    {
+      "data": "Fim de outubro",
+      "titulo": "A direita se divide sobre o resultado",
+      "texto": "Flávio viajou para os Estados Unidos e publicou uma carta em que se dizia presidente eleito, apagada depois. Tarcísio afirmou que o caminho era respeitar as urnas e seguir em frente.",
+      "fontes": [
+        "nsc"
+      ]
+    },
+    {
+      "data": "10 de dezembro",
+      "titulo": "A diplomação",
+      "texto": "O TSE entregou os diplomas a Lula e ao vice, Geraldo Alckmin, e encerrou o processo eleitoral. A posse está marcada para 5 de janeiro de 2027.",
+      "fontes": [
+        "diplom"
+      ]
+    }
+  ],
+  "pergunta": "Se um lado ganha a Presidência e o outro cresce no Congresso, o que os eleitores disseram?",
+  "conceitos": [
+    {
+      "nome": "Dois turnos",
+      "explicacao": "Para vencer no primeiro turno é preciso ter mais da metade dos votos válidos. Se ninguém consegue, os dois primeiros disputam de novo.",
+      "exemplo": "Em 2026, o segundo colocado do primeiro turno virou o jogo. Isso nunca tinha acontecido numa eleição presidencial brasileira."
+    },
+    {
+      "nome": "Votos válidos",
+      "explicacao": "A conta que decide a eleição deixa de fora brancos e nulos. Quem não vai votar também não entra nela.",
+      "exemplo": "Lula teve 51,79% dos válidos, mas cerca de 40% de todos os eleitores aptos."
+    },
+    {
+      "nome": "Governo dividido",
+      "explicacao": "Quando o presidente não tem maioria no Congresso e precisa negociar cada lei.",
+      "exemplo": "Em 2027, Lula terá de aprovar leis com o PL como maior partido nas duas Casas."
+    },
+    {
+      "nome": "Diplomação",
+      "explicacao": "Ato em que a Justiça Eleitoral declara oficialmente quem foi eleito. Sem ela, não há posse.",
+      "exemplo": "Lula e Alckmin foram diplomados em 10 de dezembro de 2026."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "Por que Lula virou o jogo?",
+      "itens": [
+        {
+          "nome": "O medo de um governo Bolsonaro pesou mais",
+          "quem": "Rodrigo Prando (Mackenzie) e Carlos Pereira (FGV), cientistas políticos",
+          "texto": "O eleitor de centro, mesmo cansado do PT, viu mais risco no adversário. A queda da abstenção também ajudou Lula.",
+          "limite": "Pereira avisa que a migração de votos ainda precisa ser verificada com dados.",
+          "fontes": [
+            "prando",
+            "pereira"
+          ]
+        },
+        {
+          "nome": "Medidas do governo na reta final",
+          "quem": "Parte da análise de Prando",
+          "texto": "Fim da escala 6x1, proibição das apostas online, isenção do imposto de renda até R$ 5 mil e aumento de 15% no Bolsa Família melhoraram a avaliação do governo, com um custo que virá depois.",
+          "limite": "É difícil medir quanto cada medida rendeu em votos, porque tudo aconteceu junto.",
+          "fontes": [
+            "prando"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "Quem saiu mais forte?",
+      "itens": [
+        {
+          "nome": "A direita, apesar da derrota",
+          "quem": "A senadora Tereza Cristina (PP) e comentaristas da Gazeta do Povo",
+          "texto": "O grupo venceu o primeiro turno e terá a maior bancada nas duas Casas. Isso mostra um país com maioria crítica ao PT.",
+          "limite": "Bancadas mudam por muitos motivos, como dinheiro, alianças e nomes locais. E o PL, sozinho, está longe da maioria.",
+          "fontes": [
+            "neofeed",
+            "gazeta1",
+            "bancadas"
+          ]
+        },
+        {
+          "nome": "Lula, com o recorde de votos",
+          "quem": "O campo do governo",
+          "texto": "Foi a maior votação absoluta da história e a quarta vitória, contra uma direita que perdeu duas eleições presidenciais seguidas.",
+          "limite": "O recorde se explica em parte pelo eleitorado maior. Em percentual, foi uma das vitórias mais apertadas desde 1989.",
+          "fontes": [
+            "votos"
+          ]
+        },
+        {
+          "nome": "Ninguém ganhou tudo",
+          "quem": "O cientista político Tiago Borges, da UFSC, entre outros",
+          "texto": "A direita terá força no Congresso e uma disputa interna por liderança. Lula terá de negociar.",
+          "limite": "Ainda é cedo. Só os próximos anos vão mostrar se o resultado levou a acordo ou a paralisia.",
+          "fontes": [
+            "nsc"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que a contestação do resultado não se sustentou",
+    "passos": [
+      "A votação foi prolongada em 25 de outubro, e a campanha de Flávio disse que isso alterou o resultado.",
+      "Para anular uma eleição, seria preciso mostrar que o problema podia mudar o vencedor.",
+      "Depois das 17h, foram registrados cerca de 35 mil votos.",
+      "A vantagem de Lula foi de 4,43 milhões, mais de cem vezes isso.",
+      "Mesmo que todos esses votos fossem retirados, Lula continuaria eleito."
+    ],
+    "fonte": "TSE, em dados publicados por Metro 1 e g1 (outubro de 2026)."
+  },
+  "criticas": [
+    {
+      "quem": "Discutir a regra é diferente de negar o resultado",
+      "texto": "Dá para criticar uma decisão tomada na hora da votação e, ainda assim, reconhecer quem venceu. Foi o que alguns líderes da própria direita fizeram."
+    },
+    {
+      "quem": "Muito recente para concluir",
+      "texto": "Esta aula foi escrita dois meses depois da eleição. Os estudos com dados de voto ainda vão sair e podem mudar as explicações."
+    }
+  ],
+  "ligacao": "Guarde o que você pensa hoje sobre esta eleição. Em 2030, compare com o que aconteceu.",
+  "leia": "O relatório de dezembro de 2026 da Instituição Fiscal Independente ajuda a entender o que espera o próximo governo. Para votar melhor, veja no app quem faz o quê na política.",
+  "ver": [
+    {
+      "texto": "Quem faz o quê na política",
+      "rota": "#/politica/poderes"
+    },
+    {
+      "texto": "Direitos e leis: Votar e fiscalizar",
+      "rota": "#/direitos/participar"
+    },
+    {
+      "texto": "Brasil hoje: os problemas do país",
+      "rota": "#/brasil"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que são votos válidos?",
+      "verso": "Os votos dados a candidatos ou partidos. Brancos e nulos ficam de fora."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a diplomação?",
+      "verso": "O ato em que a Justiça Eleitoral declara oficialmente quem foi eleito, antes da posse."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual foi o resultado do segundo turno presidencial de 2026?",
+      "verso": "Lula (PT) 51,79% e Flávio Bolsonaro (PL) 48,21% dos votos válidos."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que houve de inédito na eleição presidencial de 2026?",
+      "verso": "Quem ficou em segundo no primeiro turno venceu no segundo, e uma pessoa foi eleita presidente pela quarta vez."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que se pode dizer que a direita cresceu mesmo perdendo a Presidência?",
+      "verso": "O PL elegeu a maior bancada da Câmara (121) e vai de 15 para 28 cadeiras no Senado."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que conta mostra que a ampliação do horário não mudou o resultado de 2026?",
+      "verso": "Cerca de 35 mil votos entraram depois das 17h, e a vantagem foi de 4,43 milhões."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "t1",
+      "nome": "CartaCapital, resultado final do 1º turno de 2026",
+      "url": "https://www.cartacapital.com.br/politica/tse-encerra-apuracao-do-1o-turno/"
+    },
+    {
+      "id": "bancadas",
+      "nome": "CNN Brasil, as bancadas eleitas em 2026",
+      "url": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-como-fica-o-tamanho-das-bancadas-partidarias-do-congresso/"
+    },
+    {
+      "id": "t2",
+      "nome": "ABC Mais, resultado final do 2º turno de 2026 (dados do TSE)",
+      "url": "https://www.abcmais.com/politica/como-ficou-o-resultado-final-do-2o-turno-da-eleicao-presidencial-de-2026/"
+    },
+    {
+      "id": "contesta",
+      "nome": "Metro 1, a contestação de Flávio Bolsonaro e a resposta do TSE (2026)",
+      "url": "https://www.metro1.com.br/noticias/eleicoes-2026/190464,tse-e-stf-descartam-anulacao-da-eleicao-apos-flavio-bolsonaro-contestar-resultado"
+    },
+    {
+      "id": "nsc",
+      "nome": "NSC Total, o futuro da direita depois da derrota (2026)",
+      "url": "https://www.nsctotal.com.br/politica/derrota-e-fuga-de-flavio-bolsonaro-embaralham-futuro-da-direita-e-abrem-disputa-por-lideranca-para-2030"
+    },
+    {
+      "id": "diplom",
+      "nome": "Agência Brasil, diplomação de Lula e Alckmin (10 de dezembro de 2026)",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+    },
+    {
+      "id": "prando",
+      "nome": "O Brasilianista, análise de Rodrigo Prando, do Mackenzie (2026)",
+      "url": "https://obrasilianista.com.br/2026/10/28/politica/anti-bolsonarismo-populistas-o-que-reelegeu-lula/"
+    },
+    {
+      "id": "pereira",
+      "nome": "Tribuna da Internet e O Globo, entrevista de Carlos Pereira, da FGV (2026)",
+      "url": "https://tribunadainternet.com.br/2026/10/30/lula-venceu-porque-eleitor-viu-mais-riscos-em-flavio-bolsonaro-avalia-cientista-politico/"
+    },
+    {
+      "id": "neofeed",
+      "nome": "NeoFeed, a direita depois da eleição (2026)",
+      "url": "https://neofeed.com.br/poder/o-xadrez-da-direita-os-rumos-do-bolsonarismo-apos-sua-segunda-derrota-no-planalto/"
+    },
+    {
+      "id": "gazeta1",
+      "nome": "Gazeta do Povo, análise do 1º turno de 2026",
+      "url": "https://www.gazetadopovo.com.br/ultima-analise/a-vitoria-avassaladora-de-flavio-e-o-recado-anti-pt-das-urnas/"
+    },
+    {
+      "id": "votos",
+      "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+    }
+  ]
+}

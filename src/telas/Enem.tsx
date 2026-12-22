@@ -2,11 +2,14 @@ import { enemVencidas } from '../dados/esquecendo';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  DISCIPLINAS_ENEM, aulaPorId, marcos, paisPorId, pessoaPorId, questaoEnemPorId, questoesEnem, temaEnemPorId, temasEnem,
-  type QuestaoEnem, type TemaEnem,
+  AREAS_ENEM, DISCIPLINAS_ENEM, areaDoTemaEnem, aulaPorId, marcos, paisPorId, pessoaPorId, questaoEnemPorId, questoesDaAreaEnem, questoesEnem, temaEnemPorId, temasEnem,
+  type AreaEnem, type QuestaoEnem, type TemaEnem,
 } from '../conteudo';
 import { carregarRespostasEnem, mudarMotivoEnem, salvarRespostaEnem, type MotivoErro, type RespostaEnem } from '../dados/db';
+import { areaDaHabilidade, habilidadePorId } from '../dados/capacidades';
 import { NaoEncontrado } from './Modulo';
+
+const oficiais = questoesEnem.filter((q) => q.oficial);
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 /** Ritmo de referência: o 1º dia tem 90 questões e a redação em 5h30, então cerca de 3 minutos por questão. */
@@ -34,6 +37,16 @@ function ultimas(respostas: RespostaEnem[]) {
   return m;
 }
 
+/** Já respondeu hoje alguma questão de matemática do ENEM? (o Início usa quando os degraus estão firmes) */
+export function useFezMatematicaEnemHoje() {
+  const { respostas } = useRespostas();
+  const hoje = new Date().toDateString();
+  return !!respostas?.some((r) => {
+    const q = questaoEnemPorId.get(r.questao);
+    return q && r.em.toDateString() === hoje && areaDoTemaEnem(q.tema) === 'matematica';
+  });
+}
+
 function tempo(seg: number) {
   const m = Math.floor(seg / 60);
   const s = Math.round(seg % 60);
@@ -50,11 +63,10 @@ export function Enem() {
   return (
     <div className="pagina">
       <header className="cabeca-pagina">
-        <span className="sobretitulo">ENEM · Ciências Humanas</span>
+        <span className="sobretitulo">ENEM</span>
         <h1>Estudar para a prova</h1>
         <p className="subtitulo">
-          No resto do app você estuda a história do mundo de forma ampla. Aqui fica o recorte da prova: os temas que mais caem,
-          como eles aparecem e questões para treinar com cronômetro.
+          As quatro áreas da prova, com os temas que caem, como eles aparecem e questões para treinar com cronômetro.
         </p>
       </header>
 
@@ -62,8 +74,8 @@ export function Enem() {
         <section className="painel painel-escuro" aria-labelledby="t-prova">
           <h2 id="t-prova" className="sobretitulo">Como é a prova</h2>
           <ul className="lista">
-            <li>São 45 questões de Ciências Humanas (História, Geografia, Filosofia e Sociologia), no 1º dia, junto com Linguagens e a redação, em 5h30. Dá cerca de 3 minutos por questão.</li>
-            <li>Quase toda questão traz um texto-base, uma imagem ou um gráfico. O ENEM cobra mais interpretar e relacionar do que decorar datas.</li>
+            <li>São 180 questões e uma redação, em dois dias. No 1º: Linguagens, Humanas e redação, em 5h30. No 2º: Natureza e Matemática, em 5 horas. Dá cerca de 3 minutos por questão.</li>
+            <li>Quase toda questão traz um texto, uma figura ou um gráfico. O ENEM cobra mais interpretar e relacionar do que decorar.</li>
             <li>A nota usa a TRI: errar questões fáceis e acertar difíceis parece chute e vale menos. Garanta primeiro as fáceis.</li>
           </ul>
         </section>
@@ -79,11 +91,32 @@ export function Enem() {
             </p>
           )}
           <div className="acoes">
-            <a className="botao" href="#/enem/simulado">Fazer um simulado</a>
+            <a className="botao" href="#/enem/simulado">Simulado das quatro áreas</a>
             <a className="botao-secundario" href="#/enem/erros">Caderno de erros{erros ? ` (${erros})` : ''}</a>
           </div>
         </section>
       </div>
+
+      <section aria-labelledby="t-areas" className="disciplina-enem">
+        <h2 id="t-areas" className="titulo-secao">Escolha uma área</h2>
+        <ul className="grade-temas grade-areas-enem">
+          {AREAS_ENEM.map((a) => {
+            const qs = questoesDaAreaEnem(a.id);
+            const rs = qs.flatMap((q) => ult.get(q.id) ?? []);
+            return (
+              <li key={a.id}>
+                <a href={`#/enem/area/${a.id}`} className="cartao-tema">
+                  <strong>{a.nome}</strong>
+                  <span className="peso">{a.resumo}</span>
+                  <span className="nota-lateral">
+                    {qs.length} questões no app{rs.length ? ` · ${rs.length} feitas, ${rs.filter((x) => x.certa).length} certas` : ''}
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
       <a className="painel painel-faixa destaque-coruja redacao-card" href="#/enem/redacao">
         <span className="sobretitulo">Redação · até 1.000 pontos</span>
@@ -91,9 +124,41 @@ export function Enem() {
         <span>8 temas no formato do ENEM. Escreva, e a Coruja corrige nas 5 competências e mostra o que fazer para subir a nota.</span>
       </a>
 
-      {DISCIPLINAS_ENEM.map((d) => (
+      <AvisoOrigem />
+    </div>
+  );
+}
+
+function AvisoOrigem() {
+  return (
+    <p className="aviso-pequeno">
+      {oficiais.length > 0 && <>{oficiais.length} questões saíram das provas oficiais do Inep, com o ano e o número de cada uma. </>}
+      As outras imitam o estilo do ENEM e foram escritas pelo Claude; cada questão diz de onde veio. As explicações são do Claude.
+    </p>
+  );
+}
+
+/** #/enem/area/<id>: os temas de uma das quatro áreas. */
+export function AreaEnemTela({ id }: { id?: string }) {
+  const { respostas } = useRespostas();
+  const area = AREAS_ENEM.find((a) => a.id === id);
+  if (!area) return <NaoEncontrado />;
+  const ult = respostas ? ultimas(respostas) : new Map<string, RespostaEnem>();
+  return (
+    <div className="pagina">
+      <a href="#/enem" className="voltar">‹ ENEM</a>
+      <header className="cabeca-pagina">
+        <span className="sobretitulo">ENEM</span>
+        <h1>{area.nome}</h1>
+        <p className="subtitulo">{area.resumo}. Estude um tema e responda as questões dele, ou misture tudo num simulado.</p>
+      </header>
+      <div className="acoes">
+        <a className="botao" href={`#/enem/simulado/area/${area.id}`}>Simulado de {area.nome}</a>
+        {area.id === 'matematica' && <a className="botao-secundario" href="#/materia/matematica">Aulas de matemática</a>}
+      </div>
+      {DISCIPLINAS_ENEM.filter((d) => d.area === area.id).map((d, _, todas) => (
         <section key={d.id} aria-labelledby={`d-${d.id}`} className="disciplina-enem">
-          <h2 id={`d-${d.id}`} className="titulo-secao">{d.nome}</h2>
+          <h2 id={`d-${d.id}`} className="titulo-secao">{todas.length > 1 ? d.nome : 'Temas'}</h2>
           <ul className="grade-temas">
             {temasEnem.filter((t) => t.disciplina === d.id).map((t) => {
               const qs = questoesEnem.filter((q) => q.tema === t.id);
@@ -102,8 +167,8 @@ export function Enem() {
                 <li key={t.id}>
                   <a href={`#/enem/tema/${t.id}`} className="cartao-tema">
                     <strong>{t.titulo}</strong>
-                    <span className="peso">{t.peso}</span>
-                    <span className="nota-lateral">{qs.length} questões de treino{feitasT ? ` · ${feitasT} feitas` : ''}</span>
+                    {t.peso && <span className="peso">{t.peso}</span>}
+                    <span className="nota-lateral">{qs.length} {qs.length === 1 ? 'questão' : 'questões'}{feitasT ? ` · ${feitasT} feitas` : ''}</span>
                   </a>
                 </li>
               );
@@ -111,24 +176,31 @@ export function Enem() {
           </ul>
         </section>
       ))}
-
-      <p className="aviso-pequeno">
-        A frequência dos temas vem de levantamentos da plataforma SAS Educação sobre as provas de 2009 a 2024, divulgados pela imprensa.
-        As questões são no estilo do ENEM, escritas pelo Claude para treino; não são questões oficiais. Para treinar com provas reais,
-        use as provas e gabaritos anteriores no site do Inep.
-      </p>
+      <AvisoOrigem />
+      {area.id === 'humanas' && (
+        <p className="aviso-pequeno">
+          A frequência dos temas vem de levantamentos da plataforma SAS Educação sobre as provas de 2009 a 2024, divulgados pela imprensa.
+        </p>
+      )}
     </div>
   );
 }
 
 function Ligacoes({ t }: { t: TemaEnem }) {
   const ms = marcos.filter((m) => t.ligacoes.marcos.includes(m.id));
-  const temAlgo = ms.length + t.ligacoes.pessoas.length + t.ligacoes.paises.length + t.ligacoes.aulas.length > 0;
+  const caps = (t.ligacoes.capacidades ?? []).flatMap((id) => habilidadePorId.get(id) ?? []);
+  const temAlgo = caps.length + ms.length + t.ligacoes.pessoas.length + t.ligacoes.paises.length + t.ligacoes.aulas.length > 0;
   if (!temAlgo) return null;
   return (
     <section className="painel" aria-labelledby="t-ligacoes">
       <h2 id="t-ligacoes" className="titulo-secao">Para entender a fundo, estude no app</h2>
       <p className="nota-lateral">Primeiro o estudo amplo, depois as questões. Cada item abre a parte do app sobre ele.</p>
+      {caps.length > 0 && (
+        <>
+          <h3 className="titulo-pequeno">Aulas de matemática</h3>
+          <p className="ligacoes">{caps.map((h) => <a key={h.id} className="etiqueta etiqueta-aula" href={`#/capacidades/${areaDaHabilidade(h.id).id}/${h.id}/aula`}>{h.nome}</a>)}</p>
+        </>
+      )}
       {ms.length > 0 && (
         <>
           <h3 className="titulo-pequeno">Momentos</h3>
@@ -164,11 +236,11 @@ export function TemaEnemTela({ id }: { id?: string }) {
   const disc = DISCIPLINAS_ENEM.find((d) => d.id === t.disciplina)!;
   return (
     <div className="pagina estreita">
-      <a href="#/enem" className="voltar">‹ ENEM</a>
+      <a href={`#/enem/area/${disc.area}`} className="voltar">‹ {AREAS_ENEM.find((a) => a.id === disc.area)!.nome}</a>
       <header className="cabeca-pagina">
         <span className="sobretitulo">ENEM · {disc.nome}</span>
         <h1>{t.titulo}</h1>
-        <p className="peso">{t.peso}</p>
+        {t.peso && <p className="peso">{t.peso}</p>}
         {t.competencia && <p className="nota-lateral">Competência da matriz do ENEM: {t.competencia}</p>}
       </header>
       <PerguntarCoruja tipo="tema" id={t.id} texto="Estudar este tema com a Coruja" />
@@ -187,7 +259,7 @@ export function TemaEnemTela({ id }: { id?: string }) {
       <Ligacoes t={t} />
       <section className="painel painel-escuro" aria-labelledby="t-treinar">
         <h2 id="t-treinar" className="sobretitulo">Treinar este tema</h2>
-        <p>{qs.length} questões no estilo do ENEM, com explicação de cada resposta.</p>
+        <p>{qs.length} {qs.length === 1 ? 'questão' : 'questões'}{qs.some((q) => q.oficial) ? `, ${qs.filter((q) => q.oficial).length} de provas oficiais` : ' no estilo do ENEM'}, com explicação de cada resposta.</p>
         <a className="botao" href={`#/enem/simulado/${t.id}`}>Responder as questões deste tema</a>
       </section>
     </div>
@@ -205,8 +277,19 @@ function embaralhar<T>(lista: T[]) {
 
 type Feita = { questao: QuestaoEnem; escolha: number; certa: boolean; segundos: number; idResposta?: number };
 
-/** Simulado: de um tema, dos erros ou geral. */
-export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }) {
+/** Sorteia as questões do simulado, com a mesma quantidade de cada área quando ele é geral. */
+function sortear(base: QuestaoEnem[], quantas: number, geral: boolean) {
+  if (!geral) return embaralhar(base).slice(0, quantas);
+  const filas = embaralhar(AREAS_ENEM.map((a) => embaralhar(base.filter((q) => areaDoTemaEnem(q.tema) === a.id))));
+  const out: QuestaoEnem[] = [];
+  while (out.length < quantas && filas.some((f) => f.length)) for (const f of filas) if (f.length && out.length < quantas) out.push(f.pop()!);
+  return out;
+}
+/** No simulado entram só questões oficiais, se houver. */
+const soOficiais = (qs: QuestaoEnem[]) => (qs.some((q) => q.oficial) ? qs.filter((q) => q.oficial) : qs);
+
+/** Simulado: de um tema, de uma área, dos erros ou das quatro áreas. */
+export function Simulado({ tema, area, deErros }: { tema?: string; area?: string; deErros?: boolean }) {
   const { respostas } = useRespostas();
   const [lista, setLista] = useState<QuestaoEnem[] | null>(null);
   const [quantas, setQuantas] = useState(5);
@@ -219,19 +302,20 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
       // Só as que voltam hoje: 1 dia depois do erro e, a cada acerto seguido, em 3, 7, 21 e 60 dias.
       return enemVencidas(respostas, new Date()).map((r) => questaoEnemPorId.get(r.questao)!).filter(Boolean);
     }
-    return questoesEnem;
-  }, [tema, deErros, respostas]);
+    return soOficiais(area ? questoesDaAreaEnem(area as AreaEnem) : questoesEnem);
+  }, [tema, area, deErros, respostas]);
 
-  if (tema && !temaEnemPorId.get(tema)) return <NaoEncontrado />;
+  const dadosArea = AREAS_ENEM.find((a) => a.id === area);
+  if ((tema && !temaEnemPorId.get(tema)) || (area && !dadosArea)) return <NaoEncontrado />;
   if (deErros && !respostas) return <div className="carregando" role="status">Abrindo o caderno de erros…</div>;
 
-  const titulo = tema ? temaEnemPorId.get(tema)!.titulo : deErros ? 'Refazer os erros' : 'Simulado de Ciências Humanas';
+  const titulo = tema ? temaEnemPorId.get(tema)!.titulo : deErros ? 'Refazer os erros' : dadosArea ? `Simulado de ${dadosArea.nome}` : 'Simulado das quatro áreas';
 
   if (!lista) {
     const direto = !!tema || !!deErros;
     return (
       <div className="pagina estreita">
-        <a href={tema ? `#/enem/tema/${tema}` : '#/enem'} className="voltar">‹ {tema ? 'Tema' : 'ENEM'}</a>
+        <a href={tema ? `#/enem/tema/${tema}` : area ? `#/enem/area/${area}` : '#/enem'} className="voltar">‹ {tema ? 'Tema' : dadosArea?.nome ?? 'ENEM'}</a>
         <header className="cabeca-pagina">
           <span className="sobretitulo">ENEM · Treino</span>
           <h1>{titulo}</h1>
@@ -274,7 +358,7 @@ export function Simulado({ tema, deErros }: { tema?: string; deErros?: boolean }
               </p>
             )}
             <p className="nota-lateral">Dica: tenha o caderno ao lado. Anote em uma linha o que o texto-base diz antes de ler as alternativas.</p>
-            <button className="botao" type="button" onClick={() => setLista(embaralhar(base).slice(0, direto ? base.length : quantas))}>
+            <button className="botao" type="button" onClick={() => setLista(sortear(base, direto ? base.length : quantas, !direto && !area))}>
               Começar
             </button>
           </section>
@@ -354,10 +438,13 @@ function Rodada({ lista, titulo, cronometro, prova = false }: { lista: QuestaoEn
         )}
       </header>
       <article className="questao-enem">
-        <blockquote className="texto-base">
-          <p>{q.texto}</p>
-          <cite>{q.fonte}</cite>
-        </blockquote>
+        {(q.texto || q.imagem) && (
+          <blockquote className="texto-base">
+            {q.texto && q.texto.split('\n').map((p, k) => <p key={k} className={p.length < 70 || p.startsWith('•') ? 'linha-curta' : ''}>{p}</p>)}
+            {q.imagem && <img className="figura-enem" src={`${import.meta.env.BASE_URL}${q.imagem.arquivo}`} alt={q.imagem.descricao} />}
+            {q.fonte && <cite>{q.fonte}</cite>}
+          </blockquote>
+        )}
         <p className="enunciado">{q.enunciado}</p>
         <fieldset className="alternativas" disabled={conferida}>
           <legend className="sr-only">Alternativas</legend>
@@ -379,16 +466,22 @@ function Rodada({ lista, titulo, cronometro, prova = false }: { lista: QuestaoEn
         ) : (
           <div className={`painel resultado-questao ${escolha === q.correta ? 'acertou' : 'errou'}`} role="status">
             <strong>{escolha === q.correta ? 'Você acertou.' : `Resposta certa: ${LETRAS[q.correta]}.`}</strong>
-            <p className="texto-leitura">{q.explicacao}</p>
+            <p className="texto-leitura explicacao-enem">{q.explicacao}</p>
             <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
             <a className="link-aula" href={`#/enem/tema/${q.tema}`}>Tema: {temaEnemPorId.get(q.tema)?.titulo}</a>
             <button className="botao" type="button" onClick={proxima}>{i + 1 < lista.length ? 'Próxima questão' : 'Ver resultado'}</button>
           </div>
         )}
       </article>
-      <p className="aviso-pequeno">Questão no estilo do ENEM, escrita pelo Claude para treino.</p>
+      <p className="aviso-pequeno"><Origem q={q} /></p>
     </div>
   );
+}
+
+function Origem({ q }: { q: QuestaoEnem }) {
+  return q.oficial
+    ? <>Questão {q.oficial.numero} do ENEM {q.oficial.ano}, caderno {q.oficial.caderno} (Inep).</>
+    : <>Questão no estilo do ENEM, escrita pelo Claude para treino.</>;
 }
 
 function SeletorMotivo({ idResposta, inicial }: { idResposta?: number; inicial?: MotivoErro }) {
@@ -420,8 +513,9 @@ function Resultado({ feitas, titulo, totalSeg, prova = false, semResposta = 0 }:
   const media = feitas.length ? totalSeg / feitas.length : 0;
   const erradas = feitas.filter((f) => !f.certa);
   const lentas = feitas.filter((f) => f.segundos > SEGUNDOS_POR_QUESTAO);
-  const porDisciplina = DISCIPLINAS_ENEM.map((d) => {
-    const fs = feitas.filter((f) => temaEnemPorId.get(f.questao.tema)?.disciplina === d.id);
+  const variasAreas = new Set(feitas.map((f) => areaDoTemaEnem(f.questao.tema))).size > 1;
+  const porDisciplina = (variasAreas ? AREAS_ENEM : DISCIPLINAS_ENEM).map((d) => {
+    const fs = feitas.filter((f) => (variasAreas ? areaDoTemaEnem(f.questao.tema) : temaEnemPorId.get(f.questao.tema)?.disciplina) === d.id);
     return { ...d, total: fs.length, certas: fs.filter((f) => f.certa).length };
   }).filter((d) => d.total > 0);
   return (
@@ -470,7 +564,7 @@ function Resultado({ feitas, titulo, totalSeg, prova = false, semResposta = 0 }:
                 {prova && (
                   <details>
                     <summary>Ver explicação</summary>
-                    <p className="texto-leitura">{f.questao.explicacao}</p>
+                    <p className="texto-leitura explicacao-enem">{f.questao.explicacao}</p>
                   </details>
                 )}
                 <SeletorMotivo idResposta={f.idResposta} />
@@ -527,7 +621,7 @@ export function CadernoErros() {
                   <p>Você marcou {LETRAS[r.escolha]}. Certa: {LETRAS[q.correta]}, {q.alternativas[q.correta]}</p>
                   <details>
                     <summary>Ver explicação</summary>
-                    <p className="texto-leitura">{q.explicacao}</p>
+                    <p className="texto-leitura explicacao-enem">{q.explicacao}</p>
             <PerguntarCoruja tipo="questao" id={q.id} texto="Não entendi: pedir à Coruja" />
                   </details>
                   <SeletorMotivo idResposta={r.id} inicial={r.motivo} />

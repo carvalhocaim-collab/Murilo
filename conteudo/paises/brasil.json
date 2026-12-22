@@ -25,7 +25,11 @@
     { "ano": "1930–1945", "titulo": "A Era Vargas", "texto": "Getúlio Vargas chegou ao poder em 1930 e governou até 1945, com uma ditadura a partir de 1937 (Estado Novo). Industrializou o país, criou a legislação trabalhista (CLT, 1943) e o voto feminino (1932), mas perseguiu opositores e censurou a imprensa." },
     { "ano": "1964–1985", "titulo": "A ditadura militar", "texto": "Um golpe em 1964 derrubou o presidente João Goulart. O regime militar fechou o Congresso em alguns momentos, censurou, torturou e matou opositores, sobretudo depois do AI-5 (1968). A economia cresceu muito no “milagre” (1968–1973), mas a desigualdade aumentou." },
     { "ano": "1988", "titulo": "A Constituição Cidadã", "texto": "Depois da redemocratização, a Constituição de 1988 garantiu direitos sociais, criou o Sistema Único de Saúde (SUS), tornou o racismo crime inafiançável e reconheceu direitos indígenas e quilombolas sobre suas terras." },
-    { "ano": "1994", "titulo": "O Plano Real", "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. Nas décadas seguintes, programas sociais e a valorização do salário mínimo reduziram a pobreza, embora a desigualdade continue entre as maiores do mundo." }
+    { "ano": "1994", "titulo": "O Plano Real", "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. A inflação baixa mudou o dia a dia de quem vivia de salário." },
+    { "ano": "2003–2010", "titulo": "Crescimento e queda da pobreza", "texto": "No governo Lula, a alta dos produtos exportados, o aumento do salário mínimo e o Bolsa Família ajudaram a reduzir a pobreza e a desigualdade. No mesmo período veio o escândalo do mensalão." },
+    { "ano": "2013–2016", "titulo": "Protestos, crise e impeachment", "texto": "Milhões foram às ruas em junho de 2013. Depois vieram a Lava Jato, uma recessão forte e o impeachment de Dilma Rousseff, que uns chamam de processo legal e outros de golpe parlamentar." },
+    { "ano": "2018–2022", "titulo": "Bolsonaro e a pandemia", "texto": "Jair Bolsonaro foi eleito em 2018. A covid-19 matou cerca de 700 mil pessoas no país e dividiu governos, cientistas e tribunais. Lula venceu a eleição de 2022 por pequena diferença." },
+    { "ano": "2023–2026", "titulo": "8 de janeiro, julgamento e novas eleições", "texto": "Em 8 de janeiro de 2023, as sedes dos três Poderes foram invadidas. Em 2025 o STF condenou Bolsonaro por tentativa de golpe. Em 2026, Lula venceu Flávio Bolsonaro e conquistou o quarto mandato, com um Congresso mais à direita." }
   ],
   "conexoes": [
     { "area": "economia", "texto": "Os ciclos do pau-brasil, do açúcar, do ouro e do café explicam por que a economia cresceu voltada para fora. É o tema de Celso Furtado em Formação econômica do Brasil." },
@@ -34,7 +38,7 @@
     { "area": "politica", "texto": "A alternância entre ditaduras (1937–1945, 1964–1985) e democracias torna o Brasil um caso importante para pensar como democracias nascem e morrem." },
     { "area": "ciencias", "texto": "Em 1919, em Sobral, no Ceará, astrônomos fotografaram um eclipse solar que ajudou a confirmar a teoria da relatividade de Einstein." }
   ],
-  "aulas": ["furtado", "florestan", "sergio-buarque"],
+  "aulas": ["furtado", "florestan", "sergio-buarque", "brasil-1995-2002", "brasil-2003-2010", "brasil-2011-2016", "brasil-2016-2018", "brasil-2019-2022", "brasil-2023-2026", "brasil-eleicoes-2026", "brasil-mudancas"],
   "leia": "Boris Fausto, História concisa do Brasil (nível 1); depois Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia (nível 2).",
   "cartoes": [
     { "frente": "Quantos africanos escravizados o Brasil recebeu, aproximadamente, e o que isso significa no mundo?", "verso": "Cerca de 4,8 milhões, o maior número entre todos os destinos do tráfico atlântico." },

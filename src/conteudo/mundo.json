@@ -894,7 +894,27 @@
     {
      "ano": "1994",
      "titulo": "O Plano Real",
-     "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. Nas décadas seguintes, programas sociais e a valorização do salário mínimo reduziram a pobreza, embora a desigualdade continue entre as maiores do mundo."
+     "texto": "Depois de anos de hiperinflação, que chegou a mais de 2.000% ao ano, o Plano Real estabilizou a moeda. A inflação baixa mudou o dia a dia de quem vivia de salário."
+    },
+    {
+     "ano": "2003–2010",
+     "titulo": "Crescimento e queda da pobreza",
+     "texto": "No governo Lula, a alta dos produtos exportados, o aumento do salário mínimo e o Bolsa Família ajudaram a reduzir a pobreza e a desigualdade. No mesmo período veio o escândalo do mensalão."
+    },
+    {
+     "ano": "2013–2016",
+     "titulo": "Protestos, crise e impeachment",
+     "texto": "Milhões foram às ruas em junho de 2013. Depois vieram a Lava Jato, uma recessão forte e o impeachment de Dilma Rousseff, que uns chamam de processo legal e outros de golpe parlamentar."
+    },
+    {
+     "ano": "2018–2022",
+     "titulo": "Bolsonaro e a pandemia",
+     "texto": "Jair Bolsonaro foi eleito em 2018. A covid-19 matou cerca de 700 mil pessoas no país e dividiu governos, cientistas e tribunais. Lula venceu a eleição de 2022 por pequena diferença."
+    },
+    {
+     "ano": "2023–2026",
+     "titulo": "8 de janeiro, julgamento e novas eleições",
+     "texto": "Em 8 de janeiro de 2023, as sedes dos três Poderes foram invadidas. Em 2025 o STF condenou Bolsonaro por tentativa de golpe. Em 2026, Lula venceu Flávio Bolsonaro e conquistou o quarto mandato, com um Congresso mais à direita."
     }
    ],
    "conexoes": [
@@ -922,7 +942,15 @@
    "aulas": [
     "furtado",
     "florestan",
-    "sergio-buarque"
+    "sergio-buarque",
+    "brasil-1995-2002",
+    "brasil-2003-2010",
+    "brasil-2011-2016",
+    "brasil-2016-2018",
+    "brasil-2019-2022",
+    "brasil-2023-2026",
+    "brasil-eleicoes-2026",
+    "brasil-mudancas"
    ],
    "leia": "Boris Fausto, História concisa do Brasil (nível 1); depois Lilia Schwarcz e Heloisa Starling, Brasil: uma biografia (nível 2).",
    "cartoes": [
@@ -1040,11 +1068,19 @@
     },
     {
      "titulo": "Ditadura e redemocratização",
-     "periodo": "1964–hoje",
+     "periodo": "1964–1994",
      "paragrafos": [
       "Em 1964 um golpe militar, com apoio de parte da sociedade e dos Estados Unidos, derrubou o presidente João Goulart. A ditadura durou 21 anos. O AI-5, de 1968, fechou o Congresso, acabou com o habeas corpus para crimes políticos e abriu caminho para a censura e a tortura. A economia cresceu muito entre 1968 e 1973, o chamado milagre, mas a renda se concentrou ainda mais.",
-      "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994.",
-      "Desde então o Brasil teve eleições regulares, dois impeachments (1992 e 2016), grande redução da pobreza nos anos 2000 e crises econômicas e políticas na década seguinte. A desigualdade de renda, herança de séculos de escravidão e concentração de terra, continua entre as maiores do mundo."
+      "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994."
+     ]
+    },
+    {
+     "titulo": "Da estabilidade às disputas de hoje",
+     "periodo": "1995–2026",
+     "paragrafos": [
+      "Com a moeda estável, Fernando Henrique Cardoso privatizou empresas, criou a Lei de Responsabilidade Fiscal e foi reeleito em 1998, depois de o Congresso permitir a reeleição. Lula venceu em 2002 e manteve a política econômica, com mais programas sociais e aumento do salário mínimo. A pobreza caiu bastante até o começo dos anos 2010.",
+      "A década seguinte foi de crise. Vieram os protestos de 2013, a operação Lava Jato, uma recessão forte e o impeachment de Dilma Rousseff, em 2016. Jair Bolsonaro venceu em 2018 e governou durante a pandemia de covid-19, que matou cerca de 700 mil pessoas no país.",
+      "Lula voltou em 2023. Uma semana depois da posse, manifestantes invadiram as sedes dos três Poderes. Em 2025 o STF condenou Bolsonaro por tentativa de golpe, e em 2026 Lula foi eleito pela quarta vez, contra Flávio Bolsonaro. A desigualdade de renda continua entre as maiores do mundo. As aulas sobre este período trazem as fontes e as leituras de lados diferentes."
      ]
     }
    ],
@@ -6899,6 +6935,24 @@
   },
   {
    "aulas": [
+    "brasil-2003-2010"
+   ],
+   "id": "his-lula-2002",
+   "ano": 2002,
+   "data": "27 de outubro de 2002",
+   "titulo": "Lula é eleito presidente",
+   "texto": "O ex-metalúrgico Luiz Inácio Lula da Silva vence no segundo turno. É a primeira vez que um operário chega à Presidência do Brasil.",
+   "porque": "A troca de governo entre adversários aconteceu sem ruptura, um sinal de que a democracia tinha se firmado.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
     "keynes",
     "hayek",
     "kahneman"
@@ -6939,6 +6993,25 @@
   },
   {
    "aulas": [
+    "brasil-2011-2016"
+   ],
+   "id": "his-junho-2013",
+   "ano": 2013,
+   "data": "Junho de 2013",
+   "titulo": "Os protestos de junho",
+   "texto": "Atos contra o aumento da passagem de ônibus crescem e levam multidões às ruas em centenas de cidades, com pautas muito diferentes entre si.",
+   "porque": "Abalou a confiança nos partidos. Até hoje se discute se abriu espaço para mais direitos ou para a nova direita.",
+   "areas": [
+    "politica",
+    "sociologia",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
     "kahneman",
     "popper",
     "feynman"
@@ -6954,6 +7027,80 @@
     "ciencias"
    ],
    "paises": []
+  },
+  {
+   "aulas": [
+    "brasil-2011-2016",
+    "brasil-2016-2018"
+   ],
+   "id": "his-impeachment-2016",
+   "ano": 2016,
+   "data": "31 de agosto de 2016",
+   "titulo": "O impeachment de Dilma Rousseff",
+   "texto": "O Senado afasta a presidente por 61 votos a 20, acusada de irregularidades no orçamento. O vice, Michel Temer, assume.",
+   "porque": "Dividiu o país: para uns foi um processo previsto na Constituição, para outros foi um golpe parlamentar.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "brasil-2019-2022"
+   ],
+   "id": "his-covid-brasil",
+   "ano": 2020,
+   "data": "Março de 2020",
+   "titulo": "A pandemia de covid-19 chega ao Brasil",
+   "texto": "O país enfrenta a doença com disputas entre o governo federal, os estados e o STF. Cerca de 700 mil brasileiros morreram.",
+   "porque": "Mostrou a força do SUS e da ciência, e também o custo da desinformação e do conflito político.",
+   "areas": [
+    "historia",
+    "ciencias",
+    "politica"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "brasil-2023-2026"
+   ],
+   "id": "his-8-janeiro",
+   "ano": 2023,
+   "data": "8 de janeiro de 2023",
+   "titulo": "A invasão das sedes dos três Poderes",
+   "texto": "Pessoas que rejeitavam o resultado da eleição depredam o Congresso, o Planalto e o STF. Centenas foram condenadas, e em 2025 o ex-presidente Jair Bolsonaro foi condenado por tentativa de golpe.",
+   "porque": "Pôs à prova a democracia e abriu o debate sobre até onde a Justiça pode ir para defendê-la.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
+  },
+  {
+   "aulas": [
+    "brasil-eleicoes-2026"
+   ],
+   "id": "his-eleicao-2026",
+   "ano": 2026,
+   "data": "25 de outubro de 2026",
+   "titulo": "Lula é eleito pela quarta vez",
+   "texto": "Lula vence Flávio Bolsonaro com 51,79% dos votos válidos, depois de ficar em segundo no primeiro turno. O PL, de Flávio, elege a maior bancada da Câmara.",
+   "porque": "Nenhum outro presidente brasileiro venceu quatro eleições. O país saiu dividido entre a Presidência e o Congresso.",
+   "areas": [
+    "politica",
+    "historia"
+   ],
+   "paises": [
+    "brasil"
+   ]
   }
  ],
  "pessoas": [

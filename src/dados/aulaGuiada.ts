@@ -7,6 +7,7 @@
  * Assim a Coruja nunca entrega a resposta antes de o estudante tentar algumas vezes.
  */
 import type { Aula, CartaoConteudo, PassoGuiado } from '../conteudo';
+import { historiaRecente } from './coruja';
 import { SELOS } from './evidencia';
 import type { Estados } from './srs';
 
@@ -119,7 +120,7 @@ Aula: ${a.nome} (${a.datas})
 Pergunta central: ${a.pergunta}
 Contexto: ${a.contexto.join(' ')}
 Argumento "${a.argumento.titulo}": ${a.argumento.passos.join(' ')} (Fonte: ${a.argumento.fonte})
-Críticas: ${a.criticas.map((c) => `${c.quem}: ${c.texto}`).join(' ')}
+Críticas: ${a.criticas.map((c) => `${c.quem}: ${c.texto}`).join(' ')}${historiaRecente(a)}
 
 ${passos}
 

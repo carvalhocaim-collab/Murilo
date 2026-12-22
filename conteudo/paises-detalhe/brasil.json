@@ -71,13 +71,21 @@
   },
   {
    "titulo": "Ditadura e redemocratização",
-   "periodo": "1964–hoje",
+   "periodo": "1964–1994",
    "paragrafos": [
     "Em 1964 um golpe militar, com apoio de parte da sociedade e dos Estados Unidos, derrubou o presidente João Goulart. A ditadura durou 21 anos. O AI-5, de 1968, fechou o Congresso, acabou com o habeas corpus para crimes políticos e abriu caminho para a censura e a tortura. A economia cresceu muito entre 1968 e 1973, o chamado milagre, mas a renda se concentrou ainda mais.",
-    "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994.",
-    "Desde então o Brasil teve eleições regulares, dois impeachments (1992 e 2016), grande redução da pobreza nos anos 2000 e crises econômicas e políticas na década seguinte. A desigualdade de renda, herança de séculos de escravidão e concentração de terra, continua entre as maiores do mundo."
+    "A abertura foi lenta: anistia em 1979, campanha das Diretas Já em 1984 e um presidente civil em 1985. A Constituição de 1988, chamada de cidadã, ampliou direitos, criou o SUS e garantiu eleições diretas. A hiperinflação só foi vencida pelo Plano Real, em 1994."
    ]
-  }
+  },
+    {
+      "titulo": "Da estabilidade às disputas de hoje",
+      "periodo": "1995–2026",
+      "paragrafos": [
+        "Com a moeda estável, Fernando Henrique Cardoso privatizou empresas, criou a Lei de Responsabilidade Fiscal e foi reeleito em 1998, depois de o Congresso permitir a reeleição. Lula venceu em 2002 e manteve a política econômica, com mais programas sociais e aumento do salário mínimo. A pobreza caiu bastante até o começo dos anos 2010.",
+        "A década seguinte foi de crise. Vieram os protestos de 2013, a operação Lava Jato, uma recessão forte e o impeachment de Dilma Rousseff, em 2016. Jair Bolsonaro venceu em 2018 e governou durante a pandemia de covid-19, que matou cerca de 700 mil pessoas no país.",
+        "Lula voltou em 2023. Uma semana depois da posse, manifestantes invadiram as sedes dos três Poderes. Em 2025 o STF condenou Bolsonaro por tentativa de golpe, e em 2026 Lula foi eleito pela quarta vez, contra Flávio Bolsonaro. A desigualdade de renda continua entre as maiores do mundo. As aulas sobre este período trazem as fontes e as leituras de lados diferentes."
+      ]
+    }
  ],
  "livros": [
   {
