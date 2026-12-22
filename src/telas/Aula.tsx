@@ -1,7 +1,11 @@
 import { Retrato, pessoaDoRetrato, retratoDaAula } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { Coruja } from '../componentes/Templo';
+import { EsquemasDaAula } from '../componentes/Esquema';
+import { esquemas } from '../conteudo/esquemas';
+import { Capitulos, Partes } from '../componentes/Dividir';
 import { LinhaDaArea, MapaAula, PalpitesComparados, PorQue, PreTeste } from '../componentes/Aprender';
+import { AntesEDepois, AvisoConferido, LeiturasEmDisputa, LinhaDosFatos, VerTambem } from '../componentes/HistoriaRecente';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
@@ -32,16 +36,6 @@ function useProgressoAula(a: Aula) {
     return e && firme(e);
   }).length;
   return { estudados, firmes, total: a.cartoes.length };
-}
-
-/** A aula para continuar (começada e não terminada) ou a próxima ainda não aberta, na ordem das áreas da Biblioteca. */
-export function aulaSugerida(estudado: (id: string) => boolean) {
-  const emOrdem = areas.flatMap((ar) => aulas.filter((a) => a.area === ar.id));
-  const feitos = (a: Aula) => a.cartoes.filter((c) => estudado(c.id)).length;
-  const comecada = emOrdem.find((a) => feitos(a) > 0 && feitos(a) < a.cartoes.length);
-  if (comecada) return { aula: comecada, continuar: true };
-  const nova = emOrdem.find((a) => feitos(a) === 0);
-  return nova ? { aula: nova, continuar: false } : null;
 }
 
 /** Linha do tempo: de uma área (#/aulas/<área>) ou de todas (#/aulas). */
@@ -75,18 +69,22 @@ export function Aulas({ area }: { area?: string }) {
         ))}
       </nav>
       <p className="aviso-pequeno">Aulas escritas pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
-      <ol className="linha-tempo">
-        {lista.map((x, i) => {
-          const anterior = lista[i - 1];
-          const novaEra = !anterior || era(anterior.ano) !== era(x.ano);
-          return (
-            <li key={x.id}>
-              {novaEra && <span className="era">{era(x.ano)}</span>}
-              <ItemLinha a={x} mostrarArea={!a} />
-            </li>
-          );
-        })}
-      </ol>
+      {a ? (
+        <ol className="linha-tempo">{lista.map((x) => <li key={x.id}><ItemLinha a={x} /></li>)}</ol>
+      ) : (
+        <Capitulos
+          inicial={null}
+          itens={[...new Set(lista.map((x) => era(x.ano)))].map((e) => {
+            const daEra = lista.filter((x) => era(x.ano) === e);
+            return {
+              id: e,
+              titulo: e,
+              sobre: `${daEra.length} aulas, de ${daEra[0].nome} a ${daEra[daEra.length - 1].nome}`,
+              conteudo: <ol className="linha-tempo">{daEra.map((x) => <li key={x.id}><ItemLinha a={x} mostrarArea /></li>)}</ol>,
+            };
+          })}
+        />
+      )}
     </div>
   );
 }
@@ -96,7 +94,8 @@ function era(n: number) {
   if (n < 1450) return 'Idade Média';
   if (n < 1800) return 'Modernidade';
   if (n < 1900) return 'Século XIX';
-  return 'Século XX';
+  if (n < 2001) return 'Século XX';
+  return 'Século XXI';
 }
 
 function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean }) {
@@ -142,7 +141,11 @@ export function AulaTela({ id }: { id: string }) {
         <h1>{a.nome}</h1>
         <p className="subtitulo">{a.datas}</p>
       </header>
-      <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      {a.conferido ? (
+        <AvisoConferido conferido={a.conferido} />
+      ) : (
+        <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      )}
       {a.guiada && (
         <a className="ensinar-coruja guiada-entrada" href={`#/guiada/${a.id}`}>
           <Coruja tamanho={28} />
@@ -179,10 +182,12 @@ export function AulaTela({ id }: { id: string }) {
         )}
       </section>
 
-      {abriu && !pretestou && <PreTeste aula={a} aoTerminar={() => setPretestou(true)} />}
+      {abriu && !pretestou && <PreTeste aula={a} aoTerminar={() => { setPretestou(true); requestAnimationFrame(() => document.querySelector('.partes-nav')?.scrollIntoView()); }} />}
 
       {abriu && pretestou && (
         <>
+          <Partes seguir chave={`aula:${a.id}`} rotulo="Passos da aula" partes={[
+        { id: 'contexto', nome: 'Contexto', conteudo: <>
           <LinhaDaArea aula={a} />
           <section aria-labelledby="vida">
             <h2 id="vida" className="titulo-secao">{a.tema ? "O contexto" : "Quem foi e em que mundo viveu"}</h2>
@@ -191,27 +196,43 @@ export function AulaTela({ id }: { id: string }) {
             ))}
           </section>
 
+          {marcos.some((m) => m.aulas.includes(a.id)) && (
+            <section aria-labelledby="marcos-aula">
+              <h2 id="marcos-aula" className="titulo-secao">Momentos da história ligados a esta aula</h2>
+              <ListaMarcos lista={marcos.filter((m) => m.aulas.includes(a.id))} />
+            </section>
+          )}
+
+</> },
+        ...(a.comparacao ? [{ id: 'comparar', nome: 'Antes e depois', conteudo: <AntesEDepois aula={a} linhas={a.comparacao} /> }] : []),
+        ...(a.linha ? [{ id: 'fatos', nome: 'Fatos', conteudo: <LinhaDosFatos aula={a} fatos={a.linha} /> }] : []),
+        { id: 'ideias', nome: 'Ideias', conteudo: <>
           <section aria-labelledby="ideias">
             <h2 id="ideias" className="titulo-secao">Ideias centrais</h2>
-            <MapaAula aula={a} />
-            <div className="conceitos-aula">
-              {a.conceitos.map((c, i) => (
-                <div key={c.nome} className="painel conceito-aula">
-                  <h3>{c.nome}</h3>
-                  <p className="texto-leitura">{c.explicacao}</p>
-                  <p className="exemplo"><strong>Exemplo:</strong> {c.exemplo}</p>
-                  {c.selo && (
-                    <p className="nota-selo">
-                      <Selo selo={c.selo} /> <span>{c.seloNota}</span>
-                    </p>
-                  )}
-                  <PorQue aula={a} indice={i} conceito={c.nome} />
-                </div>
-              ))}
-            </div>
+            {esquemas[a.id] ? <EsquemasDaAula id={a.id} /> : <MapaAula aula={a} />}
+            <Capitulos
+              numerar
+              itens={a.conceitos.map((c, i) => ({
+                id: c.nome,
+                titulo: c.nome,
+                conteudo: (
+                  <>
+                    <p className="texto-leitura">{c.explicacao}</p>
+                    <p className="exemplo"><strong>Exemplo:</strong> {c.exemplo}</p>
+                    {c.selo && (
+                      <p className="nota-selo">
+                        <Selo selo={c.selo} /> <span>{c.seloNota}</span>
+                      </p>
+                    )}
+                    <PorQue aula={a} indice={i} conceito={c.nome} />
+                  </>
+                ),
+              }))}
+            />
             {a.conceitos.some((c) => c.selo) && <LegendaSelos />}
           </section>
-
+</> },
+        { id: 'argumento', nome: 'Argumento', conteudo: <>
           <section className="painel" aria-labelledby="argumento">
             <span className="sobretitulo">Argumento passo a passo</span>
             <h2 id="argumento" className="titulo-secao">{a.argumento.titulo}</h2>
@@ -223,6 +244,9 @@ export function AulaTela({ id }: { id: string }) {
             <p className="nota-lateral">Fonte: {a.argumento.fonte}</p>
           </section>
 
+</> },
+        ...(a.leituras ? [{ id: 'leituras', nome: 'Leituras', conteudo: <LeiturasEmDisputa aula={a} leituras={a.leituras} /> }] : []),
+        { id: 'criticas', nome: a.tema ? 'Debates' : 'Críticas', conteudo: <>
           <section aria-labelledby="criticas">
             <h2 id="criticas" className="titulo-secao">{a.tema ? "Debates e cuidados" : "Críticas que recebeu"}</h2>
             {a.criticas.map((c) => (
@@ -232,13 +256,6 @@ export function AulaTela({ id }: { id: string }) {
             ))}
           </section>
 
-          {marcos.some((m) => m.aulas.includes(a.id)) && (
-            <section aria-labelledby="marcos-aula">
-              <h2 id="marcos-aula" className="titulo-secao">Momentos da história ligados a esta aula</h2>
-              <ListaMarcos lista={marcos.filter((m) => m.aulas.includes(a.id))} />
-            </section>
-          )}
-
           <section className="painel painel-faixa">
             <span className="sobretitulo">{a.tema ? "Para a sua vida" : "Ligação com o Rascunho"}</span>
             <p className="texto-leitura">{a.ligacao}</p>
@@ -247,7 +264,10 @@ export function AulaTela({ id }: { id: string }) {
               {area && <a href={`#/biblioteca/${area.id}`}>Ver a escada de leituras</a>}
             </p>
           </section>
+          {a.ver && <VerTambem links={a.ver} />}
 
+</> },
+        { id: 'lembrar', nome: 'Lembrar', conteudo: <>
           <section aria-labelledby="cartoes-aula">
             <h2 id="cartoes-aula" className="titulo-secao">Lembrar sem olhar</h2>
             <SessaoCartoes
@@ -280,6 +300,8 @@ export function AulaTela({ id }: { id: string }) {
               }
             />
           </section>
+</> },
+      ]} />
         </>
       )}
 

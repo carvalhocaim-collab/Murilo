@@ -1,0 +1,986 @@
+{
+  "marx": {
+    "passos": [
+      {
+        "conceito": "Materialismo histórico",
+        "pergunta": "O que Marx quer dizer com a ideia de que a base material sustenta leis, Estado, religião e ideias?",
+        "esperadas": [
+          "O modo como a sociedade fabrica a vida material é a base",
+          "Sobre ela se erguem as instituições e as ideias",
+          "A história muda quando essa base entra em conflito consigo mesma"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que materialismo quer dizer amor ao dinheiro",
+            "correcao": "Aqui material se refere às condições de vida e de trabalho, não a ganância."
+          },
+          {
+            "erro": "Dizer que para Marx as ideias não têm efeito nenhum",
+            "correcao": "Elas têm papel, mas são condicionadas pela base. O quanto isso determina é um debate antigo."
+          }
+        ],
+        "palavra": "produz"
+      },
+      {
+        "conceito": "Luta de classes",
+        "pergunta": "O que separa burguesia e proletariado para Marx? É só quanto cada um ganha?",
+        "esperadas": [
+          "Não é a renda, e sim a posição na produção",
+          "A burguesia é dona de fábricas, terras e máquinas",
+          "O proletariado só tem a força de trabalho para vender"
+        ],
+        "erros": [
+          {
+            "erro": "Definir classe só por renda",
+            "correcao": "Um trabalhador bem pago continua vendendo sua força de trabalho; a divisão de Marx é pela propriedade."
+          }
+        ],
+        "palavra": "meios de produção"
+      },
+      {
+        "conceito": "Mais-valia",
+        "pergunta": "De onde vem o lucro segundo a teoria da mais-valia? Explique com uma jornada de trabalho.",
+        "esperadas": [
+          "Em parte da jornada, o trabalhador já produz o valor do seu salário",
+          "No resto, produz valor que fica com o capitalista",
+          "Essa diferença é a mais-valia"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a mais-valia é um roubo fora da regra ou um preço enganoso",
+            "correcao": "Para Marx ela ocorre mesmo quando o salário é pago pelo valor combinado, sem trapaça."
+          },
+          {
+            "erro": "Confundir mais-valia absoluta e relativa",
+            "correcao": "A absoluta cresce esticando a jornada; a relativa, aumentando a produtividade."
+          }
+        ],
+        "palavra": "não pago"
+      },
+      {
+        "conceito": "Alienação",
+        "pergunta": "De que o trabalhador fica alienado, segundo Marx? Cite pelo menos duas coisas.",
+        "esperadas": [
+          "Do produto, que pertence a outro",
+          "Do próprio ato de trabalhar, que vira só meio de sobreviver",
+          "Das outras pessoas e da sua capacidade criativa"
+        ],
+        "erros": [
+          {
+            "erro": "Usar alienado como \"desinformado\"",
+            "correcao": "No sentido de Marx, é a perda de controle sobre o próprio trabalho e o que ele produz."
+          }
+        ],
+        "palavra": "se separa"
+      },
+      {
+        "conceito": "Ideologia e fetichismo da mercadoria",
+        "pergunta": "O que é o fetichismo da mercadoria? Use um tênis como exemplo.",
+        "esperadas": [
+          "A mercadoria parece ter valor por si mesma",
+          "Somem de vista as relações de trabalho que a produziram",
+          "No tênis, vemos o preço e não quem costurou nem em que condições"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que fetichismo aqui é gostar demais de comprar",
+            "correcao": "Não é sobre consumismo, e sim sobre ocultar as relações sociais por trás do valor."
+          }
+        ],
+        "palavra": "esconde"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma costureira recebe R$ 80 por dia e as peças que faz rendem à empresa R$ 200, já descontados tecido e máquinas. Explique o caso com Marx e depois com a crítica de Böhm-Bawerk.",
+      "esperadas": [
+        "Marx: ela gera mais valor do que recebe; os R$ 120 são mais-valia",
+        "Crítica: o valor vem da utilidade e da escassez para quem compra, não do trabalho",
+        "Reconhece que há debate, sem tratar uma teoria como fato"
+      ]
+    }
+  },
+  "durkheim": {
+    "passos": [
+      {
+        "conceito": "Fato social",
+        "pergunta": "O que faz de algo um fato social? Teste a sua resposta com a língua que você fala.",
+        "esperadas": [
+          "É exterior: já existia antes de você",
+          "É geral na sociedade",
+          "Pressiona: há custo em ignorá-lo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que qualquer coisa que muita gente faz é fato social",
+            "correcao": "Todo mundo dorme, mas isso é biológico. É preciso ser exterior e exercer pressão social."
+          }
+        ],
+        "palavra": "coerção"
+      },
+      {
+        "conceito": "Solidariedade mecânica e orgânica",
+        "pergunta": "Qual é a diferença entre solidariedade mecânica e orgânica?",
+        "esperadas": [
+          "Mecânica: união pela semelhança, com crenças e vidas parecidas",
+          "Orgânica: união pela diferença, porque a divisão do trabalho faz cada um precisar dos outros"
+        ],
+        "erros": [
+          {
+            "erro": "Trocar as duas",
+            "correcao": "Mecânica é a das sociedades mais simples; orgânica lembra os órgãos de um corpo, diferentes e interligados."
+          },
+          {
+            "erro": "Entender solidariedade como caridade",
+            "correcao": "Aqui a palavra quer dizer o que mantém a sociedade unida."
+          }
+        ],
+        "palavra": "dependência"
+      },
+      {
+        "conceito": "Consciência coletiva",
+        "pergunta": "O que é a consciência coletiva, e em que tipo de sociedade ela é mais forte?",
+        "esperadas": [
+          "Conjunto de ideias e sentimentos comuns à média dos membros",
+          "É mais forte onde há solidariedade mecânica"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é uma mente que paira sobre as pessoas",
+            "correcao": "É o que os membros compartilham; a indignação geral diante de um crime a torna visível."
+          }
+        ],
+        "palavra": "crenças"
+      },
+      {
+        "conceito": "Anomia",
+        "pergunta": "O que é anomia, e por que até enriquecer de repente pode causá-la?",
+        "esperadas": [
+          "Falta ou enfraquecimento das regras que regulam desejos e condutas",
+          "É comum em mudanças rápidas",
+          "O enriquecimento súbito também desorganiza as expectativas e deixa os desejos sem limite"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que anomia é só crime ou bagunça",
+            "correcao": "É um estado da sociedade, em que as referências para agir se enfraquecem."
+          }
+        ],
+        "palavra": "normas"
+      },
+      {
+        "conceito": "Os tipos de suicídio",
+        "pergunta": "Que duas dimensões da vida social Durkheim usa para explicar por que as taxas variam entre grupos?",
+        "esperadas": [
+          "O quanto as pessoas estão ligadas ao grupo",
+          "O quanto as regras do grupo regulam a vida",
+          "Falta ou excesso de cada uma gera um tipo diferente"
+        ],
+        "erros": [
+          {
+            "erro": "Usar a teoria para explicar por que uma pessoa específica se matou",
+            "correcao": "Durkheim explica taxas de grupos. Um caso individual tem muitas causas e pede cuidado, não um rótulo."
+          },
+          {
+            "erro": "Tomar os dados dele como neutros",
+            "correcao": "Jack Douglas mostrou que a classificação das mortes variava conforme médicos, famílias e religião."
+          }
+        ],
+        "palavra": "integração"
+      }
+    ],
+    "pratica": {
+      "pergunta": "A evasão escolar é muito maior em alguns bairros que em outros, ano após ano. Como Durkheim explicaria isso, e o que Weber acrescentaria?",
+      "esperadas": [
+        "A regularidade entre grupos indica fato social, não só escolha de cada um",
+        "Procura causas sociais, como integração e normas",
+        "Weber: compreender o sentido que os próprios jovens dão a sair da escola"
+      ]
+    }
+  },
+  "weber": {
+    "passos": [
+      {
+        "conceito": "Ação social e sociologia compreensiva",
+        "pergunta": "Quais são os quatro tipos de ação social de Weber? Dê um exemplo de pelo menos dois.",
+        "esperadas": [
+          "Racional com relação a fins e racional com relação a valores",
+          "Afetiva e tradicional",
+          "Exemplos: estudar para passar (fins), não colar por princípio (valores)"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que agir por valor é irracional",
+            "correcao": "Weber a considera racional: a pessoa segue um princípio de forma consciente, mesmo com custo."
+          }
+        ],
+        "palavra": "sentido"
+      },
+      {
+        "conceito": "Tipo ideal",
+        "pergunta": "Um \"tipo ideal\" é um modelo a ser seguido? Explique para que ele serve.",
+        "esperadas": [
+          "Não: \"ideal\" aqui não quer dizer bom",
+          "É um modelo que exagera traços essenciais de um fenômeno",
+          "Serve de medida diante dos casos reais, que nunca são idênticos a ele"
+        ],
+        "erros": [
+          {
+            "erro": "Procurar um caso real que seja exatamente o tipo ideal",
+            "correcao": "Nenhum caso é; o interesse está em medir a distância."
+          }
+        ],
+        "palavra": "comparar"
+      },
+      {
+        "conceito": "Os três tipos de dominação legítima",
+        "pergunta": "Quais são os três tipos de dominação legítima, e em que se apoia cada um?",
+        "esperadas": [
+          "Tradicional: no costume",
+          "A segunda: na devoção a qualidades extraordinárias de alguém",
+          "Racional-legal: em regras impessoais e leis"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que legítima quer dizer justa",
+            "correcao": "Quer dizer que é aceita por quem obedece; Weber descreve, não aprova."
+          }
+        ],
+        "palavra": "carismática"
+      },
+      {
+        "conceito": "Ética protestante e espírito do capitalismo",
+        "pergunta": "Como o calvinismo teria favorecido o espírito do capitalismo, segundo Weber?",
+        "esperadas": [
+          "Trabalho metódico e sucesso eram vistos como sinal da graça de Deus",
+          "O luxo era condenado",
+          "Trabalhar muito e não gastar leva a poupar e reinvestir"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que para Weber o protestantismo criou o capitalismo sozinho",
+            "correcao": "Ele fala de uma afinidade que favoreceu o espírito do capitalismo moderno, entre outras causas."
+          }
+        ],
+        "palavra": "salvação"
+      },
+      {
+        "conceito": "Desencantamento do mundo e jaula de aço",
+        "pergunta": "O que são o desencantamento do mundo e a \"jaula de aço\"?",
+        "esperadas": [
+          "Desencantamento: explicações mágicas e religiosas dão lugar à técnica e à ciência",
+          "A racionalização traz eficiência",
+          "Jaula de aço: as pessoas ficam presas a regras e metas sem sentido próprio"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que desencantamento é tristeza ou decepção",
+            "correcao": "É a perda da explicação mágica do mundo, não um estado de humor."
+          }
+        ],
+        "palavra": "cálculo"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Pense numa pessoa a quem você obedece ou já obedeceu (chefe, professor, líder religioso). Que tipo de dominação há ali? Por que o caso real mistura tipos?",
+      "esperadas": [
+        "Aponta a base da obediência: costume, qualidades pessoais ou regra",
+        "Mostra mais de um tipo no mesmo caso",
+        "Explica que são tipos ideais, que não aparecem puros"
+      ]
+    }
+  },
+  "mills": {
+    "passos": [
+      {
+        "conceito": "Imaginação sociológica",
+        "pergunta": "O que alguém com imaginação sociológica consegue enxergar?",
+        "esperadas": [
+          "Liga a própria vida à história e à estrutura da sociedade",
+          "Vê forças maiores atuando no que parece só pessoal"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é criatividade ou fantasia",
+            "correcao": "É uma capacidade de análise: relacionar o caso com o contexto social."
+          }
+        ],
+        "palavra": "biografia"
+      },
+      {
+        "conceito": "Inquietações pessoais e questões públicas",
+        "pergunta": "Quando o desemprego é uma inquietação pessoal, e quando é uma questão pública?",
+        "esperadas": [
+          "Pessoal: um caso isolado, no mundo imediato de alguém",
+          "Pública: milhões de casos, ligados às instituições e à economia",
+          "Muitos problemas vividos sozinhos são questões públicas"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que nada mais é responsabilidade da pessoa",
+            "correcao": "Mills liga as duas coisas; apagar a escolha individual é o exagero oposto."
+          }
+        ],
+        "palavra": "estrutura"
+      },
+      {
+        "conceito": "Elite do poder",
+        "pergunta": "Quem formava a elite do poder nos EUA dos anos 1950, segundo Mills?",
+        "esperadas": [
+          "Os dirigentes das grandes empresas, das forças armadas e do governo",
+          "Um círculo pequeno, que circulava entre os três setores"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar uma conspiração secreta",
+            "correcao": "Mills descreve posições e trajetórias que se cruzam, não um plano oculto. Robert Dahl discordava e via poder mais disperso."
+          }
+        ],
+        "palavra": "cúpulas"
+      },
+      {
+        "conceito": "Artesanato intelectual",
+        "pergunta": "Que hábito Mills recomenda no \"artesanato intelectual\", e para que serve?",
+        "esperadas": [
+          "Manter anotações pessoais de ideias, leituras e experiências",
+          "Usar a própria vida como material de reflexão e pesquisa"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a experiência pessoal basta como prova",
+            "correcao": "Ela dá perguntas e pistas; depois é preciso confrontar com dados e leituras."
+          }
+        ],
+        "palavra": "arquivo"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma dificuldade sua ou de alguém próximo. Descreva-a como inquietação pessoal e depois como possível questão pública. Que dado mostraria que ela é mesmo pública?",
+      "esperadas": [
+        "Descreve nos dois níveis",
+        "Liga a uma instituição ou mudança social",
+        "Propõe um dado, como quantas pessoas ou que grupos são atingidos"
+      ]
+    }
+  },
+  "goffman": {
+    "passos": [
+      {
+        "conceito": "Representação e dramaturgia",
+        "pergunta": "Por que Goffman compara a vida social a um teatro?",
+        "esperadas": [
+          "Em cada situação representamos um papel",
+          "Tentamos controlar a imagem que os outros formam de nós"
+        ],
+        "erros": [
+          {
+            "erro": "Entender que todos são falsos ou mentem",
+            "correcao": "Representar é parte normal de qualquer interação, e a pessoa pode acreditar no próprio papel."
+          }
+        ],
+        "palavra": "impressão"
+      },
+      {
+        "conceito": "Fachada, palco e bastidores",
+        "pergunta": "O que são fachada, palco e bastidores? Use um restaurante como exemplo.",
+        "esperadas": [
+          "Fachada: cenário, aparência e maneiras usados na representação",
+          "Palco: onde o papel é mantido, como no salão",
+          "Bastidores: onde se relaxa e se prepara a cena"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o \"eu verdadeiro\" só existe nos bastidores",
+            "correcao": "Nos bastidores também há papéis, por exemplo entre colegas."
+          }
+        ],
+        "palavra": "cozinha"
+      },
+      {
+        "conceito": "Instituição total",
+        "pergunta": "O que caracteriza uma instituição total, e o que acontece com o \"eu\" de quem entra?",
+        "esperadas": [
+          "Todas as partes da vida ocorrem no mesmo lugar, separado da sociedade",
+          "Tudo segue regras rígidas e um só comando",
+          "A pessoa perde objetos, roupa, nome e rotina próprios (mortificação do eu)"
+        ],
+        "erros": [
+          {
+            "erro": "Chamar qualquer escola ou empresa de instituição total",
+            "correcao": "Quem volta para casa no fim do dia não vive ali todas as dimensões da vida; o internato, sim."
+          }
+        ],
+        "palavra": "autoridade única"
+      },
+      {
+        "conceito": "Estigma",
+        "pergunta": "O que é estigma, e o que a pessoa estigmatizada aprende a fazer?",
+        "esperadas": [
+          "Marca que reduz a pessoa aos olhos dos outros",
+          "Ela aprende a controlar a informação sobre si para evitar rejeição"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o estigma está na característica em si",
+            "correcao": "Ele nasce da relação: a mesma característica pode ser marcada num lugar e não em outro."
+          }
+        ],
+        "palavra": "desacredita"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Analise um perfil de rede social (o seu, se quiser) com palco, bastidores e fachada. O que Gouldner diria que falta nessa análise?",
+      "esperadas": [
+        "Identifica o que é mostrado e o que fica escondido",
+        "Usa pelo menos dois conceitos corretamente",
+        "Gouldner: falta poder, classe e economia, que definem quem precisa representar para quem"
+      ]
+    }
+  },
+  "bourdieu": {
+    "passos": [
+      {
+        "conceito": "Habitus",
+        "pergunta": "O que é habitus, e por que ele parece natural se foi aprendido?",
+        "esperadas": [
+          "Disposições duráveis de pensar, falar e agir",
+          "Vêm da posição social, sobretudo na infância",
+          "Viram parte do corpo e do jeito, um \"sentido do jogo\", sem pensar"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir habitus com hábito ou rotina",
+            "correcao": "É mais amplo: um modo de perceber e agir que gera muitas condutas."
+          }
+        ],
+        "palavra": "incorpora"
+      },
+      {
+        "conceito": "Os capitais",
+        "pergunta": "Quais são os quatro capitais de Bourdieu? Dê um exemplo de capital cultural.",
+        "esperadas": [
+          "Econômico: dinheiro e bens",
+          "Cultural: diplomas, conhecimentos, gostos legitimados, como livros em casa",
+          "Social: rede de contatos",
+          "Simbólico: reconhecimento"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que capital cultural é só ter diploma",
+            "correcao": "Inclui linguagem, referências e gostos que a escola e a sociedade valorizam."
+          }
+        ],
+        "palavra": "prestígio"
+      },
+      {
+        "conceito": "Campo",
+        "pergunta": "O que é um campo para Bourdieu? Compare o que vale em dois campos.",
+        "esperadas": [
+          "Espaço social com disputas por um tipo de capital",
+          "Cada um valoriza coisas diferentes: publicações na ciência, títulos no futebol"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que campo é só um setor ou profissão",
+            "correcao": "O essencial é a disputa por posições e pelo que ali tem valor."
+          }
+        ],
+        "palavra": "regras próprias"
+      },
+      {
+        "conceito": "Reprodução escolar",
+        "pergunta": "Como a escola transforma desigualdade social em diferença de desempenho?",
+        "esperadas": [
+          "Cobra uma cultura que as classes altas já trazem de casa",
+          "Avalia todos como se partissem do mesmo ponto",
+          "Atribui o resultado a talento ou esforço individual, e a desigualdade parece justa"
+        ],
+        "erros": [
+          {
+            "erro": "Entender que os professores fazem isso de propósito",
+            "correcao": "O mecanismo funciona sem ninguém planejar."
+          },
+          {
+            "erro": "Concluir que ninguém de origem popular consegue subir",
+            "correcao": "É uma tendência; há exceções, como o próprio Bourdieu."
+          }
+        ],
+        "palavra": "dom"
+      },
+      {
+        "conceito": "Violência simbólica",
+        "pergunta": "O que é violência simbólica? Dê um exemplo com sotaques.",
+        "esperadas": [
+          "Imposição de significados e hierarquias",
+          "Os próprios dominados aceitam como corretos, sem ver que são arbitrários",
+          "Exemplo: achar o próprio sotaque \"errado\" e o da capital \"certo\""
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com xingamento ou ofensa verbal",
+            "correcao": "A ofensa é percebida como agressão; aqui a hierarquia é aceita como natural."
+          }
+        ],
+        "palavra": "legítimos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "\"Na redação do ENEM vence quem se esforça mais.\" Analise a frase com Bourdieu e depois aponte um limite dessa análise.",
+      "esperadas": [
+        "Quem cresceu com a norma culta em casa parte com vantagem (capital cultural)",
+        "Chamar isso só de esforço esconde a desigualdade",
+        "Limite: a teoria explica mal a mudança e a mobilidade; esforço e ensino também contam"
+      ]
+    }
+  },
+  "florestan": {
+    "passos": [
+      {
+        "conceito": "Abolição sem integração",
+        "pergunta": "O que faltou na abolição de 1888, segundo Florestan, e quem foi preferido como trabalhador livre?",
+        "esperadas": [
+          "Faltou terra, escola, reparação e política de emprego para os libertos",
+          "Imigrantes europeus foram preferidos",
+          "A população negra foi empurrada para trabalhos instáveis"
+        ],
+        "erros": [
+          {
+            "erro": "Atribuir a exclusão à falta de preparo dos libertos",
+            "correcao": "Florestan mostra que ela foi produzida pelas condições e escolhas da sociedade."
+          }
+        ],
+        "palavra": "indenização"
+      },
+      {
+        "conceito": "Mito da democracia racial",
+        "pergunta": "Por que Florestan chama a democracia racial de mito?",
+        "esperadas": [
+          "Diz que o Brasil não teria racismo por causa da mistura",
+          "Isso encobre desigualdades reais entre brancos e negros",
+          "Dificulta combatê-las, porque nega que existam"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que mito quer dizer que não houve mistura",
+            "correcao": "A miscigenação é um fato; o mito é concluir dela que há igualdade."
+          }
+        ],
+        "palavra": "esconde"
+      },
+      {
+        "conceito": "Preconceito de “ter preconceito”",
+        "pergunta": "O que quer dizer \"preconceito de ter preconceito\"?",
+        "esperadas": [
+          "As pessoas condenam o racismo quando falam dele",
+          "No cotidiano, ele continua a ser praticado",
+          "Existe, mas não se admite"
+        ],
+        "erros": [
+          {
+            "erro": "Entender como preconceito contra pessoas preconceituosas",
+            "correcao": "É a vergonha de admitir o próprio preconceito, sem abandoná-lo."
+          }
+        ],
+        "palavra": "em público"
+      },
+      {
+        "conceito": "Revolução burguesa e capitalismo dependente",
+        "pergunta": "Como foi a revolução burguesa no Brasil, segundo Florestan?",
+        "esperadas": [
+          "Conduzida pelas elites, de forma conservadora",
+          "Sem incluir as massas",
+          "Dependente do capital externo: mudou a economia sem democratizar a sociedade"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar algo parecido com a Revolução Francesa",
+            "correcao": "Aqui não houve ruptura popular; foi uma modernização controlada."
+          }
+        ],
+        "palavra": "por cima"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Se a economia crescer bastante, a desigualdade racial some sozinha? Responda com Florestan e com a crítica de Hasenbalg.",
+      "esperadas": [
+        "Florestan: a desigualdade foi produzida e mantida depois da abolição, não é resto natural",
+        "Hasenbalg: ela se reproduz dentro da própria sociedade moderna, não só como herança",
+        "Conclui que crescer não basta e que são precisas políticas ou outras mudanças"
+      ]
+    }
+  },
+  "desigualdade": {
+    "passos": [
+      {
+        "conceito": "Estratificação",
+        "pergunta": "O que é estratificação social, e que critérios podem ser usados para medi-la?",
+        "esperadas": [
+          "Divisão da sociedade em grupos com acesso desigual a recursos",
+          "Critérios: renda, escolaridade, ocupação, poder, prestígio"
+        ],
+        "erros": [
+          {
+            "erro": "Reduzir a estratificação a dinheiro",
+            "correcao": "Educação, poder e prestígio também separam as pessoas."
+          }
+        ],
+        "palavra": "camadas"
+      },
+      {
+        "conceito": "Mobilidade social",
+        "pergunta": "O que é mobilidade social, e por que ela é baixa no Brasil?",
+        "esperadas": [
+          "Mudar de posição ao longo da vida ou entre gerações",
+          "Aqui a família em que se nasce pesa muito",
+          "Exemplo: filhos de pais sem escolaridade têm menos chance de concluir a faculdade"
+        ],
+        "erros": [
+          {
+            "erro": "Usar um caso de sucesso como prova de que todos conseguem",
+            "correcao": "Casos existem, mas a medida é a chance de cada grupo."
+          }
+        ],
+        "palavra": "origem"
+      },
+      {
+        "conceito": "Racismo estrutural",
+        "pergunta": "O que o racismo estrutural acrescenta à ideia de racismo como atitude de pessoas ruins?",
+        "esperadas": [
+          "Está também em regras, organizações e práticas",
+          "Produz desvantagem mesmo sem intenção",
+          "Exemplo: abordagens policiais mais frequentes em jovens negros"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que, se é estrutural, ninguém tem responsabilidade",
+            "correcao": "As estruturas são mantidas e mudadas por pessoas; atos individuais continuam a contar."
+          }
+        ],
+        "palavra": "instituições"
+      },
+      {
+        "conceito": "Políticas de ação afirmativa",
+        "pergunta": "O que são ações afirmativas, e que desigualdade a Lei de Cotas tenta corrigir?",
+        "esperadas": [
+          "Medidas que reservam vagas ou dão apoio a certos grupos",
+          "A lei de 2012 trata do acesso às universidades federais",
+          "Buscam reduzir desvantagens acumuladas"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que as cotas são só raciais",
+            "correcao": "A Lei de Cotas reserva vagas para quem estudou em escola pública, com critérios de renda e de raça."
+          }
+        ],
+        "palavra": "historicamente excluídos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "\"Basta se esforçar para subir na vida.\" Escreva uma resposta justa a quem diz isso: o que há de certo e o que os dados de desigualdade mostram.",
+      "esperadas": [
+        "Reconhece que o esforço conta",
+        "Mostra que os pontos de partida são diferentes (família, escola, contatos)",
+        "Usa o peso da origem ou a diferença por cor mesmo com escolaridade igual"
+      ]
+    }
+  },
+  "mundo-do-trabalho": {
+    "passos": [
+      {
+        "conceito": "Taylorismo-fordismo",
+        "pergunta": "O que Taylor e Ford, cada um, trouxeram para a organização do trabalho?",
+        "esperadas": [
+          "Taylor: dividir em tarefas simples e cronometradas",
+          "Ford: juntou isso à produção em série na esteira",
+          "Resultado: produção em massa e trabalho repetitivo"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar taylorismo e fordismo como a mesma coisa",
+            "correcao": "Taylor organiza o tempo e as tarefas; Ford as combina com a esteira e a produção em massa."
+          }
+        ],
+        "palavra": "linha de montagem"
+      },
+      {
+        "conceito": "Toyotismo",
+        "pergunta": "Em que o toyotismo se diferencia do fordismo?",
+        "esperadas": [
+          "Estoque mínimo: produz conforme o pedido (just in time)",
+          "Trabalhador polivalente, com várias funções",
+          "Qualidade controlada em equipe"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o toyotismo acabou com a pressão sobre o trabalhador",
+            "correcao": "Ele mudou a forma: mais funções e metas, junto com terceirização e flexibilização."
+          }
+        ],
+        "palavra": "sob demanda"
+      },
+      {
+        "conceito": "Alienação",
+        "pergunta": "O que Marx chama de trabalho alienado? Dê um exemplo de hoje.",
+        "esperadas": [
+          "O trabalhador não decide o que produz nem como",
+          "Sente-se estranho ao próprio trabalho",
+          "Dá um exemplo atual, como cumprir parte de um processo que nunca vê completo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que alienado é quem não gosta do emprego",
+            "correcao": "A pessoa pode até gostar; a questão é não mandar no próprio trabalho nem no produto."
+          }
+        ],
+        "palavra": "controla"
+      },
+      {
+        "conceito": "Precarização e uberização",
+        "pergunta": "O que é uberização, e o que passa da empresa para o trabalhador?",
+        "esperadas": [
+          "Trabalho por demanda, sem vínculo, com renda instável",
+          "Quem trabalha assume custos e perigos: moto, acidente, doença",
+          "Sem férias nem auxílio"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que flexibilidade de horário é o mesmo que autonomia",
+            "correcao": "O algoritmo pode definir preços, rotas e punições."
+          }
+        ],
+        "palavra": "riscos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um entregador diz que prefere o aplicativo a um emprego com carteira. Explique as razões dele e os riscos, sem tratá-lo como enganado.",
+      "esperadas": [
+        "Razões: horário flexível, renda imediata, falta de empregos melhores",
+        "Riscos: renda instável, sem proteção em acidente ou doença",
+        "Indica o debate: como proteger sem acabar com o formato"
+      ]
+    }
+  },
+  "cultura": {
+    "passos": [
+      {
+        "conceito": "Etnocentrismo",
+        "pergunta": "O que é etnocentrismo? Dê um exemplo que você já viu.",
+        "esperadas": [
+          "Julgar outra cultura usando a sua como medida certa ou superior",
+          "Dá um exemplo, como chamar a religião de outro povo de primitiva"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só os europeus são etnocêntricos",
+            "correcao": "Qualquer grupo pode ser. O dos europeus teve efeito maior porque veio com o poder colonial."
+          }
+        ],
+        "palavra": "a própria"
+      },
+      {
+        "conceito": "Relativismo cultural",
+        "pergunta": "O que o relativismo cultural pede que a gente faça antes de julgar um costume?",
+        "esperadas": [
+          "Entender o costume dentro da cultura em que ele existe",
+          "Buscar o sentido que ele tem para aquele povo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que relativismo é aprovar tudo",
+            "correcao": "Compreender vem antes de julgar, mas não proíbe criticar violências."
+          }
+        ],
+        "palavra": "contexto"
+      },
+      {
+        "conceito": "Indústria cultural",
+        "pergunta": "O que Adorno e Horkheimer chamam de indústria cultural?",
+        "esperadas": [
+          "Cultura feita em série e padronizada",
+          "Feita para vender e entreter"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com cultura popular",
+            "correcao": "Eles criaram o termo para separar o que vem do povo do que é produzido para o povo consumir."
+          }
+        ],
+        "palavra": "mercadoria"
+      },
+      {
+        "conceito": "Diversidade e identidade",
+        "pergunta": "Por que falar em \"cultura brasileira pura\" é um erro?",
+        "esperadas": [
+          "Culturas mudam e trocam influências",
+          "No Brasil, matrizes indígenas, africanas e europeias formaram práticas novas",
+          "Exemplos: samba, capoeira"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que a mistura foi sempre harmoniosa",
+            "correcao": "Ela aconteceu também com escravidão e violência; o samba e a capoeira já foram perseguidos."
+          }
+        ],
+        "palavra": "se misturam"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma música muito tocada hoje. Analise-a como produto da indústria cultural e depois mostre o que os críticos de Adorno diriam sobre quem a escuta.",
+      "esperadas": [
+        "Aponta traços de fórmula, padronização ou venda",
+        "Críticos: o público reinterpreta o que consome",
+        "Reconhece que a cultura de massa também pode criar arte e resistência"
+      ]
+    }
+  },
+  "cidadania-movimentos": {
+    "passos": [
+      {
+        "conceito": "Direitos civis, políticos e sociais",
+        "pergunta": "Quais são os três tipos de direito da cidadania segundo Marshall? Dê um exemplo de cada.",
+        "esperadas": [
+          "Civis: liberdade de expressão, propriedade",
+          "Políticos: votar e ser votado",
+          "Sociais: saúde, educação, previdência"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a ordem de Marshall vale para todo país",
+            "correcao": "Ele descreve a Inglaterra; no Brasil, os sociais vieram antes de os políticos e civis serem estáveis."
+          }
+        ],
+        "palavra": "SUS"
+      },
+      {
+        "conceito": "Estadania",
+        "pergunta": "O que José Murilo de Carvalho chama de estadania?",
+        "esperadas": [
+          "Cidadania que vem do Estado",
+          "E não da organização dos próprios cidadãos",
+          "Exemplo: direitos trabalhistas \"concedidos\" por Vargas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela significa que não houve lutas no Brasil",
+            "correcao": "Houve; o termo fala do modo como a relação com o Estado se formou."
+          }
+        ],
+        "palavra": "de cima"
+      },
+      {
+        "conceito": "Movimentos sociais",
+        "pergunta": "O que faz de um grupo de pessoas um movimento social?",
+        "esperadas": [
+          "Ação organizada em conjunto",
+          "Identidade e objetivos comuns",
+          "Busca mudar leis, costumes ou distribuição de recursos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que qualquer aglomeração ou protesto isolado é movimento social",
+            "correcao": "É preciso organização e objetivo comum que dure no tempo."
+          }
+        ],
+        "palavra": "coletivas"
+      },
+      {
+        "conceito": "Constituição Cidadã",
+        "pergunta": "Por que a Constituição de 1988 é chamada de Cidadã?",
+        "esperadas": [
+          "Ampliou direitos civis, políticos e sociais",
+          "Movimentos sociais atuaram na sua escrita",
+          "Exemplos: SUS e terras indígenas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que, por estar escrito, o direito já está garantido",
+            "correcao": "A lei precisa ser cumprida na prática, e isso também depende de pressão."
+          }
+        ],
+        "palavra": "participação"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um direito que você usa. Diga de que tipo ele é, quem lutou por ele e o que ainda falta para valer na prática.",
+      "esperadas": [
+        "Classifica como civil, político ou social",
+        "Liga a conquista a uma ação coletiva",
+        "Aponta uma distância entre a lei e a prática"
+      ]
+    }
+  },
+  "lelia-gonzalez": {
+    "passos": [
+      {
+        "conceito": "Mito da democracia racial",
+        "pergunta": "Que ideia o mito da democracia racial defende, e o que Lélia Gonzalez responde?",
+        "esperadas": [
+          "Defende que não haveria racismo porque as raças se combinaram",
+          "Ela responde que isso esconde desigualdades reais"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela nega a miscigenação",
+            "correcao": "Ela critica a conclusão tirada disso, de que haveria harmonia e igualdade."
+          }
+        ],
+        "palavra": "mistura"
+      },
+      {
+        "conceito": "Amefricanidade",
+        "pergunta": "O que é amefricanidade, e que exemplo da nossa língua a ilustra?",
+        "esperadas": [
+          "Entender a cultura das Américas a partir das matrizes africanas e indígenas",
+          "E não só da europeia",
+          "Exemplo: o português do Brasil marcado por línguas africanas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o termo só vale para quem é negro",
+            "correcao": "É uma categoria sobre a formação cultural das Américas como um todo."
+          }
+        ],
+        "palavra": "pretuguês"
+      },
+      {
+        "conceito": "Racismo e sexismo juntos",
+        "pergunta": "Por que a situação da mulher negra não se explica juntando \"o que sofre a mulher\" com \"o que sofre o negro\"?",
+        "esperadas": [
+          "Racismo e sexismo se combinam numa opressão específica",
+          "Não é uma simples adição das duas",
+          "Exemplo: a associação histórica ao trabalho doméstico"
+        ],
+        "erros": [
+          {
+            "erro": "Transformar isso numa disputa de quem sofre mais",
+            "correcao": "O ponto é entender uma forma própria de opressão, não fazer um ranking."
+          }
+        ],
+        "palavra": "soma"
+      },
+      {
+        "conceito": "Racismo por denegação",
+        "pergunta": "Como funciona o racismo por denegação? Dê um exemplo de frase.",
+        "esperadas": [
+          "O racismo existe, mas ninguém o admite",
+          "Funciona escondendo a si mesmo",
+          "Exemplo: \"não sou racista, até tenho amigos negros\""
+        ],
+        "erros": [
+          {
+            "erro": "Achar que, se a pessoa não se vê como racista, não há racismo",
+            "correcao": "O que conta são os efeitos e as práticas, não só a intenção declarada."
+          }
+        ],
+        "palavra": "ninguém admite"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Alguém diz: \"o Brasil é misturado, então aqui o problema é só de classe\". Responda com o argumento dos dados e com Lélia Gonzalez.",
+      "esperadas": [
+        "A mistura não impede a hierarquia racial",
+        "Os dados mostram diferença por cor em renda, educação e violência",
+        "Raça tem efeito próprio, além da classe"
+      ]
+    }
+  }
+}

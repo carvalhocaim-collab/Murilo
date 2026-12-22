@@ -1,0 +1,20 @@
+.fatos-aula { gap: 26px; }
+.linha-tempo .fato-aula { gap: 4px; }
+.fato-aula::before {
+  content: ''; position: absolute; left: -24px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--terracota);
+}
+.fato-data { font-weight: 700; font-size: 0.9rem; color: var(--destaque); }
+.fato-aula h3, .antes-depois h3, .grupo-leituras h4 { font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; line-height: 1.2; margin: 0; }
+.antes-depois { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+.antes-depois > li { gap: 8px; }
+.par-numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: auto; }
+.par-numeros p { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.par-numeros strong { font-family: var(--fonte-titulo); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+.par-numeros p:last-child strong { color: var(--destaque); }
+.par-numeros span { font-size: 0.85rem; color: var(--suave); }
+.leituras-aula { display: flex; flex-direction: column; gap: 12px; }
+.grupo-leituras + .grupo-leituras { margin-top: 20px; }
+.pergunta-leituras { font-family: var(--fonte-leitura); font-style: italic; font-size: 1.2rem; margin: 0 0 12px; }
+.grupo-leituras .causas-brasil { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.grupo-leituras .painel { gap: 8px; }
+.limite-leitura { margin: 0; padding-left: 12px; border-left: 3px solid var(--azul); line-height: 1.55; }

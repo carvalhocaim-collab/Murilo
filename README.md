@@ -5,12 +5,15 @@ Aplicativo pessoal de estudo da **Filosofia do Rascunho**: a trilha de 13 módul
 ## O que tem nesta versão (0.1)
 
 - **Início**: revisões do dia, módulo atual e placar honesto (quanto você lembrou nas revisões dos últimos 30 dias).
+- **Menu**: 4 itens fixos (Início, Matérias, Revisões, ENEM) e o “Mais”, em três grupos: Estudar, Vida real e Seu espaço. O Templo fica dentro da Filosofia do Rascunho; o Método, em Ajustes; a coruja do alto da tela abre a assistente, a professora e o Responder. Os endereços antigos continuam valendo.
+- **Páginas em partes**: as páginas longas mostram uma parte por vez (`src/componentes/Dividir.tsx`).
 - **Templo**: as 4 etapas e os 13 módulos, cada um com os 5 níveis (Vocabulário, Mapa, Argumento, Crítica, Autoria).
 - **Lição**: pergunta de abertura → texto-base → explicar de memória → fechamento.
 - **Revisões**: cartões com resposta escrita, agendados pelo FSRS (o algoritmo do Anki), com módulos intercalados.
 - **Exercícios** de cada módulo, guardados como versões datadas.
 - **Biblioteca**: 7 áreas, 46 fichas de pensadores, 100 livros em escada do nível 1 ao 5, plano de 12 meses e diálogos do Rascunho. Marque o que quer ler, está lendo ou leu, e anote cada livro. Cada livro mostra o que ler antes dele.
 - **Aulas**: 53 aulas de pensadores nas 7 áreas, com linha do tempo e cartões que entram nas revisões.
+- **Aula guiada** (`#/guiada/<aula>`): em 91 aulas das 7 matérias, a Coruja explica cada ideia, pergunta e só avança quando o essencial está certo, com ajuda em degraus. Os roteiros (pergunta, ideias esperadas, erros comuns e palavra-chave de cada passo) ficam em `conteudo/guiadas/`, um arquivo por matéria. Uma aula nova só ganha o botão quando o roteiro dela entra ali. **Perguntas escritas pelo Claude, ainda a revisar.**
 - **Mundo**: mapa clicável com 26 países. Cada país tem ficha, geografia, a história em capítulos, linha do tempo, ligações com as áreas e livros do mais fácil ao mais difícil. Mais 74 momentos marcantes da história de cada área. **Ainda a revisar.**
 - **Brasil hoje** (`#/brasil`): os problemas atuais do país, com números, fonte e data, o que é fato e o que está em debate, soluções de lados políticos diferentes (quem defende, evidência, custo e limites) e um espaço para escrever a sua proposta e receber a crítica da Coruja. Por enquanto: pobreza e desigualdade, educação e violência. Os textos ficam em `conteudo/brasil/`; ao atualizar um número, mude também a data em `conferido`. **Ainda a revisar.**
 - **Direitos e leis** (`#/direitos`): 67 leis explicadas em 16 temas, em dois grupos: o que você não pode ou não deve fazer (`"tipo": "dever"`) e o que é seu por direito. Cada lei traz o que diz, por que existe, exemplos, limites, o que fazer e fonte. “Aconteceu comigo” vai da situação à lei. Os textos ficam em `conteudo/direitos/`; ao rever uma lei, mude também a data em `conferido`. Não substitui advogado. **Ainda a revisar.**
@@ -51,6 +54,8 @@ O workflow `android.yml` gera o APK e, na `main`, publica em Releases. Para o An
 - `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
 - `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
 - `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/`, `conteudo/marcos/`, `conteudo/pessoas/` e `conteudo/enem/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
+- `conteudo/aulas/historia/14` a `21`: História do Brasil de 1995 a 2026. Têm campos extras (`linha`, `leituras`, `comparacao`, `fontes`, `conferido`), e `gerar-aulas.mjs` recusa fato ou leitura sem fonte com link. Os fatos foram pesquisados até 22/12/2026 e envelhecem.
+- `conteudo/esquemas/`: os esquemas visuais das aulas, um arquivo por área, com a aula como chave. Os tipos (fluxo, ciclo, camadas, linha, eixo, rede, comparar, quadro e desenho) estão em `src/componentes/Esquema.tsx`. O app lê esses arquivos direto, sem gerar nada; `tests/esquemas.test.ts` confere se cada esquema pertence a uma aula e está completo. Aula nova sem esquema funciona normalmente. **Ainda a revisar.**
 - `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json`, `mundo.json` e `enem.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
 
 ## Desenvolvimento

@@ -267,9 +267,12 @@ export function buscarNoApp(termo: string): { titulo: string; rota: string; tipo
     ...paises.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/pais/${p.id}`, tipo: 'país' })),
     ...pessoasHistoria.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/personagem/${p.id}`, tipo: 'pessoa da história' })),
   ];
-  // Títulos que começam com o termo vêm primeiro (ex.: "Brasil" acha o país antes das aulas que citam o Brasil).
-  const comeca = (x: { titulo: string }) => (normalizar(x.titulo).startsWith(t) ? 0 : 1);
-  return out.map((x, i) => ({ x, i })).sort((a, b) => comeca(a.x) - comeca(b.x) || a.i - b.i).map(({ x }) => x).slice(0, 6);
+  // O título igual ao termo vem primeiro, depois os que começam com ele (ex.: "Brasil" acha o país antes das aulas sobre o Brasil).
+  const ordem = (x: { titulo: string }) => {
+    const titulo = normalizar(x.titulo);
+    return titulo === t ? 0 : titulo.startsWith(t) ? 1 : 2;
+  };
+  return out.map((x, i) => ({ x, i })).sort((a, b) => ordem(a.x) - ordem(b.x) || a.i - b.i).map(({ x }) => x).slice(0, 6);
 }
 
 /** Texto que volta para a Coruja depois de um [[ficha]] ou [[buscar]]. */

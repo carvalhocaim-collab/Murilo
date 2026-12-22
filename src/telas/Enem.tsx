@@ -204,7 +204,7 @@ function Ligacoes({ t }: { t: TemaEnem }) {
       {ms.length > 0 && (
         <>
           <h3 className="titulo-pequeno">Momentos</h3>
-          <p className="ligacoes">{ms.map((m) => <a key={m.id} className="etiqueta etiqueta-area" href={`#/marcos#marco-${m.id}`} onClick={(e) => { e.preventDefault(); location.hash = `#/marcos`; setTimeout(() => document.getElementById(`marco-${m.id}`)?.scrollIntoView(), 150); }}>{m.data} · {m.titulo}</a>)}</p>
+          <p className="ligacoes">{ms.map((m) => <a key={m.id} className="etiqueta etiqueta-area" href={`#/marcos/m/${m.id}`}>{m.data} · {m.titulo}</a>)}</p>
         </>
       )}
       {t.ligacoes.pessoas.length > 0 && (

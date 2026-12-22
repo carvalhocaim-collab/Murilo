@@ -216,6 +216,11 @@ export function Ajustes() {
       <VersaoAndroid />
 
       <section className="painel">
+        <h2 className="sobretitulo">Método e fontes</h2>
+        <p>Como o app ensina e as pesquisas por trás: <a href="#/metodo">abrir o Método</a>.</p>
+      </section>
+
+      <section className="painel">
         <h2 className="sobretitulo">Instalar</h2>
         <p>
           No celular, abra o menu do navegador e escolha “Adicionar à tela inicial” (ou “Instalar app”). No computador,

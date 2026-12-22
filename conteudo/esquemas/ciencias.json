@@ -1,0 +1,45 @@
+{
+  "galileu": [
+    {"tipo":"desenho","titulo":"Dois corpos caem juntos","desenho":"queda","legenda":"Sem a resistência do ar, a bola pesada e a leve chegam ao chão ao mesmo tempo. Aristóteles dizia o contrário."},
+    {"tipo":"fluxo","titulo":"O método que ele ajudou a criar","itens":[{"t":"Hipótese em linguagem matemática"},{"t":"Experimento controlado","d":"o plano inclinado “desacelera” a queda"},{"t":"Medição"},{"t":"Comparar a medida com a hipótese"}]}
+  ],
+  "darwin": [
+    {"tipo":"fluxo","titulo":"Como a seleção natural funciona","itens":[{"t":"Variação","d":"os indivíduos nascem diferentes, e parte disso é herdado"},{"t":"Luta pela existência","d":"nascem mais do que o ambiente sustenta"},{"t":"Sobrevivência desigual","d":"algumas diferenças ajudam naquele ambiente"},{"t":"Mais descendentes","d":"quem sobrevive passa as diferenças adiante"},{"t":"A espécie muda","d":"ao longo de muitas gerações"}]}
+  ],
+  "curie": [
+    {"tipo":"fluxo","titulo":"Da medida à descoberta","itens":[{"t":"Medir a radiação de minerais de urânio"},{"t":"Surpresa","d":"alguns emitem mais do que o urânio que contêm"},{"t":"Hipótese","d":"há ali um elemento desconhecido"},{"t":"Polônio e rádio, em 1898"}]}
+  ],
+  "popper": [
+    {"tipo":"quadro","titulo":"Confirmar não é igual a refutar","colunas":["O que se observa","O que dá para concluir"],"linhas":["Mais um cisne branco","Um cisne negro"],"celulas":[["Combina com “todo cisne é branco”","A lei continua sem prova"],["Contradiz a lei","A lei é falsa"]]},
+    {"tipo":"ciclo","titulo":"Como a ciência avança","itens":[{"t":"Problema"},{"t":"Conjectura ousada"},{"t":"Teste severo"},{"t":"Refutada, ou mantida por enquanto"}]}
+  ],
+  "kuhn": [
+    {"tipo":"ciclo","titulo":"O ciclo das revoluções científicas","itens":[{"t":"Ciência normal","d":"resolver quebra-cabeças dentro do paradigma"},{"t":"Anomalias","d":"resultados que não se encaixam"},{"t":"Crise","d":"elas se acumulam, e surgem alternativas"},{"t":"Revolução","d":"um novo paradigma toma o lugar"}]}
+  ],
+  "feynman": [
+    {"tipo":"ciclo","titulo":"Teste se você entendeu mesmo","itens":[{"t":"Escolha uma ideia"},{"t":"Explique com palavras simples"},{"t":"Ache onde você travou"},{"t":"Volte à fonte e tente de novo"}]}
+  ],
+  "sagan": [
+    {"tipo":"eixo","titulo":"Quanto mais estranha a afirmação, mais forte deve ser a prova","itens":[{"t":"“Vi um cachorro na rua”","d":"basta a palavra de alguém"},{"t":"“Vi um lobo na cidade”","d":"uma foto ajudaria"},{"t":"“Vi um disco voador”","d":"exige provas fortes e independentes"}]}
+  ],
+  "mudanca-climatica": [
+    {"tipo":"desenho","titulo":"O efeito estufa","desenho":"estufa","legenda":"A luz do Sol entra e aquece a Terra. Os gases seguram parte do calor que sairia para o espaço. Mais gases, mais calor preso."},
+    {"tipo":"comparar","titulo":"Dois tipos de resposta","colunas":["Mitigar","Adaptar"],"linhas":[{"rotulo":"O que faz","valores":["reduz as emissões","prepara para os efeitos"]},{"rotulo":"Exemplo","valores":["parar o desmatamento","obras contra enchentes"]}]}
+  ],
+  "genetica": [
+    {"tipo":"desenho","titulo":"Do DNA ao gene","desenho":"dna","legenda":"O DNA é uma escada torcida. As bases formam pares fixos: A com T, C com G. Um gene é um trecho dessa escada."},
+    {"tipo":"quadro","titulo":"O cruzamento de Mendel: Aa com Aa","colunas":["A","a"],"linhas":["A","a"],"celulas":[["AA","Aa"],["Aa","aa"]],"destaque":[[1,1]],"nota":"Cada pai passa uma letra. Em média, 3 em 4 filhos mostram a característica dominante. Só aa mostra a recessiva."}
+  ],
+  "vacinas-saude-publica": [
+    {"tipo":"fluxo","titulo":"Como a vacina protege","itens":[{"t":"Vacina","d":"mostra ao corpo uma parte ou versão enfraquecida do micróbio"},{"t":"Reconhecimento","d":"o sistema imune aprende a identificá-lo"},{"t":"Memória","d":"fica pronto para a próxima vez"},{"t":"Encontro com o micróbio de verdade","d":"a resposta é rápida"}]},
+    {"tipo":"comparar","titulo":"Protege só você?","colunas":["Poucos vacinados","Muitos vacinados"],"linhas":[{"rotulo":"O micróbio","valores":["circula com facilidade","encontra poucos caminhos"]},{"rotulo":"Quem não pode se vacinar","valores":["fica exposto","também fica protegido"]}]}
+  ],
+  "energia": [
+    {"tipo":"comparar","titulo":"Renovável ou não?","colunas":["Renovável","Não renovável"],"linhas":[{"rotulo":"Na natureza","valores":["se repõe","se esgota"]},{"rotulo":"Exemplos","valores":["sol, vento, água, biomassa","petróleo, carvão, gás, urânio"]}]},
+    {"tipo":"fluxo","titulo":"A energia só muda de forma","itens":[{"t":"Água no alto","d":"energia do movimento guardada na altura"},{"t":"Queda","d":"movimento"},{"t":"Turbina e gerador","d":"eletricidade"},{"t":"Lâmpada","d":"luz, e parte se perde como calor"}]}
+  ],
+  "evidencia": [
+    {"tipo":"rede","titulo":"Por que duas coisas andam juntas?","centro":"A e B aparecem juntas","itens":[{"t":"A causa B"},{"t":"B causa A"},{"t":"Um terceiro fator causa as duas"},{"t":"Foi acaso"}]},
+    {"tipo":"fluxo","titulo":"Como testar de verdade","itens":[{"t":"Muitas pessoas"},{"t":"Sorteio em dois grupos"},{"t":"Só um grupo recebe"},{"t":"Comparar os resultados"},{"t":"Outros cientistas repetem"}]}
+  ]
+}

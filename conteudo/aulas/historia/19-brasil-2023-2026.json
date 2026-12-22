@@ -1,0 +1,384 @@
+{
+  "id": "brasil-2023-2026",
+  "nome": "Brasil de 2023 a 2026: terceiro governo Lula",
+  "datas": "2023–2026 · 8 de janeiro, julgamento do golpe e fim da escala 6x1",
+  "ano": 2023,
+  "contexto": [
+    "Lula voltou ao governo com uma aliança ampla, que ia da esquerda ao ex-adversário Geraldo Alckmin, seu vice. Uma semana depois da posse, manifestantes invadiram e depredaram as sedes dos três Poderes.",
+    "Nos anos seguintes, o Supremo Tribunal Federal (STF) julgou os invasores e, em 2025, condenou Bolsonaro e militares por tentativa de golpe. Foi a primeira vez que um ex-presidente brasileiro recebeu pena por esse crime.",
+    "Ao mesmo tempo, o desemprego e a pobreza caíram, enquanto os juros e a dívida ficaram altos. Os Estados Unidos impuseram tarifas ao país, e o caso do Banco Master abalou a confiança em políticos e também no Supremo."
+  ],
+  "linha": [
+    {
+      "data": "8 de janeiro de 2023",
+      "titulo": "A invasão das sedes dos três Poderes",
+      "texto": "Milhares de pessoas que rejeitavam o resultado da eleição depredaram o Congresso, o Planalto e o STF. Até dezembro de 2025, eram 810 condenados entre incitadores e executores e mais de 560 acordos.",
+      "fontes": [
+        "oito"
+      ]
+    },
+    {
+      "data": "30 de junho de 2023",
+      "titulo": "Bolsonaro fica inelegível",
+      "texto": "O Tribunal Superior Eleitoral decidiu, por 5 a 2, que ele abusou do poder ao atacar as urnas numa reunião com embaixadores. A pena é de oito anos sem poder concorrer, contados de 2022.",
+      "fontes": [
+        "inel"
+      ]
+    },
+    {
+      "data": "Agosto de 2023",
+      "titulo": "Arcabouço fiscal",
+      "texto": "Nova regra substituiu o teto. A despesa pode crescer até 70% do aumento da receita, entre 0,6% e 2,5% por ano acima da inflação.",
+      "fontes": [
+        "arcab"
+      ]
+    },
+    {
+      "data": "20 de dezembro de 2023",
+      "titulo": "Reforma tributária",
+      "texto": "A Emenda 132 troca cinco impostos sobre o consumo (ICMS, ISS, IPI, PIS e Cofins) por um modelo com duas cobranças, a CBS e o IBS. A mudança é gradual.",
+      "fontes": [
+        "trib"
+      ]
+    },
+    {
+      "data": "Agosto de 2025",
+      "titulo": "O tarifaço dos Estados Unidos",
+      "texto": "Donald Trump elevou para 50% a tarifa sobre parte dos produtos brasileiros. Alguns foram liberados em novembro, e a Suprema Corte americana derrubou as tarifas em fevereiro de 2026. Em julho de 2026 vieram novas cobranças.",
+      "fontes": [
+        "tarifas"
+      ]
+    },
+    {
+      "data": "11 de setembro de 2025",
+      "titulo": "Bolsonaro é condenado",
+      "texto": "A Primeira Turma do STF fixou pena de 27 anos e 3 meses por organização criminosa, golpe de Estado e outros crimes. O ministro Luiz Fux discordou e votou pela absolvição.",
+      "fontes": [
+        "cond"
+      ]
+    },
+    {
+      "data": "28 de outubro de 2025",
+      "titulo": "A operação mais letal do Rio",
+      "texto": "Uma ação policial contra o Comando Vermelho deixou mais de 120 mortos, entre eles cinco policiais. Um ano depois, não havia conclusão sobre as circunstâncias das mortes.",
+      "fontes": [
+        "rio"
+      ]
+    },
+    {
+      "data": "Novembro de 2025",
+      "titulo": "COP30 em Belém",
+      "texto": "Na conferência do clima da ONU, 195 países aprovaram triplicar o dinheiro para adaptação até 2035. Não houve acordo sobre abandonar petróleo, gás e carvão.",
+      "fontes": [
+        "cop",
+        "copfossil"
+      ]
+    },
+    {
+      "data": "18 de novembro de 2025",
+      "titulo": "Liquidação do Banco Master",
+      "texto": "O Banco Central fechou o banco por suspeita de fraude. O fundo que protege os clientes pagou mais de R$ 50 bilhões, o maior resgate da sua história. A investigação chegou a políticos do governo e da oposição e citou ministros do STF. Os citados negam irregularidades, e um ano depois não havia conclusão.",
+      "fontes": [
+        "master"
+      ]
+    },
+    {
+      "data": "Maio e dezembro de 2026",
+      "titulo": "A Lei da Dosimetria",
+      "texto": "O Congresso derrubou o veto de Lula e aprovou uma lei que reduz penas do 8 de janeiro e da trama golpista. Em dezembro, o STF validou a lei. A pena de Bolsonaro pode cair para cerca de 22 anos. Ele cumpre prisão domiciliar por razões de saúde.",
+      "fontes": [
+        "dosim",
+        "dosimstf"
+      ]
+    },
+    {
+      "data": "16 de outubro de 2026",
+      "titulo": "O fim da escala 6x1",
+      "texto": "A Emenda 141 garante dois dias de descanso por semana sem cortar salário. A jornada máxima cai de 44 para 42 horas em 60 dias e para 40 horas um ano depois. No Senado, foram 75 votos a 1.",
+      "fontes": [
+        "ec141"
+      ]
+    }
+  ],
+  "pergunta": "Até onde uma democracia pode ir para se defender de quem quer acabar com ela?",
+  "conceitos": [
+    {
+      "nome": "Tentativa de golpe de Estado",
+      "explicacao": "A lei pune a tentativa, porque um golpe que dá certo não deixa ninguém para julgar.",
+      "exemplo": "A denúncia reuniu documentos, depoimentos e um plano para impedir a posse de Lula."
+    },
+    {
+      "nome": "Democracia militante",
+      "explicacao": "Ideia de que a democracia deve usar a lei para barrar quem tenta destruí-la. O risco é punir demais e enfraquecer direitos.",
+      "exemplo": "Bloqueio de perfis, prisões e partidos ou candidatos barrados pela Justiça."
+    },
+    {
+      "nome": "Arcabouço fiscal",
+      "explicacao": "Regra para as contas públicas que liga o aumento dos gastos ao aumento da receita.",
+      "exemplo": "Se a receita cresce 3% acima da inflação, a despesa pode crescer até 2,1%."
+    },
+    {
+      "nome": "Dosimetria",
+      "explicacao": "A conta que o juiz faz para chegar ao tamanho da pena.",
+      "exemplo": "Somar as penas de dois crimes ou aplicar só a mais grave muda muito o resultado."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "O STF defendeu a democracia ou passou dos limites?",
+      "itens": [
+        {
+          "nome": "Defendeu, e fez o que devia",
+          "quem": "Steven Levitsky, cientista político de Harvard e autor de Como as democracias morrem",
+          "texto": "Diante de uma ameaça real, o tribunal agiu com firmeza e dentro das instituições. A resposta brasileira teria sido mais eficaz que a dos Estados Unidos.",
+          "limite": "Ele mesmo admite que se pode discutir se já é hora de o tribunal dar alguns passos atrás.",
+          "fontes": [
+            "levitsky"
+          ]
+        },
+        {
+          "nome": "Passou dos limites",
+          "quem": "Dimitri Dimoulis, professor da FGV, em estudo ainda sem revisão por pares",
+          "texto": "No inquérito das fake news, o tribunal investigou, acusou e julgou. Ministros que se diziam vítimas não se afastaram, e o fim não justifica o meio.",
+          "limite": "A crítica ao procedimento não prova que os fatos julgados não aconteceram.",
+          "fontes": [
+            "dimoulis"
+          ]
+        },
+        {
+          "nome": "Foi útil na crise, mas precisa se conter",
+          "quem": "Os juristas Clèmerson Clève e Miguel Reale Júnior",
+          "texto": "O inquérito ajudou num momento grave e já cumpriu seu papel. Agora o STF precisa de menos decisões individuais e de um código de conduta.",
+          "limite": "Falta dizer quem define quando a crise acabou.",
+          "fontes": [
+            "reale"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "A economia do terceiro governo Lula foi bem?",
+      "itens": [
+        {
+          "nome": "Sim, a vida melhorou",
+          "quem": "O governo e economistas próximos",
+          "texto": "O desemprego ficou em 5,1%, igual ao menor nível da série, e a pobreza caiu a 24,8% em 2025, a menor desde 2012.",
+          "limite": "A pobreza já vinha caindo desde 2021, e em 2025 a desigualdade de renda subiu um pouco.",
+          "fontes": [
+            "desemp",
+            "sis"
+          ]
+        },
+        {
+          "nome": "Melhorou no curto prazo, com conta para pagar",
+          "quem": "A Instituição Fiscal Independente, do Senado, e economistas liberais",
+          "texto": "A dívida deve fechar 2026 em 82,8% do PIB e seguir subindo. A Selic está em 13,75%, a inflação em 4,82% e o PIB caiu 0,4% no terceiro trimestre de 2026.",
+          "limite": "Projeções para dez anos mudam muito, e parte da dívida cresce por causa dos próprios juros altos.",
+          "fontes": [
+            "ifi",
+            "selic",
+            "ipca",
+            "pibtri"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "O dilema de punir uma tentativa de golpe",
+    "passos": [
+      "Se ninguém é punido, tentar um golpe passa a valer o risco.",
+      "Se a punição ignora regras, a Justiça perde a autoridade que quer defender.",
+      "Por isso o julgamento precisa de provas públicas, direito de defesa e penas proporcionais.",
+      "Em 2025 houve defesa, voto divergente e recursos. A disputa ficou sobre quem deveria julgar e sobre o tamanho das penas.",
+      "A Lei da Dosimetria, de 2026, mostra que o Congresso também entrou nessa conta. O país ainda discute o equilíbrio."
+    ],
+    "fonte": "Migalhas (2025), Agência Senado (2026) e Jornal do Brasil (2026), com links nas fontes."
+  },
+  "criticas": [
+    {
+      "quem": "Investigado não é culpado",
+      "texto": "No caso Master há suspeitas sobre pessoas de campos opostos. Até dezembro de 2026, elas não tinham sido julgadas. Desconfie de quem só cita os nomes do outro lado."
+    },
+    {
+      "quem": "Números verdadeiros também enganam",
+      "texto": "O governo mostra emprego e pobreza. A oposição mostra juros e dívida. Os dois conjuntos são verdadeiros. Escolher só um deles é o jeito mais comum de enganar com dados corretos."
+    }
+  ],
+  "ligacao": "O fim da escala 6x1 muda a sua rotina e a da sua família. Você pode conferir o texto da emenda em Direitos e leis.",
+  "leia": "Como as democracias morrem, de Steven Levitsky e Daniel Ziblatt (Zahar). Depois leia a crítica de Dimitri Dimoulis, que está em Leituras, para ouvir o outro lado.",
+  "ver": [
+    {
+      "texto": "Brasil hoje: Pobreza",
+      "rota": "#/brasil/pobreza"
+    },
+    {
+      "texto": "Brasil hoje: Violência",
+      "rota": "#/brasil/violencia"
+    },
+    {
+      "texto": "Quem faz o quê: STF",
+      "rota": "#/politica/poderes/stf"
+    },
+    {
+      "texto": "Como uma lei nasce",
+      "rota": "#/politica/leis"
+    },
+    {
+      "texto": "Direitos e leis: Jornada",
+      "rota": "#/direitos/trabalho/jornada"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que aconteceu em 8 de janeiro de 2023?",
+      "verso": "Pessoas que rejeitavam o resultado da eleição invadiram e depredaram o Congresso, o Planalto e o STF."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é democracia militante?",
+      "verso": "A ideia de que a democracia deve usar a lei para barrar quem tenta destruí-la, com o risco de punir demais."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual é a diferença entre o teto de gastos e o arcabouço fiscal?",
+      "verso": "O teto limitava a despesa à inflação. O arcabouço deixa crescer até 70% do aumento da receita, entre 0,6% e 2,5% ao ano acima da inflação."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a reforma tributária de 2023 muda?",
+      "verso": "Troca cinco impostos sobre o consumo por um modelo com duas cobranças, CBS e IBS, aos poucos."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a Emenda 141, de 2026, garante?",
+      "verso": "Dois dias de descanso por semana sem corte de salário, e jornada de no máximo 42 horas e, um ano depois, 40."
+    },
+    {
+      "nivel": 3,
+      "frente": "Resuma o melhor argumento a favor e o melhor argumento contra a atuação do STF depois de 2022.",
+      "verso": "A favor: agiu dentro das instituições contra uma ameaça real. Contra: investigou, acusou e julgou no mesmo processo, com ministros que se diziam vítimas."
+    },
+    {
+      "nivel": 4,
+      "frente": "Desemprego baixo e dívida alta: por que mostrar só um dos dois engana?",
+      "verso": "Porque os dois são verdadeiros ao mesmo tempo. Um mostra o ganho de agora; o outro, um risco para depois."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "oito",
+      "nome": "Migalhas, três anos do 8 de janeiro",
+      "url": "https://www.migalhas.com.br/quentes/447475/tres-anos-apos-8-de-janeiro-stf-ja-condenou-mais-de-800-envolvidos"
+    },
+    {
+      "id": "inel",
+      "nome": "TSE, Bolsonaro inelegível (30 de junho de 2023)",
+      "url": "https://tse.jus.br/comunicacao/noticias/2023/Junho/por-maioria-de-votos-tse-declara-bolsonaro-inelegivel-por-8-anos"
+    },
+    {
+      "id": "arcab",
+      "nome": "Agência Brasil, as regras do arcabouço fiscal (2023)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2023-08/entenda-regras-do-novo-arcabouco-fiscal"
+    },
+    {
+      "id": "trib",
+      "nome": "Agência Senado, promulgação da reforma tributária (2023)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2023/12/20/congresso-promulga-reforma-tributaria"
+    },
+    {
+      "id": "tarifas",
+      "nome": "Aos Fatos, cronologia das tarifas dos EUA (2026)",
+      "url": "https://www.aosfatos.org/noticias/trump-nao-cancelou-tarifa/"
+    },
+    {
+      "id": "cond",
+      "nome": "Migalhas, condenação de Bolsonaro no STF (2025)",
+      "url": "https://www.migalhas.com.br/quentes/439972/stf-condena-bolsonaro-a-27-anos-e-3-meses-de-prisao"
+    },
+    {
+      "id": "rio",
+      "nome": "Brasil de Fato, um ano da operação no Rio (2026)",
+      "url": "https://www.brasildefato.com.br/2026/10/27/operacao-mais-letal-do-rio-completa-um-ano-sem-conclusao-sobre-as-121-mortes/"
+    },
+    {
+      "id": "cop",
+      "nome": "Agência Gov, as decisões da COP30 (2025)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202511/cop30-aprova-o-pacote-belem-confira-as-decisoes-e-resultados-da-conferencia"
+    },
+    {
+      "id": "copfossil",
+      "nome": "Olhar Digital, COP30 termina sem acordo sobre combustíveis fósseis (2025)",
+      "url": "https://olhardigital.com.br/2025/11/23/ciencia-e-espaco/cop30-termina-sem-acordo-sobre-fim-de-combustiveis-fosseis/"
+    },
+    {
+      "id": "master",
+      "nome": "ES Hoje e Folhapress, um ano do caso Banco Master (2026)",
+      "url": "https://eshoje.com.br/economia/2026/11/entenda-o-caso-banco-master/"
+    },
+    {
+      "id": "dosim",
+      "nome": "Agência Senado, Lei 15.402 de 2026",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/05/08/promulgada-lei-que-possibilita-reducao-de-penas-pelo-8-de-janeiro"
+    },
+    {
+      "id": "dosimstf",
+      "nome": "Jornal do Brasil, STF valida a Lei da Dosimetria (dezembro de 2026)",
+      "url": "https://www.jb.com.br/brasil/justica/2026/12/1061877-stf-valida-lei-da-dosimetria-e-permite-recalculo-de-penas-do-8-de-janeiro.html"
+    },
+    {
+      "id": "ec141",
+      "nome": "Agência Senado, promulgação do fim da escala 6x1 (2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"
+    },
+    {
+      "id": "levitsky",
+      "nome": "Agência Senado, Steven Levitsky sobre o STF (2025)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2025/08/12/no-senado-levitsky-elogia-stf-e-defende-democracia-e-regulacao-de-redes"
+    },
+    {
+      "id": "dimoulis",
+      "nome": "Dimitri Dimoulis (FGV), O STF ainda é um Tribunal?, preprint SciELO (2026)",
+      "url": "https://preprints.scielo.org/index.php/scielo/preprint/download/19012/39976/40972"
+    },
+    {
+      "id": "reale",
+      "nome": "Gazeta do Povo, juristas pedem autocontenção ao STF (2026)",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/por-que-juristas-pedem-o-fim-do-estado-de-excecao-no-stf/"
+    },
+    {
+      "id": "desemp",
+      "nome": "Agência Brasil, desemprego até outubro de 2026",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro"
+    },
+    {
+      "id": "sis",
+      "nome": "IBGE, Síntese de Indicadores Sociais 2026",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8"
+    },
+    {
+      "id": "ifi",
+      "nome": "Instituição Fiscal Independente (Senado), relatório de dezembro de 2026",
+      "url": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf//"
+    },
+    {
+      "id": "selic",
+      "nome": "O Tempo, Selic em dezembro de 2026",
+      "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
+    },
+    {
+      "id": "ipca",
+      "nome": "IBGE, IPCA de novembro de 2026",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+    },
+    {
+      "id": "pibtri",
+      "nome": "IBGE, PIB do terceiro trimestre de 2026",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+    }
+  ]
+}

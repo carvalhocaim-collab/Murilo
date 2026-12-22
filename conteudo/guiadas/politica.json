@@ -1,0 +1,1021 @@
+{
+  "maquiavel": {
+    "passos": [
+      {
+        "conceito": "Verdade efetiva das coisas",
+        "pergunta": "O que Maquiavel quer dizer com a \"verdade efetiva das coisas\"?",
+        "esperadas": [
+          "Tratar da política real, e não da política ideal",
+          "Quem age só pelo que deveria ser, entre pessoas que não são boas, se arruína"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele elogia tudo o que descreve",
+            "correcao": "Descrever como o poder funciona não é o mesmo que aprovar. O quanto ele aconselha ou alerta é debatido."
+          }
+        ],
+        "palavra": "como ela é"
+      },
+      {
+        "conceito": "Virtù e fortuna",
+        "pergunta": "O que são virtù e fortuna, e como as duas se combinam?",
+        "esperadas": [
+          "Fortuna: o acaso, as circunstâncias que ninguém controla",
+          "Virtù: capacidade de agir com energia, inteligência e oportunidade",
+          "A preparação reduz o estrago do acaso, como na imagem do rio em cheia"
+        ],
+        "erros": [
+          {
+            "erro": "Traduzir virtù por virtude moral",
+            "correcao": "Aqui é capacidade política de agir bem no momento certo, não bondade."
+          },
+          {
+            "erro": "Traduzir fortuna por riqueza",
+            "correcao": "Aqui é a sorte, o que não depende de nós."
+          }
+        ],
+        "palavra": "diques"
+      },
+      {
+        "conceito": "Ser amado ou temido",
+        "pergunta": "Por que Maquiavel diz que é mais seguro ser temido do que amado? Que limite ele põe?",
+        "esperadas": [
+          "O ideal seria ser as duas coisas",
+          "O amor é um laço que as pessoas rompem por interesse; o temor se mantém pelo medo do castigo",
+          "Limite: não despertar ódio, sem tocar nos bens e nas famílias dos súditos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele recomenda ser cruel à vontade",
+            "correcao": "O ódio leva à revolta, por isso a crueldade sem medida arruína o príncipe."
+          }
+        ],
+        "palavra": "odiado"
+      },
+      {
+        "conceito": "Autonomia da política",
+        "pergunta": "Em que a política se separa da moral privada, para Maquiavel?",
+        "esperadas": [
+          "Ela não segue as mesmas regras da moral entre pessoas ou da religião",
+          "O príncipe deve saber não ser bom quando for necessário",
+          "As decisões são julgadas pelos efeitos para o Estado"
+        ],
+        "erros": [
+          {
+            "erro": "Atribuir a ele a frase \"os fins justificam os meios\"",
+            "correcao": "A frase não está em O príncipe; é um resumo posterior, que simplifica o que ele diz."
+          }
+        ],
+        "palavra": "lógica própria"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um prefeito esconde da população a gravidade de uma enchente para evitar pânico. Avalie o caso com Maquiavel e depois com um crítico dele.",
+      "esperadas": [
+        "Maquiavel: olha para o efeito na cidade, a necessidade e o risco de ódio se for descoberto",
+        "Crítico: separar política e moral abre caminho para a mentira",
+        "Toma posição com um motivo"
+      ]
+    }
+  },
+  "hobbes": {
+    "passos": [
+      {
+        "conceito": "Estado de natureza",
+        "pergunta": "Por que o estado de natureza vira uma guerra de todos contra todos?",
+        "esperadas": [
+          "As pessoas são mais ou menos iguais em força",
+          "Desejam as mesmas coisas",
+          "Sem governo, surgem disputa, desconfiança e busca de glória"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Hobbes descreve um período histórico que ele provou",
+            "correcao": "É sobretudo uma hipótese: como viveríamos sem poder comum."
+          }
+        ],
+        "palavra": "competição"
+      },
+      {
+        "conceito": "A vida “solitária, pobre, sórdida, brutal e curta”",
+        "pergunta": "Por que, sem um poder comum, não haveria agricultura nem ciência?",
+        "esperadas": [
+          "Ninguém teria garantia de colher o que plantou",
+          "Sem essa garantia, não vale a pena investir esforço no futuro"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a frase descreve a vida dos pobres de sua época",
+            "correcao": "Ela descreve a condição de qualquer pessoa sem governo."
+          }
+        ],
+        "palavra": "segurança"
+      },
+      {
+        "conceito": "Contrato social",
+        "pergunta": "O que cada pessoa entrega no contrato de Hobbes, e com que condição?",
+        "esperadas": [
+          "Entrega o direito de governar a si mesma",
+          "Transfere esse direito a um soberano",
+          "A condição é que todos façam o mesmo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o contrato é entre o povo e o soberano",
+            "correcao": "O pacto é dos indivíduos entre si; o soberano recebe o poder, mas não é parte do acordo."
+          }
+        ],
+        "palavra": "abre mão"
+      },
+      {
+        "conceito": "Leviatã e soberania absoluta",
+        "pergunta": "Por que o soberano de Hobbes deve ter poder absoluto, e qual é o limite?",
+        "esperadas": [
+          "Repartir o poder levaria de volta à guerra civil",
+          "Limite: o súdito pode resistir se a sua vida for ameaçada"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o soberano precisa ser um rei",
+            "correcao": "Pode ser também uma assembleia; o essencial é o poder não ser repartido."
+          }
+        ],
+        "palavra": "dividido"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Numa cidade, a polícia entra em greve e começam saques. O que Hobbes diria? E o que Locke responderia a quem propõe dar poder sem limites ao governo?",
+      "esperadas": [
+        "Hobbes: sem poder comum, voltam a desconfiança e a disputa",
+        "Locke: um soberano absoluto pode ser mais perigoso que os vizinhos",
+        "Distingue precisar de governo de precisar de governo sem limites"
+      ]
+    }
+  },
+  "locke": {
+    "passos": [
+      {
+        "conceito": "Estado de natureza e direitos naturais",
+        "pergunta": "Quais são os direitos naturais para Locke, e por que eles existem antes do governo?",
+        "esperadas": [
+          "Vida, liberdade e propriedade",
+          "Vêm de uma lei natural que se conhece pensando",
+          "Valem mesmo sem polícia ou Estado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o estado de natureza de Locke é igual ao de Hobbes",
+            "correcao": "Em Locke já há uma lei natural; o problema é cada um ser juiz em causa própria."
+          }
+        ],
+        "palavra": "razão"
+      },
+      {
+        "conceito": "Propriedade pelo trabalho",
+        "pergunta": "Como algo da natureza passa a ser de alguém, segundo Locke? Quais são os limites?",
+        "esperadas": [
+          "Cada um é dono de si e do seu trabalho",
+          "Ao misturar o trabalho com a coisa, ela se torna sua",
+          "Limites: deixar o suficiente para os outros e não deixar estragar"
+        ],
+        "erros": [
+          {
+            "erro": "Aceitar a teoria sem ver o seu uso histórico",
+            "correcao": "Ela serviu para tomar terras indígenas ditas \"não cultivadas\"."
+          }
+        ],
+        "palavra": "corpo"
+      },
+      {
+        "conceito": "Governo por consentimento",
+        "pergunta": "Para que os homens criam o governo, se já têm direitos antes dele?",
+        "esperadas": [
+          "Para proteger melhor os direitos que já têm",
+          "Porque sem governo cada um julga a própria causa",
+          "O poder vem do consentimento e é uma confiança depositada"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o governo é quem cria os direitos",
+            "correcao": "Para Locke ele os recebe para guardar, por isso é limitado."
+          }
+        ],
+        "palavra": "juiz"
+      },
+      {
+        "conceito": "Direito de resistência",
+        "pergunta": "Quando o povo pode resistir ao governo, segundo Locke?",
+        "esperadas": [
+          "Quando o governo viola os direitos que deveria proteger",
+          "Ele age contra a própria razão de existir",
+          "O povo pode então substituí-lo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta discordar de uma lei",
+            "correcao": "Locke fala de violação dos direitos e do fim do governo, não de qualquer desacordo."
+          }
+        ],
+        "palavra": "confiança"
+      },
+      {
+        "conceito": "Tolerância",
+        "pergunta": "Por que o Estado não deve impor uma religião? Que limite havia nessa ideia de Locke?",
+        "esperadas": [
+          "O Estado cuida das coisas desta vida; a salvação é assunto de cada um",
+          "Limite: ele deixava de fora ateus e católicos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Locke defendia liberdade religiosa igual para todos, como hoje",
+            "correcao": "Ele fazia exceções, que hoje são vistas como limite de sua teoria."
+          }
+        ],
+        "palavra": "bens civis"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um governo eleito fecha jornais que o criticam. Use Locke para avaliar o caso. Depois aponte uma contradição na vida ou na teoria dele.",
+      "esperadas": [
+        "O poder é limitado pelo fim de proteger direitos; aqui ele quebra a confiança",
+        "Ter sido eleito não autoriza violar direitos",
+        "Contradição: investiu no tráfico de escravizados, ou exclusões na tolerância"
+      ]
+    }
+  },
+  "rousseau": {
+    "passos": [
+      {
+        "conceito": "O bom selvagem e a corrupção pela sociedade",
+        "pergunta": "Para Rousseau, o ser humano é mau por natureza? O que o corrompe?",
+        "esperadas": [
+          "Não: no estado de natureza tinha poucas necessidades, amor de si e piedade",
+          "A vida em sociedade traz vaidade e inveja, que o corrompem"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele escreveu a expressão \"bom selvagem\"",
+            "correcao": "A expressão não é dele, embora resuma a ideia."
+          },
+          {
+            "erro": "Achar que ele queria voltar para a floresta",
+            "correcao": "O contrato social busca uma sociedade legítima, não a volta atrás."
+          }
+        ],
+        "palavra": "comparação"
+      },
+      {
+        "conceito": "Origem da desigualdade: a propriedade",
+        "pergunta": "Como surgiu a desigualdade, segundo Rousseau, e que papel tiveram as leis?",
+        "esperadas": [
+          "Nasceu quando alguém disse \"isto é meu\" e os outros acreditaram",
+          "As leis consolidaram a situação, protegendo os ricos"
+        ],
+        "erros": [
+          {
+            "erro": "Tomar a cena da cerca como fato histórico",
+            "correcao": "É uma imagem para explicar uma origem, uma hipótese."
+          }
+        ],
+        "palavra": "cercado"
+      },
+      {
+        "conceito": "Vontade geral",
+        "pergunta": "Qual é a diferença entre a vontade geral e a vontade de todos?",
+        "esperadas": [
+          "Vontade geral: voltada ao que é melhor para o corpo político",
+          "Vontade de todos: soma de interesses particulares",
+          "A lei legítima expressa a vontade geral"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que vontade geral é o mesmo que maioria de votos",
+            "correcao": "A maioria pode estar somando interesses particulares."
+          }
+        ],
+        "palavra": "bem comum"
+      },
+      {
+        "conceito": "Soberania popular",
+        "pergunta": "Por que Rousseau desconfiava dos deputados?",
+        "esperadas": [
+          "A soberania é do povo e não pode ser transferida",
+          "Eles são só encarregados, não donos da decisão",
+          "Dizia que os ingleses só eram livres durante as eleições"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele defendia a democracia representativa atual",
+            "correcao": "Ele criticava justamente a representação."
+          }
+        ],
+        "palavra": "comissários"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma cidade vota se derruba um bosque para fazer um estacionamento. Como votaria quem segue a vontade geral? E que perigo Benjamin Constant veria na ideia?",
+      "esperadas": [
+        "Pergunta o que é melhor para a cidade, não para si",
+        "Distingue isso da soma de interesses",
+        "Perigo: a vontade geral sem limites não protege o indivíduo e a minoria"
+      ]
+    }
+  },
+  "tocqueville": {
+    "passos": [
+      {
+        "conceito": "Igualdade de condições",
+        "pergunta": "O que Tocqueville chama de igualdade de condições?",
+        "esperadas": [
+          "O fim das hierarquias em que a origem define a posição",
+          "Via isso como um movimento inevitável, a ser orientado"
+        ],
+        "erros": [
+          {
+            "erro": "Entender como igualdade de renda",
+            "correcao": "Ele fala da posição social, não de todos terem o mesmo dinheiro."
+          },
+          {
+            "erro": "Esquecer quem ficava fora",
+            "correcao": "Nos EUA que ele visitou, escravizados e indígenas estavam excluídos dessas \"condições iguais\"."
+          }
+        ],
+        "palavra": "nascimento"
+      },
+      {
+        "conceito": "Tirania da maioria",
+        "pergunta": "Como a maioria pode ser tirana sem prender ninguém?",
+        "esperadas": [
+          "Pode oprimir minorias",
+          "Sufoca o pensamento: quem discorda é deixado de lado",
+          "A pessoa se cala por medo da reação"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que Tocqueville era contra a democracia",
+            "correcao": "Ele a via como inevitável e queria proteger a liberdade dentro dela."
+          }
+        ],
+        "palavra": "isolado"
+      },
+      {
+        "conceito": "Associações e vida local",
+        "pergunta": "O que protegia a liberdade nos Estados Unidos, segundo Tocqueville?",
+        "esperadas": [
+          "Associações civis, como clubes, igrejas, jornais e comitês",
+          "O governo local, onde se aprende a cuidar dos assuntos comuns"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que bastam boas leis",
+            "correcao": "Para ele, contam também os hábitos de participar."
+          }
+        ],
+        "palavra": "juntos"
+      },
+      {
+        "conceito": "Individualismo e despotismo brando",
+        "pergunta": "O que é o despotismo brando, e como o individualismo leva a ele?",
+        "esperadas": [
+          "Cada um se fecha na família e nos amigos",
+          "Deixa os assuntos comuns para o Estado",
+          "Surge um poder que cuida de tudo e tira o hábito de agir"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com ditadura violenta",
+            "correcao": "Ele não usa terror: é suave e infantiliza."
+          }
+        ],
+        "palavra": "tutelar"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Pense no seu bairro ou escola. Há sinais de associação ou de individualismo, no sentido de Tocqueville? O que um crítico de esquerda responderia a ele?",
+      "esperadas": [
+        "Dá um sinal concreto de um dos dois",
+        "Liga a participação à liberdade",
+        "Crítica: o medo do Estado pode servir para frear reformas sociais"
+      ]
+    }
+  },
+  "arendt": {
+    "passos": [
+      {
+        "conceito": "Totalitarismo",
+        "pergunta": "O que torna o totalitarismo diferente de uma tirania antiga, segundo Arendt?",
+        "esperadas": [
+          "Domina toda a vida, não só a política",
+          "Usa terror e uma explicação total do mundo",
+          "Mobiliza massas isoladas e destrói o espaço de pensar e agir juntas"
+        ],
+        "erros": [
+          {
+            "erro": "Usar totalitarismo para qualquer ditadura",
+            "correcao": "Arendt aponta dois casos: nazismo e stalinismo."
+          }
+        ],
+        "palavra": "ideologia"
+      },
+      {
+        "conceito": "Banalidade do mal",
+        "pergunta": "O que Arendt quis dizer com \"banalidade do mal\" no caso Eichmann?",
+        "esperadas": [
+          "Ele não parecia um monstro, mas um burocrata comum",
+          "O mal pode vir de não refletir nem se pôr no lugar do outro",
+          "Quem comete pode ser alguém comum que cumpre ordens"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela disse que o crime foi banal ou perdoável",
+            "correcao": "Banal era o agente, não o crime. Ela considerou justa a condenação."
+          },
+          {
+            "erro": "Tomar o retrato de Eichmann como fato encerrado",
+            "correcao": "Pesquisas posteriores mostram um antissemita convicto, que encenou o papel no julgamento."
+          }
+        ],
+        "palavra": "incapacidade de pensar"
+      },
+      {
+        "conceito": "Trabalho, obra e ação",
+        "pergunta": "Qual é a diferença entre trabalho, obra e ação? Dê um exemplo de cada.",
+        "esperadas": [
+          "Trabalho: mantém a vida e se consome, como cozinhar",
+          "Obra: cria objetos duráveis, como uma mesa",
+          "Ação: acontece entre as pessoas, pela fala, como numa assembleia"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ação é qualquer movimento ou atividade",
+            "correcao": "Para Arendt é a atividade política, que só existe entre pessoas."
+          }
+        ],
+        "palavra": "palavra"
+      },
+      {
+        "conceito": "Direito a ter direitos",
+        "pergunta": "Por que os apátridas mostraram um limite dos direitos humanos?",
+        "esperadas": [
+          "Sem fazer parte de uma comunidade política, ninguém garantia os seus direitos",
+          "O primeiro direito é o de ter um lugar onde se possa ter direitos"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que ela era contra os direitos humanos",
+            "correcao": "Ela mostra que eles ficam vazios sem uma comunidade que os garanta."
+          }
+        ],
+        "palavra": "pertencer"
+      },
+      {
+        "conceito": "Pluralidade",
+        "pergunta": "Por que a política só existe porque somos muitos, e não um só?",
+        "esperadas": [
+          "Não existe \"o homem\", mas pessoas no plural",
+          "Somos iguais e ao mesmo tempo distintos",
+          "A política lida com isso pela palavra, não pela força"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o objetivo da política é todos pensarem igual",
+            "correcao": "Isso acabaria com a pluralidade, que é a condição da política."
+          }
+        ],
+        "palavra": "diferentes"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um funcionário aplica uma regra que prejudica pessoas e diz: \"só cumpro ordens\". Analise com Arendt e diga por que a crítica dos historiadores ao caso Eichmann não derruba, sozinha, o conceito.",
+      "esperadas": [
+        "Aponta a falta de reflexão e de se pôr no lugar do outro",
+        "Mantém a responsabilidade de quem obedece",
+        "Separa o caso do conceito: Eichmann pode ser mau exemplo e a ideia ainda servir para outros casos"
+      ]
+    }
+  },
+  "rawls": {
+    "passos": [
+      {
+        "conceito": "Posição original e véu da ignorância",
+        "pergunta": "Para que serve o véu da ignorância?",
+        "esperadas": [
+          "É um experimento mental: escolher as regras sem saber que lugar se vai ocupar",
+          "Sem saber, ninguém puxa as regras para si",
+          "O resultado seriam regras justas para todos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é uma situação real ou um elogio à falta de informação",
+            "correcao": "É hipotético, e só esconde a posição de cada um."
+          }
+        ],
+        "palavra": "imparcialidade"
+      },
+      {
+        "conceito": "Princípio da liberdade",
+        "pergunta": "O que diz o princípio da liberdade, e por que ele vem primeiro?",
+        "esperadas": [
+          "Cada um tem direito igual às liberdades básicas mais amplas compatíveis com as dos outros",
+          "Não se pode trocá-las por mais renda"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele permite fazer qualquer coisa",
+            "correcao": "A liberdade de cada um precisa ser compatível com a mesma liberdade para todos."
+          }
+        ],
+        "palavra": "expressão"
+      },
+      {
+        "conceito": "Princípio da diferença",
+        "pergunta": "Quando uma desigualdade é justa, segundo Rawls?",
+        "esperadas": [
+          "Quando melhora a situação de quem está pior",
+          "Quando os cargos estão abertos a todos com oportunidades iguais"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Rawls exige que todos ganhem o mesmo",
+            "correcao": "Ele aceita desigualdades que cumpram essas condições."
+          }
+        ],
+        "palavra": "menos favorecidos"
+      },
+      {
+        "conceito": "Loteria natural",
+        "pergunta": "O que Rawls quer dizer ao comparar talentos e família com uma loteria?",
+        "esperadas": [
+          "Ninguém escolheu nem conquistou o talento ou a casa em que nasceu",
+          "As vantagens não deveriam depender só dessa sorte",
+          "A sociedade deve corrigir em favor de quem teve menos"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que o esforço não vale nada",
+            "correcao": "O ponto é que até o ponto de partida do esforço depende de sorte."
+          }
+        ],
+        "palavra": "merece"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Você vai escolher como distribuir as vagas de uma universidade sem saber em que família nasceria. Que regra escolheria? O que Nozick ou Sandel responderia?",
+      "esperadas": [
+        "Raciocina sob o véu da ignorância",
+        "Considera quem ficaria na pior posição",
+        "Traz uma objeção: liberdade de quem ganhou legitimamente (Nozick) ou o eu sem comunidade (Sandel)"
+      ]
+    }
+  },
+  "bobbio": {
+    "passos": [
+      {
+        "conceito": "Definição mínima de democracia",
+        "pergunta": "O que uma democracia precisa ter, no mínimo, segundo Bobbio?",
+        "esperadas": [
+          "Normas sobre quem decide e por quais procedimentos",
+          "Voto amplo, maioria e alternativas reais",
+          "Liberdade de opinião e de organização"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta haver eleição",
+            "correcao": "Sem alternativas reais e liberdades, a eleição não cumpre a definição mínima."
+          }
+        ],
+        "palavra": "regras do jogo"
+      },
+      {
+        "conceito": "Direita e esquerda",
+        "pergunta": "Que critério Bobbio usa para separar direita e esquerda?",
+        "esperadas": [
+          "A atitude diante das diferenças sociais entre as pessoas",
+          "Esquerda tende a vê-las como sociais e elimináveis",
+          "Direita tende a vê-las como naturais ou inevitáveis"
+        ],
+        "erros": [
+          {
+            "erro": "Usar \"esquerda\" e \"direita\" como sinônimos de bom e mau",
+            "correcao": "É um critério de descrição, e ele próprio é criticado por favorecer a esquerda."
+          },
+          {
+            "erro": "Achar que o critério separa democratas de autoritários",
+            "correcao": "Isso depende da atitude diante da liberdade, que varia dentro de cada lado."
+          }
+        ],
+        "palavra": "igualdade"
+      },
+      {
+        "conceito": "A era dos direitos",
+        "pergunta": "Por que Bobbio diz que o problema dos direitos hoje não é fundamentá-los? Qual é então?",
+        "esperadas": [
+          "O problema é protegê-los na prática",
+          "Eles nasceram de lutas, em gerações sucessivas",
+          "Exemplo: a Declaração de 1948 existe, mas há tortura e fome"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os direitos sempre existiram prontos",
+            "correcao": "Para ele foram conquistados ao longo do tempo."
+          }
+        ],
+        "palavra": "históricos"
+      },
+      {
+        "conceito": "Promessas não cumpridas da democracia",
+        "pergunta": "Que promessas a democracia não cumpriu, e o que Bobbio conclui disso?",
+        "esperadas": [
+          "O poder invisível continua",
+          "Grupos pequenos ainda mandam e o cidadão participante não se generalizou",
+          "Mesmo assim, é a melhor forma de governo que temos"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que a democracia fracassou",
+            "correcao": "Ele aponta falhas para defendê-la, não para abandoná-la."
+          }
+        ],
+        "palavra": "oligarquias"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma proposta política em debate no Brasil e classifique-a com o critério de Bobbio, sem dizer se você concorda. Depois aponte por que um só eixo pode não bastar.",
+      "esperadas": [
+        "Classifica pela atitude diante da igualdade",
+        "Separa descrição de opinião",
+        "Limite: temas como costumes, nacionalismo e ecologia cruzam o eixo"
+      ]
+    }
+  },
+  "constituicao-1988": {
+    "passos": [
+      {
+        "conceito": "Separação dos poderes",
+        "pergunta": "O que cada um dos três poderes faz? Dê um exemplo de um limitando o outro.",
+        "esperadas": [
+          "Legislativo faz as leis, Executivo governa, Judiciário julga",
+          "Exemplo: o presidente veta, o Congresso derruba o veto, ou o STF declara a lei inconstitucional"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o presidente manda nos outros poderes",
+            "correcao": "Os três são independentes e se limitam."
+          }
+        ],
+        "palavra": "freios e contrapesos"
+      },
+      {
+        "conceito": "Federalismo",
+        "pergunta": "Como o poder é dividido no território brasileiro? Dê um exemplo com escolas.",
+        "esperadas": [
+          "Entre União, estados, Distrito Federal e cidades, cada um com suas competências",
+          "Exemplo: ensino fundamental costuma ser da prefeitura; ensino médio, do estado"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir federalismo com separação dos três poderes",
+            "correcao": "Um divide o poder pelo território; o outro divide por função."
+          }
+        ],
+        "palavra": "municípios"
+      },
+      {
+        "conceito": "Direitos fundamentais",
+        "pergunta": "Que tipos de direito a Constituição garante? Dê um exemplo de cada tipo.",
+        "esperadas": [
+          "Individuais, como vida, liberdade, igualdade e expressão",
+          "Também saúde e educação, que pedem ação do Estado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que direito fundamental é só o Estado não atrapalhar",
+            "correcao": "Saúde e educação exigem que ele aja."
+          }
+        ],
+        "palavra": "sociais"
+      },
+      {
+        "conceito": "Cláusulas pétreas",
+        "pergunta": "O que são cláusulas pétreas, e por que existem? Cite uma.",
+        "esperadas": [
+          "Partes que não podem ser abolidas nem mudando a Constituição",
+          "Protegem a própria democracia",
+          "Exemplos: voto direto e secreto, separação dos poderes, forma federativa, direitos individuais"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que nada na Constituição pode mudar",
+            "correcao": "Ela já foi alterada mais de cem vezes; só esse núcleo é protegido contra abolição."
+          }
+        ],
+        "palavra": "emenda"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um presidente muito popular propõe fechar o STF \"porque atrapalha o povo\". Explique, com a Constituição e com Montesquieu, por que isso não pode ser feito nem por emenda.",
+      "esperadas": [
+        "Quem tem todo o poder tende a abusar dele",
+        "A separação dos poderes é cláusula pétrea",
+        "Popularidade ou maioria não autoriza eliminar o controle"
+      ]
+    }
+  },
+  "democracia": {
+    "passos": [
+      {
+        "conceito": "Democracia direta e representativa",
+        "pergunta": "Qual é a diferença entre democracia direta e representativa? O Brasil mistura as duas?",
+        "esperadas": [
+          "Direta: os cidadãos decidem eles mesmos",
+          "Representativa: elegem quem decide",
+          "Sim: a consulta de 1993 sobre monarquia ou república é um exemplo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a democracia de Atenas era para todos",
+            "correcao": "Mulheres, estrangeiros e escravizados não eram cidadãos."
+          }
+        ],
+        "palavra": "plebiscito"
+      },
+      {
+        "conceito": "Estado de direito",
+        "pergunta": "O que é o Estado de direito, e por que ele vale também para quem governa?",
+        "esperadas": [
+          "Todos obedecem às leis, inclusive governantes",
+          "Precisa haver juízes independentes para garantir isso"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é só \"ter leis\"",
+            "correcao": "Ditaduras também têm leis. O que importa é a lei limitar quem está no poder."
+          }
+        ],
+        "palavra": "tribunais"
+      },
+      {
+        "conceito": "Pluralismo",
+        "pergunta": "Por que uma democracia precisa de pluralismo?",
+        "esperadas": [
+          "Partidos, ideias e grupos diferentes convivem",
+          "Quem discorda do governo tem direito de existir e criticar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que quem perde a eleição deve se calar",
+            "correcao": "O direito de discordar é parte da democracia."
+          }
+        ],
+        "palavra": "oposição"
+      },
+      {
+        "conceito": "Erosão democrática",
+        "pergunta": "Como uma democracia pode morrer sem golpe militar? Cite dois sinais.",
+        "esperadas": [
+          "Um líder eleito enfraquece as instituições aos poucos",
+          "Sinais: ataque à imprensa e à Justiça, mudança de regras eleitorais, perseguição a adversários",
+          "Cada passo parece pequeno e legal"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que, se o governante foi eleito, não há risco",
+            "correcao": "Hoje muitas democracias caem justamente pelas mãos de eleitos."
+          }
+        ],
+        "palavra": "por dentro"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um governo eleito aumenta o número de juízes da corte suprema e nomeia aliados, tudo dentro da lei. Isso é democrático? Dê um argumento de cada lado e a sua conclusão.",
+      "esperadas": [
+        "A favor: foi eleito e seguiu o procedimento",
+        "Contra: enfraquece o controle e pode ser erosão democrática",
+        "Conclui com critério, não com simpatia pelo governo"
+      ]
+    }
+  },
+  "direitos-humanos": {
+    "passos": [
+      {
+        "conceito": "Universalidade",
+        "pergunta": "O que significa dizer que os direitos humanos são universais?",
+        "esperadas": [
+          "Valem para todas as pessoas, em qualquer lugar",
+          "Não dependem de mérito, conduta ou nacionalidade",
+          "Exemplo: nem um condenado pode ser torturado"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que proteger direitos impede a punição",
+            "correcao": "Garante julgamento justo e proíbe tortura; não impede a pena."
+          }
+        ],
+        "palavra": "por serem humanas"
+      },
+      {
+        "conceito": "Gerações de direitos",
+        "pergunta": "Quais são as três gerações de direitos? Dê um exemplo de cada.",
+        "esperadas": [
+          "Primeira: liberdades civis e políticas, como expressão",
+          "Segunda: sociais, como educação",
+          "Terceira: de todos em conjunto, como meio ambiente e paz"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que uma geração substitui a anterior",
+            "correcao": "Elas se somam. \"Geração\" é só uma forma didática de organizar."
+          }
+        ],
+        "palavra": "coletivos"
+      },
+      {
+        "conceito": "Dignidade humana",
+        "pergunta": "O que é dignidade humana, e por que ela proíbe a escravidão mesmo de quem \"aceita\"?",
+        "esperadas": [
+          "Toda pessoa tem valor em si",
+          "Não pode ser usada só como instrumento",
+          "Por isso o \"aceite\" não torna aceitável a escravidão"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que dignidade é algo que se perde por mau comportamento",
+            "correcao": "Ela pertence a toda pessoa, qualquer que seja a sua conduta."
+          }
+        ],
+        "palavra": "meio"
+      },
+      {
+        "conceito": "Direitos humanos na redação do ENEM",
+        "pergunta": "Em que parte da redação do ENEM o respeito aos direitos humanos pesa? Dê um exemplo do que evitar.",
+        "esperadas": [
+          "Na solução apresentada para o problema, avaliada na competência 5",
+          "Evitar castigo violento, tortura ou pena de morte"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que qualquer desrespeito zera a redação inteira",
+            "correcao": "O efeito é na competência 5, a da proposta."
+          }
+        ],
+        "palavra": "proposta de intervenção"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Alguém diz: \"direitos humanos só servem para defender bandido\". Responda em um parágrafo, sem atacar a pessoa.",
+      "esperadas": [
+        "Os direitos valem para todos, inclusive para quem foi acusado",
+        "Não impedem punir: garantem julgamento justo",
+        "Se o Estado puder tirá-los de alguns, qualquer um pode ser vítima de erro"
+      ]
+    }
+  },
+  "geopolitica": {
+    "passos": [
+      {
+        "conceito": "Ordem bipolar, unipolar e multipolar",
+        "pergunta": "O que diferencia uma ordem bipolar, uma unipolar e uma multipolar? Dê um exemplo de cada.",
+        "esperadas": [
+          "Bipolar: dois polos, como na Guerra Fria",
+          "Unipolar: um só, como os EUA nos anos 1990",
+          "Multipolar: vários, como hoje com EUA, China, União Europeia e outros"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar \"o mundo é multipolar\" como consenso",
+            "correcao": "É a leitura mais comum, mas há quem veja uma nova disputa entre dois, EUA e China."
+          }
+        ],
+        "palavra": "centros de poder"
+      },
+      {
+        "conceito": "Globalização",
+        "pergunta": "O que é globalização, e por que ela tem ganhadores e perdedores?",
+        "esperadas": [
+          "Economia, cultura e tecnologia ligadas em escala mundial",
+          "Ganha mais quem tem tecnologia e capital",
+          "Perde quem depende de matéria-prima ou viu a indústria ir embora"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela uniu o mundo de forma igual",
+            "correcao": "Milton Santos chamava essa imagem de fábula: na prática ela aprofunda desigualdades."
+          }
+        ],
+        "palavra": "integração"
+      },
+      {
+        "conceito": "Blocos econômicos",
+        "pergunta": "Para que servem os blocos econômicos? Cite um de que o Brasil faz parte.",
+        "esperadas": [
+          "Facilitar o comércio e coordenar políticas entre países",
+          "O Brasil participa, por exemplo, do bloco sul-americano criado em 1991"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que todo bloco funciona como a União Europeia",
+            "correcao": "O grau de integração varia muito. O BRICS, por exemplo, não tem livre-comércio nem moeda comum."
+          }
+        ],
+        "palavra": "Mercosul"
+      },
+      {
+        "conceito": "Soft power",
+        "pergunta": "O que é soft power? Dê um exemplo.",
+        "esperadas": [
+          "Influenciar por valores, prestígio e produções, e não por armas ou dinheiro",
+          "Exemplo: cinema e universidades dos EUA, K-pop da Coreia do Sul"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que soft power é ajuda em dinheiro",
+            "correcao": "Pagar ou punir é outro tipo de poder; aqui o que conta é a atração."
+          }
+        ],
+        "palavra": "cultura"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um produto que você usa. Descreva o caminho dele pelo mundo e diga quem ganha mais e quem ganha menos. O que Milton Santos diria?",
+      "esperadas": [
+        "Mostra etapas em países diferentes",
+        "Aponta quem fica com a maior parte do ganho e por quê",
+        "Milton Santos: a globalização prometida difere da real, e outra seria possível"
+      ]
+    }
+  },
+  "poder-legitimidade": {
+    "passos": [
+      {
+        "conceito": "Monopólio da força legítima",
+        "pergunta": "Como Weber define o Estado moderno? O que acontece quando uma milícia controla um bairro?",
+        "esperadas": [
+          "O Estado reivindica com sucesso ser o único a usar a força de modo legítimo numa área",
+          "A milícia disputa isso e enfraquece o Estado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda força usada pelo Estado é justa",
+            "correcao": "Legítima aqui quer dizer reconhecida; o abuso continua a ser abuso."
+          }
+        ],
+        "palavra": "território"
+      },
+      {
+        "conceito": "Dominação tradicional",
+        "pergunta": "Em que se apoia a dominação tradicional? Dê um exemplo.",
+        "esperadas": [
+          "Obedece-se porque sempre foi assim",
+          "Exemplo: reis ou chefes que herdam o poder"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela só existiu no passado",
+            "correcao": "Ainda aparece, por exemplo, em famílias e em monarquias."
+          }
+        ],
+        "palavra": "costume"
+      },
+      {
+        "conceito": "Dominação carismática",
+        "pergunta": "Em que se apoia a dominação carismática, e por que ela é instável?",
+        "esperadas": [
+          "Na devoção pessoal a um líder visto como fora do comum",
+          "Se ele falha ou morre, a obediência pode sumir",
+          "Por isso tende a virar regras e instituições"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que carisma é só ser simpático",
+            "correcao": "Para Weber é um poder especial atribuído pelos seguidores, bom ou mau."
+          }
+        ],
+        "palavra": "extraordinário"
+      },
+      {
+        "conceito": "Dominação racional-legal",
+        "pergunta": "A quem, ou a que, obedecemos na dominação racional-legal? Dê um exemplo.",
+        "esperadas": [
+          "A regras impessoais e à função, não à pessoa",
+          "Exemplo: o guarda de trânsito",
+          "É a base da burocracia moderna"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que burocracia quer dizer só demora e papelada",
+            "correcao": "Em Weber é um modo de organizar por regras e funções."
+          }
+        ],
+        "palavra": "cargo"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um governante, atual ou histórico. Que tipos de dominação de Weber aparecem no poder dele? Dizer que é legítimo é o mesmo que dizer que é justo?",
+      "esperadas": [
+        "Identifica pelo menos dois tipos misturados, com exemplos",
+        "Explica que legitimidade é aceitação",
+        "Um governo pode ser obedecido e ainda assim injusto"
+      ]
+    }
+  }
+}

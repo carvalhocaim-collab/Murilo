@@ -1,3 +1,4 @@
+import { AbasArea, Capitulos, Partes } from '../componentes/Dividir';
 import { Retrato } from '../componentes/Imagens';
 import { useState } from 'react';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
@@ -6,6 +7,7 @@ import { aulaPorId, marcos, paisPorId, paises, pessoasDoMarco, pessoasDoPais, te
 import { areaPorId, areas } from '../conteudo/biblioteca';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { NaoEncontrado } from './Modulo';
+import { useRolarAte } from '../componentes/PecasDireitos';
 
 const daArea = (nome: string) => (nome.endsWith('s') ? `das ${nome}` : `da ${nome}`);
 
@@ -19,13 +21,16 @@ function era(n: number) {
   return 'Século XXI';
 }
 
-/** Um momento histórico, com as ligações para países, áreas e aulas. */
-export function MarcoCartao({ m, mostrarAreas = true }: { m: Marco; mostrarAreas?: boolean }) {
+/** Um momento histórico: a data e o título sempre à vista; ao tocar, o texto e as ligações. */
+export function MarcoCartao({ m, mostrarAreas = true, aberto = false }: { m: Marco; mostrarAreas?: boolean; aberto?: boolean }) {
+  const ref = useRolarAte(aberto);
   return (
-    <article className="marco-historico" id={`marco-${m.id}`}>
-      <span className="marco-ano">{m.data}</span>
+    <details className="marco-dobra" open={aberto} ref={ref}>
+      <summary>
+        <span className="marco-ano">{m.data}</span>
+        <strong>{m.titulo}</strong>
+      </summary>
       <div className="marco-corpo">
-        <h3>{m.titulo}</h3>
         <p className="texto-leitura">{m.texto}</p>
         <p className="porque-marco">
           <strong>Por que marcou:</strong> {m.porque}
@@ -65,7 +70,7 @@ export function MarcoCartao({ m, mostrarAreas = true }: { m: Marco; mostrarAreas
         )}
         <PerguntarCoruja tipo="marco" id={m.id} />
       </div>
-    </article>
+    </details>
   );
 }
 
@@ -86,31 +91,33 @@ export function CartoesPessoas({ lista }: { lista: Pessoa[] }) {
   );
 }
 
-export function ListaMarcos({ lista, mostrarAreas = true }: { lista: Marco[]; mostrarAreas?: boolean }) {
+export function ListaMarcos({ lista, mostrarAreas = true, aberto }: { lista: Marco[]; mostrarAreas?: boolean; aberto?: string }) {
   return (
     <div className="lista-marcos">
       {lista.map((m) => (
-        <MarcoCartao key={m.id} m={m} mostrarAreas={mostrarAreas} />
+        <MarcoCartao key={m.id} m={m} mostrarAreas={mostrarAreas} aberto={m.id === aberto} />
       ))}
     </div>
   );
 }
 
 /** Momentos marcantes: de uma área (#/marcos/<área>) ou de todas (#/marcos). */
-export function Marcos({ area }: { area?: string }) {
+export function Marcos({ area, momento }: { area?: string; momento?: string }) {
   const a = area ? areaPorId.get(area) : undefined;
   if (area && !a) return <NaoEncontrado />;
   const lista = a ? marcos.filter((m) => m.areas.includes(a.id)) : marcos;
+  const eras = [...new Set(lista.map((m) => era(m.ano)))];
+  const alvo = marcos.find((m) => m.id === momento);
   const comMarcos = areas.filter((ar) => marcos.some((m) => m.areas.includes(ar.id)));
   return (
     <div className="pagina">
-      <a href={a ? `#/biblioteca/${a.id}` : '#/biblioteca'} className="voltar">‹ {a?.nome ?? 'Biblioteca'}</a>
+      <AbasArea area="mundo" atual="marcos" />
       <header className="cabeca-pagina">
         <span className="sobretitulo">Momentos que marcaram{a && ` · ${a.nome}`}</span>
         <h1>{a ? `A história ${daArea(a.nome)} em ${lista.length} momentos` : 'A história em momentos marcantes'}</h1>
         <p className="subtitulo">
-          Fatos, datas e lugares que mudaram a forma de pensar e de viver. Cada momento mostra as outras áreas que ele
-          toca, os países onde aconteceu e as aulas dos pensadores ligados a ele.
+          Escolha uma época e toque num momento para ler o que aconteceu, por que marcou e o que ele tem a ver com as
+          outras áreas.
         </p>
       </header>
       <nav className="filtro-areas" aria-label="Escolher área">
@@ -122,17 +129,18 @@ export function Marcos({ area }: { area?: string }) {
         ))}
       </nav>
       <AvisoConferido />
-      <ol className="linha-tempo">
-        {lista.map((m, i) => {
-          const novaEra = i === 0 || era(lista[i - 1].ano) !== era(m.ano);
-          return (
-            <li key={m.id}>
-              {novaEra && <span className="era">{era(m.ano)}</span>}
-              <MarcoCartao m={m} />
-            </li>
-          );
+      <Capitulos
+        inicial={alvo ? era(alvo.ano) : eras.length <= 2 ? eras[0] : null}
+        itens={eras.map((e) => {
+          const daEra = lista.filter((m) => era(m.ano) === e);
+          return {
+            id: e,
+            titulo: e,
+            sobre: daEra.length === 1 ? `1 momento · ${daEra[0].data}` : `${daEra.length} momentos · de ${daEra[0].data} a ${daEra[daEra.length - 1].data}`,
+            conteudo: <ListaMarcos lista={daEra} aberto={momento} />,
+          };
         })}
-      </ol>
+      />
     </div>
   );
 }
@@ -158,6 +166,8 @@ export function PaisTela({ id }: { id: string }) {
           <a href="#/direitos" className="botao-secundario">Direitos e leis</a></p>
       )}
 
+      <Partes chave={`pais:${p.id}`} rotulo={`Partes da página: ${p.nome}`} partes={[
+        { id: 'resumo', nome: 'Resumo', conteudo: <>
       {p.ficha && (
         <dl className="ficha-pais">
           {p.ficha.map((f) => (
@@ -169,66 +179,9 @@ export function PaisTela({ id }: { id: string }) {
         </dl>
       )}
 
-      <nav className="indice-pais" aria-label="Nesta página">
-        <span className="sobretitulo">Nesta página</span>
-        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('porque')?.scrollIntoView(); }}>Por que importa</a>
-        {p.geografia && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('geografia')?.scrollIntoView(); }}>Geografia</a>}
-        {p.capitulos && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('capitulos')?.scrollIntoView(); }}>História em detalhes</a>}
-        {pessoasDoPais(p.id).length > 0 && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('pessoas-pais')?.scrollIntoView(); }}>Pessoas</a>}
-        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('linha')?.scrollIntoView(); }}>Linha do tempo</a>
-        {p.livros && <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('livros')?.scrollIntoView(); }}>Livros</a>}
-        <a href={`#/pais/${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById('cartoes-pais')?.scrollIntoView(); }}>Cartões</a>
-      </nav>
-
       <section className="painel painel-faixa" aria-labelledby="porque">
         <h2 id="porque" className="titulo-secao">Por que importa para o mundo</h2>
         <ul className="lista">{p.porque.map((t, i) => <li key={i}>{t}</li>)}</ul>
-      </section>
-
-      {p.geografia && (
-        <section className="painel" aria-labelledby="geografia">
-          <h2 id="geografia" className="titulo-secao">Geografia</h2>
-          {p.geografia.map((t, i) => <p key={i} className="texto-leitura">{t}</p>)}
-        </section>
-      )}
-
-      {p.capitulos && (
-        <section aria-labelledby="capitulos" className="capitulos">
-          <h2 id="capitulos" className="titulo-secao">A história em detalhes</h2>
-          {p.capitulos.map((c, i) => (
-            <article key={c.titulo} className="capitulo">
-              <header>
-                <span className="sobretitulo">Capítulo {i + 1} · {c.periodo}</span>
-                <h3>{c.titulo}</h3>
-              </header>
-              {c.paragrafos.map((t, j) => <p key={j} className="texto-leitura">{t}</p>)}
-            </article>
-          ))}
-        </section>
-      )}
-
-      {pessoasDoPais(p.id).length > 0 && (
-        <section aria-labelledby="pessoas-pais">
-          <h2 id="pessoas-pais" className="titulo-secao">Pessoas que mudaram essa história</h2>
-          <CartoesPessoas lista={pessoasDoPais(p.id)} />
-        </section>
-      )}
-
-      <section aria-labelledby="linha">
-        <h2 id="linha" className="titulo-secao">A história em {p.linha.length} momentos</h2>
-        <ol className="linha-tempo">
-          {p.linha.map((l) => (
-            <li key={l.ano + l.titulo}>
-              <article className="marco-historico">
-                <span className="marco-ano">{l.ano}</span>
-                <div className="marco-corpo">
-                  <h3>{l.titulo}</h3>
-                  <p className="texto-leitura">{l.texto}</p>
-                </div>
-              </article>
-            </li>
-          ))}
-        </ol>
       </section>
 
       <section aria-labelledby="conexoes">
@@ -245,6 +198,40 @@ export function PaisTela({ id }: { id: string }) {
         </div>
       </section>
 
+</> },
+        p.capitulos && { id: 'historia', nome: 'História', conteudo: <>
+      {p.capitulos && (
+        <section aria-labelledby="capitulos">
+          <h2 id="capitulos" className="titulo-secao">A história em {p.capitulos.length} capítulos</h2>
+          <Capitulos
+            numerar
+            itens={p.capitulos.map((c) => ({
+              id: c.titulo,
+              titulo: c.titulo,
+              sobre: c.periodo,
+              conteudo: c.paragrafos.map((t, j) => <p key={j} className="texto-leitura">{t}</p>),
+            }))}
+          />
+        </section>
+      )}
+
+</> },
+        { id: 'tempo', nome: 'Linha do tempo', conteudo: <>
+      <section aria-labelledby="linha">
+        <h2 id="linha" className="titulo-secao">A história em {p.linha.length} momentos</h2>
+        <div className="lista-marcos">
+          {p.linha.map((l) => (
+            <details key={l.ano + l.titulo} className="marco-dobra">
+              <summary>
+                <span className="marco-ano">{l.ano}</span>
+                <strong>{l.titulo}</strong>
+              </summary>
+              <p className="marco-corpo texto-leitura">{l.texto}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       {marcosAqui.length > 0 && (
         <section aria-labelledby="marcos-pais">
           <h2 id="marcos-pais" className="titulo-secao">Momentos marcantes que aconteceram aqui</h2>
@@ -252,6 +239,26 @@ export function PaisTela({ id }: { id: string }) {
         </section>
       )}
 
+</> },
+        pessoasDoPais(p.id).length > 0 && { id: 'pessoas', nome: 'Pessoas', conteudo: <>
+      {pessoasDoPais(p.id).length > 0 && (
+        <section aria-labelledby="pessoas-pais">
+          <h2 id="pessoas-pais" className="titulo-secao">Pessoas que mudaram essa história</h2>
+          <CartoesPessoas lista={pessoasDoPais(p.id)} />
+        </section>
+      )}
+
+</> },
+        p.geografia && { id: 'geografia', nome: 'Geografia', conteudo: <>
+      {p.geografia && (
+        <section className="painel" aria-labelledby="geografia">
+          <h2 id="geografia" className="titulo-secao">Geografia</h2>
+          {p.geografia.map((t, i) => <p key={i} className="texto-leitura">{t}</p>)}
+        </section>
+      )}
+
+</> },
+        !!(p.livros || p.aulas.length || p.leia) && { id: 'livros', nome: 'Livros e aulas', conteudo: <>
       {p.livros && (
         <section className="painel" aria-labelledby="livros">
           <h2 id="livros" className="titulo-secao">Livros sobre {p.nome}, do mais fácil ao mais difícil</h2>
@@ -290,10 +297,14 @@ export function PaisTela({ id }: { id: string }) {
         </section>
       )}
 
+</> },
+        { id: 'cartoes', nome: 'Lembrar', conteudo: <>
       <section aria-labelledby="cartoes-pais">
         <h2 id="cartoes-pais" className="titulo-secao">Lembrar sem olhar</h2>
         <SessaoCartoes id="cartoes-pais" cartoes={p.cartoes} mostrarNiveis={false} rotuloBotao={`Estudar os cartões: ${p.nome}`} />
       </section>
+</> },
+      ]} />
     </div>
   );
 }

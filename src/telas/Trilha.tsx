@@ -3,15 +3,12 @@ import { Templo } from '../componentes/Templo';
 import { useEstado } from '../dados/estado';
 import { nivelAtual, situacaoModulo } from '../dados/srs';
 
+/** Os 13 módulos da Filosofia do Rascunho, dentro da área dela. */
 export function Trilha() {
   const { estados, exerciciosFeitos } = useEstado();
   return (
-    <div className="pagina">
-      <header className="cabeca-pagina">
-        <span className="sobretitulo">O templo da</span>
-        <h1>Filosofia do Rascunho</h1>
-        <p className="subtitulo">{mapaIntro}</p>
-      </header>
+    <>
+      <p className="subtitulo">{mapaIntro}</p>
       {etapas.map((e) => (
         <section key={e.numero} className="etapa" aria-labelledby={`etapa-${e.numero}`}>
           <h2 id={`etapa-${e.numero}`} className="titulo-etapa">
@@ -50,6 +47,6 @@ export function Trilha() {
           </ul>
         </section>
       ))}
-    </div>
+    </>
   );
 }

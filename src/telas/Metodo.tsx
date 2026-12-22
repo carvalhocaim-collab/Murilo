@@ -1,3 +1,4 @@
+import { Partes } from '../componentes/Dividir';
 import { bibliografia, introducao, NIVEIS, type Bloco } from '../conteudo';
 import { NotaCuidado } from '../componentes/TextoBase';
 import { LIMIAR_FIRME_DIAS } from '../dados/srs';
@@ -29,16 +30,14 @@ function Blocos({ blocos }: { blocos: Bloco[] }) {
 export function Metodo() {
   return (
     <div className="pagina estreita">
+      <a href="#/ajustes" className="voltar">‹ Ajustes</a>
       <header className="cabeca-pagina">
         <span className="sobretitulo">Método e fontes</span>
         <h1>Como esta trilha funciona</h1>
       </header>
 
-      <section className="painel">
-        <h2 className="titulo-secao">A trilha</h2>
-        <Blocos blocos={introducao} />
-      </section>
-
+      <Partes chave="metodo" rotulo="Partes do Método" partes={[
+        { id: 'niveis', nome: 'Níveis', conteudo: <>
       <section className="painel">
         <h2 className="titulo-secao">Os cinco níveis</h2>
         <ol className="lista-niveis claro">
@@ -74,6 +73,8 @@ export function Metodo() {
         </p>
       </section>
 
+</> },
+        { id: 'caderno', nome: 'Caderno', conteudo: <>
       <section className="painel" id="caderno">
         <h2 className="titulo-secao">Estudar com o caderno e fora do app</h2>
         <p className="texto-leitura">
@@ -134,6 +135,15 @@ export function Metodo() {
         </p>
       </section>
 
+</> },
+        { id: 'trilha', nome: 'Trilha', conteudo: <>
+      <section className="painel">
+        <h2 className="titulo-secao">A trilha</h2>
+        <Blocos blocos={introducao} />
+      </section>
+
+</> },
+        { id: 'fontes', nome: 'Fontes', conteudo: <>
       <section className="painel">
         <h2 className="titulo-secao">Bibliografia e fontes confiáveis</h2>
         <Blocos blocos={bibliografia} />
@@ -147,6 +157,8 @@ export function Metodo() {
         </p>
         <NotaCuidado abertura="A trilha trata de temas pesados, como sofrimento, dependência e finitude." />
       </section>
+</> },
+      ]} />
     </div>
   );
 }

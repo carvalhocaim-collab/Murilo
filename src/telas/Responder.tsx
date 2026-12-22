@@ -1,3 +1,4 @@
+import { AbasArea } from '../componentes/Dividir';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Coruja } from '../componentes/Templo';
 import { erroIA, useIA } from '../dados/ia';
@@ -97,10 +98,11 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
 
   return (
     <div className="pagina estreita responder">
+      <AbasArea area="coruja" atual="responder" />
       <header className="cabeca-pagina coruja-cabeca">
         <Coruja tamanho={54} />
         <div>
-          <span className="sobretitulo">Super Coruja</span>
+          <span className="sobretitulo">Coruja</span>
           <h1>Responder com a Coruja</h1>
           <p className="subtitulo">Cole ou compartilhe a mensagem que chegou. A Coruja lê a ficha da pessoa e sugere três respostas no seu jeito. Ela não envia nada: você escolhe, edita e manda.</p>
         </div>

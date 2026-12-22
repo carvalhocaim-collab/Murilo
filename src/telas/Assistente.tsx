@@ -1,3 +1,4 @@
+import { AbasArea } from '../componentes/Dividir';
 import { useEffect, useRef, useState } from 'react';
 import { Coruja } from '../componentes/Templo';
 import { carregarRespostasEnem } from '../dados/db';
@@ -202,27 +203,15 @@ export function Assistente() {
 
   return (
     <div className="pagina estreita coruja assistente">
+      <AbasArea area="coruja" atual="assistente" />
       <header className="cabeca-pagina coruja-cabeca">
         <Coruja tamanho={54} />
         <div>
-          <span className="sobretitulo">Super Coruja</span>
+          <span className="sobretitulo">Coruja</span>
           <h1>Sua assistente</h1>
           <p className="subtitulo">Sabe como está o seu dia, seus estudos e suas fichas. Organiza, lembra, sugere e abre a tela certa. Ela sugere; você decide.</p>
         </div>
       </header>
-
-      <nav className="atalhos-assistente" aria-label="Atalhos da Coruja">
-        <a className="painel painel-escuro atalho-psi" href="#/responder">
-          <span className="sobretitulo">Mensagens</span>
-          <strong>Responder com a Coruja</strong>
-          <span>Cole ou compartilhe uma mensagem do WhatsApp e receba três respostas no estilo da pessoa.</span>
-        </a>
-        <a className="painel painel-escuro atalho-psi" href="#/coruja">
-          <span className="sobretitulo">Estudar</span>
-          <strong>Coruja professora</strong>
-          <span>Explica em níveis, corrige, debate e te testa.</span>
-        </a>
-      </nav>
 
       <AvisosWhatsApp />
 

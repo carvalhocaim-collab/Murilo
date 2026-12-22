@@ -1,3 +1,4 @@
+import { Partes } from '../componentes/Dividir';
 import { useMemo } from 'react';
 import { DISCIPLINAS_ENEM, NIVEIS, marcos, temasBrasil, temasEnem, type Aula } from '../conteudo';
 import { PAGINAS_POLITICA } from '../dados/direitos';
@@ -137,6 +138,7 @@ export function MateriasTela() {
           <li key={m.id}><CartaoMateria m={m} atv={atv} hoje={m.id === doDia.id} /></li>
         ))}
       </ul>
+      <p><a href="#/capacidades">Mapa de capacidades</a>: matemática, português e como estudar, degrau por degrau.</p>
     </div>
   );
 }
@@ -190,6 +192,8 @@ function MateriaAulas({ m }: { m: Materia }) {
         )}
       </div>
 
+      <Partes chave={`materia:${m.id}`} rotulo={`Partes de ${m.nome}`} partes={[
+        { id: 'aulas', nome: 'Aulas', conteudo: <>
       {m.id === 'politica' && (
         <section aria-labelledby="t-governo">
           <h2 id="t-governo" className="titulo-secao">Como o Brasil é governado</h2>
@@ -204,14 +208,18 @@ function MateriaAulas({ m }: { m: Materia }) {
         </section>
       )}
 
-      <EscadaArea area={m.id} nome={m.nome} />
-
       <section aria-labelledby="t-trilha">
         <h2 id="t-trilha" className="titulo-secao">Trilha · {lista.length} aulas</h2>
         <p className="nota-lateral">Em ordem histórica. Cada aula: a pergunta, a vida, as ideias, um argumento, as críticas e cartões para lembrar.</p>
         <ol className="trilha-materia">{lista.map((a, i) => <LinhaAula key={a.id} a={a} n={i + 1} atual={a.id === prox?.id} lado={[0, 1, 2, 1, 0, -1, -2, -1][i % 8]} />)}</ol>
       </section>
 
+</> },
+        { id: 'escada', nome: 'Minha escada', conteudo: <>
+      <EscadaArea area={m.id} nome={m.nome} />
+
+</> },
+        { id: 'alem', nome: 'Livros e mais', conteudo: <>
       <section className="painel" aria-labelledby="t-mais">
         <h2 id="t-mais" className="titulo-secao">Para ir além</h2>
         <ul className="lista">
@@ -245,6 +253,8 @@ function MateriaAulas({ m }: { m: Materia }) {
           </ul>
         </section>
       )}
+</> },
+      ]} />
     </>
   );
 }
@@ -272,34 +282,13 @@ function MateriaCap({ m }: { m: Materia }) {
       {m.id === 'matematica' && <MatematicaHoje />}
       {m.id !== 'estudo' && <p className="acoes"><a className="botao" href="#/capacidades/hoje">Fazer o treino do dia (5 min)</a></p>}
       <div className="grade-capacidades">{areas.map((a) => <PainelArea key={a.id} area={a} />)}</div>
+      {m.id === 'estudo' && <p><a href="#/metodo">O método do app</a>: os cinco níveis, o caderno e as pesquisas por trás.</p>}
       {m.id === 'portugues' && (
         <section className="painel">
           <h2 className="titulo-secao">Escrever</h2>
           <p><a href="#/enem/redacao">Treino de redação do ENEM</a>, com correção nas cinco competências.</p>
         </section>
       )}
-    </>
-  );
-}
-
-function MateriaRascunho() {
-  const { estados, exerciciosFeitos } = useEstado();
-  const atual = moduloAtual(estados, exerciciosFeitos);
-  return (
-    <>
-      <div className="acoes">
-        <a className="botao botao-grande" href={`#/estudar/${atual.id}`}>
-          Lição do módulo {atual.numero}
-          <span className="botao-detalhe">{atual.titulo}</span>
-        </a>
-      </div>
-      <section className="painel">
-        <ul className="lista">
-          <li><a href="#/templo">O Templo</a>: os 13 módulos e os cinco níveis de cada um</li>
-          <li><a href="#/rascunho">Área do Rascunho</a>: versões, textos, conceitos, críticas e conexões</li>
-          <li><a href={`#/modulo/${atual.id}#exercicios`}>Exercícios de escrita do módulo {atual.numero}</a></li>
-        </ul>
-      </section>
     </>
   );
 }
@@ -324,7 +313,6 @@ export function MateriaTela({ id }: { id?: string }) {
       </header>
       {m.tipo === 'aulas' && <MateriaAulas m={m} />}
       {m.tipo === 'capacidade' && <MateriaCap m={m} />}
-      {m.tipo === 'rascunho' && <MateriaRascunho />}
     </div>
   );
 }

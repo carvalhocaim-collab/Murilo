@@ -1,0 +1,292 @@
+{
+  "id": "brasil-1995-2002",
+  "nome": "Brasil de 1995 a 2002: governo FHC",
+  "datas": "1995–2002 · moeda estável, privatizações e apagão",
+  "ano": 1995,
+  "contexto": [
+    "Fernando Henrique Cardoso, o FHC, tinha sido ministro da Fazenda quando o Plano Real foi preparado. Com a inflação em queda, ele ganhou a eleição de 1994 já no primeiro turno e governou por dois mandatos.",
+    "O desafio era manter a inflação baixa. Para isso o governo segurou o valor do real perto do dólar, manteve juros altos e mudou o papel do Estado: vendeu empresas públicas e criou agências para fiscalizar os setores privatizados.",
+    "O preço apareceu em crises vindas de fora, em desemprego alto e em dívida maior. Em 1999 o país trocou de regime econômico, e boa parte das regras criadas ali orientou os governos seguintes."
+  ],
+  "linha": [
+    {
+      "data": "Outubro de 1994",
+      "titulo": "FHC é eleito no primeiro turno",
+      "texto": "Teve 54,28% dos votos válidos. Em 1998 seria reeleito, também no primeiro turno, com 53,06%. São as duas únicas eleições presidenciais desde 1989 decididas sem segundo turno.",
+      "fontes": [
+        "votos"
+      ]
+    },
+    {
+      "data": "1995",
+      "titulo": "A inflação despenca",
+      "texto": "A inflação de 12 meses, que tinha passado de 2.000% antes do real, terminou 1995 em 22,4%. Em 1998 ficou abaixo de 2%.",
+      "fontes": [
+        "arquivos",
+        "ibre25"
+      ]
+    },
+    {
+      "data": "17 de abril de 1996",
+      "titulo": "Massacre de Eldorado do Carajás",
+      "texto": "No Pará, policiais militares atiraram contra trabalhadores sem-terra que bloqueavam uma estrada. Dezenove morreram no local e dois depois, por causa dos ferimentos. Só os dois comandantes foram condenados.",
+      "fontes": [
+        "eldorado"
+      ]
+    },
+    {
+      "data": "Maio de 1997",
+      "titulo": "A Vale é vendida",
+      "texto": "O controle da Companhia Vale do Rio Doce foi a leilão por R$ 3,338 bilhões. O preço foi contestado em dezenas de ações na Justiça.",
+      "fontes": [
+        "vale"
+      ]
+    },
+    {
+      "data": "4 de junho de 1997",
+      "titulo": "A reeleição é aprovada",
+      "texto": "O Senado concluiu a votação por 62 a 14. Semanas antes, a Folha de S.Paulo tinha publicado gravações em que um deputado dizia ter recebido R$ 200 mil para votar a favor. FHC sempre negou participação; o caso não foi esclarecido na Justiça.",
+      "fontes": [
+        "reeleicao",
+        "fhcerro"
+      ]
+    },
+    {
+      "data": "Julho de 1998",
+      "titulo": "Venda do sistema Telebrás",
+      "texto": "As telefônicas públicas foram divididas em 12 empresas e vendidas por cerca de R$ 22 bilhões.",
+      "fontes": [
+        "bndes"
+      ]
+    },
+    {
+      "data": "Janeiro de 1999",
+      "titulo": "O real se desvaloriza e a política muda",
+      "texto": "Depois das crises da Ásia (1997) e da Rússia (1998), o governo deixou de segurar o dólar. No lugar entraram o câmbio flutuante, as metas de inflação e as metas para as contas públicas.",
+      "fontes": [
+        "ibre25"
+      ]
+    },
+    {
+      "data": "4 de maio de 2000",
+      "titulo": "Lei de Responsabilidade Fiscal",
+      "texto": "A lei passou a limitar gastos com pessoal e dívidas de governos federal, estaduais e municipais.",
+      "fontes": [
+        "lrf"
+      ]
+    },
+    {
+      "data": "2001–2002",
+      "titulo": "O racionamento de energia",
+      "texto": "Com reservatórios baixos e pouco investimento em geração e transmissão, o país teve de cortar cerca de 20% do consumo por mais de nove meses.",
+      "fontes": [
+        "apagao"
+      ]
+    }
+  ],
+  "pergunta": "Vale a pena manter a inflação baixa a qualquer custo? Quem ganha e quem paga?",
+  "conceitos": [
+    {
+      "nome": "Privatização",
+      "explicacao": "Venda de empresas do Estado para donos privados. Pode render dinheiro ao governo e atrair investimento, mas transfere decisões e lucros.",
+      "exemplo": "A Vale (1997) e as telefônicas do sistema Telebrás (1998)."
+    },
+    {
+      "nome": "Agência reguladora",
+      "explicacao": "Órgão público que fixa regras e fiscaliza um setor em que empresas privadas prestam serviço essencial.",
+      "exemplo": "A Anatel cuida das telecomunicações e a Aneel, da energia elétrica."
+    },
+    {
+      "nome": "Tripé macroeconômico",
+      "explicacao": "As três regras adotadas em 1999: câmbio flutuante, meta de inflação e meta para as contas públicas.",
+      "exemplo": "Quando o dólar sobe, o Banco Central não promete mais um preço fixo. Ele usa os juros para manter a inflação perto da meta."
+    },
+    {
+      "nome": "Reeleição",
+      "explicacao": "Desde 1997, presidente, governadores e prefeitos podem disputar um segundo mandato seguido.",
+      "exemplo": "FHC, Lula e Dilma se reelegeram no cargo. Bolsonaro, em 2022, foi o primeiro presidente a tentar e perder."
+    }
+  ],
+  "leituras": [
+    {
+      "pergunta": "O governo FHC modernizou o país ou enfraqueceu o Estado?",
+      "itens": [
+        {
+          "nome": "Modernizou e deu estabilidade",
+          "quem": "Economistas que participaram ou se aproximam do plano, como Gustavo Franco e Fabio Giambiagi",
+          "texto": "Sem acabar com a inflação, nada mais seria possível. A abertura, as privatizações e as metas de 1999 criaram uma base que os governos seguintes usaram.",
+          "limite": "O déficit nas contas externas foi alto e o ajuste das contas públicas só apareceu em 1998, já perto da crise.",
+          "fontes": [
+            "ibre25"
+          ]
+        },
+        {
+          "nome": "A estabilidade custou caro demais",
+          "quem": "O sociólogo Brasilio Sallum Jr., da USP, e críticos à esquerda",
+          "texto": "Real valorizado e juros altos trouxeram crescimento fraco, desemprego, venda de empresas ao capital estrangeiro e renda para quem tinha títulos da dívida.",
+          "limite": "O texto é de 1999 e não pôde avaliar o que veio depois. A inflação baixa também protegeu a renda dos pobres, que não tinham como se defender dela.",
+          "fontes": [
+            "sallum"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "A privatização foi um bom negócio?",
+      "itens": [
+        {
+          "nome": "As empresas melhoraram",
+          "quem": "Anuatti-Neto, Barossi-Filho, Carvalho e Macedo",
+          "texto": "Ao comparar as empresas antes e depois da venda, o estudo achou mais eficiência e mais lucro.",
+          "limite": "Os próprios autores avisam que parte do ganho pode vir de preços maiores. Outros estudos citados por eles acharam menos empregos diretos.",
+          "fontes": [
+            "rbe"
+          ]
+        },
+        {
+          "nome": "O patrimônio saiu barato",
+          "quem": "Nomes como Luiz Pinguelli Rosa e Carlos Lessa",
+          "texto": "No caso da Vale, dizem que as reservas de minério foram subestimadas e que a empresa valia muito mais.",
+          "limite": "O valor cresceu muito depois também por causa da alta do minério e de investimentos feitos após a venda. Comparar o preço de 1997 com o de 2006 não prova, sozinho, que o leilão foi errado.",
+          "fontes": [
+            "vale"
+          ]
+        }
+      ]
+    }
+  ],
+  "argumento": {
+    "titulo": "Por que o Brasil trocou de regime econômico em 1999",
+    "passos": [
+      "Para derrubar a inflação, o governo manteve o real forte, perto do dólar.",
+      "Com o real forte, importar ficou barato e exportar ficou caro. Passaram a faltar dólares nas contas do país.",
+      "Para atrair dólares, os juros subiram, e a dívida e o desemprego também.",
+      "Quando as crises da Ásia e da Rússia assustaram investidores, defender o real ficou impossível.",
+      "Por isso o país deixou o dólar flutuar e passou a controlar a inflação com metas e juros."
+    ],
+    "fonte": "FGV Ibre, 25 anos do Plano Real; Brasilio Sallum Jr., O Brasil sob Cardoso (1999)."
+  },
+  "criticas": [
+    {
+      "quem": "Cuidado com o antes e depois",
+      "texto": "Que algo tenha acontecido durante um governo não prova que foi causado por ele. As crises da Ásia e da Rússia, por exemplo, vieram de fora."
+    },
+    {
+      "quem": "Neoliberalismo é um rótulo disputado",
+      "texto": "Críticos chamam assim as reformas dos anos 1990. Muitos dos que as fizeram recusam o nome. Ao usar a palavra, diga o que ela descreve: abertura, privatização e menos Estado na produção."
+    }
+  ],
+  "ligacao": "A conta de luz, o celular e os juros do cartão ainda funcionam com regras criadas nesses anos.",
+  "leia": "Saga brasileira, de Miriam Leitão (Record), sobre a inflação e o real. Para o lado crítico, leia o artigo de Brasilio Sallum Jr., que está em Leituras.",
+  "ver": [
+    {
+      "texto": "Aula: Inflação e o Plano Real",
+      "rota": "#/aula/inflacao-plano-real"
+    },
+    {
+      "texto": "Aula: Questão agrária",
+      "rota": "#/aula/questao-agraria"
+    },
+    {
+      "texto": "Quem faz o quê na política",
+      "rota": "#/politica/poderes"
+    }
+  ],
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é o tripé macroeconômico de 1999?",
+      "verso": "Câmbio flutuante, metas de inflação e metas para as contas públicas."
+    },
+    {
+      "nivel": 1,
+      "frente": "Para que serve uma agência reguladora?",
+      "verso": "Para criar regras e fiscalizar setores essenciais prestados por empresas privadas, como energia e telefonia."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quais foram duas grandes privatizações do governo FHC?",
+      "verso": "A Vale do Rio Doce (1997) e o sistema Telebrás (1998)."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que mudou nas eleições com a emenda de 1997?",
+      "verso": "Presidente, governadores e prefeitos passaram a poder disputar a reeleição."
+    },
+    {
+      "nivel": 3,
+      "frente": "Privatizações: qual é o melhor argumento de cada lado?",
+      "verso": "A favor: as empresas vendidas ficaram mais eficientes e lucrativas. Contra: houve patrimônio vendido por preço contestado, e parte do ganho pode ter vindo de tarifas maiores."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que não basta dizer “a dívida subiu, então o governo foi ruim”?",
+      "verso": "Porque é preciso separar o efeito das decisões do governo do efeito de crises externas e do custo de baixar a inflação."
+    }
+  ],
+  "ficha": "",
+  "tema": true,
+  "conferido": "2026-12-22",
+  "fontes": [
+    {
+      "id": "votos",
+      "nome": "Agência Brasil, votação dos presidentes eleitos de 1989 a 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais"
+    },
+    {
+      "id": "arquivos",
+      "nome": "Agência Senado, a inflação antes do Plano Real",
+      "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+    },
+    {
+      "id": "ibre25",
+      "nome": "FGV Ibre, 25 anos do Plano Real",
+      "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+    },
+    {
+      "id": "eldorado",
+      "nome": "Agência Gov, Eldorado do Carajás 30 anos depois (2026)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202604/caminhos-da-reportagem-revisita-massacre-de-eldorado-do-carajas-tres-decadas-depois"
+    },
+    {
+      "id": "vale",
+      "nome": "Congresso em Foco, a venda da Vale na Justiça (2006)",
+      "url": "https://www.congressoemfoco.com.br/noticia/74162/privatizacao-sub-judice"
+    },
+    {
+      "id": "reeleicao",
+      "nome": "Agência Senado, aprovação da reeleição (4 de junho de 1997)",
+      "url": "https://www12.senado.leg.br/noticias/materias/1997/06/04/reeleicao-tem-aprovacao-final-62-votos-a-favor-e-14-contra"
+    },
+    {
+      "id": "fhcerro",
+      "nome": "Folha de Pernambuco, FHC sobre a reeleição e a compra de votos (2020)",
+      "url": "https://www.folhape.com.br/politica/fhc-faz-mea-culpa-e-afirma-que-emenda-que-permitiu-reeleicao-foi-um/153848/"
+    },
+    {
+      "id": "bndes",
+      "nome": "BNDES, histórico das privatizações",
+      "url": "https://www.bndes.gov.br/wps/portal/site/home/transparencia/desestatizacao/processos-encerrados/Historico"
+    },
+    {
+      "id": "lrf",
+      "nome": "Agência Senado, sanção da Lei de Responsabilidade Fiscal (2000)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2000/05/04/sancionada-lei-de-responsabilidade-fiscal"
+    },
+    {
+      "id": "apagao",
+      "nome": "Canal Solar, 25 anos do racionamento de 2001",
+      "url": "https://canalsolar.com.br/apagao-de-2001-completa-vinte-cinco-anos-anos/"
+    },
+    {
+      "id": "sallum",
+      "nome": "Brasilio Sallum Jr., O Brasil sob Cardoso, Tempo Social (USP, 1999)",
+      "url": "https://revistas.usp.br/ts/article/download/12305/14082/15188"
+    },
+    {
+      "id": "rbe",
+      "nome": "Anuatti-Neto, Barossi-Filho, Carvalho e Macedo, Revista Brasileira de Economia (2005)",
+      "url": "https://periodicos.fgv.br/rbe/article/download/898/72/320"
+    }
+  ]
+}

@@ -21,9 +21,33 @@ function validarGuiada(a, g) {
     if (!nomes.has(p.conceito)) throw new Error(`${a.id}: passo "${p.conceito}" não é um conceito da aula`);
     for (const k of ['pergunta', 'palavra']) if (typeof p[k] !== 'string' || !p[k].trim()) throw new Error(`${a.id}/${p.conceito}: falta "${k}"`);
     if (!p.esperadas?.length) throw new Error(`${a.id}/${p.conceito}: faltam ideias esperadas`);
+    if (p.pergunta.toLowerCase().includes(p.palavra.toLowerCase())) throw new Error(`${a.id}/${p.conceito}: a palavra-chave "${p.palavra}" já aparece na pergunta`);
     if (!p.erros?.length) throw new Error(`${a.id}/${p.conceito}: faltam erros comuns`);
   }
   if (!g.pratica?.pergunta || !g.pratica.esperadas?.length) throw new Error(`${a.id}: falta a prática da aula guiada`);
+}
+
+// Aulas de história recente: todo fato e toda leitura apontam para uma fonte com link.
+function validarFontes(a) {
+  const comFontes = [...(a.linha ?? []), ...(a.comparacao ?? []), ...(a.leituras ?? []).flatMap((l) => l.itens)];
+  if (!comFontes.length) return;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(a.conferido ?? '')) throw new Error(`${a.id}: falta o dia da conferência`);
+  const fontes = new Map((a.fontes ?? []).map((f) => [f.id, f]));
+  for (const f of fontes.values()) if (!f.nome || !f.url?.startsWith('https://')) throw new Error(`${a.id}: fonte incompleta ${f.id}`);
+  const usadas = new Set();
+  for (const x of comFontes) {
+    const onde = `${a.id}/${x.titulo ?? x.tema ?? x.nome}`;
+    if (!x.fontes?.length) throw new Error(`${onde}: falta a fonte`);
+    for (const id of x.fontes) {
+      if (!fontes.has(id)) throw new Error(`${onde}: fonte desconhecida ${id}`);
+      usadas.add(id);
+    }
+  }
+  for (const id of fontes.keys()) if (!usadas.has(id)) throw new Error(`${a.id}: fonte sem uso ${id}`);
+  for (const l of a.leituras ?? []) {
+    if (l.itens.length < 2) throw new Error(`${a.id}: "${l.pergunta}" precisa de duas leituras ou mais`);
+    for (const x of l.itens) if (!x.quem || !x.texto || !x.limite) throw new Error(`${a.id}/${x.nome}: leitura incompleta`);
+  }
 }
 
 const aulas = [];
@@ -35,6 +59,7 @@ for (const area of readdirSync(pasta).sort()) {
     if (ids.has(a.id)) throw new Error(`Aula repetida: ${a.id}`);
     ids.add(a.id);
     a.area = area;
+    validarFontes(a);
     a.cartoes = a.cartoes.map((c, i) => {
       if (![1, 2, 3, 4].includes(c.nivel)) throw new Error(`${a.id}: nível inválido`);
       return { id: `p.${a.id}-${i + 1}`, modulo: `aula:${a.id}`, nivel: c.nivel, frente: c.frente, verso: c.verso };

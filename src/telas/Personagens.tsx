@@ -1,3 +1,4 @@
+import { AbasArea } from '../componentes/Dividir';
 import { Retrato } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { AvisoConferido } from '../componentes/AvisoConferido';
@@ -20,7 +21,7 @@ export function Personagens() {
   const areasUsadas = [...new Set(pessoas.flatMap((p) => p.areas))];
   return (
     <div className="pagina">
-      <a href="#/mundo" className="voltar">‹ Mundo</a>
+      <AbasArea area="mundo" atual="personagens" />
       <header className="cabeca-pagina">
         <span className="sobretitulo">Sub-histórias</span>
         <h1>Pessoas que mudaram a história</h1>
