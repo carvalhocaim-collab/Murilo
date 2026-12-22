@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import * as db from './db';
+import { SINCRONIZOU } from './sincronia';
 import type { Ajustes, Escrita, EstadoLeitura, Leitura, TipoEscrita } from './db';
 import { novoEstado, responder, type Confianca, type Estados, type EstadoCartao, type Grade, type RegistroRevisao } from './srs';
 
@@ -44,6 +45,8 @@ export function ProvedorEstado({ children }: { children: ReactNode }) {
     recarregar();
     // Pede ao navegador para não apagar os dados quando faltar espaço.
     navigator.storage?.persist?.();
+    window.addEventListener(SINCRONIZOU, recarregar);
+    return () => window.removeEventListener(SINCRONIZOU, recarregar);
   }, [recarregar]);
 
   const responderCartao = useCallback(

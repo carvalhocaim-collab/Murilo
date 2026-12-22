@@ -9,6 +9,7 @@ import { novoEstado, previsaoIntervalos, Rating, type Confianca, type Grade } fr
 import { intervalo } from '../formatos';
 import { tocar } from '../dados/sons';
 import { Coruja } from './Templo';
+import { CorrecaoCoruja } from './CorrecaoCoruja';
 
 const CONFIANCAS: { valor: Confianca; rotulo: string }[] = [
   { valor: 1, rotulo: 'Chute' },
@@ -43,6 +44,7 @@ export function CartaoEstudo({
   const [conferindo, setConferindo] = useState(false);
   const [confianca, setConfianca] = useState<Confianca | undefined>();
   const [salvando, setSalvando] = useState(false);
+  const [sugerida, setSugerida] = useState<Grade | null>(null);
   // Depois de marcar a nota, uma faixa sobe do rodapé com o resultado e o botão Continuar.
   const [marcada, setMarcada] = useState<Grade | null>(null);
   const continuar = useRef<HTMLButtonElement>(null);
@@ -55,6 +57,7 @@ export function CartaoEstudo({
     setConferindo(false);
     setConfianca(undefined);
     setMarcada(null);
+    setSugerida(null);
     // Cartão novo: volta ao topo dele (com a barra de progresso à vista) sem pular para o campo.
     const topo = secao.current?.getBoundingClientRect().top;
     if (topo !== undefined && topo < 0) window.scrollTo({ top: Math.max(0, window.scrollY + topo - 120) });
@@ -198,6 +201,7 @@ export function CartaoEstudo({
               {lingua && fala && <BotaoOuvir texto={fala} lang={lingua.voz} />}
             </div>
           </div>
+          {!noCaderno && resposta.trim() && <CorrecaoCoruja key={cartao.id} cartao={cartao} resposta={resposta} aoSugerir={setSugerida} />}
           {confianca === 3 && (
             <p className="aviso-pequeno">
               Você marcou “tenho certeza”. Se errou, preste atenção a este: um erro feito com certeza é dos que mais vale revisar.
@@ -212,11 +216,11 @@ export function CartaoEstudo({
               <button
                 key={n.nota}
                 type="button"
-                className={`nota nota-${n.nota}`}
+                className={`nota nota-${n.nota}${sugerida === n.nota ? ' nota-sugerida' : ''}`}
                 disabled={salvando || marcada !== null}
                 onClick={() => marcar(n.nota)}
               >
-                <strong>{n.rotulo}</strong>
+                <strong>{n.rotulo}{sugerida === n.nota && <span className="escondido"> (sugerida pela Coruja)</span>}</strong>
                 <span>{n.dica}</span>
                 {previsao && <span className="nota-quando">volta em {intervalo(previsao[n.nota])}</span>}
               </button>

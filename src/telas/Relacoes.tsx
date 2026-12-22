@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
+import { SINCRONIZOU } from '../dados/sincronia';
 import { sincronizarNomes } from '../dados/nativo';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
@@ -24,8 +25,11 @@ export function usePessoas() {
   const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
   useEffect(() => {
     let vivo = true;
-    carregarPessoas().then((p) => vivo && setPessoas(p));
-    return () => { vivo = false; };
+    const ler = () => { carregarPessoas().then((p) => vivo && setPessoas(p)); };
+    ler();
+    // chegou coisa do outro aparelho: sem reler, salvar daqui desfaria o que veio de lá
+    window.addEventListener(SINCRONIZOU, ler);
+    return () => { vivo = false; window.removeEventListener(SINCRONIZOU, ler); };
   }, []);
   // No app Android, os avisos do WhatsApp só valem para quem tem ficha.
   const nomes = pessoas?.map((p) => p.nome).sort().join('|');

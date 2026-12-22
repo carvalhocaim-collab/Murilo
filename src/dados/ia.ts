@@ -35,7 +35,7 @@ export function amostraPelaChave(chave: string): Sample {
         max_tokens: 4000,
         betas: ['server-side-fallback-2026-07-01'],
         fallbacks: 'default',
-        output_config: { effort: 'medium' },
+        output_config: { effort: opts.modelTier === 'quick' ? 'low' : 'medium' },
         messages: mensagens,
       },
       { signal: opts.signal },

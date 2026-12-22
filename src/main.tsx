@@ -13,9 +13,11 @@ import './estilos.css';
 import { App } from './App';
 import { ProvedorEstado } from './dados/estado';
 import { iniciarCopiaAutomatica } from './dados/backup';
+import { iniciarSincronia } from './dados/sincronia';
 import { receberCompartilhado } from './dados/compartilhado';
 
 iniciarCopiaAutomatica();
+iniciarSincronia();
 receberCompartilhado();
 
 createRoot(document.getElementById('raiz')!).render(

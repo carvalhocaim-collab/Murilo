@@ -1,0 +1,39 @@
+import { useEffect, useState } from 'react';
+import { noAndroid } from '../dados/nativo';
+
+const REPO = 'carvalhocaim-collab/murilo';
+/** Número da versão, posto pela geração do APK. Zero fora dela. */
+const ESTA = Number(import.meta.env.VITE_VERSAO_ANDROID) || 0;
+
+/** O número que a página de download publica no título: "App Android do Rascunho, versão 42". */
+export const lerVersao = (titulo: string) => Number(/versão (\d+)/.exec(titulo)?.[1] ?? 0);
+
+/** No app Android, diz se há uma versão nova para baixar. */
+export function VersaoAndroid() {
+  const android = noAndroid();
+  const [nova, setNova] = useState<number | null>(null);
+  useEffect(() => {
+    if (!android) return;
+    let vivo = true;
+    fetch(`https://api.github.com/repos/${REPO}/releases/tags/android`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((r) => vivo && r && setNova(lerVersao(r.name ?? '')))
+      .catch(() => { /* sem internet: não avisa */ });
+    return () => { vivo = false; };
+  }, [android]);
+
+  if (!android) return null;
+  return (
+    <section className="painel">
+      <h2 className="sobretitulo">Versão do app</h2>
+      {nova && nova > ESTA ? (
+        <>
+          <p>Há uma versão nova ({nova}). Baixe, abra o arquivo e toque em Atualizar.</p>
+          <a className="botao" href={`https://github.com/${REPO}/releases/download/android/rascunho.apk`} target="_blank" rel="noreferrer">Baixar a versão nova</a>
+        </>
+      ) : (
+        <p>{ESTA ? `Versão ${ESTA}.` : 'Versão de teste.'} {nova !== null && 'É a mais nova.'}</p>
+      )}
+    </section>
+  );
+}

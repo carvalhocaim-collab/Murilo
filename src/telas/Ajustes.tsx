@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { PlanoRotina } from '../componentes/PlanoRotina';
+import { Sincronia } from '../componentes/Sincronia';
+import { VersaoAndroid } from '../componentes/VersaoAndroid';
+import { correcaoAutomatica, ligarCorrecaoAutomatica } from '../dados/correcao';
 import { lerChave, salvarChave } from '../dados/coruja';
 import {
   arquivoAutomatico, baixarCopia, desligarArquivoAutomatico, escolherArquivoAutomatico, guardarCopia, pedirPersistencia,
   reativarArquivoAutomatico, temCopiaAutomatica, ultimaCopia,
 } from '../dados/backup';
+import { desligarSincronia, esquecerBase, lerSincronia } from '../dados/sincronia';
 import { apagarTudo, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
@@ -53,10 +57,12 @@ export function Ajustes() {
       const ok = window.confirm(
         `Restaurar a cópia de ${dataHora(copia.exportadoEm)}? ` +
           `Ela tem ${copia.cartoes.length} cartões estudados, ${copia.escritas.length} textos e ${copia.pessoas.length} fichas de Relações. ` +
-          `Os dados atuais deste aparelho (${estados.size} cartões, ${escritas.length} textos) serão substituídos.`,
+          `Os dados atuais deste aparelho (${estados.size} cartões, ${escritas.length} textos) serão substituídos.` +
+          (lerSincronia() ? ' Depois, a sincronização junta a cópia com o que está no GitHub.' : ''),
       );
       if (!ok) return;
       await importar(texto);
+      await esquecerBase();
       await recarregar();
       setMensagem('Cópia restaurada.');
     } catch (e) {
@@ -67,7 +73,8 @@ export function Ajustes() {
   }
 
   async function apagar() {
-    if (!window.confirm('Apagar todo o progresso, todos os textos e as fichas de Relações deste aparelho? Isso não pode ser desfeito. Baixe uma cópia antes, se quiser guardar.')) return;
+    if (!window.confirm('Apagar todo o progresso, todos os textos e as fichas de Relações deste aparelho? Isso não pode ser desfeito. Baixe uma cópia antes, se quiser guardar. A sincronização será desligada aqui, e o outro aparelho não perde nada.')) return;
+    await desligarSincronia();
     await apagarTudo();
     await recarregar();
     setMensagem('Dados apagados.');
@@ -148,11 +155,13 @@ export function Ajustes() {
 
       <LembretePausaAjuste />
 
+      <Sincronia />
+
       <section className="painel">
         <h2 className="sobretitulo">Seus dados</h2>
         <p>
-          Tudo fica guardado só neste aparelho, sem conta e sem servidor. O progresso do celular e o do computador não se
-          sincronizam sozinhos: para levar de um para o outro, baixe a cópia num e restaure no outro.
+          Tudo fica guardado neste aparelho. Só sai daqui o que você mandar: a cópia de segurança ou a sincronização acima,
+          que vai cifrada para a sua conta do GitHub. Restaurar uma cópia troca o que está aqui.
         </p>
         <p className="nota-lateral">
           {ultima ? `Última cópia: ${dataHora(ultima)}.` : 'Você ainda não fez nenhuma cópia neste aparelho.'}{' '}
@@ -204,6 +213,8 @@ export function Ajustes() {
         </button>
       </section>
 
+      <VersaoAndroid />
+
       <section className="painel">
         <h2 className="sobretitulo">Instalar</h2>
         <p>
@@ -217,6 +228,7 @@ export function Ajustes() {
 
 function ChaveCoruja() {
   const [tem, setTem] = useState(() => !!lerChave());
+  const [corrige, setCorrige] = useState(correcaoAutomatica);
   return (
     <section className="painel" id="coruja">
       <h2 className="sobretitulo">Coruja, a professora IA</h2>
@@ -228,6 +240,11 @@ function ChaveCoruja() {
       ) : (
         <p>A Coruja ainda não está ligada. <a href="#/coruja">Ligar a Coruja</a></p>
       )}
+      <label className="linha-check">
+        <input type="checkbox" checked={corrige} onChange={(e) => { ligarCorrecaoAutomatica(e.target.checked); setCorrige(e.target.checked); }} />
+        Corrigir minhas respostas sozinha quando eu conferir um cartão
+      </label>
+      {tem && <p className="nota-lateral">Cada correção usa a sua chave. Desligado, você pede a correção com um toque.</p>}
     </section>
   );
 }

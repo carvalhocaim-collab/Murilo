@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { aulas, cartoes } from '../src/conteudo';
+import { Rating, State, novoEstado } from '../src/dados/srs';
 import {
-  MATERIAS, atividadePorMateria, diasNaSemana, esquecidas, materiaDaEscrita, materiaDoCartao, materiaDoDia, type Atividade,
+  MATERIAS, atividadeDeLicoes, atividadePorMateria, aulaFeitaHoje, aulasDaMateria, proximaAula, diasNaSemana, esquecidas, materiaDaEscrita, materiaDoCartao, materiaDoDia, type Atividade,
 } from '../src/dados/materias';
 
 const vazia = (): Atividade => new Map(MATERIAS.map((m) => [m.id, [] as Date[]]));
@@ -40,5 +41,25 @@ describe('matérias', () => {
     atv.get('ciencias')!.push(dia(-20));
     expect(diasNaSemana(atv.get('economia'), dia(4))).toBe(2);
     expect(esquecidas(atv, dia(4)).map((x) => x.m.id)).toEqual(['ciencias']);
+  });
+});
+
+describe('lição do dia', () => {
+  const agora = dia(0);
+  const [a1, a2] = aulasDaMateria('ciencias');
+  const visto = (a: typeof a1, em: Date) => a.cartoes.map((c) => [c.id, novoEstado(c.id, em)] as const);
+
+  it('mostra a aula terminada hoje, e não a próxima, como feita', () => {
+    const estados = new Map(visto(a1, agora));
+    expect(aulaFeitaHoje('ciencias', estados, agora)?.id).toBe(a1.id);
+    expect(proximaAula('ciencias', estados)?.id).toBe(a2.id);
+    expect(aulaFeitaHoje('ciencias', new Map(visto(a1, dia(-1))), agora)).toBeUndefined();
+    expect(aulaFeitaHoje('ciencias', new Map(visto(a1, agora).slice(1)), agora)).toBeUndefined();
+  });
+
+  it('uma revisão não muda a matéria do dia; um cartão novo muda', () => {
+    const r = (estadoAntes: State) => atividadeDeLicoes([{ cartao: a1.cartoes[0].id, nota: Rating.Good, estadoAntes, resposta: '', em: agora }], []);
+    expect(r(State.Review).get('ciencias')).toEqual([]);
+    expect(r(State.New).get('ciencias')).toEqual([agora]);
   });
 });

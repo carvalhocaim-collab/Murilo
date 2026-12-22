@@ -362,7 +362,7 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     previsoes: [...(atual.previsoes ?? []), ...(nova.previsoes ?? []).filter((x) => !(atual.previsoes ?? []).some((y) => y.pergunta === x.pergunta && y.previsao === x.previsao))],
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
-    conversas: [...atual.conversas, ...nova.conversas],
+    conversas: [...atual.conversas, ...nova.conversas.filter((x) => !atual.conversas.some((y) => y.plano === x.plano && y.reflexao === x.reflexao))],
   };
 }
 
