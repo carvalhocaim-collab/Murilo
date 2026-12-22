@@ -2,6 +2,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { EstadoCartao, RegistroRevisao } from './srs';
 import type { Pessoa } from './relacoes';
+import type { Personagem } from '../personagem/tipos';
 
 /** 'guiada': resultado de uma aula guiada pela Coruja, em JSON. 'questionario': respostas do Me conhecer, em JSON. 'rascunho': escrita da área Filosofia do Rascunho. 'decisao': decisão sobre um conceito ou princípio, em JSON. 'redacao': redação do ENEM, em JSON. */
 export type TipoEscrita = 'abertura' | 'fechamento' | 'exercicio' | 'leitura' | 'questionario' | 'rascunho' | 'decisao' | 'redacao' | 'guiada';
@@ -54,6 +55,8 @@ export type Ajustes = {
   rotina: Rotina | null;
   /** responder os cartões no caderno de papel em vez de digitar */
   caderno: boolean;
+  /** o seu personagem 3D; fica só no aparelho e na cópia de segurança */
+  personagem?: Personagem;
 };
 
 export const AJUSTES_PADRAO: Ajustes = { tema: 'auto', escala: 1, retencao: 0.9, novosPorDia: 8, rotina: null, caderno: false };

@@ -18,6 +18,7 @@ const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default:
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const BrasilHoje = lazy(() => import('./telas/BrasilHoje').then((m) => ({ default: m.BrasilHoje })));
+const MeuPersonagem = lazy(() => import('./telas/MeuPersonagem').then((m) => ({ default: m.MeuPersonagem })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { MateriaTela, MateriasTela } from './telas/Materias';
@@ -53,6 +54,7 @@ const ICONES: Record<string, ReactNode> = {
   biblioteca: <path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.8-1 3.2 15.4-3.8 1z" />,
   coruja: <path d="M5 5l3 3h8l3-3v9a7 7 0 0 1-14 0zM9.5 12.5h.01M14.5 12.5h.01M11 16l1 1.5 1-1.5" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
+  eu: <path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 21v-2a7 7 0 0 1 14 0v2M9 21l3-4 3 4" />,
   mais: <path d="M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z" />,
   capacidades: <path d="M4 19h16M6 16l4-5 3 3 5-7M15 7h3v3" />,
 };
@@ -223,6 +225,13 @@ export function App() {
       );
       ativa = 'coruja';
       break;
+    case 'eu':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo o seu personagem…</div>}>
+          <MeuPersonagem />
+        </Suspense>
+      );
+      break;
     case 'fontes':
       tela = <Fontes />;
       ativa = 'mundo';
@@ -260,6 +269,7 @@ export function App() {
     { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
     { id: 'assistente', rotulo: 'Super Coruja', href: '#/assistente' },
     { id: 'capacidades', rotulo: 'Capacidades', href: '#/capacidades' },
+    { id: 'eu', rotulo: 'Meu personagem', href: '#/eu' },
     { id: 'metodo', rotulo: 'Método', href: '#/metodo' },
     { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
   ];
