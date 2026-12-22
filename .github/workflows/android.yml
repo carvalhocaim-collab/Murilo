@@ -18,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       VITE_VERSAO_ANDROID: ${{ github.run_number }}
+      VITE_ASSINATURA_FIXA: ${{ secrets.ANDROID_ASSINATURA != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -68,5 +69,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # O app só avisa de versão nova quando o título traz o número: sem a assinatura fixa, a atualização falharia.
+          titulo="App Android do Rascunho"
+          if [ "$VITE_ASSINATURA_FIXA" = true ]; then titulo="$titulo, versão $GITHUB_RUN_NUMBER"; fi
           gh release delete android --yes --cleanup-tag || true
-          gh release create android rascunho.apk --title "App Android do Rascunho, versão $GITHUB_RUN_NUMBER" --notes "APK gerado automaticamente a partir da main ($GITHUB_SHA). No celular: baixe, abra e permita instalar de fontes desconhecidas."
+          gh release create android rascunho.apk --title "$titulo" --notes "APK gerado automaticamente a partir da main ($GITHUB_SHA). No celular: baixe, abra e permita instalar de fontes desconhecidas."

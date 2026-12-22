@@ -4,8 +4,10 @@ import { noAndroid } from '../dados/nativo';
 const REPO = 'carvalhocaim-collab/murilo';
 /** Número da versão, posto pela geração do APK. Zero fora dela. */
 const ESTA = Number(import.meta.env.VITE_VERSAO_ANDROID) || 0;
+/** Só um app com a assinatura fixa aceita outro por cima. */
+const FIXA = import.meta.env.VITE_ASSINATURA_FIXA === 'true';
 
-/** O número que a página de download publica no título: "App Android do Rascunho, versão 42". */
+/** O número no título do download: "App Android do Rascunho, versão 42". Zero quando ele não tem assinatura fixa. */
 export const lerVersao = (titulo: string) => Number(/versão (\d+)/.exec(titulo)?.[1] ?? 0);
 
 /** No app Android, diz se há uma versão nova para baixar. */
@@ -28,11 +30,18 @@ export function VersaoAndroid() {
       <h2 className="sobretitulo">Versão do app</h2>
       {nova && nova > ESTA ? (
         <>
-          <p>Há uma versão nova ({nova}). Baixe, abra o arquivo e toque em Atualizar.</p>
+          {FIXA ? (
+            <p>Há uma versão nova ({nova}). Baixe, abra o arquivo e toque em Atualizar.</p>
+          ) : (
+            <p>
+              Há uma versão nova ({nova}). Só desta vez, é preciso desinstalar o app antes, e isso apaga os dados dele.
+              Primeiro guarde uma cópia em “Seus dados”; depois de instalar, restaure a cópia.
+            </p>
+          )}
           <a className="botao" href={`https://github.com/${REPO}/releases/download/android/rascunho.apk`} target="_blank" rel="noreferrer">Baixar a versão nova</a>
         </>
       ) : (
-        <p>{ESTA ? `Versão ${ESTA}.` : 'Versão de teste.'} {nova !== null && 'É a mais nova.'}</p>
+        <p>{ESTA ? `Versão ${ESTA}.` : 'Versão de teste.'} {!!nova && 'É a mais nova.'}</p>
       )}
     </section>
   );
