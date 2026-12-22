@@ -1,0 +1,1055 @@
+{
+  "herodoto": {
+    "passos": [
+      {
+        "conceito": "Historía como investigação",
+        "pergunta": "O que Heródoto fazia de diferente de um poeta que contava os feitos dos deuses?",
+        "esperadas": [
+          "Ia atrás de relatos e testemunhos, viajando e perguntando",
+          "Comparava versões diferentes e às vezes dizia qual achava mais provável",
+          "Por isso a história nasce como investigação, que é o sentido de historíai"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que historíai já queria dizer \"relato do passado\"",
+            "correcao": "Em grego a palavra queria dizer investigação ou pesquisa. O sentido de \"passado\" veio depois."
+          }
+        ],
+        "palavra": "testemunhos"
+      },
+      {
+        "conceito": "Relatar o que se diz",
+        "pergunta": "Se Heródoto conta a lenda das formigas gigantes que cavam ouro, isso prova que ele acreditava em tudo? Explique.",
+        "esperadas": [
+          "Não: ele separa relatar o que se diz de acreditar no que se diz",
+          "Registra a versão que ouviu, dizendo de quem ela vem, e avisa quando duvida dela"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que Heródoto era só um contador de mentiras",
+            "correcao": "Muitos relatos são fantasiosos e há números exagerados, mas ele costuma indicar de quem ouviu, e a arqueologia confirmou várias de suas descrições."
+          },
+          {
+            "erro": "Achar que relatar é o mesmo que confirmar",
+            "correcao": "Ele próprio diz que deve relatar o que se conta, mas não é obrigado a acreditar em tudo."
+          }
+        ],
+        "palavra": "duvida"
+      },
+      {
+        "conceito": "Olhar para os outros povos",
+        "pergunta": "O que a história de Dario, perguntando a gregos e indianos o que fariam com os mortos, mostra sobre os povos?",
+        "esperadas": [
+          "Os modos de viver variam de povo para povo",
+          "Cada povo acha os seus os melhores e se horroriza com os dos outros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Heródoto queria provar que os gregos eram superiores",
+            "correcao": "Ele descreve outros povos com curiosidade e às vezes admiração; Plutarco até o acusou de simpatia demais pelos bárbaros."
+          }
+        ],
+        "palavra": "costume"
+      },
+      {
+        "conceito": "Causas humanas e divinas misturadas",
+        "pergunta": "Que tipos de causa Heródoto usa para explicar os acontecimentos? Dê um exemplo de cada.",
+        "esperadas": [
+          "Causas humanas, como vingança, ambição e erros",
+          "Causas divinas, como oráculos, sonhos e o castigo ao orgulho excessivo (hýbris)",
+          "Exemplo: Xerxes, arrogante, manda chicotear o mar e acaba derrotado"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que Heródoto já excluía os deuses da explicação",
+            "correcao": "Quem deixa os deuses de fora é Tucídides. Em Heródoto as duas causas aparecem misturadas."
+          }
+        ],
+        "palavra": "oráculos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Dois colegas contam versões diferentes da mesma briga. Como você investigaria o que houve seguindo o que Heródoto fazia de bom, e que cuidado ele nem sempre teve?",
+      "esperadas": [
+        "Ouve as duas versões e as compara, dizendo de quem vem cada uma",
+        "Diz qual parece mais provável e por quê, sem esconder a dúvida",
+        "Cuidado a mais: checar o que é de segunda mão ou exagerado em vez de só repetir"
+      ]
+    }
+  },
+  "tucidides": {
+    "passos": [
+      {
+        "conceito": "Método crítico",
+        "pergunta": "Como Tucídides verificava os fatos, e por que não bastava ouvir uma testemunha?",
+        "esperadas": [
+          "Não aceitava o primeiro relato nem a própria impressão: checava cada fato com rigor",
+          "Testemunhas discordam por falha de memória ou por simpatia por um dos lados"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que tudo na obra é registro literal, inclusive os discursos",
+            "correcao": "Os discursos foram em boa parte compostos por ele, segundo o que caberia a cada um dizer."
+          }
+        ],
+        "palavra": "divergem"
+      },
+      {
+        "conceito": "Causas humanas",
+        "pergunta": "Qual é a diferença entre o motivo declarado de uma guerra e a \"causa mais verdadeira\" para Tucídides?",
+        "esperadas": [
+          "O motivo declarado é o pretexto, o que se diz em público",
+          "A causa mais verdadeira é mais profunda, ligada a interesse, medo, honra e poder",
+          "As causas são humanas, sem deuses ou oráculos"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que os pretextos eram falsos, sem conflito nenhum",
+            "correcao": "As disputas em Córcira, Potideia e Mégara existiram. A questão é que elas não explicam a guerra sozinhas."
+          }
+        ],
+        "palavra": "pretexto"
+      },
+      {
+        "conceito": "Crescimento de Atenas e medo de Esparta",
+        "pergunta": "Qual foi, para Tucídides, a causa mais verdadeira da Guerra do Peloponeso?",
+        "esperadas": [
+          "O crescimento do poder de Atenas",
+          "O temor que esse crescimento provocou em Esparta"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a \"armadilha de Tucídides\" é uma lei que torna a guerra inevitável",
+            "correcao": "A expressão é moderna e descreve um risco. Se ela vale para casos atuais, como EUA e China, está em debate."
+          },
+          {
+            "erro": "Inverter os papéis e dizer que Esparta crescia e Atenas temia",
+            "correcao": "Atenas crescia com o seu império marítimo, e Esparta temia perder a posição."
+          }
+        ],
+        "palavra": "temor"
+      },
+      {
+        "conceito": "Diálogo dos mélios",
+        "pergunta": "O que os atenienses dizem aos mélios, e que ideia sobre a política internacional costuma ser tirada dessa cena?",
+        "esperadas": [
+          "Que os fortes fazem o que podem e os fracos sofrem o que devem",
+          "Ideia do realismo: entre Estados pesa mais o poder que a justiça",
+          "Melos resistiu e foi destruída"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que Tucídides aprovava o que Atenas fez",
+            "correcao": "Isso é discutido: ele pode estar mostrando a arrogância que levou Atenas à ruína."
+          }
+        ],
+        "palavra": "força"
+      },
+      {
+        "conceito": "Uma aquisição para sempre",
+        "pergunta": "Por que Tucídides achava que sua obra seria útil para sempre, e não só para o público da época?",
+        "esperadas": [
+          "O modo de ser das pessoas tende a repetir situações parecidas",
+          "Quem entende o passado compreende melhor situações futuras"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele dizia prever o futuro com exatidão",
+            "correcao": "Ele fala de situações parecidas, não iguais. A utilidade é compreender, não adivinhar."
+          }
+        ],
+        "palavra": "natureza humana"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um conflito que você conhece, atual ou histórico. Separe o pretexto declarado da causa mais profunda e diga como verificaria essa causa.",
+      "esperadas": [
+        "Distingue o motivo declarado da causa ligada a poder, interesse ou medo",
+        "Propõe comparar fontes dos dois lados",
+        "Reconhece que a causa profunda é uma interpretação que precisa de prova"
+      ]
+    }
+  },
+  "bloch": {
+    "passos": [
+      {
+        "conceito": "A ciência dos homens no tempo",
+        "pergunta": "Por que Bloch não aceita a definição de história como \"ciência do passado\"?",
+        "esperadas": [
+          "O passado em geral não é objeto de uma ciência: o objeto são as pessoas",
+          "São pessoas no plural, vivendo no tempo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que objetos e paisagens não interessam ao historiador",
+            "correcao": "Interessam pelo que dizem das pessoas que os fizeram e usaram."
+          }
+        ],
+        "palavra": "seres humanos"
+      },
+      {
+        "conceito": "Vestígios e perguntas",
+        "pergunta": "Por que um documento antigo, sozinho, ainda não é conhecimento histórico?",
+        "esperadas": [
+          "Só conhecemos o passado de modo indireto, por vestígios",
+          "Os vestígios só respondem quando o historiador lhes faz perguntas",
+          "É preciso também criticá-los e compará-los"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o documento \"fala por si\" e basta copiá-lo",
+            "correcao": "O mesmo registro de batismo responde a coisas diferentes, conforme o que se procura nele."
+          },
+          {
+            "erro": "Achar que vestígio é só papel escrito",
+            "correcao": "Objetos, paisagens e palavras também são vestígios."
+          }
+        ],
+        "palavra": "interrogar"
+      },
+      {
+        "conceito": "História-problema e Escola dos Annales",
+        "pergunta": "O que os Annales criticavam na história tradicional, e o que propuseram no lugar?",
+        "esperadas": [
+          "Criticavam a história feita só de reis, batalhas e datas",
+          "Propuseram partir de um problema a resolver",
+          "Estudar economia, sociedade e mentalidades, em diálogo com outras ciências"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os Annales provaram que a política não importa",
+            "correcao": "A política perdeu espaço e isso foi criticado; ela voltou a ser estudada a partir dos anos 1970."
+          }
+        ],
+        "palavra": "perguntas"
+      },
+      {
+        "conceito": "Compreender o presente pelo passado e o passado pelo presente",
+        "pergunta": "Como passado e presente se ajudam no trabalho do historiador? Dê um exemplo.",
+        "esperadas": [
+          "Conhecer o passado ajuda a entender o presente",
+          "O que se vê hoje ajuda a fazer perguntas ao passado",
+          "Exemplo: os campos da Normandia ajudaram Bloch a entender documentos medievais"
+        ],
+        "erros": [
+          {
+            "erro": "Julgar o passado com as ideias de hoje e chamar isso de método",
+            "correcao": "Usar o presente para perguntar é diferente de atribuir aos antigos valores que eles não tinham (anacronismo)."
+          }
+        ],
+        "palavra": "dois sentidos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um objeto velho da sua casa. Faça três perguntas de historiador a ele e diga que outras fontes usaria para conferir as respostas.",
+      "esperadas": [
+        "As perguntas chegam às pessoas: quem usava, para quê, em que condições",
+        "Cita outra fonte para comparar, como relato, foto ou documento",
+        "Trata o objeto como vestígio que não responde sozinho"
+      ]
+    }
+  },
+  "braudel": {
+    "passos": [
+      {
+        "conceito": "Os três tempos da história",
+        "pergunta": "Quais são os três tempos da história para Braudel? Dê um exemplo de cada.",
+        "esperadas": [
+          "Tempo curto: acontecimentos, como uma eleição ou batalha",
+          "Tempo médio: conjunturas, como um ciclo econômico de décadas",
+          "Longa duração: estruturas de séculos, como a geografia ou a concentração de terras no Brasil"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os três tempos vêm um depois do outro",
+            "correcao": "Eles ocorrem ao mesmo tempo, em camadas: a eleição acontece dentro de uma conjuntura, que ocorre dentro de estruturas."
+          }
+        ],
+        "palavra": "conjuntura"
+      },
+      {
+        "conceito": "Longa duração",
+        "pergunta": "Por que Braudel compara as estruturas de longa duração a prisões?",
+        "esperadas": [
+          "Mudam tão devagar que quase ninguém percebe",
+          "Restringem o que as pessoas conseguem fazer ou pensar",
+          "Exemplo: relevo, rotas, modos de plantar, crenças"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que longa duração quer dizer que nada muda",
+            "correcao": "As estruturas mudam, só que muito devagar."
+          },
+          {
+            "erro": "Concluir que a geografia decide o destino dos povos",
+            "correcao": "Ela limita as possibilidades. Levar isso até o destino é o determinismo geográfico, uma crítica feita a Braudel."
+          }
+        ],
+        "palavra": "limites"
+      },
+      {
+        "conceito": "Os acontecimentos como espuma",
+        "pergunta": "O que Braudel quer dizer ao comparar os acontecimentos com a espuma das ondas?",
+        "esperadas": [
+          "Os acontecimentos são o que mais aparece",
+          "Mas explicam pouco sozinhos",
+          "Por baixo há movimentos lentos que os sustentam"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que acontecimentos não têm efeito nenhum",
+            "correcao": "Historiadores da política criticam justamente esse risco: revoluções e decisões também mudam o rumo das coisas."
+          }
+        ],
+        "palavra": "correntes profundas"
+      },
+      {
+        "conceito": "Economia-mundo",
+        "pergunta": "O que é uma economia-mundo, e como ela se organiza?",
+        "esperadas": [
+          "Uma parte do planeta que é economicamente autônoma",
+          "Tem uma cidade dominante, zonas intermediárias e periferias",
+          "A cidade dominante muda com o tempo, como de Veneza a Amsterdã, Londres e Nova York"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que economia-mundo é o mesmo que economia mundial",
+            "correcao": "Ela pode ocupar só um pedaço do planeta, desde que funcione como um todo econômico."
+          }
+        ],
+        "palavra": "centro"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma notícia de hoje e explique-a nos três tempos de Braudel. Depois diga o que essa explicação pode deixar de fora.",
+      "esperadas": [
+        "Separa acontecimento, conjuntura e estrutura no caso escolhido",
+        "Mostra como o mais lento condiciona o mais rápido",
+        "Aponta o limite: escolhas e pessoas concretas podem sumir"
+      ]
+    }
+  },
+  "hobsbawm": {
+    "passos": [
+      {
+        "conceito": "Dupla revolução",
+        "pergunta": "Quais são as duas revoluções da \"dupla revolução\", e o que cada uma trouxe?",
+        "esperadas": [
+          "Revolução Industrial britânica: mudou a economia, com a indústria e o capitalismo industrial",
+          "Revolução Francesa: mudou a política, com nação, cidadania e direitos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"dupla\" quer dizer duas revoluções na França",
+            "correcao": "Uma é britânica e econômica; a outra é francesa e política."
+          }
+        ],
+        "palavra": "fábricas"
+      },
+      {
+        "conceito": "Longo século XIX e breve século XX",
+        "pergunta": "Por que Hobsbawm fala em \"longo século XIX\" e \"breve século XX\"? Diga os marcos.",
+        "esperadas": [
+          "Os séculos históricos não seguem o calendário, e sim as grandes mudanças",
+          "Longo século XIX: de 1789 até a Primeira Guerra",
+          "Breve século XX: da Primeira Guerra até 1991, fim da URSS"
+        ],
+        "erros": [
+          {
+            "erro": "Tomar essas datas como fatos sem discussão",
+            "correcao": "São uma periodização, uma escolha de interpretação muito centrada na Europa."
+          }
+        ],
+        "palavra": "1914"
+      },
+      {
+        "conceito": "Invenção das tradições",
+        "pergunta": "Por que Estados inventaram tradições entre 1870 e 1914?",
+        "esperadas": [
+          "Era época de mudança rápida, com nações em formação e massas entrando na política",
+          "Precisavam de coesão, identidade e apoio à autoridade",
+          "As práticas novas eram apresentadas como antigas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que tradição inventada é tradição sem valor ou pura mentira",
+            "correcao": "A tese é sobre a origem recente e a função política. Ela pode ter sentido real para quem a pratica."
+          }
+        ],
+        "palavra": "legitimidade"
+      },
+      {
+        "conceito": "Era de ouro",
+        "pergunta": "O que foi a \"era de ouro\", e para quem ela valeu mais?",
+        "esperadas": [
+          "Período de 1945 a 1973, com economia em forte expansão",
+          "Estado de bem-estar e pleno emprego",
+          "Descreve sobretudo os países ricos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o mundo todo viveu o bem-estar da mesma forma",
+            "correcao": "O pleno emprego e o Estado de bem-estar descrevem principalmente os países ricos."
+          }
+        ],
+        "palavra": "crescimento"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma tradição brasileira que parece muito antiga. Que perguntas você faria para saber se ela é \"inventada\" no sentido de Hobsbawm?",
+      "esperadas": [
+        "Pergunta quando surgiu de fato e quem a criou ou divulgou",
+        "Pergunta a que necessidade política ou de identidade respondia",
+        "Não confunde origem recente com falta de valor"
+      ]
+    }
+  },
+  "thompson": {
+    "passos": [
+      {
+        "conceito": "História vista de baixo",
+        "pergunta": "O que muda quando a Revolução Industrial é contada pela \"história vista de baixo\"?",
+        "esperadas": [
+          "O foco sai de governantes, elites e inventores e vai para gente como os tecelões",
+          "Aparecem suas experiências e escolhas, não só o que sofreram"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é uma história menos rigorosa, só de simpatia pelos pobres",
+            "correcao": "Ela usa documentos e crítica como qualquer outra; muda a pergunta e o foco."
+          }
+        ],
+        "palavra": "pessoas comuns"
+      },
+      {
+        "conceito": "Classe como relação e experiência",
+        "pergunta": "Por que, para Thompson, classe não é só a posição de alguém na economia?",
+        "esperadas": [
+          "A classe é um processo e uma relação, não uma coisa fixa",
+          "Surge quando pessoas, a partir do que viveram em comum, percebem interesses comuns",
+          "Esses interesses são sentidos contra os de outros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Thompson nega a importância da economia",
+            "correcao": "As condições econômicas contam. Ele nega que produzam a classe automaticamente."
+          }
+        ],
+        "palavra": "processo"
+      },
+      {
+        "conceito": "Fez-se a si mesma",
+        "pergunta": "O que significa dizer que a classe operária inglesa \"se fez a si mesma\"?",
+        "esperadas": [
+          "Não surgiu pronta nem foi resultado automático das fábricas",
+          "Os trabalhadores participaram da própria formação",
+          "Exemplos: clubes, seitas religiosas, tradições de resistência"
+        ],
+        "erros": [
+          {
+            "erro": "Entender que ela se formou sem depender das condições",
+            "correcao": "Thompson fala dos dois lados: as condições e o que os trabalhadores fizeram."
+          }
+        ],
+        "palavra": "ação"
+      },
+      {
+        "conceito": "Resgatar os derrotados",
+        "pergunta": "Por que Thompson defende que os luditas não eram simples ignorantes contra o progresso?",
+        "esperadas": [
+          "Quebravam máquinas para defender salários e modos de trabalho ameaçados",
+          "Suas lutas tinham sentido no seu tempo, mesmo derrotadas",
+          "Thompson critica a condescendência de quem os julga depois"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que resgatar os derrotados é dizer que tinham razão em tudo",
+            "correcao": "É compreender os motivos deles, não aprovar cada ato."
+          }
+        ],
+        "palavra": "costumes"
+      },
+      {
+        "conceito": "Economia moral e tempo do relógio",
+        "pergunta": "O que era a \"economia moral\" das multidões, e o que a fábrica mudou no uso do tempo?",
+        "esperadas": [
+          "A multidão protestava com base numa ideia do que era correto cobrar pelo pão",
+          "A fábrica impôs a disciplina do relógio",
+          "Antes o trabalho seguia mais o ritmo das tarefas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os motins eram só reação à fome, sem ideia nenhuma por trás",
+            "correcao": "A fome pesava, mas havia uma noção compartilhada de justiça orientando a ação."
+          }
+        ],
+        "palavra": "preço justo"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Entregadores de aplicativo já fizeram paralisações no Brasil. Use Thompson para dizer o que faria deles uma classe, ou o que falta. Que objeção Perry Anderson faria?",
+      "esperadas": [
+        "Procura experiências comuns e a percepção de interesses comuns contra os de outros",
+        "Não conclui só pela posição econômica",
+        "Objeção de Anderson: olhar demais para a ação esconde as estruturas que a limitam"
+      ]
+    }
+  },
+  "ginzburg": {
+    "passos": [
+      {
+        "conceito": "Micro-história",
+        "pergunta": "O que o historiador faz na micro-história, e o que ganha com isso?",
+        "esperadas": [
+          "Reduz o tamanho do que observa: uma pessoa, uma aldeia, um processo",
+          "Estuda em detalhe",
+          "Enxerga o que as grandes sínteses não mostram"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que micro-história é história de assuntos sem importância",
+            "correcao": "O caso é pequeno, mas a pergunta é grande: o que ele revela sobre a época."
+          }
+        ],
+        "palavra": "escala"
+      },
+      {
+        "conceito": "O caso Menocchio",
+        "pergunta": "Quem foi Menocchio, e por que a Inquisição o processou?",
+        "esperadas": [
+          "Domenico Scandella, trabalhador do Friul no século XVI, que lia livros",
+          "Dizia que o mundo surgiu como um queijo do qual nasceram vermes, os anjos e Deus",
+          "Foi condenado como herege e morto em 1599, após o segundo processo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele só repetia o que lia",
+            "correcao": "Ginzburg mostra que ele misturava os livros com uma cultura camponesa oral."
+          }
+        ],
+        "palavra": "moleiro"
+      },
+      {
+        "conceito": "Circularidade cultural",
+        "pergunta": "O que é circularidade cultural, e como Menocchio serve de exemplo?",
+        "esperadas": [
+          "Cultura popular e cultura das elites se influenciam nos dois sentidos",
+          "Menocchio lia textos eruditos e os interpretava com ideias da tradição oral"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a cultura só desce das elites para o povo",
+            "correcao": "A influência também sobe, de baixo para cima."
+          }
+        ],
+        "palavra": "trocam"
+      },
+      {
+        "conceito": "Paradigma indiciário",
+        "pergunta": "O que o detetive, o médico e o especialista em arte têm em comum no modo de conhecer?",
+        "esperadas": [
+          "Partem de sinais pequenos, que parecem sem importância",
+          "Deles inferem algo que não podem ver diretamente"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que um único detalhe prova a conclusão",
+            "correcao": "Indícios sustentam hipóteses; é preciso juntar vários e testar outras explicações."
+          }
+        ],
+        "palavra": "pistas"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um historiador encontra um processo criminal do século XIX com a fala de uma mulher escravizada. O que ele pode aprender com essa fonte, e que dois cuidados precisa ter?",
+      "esperadas": [
+        "Pode reconstruir algo da visão de mundo de quem não deixou escritos",
+        "Cuidado: a fala foi filtrada por quem perguntou e registrou, sob ameaça",
+        "Cuidado: um caso não representa automaticamente todos"
+      ]
+    }
+  },
+  "sergio-buarque": {
+    "passos": [
+      {
+        "conceito": "Homem cordial",
+        "pergunta": "O que \"cordial\" quer dizer em Raízes do Brasil? O homem cordial é um homem bondoso?",
+        "esperadas": [
+          "Vem de cor, do latim: quem age pelo afeto e pela intimidade",
+          "Não é bondade: vale no amor e no ódio",
+          "Trata relações públicas como se fossem pessoais"
+        ],
+        "erros": [
+          {
+            "erro": "Entender cordial como gentil ou pacífico",
+            "correcao": "Essa foi a leitura de Cassiano Ricardo, que Sérgio Buarque precisou rebater."
+          }
+        ],
+        "palavra": "coração"
+      },
+      {
+        "conceito": "Patrimonialismo",
+        "pergunta": "O que é patrimonialismo? Dê um exemplo.",
+        "esperadas": [
+          "Tratar o que é público como propriedade de quem o ocupa",
+          "Preencher funções por confiança pessoal, não por competência",
+          "Exemplo: nomear parentes e amigos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é o mesmo que ter muito patrimônio",
+            "correcao": "O conceito, tomado de Weber, é sobre confundir o público com o privado."
+          }
+        ],
+        "palavra": "cargo"
+      },
+      {
+        "conceito": "O semeador e o ladrilhador",
+        "pergunta": "Qual é o contraste entre o semeador e o ladrilhador? Diga quem é quem.",
+        "esperadas": [
+          "Semeador: português, com cidades que cresciam sem ordem, no litoral",
+          "Ladrilhador: espanhol, com cidades em xadrez e avanço para o interior"
+        ],
+        "erros": [
+          {
+            "erro": "Tomar o contraste como regra sem exceção",
+            "correcao": "Historiadores mostram que houve planejamento português e desordem espanhola."
+          }
+        ],
+        "palavra": "planejadas"
+      },
+      {
+        "conceito": "Aventureiro e trabalhador",
+        "pergunta": "O que diferencia o aventureiro do trabalhador, e que uso Sérgio Buarque faz desse contraste?",
+        "esperadas": [
+          "Aventureiro: busca ganho grande e rápido, sem esforço metódico",
+          "Trabalhador: valoriza estabilidade e esforço lento",
+          "São modelos para comparar; a colonização portuguesa teria sido sobretudo obra de aventureiros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele chama os brasileiros de preguiçosos",
+            "correcao": "São modelos sobre a ética da colonização, não um retrato de cada pessoa."
+          }
+        ],
+        "palavra": "tipos ideais"
+      },
+      {
+        "conceito": "Nossa revolução",
+        "pergunta": "O que é \"nossa revolução\" para Sérgio Buarque, e por que ela seria lenta?",
+        "esperadas": [
+          "Passagem do mundo rural e personalista para o urbano, com regras iguais para todos",
+          "É um processo longo, ainda incompleto, e não um golpe ou uma data",
+          "Exige superar as raízes ibéricas e construir a democracia"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com a Revolução de 1930",
+            "correcao": "Ele fala de uma mudança lenta da sociedade, em que a abolição é um momento importante."
+          }
+        ],
+        "palavra": "impessoal"
+      }
+    ],
+    "pratica": {
+      "pergunta": "\"Você sabe com quem está falando?\" Explique essa frase com o homem cordial e depois diga como Jessé Souza criticaria a sua explicação.",
+      "esperadas": [
+        "A frase troca a regra igual para todos pela posição ou relação pessoal",
+        "Liga isso ao patrimonialismo ou à confusão entre público e privado",
+        "Crítica de Jessé Souza: explicar pela cultura esconde a desigualdade de classes vinda da escravidão e do capitalismo"
+      ]
+    }
+  },
+  "brasil-colonia": {
+    "passos": [
+      {
+        "conceito": "Pacto colonial",
+        "pergunta": "Como funcionava o pacto colonial, e quem ganhava com ele?",
+        "esperadas": [
+          "A colônia só podia comerciar com Portugal",
+          "Vendia matérias-primas e comprava produtos vindos de lá",
+          "O sistema existia para dar lucro a Portugal"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar o pacto como um acordo entre iguais",
+            "correcao": "A palavra engana: era uma imposição de Portugal sobre a colônia."
+          }
+        ],
+        "palavra": "metrópole"
+      },
+      {
+        "conceito": "Plantation",
+        "pergunta": "Quais são as três características da plantation? Dê um exemplo brasileiro.",
+        "esperadas": [
+          "Grande propriedade (latifúndio)",
+          "Um só produto, voltado para vender fora (monocultura)",
+          "Trabalho escravizado",
+          "Exemplo: o engenho de açúcar ou o café"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda a economia colonial era plantation",
+            "correcao": "Houve também mineração, pecuária e produção de alimentos. A plantation era o centro da economia açucareira."
+          }
+        ],
+        "palavra": "exportação"
+      },
+      {
+        "conceito": "Tráfico atlântico",
+        "pergunta": "O que foi o tráfico atlântico, e por que ele durou tanto tempo?",
+        "esperadas": [
+          "Comércio de pessoas da África para as Américas",
+          "Dava muito lucro e ligava Brasil, Portugal e reinos africanos",
+          "Cerca de 4,8 milhões de africanos desembarcaram no Brasil, o maior número das Américas"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que, se reinos africanos participaram, a responsabilidade europeia some",
+            "correcao": "Alguns participaram, mas a demanda e a escala vinham da economia escravista das Américas e dos comerciantes atlânticos."
+          }
+        ],
+        "palavra": "negócio"
+      },
+      {
+        "conceito": "Resistência",
+        "pergunta": "De que formas indígenas e africanos escravizados resistiram? Cite pelo menos duas.",
+        "esperadas": [
+          "Fugas e revoltas",
+          "Comunidades de fugitivos, como Palmares",
+          "Preservação de línguas e religiões"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que resistir era só pegar em armas",
+            "correcao": "Manter a língua, a religião e os laços também era resistência."
+          },
+          {
+            "erro": "Dizer que os indígenas aceitaram a colonização sem reagir",
+            "correcao": "Eles resistiram, e a pesquisa recente mostra seu protagonismo."
+          }
+        ],
+        "palavra": "quilombos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Explique, em uma cadeia de causas, como a economia colonial ajuda a entender a desigualdade racial de hoje. Por que a colônia sozinha não explica tudo?",
+      "esperadas": [
+        "Trabalho escravizado em quase tudo, com desvalorização do trabalho manual",
+        "Abolição em 1888 sem terra, escola ou indenização",
+        "Decisões posteriores à colônia e à abolição mantiveram a desigualdade"
+      ]
+    }
+  },
+  "brasil-imperio": {
+    "passos": [
+      {
+        "conceito": "Independência conservadora",
+        "pergunta": "Por que se diz que a independência do Brasil foi conservadora?",
+        "esperadas": [
+          "Foi conduzida por quem já mandava e pelo herdeiro do trono português",
+          "Manteve a escravidão e a grande propriedade",
+          "O país virou monarquia, ao contrário das repúblicas vizinhas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que não houve luta nem participação popular",
+            "correcao": "Houve guerras, como na Bahia, onde a luta só acabou em 2 de julho de 1823."
+          }
+        ],
+        "palavra": "elite"
+      },
+      {
+        "conceito": "Poder Moderador",
+        "pergunta": "O que era o Poder Moderador, e o que ele permitia fazer?",
+        "esperadas": [
+          "Quarto poder, criado pela Constituição de 1824",
+          "Exclusivo do monarca e acima dos outros três",
+          "Permitia dissolver a Câmara e nomear ministros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"moderador\" quer dizer que ele só aconselhava",
+            "correcao": "Ele dava ao monarca a última palavra sobre os outros poderes."
+          }
+        ],
+        "palavra": "imperador"
+      },
+      {
+        "conceito": "Leis abolicionistas graduais",
+        "pergunta": "Quais leis vieram antes da Lei Áurea, e por que se fala em abolição gradual?",
+        "esperadas": [
+          "Eusébio de Queirós: fim do tráfico",
+          "Ventre Livre (1871) e Sexagenários (1885)",
+          "Mudavam aos poucos e mantinham a escravidão e o controle dos senhores"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o Ventre Livre libertou de fato as crianças",
+            "correcao": "Elas podiam ficar sob tutela do senhor até os 21 anos."
+          },
+          {
+            "erro": "Dizer que a abolição foi um presente da princesa Isabel",
+            "correcao": "Pesaram as fugas em massa, os quilombos e abolicionistas negros como Luís Gama e José do Patrocínio."
+          }
+        ],
+        "palavra": "1850"
+      },
+      {
+        "conceito": "Lei de Terras (1850)",
+        "pergunta": "O que a Lei de Terras de 1850 mudou, e quem ela prejudicou?",
+        "esperadas": [
+          "Só se podia ter terra pagando por ela",
+          "Dificultou o acesso de libertos e pobres",
+          "Saiu no mesmo ano do fim do tráfico"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela distribuiu terras aos pobres",
+            "correcao": "Fez o contrário: fechou o caminho de quem não tinha dinheiro."
+          }
+        ],
+        "palavra": "comprar"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Junte a Lei de Terras, a Lei Áurea e o incentivo à imigração europeia para explicar por que o fim da escravidão não trouxe igualdade.",
+      "esperadas": [
+        "A Lei de Terras já tinha fechado o acesso à terra",
+        "A Lei Áurea não deu terra, escola nem indenização",
+        "O Estado favoreceu imigrantes europeus, com a ideia racista de branqueamento",
+        "Resultado: libertos nos piores trabalhos"
+      ]
+    }
+  },
+  "era-vargas": {
+    "passos": [
+      {
+        "conceito": "Coronelismo",
+        "pergunta": "Como o coronel conseguia controlar os votos da sua região?",
+        "esperadas": [
+          "Trocava favores por votos com o governo e com os eleitores",
+          "O eleitor votava em quem ele mandava, o voto de cabresto",
+          "Como não havia segredo no voto, dava para vigiar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que coronel era sempre um militar",
+            "correcao": "Era em geral um grande fazendeiro com poder local; o nome vem de patentes da Guarda Nacional."
+          }
+        ],
+        "palavra": "voto aberto"
+      },
+      {
+        "conceito": "Política do café com leite",
+        "pergunta": "O que foi a política do café com leite, e que apoio a sustentava?",
+        "esperadas": [
+          "Alternância na presidência entre elites de São Paulo e de Minas Gerais",
+          "Apoiada na política dos governadores e, na base, no coronelismo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a alternância foi perfeita e sem conflito",
+            "correcao": "Foi uma tendência, com disputas e exceções. Houve também revoltas, greves e tenentismo."
+          }
+        ],
+        "palavra": "oligarquias"
+      },
+      {
+        "conceito": "Trabalhismo",
+        "pergunta": "O que o trabalhismo de Vargas deu aos trabalhadores, e o que cobrou deles?",
+        "esperadas": [
+          "Deu direitos: CLT, carteira de trabalho, férias, salário mínimo",
+          "Em troca, colocou as organizações operárias sob controle do Estado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os direitos foram só um presente de Vargas",
+            "correcao": "Vieram também de décadas de lutas e greves, como a de 1917."
+          },
+          {
+            "erro": "Dizer que a CLT protegeu todos",
+            "correcao": "Os trabalhadores rurais, maioria na época, ficaram de fora."
+          }
+        ],
+        "palavra": "sindicatos"
+      },
+      {
+        "conceito": "Populismo",
+        "pergunta": "Como o populismo costuma ser definido, e como Vargas se encaixa na definição?",
+        "esperadas": [
+          "Líder que fala diretamente às massas",
+          "Atende demandas populares pelo Estado e ao mesmo tempo controla as organizações",
+          "Exemplo: discursos de 1º de maio pelo rádio"
+        ],
+        "erros": [
+          {
+            "erro": "Usar \"populista\" só como xingamento",
+            "correcao": "Na história é um conceito para um tipo de liderança, e os próprios historiadores discutem se ele serve bem."
+          }
+        ],
+        "palavra": "carisma"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma questão mostra dois textos: um chama Vargas de \"pai dos pobres\", outro de ditador. Escreva um parágrafo que explique como os dois podem ter base em fatos.",
+      "esperadas": [
+        "Base social: CLT, salário mínimo, Justiça do Trabalho",
+        "Base autoritária: Estado Novo, censura do DIP, prisões e tortura",
+        "Mostra a ambiguidade sem escolher só um lado"
+      ]
+    }
+  },
+  "ditadura-militar": {
+    "passos": [
+      {
+        "conceito": "Golpe civil-militar",
+        "pergunta": "Por que muitos historiadores chamam 1964 de golpe \"civil-militar\", e não só militar?",
+        "esperadas": [
+          "Teve apoio de empresários e de parte da imprensa, da Igreja e da classe média",
+          "Teve também apoio dos EUA, no contexto da Guerra Fria",
+          "Derrubou o presidente João Goulart"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o termo diminui a responsabilidade dos militares",
+            "correcao": "Eles tomaram e exerceram o poder por 21 anos. O termo acrescenta quem os apoiou."
+          }
+        ],
+        "palavra": "setores civis"
+      },
+      {
+        "conceito": "AI-5",
+        "pergunta": "O que o AI-5 permitiu ao governo fazer?",
+        "esperadas": [
+          "Fechar o Congresso e cassar mandatos",
+          "Suspender garantias de quem era preso por crime político",
+          "Ampliar a censura; abriu o período mais duro da repressão"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a ditadura começou com o AI-5",
+            "correcao": "Ela começou em 1964; o AI-5, de 1968, a endureceu."
+          }
+        ],
+        "palavra": "habeas corpus"
+      },
+      {
+        "conceito": "Milagre econômico",
+        "pergunta": "O que foi o \"milagre econômico\", e qual foi o seu outro lado?",
+        "esperadas": [
+          "Crescimento acima de 10% ao ano, entre 1968 e 1973, com grandes obras",
+          "A riqueza ficou mais desigual",
+          "Deixou endividamento externo e depois inflação"
+        ],
+        "erros": [
+          {
+            "erro": "Usar o crescimento como prova de que todos melhoraram igualmente",
+            "correcao": "A parte dos mais ricos na renda aumentou muito nos anos 1970."
+          }
+        ],
+        "palavra": "concentração de renda"
+      },
+      {
+        "conceito": "Abertura lenta, gradual e segura",
+        "pergunta": "Por que a abertura foi chamada de \"lenta, gradual e segura\", e que ponto dela é debatido até hoje?",
+        "esperadas": [
+          "A transição foi controlada pelos militares",
+          "Teve volta dos partidos e eleição indireta de Tancredo Neves em 1985",
+          "A lei de 1979 também perdoou agentes que torturaram"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a abertura foi só vontade dos militares",
+            "correcao": "Houve pressão popular: greves do ABC, campanha pela Anistia e Diretas Já."
+          }
+        ],
+        "palavra": "Anistia"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Alguém diz: \"na ditadura a economia ia bem, então foi um bom governo\". Responda separando o que é fato, o que falta na frase e o que é juízo de valor.",
+      "esperadas": [
+        "Fato: houve forte crescimento entre 1968 e 1973",
+        "Falta: concentração de renda, dívida, censura, tortura e 434 mortos e desaparecidos reconhecidos",
+        "Juízo: \"bom governo\" depende de critérios que a economia sozinha não resolve"
+      ]
+    }
+  },
+  "revolucoes-guerras": {
+    "passos": [
+      {
+        "conceito": "Revolução Francesa",
+        "pergunta": "O que a Revolução Francesa derrubou, e que ideias ela espalhou?",
+        "esperadas": [
+          "Derrubou o Antigo Regime e as vantagens da nobreza e do clero",
+          "Espalhou liberdade, igualdade, cidadania e a ideia de nação",
+          "Declaração dos Direitos do Homem e do Cidadão, de 1789"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os direitos passaram a valer para todos",
+            "correcao": "Mulheres ficaram fora da cidadania política, e a escravidão colonial só foi derrubada com a luta no Haiti."
+          }
+        ],
+        "palavra": "privilégios"
+      },
+      {
+        "conceito": "Revolução Industrial",
+        "pergunta": "Que mudanças a Revolução Industrial trouxe para a produção e para a vida de quem trabalhava?",
+        "esperadas": [
+          "Máquinas, fábricas e energia do carvão aumentaram a produção",
+          "Surgiram os trabalhadores de fábrica como grupo social",
+          "Jornadas longas e trabalho infantil"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela melhorou logo a vida de todos",
+            "correcao": "Os ganhos foram desiguais e, no começo, as condições de trabalho eram muito duras."
+          }
+        ],
+        "palavra": "classe operária"
+      },
+      {
+        "conceito": "Totalitarismo",
+        "pergunta": "O que torna um regime totalitário, e não só uma ditadura comum?",
+        "esperadas": [
+          "Tenta controlar toda a vida da sociedade",
+          "Partido único, propaganda, violência sistemática e culto ao líder",
+          "Exemplos: nazismo e stalinismo"
+        ],
+        "erros": [
+          {
+            "erro": "Chamar qualquer governo autoritário de totalitário",
+            "correcao": "O totalitarismo busca controle total, inclusive da vida privada. Até o caso do fascismo italiano é discutido."
+          }
+        ],
+        "palavra": "terror"
+      },
+      {
+        "conceito": "Guerra Fria",
+        "pergunta": "Por que a Guerra Fria é chamada de \"fria\", se houve guerras no período?",
+        "esperadas": [
+          "EUA e URSS não lutaram diretamente um contra o outro",
+          "Disputavam áreas de apoio, armas e a corrida espacial",
+          "Houve guerras em outros países, como Coreia e Vietnã"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que foi um período de paz",
+            "correcao": "Foi fria entre as duas potências, mas houve guerras muito violentas em outros lugares."
+          }
+        ],
+        "palavra": "influência"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Explique como a Revolução Cubana de 1959 e a Guerra Fria ajudam a entender o golpe de 1964 no Brasil. Por que essa explicação sozinha é incompleta?",
+      "esperadas": [
+        "Depois de Cuba, os EUA temiam novos governos de esquerda na América Latina",
+        "Por isso apoiaram golpes, inclusive o brasileiro",
+        "Incompleta: houve causas internas, como a oposição às reformas de Goulart e o apoio de setores civis"
+      ]
+    }
+  }
+}

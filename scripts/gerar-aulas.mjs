@@ -21,6 +21,7 @@ function validarGuiada(a, g) {
     if (!nomes.has(p.conceito)) throw new Error(`${a.id}: passo "${p.conceito}" não é um conceito da aula`);
     for (const k of ['pergunta', 'palavra']) if (typeof p[k] !== 'string' || !p[k].trim()) throw new Error(`${a.id}/${p.conceito}: falta "${k}"`);
     if (!p.esperadas?.length) throw new Error(`${a.id}/${p.conceito}: faltam ideias esperadas`);
+    if (p.pergunta.toLowerCase().includes(p.palavra.toLowerCase())) throw new Error(`${a.id}/${p.conceito}: a palavra-chave "${p.palavra}" já aparece na pergunta`);
     if (!p.erros?.length) throw new Error(`${a.id}/${p.conceito}: faltam erros comuns`);
   }
   if (!g.pratica?.pergunta || !g.pratica.esperadas?.length) throw new Error(`${a.id}: falta a prática da aula guiada`);

@@ -1,0 +1,974 @@
+{
+  "galileu": {
+    "passos": [
+      {
+        "conceito": "O livro da natureza",
+        "pergunta": "O que Galileu quer dizer ao comparar a natureza com um livro?",
+        "esperadas": [
+          "Ela pode ser lida por quem conhece a sua linguagem",
+          "Essa linguagem é a dos números e das figuras",
+          "Lê-se observando e medindo, não citando autoridades"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele desprezava toda leitura dos antigos",
+            "correcao": "Ele estudou os antigos e admirava Arquimedes. Recusava usar a autoridade no lugar da observação."
+          }
+        ],
+        "palavra": "matemática"
+      },
+      {
+        "conceito": "Método experimental",
+        "pergunta": "Como Galileu conseguiu medir a queda dos corpos, se ela é rápida demais?",
+        "esperadas": [
+          "Usou rampas, que tornam a descida mais lenta",
+          "Combinou hipótese matemática, experimento e medição",
+          "Viu que a distância cresce com o quadrado do tempo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que método experimental é só observar com atenção",
+            "correcao": "É montar uma situação controlada para testar uma hipótese com medidas."
+          }
+        ],
+        "palavra": "planos inclinados"
+      },
+      {
+        "conceito": "Queda dos corpos",
+        "pergunta": "Por que uma pena cai mais devagar que um martelo na Terra, mas não na Lua?",
+        "esperadas": [
+          "Na Terra, o ar freia mais a pena",
+          "Na Lua não há ar, e os dois caem juntos",
+          "Sem esse freio, todos os corpos caem com a mesma aceleração"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o mais pesado cai mais rápido por causa do peso",
+            "correcao": "A diferença que vemos vem do ar, não do peso em si."
+          },
+          {
+            "erro": "Contar como certo que ele jogou bolas da torre de Pisa",
+            "correcao": "Essa história é duvidosa. O argumento e os planos inclinados estão documentados na obra dele."
+          }
+        ],
+        "palavra": "resistência do ar"
+      },
+      {
+        "conceito": "Inércia e relatividade do movimento",
+        "pergunta": "Se a Terra se move, por que não sentimos? Explique com um exemplo.",
+        "esperadas": [
+          "Nós nos movemos junto com ela",
+          "Num movimento suave e constante, tudo acontece como se estivesse parado",
+          "Exemplo: a moeda jogada para cima dentro do avião cai de volta na mão"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é preciso uma força para manter o movimento",
+            "correcao": "A força muda o movimento; sem nada que impeça, ele continua."
+          }
+        ],
+        "palavra": "navio"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um professor famoso afirma algo que contraria o que um experimento bem feito mostra. O que Galileu faria? E que lição a crítica de Belarmino traz sobre a hora de afirmar algo como certo?",
+      "esperadas": [
+        "Dar mais peso ao teste e à medição do que à fama",
+        "Repetir e conferir o experimento",
+        "Belarmino: sem prova decisiva, apresentar como hipótese"
+      ]
+    }
+  },
+  "darwin": {
+    "passos": [
+      {
+        "conceito": "Variação",
+        "pergunta": "O que é a variação dentro de uma espécie, e por que ela é necessária para a evolução?",
+        "esperadas": [
+          "Os indivíduos são diferentes entre si",
+          "Parte das diferenças passa para os filhos",
+          "Sem diferenças, não haveria o que selecionar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a variação surge porque o animal precisa dela",
+            "correcao": "Ela aparece sem relação com a necessidade; o ambiente depois favorece algumas."
+          }
+        ],
+        "palavra": "herdada"
+      },
+      {
+        "conceito": "Luta pela existência",
+        "pergunta": "Por que nem todos os indivíduos que nascem sobrevivem e se reproduzem?",
+        "esperadas": [
+          "Nascem mais do que o ambiente sustenta",
+          "Há competição por alimento, abrigo e parceiros"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar só luta física entre animais",
+            "correcao": "Inclui resistir à seca, achar comida e conseguir parceiro."
+          }
+        ],
+        "palavra": "recursos"
+      },
+      {
+        "conceito": "Seleção natural",
+        "pergunta": "Como os bicos dos tentilhões mudam ao longo das gerações numa seca?",
+        "esperadas": [
+          "Só restam sementes duras",
+          "Os de bico mais forte sobrevivem mais e deixam mais filhos",
+          "Depois de gerações, esse bico fica mais comum"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que o pássaro fortaleceu o bico pelo esforço e passou isso aos filhos",
+            "correcao": "Essa é uma ideia ligada a Lamarck. O indivíduo não muda; muda a proporção na população."
+          }
+        ],
+        "palavra": "descendentes"
+      },
+      {
+        "conceito": "Ancestralidade comum",
+        "pergunta": "O ser humano veio do chimpanzé? Explique.",
+        "esperadas": [
+          "Não: os dois vieram de um mesmo antepassado",
+          "Ele viveu há alguns milhões de anos",
+          "Todas as espécies se ligam por parentesco"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o chimpanzé é um humano \"menos evoluído\"",
+            "correcao": "Ele evoluiu pelo mesmo tempo, em outro ramo."
+          }
+        ],
+        "palavra": "árvore"
+      },
+      {
+        "conceito": "Sem plano prévio",
+        "pergunta": "Por que peixes de caverna sem olhos não são um \"erro\" da evolução?",
+        "esperadas": [
+          "A seleção não tem objetivo nem busca o melhor em geral",
+          "Favorece o que funciona naquele ambiente",
+          "No escuro, olhos não ajudam"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que evoluir é sempre melhorar ou ficar mais complexo",
+            "correcao": "Evoluir é mudar ao longo das gerações, inclusive perdendo partes."
+          }
+        ],
+        "palavra": "direção"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um antibiótico deixou de funcionar contra uma bactéria. Explique com variação, seleção e herança. Por que é errado dizer que \"a bactéria se acostumou\"?",
+      "esperadas": [
+        "Algumas já eram resistentes, por variação",
+        "O remédio matou as outras, e as resistentes se multiplicaram",
+        "A mudança é na população; cada bactéria não se adaptou por vontade"
+      ]
+    }
+  },
+  "curie": {
+    "passos": [
+      {
+        "conceito": "Radioatividade",
+        "pergunta": "O que Marie Curie mostrou sobre a origem da radiação do urânio, e com que evidência?",
+        "esperadas": [
+          "Ela não vinha de uma reação química",
+          "Vinha do interior da própria matéria do elemento",
+          "A intensidade dependia só da quantidade de urânio, em qualquer composto"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que foi ela quem descobriu os raios do urânio",
+            "correcao": "Foi Becquerel, em 1896. Ela explicou a origem e criou o nome radioatividade."
+          }
+        ],
+        "palavra": "átomo"
+      },
+      {
+        "conceito": "Polônio e rádio",
+        "pergunta": "Como os Curie perceberam que havia elementos desconhecidos?",
+        "esperadas": [
+          "Certo material emitia mais radiação do que o urânio nele explicaria",
+          "Então algo além do urânio emitia",
+          "Assim chegaram a dois elementos novos em 1898"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que eles viram os elementos primeiro e mediram depois",
+            "correcao": "A medição veio antes: o excesso de radiação indicou que eles existiam."
+          }
+        ],
+        "palavra": "minério"
+      },
+      {
+        "conceito": "Medir com precisão",
+        "pergunta": "Por que medir foi mais útil do que só observar chapas fotográficas?",
+        "esperadas": [
+          "Dava números, e não só uma marca",
+          "Pequenas diferenças apareciam",
+          "Essas diferenças apontaram elementos que ninguém via"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que uma medida precisa se explica sozinha",
+            "correcao": "Foi preciso uma pergunta e um raciocínio para entender o excesso."
+          }
+        ],
+        "palavra": "eletrômetro"
+      },
+      {
+        "conceito": "Ciência e sociedade",
+        "pergunta": "Que decisão de Curie favoreceu outros pesquisadores, e que usos bons e ruins vieram da radioatividade?",
+        "esperadas": [
+          "Não registrou o processo do rádio como propriedade sua",
+          "Bons: tratamento de câncer; também veio a energia nuclear",
+          "Ruins: armas nucleares e produtos perigosos vendidos como milagre"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que os riscos já eram conhecidos na época",
+            "correcao": "Demoraram a ser reconhecidos, até por ela."
+          }
+        ],
+        "palavra": "patente"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Você pesa uma caixa que deveria ter 10 livros iguais de 1 kg e ela dá 13 kg. Use o raciocínio dos Curie: o que conclui, que explicações testa e em que ordem?",
+      "esperadas": [
+        "Há algo além do esperado que explique a diferença",
+        "Antes, confere a balança e o peso dos livros e da caixa",
+        "Só depois propõe algo novo e procura confirmar"
+      ]
+    }
+  },
+  "popper": {
+    "passos": [
+      {
+        "conceito": "Falseabilidade",
+        "pergunta": "O que torna uma teoria científica, segundo Popper? \"Ou chove ou não chove amanhã\" passa no teste?",
+        "esperadas": [
+          "Precisa haver observação possível que a derrube",
+          "A frase não passa: vale para qualquer resultado e não informa nada"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que falseável quer dizer falsa",
+            "correcao": "Quer dizer que dá para testar e que poderia dar errado. Teorias muito boas são falseáveis."
+          }
+        ],
+        "palavra": "refutada"
+      },
+      {
+        "conceito": "O problema da indução",
+        "pergunta": "Por que mil confirmações não provam uma lei universal, e uma só observação contrária a abala?",
+        "esperadas": [
+          "A lei fala de infinitos casos, e só vimos alguns",
+          "Exemplo: ver mil aves brancas não garante a próxima",
+          "Um único caso contrário mostra que a afirmação geral é falsa"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que confirmações não servem para nada",
+            "correcao": "Para Popper a teoria que resiste a testes severos fica mantida, de forma provisória."
+          }
+        ],
+        "palavra": "cisnes"
+      },
+      {
+        "conceito": "Conjecturas e refutações",
+        "pergunta": "Como a ciência avança, segundo Popper? Use o eclipse de 1919 como exemplo.",
+        "esperadas": [
+          "Propõe hipóteses ousadas e tenta derrubá-las",
+          "A relatividade previa o desvio da luz das estrelas e podia ter falhado",
+          "Resistiu ao teste, mas isso não é prova definitiva"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que o eclipse provou a relatividade de vez",
+            "correcao": "Ela passou num teste arriscado, com fotos feitas também em Sobral, no Ceará."
+          }
+        ],
+        "palavra": "provisória"
+      },
+      {
+        "conceito": "Sociedade aberta",
+        "pergunta": "O que a ciência e uma sociedade aberta têm em comum?",
+        "esperadas": [
+          "As duas permitem criticar e corrigir erros",
+          "Na política, isso é poder trocar governantes de modo pacífico"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que sociedade aberta é uma sociedade sem regras",
+            "correcao": "Ela precisa de instituições que garantam a crítica e a troca de governo."
+          }
+        ],
+        "palavra": "sem violência"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha uma afirmação que circula nas redes, como \"tal signo combina com tal profissão\". Diga que observação a refutaria. Depois explique, com Kuhn ou Lakatos, por que uma refutação só pode não bastar.",
+      "esperadas": [
+        "Formula um teste que poderia dar errado",
+        "Nota se quem defende a ideia aceita algum resultado contrário",
+        "Kuhn ou Lakatos: cientistas ajustam hipóteses auxiliares e não largam a teoria no primeiro problema"
+      ]
+    }
+  },
+  "kuhn": {
+    "passos": [
+      {
+        "conceito": "Paradigma",
+        "pergunta": "O que faz parte de um paradigma, além de uma teoria?",
+        "esperadas": [
+          "Métodos, valores e problemas que servem de modelo",
+          "É compartilhado por um grupo de cientistas",
+          "Define que perguntas fazer e o que conta como resposta"
+        ],
+        "erros": [
+          {
+            "erro": "Usar paradigma como sinônimo de opinião ou moda",
+            "correcao": "É a base comum de trabalho de uma área num período."
+          }
+        ],
+        "palavra": "comunidade"
+      },
+      {
+        "conceito": "Ciência normal",
+        "pergunta": "O que os cientistas fazem na maior parte do tempo, segundo Kuhn?",
+        "esperadas": [
+          "Resolvem problemas dentro do que já é aceito",
+          "Não questionam a base a cada passo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ciência normal é ciência ruim",
+            "correcao": "Ela é produtiva, e é o trabalho detalhado que faz aparecer as anomalias. Popper, sim, via perigo na falta de crítica."
+          }
+        ],
+        "palavra": "quebra-cabeças"
+      },
+      {
+        "conceito": "Anomalia e crise",
+        "pergunta": "O que é uma anomalia, e quando ela vira crise? Dê um exemplo.",
+        "esperadas": [
+          "Resultado que o paradigma não consegue explicar",
+          "Vira crise quando os casos se acumulam e resistem",
+          "Exemplo: o desvio na órbita de um planeta que Newton não explicava"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que uma anomalia já derruba a teoria",
+            "correcao": "A primeira reação é tentar encaixá-la."
+          }
+        ],
+        "palavra": "Mercúrio"
+      },
+      {
+        "conceito": "Revolução científica",
+        "pergunta": "Por que uma revolução científica não é só acrescentar uma descoberta?",
+        "esperadas": [
+          "Troca um paradigma por outro",
+          "Muda conceitos e perguntas, não só a quantidade de fatos",
+          "Exemplo: do geocentrismo ao heliocentrismo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a troca acontece só por provas",
+            "correcao": "Para Kuhn há argumentos, mas também persuasão e mudança de geração."
+          }
+        ],
+        "palavra": "modo de ver"
+      },
+      {
+        "conceito": "Incomensurabilidade",
+        "pergunta": "Por que é difícil comparar dois paradigmas ponto a ponto?",
+        "esperadas": [
+          "Usam as mesmas palavras com sentidos diferentes",
+          "Dão importância a problemas diferentes",
+          "Não há uma régua totalmente neutra"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que qualquer teoria vale o mesmo",
+            "correcao": "Kuhn respondeu que teorias novas resolvem mais e melhores problemas; o debate continua."
+          }
+        ],
+        "palavra": "massa"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Alguém diz: \"a ciência vive mudando de ideia, então não dá para confiar\". Responda usando Kuhn e pelo menos uma ideia de Popper.",
+      "esperadas": [
+        "Kuhn: há longos períodos estáveis e rupturas quando as anomalias se acumulam",
+        "Popper: mudar por causa de testes é corrigir erros",
+        "Provisório não quer dizer arbitrário"
+      ]
+    }
+  },
+  "feynman": {
+    "passos": [
+      {
+        "conceito": "Não enganar a si mesmo",
+        "pergunta": "Por que a pessoa mais fácil de enganar somos nós mesmos, e o que a honestidade científica pede?",
+        "esperadas": [
+          "Tendemos a ver o que queremos ver",
+          "É preciso contar também o que pode derrubar o próprio resultado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta não mentir para os outros",
+            "correcao": "Feynman pede mais: procurar ativamente o próprio erro."
+          }
+        ],
+        "palavra": "invalidar"
+      },
+      {
+        "conceito": "Saber o nome não é saber",
+        "pergunta": "Qual é a diferença entre saber o nome de uma coisa e entendê-la?",
+        "esperadas": [
+          "O nome é só um rótulo, que muda de língua para língua",
+          "Entender é saber o que a coisa faz e por quê"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que nomes e termos são inúteis",
+            "correcao": "Eles servem para conversar; só não substituem a compreensão."
+          }
+        ],
+        "palavra": "pássaro"
+      },
+      {
+        "conceito": "Explicar com palavras simples",
+        "pergunta": "Como explicar algo para uma criança ajuda você a estudar?",
+        "esperadas": [
+          "Obriga a usar palavras simples",
+          "Mostra em que ponto você ainda não entende"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que simplificar é deixar errado",
+            "correcao": "A boa explicação simples tira o jargão, não a verdade."
+          }
+        ],
+        "palavra": "trava"
+      },
+      {
+        "conceito": "Ciência de culto à carga",
+        "pergunta": "O que as pistas de pouso de madeira têm a ver com pesquisas ruins?",
+        "esperadas": [
+          "Nos dois casos, copia-se a aparência sem o que faz funcionar",
+          "Falta a honestidade e o rigor",
+          "Exemplo: \"cientificamente comprovado\" sem estudo controlado"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que jaleco, gráfico e jargão bastam",
+            "correcao": "São a forma; o que conta é testar e relatar o que deu errado."
+          }
+        ],
+        "palavra": "imitam"
+      },
+      {
+        "conceito": "Diagramas de Feynman",
+        "pergunta": "Para que servem os diagramas de Feynman?",
+        "esperadas": [
+          "Representam interações entre partículas com desenhos",
+          "Tornam mais fáceis contas complicadas da física quântica"
+        ],
+        "erros": [
+          {
+            "erro": "Ler o desenho como foto do caminho das partículas",
+            "correcao": "É uma representação para calcular, não um retrato do movimento."
+          }
+        ],
+        "palavra": "cálculos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha algo que você estudou nesta semana e explique em até quatro frases, sem termo técnico. Depois diga onde travou.",
+      "esperadas": [
+        "Usa palavras simples e um exemplo",
+        "Diz como ou por que funciona, não só o nome",
+        "Aponta com honestidade um ponto que não domina"
+      ]
+    }
+  },
+  "sagan": {
+    "passos": [
+      {
+        "conceito": "Afirmações extraordinárias",
+        "pergunta": "Por que dizer \"vi um disco voador\" pede mais prova do que dizer \"choveu ontem\"?",
+        "esperadas": [
+          "A força da prova depende do quanto a afirmação foge do que já sabemos",
+          "Chuva é comum; visita de alienígenas mudaria muito do que se conhece"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que isso é recusar toda ideia nova",
+            "correcao": "Ideias novas são aceitas, desde que a evidência esteja à altura."
+          }
+        ],
+        "palavra": "contraria"
+      },
+      {
+        "conceito": "Kit de detecção de mentiras",
+        "pergunta": "Cite três ferramentas do kit de Sagan e aplique uma a uma notícia.",
+        "esperadas": [
+          "Confirmar em fontes separadas, considerar várias hipóteses, quantificar",
+          "Verificar se pode ser testada, preferir a explicação mais simples",
+          "Aplica uma delas a um caso"
+        ],
+        "erros": [
+          {
+            "erro": "Usar a navalha de Occam como prova",
+            "correcao": "Ela ajuda a escolher por onde começar; a mais simples ainda pode estar errada."
+          }
+        ],
+        "palavra": "independentes"
+      },
+      {
+        "conceito": "Falácias comuns",
+        "pergunta": "O que há de errado em \"se não há prova de que é falso, então é verdade\"? Que outra falácia você conhece?",
+        "esperadas": [
+          "É apelo à ignorância: falta de prova contra não é prova a favor",
+          "Cita outra, como ataque à pessoa, falsa dicotomia ou espantalho"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que apontar uma falácia prova que a conclusão é falsa",
+            "correcao": "Mostra que o argumento é ruim; a conclusão ainda pode ser verdadeira por outros motivos."
+          }
+        ],
+        "palavra": "ninguém provou"
+      },
+      {
+        "conceito": "O pálido ponto azul",
+        "pergunta": "Que reflexão Sagan tira da foto da Terra vista de muito longe?",
+        "esperadas": [
+          "Somos muito pequenos no Universo",
+          "Temos o dever de cuidar do único lar que conhecemos"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que, por ser pequena, a vida humana não importa",
+            "correcao": "Sagan tira a conclusão oposta: cuidar mais uns dos outros e do planeta."
+          }
+        ],
+        "palavra": "humildade"
+      },
+      {
+        "conceito": "Ciência como vela no escuro",
+        "pergunta": "Por que Sagan chama a ciência de vela, e não de sol? Por que isso importa para a democracia?",
+        "esperadas": [
+          "É imperfeita, mas consegue perceber os próprios erros",
+          "Sem educação científica, as pessoas ficam expostas a charlatães"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele diz que a ciência responde tudo",
+            "correcao": "Ela é limitada; é a melhor ferramenta que temos, não uma verdade final."
+          }
+        ],
+        "palavra": "se corrigir"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um vídeo diz: \"médicos escondem que esta planta cura diabetes\". Analise com o kit de Sagan e com o dragão na garagem.",
+      "esperadas": [
+        "Pede evidência: estudos controlados, fontes independentes",
+        "Aponta sinais de alerta, como conspiração ou promessa de cura",
+        "Dragão: se toda falta de prova vira \"estão escondendo\", a afirmação não pode ser testada",
+        "Recomenda não largar o tratamento e falar com um profissional"
+      ]
+    }
+  },
+  "mudanca-climatica": {
+    "passos": [
+      {
+        "conceito": "Efeito estufa",
+        "pergunta": "Como funciona o efeito estufa? Ele é sempre ruim?",
+        "esperadas": [
+          "Gases deixam a luz do Sol entrar e seguram parte da energia que sairia",
+          "É natural e mantém o planeta habitável",
+          "O problema é a intensificação"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com o buraco na camada de ozônio",
+            "correcao": "São problemas diferentes: um trata de gases que retêm calor, o outro da proteção contra raios ultravioleta."
+          },
+          {
+            "erro": "Tomar o carro fechado como explicação exata",
+            "correcao": "A comparação é imperfeita: o carro esquenta sobretudo porque o ar quente não sai."
+          }
+        ],
+        "palavra": "calor"
+      },
+      {
+        "conceito": "Aquecimento global",
+        "pergunta": "Um dia muito frio prova que não há aquecimento global? Explique.",
+        "esperadas": [
+          "Não: trata-se do planeta todo, ao longo de décadas",
+          "Tempo de um dia não é clima",
+          "A causa atual é o efeito estufa mais forte"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que aquecimento significa todo lugar mais quente todo dia",
+            "correcao": "É uma tendência geral, com variações e mais extremos."
+          }
+        ],
+        "palavra": "temperatura média"
+      },
+      {
+        "conceito": "Mitigação e adaptação",
+        "pergunta": "Qual é a diferença entre mitigação e adaptação? Dê um exemplo de cada.",
+        "esperadas": [
+          "Mitigação: diminuir os gases lançados, como com energia solar",
+          "Adaptação: preparar-se para os efeitos, como obras contra enchentes"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta uma das duas",
+            "correcao": "Parte dos efeitos já está em curso, e sem reduzir a causa eles pioram."
+          }
+        ],
+        "palavra": "emissões"
+      },
+      {
+        "conceito": "Desmatamento no Brasil",
+        "pergunta": "Por que o perfil de emissões do Brasil é diferente do de muitos países ricos?",
+        "esperadas": [
+          "Aqui a maior fonte é a derrubada de florestas, na Amazônia e no Cerrado",
+          "Em muitos países ricos pesa mais a queima de combustíveis"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só as fábricas e os carros causam o problema",
+            "correcao": "No Brasil, derrubar e queimar vegetação pesa mais."
+          }
+        ],
+        "palavra": "uso da terra"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Alguém diz: \"o clima sempre mudou, então agora também é natural\". Responda com duas evidências da aula e diga qual incerteza é real.",
+      "esperadas": [
+        "O CO₂ retém calor, e a sua concentração subiu com a queima de combustíveis",
+        "Alta atmosfera esfria enquanto a baixa esquenta: sinal de estufa, não do Sol",
+        "Incerteza real: quanto e quão rápido, não a causa principal"
+      ]
+    }
+  },
+  "genetica": {
+    "passos": [
+      {
+        "conceito": "Gene e DNA",
+        "pergunta": "Qual é a relação entre DNA, gene e proteína?",
+        "esperadas": [
+          "DNA é a molécula que guarda a informação da célula",
+          "Gene é um trecho dele",
+          "Muitos genes orientam a fabricação de proteínas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que cada característica tem um único gene",
+            "correcao": "A maioria depende de muitos genes e do ambiente."
+          }
+        ],
+        "palavra": "instruções"
+      },
+      {
+        "conceito": "Dominante e recessivo",
+        "pergunta": "Como dois pais com a característica dominante podem ter um filho com a recessiva?",
+        "esperadas": [
+          "Os dois carregam o alelo recessivo sem mostrar",
+          "O filho recebeu um de cada",
+          "O recessivo só aparece quando vem em dobro"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que dominante quer dizer mais comum ou melhor",
+            "correcao": "Só quer dizer que aparece com uma cópia."
+          },
+          {
+            "erro": "Usar a cor dos olhos como regra exata",
+            "correcao": "É um exemplo simplificado; na realidade vários genes participam."
+          }
+        ],
+        "palavra": "duas cópias"
+      },
+      {
+        "conceito": "Genótipo e fenótipo",
+        "pergunta": "Gêmeos idênticos podem ter alturas diferentes? Explique com genótipo e fenótipo.",
+        "esperadas": [
+          "Sim: o genótipo é praticamente o mesmo",
+          "O fenótipo é o que aparece e depende também das condições de vida, como a alimentação"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o que é genético não pode ser mudado",
+            "correcao": "O resultado depende também do meio em que a pessoa cresce."
+          }
+        ],
+        "palavra": "ambiente"
+      },
+      {
+        "conceito": "Mutação",
+        "pergunta": "Toda mutação é ruim? Explique.",
+        "esperadas": [
+          "Não: a maioria não faz diferença",
+          "Algumas causam doenças",
+          "Algumas dão vantagem, como digerir leite na vida adulta"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a mutação aparece porque o organismo precisa",
+            "correcao": "Ela ocorre ao acaso; a seleção vem depois."
+          }
+        ],
+        "palavra": "neutra"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um casal Aa e Aa já teve três filhos com a característica dominante. Qual é a chance de o quarto ter a recessiva? Mostre o raciocínio e explique o erro mais comum.",
+      "esperadas": [
+        "Combinações AA, Aa, aA e aa: chance de 1 em 4, ou 25%",
+        "Cada filho é um sorteio independente",
+        "Erro: achar que o quarto \"tem de\" ser recessivo para fechar 3 para 1"
+      ]
+    }
+  },
+  "vacinas-saude-publica": {
+    "passos": [
+      {
+        "conceito": "Imunidade",
+        "pergunta": "Por que quem já teve certas doenças costuma não ter de novo?",
+        "esperadas": [
+          "O corpo aprendeu a reconhecer o invasor",
+          "Guarda essa informação e reage mais rápido depois"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a imunidade é sempre total e para sempre",
+            "correcao": "Depende da doença; em algumas ela diminui ou o micróbio muda."
+          }
+        ],
+        "palavra": "memória"
+      },
+      {
+        "conceito": "Como a vacina funciona",
+        "pergunta": "O que a vacina mostra ao corpo, e por que isso protege sem causar a doença?",
+        "esperadas": [
+          "Uma parte ou uma versão inofensiva do micróbio, ou a receita de uma parte",
+          "O corpo cria defesa e memória",
+          "Quando o micróbio real chega, a reação é rápida"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a vacina de RNA muda o nosso DNA",
+            "correcao": "O RNA mensageiro dá uma instrução temporária e não entra no DNA."
+          }
+        ],
+        "palavra": "enfraquecida"
+      },
+      {
+        "conceito": "Imunidade coletiva",
+        "pergunta": "Como a vacina de um protege quem não pode se vacinar?",
+        "esperadas": [
+          "Com muita gente protegida, o micróbio encontra menos caminho",
+          "Isso ajuda bebês e pessoas com defesa baixa"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que, se os outros se vacinam, eu não preciso",
+            "correcao": "Se muitos pensam assim, a cobertura cai e a doença volta, como o sarampo em 2018."
+          }
+        ],
+        "palavra": "circula menos"
+      },
+      {
+        "conceito": "Ensaios clínicos",
+        "pergunta": "Como se sabe que uma vacina funciona antes de ela ser aprovada?",
+        "esperadas": [
+          "Testes em fases, com milhares de voluntários",
+          "Um grupo recebe e outro não, e comparam-se os resultados"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a aprovação acaba com a vigilância",
+            "correcao": "Depois do uso em massa, os efeitos raros continuam a ser acompanhados."
+          }
+        ],
+        "palavra": "comparação"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma cidade tem baixa vacinação contra o sarampo. Que campanha você faria? Use a imunidade coletiva e a lição da Revolta da Vacina de 1904.",
+      "esperadas": [
+        "Explica que o sarampo se espalha fácil e que a cobertura precisa ser alta",
+        "Informar, escutar e facilitar o acesso",
+        "Lição de 1904: força sem explicação gera revolta"
+      ]
+    }
+  },
+  "energia": {
+    "passos": [
+      {
+        "conceito": "Renovável e não renovável",
+        "pergunta": "O que separa uma fonte renovável de uma não renovável? O urânio é qual?",
+        "esperadas": [
+          "Renovável volta a existir na natureza no ritmo do uso, como sol e vento",
+          "Não renovável se esgota, como petróleo e carvão",
+          "O urânio é não renovável"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que renovável é igual a sem impacto",
+            "correcao": "Hidrelétricas, por exemplo, alagam áreas e deslocam pessoas."
+          },
+          {
+            "erro": "Achar que nuclear é fóssil",
+            "correcao": "Não é renovável, mas também não é fóssil, e quase não emite CO₂ ao gerar."
+          }
+        ],
+        "palavra": "se repõem"
+      },
+      {
+        "conceito": "Matriz energética e matriz elétrica",
+        "pergunta": "Por que a matriz elétrica do Brasil é mais renovável do que a energética?",
+        "esperadas": [
+          "A elétrica é só a eletricidade, com muita água, vento e sol",
+          "A energética inclui tudo, e carros e caminhões usam muito combustível fóssil"
+        ],
+        "erros": [
+          {
+            "erro": "Usar as duas como sinônimos",
+            "correcao": "A elétrica é uma parte da energética. O ENEM costuma cobrar essa diferença."
+          }
+        ],
+        "palavra": "transportes"
+      },
+      {
+        "conceito": "Conservação de energia",
+        "pergunta": "Que mudanças de energia acontecem numa hidrelétrica?",
+        "esperadas": [
+          "Potencial da água no alto",
+          "Cinética da água em movimento, que gira a turbina",
+          "Elétrica no gerador"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que a usina cria energia",
+            "correcao": "Ela converte uma forma em outra; nada é criado nem destruído."
+          }
+        ],
+        "palavra": "transforma"
+      },
+      {
+        "conceito": "Eficiência",
+        "pergunta": "Por que nenhuma máquina aproveita toda a energia que recebe, e por que usar bem ajuda o clima?",
+        "esperadas": [
+          "Parte sempre vira calor",
+          "Gastar menos para o mesmo resultado reduz emissões",
+          "Exemplo: lâmpada de LED"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que a energia perdida deixou de existir",
+            "correcao": "Ela continua existindo como calor espalhado, difícil de aproveitar."
+          }
+        ],
+        "palavra": "se perde"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Sua região precisa de mais energia. Compare duas fontes, com uma vantagem e um custo de cada uma, e diga quem deveria ser ouvido antes da decisão.",
+      "esperadas": [
+        "Compara vantagem e impacto das duas",
+        "Não chama nenhuma de perfeita",
+        "Inclui os atingidos, como ribeirinhos, indígenas ou trabalhadores do setor"
+      ]
+    }
+  },
+  "evidencia": {
+    "passos": [
+      {
+        "conceito": "Correlação não é causa",
+        "pergunta": "Cidades com mais farmácias têm mais doentes registrados. As farmácias causam doença? Explique.",
+        "esperadas": [
+          "Não necessariamente: andar junto não é causar",
+          "Pode haver algo por trás, como o tamanho da cidade"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que correlação nunca indica nada",
+            "correcao": "Ela é uma pista que pede investigação; só não basta sozinha."
+          }
+        ],
+        "palavra": "terceiro fator"
+      },
+      {
+        "conceito": "Grupo de controle e sorteio",
+        "pergunta": "Por que sortear quem recebe o remédio e quem recebe o placebo?",
+        "esperadas": [
+          "O sorteio deixa os grupos semelhantes",
+          "Assim a diferença no resultado pode ser atribuída ao remédio",
+          "O grupo sem remédio mostra o que aconteceria de qualquer modo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"tomei e melhorei\" já prova",
+            "correcao": "Muita coisa melhora sozinha; sem comparação não dá para saber."
+          }
+        ],
+        "palavra": "parecidos"
+      },
+      {
+        "conceito": "Tamanho da amostra",
+        "pergunta": "Por que um estudo com 20 pessoas pesa menos que um com 20 mil?",
+        "esperadas": [
+          "Com pouca gente, a sorte influencia mais",
+          "O resultado pode sair diferente ao repetir"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que amostra grande resolve tudo",
+            "correcao": "Se ela for mal escolhida, o erro só fica maior e mais convincente."
+          }
+        ],
+        "palavra": "acaso"
+      },
+      {
+        "conceito": "Revisão por pares e replicação",
+        "pergunta": "O que a revisão por pares faz, e o que a replicação acrescenta?",
+        "esperadas": [
+          "Revisão: especialistas avaliam o trabalho antes de publicar",
+          "Replicação: estudos independentes repetem e veem se o resultado se confirma"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"publicado em revista\" quer dizer verdadeiro",
+            "correcao": "A revisão filtra erros, mas muitos resultados publicados não se confirmaram."
+          }
+        ],
+        "palavra": "outros cientistas"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Manchete: \"Quem toma café da manhã tira notas maiores, diz estudo\". Escreva quatro perguntas que você faria antes de acreditar e diga o que mudaria a sua opinião.",
+      "esperadas": [
+        "Pergunta se houve sorteio ou só observação",
+        "Pergunta por um terceiro fator, como renda ou sono",
+        "Pergunta tamanho da amostra e se outros estudos confirmam",
+        "Diz que evidência o convenceria"
+      ]
+    }
+  }
+}

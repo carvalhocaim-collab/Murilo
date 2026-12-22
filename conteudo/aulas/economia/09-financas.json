@@ -7,7 +7,7 @@
   "tema": true,
   "contexto": [
     "No Brasil, a maior parte das famílias tem alguma dívida, e uma parte grande delas está com contas atrasadas, segundo pesquisas mensais da Confederação Nacional do Comércio. O cartão de crédito é a dívida mais comum.",
-    "Os juros do rotativo do cartão e do cheque especial estão entre os mais altos do mundo, e podem passar de 300% ao ano. Uma dívida pequena pode virar uma bola de neve em poucos meses.",
+    "Os juros do rotativo do cartão estão entre os mais altos do mundo. Desde janeiro de 2024, juros e encargos do cartão não podem somar mais que o valor original da dívida (Lei 14.690/2023). Mesmo com esse teto, uma dívida pequena ainda pode dobrar em poucos meses.",
     "Economistas comportamentais como Richard Thaler (Nobel de 2017) mostram que erros com dinheiro não são só falta de informação: viés do presente, contas mentais e excesso de confiança também pesam."
   ],
   "pergunta": "Como fazer o dinheiro render mais do que some?",
@@ -20,7 +20,7 @@
     {
       "nome": "Juros compostos",
       "explicacao": "Juros sobre juros. Trabalham a seu favor na poupança e contra você na dívida.",
-      "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês vira mais de 3.800 reais em um ano."
+      "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês chega a quase 2.000 reais em seis meses. Aí a lei manda parar: os juros não podem passar do valor da dívida."
     },
     {
       "nome": "Reserva de emergência",
@@ -38,10 +38,10 @@
     "passos": [
       "Se você paga só o mínimo da fatura, o resto entra no crédito rotativo.",
       "Os juros do rotativo são altíssimos e compostos: incidem sobre o saldo que já tinha juros.",
-      "Em poucos meses, os juros podem ser maiores do que a compra original.",
+      "Em poucos meses, os juros podem chegar ao valor da própria dívida, que é o teto da lei desde 2024.",
       "Por isso a regra é pagar a fatura inteira; se não der, trocar a dívida cara por uma mais barata e cortar gastos."
     ],
-    "fonte": "Banco Central do Brasil, Caderno de Educação Financeira; Thaler e Sunstein, Nudge."
+    "fonte": "Banco Central do Brasil, Caderno de Educação Financeira; Lei 14.690/2023, art. 28; Thaler e Sunstein, Nudge."
   },
   "criticas": [
     {
