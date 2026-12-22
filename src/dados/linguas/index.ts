@@ -1,7 +1,8 @@
 // Línguas: lógica pura (sem banco), para poder ser testada.
 // Os registros ficam guardados como escritas do módulo "linguas", tipo "questionario":
 // cada registro é uma nova versão datada, nada é sobrescrito.
-//   índice 1 = minutos de input; 2 = teste de nível; 3 = frases guardadas por você.
+//   índice 1 = minutos de input; 2 = teste de nível; 3 = frases guardadas por você; 4 = pronúncia;
+//   5 = exercícios; 6 = diário; 7 = caderno de erros; 8 = missões (ver professor.ts).
 import type { CartaoConteudo } from '../../conteudo';
 import type { Escrita } from '../db';
 import { State } from 'ts-fsrs';
@@ -9,9 +10,11 @@ import type { EstadoCartao, Estados, RegistroRevisao } from '../srs';
 import type { Mensagem } from '../ia';
 import { CONSIGO, FRASES_EN, FRASES_RU, LINGUAS, type Frase, type FraseConsigo, type IdLingua, type TipoInput } from './conteudo';
 import { ETAPAS, LICOES, type Licao } from './curso';
+import { cartoesDeErros, ehErro, errosDoCaderno } from './professor';
 
 export * from './conteudo';
 export * from './curso';
+export * from './professor';
 
 // Cópias pequenas de srs.ts: este arquivo não pode importar srs.ts, que importa o conteúdo, que importa este arquivo.
 const inicioDoDia = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -134,6 +137,8 @@ export function cartoesMinhas(escritas: Escrita[]): CartaoConteudo[] {
 export function registrarFrasesMinhas(escritas: Escrita[], mapa: Map<string, CartaoConteudo>) {
   for (const f of frasesMinhas(escritas)) falaPorCartao.set(f.id, f.alvo);
   for (const c of cartoesMinhas(escritas)) mapa.set(c.id, c);
+  for (const x of errosDoCaderno(escritas)) falaPorCartao.set(x.cartao, x.certo);
+  for (const c of cartoesDeErros(escritas)) mapa.set(c.id, c);
 }
 
 export const falaDoCartao = (id: string) => falaPorCartao.get(id);
@@ -164,7 +169,9 @@ export function sessaoDoDia(l: IdLingua, estados: Estados, cartoes: CartaoConteu
     return !!base && base.introduzidoEm.getTime() < hoje;
   });
   // As frases de gramática entram pela lição, não aqui.
-  const frases = daLingua.filter((c) => !ehEscuta(c.id) && !ehDeLicao(c.id) && !estados.has(c.id));
+  // Os erros do seu caderno vêm antes das frases do baralho: são o que você mais precisa.
+  const novas = daLingua.filter((c) => !ehEscuta(c.id) && !ehDeLicao(c.id) && !estados.has(c.id));
+  const frases = [...novas.filter((c) => ehErro(c.id)), ...novas.filter((c) => !ehErro(c.id))];
   const deEscuta = escutas.slice(0, Math.floor(vagas / 2));
   const novos = [...frases.slice(0, vagas - deEscuta.length), ...deEscuta];
   if (novos.length < vagas) novos.push(...escutas.slice(deEscuta.length, deEscuta.length + vagas - novos.length));
