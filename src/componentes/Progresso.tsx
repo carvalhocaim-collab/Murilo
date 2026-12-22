@@ -1,6 +1,6 @@
 import { cartoes, ehCartaoDaTrilha } from '../conteudo';
 import { useEstado } from '../dados/estado';
-import { diasPorSemana, firme, placar } from '../dados/srs';
+import { calibracao, diasPorSemana, firme, leituraCalibracao, placar } from '../dados/srs';
 import { pct } from '../formatos';
 import { Anfora } from './Templo';
 
@@ -49,6 +49,50 @@ export function Progresso() {
         </div>
         <p className="nota-lateral">Conta semanas, não sequências: faltar um dia não zera nada.</p>
       </section>
+
+      <Calibracao />
     </div>
+  );
+}
+
+const ROTULO_CERTEZA = ['Chute', 'Acho que sei', 'Tenho certeza'];
+/** Referência de quem está bem calibrado, para comparar cada barra. */
+const ESPERADO = [0.35, 0.65, 0.92];
+
+/** Calibração: a certeza que você marca antes de conferir bate com o quanto você acerta? */
+export function Calibracao() {
+  const { revisoes } = useEstado();
+  const c = calibracao(revisoes, new Date());
+  const total = c.reduce((s, x) => s + x.total, 0);
+  const leitura = leituraCalibracao(c);
+  return (
+    <section className="painel calibracao" aria-labelledby="t-calibracao">
+      <h2 className="sobretitulo" id="t-calibracao">Calibração · 60 dias</h2>
+      {total < 20 ? (
+        <p className="nota-lateral">
+          Antes de conferir cada cartão, marque quanta certeza você tem. Depois de umas 20 respostas, aqui aparece se a sua
+          certeza bate com o seu acerto. Saber o que você não sabe é o que diz onde revisar. Faltam {20 - total}.
+        </p>
+      ) : (
+        <>
+          <div className="calibracao-barras" role="list">
+            {c.map((x, i) => (
+              <div key={x.nivel} className="calibracao-linha" role="listitem">
+                <span className="calibracao-rotulo">{ROTULO_CERTEZA[i]}</span>
+                <span className="calibracao-trilho" aria-hidden="true">
+                  <span className="calibracao-barra" style={{ width: `${Math.round((x.taxa ?? 0) * 100)}%` }} />
+                  <span className="calibracao-esperado" style={{ left: `${ESPERADO[i] * 100}%` }} />
+                </span>
+                <span className="calibracao-valor">
+                  {x.taxa === null ? 'sem respostas' : `${pct(x.taxa)} de acerto`} <small>({x.total})</small>
+                </span>
+              </div>
+            ))}
+          </div>
+          <p className="nota-lateral">O risco vertical marca o acerto típico de quem está bem calibrado.</p>
+          {leitura && <p>{leitura}</p>}
+        </>
+      )}
+    </section>
   );
 }

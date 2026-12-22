@@ -7,6 +7,11 @@ import { cartoesEscapando, enemVencidas } from '../dados/esquecendo';
 import { carregarRespostasEnem } from '../dados/db';
 import { Vazio } from '../componentes/Templo';
 import { Progresso } from '../componentes/Progresso';
+import { MATERIAS, materiaDoCartao } from '../dados/materias';
+
+/** Revisão misturada: os cartões se alternam entre matérias (e, dentro de uma, entre aulas e módulos). */
+const grupoDoCartao = (id: string) => materiaDoCartao(id) ?? id.split('-')[0];
+const nomeMateria = new Map(MATERIAS.map((m) => [m.id, m.nome]));
 
 const MAX_REFORCO = 15;
 
@@ -18,7 +23,7 @@ export function Revisoes() {
     carregarRespostasEnem().then((rs) => setEnemHoje(enemVencidas(rs, new Date()).length));
   }, []);
   // A fila é fixada ao abrir a tela, para os cartões não trocarem de lugar enquanto você responde.
-  const [fila, setFila] = useState(() => filaRevisoes(estados, new Date()).map((e) => e.id));
+  const [fila, setFila] = useState(() => filaRevisoes(estados, new Date(), grupoDoCartao).map((e) => e.id));
   const [indice, setIndice] = useState(0);
   const atual = fila[indice] ? cartaoPorId.get(fila[indice]) : undefined;
   const unicos = new Set(fila).size;
@@ -28,7 +33,8 @@ export function Revisoes() {
     if (nota === Rating.Again) setFila((f) => [...f, f[indice]]);
     setIndice((i) => i + 1);
   }
-  const voltaram = !atual ? filaRevisoes(estados, new Date()) : [];
+  const voltaram = !atual ? filaRevisoes(estados, new Date(), grupoDoCartao) : [];
+  const mistura = [...new Set(fila.map((id) => materiaDoCartao(id)).filter((m): m is string => !!m))].map((m) => nomeMateria.get(m) ?? m);
   const escapando = !atual ? cartoesEscapando(estados, new Date(), ajustes.retencao) : [];
 
   return (
@@ -37,8 +43,10 @@ export function Revisoes() {
         <span className="sobretitulo">Revisões</span>
         <h1>Lembrar sem consultar</h1>
         <p className="subtitulo">
-          Os cartões de módulos diferentes vêm misturados, para você aprender a distinguir ideias parecidas.
+          Os cartões de matérias diferentes vêm misturados, para você aprender a distinguir ideias parecidas e a
+          escolher o que usar em cada pergunta, como na prova.
         </p>
+        {mistura.length > 1 && atual && <p className="nota-lateral">Nesta revisão: {mistura.join(', ')}.</p>}
       </header>
       {atual ? (
         <>

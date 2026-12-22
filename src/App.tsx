@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { LembretePausa } from './componentes/Pausas';
 import { Coruja, Meandro } from './componentes/Templo';
 import { cartaoPorId } from './conteudo';
 import { soNaMemoria } from './dados/db';
@@ -181,7 +182,7 @@ export function App() {
     case 'coruja':
       tela = (
         <Suspense fallback={<div className="carregando" role="status">Chamando a Coruja…</div>}>
-          <CorujaTela tipo={arg} id={partes[2]} key={partes.join('/')} />
+          <CorujaTela tipo={arg} id={partes[2]} modoInicial={partes[3]} key={partes.join('/')} />
         </Suspense>
       );
       break;
@@ -290,6 +291,7 @@ export function App() {
           ))}
         <MenuMais itens={itens.filter((i) => !i.principal)} ativa={ativa} lugar="baixo" />
       </nav>
+      <LembretePausa />
       {ativa !== 'coruja' && (
         <a href="#/assistente" className="coruja-flutuante" aria-label="Abrir a Super Coruja">
           <Coruja tamanho={30} />

@@ -77,7 +77,7 @@ export function TextoCoruja({ texto }: { texto: string }) {
 
 const ATALHOS = ['Mais simples', 'Mais fundo', 'Isso é fato ou interpretação?', 'Como isso cai no ENEM?', 'Me dá um exemplo'];
 
-export function CorujaTela({ tipo, id }: { tipo?: string; id?: string }) {
+export function CorujaTela({ tipo, id, modoInicial }: { tipo?: string; id?: string; modoInicial?: string }) {
   const ctx = descreverContexto(tipo, id);
   const chaveContexto = ctx ? `${tipo}/${id}` : '';
   const [chave, setChave] = useState(lerChave);
@@ -91,7 +91,7 @@ export function CorujaTela({ tipo, id }: { tipo?: string; id?: string }) {
       clearTimeout(t);
     };
   }, []);
-  const [modo, setModo] = useState<Modo>('explicar');
+  const [modo, setModo] = useState<Modo>(() => MODOS.find((m) => m.id === modoInicial)?.id ?? 'explicar');
   const [mensagens, setMensagens] = useState<Mensagem[]>(() => {
     const salva = lerConversa();
     return salva && salva.contexto === chaveContexto ? salva.mensagens : [];

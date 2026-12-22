@@ -1,5 +1,7 @@
 import { Retrato, pessoaDoRetrato, retratoDaAula } from '../componentes/Imagens';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
+import { Coruja } from '../componentes/Templo';
+import { LinhaDaArea, MapaAula, PalpitesComparados, PorQue, PreTeste } from '../componentes/Aprender';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
@@ -121,6 +123,8 @@ export function AulaTela({ id }: { id: string }) {
   const a = aulaPorId.get(id);
   const { versoes } = useEstado();
   const [abriu, setAbriu] = useState(() => !!(a && versoes(`aula:${a.id}`, 'abertura').length));
+  // Quem já tinha aberto a aula antes do pré-teste existir não precisa fazê-lo.
+  const [pretestou, setPretestou] = useState(abriu);
   if (!a) return <NaoEncontrado />;
 
   const area = areaPorId.get(a.area);
@@ -146,7 +150,9 @@ export function AulaTela({ id }: { id: string }) {
         <p className="pergunta-grande">{a.pergunta}</p>
         {abriu ? (
           <p className="nota-lateral">
-            Sua resposta está guardada. Releia no fim da aula e veja o que mudou.
+            {versoes(`aula:${a.id}`, 'abertura')[0]
+              ? 'Sua resposta está guardada. Releia no fim da aula e veja o que mudou.'
+              : 'Você pulou esta pergunta. Ela volta no fim da aula, para responder depois de ler.'}
           </p>
         ) : (
           <>
@@ -164,8 +170,11 @@ export function AulaTela({ id }: { id: string }) {
         )}
       </section>
 
-      {abriu && (
+      {abriu && !pretestou && <PreTeste aula={a} aoTerminar={() => setPretestou(true)} />}
+
+      {abriu && pretestou && (
         <>
+          <LinhaDaArea aula={a} />
           <section aria-labelledby="vida">
             <h2 id="vida" className="titulo-secao">{a.tema ? "O contexto" : "Quem foi e em que mundo viveu"}</h2>
             {a.contexto.map((p, i) => (
@@ -175,8 +184,9 @@ export function AulaTela({ id }: { id: string }) {
 
           <section aria-labelledby="ideias">
             <h2 id="ideias" className="titulo-secao">Ideias centrais</h2>
+            <MapaAula aula={a} />
             <div className="conceitos-aula">
-              {a.conceitos.map((c) => (
+              {a.conceitos.map((c, i) => (
                 <div key={c.nome} className="painel conceito-aula">
                   <h3>{c.nome}</h3>
                   <p className="texto-leitura">{c.explicacao}</p>
@@ -186,6 +196,7 @@ export function AulaTela({ id }: { id: string }) {
                       <Selo selo={c.selo} /> <span>{c.seloNota}</span>
                     </p>
                   )}
+                  <PorQue aula={a} indice={i} conceito={c.nome} />
                 </div>
               ))}
             </div>
@@ -195,7 +206,7 @@ export function AulaTela({ id }: { id: string }) {
           <section className="painel" aria-labelledby="argumento">
             <span className="sobretitulo">Argumento passo a passo</span>
             <h2 id="argumento" className="titulo-secao">{a.argumento.titulo}</h2>
-            <ol className="passos-argumento">
+            <ol className="passos-argumento fluxo">
               {a.argumento.passos.map((p, i) => (
                 <li key={i} className={i === a.argumento.passos.length - 1 ? 'conclusao' : ''}>{p}</li>
               ))}
@@ -236,6 +247,7 @@ export function AulaTela({ id }: { id: string }) {
               rotuloBotao="Estudar os cartões desta aula"
               depois={
                 <>
+                  <PalpitesComparados aula={a} />
                   {versoes(`aula:${a.id}`, 'abertura')[0] && (
                     <div className="citacao">
                       <span className="sobretitulo">Você respondeu antes de ler</span>
@@ -248,6 +260,13 @@ export function AulaTela({ id }: { id: string }) {
                     linhas={4}
                     rotulo={`E agora? Responda de novo: ${a.pergunta}`}
                   />
+                  <a className="ensinar-coruja" href={`#/coruja/aula/${a.id}/ensinar`}>
+                    <Coruja tamanho={28} />
+                    <span>
+                      <strong>Ensine esta aula para a Coruja</strong>
+                      <small>Explique como se ela nunca tivesse ouvido falar. Ela faz perguntas de aluna e mostra o que faltou.</small>
+                    </span>
+                  </a>
                 </>
               }
             />
