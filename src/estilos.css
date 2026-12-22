@@ -1548,3 +1548,18 @@ input[type='text'] {
   .marco:has(> .retrato-pequeno) { grid-template-columns: 44px minmax(0, 1fr); }
   .marco:has(> .retrato-pequeno) .marco-ano { grid-column: 1 / -1; }
 }
+
+/* Aula guiada pela Coruja */
+.guiada-entrada { margin: 0 0 12px; }
+.guiada-roteiro { padding-left: 1.3em; display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; }
+.guiada-trilha { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 14px; }
+.guiada-trilha li { min-width: 30px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--borda); background: var(--superficie); color: var(--suave); font-family: var(--fonte-rotulo); font-size: 0.85rem; text-align: center; }
+.guiada-trilha li.feito { background: var(--superficie-2); color: var(--texto); border-color: var(--azul); }
+.guiada-trilha li.atual { background: var(--terracota); border-color: var(--terracota); color: var(--sobre-destaque); font-weight: 600; }
+.balao-app { align-self: stretch; padding: 10px 14px; border-radius: 12px; border: 1px dashed var(--borda); background: var(--superficie-2); }
+.balao-app p { margin: 4px 0 0; font-family: var(--fonte-leitura); font-size: 1.05rem; }
+.lista-resumo-guiada { list-style: none; padding: 0; margin: 10px 0 14px; display: flex; flex-direction: column; gap: 8px; }
+.lista-resumo-guiada li { display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: 10px; border-left: 4px solid var(--azul); background: var(--superficie); }
+.lista-resumo-guiada li.ajuda { border-left-color: var(--ouro); }
+.lista-resumo-guiada li.resposta { border-left-color: var(--terracota); }
+.lista-resumo-guiada li span { color: var(--suave); font-size: 0.92rem; }
