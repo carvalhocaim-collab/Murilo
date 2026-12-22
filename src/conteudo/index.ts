@@ -8,6 +8,7 @@ import { CARTOES_PSI, MODULO_PSI } from '../dados/psicologiaRelacoes';
 import { CARTOES_CAP, MODULO_CAP } from '../dados/capacidades';
 import { CARTOES_LINGUAS, ehFraseMinha } from '../dados/linguas';
 import dadosEnem from './enem.json';
+import dadosBrasil from './brasil.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -152,16 +153,46 @@ export const pessoasDoMarco = (id: string) => pessoas.filter((p) => p.marcos.inc
 export const pessoasDoPais = (id: string) => pessoas.filter((p) => p.paises.includes(id));
 export const cartoesDePessoas = pessoas.flatMap((p) => p.cartoes);
 
+/** Um tema de Brasil hoje: números com fonte, causas, soluções de lados diferentes e a proposta do estudante. */
+export type TemaBrasil = {
+  id: string;
+  titulo: string;
+  pergunta: string;
+  /** a matéria em que o estudo conta */
+  area: string;
+  /** dia em que os números foram conferidos (AAAA-MM-DD) */
+  conferido: string;
+  resumo: string;
+  numeros: { valor: string; texto: string; ano: string; fonte: string }[];
+  cuidado: string;
+  cuidadoFontes?: string[];
+  causas: { tipo: 'fato' | 'debate'; titulo: string; texto: string; fonte?: string }[];
+  /** selo: o quanto as pesquisas apoiam que a medida funciona, não se ela é justa */
+  solucoes: { nome: string; quem: string; ideia: string; selo: Selo; evidencia: string; custo: string; critica: string; fontes: string[] }[];
+  intervencao: { pergunta: string; dica: string };
+  /** mudança recente na lei, ainda sem resultado medido */
+  recente?: { texto: string; fonte: string };
+  ligacoes: { aulas: string[]; temas: string[] };
+  cartoes: CartaoConteudo[];
+  fontes: { id: string; nome: string; url: string }[];
+};
+export const temasBrasil = dadosBrasil as TemaBrasil[];
+export const temaBrasilPorId = new Map(temasBrasil.map((t) => [t.id, t]));
+export const cartoesDoBrasil = temasBrasil.flatMap((t) => t.cartoes);
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
-/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Relações, de Capacidades e de Línguas. */
-export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
+/** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Brasil hoje, de Relações, de Capacidades e de Línguas. */
+export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('b.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
 /** O país de onde veio um cartão, se ele for de país. */
 export const paisDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pais:') ? paisPorId.get(c.modulo.slice(5)) : undefined;
 /** A pessoa de onde veio um cartão, se ele for de uma pessoa da história. */
 export const pessoaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('pessoa:') ? pessoaPorId.get(c.modulo.slice(7)) : undefined;
+/** O tema de Brasil hoje de onde veio um cartão, se ele for de lá. */
+export const temaBrasilDoCartao = (c: CartaoConteudo) =>
+  c.modulo.startsWith('brasil:') ? temaBrasilPorId.get(c.modulo.slice(7)) : undefined;
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('aula:') ? aulaPorId.get(c.modulo.slice(5)) : undefined;
@@ -176,7 +207,7 @@ export const NIVEIS: { nivel: Nivel; nome: string; parte: string; descricao: str
 
 /** Perguntas de nível 3 e 4 foram escritas a partir da trilha e ainda esperam revisão de Murilo. */
 export const perguntaARevisar = (c: CartaoConteudo) =>
-  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP || (c.modulo.startsWith('lingua:') && !ehFraseMinha(c.id));
+  c.nivel === 3 || c.nivel === 4 || !!aulaDoCartao(c) || !!paisDoCartao(c) || !!pessoaDoCartao(c) || !!temaBrasilDoCartao(c) || c.modulo === MODULO_PSI || c.modulo === MODULO_CAP || (c.modulo.startsWith('lingua:') && !ehFraseMinha(c.id));
 
 // ---- ENEM ----
 

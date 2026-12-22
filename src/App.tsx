@@ -17,6 +17,7 @@ const Assistente = lazy(() => import('./telas/Assistente').then((m) => ({ defaul
 const Responder = lazy(() => import('./telas/Responder').then((m) => ({ default: m.Responder })));
 const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m.Rascunho })));
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
+const BrasilHoje = lazy(() => import('./telas/BrasilHoje').then((m) => ({ default: m.BrasilHoje })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
 import { AreaBiblioteca, Biblioteca, LivroTela } from './telas/Biblioteca';
 import { MateriaTela, MateriasTela } from './telas/Materias';
@@ -45,6 +46,7 @@ const ICONES: Record<string, ReactNode> = {
   metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
   mundo: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.6 3.5 5.6 3.5 9s-1 6.4-3.5 9c-2.5-2.6-3.5-5.6-3.5-9s1-6.4 3.5-9z" />,
   linguas: <path d="M4 5h16v11H10l-5 4v-4H4zM9 13l3-6 3 6M10 11h4" />,
+  brasil: <path d="M12 4 22 12 12 20 2 12zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />,
   enem: <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h4M15.5 15.5l1.5 1.5 3-3" />,
   relacoes: <path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 11a3 3 0 1 0 0-6M17.5 14a5.5 5.5 0 0 1 4 6" />,
   rascunho: <path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4M4 20l3-1" />,
@@ -136,6 +138,13 @@ export function App() {
       tela = (
         <Suspense fallback={<div className="carregando" role="status">Abrindo o mapa…</div>}>
           <MapaMundo />
+        </Suspense>
+      );
+      break;
+    case 'brasil':
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo Brasil hoje…</div>}>
+          <BrasilHoje id={arg} />
         </Suspense>
       );
       break;
@@ -246,6 +255,7 @@ export function App() {
     { id: 'templo', rotulo: 'Templo do Rascunho', href: '#/templo' },
     { id: 'rascunho', rotulo: 'Área do Rascunho', href: '#/rascunho' },
     { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
+    { id: 'brasil', rotulo: 'Brasil hoje', href: '#/brasil' },
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
     { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
     { id: 'assistente', rotulo: 'Super Coruja', href: '#/assistente' },

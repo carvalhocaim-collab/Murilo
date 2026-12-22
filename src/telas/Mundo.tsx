@@ -153,6 +153,10 @@ export function PaisTela({ id }: { id: string }) {
       <AvisoConferido />
       <PerguntarCoruja tipo="pais" id={p.id} texto={`Perguntar à Coruja sobre ${p.nome}`} />
 
+      {p.id === 'brasil' && (
+        <p><a href="#/brasil" className="botao-secundario">Brasil hoje: problemas e soluções</a></p>
+      )}
+
       {p.ficha && (
         <dl className="ficha-pais">
           {p.ficha.map((f) => (

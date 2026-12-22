@@ -1,0 +1,232 @@
+{
+  "id": "educacao",
+  "titulo": "Educação",
+  "pergunta": "Quase toda criança está na escola. Por que tanta gente sai dela sem aprender o básico?",
+  "area": "sociologia",
+  "conferido": "2026-12-22",
+  "resumo": "O Brasil colocou as crianças na escola, mas ainda não garante que elas aprendam nem que terminem o ensino médio.",
+  "numeros": [
+    {
+      "valor": "29%",
+      "texto": "das pessoas de 15 a 64 anos são analfabetas funcionais: não entendem bem textos simples. É o mesmo número de 2018.",
+      "ano": "2024",
+      "fonte": "inaf"
+    },
+    {
+      "valor": "72%",
+      "texto": "dos alunos de 15 anos ficaram abaixo do nível básico em matemática no Pisa. A média dos países da OCDE é 35%.",
+      "ano": "2025",
+      "fonte": "pisa"
+    },
+    {
+      "valor": "57,4%",
+      "texto": "das pessoas com 25 anos ou mais terminaram o ensino médio: 64,9% dos brancos e 51,3% dos pretos e pardos.",
+      "ano": "2025",
+      "fonte": "pnad"
+    },
+    {
+      "valor": "7,7 milhões",
+      "texto": "de jovens de 14 a 29 anos estavam fora da escola sem ter terminado o ensino médio.",
+      "ano": "2025",
+      "fonte": "pnad"
+    }
+  ],
+  "cuidado": "Analfabetismo e analfabetismo funcional são coisas diferentes. Em 2025, 4,9% das pessoas de 15 anos ou mais não sabiam ler e escrever (IBGE). O número de 29% inclui também quem lê palavras, mas não entende bem o texto. Além disso, o Pisa e o Inaf são pesquisas por amostra, com margem de erro.",
+  "causas": [
+    {
+      "tipo": "fato",
+      "titulo": "O trabalho tira o jovem da escola",
+      "texto": "Entre os jovens que pararam, 43,0% dizem que foi para trabalhar, 25,6% por falta de interesse e 9,9% por gravidez.",
+      "fonte": "pnad"
+    },
+    {
+      "tipo": "fato",
+      "titulo": "A renda da família pesa na nota",
+      "texto": "No Pisa 2025, os alunos mais ricos fizeram 96 pontos a mais em ciências que os mais pobres. A origem social explica 16% da diferença entre os alunos no Brasil e 12% na média da OCDE.",
+      "fonte": "pisa"
+    },
+    {
+      "tipo": "fato",
+      "titulo": "O gasto por aluno é baixo",
+      "texto": "O Brasil gasta 4,5% do PIB com educação pública, mais que a média da OCDE (4%). Mas, dividido pelos alunos, dá US$ 4.133 por ano, contra US$ 13.601.",
+      "fonte": "ocde"
+    },
+    {
+      "tipo": "debate",
+      "titulo": "Falta dinheiro ou falta gestão?",
+      "texto": "Um lado mostra que o gasto por aluno é menos de um terço do dos países ricos. O outro lembra que o Ceará gasta por aluno menos que a média do país e está entre os melhores resultados. As pesquisas sugerem que as duas coisas contam: dinheiro ajuda, e o jeito de usar muda muito o efeito."
+    }
+  ],
+  "solucoes": [
+    {
+      "nome": "Alfabetizar na idade certa, com metas e apoio",
+      "quem": "Tem apoio da esquerda à direita. A disputa é sobre o peso das provas e dos prêmios.",
+      "ideia": "O Ceará passou a repassar mais dinheiro de impostos aos municípios que melhoram na educação, com prova no 2º ano e formação de professores. Sobral escolheu diretores por critério técnico e pôs a alfabetização em primeiro lugar.",
+      "selo": "media",
+      "evidencia": "Segundo o Banco Mundial, Sobral saiu de fora dos mil melhores municípios para o 1º lugar do país, e o Ceará passou de abaixo da média para o grupo dos melhores estados.",
+      "custo": "Baixo em comparação: os municípios do Ceará gastam por aluno menos que a média nacional.",
+      "critica": "As mudanças vieram juntas, então não dá para saber qual delas funcionou. Críticos temem que a escola treine para a prova e deixe o resto de lado.",
+      "fontes": [
+        "bm"
+      ]
+    },
+    {
+      "nome": "Escola em tempo integral",
+      "quem": "Defendida por governos de vários partidos. As críticas vêm de quem teme excluir o aluno que trabalha.",
+      "ideia": "Mais horas na escola, com currículo, estrutura e professores dedicados.",
+      "selo": "media",
+      "evidencia": "Em Pernambuco, três anos de ensino médio integral aumentaram as notas de matemática e linguagem. Outro estudo achou de 30% a 50% menos homicídios entre rapazes de 15 a 19 anos.",
+      "custo": "Alto: mais professores, refeições e obras. Não encontrei um custo por aluno comparável entre os estados.",
+      "critica": "Só aumentar as horas não basta: o programa federal Mais Educação teve efeito nulo ou negativo nas notas. Em São Paulo, escolas comuns vizinhas pioraram. E quem precisa trabalhar pode ficar de fora.",
+      "fontes": [
+        "bid",
+        "iadb"
+      ]
+    },
+    {
+      "nome": "Pagar para o jovem pobre terminar o ensino médio",
+      "quem": "Virou programa do governo federal em 2024, o Pé-de-Meia. Críticos apontam o custo e a forma de pagar.",
+      "ideia": "Depósitos ao longo do curso e uma poupança que só é liberada quando o aluno se forma.",
+      "selo": "fraca",
+      "evidencia": "Um estudo do Insper projeta que o abandono cairia de 26,4% para 19,9% dos alunos. É uma projeção a partir de outros programas, e não a medida do resultado.",
+      "custo": "Cerca de R$ 12 bilhões por ano.",
+      "critica": "Ajuda a ficar na escola, mas não garante aprender. E, na projeção, três em cada quatro jovens que iam sair saem mesmo assim.",
+      "fontes": [
+        "insper"
+      ]
+    },
+    {
+      "nome": "Aumentar o gasto por aluno",
+      "quem": "Defendida por sindicatos de professores e pela esquerda. Liberais costumam pedir primeiro mais eficiência.",
+      "ideia": "Mandar mais dinheiro para as redes mais pobres, como faz o Fundeb, o fundo que reparte recursos da educação básica.",
+      "selo": "media",
+      "evidencia": "Um estudo da UFRJ de 2025, com centenas de milhares de alunos, achou que mais gasto do Fundeb por aluno melhora as notas e a chance de terminar o ensino fundamental.",
+      "custo": "É a própria proposta: mais imposto, mais dívida ou corte em outra área.",
+      "critica": "Parte dos cálculos do mesmo estudo não achou efeito claro. O resultado depende de como cada prefeitura gasta.",
+      "fontes": [
+        "ufrj",
+        "ocde"
+      ]
+    },
+    {
+      "nome": "Dar escolha às famílias e gestão privada às escolas públicas",
+      "quem": "Defendida por liberais e parte da direita. A esquerda e os sindicatos costumam ser contra.",
+      "ideia": "O governo paga, e a família escolhe a escola (voucher), ou uma organização privada administra a escola pública (charter).",
+      "selo": "fraca",
+      "evidencia": "Uma revisão feita pelo Todos Pela Educação e pelo D³e encontrou efeito nulo ou muito baixo das charters nos Estados Unidos. Os vouchers foram um pouco melhores lá, mas com efeito nulo ou pequeno no Chile.",
+      "custo": "Varia. Exige fiscalizar bem as escolas, o que é difícil em 5.570 municípios.",
+      "critica": "No Chile, as escolas passaram a escolher os alunos, e a distância entre ricos e pobres cresceu. Defensores respondem que o desenho das regras, como proibir a seleção, muda o resultado.",
+      "fontes": [
+        "tpe"
+      ]
+    }
+  ],
+  "intervencao": {
+    "pergunta": "O que você faria para que mais jovens da sua cidade terminassem o ensino médio sabendo o que deveriam?",
+    "dica": "Há dois problemas aqui: ficar na escola e aprender. Diga qual dos dois a sua proposta resolve."
+  },
+  "ligacoes": {
+    "aulas": [
+      "bourdieu",
+      "desigualdade",
+      "cidadania-movimentos"
+    ],
+    "temas": [
+      "cidadania",
+      "desigualdade"
+    ]
+  },
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é analfabetismo funcional?",
+      "verso": "Reconhecer letras e palavras, ou nem isso, sem conseguir entender textos simples do dia a dia. Atinge 29% dos brasileiros de 15 a 64 anos (Inaf 2024)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o Fundeb?",
+      "verso": "O fundo que reparte dinheiro de impostos entre estados e municípios para a educação básica pública."
+    },
+    {
+      "nivel": 2,
+      "frente": "Qual é o principal motivo de os jovens largarem a escola no Brasil?",
+      "verso": "Precisar trabalhar (43,0%), seguido de falta de interesse (25,6%), segundo o IBGE em 2025."
+    },
+    {
+      "nivel": 2,
+      "frente": "Como o Brasil pode gastar mais do PIB em educação que a OCDE e mesmo assim gastar pouco por aluno?",
+      "verso": "Porque a renda do país por pessoa é menor e o dinheiro é dividido por muitos alunos: 4,5% do PIB, mas cerca de US$ 4 mil por aluno, contra US$ 13,6 mil."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que o caso de Sobral não prova que prêmio por resultado funciona sozinho?",
+      "verso": "Porque várias mudanças vieram juntas: metas, provas, formação de professores e diretores escolhidos por critério técnico."
+    },
+    {
+      "nivel": 4,
+      "frente": "Escola em tempo integral funciona?",
+      "verso": "Depende do desenho. Em Pernambuco as notas subiram, com reforma de currículo e gestão. O Mais Educação, que só ampliou horas, teve efeito nulo ou negativo."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "inaf",
+      "nome": "Agência Brasil, sobre o Inaf 2024 (maio de 2025)",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-05/tres-cada-10-brasileiros-sao-analfabetos-funcionais-0"
+    },
+    {
+      "id": "pisa",
+      "nome": "Forças Terrestres, sobre o Pisa 2025 da OCDE (setembro de 2026)",
+      "url": "https://www.forte.jor.br/2026/09/10/pisa-2025-brasil-melhora-em-ciencias-mas-permanece-distante-da-media-da-ocde/"
+    },
+    {
+      "id": "pnad",
+      "nome": "IBGE, Pnad Contínua Educação 2025",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf"
+    },
+    {
+      "id": "ocde",
+      "nome": "InfoMoney, sobre o Education at a Glance 2026 da OCDE (gastos de 2023)",
+      "url": "https://www.infomoney.com.br/brasil/estudo-da-ocde-mostra-abismo-no-gasto-por-aluno-no-brasil-ante-paises-ricos/"
+    },
+    {
+      "id": "bm",
+      "nome": "Banco Mundial, sobre Ceará e Sobral (2020)",
+      "url": "https://documents1.worldbank.org/curated/en/416541593599290439/pdf/From-Bad-to-Best-How-One-State-and-One-Municipality-in-Brazil-are-Eradicating-Illiteracy-and-Innumeracy.pdf"
+    },
+    {
+      "id": "bid",
+      "nome": "BID, Educação em tempo integral: evidências e desafios",
+      "url": "https://publications.iadb.org/publications/portuguese/document/Educacão-em-tempo-integral-evidências-desafios-de-implementacão-e-recomendacões.pdf"
+    },
+    {
+      "id": "iadb",
+      "nome": "BID, Plataforma de Evidências, sobre Rosa, Bruce e Sarellas (2022)",
+      "url": "https://plataformadeevidencias.iadb.org/en/casos-avaliados/full-time-school-program-pernambuco-brazil"
+    },
+    {
+      "id": "insper",
+      "nome": "Contee, sobre o estudo de Paes de Barros e outros, do Insper (2026)",
+      "url": "https://contee.org.br/pe-de-meia-evita-que-1-em-cada-4-jovens-abandone-o-ensino-medio-diz-estudo/"
+    },
+    {
+      "id": "ufrj",
+      "nome": "Maciel, Sant'Anna e Waltenberg, UFRJ (2025)",
+      "url": "https://www.ie.ufrj.br/images/IE/grupos/cede/tds/[TD%20179]%20MACIEL,%20B.%20F._%20SANT'ANNA,%20A.A._%20WALTENBERG,%20F.(2025).%20Public%20spending%20and%20pupils’%20achievement_%20Evidence%20from%20public%20elementary%20schools%20in%20Brazil.pdf"
+    },
+    {
+      "id": "tpe",
+      "nome": "Todos Pela Educação e D³e, síntese sobre charter e voucher (2022)",
+      "url": "https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2022/06/sintese-de-evidencias-charter-e-voucher-todos-pela-educacao-e-d3e.pdf"
+    },
+    {
+      "id": "pnadg",
+      "nome": "Agência Gov, sobre o analfabetismo na Pnad 2025",
+      "url": "https://agenciagov.ebc.com.br/noticias/202606/brasil-atinge-a-menor-taxa-de-analfabetismo-desde-2016"
+    }
+  ],
+  "cuidadoFontes": [
+    "inaf",
+    "pnadg"
+  ]
+}

@@ -3,7 +3,7 @@
  * como estudar e a Filosofia do Rascunho. Daqui saem o painel do Início, a lição do dia em rodízio
  * e o progresso da semana de cada matéria.
  */
-import { aulas, aulaPorId, cartaoPorId, ehCartaoDaTrilha, moduloPorId, type Aula } from '../conteudo';
+import { aulas, aulaPorId, cartaoPorId, ehCartaoDaTrilha, moduloPorId, temaBrasilPorId, type Aula } from '../conteudo';
 import type { Escrita } from './db';
 import type { Estados, RegistroRevisao } from './srs';
 
@@ -47,6 +47,7 @@ const diaDe = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).
 export function materiaDoCartao(id: string): string | undefined {
   const c = cartaoPorId.get(id);
   if (c?.modulo.startsWith('aula:')) return aulaPorId.get(c.modulo.slice(5))?.area;
+  if (c?.modulo.startsWith('brasil:')) return temaBrasilPorId.get(c.modulo.slice(7))?.area;
   if (id.startsWith('c.')) return undefined; // capacidades contam pelas sessões
   if (c && ehCartaoDaTrilha(id)) return 'rascunho';
   return undefined;
@@ -58,6 +59,7 @@ const INDICE_CAP = new Map(MATERIAS.flatMap((m) => (m.indicesCap ?? []).map((i) 
 /** A que matéria pertence um texto salvo. */
 export function materiaDaEscrita(e: Escrita): string | undefined {
   if (e.modulo.startsWith('aula:')) return aulaPorId.get(e.modulo.slice(5))?.area;
+  if (e.modulo.startsWith('brasil:')) return temaBrasilPorId.get(e.modulo.slice(7))?.area;
   if (e.modulo.startsWith('area:')) return e.modulo.slice(5);
   if (e.modulo === 'capacidades' && e.tipo === 'questionario') return INDICE_CAP.get(e.indice);
   if (MODULOS_RASCUNHO_ESCRITA.has(e.tipo) || e.modulo.startsWith('rascunho:')) return 'rascunho';
