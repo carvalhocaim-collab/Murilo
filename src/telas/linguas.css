@@ -115,3 +115,24 @@
 .metodo-lingua li { display: flex; flex-direction: column; gap: 6px; }
 .metodo-lingua strong { font-family: var(--fonte-titulo); font-size: 1.25rem; }
 .treino-pares { display: flex; flex-direction: column; gap: 8px; }
+
+/* ---- Professor: exercícios, diário, caderno e missões ---- */
+.opcoes-lista { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.opcoes-lista .opcao-par { text-align: left; font-size: 1.1rem; min-height: 52px; padding: 8px 12px; }
+.exercicios { display: flex; flex-direction: column; gap: 10px; }
+.frase-lacuna { font-size: 1.15rem; }
+.lacuna { display: inline-block; min-width: 4ch; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; }
+.frase-montada { min-height: 2.6em; padding: 10px 12px; border: 1px dashed var(--borda, #8884); border-radius: 10px; font-size: 1.1rem; }
+.pecas { display: flex; flex-wrap: wrap; gap: 8px; }
+.pecas button:disabled { opacity: 0.35; }
+.retorno-exercicio { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 12px; border-left: 4px solid; }
+.retorno-exercicio.certo { border-color: #3b7a3b; background: color-mix(in srgb, #3b7a3b 12%, transparent); }
+.retorno-exercicio.errado { border-color: var(--perigo); background: color-mix(in srgb, var(--perigo) 10%, transparent); }
+.lista-correcoes { display: flex; flex-direction: column; gap: 10px; padding-left: 1.2em; }
+.lista-correcoes li { display: flex; flex-direction: column; gap: 2px; }
+.lista-correcoes li.corrigida .original { color: var(--perigo); }
+.lista-objetivos { padding-left: 1.2em; }
+.lista-objetivos li.certa { color: #3b7a3b; }
+.lista-objetivos li.errada { color: var(--perigo); }
+.nota-grande { font-size: 1.3rem; }
+.lista-licoes li.mais-tarde { opacity: 0.7; }

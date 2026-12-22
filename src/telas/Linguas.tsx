@@ -12,6 +12,7 @@ import {
 } from '../dados/linguas';
 import { NaoEncontrado } from './Modulo';
 import { Etapas, Gramatica, Metodo, Pronuncia, SessaoLingua } from './LinguasCurso';
+import { AulaDoDia, Caderno, Diario, GuardarErrosDaConversa, Missoes } from './LinguasProfessor';
 import './linguas.css';
 import { TextoIA } from './RelacoesIA';
 
@@ -49,10 +50,13 @@ export function Linguas({ partes }: { partes: string[] }) {
                   : secao === 'gramatica' ? <Gramatica l={l} id={extra} key={extra ?? 'todas'} />
                   : secao === 'pronuncia' ? <Pronuncia l={l} id={extra} key={extra ?? 'todos'} />
                   : secao === 'metodo' ? <Metodo l={l} />
+                  : secao === 'diario' ? <Diario l={l} />
+                  : secao === 'erros' ? <Caderno l={l} />
+                  : secao === 'missoes' ? <Missoes l={l} id={extra} key={extra ?? 'todas'} />
                   : <NaoEncontrado />;
   const abas = [
-    ['', 'Hoje'], ['etapas', 'Etapas'], ['frases', 'Frases'], ['gramatica', 'Gramática'], ['pronuncia', 'Pronúncia'], ['input', 'Horas de input'],
-    ['conversa', 'Conversa'], ['videos', 'Vídeos'], ['leitura', 'Leitura'], ['nivel', 'Nível'], ['metodo', 'Por que funciona'],
+    ['', 'Hoje'], ['etapas', 'Etapas'], ['frases', 'Frases'], ['gramatica', 'Gramática'], ['pronuncia', 'Pronúncia'], ['missoes', 'Missões'], ['diario', 'Diário'],
+    ['erros', 'Caderno de erros'], ['input', 'Horas de input'], ['conversa', 'Conversa'], ['videos', 'Vídeos'], ['leitura', 'Leitura'], ['nivel', 'Nível'], ['metodo', 'Por que funciona'],
   ];
   return (
     <div className="pagina linguas">
@@ -140,32 +144,14 @@ function Hoje({ l }: { l: Lingua }) {
   const inp = resumoInput(registrosInput(escritas, l.id), agora);
   const feitasHoje = revisoesHoje(revisoes, l.id, agora);
   const prox = proximoTeste(testesNivel(escritas, l.id), agora);
-  const feito = (titulo: string) =>
-    ['Frases', 'Alfabeto'].includes(titulo) ? feitasHoje > 0 && s.revisar.length + s.novos.length === 0
-      : ['Input', 'Ouvir', 'Ler'].includes(titulo) ? inp.hoje >= 10
-        : false;
 
   return (
     <>
-      <section className="painel painel-faixa">
-        <span className="sobretitulo">Mês {mes} de estudo</span>
-        <h2 className="titulo-secao">{plano.fase}</h2>
-        <ol className="plano-dia">
-          {plano.passos.map((p) => (
-            <li key={p.titulo} className={feito(p.titulo) ? 'feito' : ''}>
-              <a href={p.href}>
-                <strong>{p.titulo}</strong> <span className="nota-lateral">{p.minutos}</span>
-                <span>{p.texto}</span>
-                {feito(p.titulo) && <span className="etiqueta-hoje">feito hoje</span>}
-              </a>
-            </li>
-          ))}
-        </ol>
-        <p className="nota-lateral">
-          Hoje: {feitasHoje} {feitasHoje === 1 ? 'frase revisada' : 'frases revisadas'} e {inp.hoje} min de input.
-          {l.id === 'en' && mes >= 3 && ' Nesta fase, some uma conversa de 30 minutos por semana (troca de idiomas ou professor).'}
-        </p>
-      </section>
+      <AulaDoDia l={l} />
+      <p className="nota-lateral">
+        {plano.fase}. Hoje: {feitasHoje} {feitasHoje === 1 ? 'cartão revisado' : 'cartões revisados'} e {inp.hoje} min de escuta.
+        {l.id === 'en' && mes >= 3 && ' Nesta fase, some uma conversa de 30 minutos por semana (troca de idiomas ou professor).'}
+      </p>
       <ProximoPasso l={l} />
       {prox.vencido && (
         <section className="painel">
@@ -178,7 +164,10 @@ function Hoje({ l }: { l: Lingua }) {
       <ul className="grade-atalhos">
         <li><a href={`#/linguas/${l.id}/frases`}><strong>Frases</strong><span>{s.revisar.length} para revisar, {s.novos.length} novas hoje</span></a></li>
         <li><a href={`#/linguas/${l.id}/input`}><strong>Horas de input</strong><span>{horas(inp.minutos)} no total{inp.proximo ? `; próximo marco: ${inp.proximo} h` : ''}</span></a></li>
-        <li><a href={`#/linguas/${l.id}/conversa`}><strong>Conversa com IA</strong><span>Escreva, receba correção e continue</span></a></li>
+        <li><a href={`#/linguas/${l.id}/missoes`}><strong>Missões de conversa</strong><span>Uma cena com objetivo, correção e nota no fim</span></a></li>
+        <li><a href={`#/linguas/${l.id}/diario`}><strong>Diário</strong><span>3 a 5 frases por dia, corrigidas pela Coruja</span></a></li>
+        <li><a href={`#/linguas/${l.id}/erros`}><strong>Caderno de erros</strong><span>Seus erros viram cartões de revisão</span></a></li>
+        <li><a href={`#/linguas/${l.id}/conversa`}><strong>Conversa livre</strong><span>Escreva, receba correção e continue</span></a></li>
         <li><a href={`#/linguas/${l.id}/videos`}><strong>Vídeos por nível</strong><span>Com legenda em {l.nome.toLowerCase()} e botão para guardar frases</span></a></li>
         <li><a href={`#/linguas/${l.id}/leitura`}><strong>Leitura</strong><span>Textos curtos de filosofia, história e ciências</span></a></li>
         <li><a href={`#/linguas/${l.id}/nivel`}><strong>Teste de nível</strong><span>{prox.vencido ? 'Pode fazer agora' : `Próximo em ${prox.dias} dias`}</span></a></li>
@@ -464,6 +453,7 @@ function Conversa({ l }: { l: Lingua }) {
           <div className="correcao-lingua">
             <span className="sobretitulo">Correção</span>
             <TextoIA texto={correcao} />
+            <GuardarErrosDaConversa l={l} correcao={correcao} />
           </div>
         )}
         {conversa && <BotaoOuvir texto={conversa.split('\n').filter((x) => !/^\s*\(/.test(x)).join(' ')} lang={l.voz} />}

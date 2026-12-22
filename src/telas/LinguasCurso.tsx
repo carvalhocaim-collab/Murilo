@@ -12,6 +12,7 @@ import {
 } from '../dados/linguas';
 import { Rating, type Grade } from '../dados/srs';
 import { NaoEncontrado } from './Modulo';
+import { Exercicios } from './LinguasProfessor';
 
 const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
 
@@ -151,10 +152,13 @@ function LicaoTela({ l, x }: { l: Lingua; x: Licao }) {
   const { estados } = useEstado();
   const [sessao, setSessao] = useState<{ ids: string[]; novos: Set<string> } | null>(null);
   const [feito, setFeito] = useState(false);
+  const [exercitando, setExercitando] = useState(false);
+  const [placar, setPlacar] = useState<string>('');
   const ids = idsDaLicao(x);
   const novos = ids.filter((i) => !estados.has(i));
   const proxima = licoesDe(l.id).find((y) => !licaoFeita(y, estados) && y.id !== x.id);
   if (sessao) return <SessaoLingua l={l} ids={sessao.ids} novos={sessao.novos} aoTerminar={() => { setSessao(null); setFeito(true); }} />;
+  if (exercitando) return <Exercicios l={l} x={x} aoTerminar={(a, t) => { setExercitando(false); setPlacar(`Exercícios: ${a} de ${t} certos.`); }} />;
   return (
     <article className="leitura-lingua">
       <a className="voltar" href={`#/linguas/${l.id}/gramatica`}>‹ Todas as lições</a>
@@ -179,12 +183,19 @@ function LicaoTela({ l, x }: { l: Lingua; x: Licao }) {
       <section className="painel painel-faixa">
         <h3 className="sobretitulo">Treinar</h3>
         <p>
+          <strong>1. Exercícios:</strong> 10 rodadas de escolher, montar a frase, completar e ouvir e escrever.{placar && <> <span role="status">{placar}</span></>}
+        </p>
+        <div className="acoes">
+          <button type="button" className="botao" onClick={() => setExercitando(true)}>{placar ? 'Fazer de novo' : 'Fazer os exercícios'}</button>
+        </div>
+        <p>
+          <strong>2. Frases de memória:</strong>{' '}
           {novos.length ? `${novos.length} ${novos.length === 1 ? 'frase' : 'frases'} para dizer em ${l.nome.toLowerCase()}, de memória.` : 'Você já treinou todas as frases desta lição. Elas voltam nas revisões.'}
           {' '}Depois elas voltam nas revisões, nos intervalos certos.
         </p>
         {feito && <p role="status">Lição treinada.{proxima && <> Próxima: <a href={`#/linguas/${l.id}/gramatica/${proxima.id}`}>{proxima.titulo} ›</a></>}</p>}
         <div className="acoes">
-          {novos.length > 0 && <button type="button" className="botao" onClick={() => setSessao({ ids: novos, novos: new Set(novos) })}>Treinar as frases</button>}
+          {novos.length > 0 && <button type="button" className={placar ? 'botao' : 'botao-secundario'} onClick={() => setSessao({ ids: novos, novos: new Set(novos) })}>Treinar as frases</button>}
           <a className="botao-secundario" href={`#/linguas/${l.id}/conversa`}>Usar na conversa com a IA</a>
         </div>
       </section>
