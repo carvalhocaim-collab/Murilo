@@ -29,6 +29,13 @@ export function leisGuardadas(escritas: Escrita[]): { tema: TemaDireito; lei: Le
     });
 }
 
+/** As páginas que explicam o governo e a Justiça. Ficam na matéria Política. */
+export const PAGINAS_POLITICA = [
+  { rota: '#/politica/poderes', titulo: 'Quem faz o quê', resumo: 'Presidente, ministros, senadores, governadores, prefeitos.' },
+  { rota: '#/politica/judiciario', titulo: 'Como a Justiça funciona', resumo: 'Juiz, promotor, defensor, tribunais e o caminho de um processo.' },
+  { rota: '#/politica/leis', titulo: 'Como uma lei funciona', resumo: 'Como ela nasce, quem pode mudar e como ler um artigo.' },
+];
+
 const textoDaLei = (l: LeiExplicada) =>
   [
     `${l.nome} (${l.norma})${l.nova ? `. ${l.nova}` : ''}`,
@@ -39,9 +46,9 @@ const textoDaLei = (l: LeiExplicada) =>
     `Como usar: ${l.usar.join(' ')}`,
   ].join('\n');
 
-const REGRAS = `Regras para falar de leis: use o conteúdo do app que vai junto. Não invente artigo, número de lei, prazo nem decisão; se não tiver certeza, diga e mande conferir no site do Planalto. Leis mudam, e o conteúdo pode estar desatualizado. Você explica, mas não é advogada: em um caso real, oriente a procurar a Defensoria Pública, e em perigo o 190. Não tome partido nem diga em quem votar.`;
+const REGRAS = `Regras para falar de leis: use o conteúdo do app que vai junto. Não invente artigo, número de lei, prazo nem decisão; se não tiver certeza, diga e mande conferir no site do Planalto. Leis mudam, e o conteúdo pode estar desatualizado. Explique para que a pessoa cumpra a lei e se proteja; não ajude a escapar de punição nem a cometer crime. Você explica, mas não é advogada: em um caso real, oriente a procurar a Defensoria Pública, e em perigo o 190. Não tome partido nem diga em quem votar.`;
 
-/** Contexto da Coruja. O id é "tema", "tema.lei", "poderes", "poderes.cargo" ou "leis". */
+/** Contexto da Coruja. O id é "tema", "tema.lei", "poderes", "poderes.cargo", "leis" ou "judiciario". */
 export function contextoDireito(id: string): { titulo: string; texto: string } | null {
   const [parte, item] = id.split('.');
   if (parte === 'poderes') {
@@ -55,12 +62,17 @@ export function contextoDireito(id: string): { titulo: string; texto: string } |
     const texto = [...c.piramide, ...c.regras, ...c.ler].map((x) => `${x.nome}: ${x.texto}`).join('\n');
     return { titulo: 'Como uma lei funciona', texto: `Como uma lei funciona no Brasil.\n${texto}\nCaminho: ${c.caminho.map((x) => `${x.passo}. ${x.texto} ${x.exemplo}`).join(' ')}\n${REGRAS}` };
   }
+  if (parte === 'judiciario') {
+    const j = direitos.judiciario;
+    const texto = [...j.tipos, ...j.ramos, ...j.degraus, ...j.quem, ...j.palavras].map((x) => `${x.nome}: ${x.texto}`).join('\n');
+    return { titulo: 'Como a Justiça funciona', texto: `Como a Justiça funciona no Brasil.\n${texto}\nCaminho de um caso criminal: ${j.caminho.map((x) => `${x.passo}. ${x.texto} ${x.exemplo}`).join(' ')}\n${REGRAS}` };
+  }
   const t = temaDireitoPorId.get(parte);
   if (!t) return null;
   const leis = item ? t.leis.filter((l) => l.id === item) : t.leis;
   if (!leis.length) return null;
   return {
     titulo: item ? leis[0].nome : t.titulo,
-    texto: `Direitos do cidadão no Brasil: ${t.titulo} (leis conferidas em ${dataConferida(t.conferido)}).\n${leis.map(textoDaLei).join('\n\n')}\n${REGRAS}`,
+    texto: `${t.tipo === 'dever' ? 'O que a lei proíbe ou obriga no Brasil' : 'Direitos do cidadão no Brasil'}: ${t.titulo} (leis conferidas em ${dataConferida(t.conferido)}).\n${leis.map(textoDaLei).join('\n\n')}\n${REGRAS}`,
   };
 }

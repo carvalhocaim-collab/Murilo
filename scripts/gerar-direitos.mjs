@@ -1,4 +1,4 @@
-// Lê conteudo/direitos/ (temas, poderes, como a lei funciona) e gera src/conteudo/direitos.json.
+// Lê conteudo/direitos/ (temas, poderes, como a lei funciona, Judiciário) e gera src/conteudo/direitos.json.
 // Confere se cada lei tem fonte, motivo, exemplo e limite, e se as ligações existem no app.
 // Rode com: npm run conteudo
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -25,7 +25,9 @@ const temas = readdirSync(join(pasta, 'temas')).filter((f) => f.endsWith('.json'
   const t = json(join(pasta, 'temas', f));
   exigir(t, ['id', 'titulo', 'pergunta', 'resumo', 'leis', 'cartoes'], f);
   data(t, f);
-  if (['poderes', 'leis'].includes(t.id)) erro(`${f}: id reservado`);
+  t.tipo ??= 'direito';
+  if (!['direito', 'dever'].includes(t.tipo)) erro(`${f}: tipo desconhecido ${t.tipo}`);
+  if (['poderes', 'leis', 'judiciario'].includes(t.id)) erro(`${f}: id reservado`);
   for (const l of t.leis) {
     exigir(l, ['id', 'nome', 'norma', 'diz', 'porque', 'exemplos', 'limites', 'usar', 'fontes'], `${t.id}/${l.id}`);
     usar(l.fontes, `${t.id}/${l.id}`);
@@ -55,10 +57,16 @@ data(comoFunciona, 'como-funciona');
 usar([...comoFunciona.fontes, ...comoFunciona.escola.fontes], 'como-funciona');
 comoFunciona.cartoes = cartoes(comoFunciona.cartoes, 'leis');
 
+const judiciario = json(join(pasta, 'judiciario.json'));
+data(judiciario, 'judiciario');
+exigir(judiciario, ['tipos', 'ramos', 'degraus', 'quem', 'caminho', 'palavras', 'fontes'], 'judiciario');
+usar(judiciario.fontes, 'judiciario');
+judiciario.cartoes = cartoes(judiciario.cartoes, 'judiciario');
+
 const situacoes = json(join(pasta, 'situacoes.json'));
 const rotas = new Set(temas.flatMap((t) => t.leis.map((l) => `${t.id}/${l.id}`)));
 for (const s of situacoes) if (!rotas.has(s.ir)) erro(`situação sem lei: ${s.ir}`);
 for (const id of Object.keys(fontes)) if (!usadas.has(id)) erro(`fonte sem uso ${id}`);
 
-writeFileSync(join(raiz, 'src/conteudo/direitos.json'), JSON.stringify({ temas, poderes, comoFunciona, situacoes, fontes }, null, 1) + '\n');
+writeFileSync(join(raiz, 'src/conteudo/direitos.json'), JSON.stringify({ temas, poderes, comoFunciona, judiciario, situacoes, fontes }, null, 1) + '\n');
 console.log(`Direitos: ${temas.length} temas, ${rotas.size} leis explicadas, ${cargos.size} cargos`);

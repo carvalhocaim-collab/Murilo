@@ -1,0 +1,42 @@
+{
+  "id": "deveres", "tipo": "dever", "titulo": "Deveres de quem fez 18 anos", "pergunta": "O que passa a ser obrigação sua quando você vira adulto?", "conferido": "2026-12-22",
+  "resumo": "O que muda aos 18 anos: responder como adulto, o serviço militar, o imposto e o júri. O voto está em outro tema, o de participar da política.",
+  "leis": [
+    { "id": "maioridade", "nome": "Responder como adulto, e não saber a lei não livra", "norma": "Constituição, art. 228, e Código Penal, arts. 21 e 27", "nova": "Uma proposta quer mudar a idade para 16 anos",
+      "diz": "A partir dos 18 anos, quem comete crime é julgado como adulto. Dos 12 aos 17, responde pelo ECA, com medidas que vão da advertência à internação de até 3 anos. E ninguém pode se livrar dizendo “eu não sabia que era crime”.",
+      "porque": "A lei considera que o adolescente ainda está se formando. Já a regra de que todos devem conhecer a lei existe porque, sem ela, bastaria dizer que não sabia. É dura num país onde a escola quase não ensina leis.",
+      "exemplos": [ { "caso": "Um jovem de 17 comete um roubo um dia antes do aniversário.", "vale": "Vale a idade do dia do ato. Ele responde pelo ECA." }, { "caso": "Alguém fez algo proibido sem ter como saber que era.", "vale": "Se o erro era mesmo inevitável, o juiz pode não punir. Se dava para saber, no máximo diminui a pena." } ],
+      "limites": "Em 8 de dezembro de 2026, uma comissão da Câmara aprovou a proposta de baixar a idade penal para 16 anos. Ainda faltava votar duas vezes no plenário da Câmara e duas no Senado, então a regra dos 18 continuava valendo quando esta página foi conferida.",
+      "usar": ["Na dúvida se algo pode, procure a lei antes, aqui ou no site do Planalto."],
+      "fontes": ["cf", "cp", "maioridade", "infracional"] },
+    { "id": "alistamento", "nome": "Alistamento militar", "norma": "Constituição, art. 143, e Lei 4.375/1964",
+      "diz": "Todo homem brasileiro deve se alistar no ano em que faz 18 anos. A partir de 1º de janeiro do ano em que faz 19, quem não se alistou está em débito, e isso vai até o ano dos 45. As mulheres não são obrigadas.",
+      "porque": "O país mantém uma reserva de pessoas que pode chamar para a defesa. A maioria se alista e é dispensada.",
+      "exemplos": [ { "caso": "Um rapaz de 19 anos nunca se alistou.", "vale": "Ele não consegue tirar passaporte, assumir vaga de concurso nem se matricular em alguns lugares. Resolve na Junta Militar, com uma multa pequena." }, { "caso": "A pessoa tem uma convicção religiosa ou filosófica contra as armas.", "vale": "Pode pedir para fazer um serviço alternativo. É a objeção de consciência, garantida na Constituição." } ],
+      "limites": "Atrasar o alistamento não é crime. Já ser convocado e não aparecer é, com pena de 3 meses a 1 ano.",
+      "usar": ["Passou do prazo? Vá em pessoa à Junta Militar da sua cidade, com identidade, CPF e comprovante de endereço.", "Guarde o certificado. Ele é pedido em concurso, passaporte e emprego público."],
+      "fontes": ["alistamento", "cf"] },
+    { "id": "imposto", "nome": "Imposto de renda", "norma": "Lei 15.270/2025 e regras da Receita Federal", "nova": "Quem ganha até R$ 5 mil por mês não paga desde janeiro de 2026",
+      "diz": "Quem ganha até R$ 5 mil por mês não paga imposto de renda. De R$ 5.000,01 a R$ 7.350, paga com desconto. Declarar é outra coisa: a Receita diz a cada ano quem precisa entregar.",
+      "porque": "O imposto paga o SUS, a escola e as estradas. A mudança quis aliviar quem ganha menos, já que o pobre também paga imposto em cada compra.",
+      "exemplos": [ { "caso": "Você tem o primeiro emprego e ganha R$ 2.200.", "vale": "Não paga imposto de renda. O INSS continua sendo descontado do salário." }, { "caso": "A pessoa ganha R$ 4.500, mas vendeu um imóvel ou teve outra renda.", "vale": "Pode não pagar e mesmo assim precisar declarar. Convém conferir a lista da Receita." } ],
+      "limites": "As regras da declaração de 2027 ainda não tinham saído quando esta página foi conferida. Mentir na declaração gera multa e pode virar crime.",
+      "usar": ["Guarde os informes de renda, que o trabalho e o banco entregam até o fim de fevereiro.", "Declare pelo site ou aplicativo da Receita, de graça.", "Muitas faculdades têm um núcleo que ajuda de graça, o NAF."],
+      "fontes": ["ir"] },
+    { "id": "juri", "nome": "Ser jurado", "norma": "Constituição, art. 5º, XXXVIII, e Código de Processo Penal",
+      "diz": "Pessoas comuns julgam os crimes intencionais contra a vida, como o homicídio. Para cada julgamento, 25 são chamadas e 7 decidem. Quem é maior de 18 anos pode ser jurado, sem precisar entender de leis.",
+      "porque": "A ideia é que a morte de alguém fere a comunidade, e por isso a própria comunidade julga.",
+      "exemplos": [ { "caso": "Você recebe uma carta do fórum chamando para o júri.", "vale": "É obrigatório ir. O trabalho não pode descontar o dia." }, { "caso": "Você conhece o réu ou a vítima.", "vale": "Avise o juiz. Quem tem ligação com o caso não pode julgar." } ],
+      "limites": "Faltar sem motivo pode dar multa. Acima dos 70 anos, a pessoa pode pedir dispensa.",
+      "usar": ["Quer ver como é? Os julgamentos em geral são abertos ao público. Pergunte no fórum da sua cidade."],
+      "fontes": ["juri", "cf"] }
+  ],
+  "debate": { "pergunta": "A idade penal deveria baixar para 16 anos?", "lados": [ { "nome": "Sim", "texto": "Quem tem 16 já pode votar e sabe o que faz. Para quem defende, três anos de internação é pouco diante de um crime grave, e a impunidade atrai o adolescente para o crime." }, { "nome": "Não", "texto": "O adolescente já é punido pelo ECA. Colocá-lo na prisão de adultos o aproxima das facções. E muitos juristas dizem que a idade de 18 é cláusula pétrea, que nem emenda pode mudar." } ], "pensar": "Se a proposta for a votação, o que você diria ao deputado que elegeu?", "fontes": ["maioridade"] },
+  "ligacoes": { "aulas": ["constituicao-1988", "cidadania-movimentos"], "temas": ["cidadania", "politica-filo"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Dizer “eu não sabia que era crime” livra a pessoa?", "verso": "Em regra, não. Só se o erro era mesmo inevitável." },
+    { "nivel": 1, "frente": "Com que idade se responde a um crime como adulto no Brasil?", "verso": "Aos 18 anos. Dos 12 aos 17, vale o ECA. Uma proposta para baixar a 16 estava na Câmara em dezembro de 2026." },
+    { "nivel": 1, "frente": "Até quanto por mês não se paga imposto de renda desde 2026?", "verso": "Até R$ 5 mil. De R$ 5.000,01 a R$ 7.350 há desconto." },
+    { "nivel": 1, "frente": "O que o tribunal do júri julga, e quem decide?", "verso": "Os crimes intencionais contra a vida. Quem decide são 7 jurados, pessoas comuns." }
+  ]
+}

@@ -19,6 +19,11 @@ describe('Direitos e leis', () => {
       }
   });
 
+  it('separa o que não pode do que é direito, sem repetir id de lei no tema', () => {
+    for (const tipo of ['dever', 'direito']) expect(direitos.temas.filter((t) => t.tipo === tipo).length).toBeGreaterThan(4);
+    for (const t of direitos.temas) expect(new Set(t.leis.map((l) => l.id)).size).toBe(t.leis.length);
+  });
+
   it('os cartões entram nas revisões, contam em Política e não erguem o templo', () => {
     expect(new Set(cartoesDeDireitos.map((c) => c.id)).size).toBe(cartoesDeDireitos.length);
     for (const c of cartoesDeDireitos) {
@@ -50,11 +55,14 @@ describe('Direitos e leis', () => {
     expect(lei?.texto).not.toContain('FGTS e hora extra');
     expect(descreverContexto('direito', 'poderes.senador')?.titulo).toBe('Senador');
     expect(descreverContexto('direito', 'leis')).not.toBeNull();
+    expect(descreverContexto('direito', 'judiciario')?.texto).toContain('Defensor público');
+    expect(descreverContexto('direito', 'drogas.trafico')?.texto).toContain('não ajude a escapar');
     for (const id of ['nada', 'trabalho.nada', 'poderes.nada']) expect(descreverContexto('direito', id)).toBeNull();
   });
 
   it('a busca da Super Coruja acha leis e cargos', () => {
     expect(buscarNoApp('Maria da Penha').some((x) => x.rota === '#/direitos/protecao/maria-da-penha')).toBe(true);
-    expect(buscarNoApp('senador').some((x) => x.rota === '#/direitos/poderes/senador')).toBe(true);
+    expect(buscarNoApp('promotor').some((x) => x.rota === '#/politica/judiciario')).toBe(true);
+    expect(buscarNoApp('senador').some((x) => x.rota === '#/politica/poderes/senador')).toBe(true);
   });
 });

@@ -1,0 +1,41 @@
+{
+  "id": "violencia", "tipo": "dever", "titulo": "Violência, armas e animais", "pergunta": "Quando se defender é um direito, e quando já é agressão?", "conferido": "2026-12-22",
+  "resumo": "O que a lei proíbe quando o assunto é machucar alguém, andar armado, virar as costas para quem precisa e maltratar um animal.",
+  "leis": [
+    { "id": "agressao", "nome": "Bater em alguém e a legítima defesa", "norma": "Código Penal, arts. 25 e 129",
+      "diz": "Machucar alguém é crime. A lesão leve dá de 3 meses a 1 ano. A grave, de 1 a 5 anos, e a gravíssima, de 2 a 8. Se a pessoa morre sem que essa fosse a intenção, de 4 a 12 anos. Quem se defende de um ataque injusto não comete crime, desde que use só a força necessária.",
+      "porque": "Se cada um resolvesse no soco, venceria o mais forte. O Estado proíbe a vingança, mas não pode exigir que você apanhe parado.",
+      "exemplos": [ { "caso": "Alguém parte para cima de você, você empurra e foge.", "vale": "É legítima defesa." }, { "caso": "O agressor já caiu, e a pessoa continua chutando.", "vale": "Passou do limite. A partir dali, é crime." }, { "caso": "Você foi agredido ontem e hoje vai lá devolver.", "vale": "É vingança, não defesa. A defesa só vale contra um ataque que está acontecendo ou vai acontecer já." } ],
+      "limites": "Xingamento não autoriza um soco. Se a agressão é contra mulher em casa ou em relação amorosa, vale a Lei Maria da Penha e a pena é maior.",
+      "usar": ["Se der para sair, saia. Ir embora não é covardia.", "Se foi agredido, vá ao médico, peça o registro das lesões e faça o boletim de ocorrência."],
+      "fontes": ["lesao", "cp"] },
+    { "id": "armas", "nome": "Ter ou carregar arma de fogo", "norma": "Lei 10.826/2003, Estatuto do Desarmamento",
+      "diz": "Guardar arma em casa sem registro é posse irregular: de 1 a 3 anos e multa. Andar com ela na rua sem autorização é porte ilegal: de 2 a 4 anos e multa. Vale também só para a munição e para quem guarda para outra pessoa.",
+      "porque": "Uma arma transforma uma discussão boba em morte. A lei tentou controlar quem tem e quem circula armado.",
+      "exemplos": [ { "caso": "Um amigo pede para você guardar uma mochila com um revólver por uma noite.", "vale": "Guardar já é crime, mesmo que a arma não seja sua." }, { "caso": "A pessoa tem o registro da arma e sai com ela na cintura.", "vale": "O registro permite ter em casa. Para andar com ela, é preciso ter porte, que é outra autorização." } ],
+      "limites": "Policiais e algumas profissões têm porte por lei. Armas de uso restrito têm pena maior.",
+      "usar": ["Não guarde nem segure arma dos outros, nem para foto.", "Viu uma arma onde não devia? Afaste-se e ligue 190."],
+      "fontes": ["armas"] },
+    { "id": "socorro", "nome": "Deixar alguém sem socorro", "norma": "Código Penal, art. 135",
+      "diz": "Quem vê uma pessoa ferida, em perigo grave ou uma criança perdida e não ajuda comete crime, se podia ajudar sem se arriscar. A pena é de 1 a 6 meses ou multa, e triplica se a pessoa morre.",
+      "porque": "É uma das poucas leis que punem por não fazer nada. A ideia é que viver em sociedade cria um dever mínimo com quem está ao lado.",
+      "exemplos": [ { "caso": "Alguém passa mal na rua, e as pessoas só filmam.", "vale": "Filmar no lugar de chamar ajuda pode ser omissão de socorro." }, { "caso": "Uma pessoa se afoga, e você não sabe nadar.", "vale": "Você não é obrigado a entrar na água. Mas precisa chamar os bombeiros." } ],
+      "limites": "Ninguém é obrigado a arriscar a própria vida. Nesse caso, ligar já cumpre o dever.",
+      "usar": ["SAMU: 192. Bombeiros: 193. Polícia: 190.", "Diga onde está, o que houve e quantas pessoas são.", "Não mexa em quem caiu ou bateu forte, a menos que haja fogo ou outro perigo."],
+      "fontes": ["socorro"] },
+    { "id": "animais", "nome": "Maltratar animais", "norma": "Lei 9.605/1998, art. 32",
+      "diz": "Ferir, abandonar ou deixar um animal sem cuidado é crime. A pena geral é de 3 meses a 1 ano e multa. Se for cão ou gato, de 2 a 5 anos, multa e proibição de ter a guarda.",
+      "porque": "O animal sente dor e não tem como se defender nem denunciar. A pena para cães e gatos subiu em 2020, porque antes quase ninguém era punido.",
+      "exemplos": [ { "caso": "O vizinho deixa o cachorro preso no sol, sem água.", "vale": "Pode ser maus-tratos. Vídeo e foto ajudam na denúncia." }, { "caso": "A família muda de casa e larga o gato na rua.", "vale": "O abandono é tratado como maus-tratos." } ],
+      "limites": "A lei é dura com quem maltrata cão e gato, e bem mais leve com outros animais. Isso também é criticado.",
+      "usar": ["Em flagrante, ligue 190.", "Registre na delegacia, com fotos, endereço e datas.", "Não pode mais cuidar do seu? Procure adoção, nunca o abandono."],
+      "fontes": ["ambiental"] }
+  ],
+  "debate": { "pergunta": "Mais pessoas armadas deixam o país mais seguro?", "lados": [ { "nome": "Sim", "texto": "O criminoso já anda armado. O cidadão honesto, treinado e com registro teria como se defender quando a polícia não chega." }, { "nome": "Não", "texto": "Mais armas em casa trazem mais brigas que terminam em morte, mais suicídios e acidentes, e mais armas roubadas que vão parar no crime." } ], "pensar": "Que tipo de dado convenceria você a mudar de lado?", "fontes": [] },
+  "ligacoes": { "aulas": ["hobbes", "arendt"], "temas": ["etica", "politica-filo"] },
+  "cartoes": [
+    { "nivel": 1, "frente": "Quais são as condições da legítima defesa?", "verso": "O ataque precisa ser injusto e estar acontecendo ou prestes a acontecer, e a reação deve usar só a força necessária." },
+    { "nivel": 1, "frente": "Qual a diferença entre posse e porte de arma?", "verso": "Posse é ter em casa ou no próprio trabalho. Porte é andar com ela. São autorizações diferentes." },
+    { "nivel": 2, "frente": "Quem não ajuda uma pessoa ferida sempre comete crime?", "verso": "Não. Só se podia ajudar sem se arriscar. Se há risco, chamar o socorro já cumpre o dever." }
+  ]
+}

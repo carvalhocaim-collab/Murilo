@@ -197,6 +197,8 @@ export type LeiExplicada = {
 };
 export type TemaDireito = {
   id: string;
+  /** "dever": o que a lei proíbe ou obriga. "direito": o que a pessoa pode exigir */
+  tipo: 'direito' | 'dever';
   titulo: string;
   pergunta: string;
   /** dia em que as leis foram conferidas (AAAA-MM-DD) */
@@ -219,6 +221,10 @@ export type Direitos = {
     conferido: string; piramide: Rotulo[]; caminho: { passo: string; texto: string; exemplo: string }[]; ler: Rotulo[]; regras: Rotulo[];
     escola: { titulo: string; texto: string[]; debate: string; fontes: string[] }; fontes: string[]; cartoes: CartaoConteudo[];
   };
+  judiciario: {
+    conferido: string; tipos: Rotulo[]; ramos: Rotulo[]; degraus: Rotulo[]; quem: Rotulo[];
+    caminho: { passo: string; texto: string; exemplo: string }[]; palavras: Rotulo[]; fontes: string[]; cartoes: CartaoConteudo[];
+  };
   /** "Aconteceu comigo": leva da situação à lei, no formato tema/lei */
   situacoes: { texto: string; ir: string }[];
   fontes: Record<string, { nome: string; url: string }>;
@@ -226,7 +232,7 @@ export type Direitos = {
 export const direitos = dadosDireitos as Direitos;
 export const temaDireitoPorId = new Map(direitos.temas.map((t) => [t.id, t]));
 export const cargoPorId = new Map(direitos.poderes.cargos.map((c) => [c.id, c]));
-export const cartoesDeDireitos = [...direitos.temas.flatMap((t) => t.cartoes), ...direitos.poderes.cartoes, ...direitos.comoFunciona.cartoes];
+export const cartoesDeDireitos = [...direitos.temas.flatMap((t) => t.cartoes), ...direitos.poderes.cartoes, ...direitos.comoFunciona.cartoes, ...direitos.judiciario.cartoes];
 
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
 export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...cartoesDeDireitos, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
@@ -242,10 +248,12 @@ export const pessoaDoCartao = (c: CartaoConteudo) =>
 export const temaBrasilDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('brasil:') ? temaBrasilPorId.get(c.modulo.slice(7)) : undefined;
 /** O nome da parte de Direitos de onde veio um cartão, se ele for de lá. */
+/** Páginas de Política que ficam em conteudo/direitos, mas não são temas de lei. */
+const NOME_DA_POLITICA: Record<string, string> = { poderes: 'Quem faz o quê', leis: 'Como a lei funciona', judiciario: 'Como a Justiça funciona' };
 export const direitoDoCartao = (c: CartaoConteudo) => {
   if (!c.modulo.startsWith('direito:')) return undefined;
   const id = c.modulo.slice(8);
-  return id === 'poderes' ? 'Quem faz o quê' : id === 'leis' ? 'Como a lei funciona' : temaDireitoPorId.get(id)?.titulo;
+  return NOME_DA_POLITICA[id] ?? temaDireitoPorId.get(id)?.titulo;
 };
 /** A aula de onde veio um cartão, se ele for de aula. */
 export const aulaDoCartao = (c: CartaoConteudo) =>

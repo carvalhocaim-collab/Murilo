@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { DISCIPLINAS_ENEM, NIVEIS, marcos, temasBrasil, temasEnem, type Aula } from '../conteudo';
+import { PAGINAS_POLITICA } from '../dados/direitos';
 import { AREAS_CAP } from '../dados/capacidades';
 import { degrauAtual } from '../dados/escada';
 import { useEstado } from '../dados/estado';
@@ -11,6 +12,7 @@ import { moduloAtual, nivelAtual, situacaoModulo } from '../dados/srs';
 import { EscadaArea, useEscadaDaArea } from './Biblioteca';
 import { PainelArea, useFirmesCap } from './Capacidades';
 import { NaoEncontrado } from './Modulo';
+import './direitos.css';
 import { Retrato, retratoDaAula } from '../componentes/Imagens';
 
 export function useAtividade(): Atividade {
@@ -180,6 +182,20 @@ function MateriaAulas({ m }: { m: Materia }) {
         )}
       </div>
 
+      {m.id === 'politica' && (
+        <section aria-labelledby="t-governo">
+          <h2 id="t-governo" className="titulo-secao">Como o Brasil é governado</h2>
+          <nav className="portas-direitos" aria-labelledby="t-governo">
+            {PAGINAS_POLITICA.map((x) => (
+              <a key={x.rota} href={x.rota} className="painel painel-faixa">
+                <strong>{x.titulo}</strong>
+                <span>{x.resumo}</span>
+              </a>
+            ))}
+          </nav>
+        </section>
+      )}
+
       <EscadaArea area={m.id} nome={m.nome} />
 
       <section aria-labelledby="t-trilha">
@@ -193,7 +209,7 @@ function MateriaAulas({ m }: { m: Materia }) {
         <ul className="lista">
           <li><a href={`#/biblioteca/${m.id}`}>Livros de {m.nome}, do mais fácil ao mais difícil</a>, e as fichas dos pensadores</li>
           {nMarcos > 0 && <li><a href={`#/marcos/${m.id}`}>{nMarcos} momentos que marcaram {m.nome}</a></li>}
-          {m.id === 'politica' && <li><a href="#/direitos">Direitos e leis</a>: os seus direitos, quem faz o quê e como uma lei funciona</li>}
+          {m.id === 'politica' && <li><a href="#/direitos">Direitos e leis</a>: o que você não pode fazer e o que pode exigir</li>}
           {temasBrasil.filter((t) => t.area === m.id).map((t) => (
             <li key={t.id}><a href={`#/brasil/${t.id}`}>Brasil hoje: {t.titulo}</a>, com números, causas e soluções em disputa</li>
           ))}
