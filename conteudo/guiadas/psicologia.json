@@ -1,0 +1,1307 @@
+{
+  "james": {
+    "passos": [
+      {
+        "conceito": "Fluxo de consciência",
+        "pergunta": "Por que James rejeita a imagem da consciência como uma corrente de elos?",
+        "esperadas": [
+          "Ela não vem em pedaços separados",
+          "É contínua e está sempre mudando",
+          "É pessoal e seleciona o que entra"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que \"fluxo\" quer dizer pensar sem controle",
+            "correcao": "É uma descrição de como toda experiência acontece, mesmo quando estamos concentrados."
+          }
+        ],
+        "palavra": "rio"
+      },
+      {
+        "conceito": "Hábito",
+        "pergunta": "Por que James dá tanta importância ao hábito?",
+        "esperadas": [
+          "A repetição deixa o caminho mais fácil no sistema nervoso",
+          "As ações passam a exigir pouco esforço e atenção",
+          "Com o tempo, isso molda o caráter"
+        ],
+        "erros": [
+          {
+            "erro": "Tomar ao pé da letra que depois dos 30 ninguém muda",
+            "correcao": "James disse que o caráter se fixa \"como gesso\", mas a pesquisa atual mostra mudança a vida toda."
+          }
+        ],
+        "palavra": "automáticas"
+      },
+      {
+        "conceito": "Teoria James-Lange da emoção",
+        "pergunta": "Segundo James, o que vem primeiro: o medo ou o coração acelerado? Explique.",
+        "esperadas": [
+          "Primeiro percebemos o perigo e há a reação física",
+          "A emoção é a sensação dessas mudanças"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar a teoria como resposta final",
+            "correcao": "Cannon e Bard mostraram que reações parecidas aparecem em emoções diferentes."
+          }
+        ],
+        "palavra": "corpo"
+      },
+      {
+        "conceito": "Pragmatismo",
+        "pergunta": "Como o pragmatismo decide o que significa uma ideia?",
+        "esperadas": [
+          "Pergunta que diferença prática ela faz na experiência",
+          "Se duas ideias não mudam nada, são na prática a mesma"
+        ],
+        "erros": [
+          {
+            "erro": "Resumir como \"é verdade o que me convém\"",
+            "correcao": "Essa é a crítica de Russell. James falava de efeitos na experiência, não de gosto pessoal."
+          }
+        ],
+        "palavra": "consequências"
+      },
+      {
+        "conceito": "Atenção",
+        "pergunta": "Por que duas pessoas voltam do mesmo passeio com lembranças diferentes?",
+        "esperadas": [
+          "Cada uma prestou atenção em coisas diferentes",
+          "A atenção escolhe o que entra na consciência e molda a experiência"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que registramos tudo e depois esquecemos",
+            "correcao": "Boa parte nem chega a ser notada."
+          }
+        ],
+        "palavra": "seleciona"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Escolha um hábito de estudo que você quer criar e monte um plano com as ideias de James. Que parte da visão dele você descartaria hoje?",
+      "esperadas": [
+        "Repetição, começo com decisão e poucas exceções",
+        "Torna a ação automática, com hora ou lugar fixo",
+        "Descarta a ideia de caráter fixo aos 30 ou a rigidez de nunca falhar"
+      ]
+    }
+  },
+  "freud": {
+    "passos": [
+      {
+        "conceito": "Inconsciente",
+        "pergunta": "O que Freud quer dizer com \"o eu não é senhor em sua própria casa\"?",
+        "esperadas": [
+          "Muito do que se passa na mente não é acessível a nós",
+          "Mesmo assim, desejos e lembranças mudam o que fazemos e sentimos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que Freud foi o único ou o primeiro a pensar nisso",
+            "correcao": "A ideia já circulava; ele a transformou em teoria e método de tratamento."
+          }
+        ],
+        "palavra": "influenciam"
+      },
+      {
+        "conceito": "Id, ego e superego",
+        "pergunta": "O que fazem o id, o ego e o superego? Use a cena do bolo.",
+        "esperadas": [
+          "Id: quer o prazer imediato, o bolo inteiro",
+          "Superego: a regra moral, a culpa",
+          "Ego: equilibra os dois com a realidade, um pedaço"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar três partes físicas no cérebro",
+            "correcao": "É um modelo para pensar conflitos, não um mapa cerebral."
+          }
+        ],
+        "palavra": "concilia"
+      },
+      {
+        "conceito": "Recalque e mecanismos de defesa",
+        "pergunta": "O que é recalque? E o que acontece na projeção?",
+        "esperadas": [
+          "Recalque: ideias insuportáveis são tiradas da consciência",
+          "Projeção: a pessoa vê nos outros o que é seu"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir recalque com esconder de propósito",
+            "correcao": "No recalque a própria pessoa não percebe que faz isso."
+          }
+        ],
+        "palavra": "afasta"
+      },
+      {
+        "conceito": "Sonhos e atos falhos",
+        "pergunta": "Para Freud, o que sonhos e atos falhos revelam?",
+        "esperadas": [
+          "Desejos inconscientes",
+          "No sonho, eles aparecem de forma encoberta",
+          "Trocar palavras ou esquecer também teria sentido"
+        ],
+        "erros": [
+          {
+            "erro": "Usar como fato que todo sonho tem um significado oculto",
+            "correcao": "Essa tese não tem bom apoio experimental hoje."
+          }
+        ],
+        "palavra": "disfarçada"
+      },
+      {
+        "conceito": "Mal-estar na civilização",
+        "pergunta": "Por que viver em sociedade traz mal-estar, segundo Freud?",
+        "esperadas": [
+          "Exige abrir mão de parte dos impulsos sexuais e agressivos",
+          "Isso permite a convivência",
+          "Mas cobra um preço em sofrimento e culpa"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ele queria acabar com as regras",
+            "correcao": "Ele via a civilização como necessária e o conflito como difícil de eliminar."
+          }
+        ],
+        "palavra": "renúncia"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um colega chama a professora de \"mãe\" sem querer. Explique como Freud explicaria e dê uma explicação sem o inconsciente dele. Qual das duas pode ser testada?",
+      "esperadas": [
+        "Freud: ato falho, ligado a desejo ou associação inconsciente",
+        "Alternativa: troca comum entre palavras de uso parecido",
+        "Popper: a explicação que cabe em qualquer caso é difícil de refutar"
+      ]
+    }
+  },
+  "skinner": {
+    "passos": [
+      {
+        "conceito": "Condicionamento operante",
+        "pergunta": "Em que o condicionamento operante é diferente do de Pavlov?",
+        "esperadas": [
+          "No operante, o organismo age e o resultado muda a chance de repetir",
+          "Em Pavlov, um estímulo provoca uma resposta reflexa"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o rato precisa entender a regra",
+            "correcao": "A frequência muda mesmo sem compreensão."
+          }
+        ],
+        "palavra": "consequências"
+      },
+      {
+        "conceito": "Reforço e punição",
+        "pergunta": "Reforço negativo é castigo? Explique com um exemplo.",
+        "esperadas": [
+          "Não: ele aumenta o comportamento",
+          "Faz isso tirando algo ruim, como a cobrança que para quando o quarto é arrumado",
+          "Punição é o que diminui a frequência"
+        ],
+        "erros": [
+          {
+            "erro": "Ler \"negativo\" como ruim",
+            "correcao": "Positivo é acrescentar, negativo é tirar. Os dois são reforço."
+          }
+        ],
+        "palavra": "retira"
+      },
+      {
+        "conceito": "Esquemas de reforço",
+        "pergunta": "Por que é tão difícil parar de olhar as notificações do celular, segundo Skinner?",
+        "esperadas": [
+          "A recompensa às vezes vem, às vezes não",
+          "Não dá para saber quando",
+          "Esse esquema gera comportamento muito persistente"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que recompensa constante prende mais",
+            "correcao": "Para manter o comportamento quando a recompensa some, a intermitente é mais forte."
+          }
+        ],
+        "palavra": "imprevisível"
+      },
+      {
+        "conceito": "Modelagem",
+        "pergunta": "Como ensinar algo complexo por modelagem? Dê um exemplo.",
+        "esperadas": [
+          "Reforça-se cada passo que chega mais perto do objetivo",
+          "Exemplo: frases claras, depois parágrafos, depois a redação inteira"
+        ],
+        "erros": [
+          {
+            "erro": "Esperar o comportamento pronto para só então elogiar",
+            "correcao": "Assim ele quase nunca aparece para ser reforçado."
+          }
+        ],
+        "palavra": "aproximações"
+      },
+      {
+        "conceito": "Behaviorismo radical",
+        "pergunta": "Skinner negava que existissem pensamentos e sentimentos? Explique.",
+        "esperadas": [
+          "Não: ele os tratava também como comportamentos",
+          "Eles se explicam pelo que a pessoa viveu, pelos reforços que teve",
+          "Negava um eu livre que escolhe fora dessas causas"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com o behaviorismo de Watson, que os deixava de fora",
+            "correcao": "O de Skinner se chama radical justamente por incluí-los na análise."
+          }
+        ],
+        "palavra": "história"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Seu irmão só estuda quando brigam com ele. Analise as consequências que mantêm isso e proponha uma mudança. Que limite Chomsky ou a psicologia cognitiva apontaria?",
+      "esperadas": [
+        "Estuda para a briga parar: reforço negativo",
+        "Propõe reforço positivo, passos pequenos ou mudança do ambiente",
+        "Limite: faltam os processos mentais, como compreensão e interesse"
+      ]
+    }
+  },
+  "piaget": {
+    "passos": [
+      {
+        "conceito": "Construtivismo",
+        "pergunta": "O que quer dizer que a criança constrói o conhecimento?",
+        "esperadas": [
+          "Ele não vem pronto de fora nem nasce com ela",
+          "Ela o forma ao mexer com as coisas e reorganizar as ideias"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que o professor é dispensável",
+            "correcao": "Ele cria situações e problemas que levam a criança a pensar."
+          }
+        ],
+        "palavra": "agir"
+      },
+      {
+        "conceito": "Assimilação, acomodação e equilibração",
+        "pergunta": "Qual é a diferença entre assimilar e acomodar? Use a criança que chama toda ave de \"piu-piu\".",
+        "esperadas": [
+          "Assimilar: encaixar o novo no que já se tem, chamando outra ave de piu-piu",
+          "Acomodar: mudar o que se tem, criando a categoria pato",
+          "A equilibração busca o ajuste entre os dois"
+        ],
+        "erros": [
+          {
+            "erro": "Trocar os dois termos",
+            "correcao": "Na assimilação, o novo se ajusta a mim; na acomodação, eu me ajusto ao novo."
+          }
+        ],
+        "palavra": "esquemas"
+      },
+      {
+        "conceito": "Os quatro estágios",
+        "pergunta": "Quais são os quatro estágios, e o que é fixo neles: a idade ou a sequência?",
+        "esperadas": [
+          "Sensório-motor, pré-operatório, operatório concreto e operatório formal",
+          "A sequência é a mesma para todos",
+          "As idades variam"
+        ],
+        "erros": [
+          {
+            "erro": "Usar as idades como régua rígida",
+            "correcao": "São médias; pesquisas mostram capacidades aparecendo mais cedo em tarefas familiares."
+          }
+        ],
+        "palavra": "ordem"
+      },
+      {
+        "conceito": "Conservação",
+        "pergunta": "Por que uma criança de 5 anos acha que há mais água no copo alto?",
+        "esperadas": [
+          "Ela se guia pelo que vê, a altura",
+          "Ainda não entende que a quantidade continua a mesma"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela só não prestou atenção",
+            "correcao": "É um modo próprio de raciocinar, que outras crianças da idade também mostram."
+          }
+        ],
+        "palavra": "aparência"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma criança de 4 anos diz que a pizza cortada em 8 tem mais pizza que a cortada em 4. O que Piaget explicaria? O que Vigotski faria de diferente para ajudar?",
+      "esperadas": [
+        "Piaget: ainda não conserva a quantidade; é a lógica da fase",
+        "Deixar a criança manipular e comparar",
+        "Vigotski: conversar e ajudar, trabalhando o que ela consegue com apoio"
+      ]
+    }
+  },
+  "vigotski": {
+    "passos": [
+      {
+        "conceito": "Origem social das funções mentais",
+        "pergunta": "O que significa dizer que uma função mental aparece duas vezes?",
+        "esperadas": [
+          "Primeiro ela acontece com os outros",
+          "Depois passa para dentro da criança",
+          "Exemplo: contar com um adulto e depois sozinha"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é só imitação",
+            "correcao": "A criança transforma o que viveu com os outros em algo seu."
+          }
+        ],
+        "palavra": "entre pessoas"
+      },
+      {
+        "conceito": "Zona de desenvolvimento proximal",
+        "pergunta": "O que é a zona de desenvolvimento proximal, e onde o bom ensino deve atuar?",
+        "esperadas": [
+          "Distância entre o que se faz sozinho e o que se consegue com apoio",
+          "O ensino deve ficar um pouco à frente do que já se domina"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é qualquer ajuda, ou fazer pela criança",
+            "correcao": "A ajuda mira o que ela logo fará sozinha."
+          }
+        ],
+        "palavra": "com ajuda"
+      },
+      {
+        "conceito": "Mediação e instrumentos",
+        "pergunta": "Como um nó no lenço ou um lembrete muda a nossa memória?",
+        "esperadas": [
+          "É um sinal externo que usamos para controlar a própria mente",
+          "A cultura cria esses meios, como a linguagem, os números e os mapas",
+          "Eles transformam o modo de pensar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que são só facilitadores de fora",
+            "correcao": "Para Vigotski, eles mudam a própria função mental."
+          }
+        ],
+        "palavra": "signos"
+      },
+      {
+        "conceito": "Pensamento e linguagem",
+        "pergunta": "Por que uma criança fala sozinha enquanto monta um quebra-cabeça?",
+        "esperadas": [
+          "Usa a linguagem para organizar o que está fazendo",
+          "Depois isso continua por dentro, sem voz"
+        ],
+        "erros": [
+          {
+            "erro": "Ver nisso um atraso ou problema",
+            "correcao": "É parte do desenvolvimento e ajuda na tarefa."
+          }
+        ],
+        "palavra": "fala interior"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Você vai ensinar porcentagem a um amigo que sabe frações. Monte três passos que usem a zona de desenvolvimento proximal e diga como saberá que pode tirar a ajuda.",
+      "esperadas": [
+        "Começa do que ele já faz sozinho",
+        "Dá apoio que diminui aos poucos, como dicas e exemplos",
+        "Tira a ajuda quando ele resolve um caso novo sozinho"
+      ]
+    }
+  },
+  "frankl": {
+    "passos": [
+      {
+        "conceito": "Vontade de sentido",
+        "pergunta": "O que é a vontade de sentido, e de que teorias Frankl queria se diferenciar?",
+        "esperadas": [
+          "Para ele, a motivação central é buscar uma razão para viver",
+          "Não o prazer, como em Freud, nem o poder, como em Adler"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar como fato comprovado que essa é a motivação principal",
+            "correcao": "É uma tese de Frankl, ainda em debate."
+          }
+        ],
+        "palavra": "para quem"
+      },
+      {
+        "conceito": "A última das liberdades",
+        "pergunta": "Qual é a \"última das liberdades humanas\"?",
+        "esperadas": [
+          "Escolher como se posicionar diante do que acontece",
+          "Ela resta mesmo quando quase tudo foi tirado"
+        ],
+        "erros": [
+          {
+            "erro": "Usar a ideia para culpar quem sofre",
+            "correcao": "Críticos lembram que, nos campos, sobreviver dependia sobretudo de sorte, saúde e circunstâncias."
+          }
+        ],
+        "palavra": "atitude"
+      },
+      {
+        "conceito": "Três caminhos para o sentido",
+        "pergunta": "Quais são os três caminhos para o sentido? Dê um exemplo de dois deles.",
+        "esperadas": [
+          "Criar ou fazer algo",
+          "Viver algo ou amar alguém",
+          "A postura diante de uma dor que não se pode evitar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é preciso sofrer para ter sentido",
+            "correcao": "O terceiro caminho vale quando não dá para evitar. Se dá, o certo é mudar a situação."
+          }
+        ],
+        "palavra": "sofrimento inevitável"
+      },
+      {
+        "conceito": "Vazio existencial",
+        "pergunta": "O que é o vazio existencial, e como ele pode aparecer?",
+        "esperadas": [
+          "Sensação de falta de sentido",
+          "Comum mesmo onde há abundância",
+          "Pode surgir como apatia, vícios ou agressividade"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar como sinônimo de depressão",
+            "correcao": "Podem se parecer, mas depressão é um quadro de saúde que precisa de avaliação e cuidado."
+          }
+        ],
+        "palavra": "tédio"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma pessoa perdeu o emprego e ouve: \"é só mudar de atitude\". O que Frankl realmente diria? E o que um crítico social acrescentaria?",
+      "esperadas": [
+        "A atitude importa, mas não substitui mudar o que pode ser mudado",
+        "Buscar sentido em pessoas, tarefas ou projetos",
+        "Crítico: o desemprego tem causas sociais e não deve virar resignação"
+      ]
+    }
+  },
+  "kahneman": {
+    "passos": [
+      {
+        "conceito": "Sistema 1 e Sistema 2",
+        "pergunta": "O que diferencia o Sistema 1 do Sistema 2? Por que tanta gente erra a conta do taco e da bola?",
+        "esperadas": [
+          "Sistema 1: automático, intuitivo e sem esforço",
+          "Sistema 2: lento, deliberado, exige esforço",
+          "A resposta de 10 centavos vem pronta, e o Sistema 2 não confere; o certo é 5"
+        ],
+        "erros": [
+          {
+            "erro": "Imaginar duas partes do cérebro",
+            "correcao": "São nomes para dois modos de pensar."
+          }
+        ],
+        "palavra": "rápido"
+      },
+      {
+        "conceito": "Heurísticas e vieses",
+        "pergunta": "O que são heurísticas e vieses? Dê um exemplo.",
+        "esperadas": [
+          "Heurísticas: regras rápidas que costumam funcionar",
+          "Vieses: erros sistemáticos que elas podem causar",
+          "Exemplo: achar o avião mais perigoso porque os acidentes aparecem muito no noticiário"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda heurística é ruim",
+            "correcao": "Elas acertam quase sempre; Gigerenzer defende que muitas vezes vencem cálculos complexos."
+          }
+        ],
+        "palavra": "atalhos"
+      },
+      {
+        "conceito": "Aversão à perda e teoria da perspectiva",
+        "pergunta": "Por que perder R$ 100 pesa mais do que ganhar R$ 100?",
+        "esperadas": [
+          "A dor de perder é maior que o prazer de ganhar o mesmo",
+          "Avaliamos como ganho ou perda em relação a onde estávamos, não pelo total"
+        ],
+        "erros": [
+          {
+            "erro": "Usar \"duas vezes\" como número exato",
+            "correcao": "É uma estimativa média, que varia com a situação e as pessoas."
+          }
+        ],
+        "palavra": "ponto de referência"
+      },
+      {
+        "conceito": "Efeito de enquadramento",
+        "pergunta": "Por que \"90% de sobrevivência\" e \"10% de mortalidade\" levam a escolhas diferentes?",
+        "esperadas": [
+          "A informação é a mesma",
+          "A forma como é dita muda a reação"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só engana quem não sabe matemática",
+            "correcao": "O efeito também foi visto em médicos."
+          }
+        ],
+        "palavra": "apresentada"
+      },
+      {
+        "conceito": "Excesso de confiança e falácia do planejamento",
+        "pergunta": "Por que quase todo plano de estudo atrasa, segundo Kahneman?",
+        "esperadas": [
+          "Achamos que vai levar menos tempo do que leva",
+          "Confiamos demais no que sabemos",
+          "Olhamos o plano ideal, e não quanto tempo levou das outras vezes"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é só preguiça",
+            "correcao": "É um erro de previsão comum, inclusive em grandes obras."
+          }
+        ],
+        "palavra": "subestimamos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma loja mostra \"de R$ 300 por R$ 150, só hoje\". Aponte dois vieses em ação e uma forma de se defender. O que Gigerenzer diria?",
+      "esperadas": [
+        "Ancoragem no preço de R$ 300",
+        "Medo de perder a oferta ou enquadramento",
+        "Defesa: comparar em outras lojas ou esperar",
+        "Gigerenzer: atalhos também ajudam; o ponto é saber quando servem"
+      ]
+    }
+  },
+  "barrett": {
+    "passos": [
+      {
+        "conceito": "Visão clássica das emoções",
+        "pergunta": "O que diz a visão clássica das emoções?",
+        "esperadas": [
+          "Há emoções básicas, como raiva e medo",
+          "Cada uma teria um lugar próprio no cérebro e uma expressão reconhecida por todos os povos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que ela já foi abandonada por todos",
+            "correcao": "Ekman, Keltner e outros defendem versões dela; o debate está aberto."
+          }
+        ],
+        "palavra": "circuito"
+      },
+      {
+        "conceito": "Emoções construídas",
+        "pergunta": "Como o cérebro constrói uma emoção, segundo Barrett?",
+        "esperadas": [
+          "Ele antecipa o que vai acontecer",
+          "Junta sensações do corpo, contexto e conceitos aprendidos",
+          "O mesmo coração acelerado pode virar medo ou empolgação"
+        ],
+        "erros": [
+          {
+            "erro": "Entender construída como falsa ou inventada",
+            "correcao": "A emoção é real; o que se discute é como ela se forma."
+          }
+        ],
+        "palavra": "prevê"
+      },
+      {
+        "conceito": "Interocepção",
+        "pergunta": "O que é interocepção, e como ela pode mudar o seu humor sem você notar?",
+        "esperadas": [
+          "Perceber o que se passa no corpo, como batimentos, fome e cansaço",
+          "Essas sensações influenciam o humor antes do pensamento",
+          "Exemplo: irritar-se por fome"
+        ],
+        "erros": [
+          {
+            "erro": "Reduzir toda emoção ao corpo",
+            "correcao": "Contexto e conceitos também entram na conta."
+          }
+        ],
+        "palavra": "por dentro"
+      },
+      {
+        "conceito": "Granularidade emocional",
+        "pergunta": "Por que \"estou frustrado\" pode ajudar mais do que \"estou mal\"?",
+        "esperadas": [
+          "Distingue o que se sente de outras emoções",
+          "Quem faz isso tende a lidar melhor com elas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é só questão de vocabulário bonito",
+            "correcao": "Identificar melhor ajuda a escolher o que fazer."
+          }
+        ],
+        "palavra": "nomes precisos"
+      },
+      {
+        "conceito": "Rostos não leem mentes",
+        "pergunta": "Dá para saber que alguém está com raiva só pela cara? Explique.",
+        "esperadas": [
+          "Não com segurança",
+          "Muita gente com raiva não faz essa expressão",
+          "A mesma cara aparece por outros motivos, como concentração"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que o rosto não diz nada",
+            "correcao": "Ele dá pistas, reconhecidas acima do acaso; só não basta sozinho."
+          }
+        ],
+        "palavra": "contexto"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um aplicativo promete detectar mentira e emoção pela câmera em entrevistas de emprego. Avalie com a teoria de Barrett e diga o que Ekman poderia responder.",
+      "esperadas": [
+        "O rosto sozinho não indica emoção com segurança",
+        "Risco de injustiça com quem se expressa de outro modo",
+        "Ekman: algumas expressões são reconhecidas em muitas culturas"
+      ]
+    }
+  },
+  "baumeister": {
+    "passos": [
+      {
+        "conceito": "Depleção do ego",
+        "pergunta": "O que dizia a teoria da depleção do ego, e o que aconteceu com ela?",
+        "esperadas": [
+          "O autocontrole gastaria uma reserva que se esgota com o uso",
+          "Testes grandes, em muitos laboratórios, não encontraram o efeito"
+        ],
+        "erros": [
+          {
+            "erro": "Continuar a usar como fato que a força de vontade acaba",
+            "correcao": "Muitos livros ainda dizem isso, mas a evidência atual é fraca."
+          }
+        ],
+        "palavra": "músculo"
+      },
+      {
+        "conceito": "Hábito",
+        "pergunta": "O que transforma uma ação em hábito?",
+        "esperadas": [
+          "Repetir muitas vezes no mesmo contexto",
+          "Um sinal do ambiente, como hora ou lugar, passa a disparar a ação"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta querer muito",
+            "correcao": "O que conta é a repetição ligada a um contexto estável."
+          }
+        ],
+        "palavra": "pista"
+      },
+      {
+        "conceito": "Quanto tempo leva um hábito",
+        "pergunta": "É verdade que um hábito se forma em 21 dias? O que o estudo de Lally mostrou?",
+        "esperadas": [
+          "Não há esse número mágico",
+          "A média foi de cerca de dois meses, com variação de 18 a 254 dias",
+          "Falhar um dia não estragou o processo"
+        ],
+        "erros": [
+          {
+            "erro": "Trocar o mito dos 21 pelo mito de outro número fixo",
+            "correcao": "A média esconde uma variação enorme entre pessoas e ações."
+          }
+        ],
+        "palavra": "66 dias"
+      },
+      {
+        "conceito": "Pessoas “disciplinadas” usam menos força de vontade",
+        "pergunta": "O que as pessoas \"disciplinadas\" costumam fazer de diferente?",
+        "esperadas": [
+          "Organizam o ambiente para enfrentar menos situações difíceis",
+          "Criam rotinas em vez de resistir toda hora"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que elas têm mais garra o tempo todo",
+            "correcao": "As pesquisas sugerem que elas precisam resistir menos."
+          }
+        ],
+        "palavra": "tentações"
+      },
+      {
+        "conceito": "Necessidade de pertencer",
+        "pergunta": "O que é a necessidade de pertencer, e o que a falta dela pode causar?",
+        "esperadas": [
+          "Precisar de laços estáveis e próximos",
+          "Sem isso, saúde e humor pioram"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é só querer ser popular",
+            "correcao": "Contam a proximidade e a estabilidade, não a quantidade de pessoas."
+          }
+        ],
+        "palavra": "vínculos"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Você quer estudar 30 minutos por dia, mas sempre pega o celular. Monte um plano sem depender de força de vontade e explique por que ele combina com a evidência.",
+      "esperadas": [
+        "Muda o ambiente, como celular em outro cômodo",
+        "Liga o estudo a uma pista fixa, de hora ou lugar",
+        "Espera semanas ou meses e aceita falhas",
+        "Cita que a depleção não se confirmou"
+      ]
+    }
+  },
+  "gigerenzer": {
+    "passos": [
+      {
+        "conceito": "Racionalidade ecológica",
+        "pergunta": "Por que Gigerenzer não pergunta se um atalho é bom ou ruim em geral?",
+        "esperadas": [
+          "Depende do ambiente em que é usado",
+          "O mesmo atalho pode acertar num lugar e falhar em outro"
+        ],
+        "erros": [
+          {
+            "erro": "Entender que qualquer intuição serve",
+            "correcao": "Ele pede para saber quando ela funciona."
+          }
+        ],
+        "palavra": "em que situação"
+      },
+      {
+        "conceito": "Heurísticas rápidas e frugais",
+        "pergunta": "Como uma regra simples pode vencer um modelo complexo?",
+        "esperadas": [
+          "Quando não dá para prever bem o futuro, modelos complexos se ajustam demais ao passado",
+          "Usar pouca informação evita esse erro",
+          "Exemplo: pegar a bola mantendo o ângulo do olhar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o simples sempre vence",
+            "correcao": "Em situações estáveis e com muitos dados, modelos complexos podem ser melhores."
+          }
+        ],
+        "palavra": "incerto"
+      },
+      {
+        "conceito": "Heurística do reconhecimento",
+        "pergunta": "Quando escolher o que você já conhece costuma dar certo, e quando engana?",
+        "esperadas": [
+          "Acerta quando ser conhecido tem relação com o que se quer saber, como tamanho de cidade",
+          "Engana quando a causa é outra, como propaganda"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com escolher o que se gosta",
+            "correcao": "O atalho usa só conhecer ou não conhecer."
+          }
+        ],
+        "palavra": "fama"
+      },
+      {
+        "conceito": "Frequências naturais",
+        "pergunta": "De 1.000 pessoas testadas, 10 têm a doença; o exame acusa 9 delas e 89 saudáveis. Um positivo indica que a pessoa está doente? Explique.",
+        "esperadas": [
+          "São 98 positivos ao todo",
+          "Só 9 estão doentes, cerca de 9%",
+          "Contar pessoas deixa isso mais claro que porcentagens"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que, se o exame acerta 90% dos doentes, o positivo dá 90% de chance",
+            "correcao": "É preciso contar também os falsos positivos entre os saudáveis, que são muitos."
+          },
+          {
+            "erro": "Concluir que o exame é inútil",
+            "correcao": "Ele elevou a chance de 1% para cerca de 9% e indica quem deve fazer outro teste."
+          }
+        ],
+        "palavra": "de cada 1.000"
+      },
+      {
+        "conceito": "Alfabetização em riscos",
+        "pergunta": "\"Comer X dobra o risco de câncer.\" Que perguntas você faz antes de se assustar?",
+        "esperadas": [
+          "Risco de quê e em quantas pessoas?",
+          "Dobra em relação a quanto, como de 1 para 2 em 10.000?"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o número relativo é mentira",
+            "correcao": "Ele pode ser correto e ainda enganar por esconder o tamanho real."
+          }
+        ],
+        "palavra": "comparado"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Explique a discordância entre Kahneman e Gigerenzer usando a mesma situação: escolher um restaurante numa cidade desconhecida. Com quem você fica, e em que caso mudaria de ideia?",
+      "esperadas": [
+        "Kahneman: o atalho pode gerar erro previsível",
+        "Gigerenzer: funciona bem se o ambiente for adequado",
+        "Toma posição e diz a condição que a mudaria"
+      ]
+    }
+  },
+  "erikson": {
+    "passos": [
+      {
+        "conceito": "Desenvolvimento psicossocial",
+        "pergunta": "O que há de \"social\" no desenvolvimento psicossocial?",
+        "esperadas": [
+          "Cada fase traz um desafio ligado aos outros e à sociedade",
+          "Não depende só do corpo",
+          "Enfrentá-lo bem dá força para os próximos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que falhar numa fase condena a vida",
+            "correcao": "Os desafios podem ser retomados depois."
+          }
+        ],
+        "palavra": "relações"
+      },
+      {
+        "conceito": "Os oito estágios",
+        "pergunta": "Qual é o desafio da adolescência e qual é o da idade escolar? O desenvolvimento acaba nelas?",
+        "esperadas": [
+          "Adolescência: identidade x confusão de papéis",
+          "Idade escolar: diligência x inferioridade",
+          "Não acaba: são oito fases, até o fim da vida"
+        ],
+        "erros": [
+          {
+            "erro": "Tratar as fases como escada com idade certa",
+            "correcao": "As idades variam muito, e hoje se fala mais em tendências."
+          }
+        ],
+        "palavra": "velhice"
+      },
+      {
+        "conceito": "Crise de identidade",
+        "pergunta": "Mudar várias vezes de estilo e de planos na adolescência é sinal de problema? Explique.",
+        "esperadas": [
+          "Em geral não: é parte da busca por quem se é",
+          "A pessoa testa papéis, valores e grupos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda pessoa passa por uma crise dramática",
+            "correcao": "Para muitos a mudança é gradual, e depende também da cultura."
+          }
+        ],
+        "palavra": "experimenta"
+      },
+      {
+        "conceito": "Moratória",
+        "pergunta": "O que é a moratória, e quem consegue ter uma?",
+        "esperadas": [
+          "Um tempo para testar caminhos antes de decidir",
+          "Depende de a sociedade e as condições permitirem",
+          "Quem precisa trabalhar cedo tem menos esse tempo"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que moratória é preguiça ou atraso",
+            "correcao": "É um período com função: experimentar."
+          }
+        ],
+        "palavra": "compromissos"
+      },
+      {
+        "conceito": "Generatividade",
+        "pergunta": "O que é generatividade? É preciso ter filhos para vivê-la?",
+        "esperadas": [
+          "Vontade de cuidar e deixar algo para quem vem depois",
+          "Não: vale também ensinar, criar obras, servir à comunidade"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir com produtividade no trabalho",
+            "correcao": "O centro é o cuidado com os outros, não a quantidade produzida."
+          }
+        ],
+        "palavra": "próximas gerações"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um personagem de filme ou livro que você conhece passa por qual desafio de Erikson? Justifique. Depois aplique a crítica de Carol Gilligan ou a dos estudos culturais.",
+      "esperadas": [
+        "Escolhe o desafio e dá sinais concretos da história",
+        "Mostra o papel das relações",
+        "Crítica: o modelo parte de homens ocidentais, ou supõe muitas opções de escolha"
+      ]
+    }
+  },
+  "memoria": {
+    "passos": [
+      {
+        "conceito": "Curva do esquecimento",
+        "pergunta": "O que a curva do esquecimento mostra, e o que muda essa curva?",
+        "esperadas": [
+          "Perdemos muito logo nos primeiros dias, e depois mais devagar",
+          "Rever na hora certa faz o esquecimento ficar mais lento"
+        ],
+        "erros": [
+          {
+            "erro": "Usar porcentagens exatas, como \"esquecemos 70% em um dia\", para tudo",
+            "correcao": "Ebbinghaus usou sílabas sem sentido; o ritmo varia com o material e com quem aprende."
+          }
+        ],
+        "palavra": "revisão"
+      },
+      {
+        "conceito": "Memória de trabalho",
+        "pergunta": "Por que estudar com o celular apitando atrapalha, mesmo que você \"nem olhe\"?",
+        "esperadas": [
+          "A memória de trabalho é limitada",
+          "A distração ocupa parte desse espaço",
+          "Sobra menos para aprender"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que dá para treinar fazer duas tarefas difíceis ao mesmo tempo",
+            "correcao": "Em geral alternamos entre elas, com perda."
+          }
+        ],
+        "palavra": "poucas coisas"
+      },
+      {
+        "conceito": "Efeito de testagem",
+        "pergunta": "Por que se testar funciona melhor do que reler?",
+        "esperadas": [
+          "O esforço de buscar a resposta fortalece a memória",
+          "Reler dá a impressão de saber sem exigir lembrar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que teste só serve para dar nota",
+            "correcao": "Testar-se é um jeito de aprender, mesmo quando se erra e depois confere."
+          }
+        ],
+        "palavra": "sem olhar"
+      },
+      {
+        "conceito": "Dificuldades desejáveis",
+        "pergunta": "O que são dificuldades desejáveis? Dê um exemplo.",
+        "esperadas": [
+          "Obstáculos que parecem atrapalhar, mas fazem lembrar mais depois",
+          "Exemplo: misturar tipos de exercício ou dar intervalos entre as revisões"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que quanto mais difícil, melhor",
+            "correcao": "Se a pessoa não consegue vencer a dificuldade, ela deixa de ajudar."
+          }
+        ],
+        "palavra": "espaçar"
+      },
+      {
+        "conceito": "Sono e consolidação",
+        "pergunta": "O que acontece com o que você estudou enquanto dorme?",
+        "esperadas": [
+          "O cérebro reorganiza as memórias do dia",
+          "Elas ficam mais firmes",
+          "Por isso virar a noite costuma render menos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que dá para aprender matéria nova ouvindo áudio dormindo",
+            "correcao": "O sono consolida o que foi estudado acordado."
+          }
+        ],
+        "palavra": "fixa"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Você tem 4 horas para estudar para uma prova daqui a 10 dias. Distribua esse tempo e justifique com pelo menos três ideias da aula.",
+      "esperadas": [
+        "Divide em sessões separadas",
+        "Testa-se sem olhar e mistura assuntos",
+        "Considera o sono e evita deixar tudo para a véspera"
+      ]
+    }
+  },
+  "motivacao": {
+    "passos": [
+      {
+        "conceito": "Motivação intrínseca e extrínseca",
+        "pergunta": "Qual é a diferença entre motivação intrínseca e extrínseca? A extrínseca é sempre ruim?",
+        "esperadas": [
+          "Intrínseca: a atividade em si atrai",
+          "Extrínseca: faz-se por algo de fora, como nota ou elogio",
+          "Não é sempre ruim: pode ajudar a começar tarefas chatas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só uma pode existir de cada vez",
+            "correcao": "As duas costumam aparecer juntas."
+          }
+        ],
+        "palavra": "interessa"
+      },
+      {
+        "conceito": "As três necessidades",
+        "pergunta": "Quais são as três necessidades da teoria da autodeterminação? Dê um exemplo para o estudo.",
+        "esperadas": [
+          "Poder escolher",
+          "Competência: sentir que avança",
+          "Vínculo: ter alguém por perto",
+          "Exemplo ligado a uma delas"
+        ],
+        "erros": [
+          {
+            "erro": "Confundir escolher com fazer tudo sozinho",
+            "correcao": "Dá para ter autonomia com apoio dos outros."
+          }
+        ],
+        "palavra": "autonomia"
+      },
+      {
+        "conceito": "Autoeficácia",
+        "pergunta": "O que faz a autoeficácia crescer, e em que ela difere da autoestima?",
+        "esperadas": [
+          "Cresce com experiências de sucesso, mesmo pequenas",
+          "É a crença de conseguir fazer uma certa tarefa",
+          "Autoestima é a avaliação geral de si"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que basta repetir \"eu consigo\"",
+            "correcao": "A fonte mais forte é conseguir de fato, passo a passo."
+          }
+        ],
+        "palavra": "específica"
+      },
+      {
+        "conceito": "Começar antes da vontade",
+        "pergunta": "Por que esperar a vontade costuma falhar, e o que fazer no lugar?",
+        "esperadas": [
+          "Muitas vezes ela aparece depois do início",
+          "Marcar um começo pequeno, com hora, lugar e tarefa definidos"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que adiar é sempre preguiça",
+            "correcao": "Pode ser tarefa vaga, medo de errar ou cansaço; um passo claro ajuda."
+          }
+        ],
+        "palavra": "quando e onde"
+      },
+      {
+        "conceito": "Garra",
+        "pergunta": "O que Angela Duckworth chama de garra, e que cuidado se deve ter com essa ideia?",
+        "esperadas": [
+          "Persistência e paixão por metas distantes",
+          "Cuidado: ela recebeu críticas, e contam também condições, rotina e sono"
+        ],
+        "erros": [
+          {
+            "erro": "Explicar todo sucesso ou fracasso pela garra",
+            "correcao": "Isso esconde diferenças de renda, escola e apoio."
+          }
+        ],
+        "palavra": "longo prazo"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Uma escola quer pagar R$ 10 por livro lido. O que pode dar certo, o que pode dar errado, e que alternativa você proporia?",
+      "esperadas": [
+        "Pode ajudar quem ainda não lê a começar",
+        "Pode reduzir o interesse de quem já gostava, quando o prêmio acabar",
+        "Alternativa com escolha de livros, conversa em grupo ou progresso visível"
+      ]
+    }
+  },
+  "estresse": {
+    "passos": [
+      {
+        "conceito": "Resposta de luta ou fuga",
+        "pergunta": "O que acontece no corpo na resposta de luta ou fuga, e para que ela serve?",
+        "esperadas": [
+          "O corpo libera hormônios, o coração e a respiração aceleram",
+          "Prepara para agir diante de uma ameaça"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que o coração disparado é sinal de que algo vai dar errado",
+            "correcao": "É preparação do corpo, comum antes de uma prova ou apresentação."
+          }
+        ],
+        "palavra": "adrenalina"
+      },
+      {
+        "conceito": "Estresse agudo e crônico",
+        "pergunta": "Quando o estresse ajuda e quando prejudica?",
+        "esperadas": [
+          "Curto: pode melhorar o desempenho",
+          "Por semanas ou meses: prejudica sono, memória, imunidade e humor"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que todo estresse faz mal",
+            "correcao": "O agudo faz parte da vida; o problema maior é o que não dá descanso."
+          }
+        ],
+        "palavra": "duração"
+      },
+      {
+        "conceito": "Avaliação",
+        "pergunta": "Por que a mesma prova é desafio para um e ameaça para outro, segundo Lazarus?",
+        "esperadas": [
+          "Depende de como a pessoa julga a situação",
+          "Há estresse quando a exigência parece maior do que se tem para enfrentá-la"
+        ],
+        "erros": [
+          {
+            "erro": "Concluir que o estresse é só imaginação",
+            "correcao": "A exigência e a falta de apoio podem ser bem reais."
+          }
+        ],
+        "palavra": "recursos"
+      },
+      {
+        "conceito": "Reinterpretar a ansiedade",
+        "pergunta": "O que é reinterpretar a ansiedade antes de uma prova?",
+        "esperadas": [
+          "Ler o corpo agitado como preparo para a tarefa",
+          "Em vez de tentar se acalmar à força ou ver um fracasso"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que funciona sempre e com todos",
+            "correcao": "É uma ajuda em momentos de desempenho, não um tratamento."
+          }
+        ],
+        "palavra": "energia"
+      },
+      {
+        "conceito": "Respiração lenta",
+        "pergunta": "Como usar a respiração lenta num momento de pico, e qual é o limite dela?",
+        "esperadas": [
+          "Expirar mais devagar do que se inspira, por um ou dois minutos",
+          "Ativa o sistema que acalma o corpo",
+          "Limite: não substitui ajuda se a ansiedade não passa"
+        ],
+        "erros": [
+          {
+            "erro": "Respirar fundo e rápido achando que é igual",
+            "correcao": "Isso pode aumentar o mal-estar; o que acalma é a expiração lenta."
+          }
+        ],
+        "palavra": "soltar o ar"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Um colega fica muito nervoso antes de simulados. Monte orientações para a véspera e para a hora da prova. Que sinais indicariam procurar um profissional?",
+      "esperadas": [
+        "Véspera: sono, pausas, não virar a noite",
+        "Na hora: respiração lenta ou reinterpretar a agitação",
+        "Procurar ajuda, como UBS ou CAPS, se for intensa, frequente e atrapalhar a vida por semanas"
+      ]
+    }
+  },
+  "saude-mental": {
+    "passos": [
+      {
+        "conceito": "Contínuo da saúde mental",
+        "pergunta": "Por que se diz que a saúde mental é um contínuo?",
+        "esperadas": [
+          "Não é tudo ou nada",
+          "Todos passam por momentos melhores e piores",
+          "Dá para cuidar dela sem ter um transtorno"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só quem tem diagnóstico precisa de cuidado",
+            "correcao": "Cuidar cedo vale para qualquer pessoa."
+          }
+        ],
+        "palavra": "fases"
+      },
+      {
+        "conceito": "Pensamentos automáticos",
+        "pergunta": "O que são pensamentos automáticos, e o que a terapia cognitiva faz com eles?",
+        "esperadas": [
+          "Aparecem rápido, sozinhos, e parecem verdade",
+          "Na terapia, a pessoa aprende a notar e testar se são verdadeiros"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que é trocar por pensamento positivo",
+            "correcao": "É buscar o pensamento mais realista, não o mais bonito."
+          }
+        ],
+        "palavra": "examinar"
+      },
+      {
+        "conceito": "Distorções cognitivas",
+        "pergunta": "Um amigo não respondeu e a pessoa pensa \"ele me odeia\". Que distorção é essa? Cite outra.",
+        "esperadas": [
+          "Ler pensamentos: supor o que o outro pensa sem evidência",
+          "Cita outra, como catastrofizar ou generalizar"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que toda ideia negativa é distorção",
+            "correcao": "Às vezes ela descreve um problema real, que precisa ser resolvido."
+          }
+        ],
+        "palavra": "tudo-ou-nada"
+      },
+      {
+        "conceito": "Depressão",
+        "pergunta": "O que diferencia depressão de uma tristeza comum?",
+        "esperadas": [
+          "Vai além da tristeza: perda de interesse, cansaço, mudança no sono e no apetite",
+          "Dura um bom tempo e atrapalha a vida"
+        ],
+        "erros": [
+          {
+            "erro": "Dizer que é frescura ou falta de vontade",
+            "correcao": "É um problema de saúde, que tem tratamento."
+          },
+          {
+            "erro": "Diagnosticar a si ou aos outros por vídeo",
+            "correcao": "Só uma avaliação profissional confirma."
+          }
+        ],
+        "palavra": "duas semanas"
+      },
+      {
+        "conceito": "Pedir ajuda",
+        "pergunta": "Que caminhos concretos existem para quem precisa de ajuda no Brasil?",
+        "esperadas": [
+          "Alguém de confiança",
+          "UBS ou CAPS, na rede pública",
+          "O telefone 188, gratuito e 24 horas"
+        ],
+        "erros": [
+          {
+            "erro": "Achar que só se liga em caso extremo",
+            "correcao": "O serviço é de escuta e atende quem precisa conversar."
+          }
+        ],
+        "palavra": "CVV"
+      }
+    ],
+    "pratica": {
+      "pergunta": "Num texto, uma personagem pensa \"errei esta questão, nunca vou passar\". Identifique a distorção, escreva um pensamento mais realista e diga por que só mudar pensamentos pode não bastar.",
+      "esperadas": [
+        "Generalização, catastrofização ou tudo-ou-nada",
+        "Pensamento realista, baseado em evidência, sem otimismo falso",
+        "Pobreza, violência e falta de apoio também causam sofrimento"
+      ]
+    }
+  }
+}
