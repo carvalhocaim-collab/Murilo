@@ -7,7 +7,7 @@ export const REVISAO = {
   data: 'dezembro de 2026',
   dataCurta: 'dez. 2026',
   oQue:
-    'Todas as frases com datas, números ou afirmações fortes nos 26 países, nos 85 marcos e nas 33 pessoas da história, 1.027 frases ao todo, foram lidas uma a uma e comparadas com obras de referência. As duvidosas foram conferidas em fontes específicas.',
+    'Todas as frases com datas, números ou afirmações fortes nos 26 países, nos 85 marcos e nas 33 pessoas da história, 1.027 frases ao todo, foram lidas uma a uma e comparadas com obras de referência. As duvidosas foram conferidas em fontes específicas. As aulas de História do Brasil de 1995 a 2026 e os momentos ligados a elas vieram depois. Nas aulas, cada fato da linha do tempo traz a sua própria fonte, com link.',
 };
 
 export type Correcao = { onde: string; antes: string; depois: string; fonte: string };

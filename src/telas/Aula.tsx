@@ -5,6 +5,7 @@ import { EsquemasDaAula } from '../componentes/Esquema';
 import { esquemas } from '../conteudo/esquemas';
 import { Capitulos, Partes } from '../componentes/Dividir';
 import { LinhaDaArea, MapaAula, PalpitesComparados, PorQue, PreTeste } from '../componentes/Aprender';
+import { AntesEDepois, AvisoConferido, LeiturasEmDisputa, LinhaDosFatos, VerTambem } from '../componentes/HistoriaRecente';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
@@ -93,7 +94,8 @@ function era(n: number) {
   if (n < 1450) return 'Idade Média';
   if (n < 1800) return 'Modernidade';
   if (n < 1900) return 'Século XIX';
-  return 'Século XX';
+  if (n < 2001) return 'Século XX';
+  return 'Século XXI';
 }
 
 function ItemLinha({ a, mostrarArea = false }: { a: Aula; mostrarArea?: boolean }) {
@@ -139,7 +141,11 @@ export function AulaTela({ id }: { id: string }) {
         <h1>{a.nome}</h1>
         <p className="subtitulo">{a.datas}</p>
       </header>
-      <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      {a.conferido ? (
+        <AvisoConferido conferido={a.conferido} />
+      ) : (
+        <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
+      )}
       {a.guiada && (
         <a className="ensinar-coruja guiada-entrada" href={`#/guiada/${a.id}`}>
           <Coruja tamanho={28} />
@@ -198,6 +204,8 @@ export function AulaTela({ id }: { id: string }) {
           )}
 
 </> },
+        ...(a.comparacao ? [{ id: 'comparar', nome: 'Antes e depois', conteudo: <AntesEDepois aula={a} linhas={a.comparacao} /> }] : []),
+        ...(a.linha ? [{ id: 'fatos', nome: 'Fatos', conteudo: <LinhaDosFatos aula={a} fatos={a.linha} /> }] : []),
         { id: 'ideias', nome: 'Ideias', conteudo: <>
           <section aria-labelledby="ideias">
             <h2 id="ideias" className="titulo-secao">Ideias centrais</h2>
@@ -237,6 +245,7 @@ export function AulaTela({ id }: { id: string }) {
           </section>
 
 </> },
+        ...(a.leituras ? [{ id: 'leituras', nome: 'Leituras', conteudo: <LeiturasEmDisputa aula={a} leituras={a.leituras} /> }] : []),
         { id: 'criticas', nome: a.tema ? 'Debates' : 'Críticas', conteudo: <>
           <section aria-labelledby="criticas">
             <h2 id="criticas" className="titulo-secao">{a.tema ? "Debates e cuidados" : "Críticas que recebeu"}</h2>
@@ -255,6 +264,7 @@ export function AulaTela({ id }: { id: string }) {
               {area && <a href={`#/biblioteca/${area.id}`}>Ver a escada de leituras</a>}
             </p>
           </section>
+          {a.ver && <VerTambem links={a.ver} />}
 
 </> },
         { id: 'lembrar', nome: 'Lembrar', conteudo: <>

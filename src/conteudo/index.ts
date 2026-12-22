@@ -50,6 +50,13 @@ export const modulos = dados.modulos as Modulo[];
 export const cartoes = dados.cartoes as CartaoConteudo[];
 export const bibliografia = dados.bibliografia as Bloco[];
 
+/** Partes extras das aulas de história recente, que precisam de fonte com link em cada fato. */
+export type Fonte = { id: string; nome: string; url: string };
+export type FatoDatado = { data: string; titulo: string; texto: string; fontes: string[] };
+/** Uma pergunta em disputa, com leituras de linhas diferentes. "limite" é o que pesa contra cada uma. */
+export type Leituras = { pergunta: string; itens: { nome: string; quem: string; texto: string; limite: string; fontes: string[] }[] };
+export type Comparacao = { tema: string; antes: string; quandoAntes: string; depois: string; quandoDepois: string; fontes: string[] };
+
 export type Aula = {
   id: string;
   area: string;
@@ -72,6 +79,14 @@ export type Aula = {
   cartoes: CartaoConteudo[];
   /** roteiro da aula guiada pela Coruja (por enquanto, só nas aulas de Filosofia) */
   guiada?: Guiada;
+  /** dia em que os fatos foram conferidos (só nas aulas de história recente) */
+  conferido?: string;
+  linha?: FatoDatado[];
+  comparacao?: Comparacao[];
+  leituras?: Leituras[];
+  /** outras páginas do app que aprofundam o assunto */
+  ver?: { texto: string; rota: string }[];
+  fontes?: Fonte[];
 };
 
 /** Um passo da aula guiada: um conceito, a pergunta de verificação e o que a Coruja usa para corrigir. */
@@ -175,7 +190,7 @@ export type TemaBrasil = {
   recente?: { texto: string; fonte: string };
   ligacoes: { aulas: string[]; temas: string[] };
   cartoes: CartaoConteudo[];
-  fontes: { id: string; nome: string; url: string }[];
+  fontes: Fonte[];
 };
 export const temasBrasil = dadosBrasil as TemaBrasil[];
 export const temaBrasilPorId = new Map(temasBrasil.map((t) => [t.id, t]));
