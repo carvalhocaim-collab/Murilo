@@ -22,6 +22,7 @@ import {
 } from '../dados/aulaGuiada';
 import { explicarErro, iaDoClaude, lerChave, perguntarCoruja, salvarChave, type Mensagem } from '../dados/coruja';
 import { useEstado } from '../dados/estado';
+import { areaPorId } from '../conteudo/biblioteca';
 import { ConfigurarCoruja, TextoCoruja } from './CorujaTela';
 import { NaoEncontrado } from './Modulo';
 
@@ -240,7 +241,7 @@ function Guiada({ aula: a }: { aula: Aula }) {
       <header className="cabeca-pagina coruja-cabeca">
         <Coruja tamanho={54} />
         <div>
-          <span className="sobretitulo">Aula guiada · Filosofia</span>
+          <span className="sobretitulo">Aula guiada · {areaPorId.get(a.area)?.nome ?? a.area}</span>
           <h1>{a.nome}</h1>
           <p className="subtitulo">{a.pergunta}</p>
         </div>
