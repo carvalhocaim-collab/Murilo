@@ -1,3 +1,4 @@
+import { Capitulos, Partes } from '../componentes/Dividir';
 import { useState } from 'react';
 import { areaPorId, areas, comecarSemana, dialogos, introBiblioteca, livroPorId, planoAnual, type Livro } from '../conteudo/biblioteca';
 import { NIVEIS } from '../conteudo';
@@ -5,8 +6,8 @@ import { Escrita } from '../componentes/Escrita';
 import type { EstadoLeitura } from '../dados/db';
 import { useEstado } from '../dados/estado';
 import { NaoEncontrado } from './Modulo';
-import { aulas, marcos, paises, pessoas } from '../conteudo';
-import { aulaSugerida, aulasDaArea, AulasDaFicha } from './Aula';
+import { aulas } from '../conteudo';
+import { aulasDaArea, AulasDaFicha } from './Aula';
 import { Templo } from '../componentes/Templo';
 import { Capa, Retrato, retratoDaFicha } from '../componentes/Imagens';
 import { COMO_SUBIR, ESCRITA_AUTORIA, ESCRITA_CRITICA, aulasDe, degrauAtual, escadaDaArea, moduloDaArea } from '../dados/escada';
@@ -18,11 +19,6 @@ export function useEscadaDaArea(area: string) {
     estados,
     temTexto: (m, t, i = 0) => versoes(m, t, i).some((v) => v.texto.trim().length > 0),
   });
-}
-
-function GrauDaArea({ area }: { area: string }) {
-  const n = degrauAtual(useEscadaDaArea(area));
-  return <span className="nota-lateral">Escada: {n === 0 ? 'começando' : `degrau ${n} de 5 · ${NIVEIS[n - 1].nome}`}</span>;
 }
 
 export function EscadaArea({ area, nome }: { area: string; nome: string }) {
@@ -155,8 +151,7 @@ function LinhaLivro({ l }: { l: Livro }) {
 }
 
 export function Biblioteca() {
-  const { leituras, estados } = useEstado();
-  const sugestao = aulaSugerida((id) => estados.has(id));
+  const { leituras } = useEstado();
   const [aba, setAba] = useState<'areas' | 'plano' | 'dialogos' | 'como'>('areas');
   const lendo = [...leituras.values()].filter((l) => l.estado === 'lendo').map((l) => livroPorId.get(l.id)).filter(Boolean);
   return (
@@ -169,7 +164,7 @@ export function Biblioteca() {
 
       <nav className="filtro-areas abas-biblioteca" aria-label="Partes da Biblioteca">
         {([
-          ['areas', 'Áreas e aulas'],
+          ['areas', 'Livros por área'],
           ['plano', 'Plano de 12 meses'],
           ['dialogos', 'Diálogos do Rascunho'],
           ['como', 'Como usar'],
@@ -182,15 +177,6 @@ export function Biblioteca() {
 
       {aba === 'areas' && (
         <>
-      {sugestao && (
-        <a className="painel painel-escuro aula-sugerida" href={`#/aula/${sugestao.aula.id}`}>
-          <span className="sobretitulo">
-            {sugestao.continuar ? 'Continuar a aula' : 'Próxima aula'} · {areaPorId.get(sugestao.aula.area)?.nome}
-          </span>
-          <strong className="titulo-modulo pequeno">{sugestao.aula.nome}</strong>
-          <span className="marco-pergunta">{sugestao.aula.pergunta}</span>
-        </a>
-      )}
       {lendo.length > 0 && (
         <section className="painel painel-faixa">
           <span className="sobretitulo">Lendo agora</span>
@@ -213,21 +199,6 @@ export function Biblioteca() {
           argumento passo a passo e as críticas. Os cartões entram nas revisões.
         </span>
       </a>
-      <a className="painel painel-faixa destaque-aulas" href="#/marcos">
-        <span className="sobretitulo">Momentos que marcaram</span>
-        <strong className="titulo-modulo pequeno">A história em {marcos.length} momentos</strong>
-        <span>Fatos e datas que mudaram cada área, ligados aos países, aos pensadores e às outras matérias.</span>
-      </a>
-      <a className="painel painel-faixa destaque-aulas" href="#/mundo">
-        <span className="sobretitulo">Mundo</span>
-        <strong className="titulo-modulo pequeno">Mapa do mundo</strong>
-        <span>Toque num país e leia a história dele: {paises.length} países, e por que cada um importa.</span>
-      </a>
-      <a className="painel painel-faixa destaque-aulas" href="#/personagens">
-        <span className="sobretitulo">Sub-histórias</span>
-        <strong className="titulo-modulo pequeno">Pessoas que mudaram a história</strong>
-        <span>{pessoas.length} vidas por trás dos grandes momentos: quem liderou, quem resistiu, quem foi esquecido.</span>
-      </a>
       </div>
 
       <ul className="grade-areas">
@@ -241,7 +212,6 @@ export function Biblioteca() {
                 <span className="nota-lateral">
                   {a.pensadores.length} fichas de pensadores · {a.leituras.length} livros · {lidos} lidos
                 </span>
-                <GrauDaArea area={a.id} />
               </a>
             </li>
           );
@@ -310,41 +280,26 @@ export function AreaBiblioteca({ id }: { id: string }) {
       </header>
 
       {aulasDaArea(a.id).length > 0 && (
-        <a className="painel painel-faixa destaque-aulas" href={`#/aulas/${a.id}`}>
-          <span className="sobretitulo">Aulas dos pensadores · {aulasDaArea(a.id).length} aulas</span>
-          <strong className="titulo-modulo pequeno">Linha do tempo {a.nome.endsWith('s') ? 'das' : 'da'} {a.nome}</strong>
-          <span>Comece por aqui: uma aula por pensador, em ordem histórica, com cartões para lembrar.</span>
-        </a>
+        <p>Vai começar? Faça primeiro as <a href={`#/materia/${a.id}`}>aulas de {a.nome}</a>: elas deixam os livros mais fáceis.</p>
       )}
 
-      {marcos.some((m) => m.areas.includes(a.id)) && (
-        <a className="painel destaque-aulas" href={`#/marcos/${a.id}`}>
-          <span className="sobretitulo">Momentos que marcaram</span>
-          <strong className="titulo-modulo pequeno">
-            A história {a.nome.endsWith('s') ? 'das' : 'da'} {a.nome} em {marcos.filter((m) => m.areas.includes(a.id)).length} momentos
-          </strong>
-        </a>
-      )}
-
-      <EscadaArea area={a.id} nome={a.nome} />
-
+      <Partes chave={`biblioteca:${a.id}`} rotulo={`Partes de ${a.nome}`} partes={[
+        { id: 'livros', nome: 'Livros', conteudo: <>
       <section aria-labelledby="escada">
         <h2 id="escada" className="titulo-secao">Escada de leituras</h2>
         <p className="nota-lateral">Do mais fácil ao mais difícil. Comece pelo nível 1: ele dá o vocabulário para todo o resto.</p>
-        {[1, 2, 3, 4, 5].map((n) => {
-          const livros = a.leituras.filter((l) => l.nivel === n);
-          if (!livros.length) return null;
-          return (
-            <div key={n} className="degrau">
-              <h3>
-                <span className="degrau-num">{n}</span> {NIVEIS[n - 1].nome}
-              </h3>
-              <ul className="livros">{livros.map((l) => <LinhaLivro key={l.id} l={l} />)}</ul>
-            </div>
-          );
-        })}
+        <Capitulos
+          itens={[1, 2, 3, 4, 5].flatMap((n) => {
+            const livros = a.leituras.filter((l) => l.nivel === n);
+            return livros.length
+              ? [{ id: `n${n}`, titulo: `Nível ${n} · ${NIVEIS[n - 1].nome}`, sobre: `${livros.length} ${livros.length === 1 ? 'livro' : 'livros'}`, conteudo: <ul className="livros">{livros.map((l) => <LinhaLivro key={l.id} l={l} />)}</ul> }]
+              : [];
+          })}
+        />
       </section>
 
+</> },
+        { id: 'pensadores', nome: 'Pensadores', conteudo: <>
       <section aria-labelledby="pensadores">
         <h2 id="pensadores" className="titulo-secao">Pensadores de referência</h2>
         <p className="nota-lateral">Leia a ficha antes de um clássico: saber quando e contra quem o autor escrevia muda a leitura.</p>
@@ -373,11 +328,15 @@ export function AreaBiblioteca({ id }: { id: string }) {
         ))}
       </section>
 
+</> },
+        { id: 'criticas', nome: 'Críticas', conteudo: <>
       <section className="painel" aria-labelledby="criticas">
         <h2 id="criticas" className="titulo-secao">Críticas para conhecer junto</h2>
         <ul className="lista">{a.criticas.map((c, i) => <li key={i}>{c}</li>)}</ul>
         {a.fontes && <p className="nota-lateral">{a.fontes}</p>}
       </section>
+</> },
+      ]} />
     </div>
   );
 }

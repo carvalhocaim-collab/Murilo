@@ -10,9 +10,12 @@ import { dividir, JOGO_HTML, ORIGINAIS } from '../conteudo/rascunhoTextos';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
 import { NaoEncontrado } from './Modulo';
+import { Trilha } from './Trilha';
+import { moduloAtual } from '../dados/srs';
 
 const ABAS = [
   { id: '', nome: 'Visão geral' },
+  { id: 'templo', nome: 'Templo' },
   { id: 'versoes', nome: 'Versões' },
   { id: 'ler', nome: 'Ler' },
   { id: 'conceitos', nome: 'Conceitos' },
@@ -26,6 +29,7 @@ export function Rascunho({ partes }: { partes: string[] }) {
   let tela;
   switch (aba) {
     case '': tela = <VisaoGeral />; break;
+    case 'templo': tela = <Trilha />; break;
     case 'versoes': tela = <Versoes />; break;
     case 'ler': tela = a ? <Leitura id={a as IdTexto} parte={Number(b ?? 0)} key={`${a}/${b}`} /> : <Textos />; break;
     case 'conceitos': tela = <Conceitos />; break;
@@ -75,12 +79,21 @@ function VisaoGeral() {
   const decisoes = useDecisoes();
   const pendentes = CONCEITOS.filter((x) => pendente(x, decisoes.get(x.id)?.decisao ?? null)).length;
   const aprovados = [...decisoes.values()].filter((d) => d.decisao.situacao === 'aprovado').length;
-  const respondidas = useEstado().escritas.filter((e) => e.modulo.startsWith('rascunho:critica:') && e.texto.trim());
+  const { escritas, estados, exerciciosFeitos } = useEstado();
+  const modulo = moduloAtual(estados, exerciciosFeitos);
+  const respondidas = escritas.filter((e) => e.modulo.startsWith('rascunho:critica:') && e.texto.trim());
   const criticasRespondidas = new Set(respondidas.map((e) => e.modulo)).size;
 
   return (
     <>
       <blockquote className="frase-guia">“{FRASE_GUIA}”</blockquote>
+
+      <p className="acoes">
+        <a className="botao botao-grande" href={`#/estudar/${modulo.id}`}>
+          Lição do módulo {modulo.numero}
+          <span className="botao-detalhe">{modulo.titulo}</span>
+        </a>
+      </p>
 
       <section className="imagens-rascunho" aria-label="As três imagens centrais">
         <div className="painel">
@@ -105,31 +118,21 @@ function VisaoGeral() {
           <li><strong>{aprovados}</strong> ideias que você aprovou</li>
           <li><strong>{criticasRespondidas}/{CRITICAS.length}</strong> críticas respondidas</li>
         </ul>
-        <p>
-          <a className="botao" href="#/rascunho/conceitos">Decidir as ideias pendentes</a>{' '}
+        <p className="acoes">
+          <a className="botao" href="#/rascunho/conceitos">Decidir as ideias pendentes</a>
           <a className="botao-secundario" href="#/rascunho/criticas">Enfrentar uma crítica</a>
         </p>
       </section>
 
-      <section className="painel">
-        <h2 className="sobretitulo">Como esta área cuida das suas ideias</h2>
+      <details className="ficha">
+        <summary>Como esta área cuida das suas ideias</summary>
         <ul className="lista">
           <li>Os textos originais aparecem como você os escreveu. O app nunca os altera.</li>
           <li>Cada ideia mostra de quem ela é: <strong>formulação sua</strong>, da versão 0.4, ou <strong>proposta do assistente</strong> ainda não aprovada.</li>
           <li>Suas decisões e respostas ficam guardadas com data, e nada é apagado: dá para ver como seu pensamento mudou.</li>
           <li>As críticas são objeções reais de outros autores. Servem para testar a filosofia, não para concordar com ela.</li>
         </ul>
-      </section>
-
-      <section className="painel">
-        <h2 className="sobretitulo">Por onde seguir</h2>
-        <ul className="atalhos-rascunho">
-          <li><a href="#/rascunho/versoes"><strong>Versões</strong><span>Da 0.4 à 0.5, o que mudou e as ideias de cada uma.</span></a></li>
-          <li><a href="#/rascunho/ler"><strong>Ler</strong><span>O documento geral, o Livro, os Salmos, o conto e o jogo.</span></a></li>
-          <li><a href="#/rascunho/conexoes"><strong>Conexões</strong><span>Onde a filosofia encontra Sartre, Freire, Sêneca, Bourdieu e outros.</span></a></li>
-          <li><a href="#/rascunho/caderno"><strong>Meu caderno</strong><span>Formulações novas e o que você quer mudar na 0.6.</span></a></li>
-        </ul>
-      </section>
+      </details>
     </>
   );
 }

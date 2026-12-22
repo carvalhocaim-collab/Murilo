@@ -1,3 +1,4 @@
+import { Capitulos, Partes } from '../componentes/Dividir';
 import { useEffect, useRef, useState } from 'react';
 import { Escrita } from '../componentes/Escrita';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
@@ -99,6 +100,8 @@ function Tema({ t }: { t: TemaBrasil }) {
         <p className="aviso" role="status">Estes números já têm alguns meses. Abra as fontes para ver se saiu um dado mais novo.</p>
       )}
 
+      <Partes seguir chave={`brasil:${t.id}`} rotulo="Passos do tema" partes={[
+        { id: 'numeros', nome: 'Números', conteudo: <>
       <section className="painel painel-faixa">
         <span className="sobretitulo">Antes de ler</span>
         <p className="pergunta-grande">{t.pergunta}</p>
@@ -123,6 +126,8 @@ function Tema({ t }: { t: TemaBrasil }) {
         </div>
       </section>
 
+</> },
+        { id: 'causas', nome: 'Causas', conteudo: <>
       <section aria-labelledby="t-causas">
         <h2 id="t-causas" className="titulo-secao">Por que acontece</h2>
         <ul className="causas-brasil">
@@ -137,6 +142,8 @@ function Tema({ t }: { t: TemaBrasil }) {
         </ul>
       </section>
 
+</> },
+        { id: 'solucoes', nome: 'Soluções', conteudo: <>
       <section aria-labelledby="t-solucoes">
         <h2 id="t-solucoes" className="titulo-secao">Soluções em disputa</h2>
         <p className="nota-lateral">O selo diz o quanto as pesquisas apoiam que a medida funciona. Ele não diz se ela é justa.</p>
@@ -146,10 +153,12 @@ function Tema({ t }: { t: TemaBrasil }) {
             <Fontes t={t} ids={[t.recente.fonte]} />
           </div>
         )}
-        <div className="solucoes-brasil">
-          {t.solucoes.map((s) => (
-            <article key={s.nome} className="painel">
-              <h3>{s.nome}</h3>
+        <Capitulos
+          itens={t.solucoes.map((s) => ({
+            id: s.nome,
+            titulo: s.nome,
+            conteudo: (
+              <div className="solucao-brasil">
               <p><Selo selo={s.selo} /></p>
               <p className="texto-leitura">{s.ideia}</p>
               <dl>
@@ -159,12 +168,15 @@ function Tema({ t }: { t: TemaBrasil }) {
                 <div><dt>Limites e críticas</dt><dd>{s.critica}</dd></div>
               </dl>
               <Fontes t={t} ids={s.fontes} />
-            </article>
-          ))}
-        </div>
+              </div>
+            ),
+          }))}
+        />
         <LegendaSelos />
       </section>
 
+</> },
+        { id: 'vez', nome: 'Sua vez', conteudo: <>
       <SuaVez t={t} />
 
       {antes && (
@@ -174,6 +186,8 @@ function Tema({ t }: { t: TemaBrasil }) {
         </div>
       )}
 
+</> },
+        { id: 'lembrar', nome: 'Lembrar', conteudo: <>
       <section aria-labelledby="t-cartoes-brasil">
         <h2 id="t-cartoes-brasil" className="titulo-secao">Lembrar sem olhar</h2>
         <SessaoCartoes id="t-cartoes-brasil" cartoes={t.cartoes} rotuloBotao="Estudar os cartões deste tema" />
@@ -192,6 +206,8 @@ function Tema({ t }: { t: TemaBrasil }) {
         <PerguntarCoruja tipo="brasil" id={t.id} texto="Tirar dúvidas deste tema com a Coruja" />
         <PerguntarCoruja tipo="brasil" id={`${t.id}/debater`} texto="Debater este tema com a Coruja" />
       </section>
+</> },
+      ]} />
     </div>
   );
 }
