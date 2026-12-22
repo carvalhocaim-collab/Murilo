@@ -158,7 +158,7 @@ export function topo(k: Medidas, v: Visual): Peca {
     }
     return d;
   };
-  return { forma, caixa: caixaTopo(k, e.barra - 2, e.larg), passo: 0.68 };
+  return { forma, caixa: caixaTopo(k, longa ? 78 : e.barra - 2, e.larg), passo: 0.68 };
 }
 
 export function sobre(k: Medidas, v: Visual): Peca | null {
@@ -214,7 +214,7 @@ export function sobre(k: Medidas, v: Visual): Peca | null {
     }
     return d;
   };
-  return { forma, caixa: caixaTopo(k, e.barra - 2, e.larg + 1), passo: 0.68 };
+  return { forma, caixa: caixaTopo(k, Math.min(longa ? 78 : 99, e.barra - 2), e.larg + 1), passo: 0.68 };
 }
 
 export function baixo(k: Medidas, v: Visual): Peca {

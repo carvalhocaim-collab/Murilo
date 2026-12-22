@@ -26,11 +26,14 @@ export function tecido(tipo: string, cor: string) {
         diffuseColor.rgb *= 1. - ${t.tom.toFixed(3)} * (.5 - .5 * trama(vTrama)) * some
           - .05 * (.5 + .5 * sin(vTrama.x*.31 + 2.*sin(vTrama.y*.17)) * sin(vTrama.y*.23 + vTrama.z*.3));`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+        // a malha é fechada: um triângulo virado é só uma lasca, e não o avesso
+        normal *= faceDirection;
         { vec3 dx = dFdx(-vViewPosition), dy = dFdy(-vViewPosition);
           float h = trama(vTrama) * ${t.forca.toFixed(3)} * some * .12;
           vec3 r1 = cross(dy, normal), r2 = cross(normal, dx);
           float det = dot(dx, r1);
-          normal = normalize(abs(det) * normal - sign(det) * (dFdx(h) * r1 + dFdy(h) * r2)); }`);
+          vec3 torto = abs(det) * normal - sign(det) * (dFdx(h) * r1 + dFdy(h) * r2);
+          if (dot(torto, torto) > 1e-10) normal = normalize(torto); }`);
   };
   m.customProgramCacheKey = () => `tecido-${tipo}`;
   return m;

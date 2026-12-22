@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { estilosPara } from '../src/personagem/estilos';
-import { corpo, medidas } from '../src/personagem/corpo';
+import { baixo, corpo, medidas, sobre, topo } from '../src/personagem/corpo';
 import { elipsoide, malhar } from '../src/personagem/malha';
-import { PERSONAGEM_NEUTRO, TRACOS_NEUTROS, VISUAL_NEUTRO, escreverPersonagem, lerPersonagem, normalizar } from '../src/personagem/tipos';
+import { BAIXOS, PERSONAGEM_NEUTRO, SOBRES, TOPOS, TRACOS_NEUTROS, VISUAL_NEUTRO, escreverPersonagem, lerPersonagem, normalizar } from '../src/personagem/tipos';
 
 describe('personagem', () => {
   it('guarda e abre o mesmo personagem', () => {
@@ -62,4 +62,14 @@ describe('malha', () => {
       expect(abertas(g.getIndex()!.array)).toBe(0);
     }
   });
+
+  it('as roupas também saem fechadas', () => {
+    const k = medidas({ porte: 0.8, musculo: 0.8 });
+    const pecas = [
+      ...Object.keys(TOPOS).map((x) => topo(k, { ...VISUAL_NEUTRO, topo: x as keyof typeof TOPOS })),
+      ...Object.keys(SOBRES).map((x) => sobre(k, { ...VISUAL_NEUTRO, sobre: x as keyof typeof SOBRES })),
+      ...Object.keys(BAIXOS).map((x) => baixo(k, { ...VISUAL_NEUTRO, baixo: x as keyof typeof BAIXOS })),
+    ];
+    for (const p of pecas) if (p) expect(abertas(malhar(p.forma, p.caixa, 1.1).getIndex()!.array)).toBe(0);
+  }, 30000);
 });

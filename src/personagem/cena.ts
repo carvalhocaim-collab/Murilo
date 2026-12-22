@@ -27,7 +27,7 @@ function soltar(o: THREE.Object3D) {
 export class Cena {
   private r: THREE.WebGLRenderer;
   private cena = new THREE.Scene();
-  private camera = new THREE.PerspectiveCamera(28, 1, 10, 1500);
+  private camera = new THREE.PerspectiveCamera(28, 1, 25, 1500);
   private giro: OrbitControls;
   private tudo = new THREE.Group();
   private cabeca = new THREE.Group();
