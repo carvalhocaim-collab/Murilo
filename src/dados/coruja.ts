@@ -7,6 +7,7 @@ import {
   questaoEnemPorId,
   temaBrasilPorId,
   temaEnemPorId,
+  type Aula,
 } from '../conteudo';
 import { textoDoTema } from './brasil';
 import { contextoDireito } from './direitos';
@@ -95,7 +96,7 @@ const SEM_PARTIDO =
   'Em temas políticos, não tome partido nem diga em quem votar: apresente os melhores argumentos de cada lado e diga o que as evidências mostram.';
 
 /** Fatos e leituras das aulas de história recente, com a regra de não tomar partido. */
-function historiaRecente(a: Aula): string {
+export function historiaRecente(a: Aula): string {
   if (!a.linha && !a.leituras) return '';
   const fatos = (a.linha ?? []).map((f) => `${f.data}: ${f.titulo}. ${f.texto}`).join('\n');
   const leituras = (a.leituras ?? [])

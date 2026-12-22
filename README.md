@@ -54,6 +54,7 @@ O workflow `android.yml` gera o APK e, na `main`, publica em Releases. Para o An
 - `conteudo/guia-de-pensadores.md`: o “Guia de pensadores e leituras por nível”.
 - `conteudo/perguntas-criticas-e-tensoes.json`: as perguntas dos cartões dos níveis 3 e 4, escritas a partir da trilha. **Ainda a revisar.**
 - `conteudo/aulas/`, `conteudo/paises/`, `conteudo/paises-detalhe/`, `conteudo/marcos/`, `conteudo/pessoas/` e `conteudo/enem/`: aulas, países (resumo e detalhes) e momentos históricos, em JSON. **Ainda a revisar.**
+- `conteudo/aulas/historia/14` a `21`: História do Brasil de 1995 a 2026. Têm campos extras (`linha`, `leituras`, `comparacao`, `fontes`, `conferido`), e `gerar-aulas.mjs` recusa fato ou leitura sem fonte com link. Os fatos foram pesquisados até 22/12/2026 e envelhecem.
 - `conteudo/esquemas/`: os esquemas visuais das aulas, um arquivo por área, com a aula como chave. Os tipos (fluxo, ciclo, camadas, linha, eixo, rede, comparar, quadro e desenho) estão em `src/componentes/Esquema.tsx`. O app lê esses arquivos direto, sem gerar nada; `tests/esquemas.test.ts` confere se cada esquema pertence a uma aula e está completo. Aula nova sem esquema funciona normalmente. **Ainda a revisar.**
 - `npm run conteudo` gera `src/conteudo/trilha.json`, `biblioteca.json`, `aulas.json`, `mundo.json` e `enem.json` a partir desses arquivos. Para mudar um texto, edite o `.md` ou o `.json` e rode o comando.
 

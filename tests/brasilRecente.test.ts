@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { aulaPorId, aulas, marcos, paisPorId, temaBrasilPorId } from '../src/conteudo';
+import { sistemaGuiada } from '../src/dados/aulaGuiada';
 import { descreverContexto } from '../src/dados/coruja';
 
 const recentes = aulas.filter((a) => a.conferido);
@@ -52,6 +53,7 @@ describe('História do Brasil de 1995 até hoje', () => {
       expect(texto).toContain(a.leituras![0].itens[0].nome);
       expect(texto).toContain('não tome partido nem diga em quem votar');
     }
+    for (const a of recentes) expect(sistemaGuiada(a), a.id).toContain('não tome partido');
     expect(descreverContexto('aula', 'era-vargas')!.texto).not.toContain('não tome partido');
   });
 });
