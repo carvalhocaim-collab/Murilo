@@ -37,15 +37,11 @@ import { CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
 import { Revisoes } from './telas/Revisoes';
 import { Fontes } from './telas/Fontes';
 import { RedacaoInicio, RedacaoTela } from './telas/Redacao';
-import { Trilha } from './telas/Trilha';
 
 const ICONES: Record<string, ReactNode> = {
   inicio: <path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" />,
-  templo: <path d="M3 9 12 4l9 5H3zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18" />,
   materias: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
-  estudar: <path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" />,
   revisoes: <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" />,
-  metodo: <path d="M6 4h10l3 3v13H6zM9 10h7M9 14h7M9 18h4" />,
   mundo: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.6 3.5 5.6 3.5 9s-1 6.4-3.5 9c-2.5-2.6-3.5-5.6-3.5-9s1-6.4 3.5-9z" />,
   linguas: <path d="M4 5h16v11H10l-5 4v-4H4zM9 13l3-6 3 6M10 11h4" />,
   brasil: <path d="M12 4 22 12 12 20 2 12zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />,
@@ -57,7 +53,6 @@ const ICONES: Record<string, ReactNode> = {
   coruja: <path d="M5 5l3 3h8l3-3v9a7 7 0 0 1-14 0zM9.5 12.5h.01M14.5 12.5h.01M11 16l1 1.5 1-1.5" />,
   ajustes: <path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4" />,
   mais: <path d="M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z" />,
-  capacidades: <path d="M4 19h16M6 16l4-5 3 3 5-7M15 7h3v3" />,
 };
 
 function Icone({ nome }: { nome: string }) {
@@ -94,11 +89,16 @@ export function App() {
       ativa = 'inicio';
       break;
     case 'templo':
-      tela = <Trilha />;
+      tela = (
+        <Suspense fallback={<div className="carregando" role="status">Abrindo o Templo…</div>}>
+          <Rascunho partes={['rascunho', 'templo']} />
+        </Suspense>
+      );
+      ativa = 'rascunho';
       break;
     case 'modulo':
       tela = <Modulo id={arg} key={arg} />;
-      ativa = 'templo';
+      ativa = 'rascunho';
       break;
     case 'estudar':
       tela = <Licao id={arg ?? atual.id} key={arg ?? atual.id} />;
@@ -108,6 +108,16 @@ export function App() {
       tela = <MateriasTela />;
       break;
     case 'materia':
+      // A matéria Filosofia do Rascunho mora na área dela, em vez de ter uma segunda página.
+      if (arg === 'rascunho') {
+        tela = (
+          <Suspense fallback={<div className="carregando" role="status">Abrindo a Filosofia do Rascunho…</div>}>
+            <Rascunho partes={['rascunho']} />
+          </Suspense>
+        );
+        ativa = 'rascunho';
+        break;
+      }
       tela = <MateriaTela id={arg} key={arg} />;
       ativa = 'materias';
       break;
@@ -201,7 +211,8 @@ export function App() {
       ativa = 'mundo';
       break;
     case 'marcos':
-      tela = <Marcos area={arg} key={arg ?? 'todas'} />;
+      // #/marcos/m/<id> abre a lista já no momento pedido.
+      tela = arg === 'm' ? <Marcos momento={partes[2]} key={`m-${partes[2]}`} /> : <Marcos area={arg} key={arg ?? 'todas'} />;
       ativa = 'mundo';
       break;
     case 'capacidades':
@@ -209,6 +220,7 @@ export function App() {
         : arg === 'hoje' ? <TreinoDoDia key="hoje" />
         : partes[2] === 'teste' ? <TesteCapacidade area={arg} key={`${arg}-teste`} />
           : <HabilidadeTela area={arg} habilidade={partes[2]} key={`${arg}-${partes[2]}`} />;
+      ativa = 'materias';
       break;
     case 'relacoes':
       tela =
@@ -258,6 +270,7 @@ export function App() {
       break;
     case 'metodo':
       tela = <Metodo />;
+      ativa = 'ajustes';
       break;
     case 'ajustes':
       tela = <Ajustes />;
@@ -266,25 +279,22 @@ export function App() {
       tela = <NaoEncontrado />;
   }
 
-  // Principais: sempre à vista. Os outros ficam em "Mais" (gaveta no celular, lista no computador).
+  // Principais: sempre à vista. Os outros ficam em "Mais", em três grupos (gaveta no celular, lista no computador).
+  // Templo, Método, Capacidades e as partes da Coruja não têm item próprio: abrem de dentro da área a que pertencem.
   const itens: ItemMenu[] = [
     { id: 'inicio', rotulo: 'Início', href: '#/', principal: true },
     { id: 'materias', rotulo: 'Matérias', href: '#/materias', principal: true },
     { id: 'revisoes', rotulo: 'Revisões', href: '#/revisoes', contador: vencidas, principal: true },
     { id: 'enem', rotulo: 'ENEM', href: '#/enem', principal: true },
-    { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', computador: true },
-    { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca', computador: true },
-    { id: 'templo', rotulo: 'Templo do Rascunho', href: '#/templo' },
-    { id: 'rascunho', rotulo: 'Área do Rascunho', href: '#/rascunho' },
-    { id: 'linguas', rotulo: 'Línguas', href: '#/linguas' },
-    { id: 'direitos', rotulo: 'Direitos e leis', href: '#/direitos' },
-    { id: 'brasil', rotulo: 'Brasil hoje', href: '#/brasil' },
-    { id: 'mundo', rotulo: 'Mundo', href: '#/mundo' },
-    { id: 'coruja', rotulo: 'Coruja', href: '#/coruja' },
-    { id: 'assistente', rotulo: 'Super Coruja', href: '#/assistente' },
-    { id: 'capacidades', rotulo: 'Capacidades', href: '#/capacidades' },
-    { id: 'metodo', rotulo: 'Método', href: '#/metodo' },
-    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes' },
+    { id: 'linguas', rotulo: 'Línguas', href: '#/linguas', grupo: 'Estudar' },
+    { id: 'biblioteca', rotulo: 'Biblioteca', href: '#/biblioteca', grupo: 'Estudar', computador: true },
+    { id: 'mundo', rotulo: 'Mundo', href: '#/mundo', grupo: 'Estudar' },
+    { id: 'brasil', rotulo: 'Brasil hoje', href: '#/brasil', grupo: 'Vida real' },
+    { id: 'direitos', rotulo: 'Direitos e leis', href: '#/direitos', grupo: 'Vida real' },
+    { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', grupo: 'Vida real', computador: true },
+    { id: 'rascunho', rotulo: 'Filosofia do Rascunho', href: '#/rascunho', grupo: 'Seu espaço' },
+    { id: 'coruja', rotulo: 'Coruja', href: '#/assistente', grupo: 'Seu espaço' },
+    { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', grupo: 'Seu espaço' },
   ];
 
   return (
@@ -311,6 +321,9 @@ export function App() {
               ))}
             <MenuMais itens={itens.filter((i) => !i.principal && !i.computador)} ativa={ativa} lugar="topo" />
           </nav>
+          <a href="#/assistente" className="coruja-topo" aria-label="Abrir a Coruja" aria-current={ativa === 'coruja' ? 'page' : undefined}>
+            <Coruja tamanho={26} />
+          </a>
         </div>
         <Meandro />
       </header>
@@ -337,16 +350,12 @@ export function App() {
         <MenuMais itens={itens.filter((i) => !i.principal)} ativa={ativa} lugar="baixo" />
       </nav>
       <LembretePausa />
-      {ativa !== 'coruja' && (
-        <a href="#/assistente" className="coruja-flutuante" aria-label="Abrir a Super Coruja">
-          <Coruja tamanho={30} />
-        </a>
-      )}
     </>
   );
 }
 
-type ItemMenu = { id: string; rotulo: string; href: string; contador?: number; principal?: boolean; computador?: boolean };
+const GRUPOS = ['Estudar', 'Vida real', 'Seu espaço'] as const;
+type ItemMenu = { id: string; rotulo: string; href: string; grupo?: (typeof GRUPOS)[number]; contador?: number; principal?: boolean; computador?: boolean };
 
 /** Botão "Mais": abre a gaveta (celular) ou a lista (computador) com as outras áreas. */
 function MenuMais({ itens, ativa, lugar }: { itens: ItemMenu[]; ativa: string; lugar: 'topo' | 'baixo' }) {
@@ -397,17 +406,21 @@ function MenuMais({ itens, ativa, lugar }: { itens: ItemMenu[]; ativa: string; l
               }
             }}
           >
-            {lugar === 'baixo' && <span className="sobretitulo">Todas as áreas</span>}
-            <ul>
-              {itens.map((i) => (
-                <li key={i.id}>
-                  <a href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
-                    <Icone nome={i.id} />
-                    {i.rotulo}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {GRUPOS.map((g) => (
+              <section key={g} aria-labelledby={`${idPainel}-${g}`}>
+                <h2 id={`${idPainel}-${g}`} className="sobretitulo">{g}</h2>
+                <ul>
+                  {itens.filter((i) => i.grupo === g).map((i) => (
+                    <li key={i.id}>
+                      <a href={i.href} aria-current={ativa === i.id ? 'page' : undefined}>
+                        <Icone nome={i.id} />
+                        {i.rotulo}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
         </>
       )}

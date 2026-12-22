@@ -1,0 +1,46 @@
+{
+  "marx": [
+    {"tipo":"camadas","titulo":"Base e superestrutura","itens":[{"t":"Ideias, religião, arte"},{"t":"Leis e Estado"},{"t":"Base econômica","d":"forças produtivas e relações de produção"}]},
+    {"tipo":"fluxo","titulo":"De onde vem a mais-valia (exemplo)","itens":[{"t":"Jornada de 8 horas"},{"t":"4 horas","d":"produzem o valor do salário"},{"t":"4 horas","d":"produzem valor não pago"},{"t":"Mais-valia","d":"fica com o capitalista"}]}
+  ],
+  "durkheim": [
+    {"tipo":"comparar","titulo":"O que mantém a sociedade unida?","colunas":["Solidariedade mecânica","Solidariedade orgânica"],"linhas":[{"rotulo":"Une pela","valores":["semelhança","diferença e dependência"]},{"rotulo":"Sociedades","valores":["simples","modernas"]},{"rotulo":"Consciência coletiva","valores":["forte","mais fraca"]}]},
+    {"tipo":"comparar","titulo":"Tipos de suicídio em Durkheim","colunas":["Pouca","Demais"],"linhas":[{"rotulo":"Integração ao grupo","valores":["egoísta","altruísta"]},{"rotulo":"Regulação pelas normas","valores":["anômico","fatalista"]}]}
+  ],
+  "weber": [
+    {"tipo":"rede","titulo":"Quatro tipos de ação social","centro":"Que sentido a pessoa dá?","itens":[{"t":"Fins","d":"estudo para passar"},{"t":"Valores","d":"faço por convicção"},{"t":"Afetos","d":"ajo por emoção"},{"t":"Tradição","d":"sempre se fez assim"}]},
+    {"tipo":"fluxo","titulo":"Ética protestante e capitalismo","itens":[{"t":"Trabalho metódico como dever"},{"t":"Luxo condenado"},{"t":"O ganho é reinvestido"},{"t":"Favorece o espírito do capitalismo"}]}
+  ],
+  "mills": [
+    {"tipo":"comparar","titulo":"Do problema pessoal à questão pública","colunas":["Inquietação pessoal","Questão pública"],"linhas":[{"rotulo":"Desemprego","valores":["uma pessoa sem trabalho","milhões sem trabalho"]},{"rotulo":"Onde procurar a causa","valores":["na vida dela","na estrutura da economia"]}]}
+  ],
+  "goffman": [
+    {"tipo":"comparar","titulo":"A vida como teatro","colunas":["Palco","Bastidores"],"linhas":[{"rotulo":"Quem vê","valores":["a plateia","só a equipe"]},{"rotulo":"O que faço","valores":["mantenho o papel","relaxo e preparo a cena"]},{"rotulo":"Exemplo","valores":["o garçom no salão","o garçom na cozinha"]}]}
+  ],
+  "bourdieu": [
+    {"tipo":"rede","titulo":"Os quatro capitais","centro":"Posição social","itens":[{"t":"Econômico","d":"dinheiro e bens"},{"t":"Cultural","d":"diplomas e gostos legítimos"},{"t":"Social","d":"rede de contatos"},{"t":"Simbólico","d":"prestígio"}]},
+    {"tipo":"ciclo","titulo":"Como a escola reproduz a desigualdade","itens":[{"t":"A família rica passa capital cultural"},{"t":"A escola cobra esse capital"},{"t":"O bom resultado parece “dom”"},{"t":"O diploma garante boas posições"}]}
+  ],
+  "florestan": [
+    {"tipo":"fluxo","titulo":"Abolição sem integração","itens":[{"t":"1888: liberdade no papel"},{"t":"Sem terra, escola ou indenização"},{"t":"O emprego vai para o imigrante"},{"t":"Desigualdade racial que continua"},{"t":"O mito da democracia racial a esconde"}]}
+  ],
+  "desigualdade": [
+    {"tipo":"camadas","titulo":"Estratificação: acesso desigual","itens":[{"t":"Topo","d":"poucos, com mais renda, poder e prestígio"},{"t":"Meio"},{"t":"Base","d":"muitos, com menos acesso"}]},
+    {"tipo":"comparar","titulo":"Onde está o racismo?","colunas":["Individual","Estrutural"],"linhas":[{"rotulo":"Aparece em","valores":["atitudes de pessoas","regras, instituições e práticas"]},{"rotulo":"Precisa de intenção?","valores":["em geral, sim","não"]}]}
+  ],
+  "mundo-do-trabalho": [
+    {"tipo":"comparar","titulo":"Três jeitos de organizar o trabalho","colunas":["Fordismo","Toyotismo","Plataformas"],"linhas":[{"rotulo":"Produção","valores":["em massa","sob demanda","serviço por chamada"]},{"rotulo":"Trabalhador","valores":["uma tarefa repetida","várias funções, em equipe","sem vínculo formal"]},{"rotulo":"Quem assume o risco","valores":["a empresa","a empresa","em boa parte, o trabalhador"]}]}
+  ],
+  "cultura": [
+    {"tipo":"comparar","titulo":"Dois olhares sobre o outro","colunas":["Etnocentrismo","Relativismo cultural"],"linhas":[{"rotulo":"Mede pela","valores":["própria cultura","cultura do outro"]},{"rotulo":"Diz","valores":["“é estranho, é errado”","“que sentido isso tem ali?”"]}]},
+    {"tipo":"fluxo","titulo":"Indústria cultural","itens":[{"t":"Cultura vira mercadoria"},{"t":"Fórmula padronizada"},{"t":"Produção em série"},{"t":"Consumo e distração"}]}
+  ],
+  "cidadania-movimentos": [
+    {"tipo":"comparar","titulo":"As três partes da cidadania (Marshall)","colunas":["Civis","Políticos","Sociais"],"linhas":[{"rotulo":"Garantem","valores":["liberdade","participação","bem-estar"]},{"rotulo":"Exemplo","valores":["ir e vir, expressão","votar e ser votado","saúde, educação"]}]},
+    {"tipo":"comparar","titulo":"De onde vem o direito?","colunas":["Estadania","Cidadania ativa"],"linhas":[{"rotulo":"Vem","valores":["de cima, do Estado","da organização das pessoas"]}]}
+  ],
+  "lelia-gonzalez": [
+    {"tipo":"rede","titulo":"Uma opressão específica","centro":"Mulheres negras","itens":[{"t":"Racismo"},{"t":"Sexismo"},{"t":"Desigualdade de classe"}]},
+    {"tipo":"fluxo","titulo":"Racismo por denegação","itens":[{"t":"O racismo existe"},{"t":"Ninguém se diz racista"},{"t":"O problema é negado"},{"t":"Fica mais difícil combatê-lo"}]}
+  ]
+}

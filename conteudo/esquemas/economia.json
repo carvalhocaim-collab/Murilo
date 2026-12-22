@@ -1,0 +1,41 @@
+{
+  "smith": [
+    {"tipo":"fluxo","titulo":"A mão invisível","itens":[{"t":"Cada um busca o próprio ganho","d":"o padeiro quer vender"},{"t":"Para ganhar, precisa atender o outro","d":"faz um pão que alguém queira"},{"t":"A concorrência pressiona","d":"pão ruim ou caro perde o freguês"},{"t":"Resultado que ninguém planejou","d":"a sociedade é abastecida"}]}
+  ],
+  "keynes": [
+    {"tipo":"ciclo","titulo":"O círculo da crise","itens":[{"t":"As pessoas gastam menos"},{"t":"As empresas vendem menos"},{"t":"Produzem menos e demitem"},{"t":"A renda cai"}]},
+    {"tipo":"comparar","titulo":"Política anticíclica: o governo na contramão","colunas":["Na crise","No tempo bom"],"linhas":[{"rotulo":"Gasto público","valores":["aumenta","pode diminuir"]},{"rotulo":"Impostos","valores":["diminuem","podem subir"]}]}
+  ],
+  "hayek": [
+    {"tipo":"fluxo","titulo":"O preço leva a informação","itens":[{"t":"Algo fica escasso em algum lugar"},{"t":"O preço sobe"},{"t":"Quem compra economiza ou troca de produto","d":"sem precisar saber o motivo"},{"t":"Quem vende tenta produzir mais"}]}
+  ],
+  "furtado": [
+    {"tipo":"comparar","titulo":"Centro e periferia","colunas":["Centro","Periferia"],"linhas":[{"rotulo":"Exporta","valores":["produtos industrializados","produtos primários"]},{"rotulo":"Preço ao longo do tempo","valores":["tende a se manter","tende a cair em comparação"]},{"rotulo":"Riqueza","valores":["recebe","transfere"]}]},
+    {"tipo":"linha","titulo":"Ciclos voltados para fora","itens":[{"t":"Séc. XVI e XVII","d":"açúcar"},{"t":"Séc. XVIII","d":"ouro"},{"t":"Séc. XIX e início do XX","d":"café"}]}
+  ],
+  "sen": [
+    {"tipo":"fluxo","titulo":"Da renda à liberdade","itens":[{"t":"Renda","d":"é um meio"},{"t":"Capacidades","d":"ter saúde, saber ler, participar"},{"t":"Liberdade real","d":"levar a vida que se valoriza"}]},
+    {"tipo":"rede","titulo":"O IDH olha três coisas","centro":"IDH","itens":[{"t":"Saúde","d":"expectativa de vida"},{"t":"Educação","d":"anos de escola"},{"t":"Renda","d":"por pessoa"}]}
+  ],
+  "ostrom": [
+    {"tipo":"quadro","titulo":"A tragédia dos comuns","colunas":["Os outros se seguram","Os outros abusam"],"linhas":["Eu me seguro","Eu abuso"],"celulas":[["O pasto dura para todos","Eu perco, e o pasto acaba"],["Eu ganho mais, por enquanto","O pasto acaba para todos"]]},
+    {"tipo":"comparar","titulo":"Três saídas para o recurso comum","colunas":["Privatizar","Estado","Comunidade"],"linhas":[{"rotulo":"Quem decide","valores":["o dono","o governo","os próprios usuários"]},{"rotulo":"O que faz funcionar","valores":["propriedade","lei e fiscalização","regras próprias e vigilância mútua"]}]}
+  ],
+  "revolucao-industrial": [
+    {"tipo":"fluxo","titulo":"Do campo à fábrica","itens":[{"t":"Máquinas e fábricas"},{"t":"Procura por trabalhadores"},{"t":"Êxodo rural","d":"saída em massa do campo"},{"t":"Cidades cheias, moradia precária"},{"t":"Sindicatos e leis trabalhistas"}]}
+  ],
+  "inflacao-plano-real": [
+    {"tipo":"fluxo","titulo":"Como o juro segura a inflação","itens":[{"t":"Os preços sobem"},{"t":"O Banco Central aumenta a Selic"},{"t":"O crédito fica mais caro"},{"t":"As pessoas compram menos"},{"t":"A pressão sobre os preços diminui"}]},
+    {"tipo":"ciclo","titulo":"Indexação: a inflação que se repete","itens":[{"t":"Preços sobem"},{"t":"Salários são corrigidos pela inflação passada"},{"t":"Os custos sobem"},{"t":"Os preços são corrigidos de novo"}]}
+  ],
+  "financas-pessoais": [
+    {"tipo":"desenho","titulo":"R$ 1.000 a 10% ao ano","desenho":"juros","legenda":"Com juros simples, 30 anos viram R$ 4.000. Com juros sobre juros, viram cerca de R$ 17.400. A mesma curva trabalha contra você na dívida."}
+  ],
+  "desenvolvimento": [
+    {"tipo":"comparar","titulo":"Duas réguas","colunas":["PIB per capita","IDH"],"linhas":[{"rotulo":"Mede","valores":["produção dividida pela população","saúde, educação e renda"]},{"rotulo":"Não mostra","valores":["quem ficou com a riqueza","a desigualdade dentro do país"]}]},
+    {"tipo":"fluxo","titulo":"Externalidade: o custo que o preço esconde","itens":[{"t":"A fábrica produz"},{"t":"Vende por um preço"},{"t":"Polui o rio"},{"t":"Quem mora perto paga a conta"}]}
+  ],
+  "questao-agraria": [
+    {"tipo":"comparar","titulo":"Dois modelos no campo","colunas":["Agronegócio","Agricultura familiar"],"linhas":[{"rotulo":"Terra","valores":["grande escala","pequenas propriedades"]},{"rotulo":"Trabalho","valores":["contratado e mecanizado","da família"]},{"rotulo":"Destino principal","valores":["indústria e exportação","mercado interno"]}]}
+  ]
+}

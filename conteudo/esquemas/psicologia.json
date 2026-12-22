@@ -1,0 +1,55 @@
+{
+  "james": [
+    {"tipo":"comparar","titulo":"O que vem primeiro, o medo ou a corrida?","colunas":["Senso comum","James-Lange"],"linhas":[{"rotulo":"1º","valores":["vejo o urso","vejo o urso"]},{"rotulo":"2º","valores":["sinto medo","o corpo reage e eu corro"]},{"rotulo":"3º","valores":["corro","sinto o corpo: isso é o medo"]}]}
+  ],
+  "freud": [
+    {"tipo":"rede","titulo":"O ego no meio da disputa","centro":"Ego | tenta conciliar todos","itens":[{"t":"Id","d":"quer prazer agora"},{"t":"Superego","d":"cobra e proíbe"},{"t":"Realidade","d":"impõe limites"}]},
+    {"tipo":"camadas","titulo":"A maior parte fica embaixo","itens":[{"t":"Consciente","d":"o que percebo agora"},{"t":"Pré-consciente","d":"o que lembro se quiser"},{"t":"Inconsciente","d":"desejos e lembranças afastados"}]}
+  ],
+  "skinner": [
+    {"tipo":"quadro","titulo":"Reforço e punição","colunas":["Acrescenta algo","Retira algo"],"linhas":["A ação aumenta","A ação diminui"],"celulas":[["Reforço positivo: um elogio","Reforço negativo: o alarme para"],["Punição positiva: uma bronca","Punição negativa: ficar sem o celular"]],"nota":"Positivo e negativo aqui não são bom e ruim: são acrescentar e retirar."}
+  ],
+  "piaget": [
+    {"tipo":"ciclo","titulo":"Como uma ideia muda","itens":[{"t":"Esquema que já tenho","d":"“bicho de quatro patas é cachorro”"},{"t":"Assimilação","d":"encaixo o novo nele"},{"t":"Desequilíbrio","d":"um gato não encaixa"},{"t":"Acomodação","d":"mudo o esquema"}]},
+    {"tipo":"linha","titulo":"Os quatro estágios (idades aproximadas)","itens":[{"t":"0 a 2","d":"sensório-motor: age e percebe"},{"t":"2 a 7","d":"pré-operatório: usa símbolos"},{"t":"7 a 11","d":"operatório concreto: lógica com coisas reais"},{"t":"11 em diante","d":"operatório formal: lógica com hipóteses"}]}
+  ],
+  "vigotski": [
+    {"tipo":"camadas","titulo":"A zona de desenvolvimento proximal","itens":[{"t":"Ainda não consegue","d":"nem com ajuda"},{"t":"Consegue com ajuda","d":"é aqui que o ensino funciona melhor"},{"t":"Já faz sozinha","d":"desenvolvimento real"}]}
+  ],
+  "frankl": [
+    {"tipo":"rede","titulo":"Três caminhos para o sentido","centro":"Sentido","itens":[{"t":"Criar","d":"uma obra, um trabalho"},{"t":"Viver e amar","d":"alguém, uma experiência"},{"t":"Atitude","d":"diante do sofrimento inevitável"}]}
+  ],
+  "kahneman": [
+    {"tipo":"comparar","titulo":"Dois modos de pensar","colunas":["Sistema 1","Sistema 2"],"linhas":[{"rotulo":"Velocidade","valores":["rápido","lento"]},{"rotulo":"Esforço","valores":["quase nenhum","grande"]},{"rotulo":"Exemplo","valores":["reconhecer um rosto","calcular 17 × 24"]}]},
+    {"tipo":"comparar","titulo":"Perder pesa mais","colunas":["Ganhar R$ 100","Perder R$ 100"],"linhas":[{"rotulo":"Efeito","valores":["prazer","dor cerca de duas vezes maior"]}]}
+  ],
+  "barrett": [
+    {"tipo":"fluxo","titulo":"Como uma emoção é construída","itens":[{"t":"Sensações do corpo","d":"coração acelerado"},{"t":"Contexto","d":"antes da prova ou antes do show?"},{"t":"Conceitos aprendidos","d":"“medo”, “animação”"},{"t":"O cérebro monta a emoção"}]}
+  ],
+  "baumeister": [
+    {"tipo":"ciclo","titulo":"O circuito do hábito","itens":[{"t":"Pista","d":"lugar, hora ou ação anterior"},{"t":"Ação","d":"sempre a mesma"},{"t":"Repetição no mesmo contexto"},{"t":"Fica mais automático"}]},
+    {"tipo":"linha","titulo":"Quanto tempo leva? (estudo de Lally, 2010)","itens":[{"t":"18 dias","d":"o mais rápido"},{"t":"66 dias","d":"a média"},{"t":"254 dias","d":"o mais lento"}]}
+  ],
+  "gigerenzer": [
+    {"tipo":"fluxo","titulo":"Um exame, contado em pessoas (números inventados)","itens":[{"t":"1.000 pessoas fazem o exame"},{"t":"10 têm a doença","d":"9 dão positivo"},{"t":"990 não têm","d":"cerca de 90 dão positivo mesmo assim"},{"t":"99 positivos ao todo"},{"t":"Só 9 em 99 estão doentes","d":"cerca de 9%"}]}
+  ],
+  "erikson": [
+    {"tipo":"linha","titulo":"Os oito desafios da vida","itens":[{"t":"Bebê","d":"confiança × desconfiança"},{"t":"Primeiros anos","d":"autonomia × vergonha"},{"t":"Pré-escola","d":"iniciativa × culpa"},{"t":"Idade escolar","d":"diligência × inferioridade"},{"t":"Adolescência","d":"identidade × confusão de papéis"},{"t":"Jovem adulto","d":"intimidade × isolamento"},{"t":"Adulto","d":"generatividade × estagnação"},{"t":"Velhice","d":"integridade × desespero"}]}
+  ],
+  "memoria": [
+    {"tipo":"desenho","titulo":"A curva do esquecimento","desenho":"esquecimento","legenda":"Sem revisão, a lembrança cai rápido. Cada revisão na hora certa faz a curva cair mais devagar. É um desenho da ideia, não uma medida."},
+    {"tipo":"comparar","titulo":"O que parece e o que funciona","colunas":["Reler","Tentar lembrar"],"linhas":[{"rotulo":"Sensação","valores":["fácil, parece que sei","difícil, parece que não sei"]},{"rotulo":"Semanas depois","valores":["lembro menos","lembro mais"]}]}
+  ],
+  "motivacao": [
+    {"tipo":"rede","titulo":"O que mantém a motivação","centro":"Motivação duradoura","itens":[{"t":"Autonomia","d":"eu escolho"},{"t":"Competência","d":"sinto que avanço"},{"t":"Vínculo","d":"não estou sozinho"}]},
+    {"tipo":"ciclo","titulo":"A vontade costuma vir depois","itens":[{"t":"Começo pequeno e marcado"},{"t":"Um avanço"},{"t":"Mais confiança"},{"t":"Mais vontade"}]}
+  ],
+  "estresse": [
+    {"tipo":"comparar","titulo":"A balança de Lazarus","colunas":["Estresse","Desafio"],"linhas":[{"rotulo":"Eu avalio que","valores":["a exigência é maior que os recursos","os recursos dão conta"]},{"rotulo":"O corpo","valores":["acelera","também acelera"]},{"rotulo":"O que muda","valores":["a leitura vira ameaça","a leitura vira energia"]}]},
+    {"tipo":"fluxo","titulo":"Luta ou fuga","itens":[{"t":"Ameaça percebida"},{"t":"Adrenalina e cortisol"},{"t":"Coração e respiração aceleram"},{"t":"Expirar devagar ajuda a acalmar"}]}
+  ],
+  "saude-mental": [
+    {"tipo":"fluxo","titulo":"Examinar um pensamento automático","itens":[{"t":"Situação","d":"tirei nota baixa"},{"t":"Pensamento","d":"“eu sempre estrago tudo”"},{"t":"Exame","d":"sempre? que provas eu tenho?"},{"t":"Pensamento mais justo","d":"“fui mal nesta prova”"}]},
+    {"tipo":"eixo","titulo":"Um contínuo, e não tudo ou nada","itens":[{"t":"Bem"},{"t":"Oscilando"},{"t":"Sofrendo"},{"t":"Em crise","d":"hora de pedir ajuda: CVV 188"}]}
+  ]
+}
