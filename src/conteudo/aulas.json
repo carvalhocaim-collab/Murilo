@@ -11877,6 +11877,10 @@
   "leia": "O relatório de dezembro de 2026 da Instituição Fiscal Independente ajuda a entender o que espera o próximo governo. Para votar melhor, veja no app quem faz o quê na política.",
   "ver": [
    {
+    "texto": "Os partidos: o que defendem e como votaram",
+    "rota": "#/politica/partidos"
+   },
+   {
     "texto": "Quem faz o quê na política",
     "rota": "#/politica/poderes"
    },

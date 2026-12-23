@@ -1,0 +1,661 @@
+{
+  "conferido": "2026-12-23",
+  "lista": [
+    {
+      "id": "arcabouco",
+      "data": "23 de maio de 2023",
+      "nome": "Arcabouço fiscal",
+      "oque": "Criar uma regra nova para limitar o crescimento dos gastos do governo, no lugar do teto de gastos.",
+      "sim": "Dá uma regra que dá para cumprir: controla a dívida sem congelar saúde e educação.",
+      "nao": "Para uns, é frouxa e deixa a dívida crescer. Para outros, ainda corta o que os mais pobres precisam.",
+      "total": [
+        372,
+        108
+      ],
+      "votos": {
+        "pt": [
+          66,
+          0
+        ],
+        "pdt": [
+          18,
+          0
+        ],
+        "psb": [
+          14,
+          0
+        ],
+        "pcdob": [
+          7,
+          0
+        ],
+        "avante": [
+          5,
+          0
+        ],
+        "solidariedade": [
+          4,
+          0
+        ],
+        "cidadania": [
+          3,
+          0
+        ],
+        "psd": [
+          40,
+          2
+        ],
+        "mdb": [
+          32,
+          3
+        ],
+        "uniao": [
+          50,
+          7
+        ],
+        "republicanos": [
+          34,
+          5
+        ],
+        "pp": [
+          39,
+          7
+        ],
+        "podemos": [
+          10,
+          2
+        ],
+        "pv": [
+          4,
+          1
+        ],
+        "psdb": [
+          11,
+          3
+        ],
+        "pl": [
+          30,
+          60
+        ],
+        "psol": [
+          0,
+          12
+        ],
+        "novo": [
+          0,
+          3
+        ],
+        "rede": [
+          0,
+          1
+        ]
+      },
+      "outros": [
+        {
+          "nome": "PSC",
+          "votos": [
+            3,
+            1
+          ]
+        },
+        {
+          "nome": "Patriota",
+          "votos": [
+            2,
+            1
+          ]
+        }
+      ],
+      "fontes": [
+        "varcabouco"
+      ],
+      "repare": "PSOL, Rede e Novo votaram contra por motivos opostos. O mesmo “não” pode ter razões contrárias."
+    },
+    {
+      "id": "marco-temporal",
+      "data": "30 de maio de 2023",
+      "nome": "Marco temporal",
+      "oque": "Dizer que os indígenas só têm direito às terras que ocupavam em 5 de outubro de 1988.",
+      "sim": "Dá segurança a quem comprou e produz na terra, e põe um fim nas disputas.",
+      "nao": "Pune povos que foram expulsos antes de 1988 e contraria a Constituição.",
+      "total": [
+        283,
+        155
+      ],
+      "votos": {
+        "avante": [
+          4,
+          3
+        ],
+        "cidadania": [
+          2,
+          1
+        ],
+        "mdb": [
+          22,
+          8
+        ],
+        "novo": [
+          3,
+          0
+        ],
+        "pcdob": [
+          0,
+          6
+        ],
+        "pdt": [
+          1,
+          14
+        ],
+        "pl": [
+          82,
+          1
+        ],
+        "podemos": [
+          7,
+          3
+        ],
+        "pp": [
+          37,
+          4
+        ],
+        "psb": [
+          3,
+          12
+        ],
+        "psd": [
+          25,
+          8
+        ],
+        "psdb": [
+          10,
+          2
+        ],
+        "psol": [
+          0,
+          12
+        ],
+        "pt": [
+          0,
+          65
+        ],
+        "pv": [
+          1,
+          5
+        ],
+        "rede": [
+          0,
+          1
+        ],
+        "republicanos": [
+          33,
+          4
+        ],
+        "solidariedade": [
+          1,
+          2
+        ],
+        "uniao": [
+          48,
+          2
+        ]
+      },
+      "outros": [
+        {
+          "nome": "Patriota",
+          "votos": [
+            2,
+            2
+          ]
+        },
+        {
+          "nome": "PSC",
+          "votos": [
+            2,
+            0
+          ]
+        }
+      ],
+      "fontes": [
+        "vmarco"
+      ],
+      "ver": {
+        "texto": "O que aconteceu depois com o marco temporal",
+        "rota": "#/aula/brasil-mudancas"
+      }
+    },
+    {
+      "id": "tributaria",
+      "data": "6 de julho de 2023",
+      "nome": "Reforma tributária (1º turno)",
+      "oque": "Trocar vários impostos sobre o consumo por impostos mais simples e iguais no país todo.",
+      "sim": "Simplifica, reduz disputas na Justiça e ajuda a economia a crescer.",
+      "nao": "Pode aumentar o imposto de alguns setores e tirar poder de estados e cidades.",
+      "total": [
+        382,
+        118
+      ],
+      "votos": {
+        "avante": [
+          6,
+          1
+        ],
+        "cidadania": [
+          4,
+          0
+        ],
+        "mdb": [
+          36,
+          6
+        ],
+        "novo": [
+          1,
+          2
+        ],
+        "pcdob": [
+          6,
+          0
+        ],
+        "pdt": [
+          16,
+          1
+        ],
+        "pl": [
+          20,
+          75
+        ],
+        "podemos": [
+          10,
+          2
+        ],
+        "pp": [
+          40,
+          9
+        ],
+        "psb": [
+          15,
+          0
+        ],
+        "psd": [
+          39,
+          4
+        ],
+        "psdb": [
+          12,
+          2
+        ],
+        "psol": [
+          10,
+          0
+        ],
+        "pt": [
+          67,
+          0
+        ],
+        "pv": [
+          6,
+          0
+        ],
+        "rede": [
+          1,
+          0
+        ],
+        "republicanos": [
+          36,
+          3
+        ],
+        "solidariedade": [
+          4,
+          0
+        ],
+        "uniao": [
+          48,
+          11
+        ]
+      },
+      "outros": [
+        {
+          "nome": "Patriota",
+          "votos": [
+            3,
+            1
+          ]
+        },
+        {
+          "nome": "PSC",
+          "votos": [
+            2,
+            1
+          ]
+        }
+      ],
+      "fontes": [
+        "vtributaria"
+      ],
+      "repare": "Houve 3 abstenções, todas do PSOL."
+    },
+    {
+      "id": "blindagem",
+      "data": "16 de setembro de 2025",
+      "nome": "PEC da Blindagem",
+      "oque": "Exigir que a própria Câmara ou o Senado autorize, em votação secreta, abrir processo criminal contra um parlamentar.",
+      "sim": "Protege o mandato de pressões e de perseguição por parte de juízes.",
+      "nao": "Deixa os políticos julgarem os colegas em segredo e dificulta punir crimes.",
+      "total": [
+        353,
+        134
+      ],
+      "votos": {
+        "avante": [
+          6,
+          1
+        ],
+        "cidadania": [
+          3,
+          1
+        ],
+        "mdb": [
+          35,
+          5
+        ],
+        "novo": [
+          0,
+          4
+        ],
+        "pcdob": [
+          0,
+          9
+        ],
+        "pdt": [
+          10,
+          5
+        ],
+        "pl": [
+          83,
+          0
+        ],
+        "pp": [
+          46,
+          3
+        ],
+        "prd": [
+          5,
+          0
+        ],
+        "psb": [
+          9,
+          6
+        ],
+        "psd": [
+          25,
+          18
+        ],
+        "psdb": [
+          6,
+          6
+        ],
+        "psol": [
+          0,
+          14
+        ],
+        "pt": [
+          12,
+          51
+        ],
+        "pv": [
+          2,
+          2
+        ],
+        "podemos": [
+          14,
+          3
+        ],
+        "rede": [
+          0,
+          1
+        ],
+        "republicanos": [
+          42,
+          0
+        ],
+        "solidariedade": [
+          2,
+          1
+        ],
+        "uniao": [
+          53,
+          4
+        ]
+      },
+      "outros": [],
+      "fontes": [
+        "vblindagem",
+        "blindagemfim"
+      ],
+      "depois": "Uma comissão do Senado rejeitou a proposta por unanimidade em setembro de 2025, e ela foi arquivada."
+    },
+    {
+      "id": "dosimetria",
+      "data": "10 de dezembro de 2025",
+      "nome": "PL da Dosimetria",
+      "oque": "Reduzir as penas de quem foi condenado pelo 8 de Janeiro e pela tentativa de golpe, inclusive Jair Bolsonaro.",
+      "sim": "As penas foram exageradas para muita gente, e reduzir ajuda a pacificar o país.",
+      "nao": "Alivia quem atacou a democracia e incentiva outra tentativa.",
+      "total": [
+        291,
+        148
+      ],
+      "votos": {
+        "avante": [
+          6,
+          1
+        ],
+        "cidadania": [
+          3,
+          0
+        ],
+        "mdb": [
+          25,
+          5
+        ],
+        "novo": [
+          5,
+          0
+        ],
+        "pcdob": [
+          0,
+          9
+        ],
+        "pdt": [
+          1,
+          13
+        ],
+        "pl": [
+          75,
+          1
+        ],
+        "podemos": [
+          14,
+          1
+        ],
+        "pp": [
+          39,
+          2
+        ],
+        "prd": [
+          5,
+          0
+        ],
+        "psb": [
+          1,
+          12
+        ],
+        "psd": [
+          24,
+          12
+        ],
+        "psdb": [
+          10,
+          2
+        ],
+        "psol": [
+          0,
+          12
+        ],
+        "pt": [
+          0,
+          65
+        ],
+        "pv": [
+          0,
+          3
+        ],
+        "rede": [
+          0,
+          3
+        ],
+        "republicanos": [
+          32,
+          2
+        ],
+        "solidariedade": [
+          4,
+          1
+        ],
+        "uniao": [
+          47,
+          4
+        ]
+      },
+      "outros": [],
+      "fontes": [
+        "vdosimetria",
+        "dosimetriafim"
+      ],
+      "depois": "Lula vetou, o Congresso derrubou o veto em maio de 2026, e em dezembro o STF validou a lei por 8 a 2."
+    },
+    {
+      "id": "escala-6x1",
+      "data": "27 de maio de 2026",
+      "nome": "Fim da escala 6x1 (1º turno)",
+      "oque": "Mudar a Constituição para acabar com a escala de seis dias de trabalho por um de folga.",
+      "sim": "Dá descanso, saúde e tempo com a família a quem trabalha.",
+      "nao": "Encarece a contratação, sobretudo em pequenos negócios, e pode tirar empregos.",
+      "total": [
+        472,
+        22
+      ],
+      "votos": {
+        "pl": [
+          83,
+          11
+        ],
+        "pt": [
+          65,
+          0
+        ],
+        "uniao": [
+          46,
+          2
+        ],
+        "psd": [
+          47,
+          1
+        ],
+        "pp": [
+          42,
+          1
+        ],
+        "republicanos": [
+          41,
+          0
+        ],
+        "mdb": [
+          32,
+          2
+        ],
+        "podemos": [
+          27,
+          0
+        ],
+        "psdb": [
+          17,
+          0
+        ],
+        "psb": [
+          17,
+          0
+        ],
+        "psol": [
+          12,
+          0
+        ],
+        "pcdob": [
+          11,
+          0
+        ],
+        "pdt": [
+          8,
+          0
+        ],
+        "solidariedade": [
+          6,
+          0
+        ],
+        "pv": [
+          6,
+          0
+        ],
+        "novo": [
+          0,
+          4
+        ],
+        "avante": [
+          5,
+          0
+        ],
+        "rede": [
+          4,
+          0
+        ],
+        "prd": [
+          2,
+          0
+        ],
+        "missao": [
+          0,
+          1
+        ]
+      },
+      "outros": [],
+      "fontes": [
+        "v6x1",
+        "6x1fim"
+      ],
+      "diferenca": [
+        1,
+        0
+      ],
+      "depois": "O Senado aprovou em outubro de 2026, e a mudança começou a valer em 15 de dezembro: dois dias de folga e 42 horas por semana, até chegar a 40."
+    }
+  ],
+  "juntos": [
+    {
+      "titulo": "Isenção do imposto de renda até R$ 5 mil",
+      "data": "1º de outubro de 2025",
+      "texto": "Passou por 493 a 0, sem nenhum voto contra. Quem diz “foi o meu partido que deu” esquece essa parte.",
+      "fontes": [
+        "vir"
+      ]
+    },
+    {
+      "titulo": "Perdão de multas dos próprios partidos",
+      "data": "11 de julho de 2024",
+      "texto": "A chamada PEC da Anistia livrou os partidos de multas por não cumprirem as cotas para mulheres e negros. Passou por 344 a 89. Só o Novo e a federação PSOL e Rede orientaram contra. PL e PT, rivais em quase tudo, não orientaram contra, e houve deputados dos dois que discordaram.",
+      "fontes": [
+        "vanistia",
+        "vanistia2"
+      ]
+    }
+  ]
+}

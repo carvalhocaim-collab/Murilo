@@ -1,0 +1,2559 @@
+{
+ "conferido": "2026-12-23",
+ "partidos": [
+  {
+   "id": "pl",
+   "sigla": "PL",
+   "nome": "Partido Liberal",
+   "numero": 22,
+   "registro": 2006,
+   "deputados": 121,
+   "senadores": 28,
+   "fundo": 881.66,
+   "nota": 7.78,
+   "origem": {
+    "texto": "Nasceu em 1985, fundado por Álvaro Valle. Em 2006 juntou-se ao Prona e virou PR. Voltou a se chamar PL em 2019. Jair Bolsonaro entrou em 2021. Hoje é a maior bancada da Câmara.",
+    "fontes": [
+     "hpl",
+     "bancadas"
+    ]
+   },
+   "diz": {
+    "texto": "O manifesto defende liberdade com igualdade social, acesso de todos à propriedade, reforma do Estado e proteção do meio ambiente. Diz: “O acesso à propriedade deve ser assegurado a todos”.",
+    "fontes": [
+     "ppl"
+    ]
+   },
+   "em2026": "Lançou Flávio Bolsonaro, que perdeu para Lula no segundo turno.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Jair Bolsonaro, ex-presidente",
+     "texto": "Condenado pelo STF em setembro de 2025 a 27 anos e 3 meses pela tentativa de golpe. A defesa diz que a pena é excessiva e, com a lei nova, pediu a redução para cerca de 22 anos. O pedido ainda não tinha resposta em 19 de dezembro de 2026.",
+     "fontes": [
+      "dosimetriafim",
+      "bolsodef"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Desvio de emendas no Maranhão e em Sergipe",
+     "texto": "Em março de 2026, o STF condenou por corrupção passiva os deputados Josimar Maranhãozinho e Pastor Gil e o ex-deputado João Bosco. Todos foram absolvidos da acusação de organização criminosa.",
+     "fontes": [
+      "plemendas"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Carla Zambelli, ex-deputada",
+     "texto": "Condenada em 2025 a 10 anos por invasão de sistema da Justiça e a 5 anos e 3 meses por porte ilegal de arma e constrangimento. Perdeu o mandato.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Valdemar Costa Neto, presidente do partido",
+     "texto": "Condenado no mensalão a 7 anos e 10 meses por corrupção passiva e lavagem. Recebeu indulto em 2016. O partido se chamava PR.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Paulo Feijó, ex-deputado",
+     "texto": "Condenado em 2017 a 12 anos e 6 meses por corrupção e lavagem, no caso da máfia das ambulâncias. O partido se chamava PR.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "punicao",
+     "titulo": "Multa ao partido",
+     "texto": "O TSE multou o PL em R$ 22,9 milhões em 2022, por má-fé, ao pedir a anulação de votos do segundo turno.",
+     "fontes": [
+      "plmulta"
+     ]
+    },
+    {
+     "status": "denuncia",
+     "titulo": "Flávio Bolsonaro, senador",
+     "texto": "Denunciado em novembro de 2026 por calúnia contra Lula. Também é investigado pelo dinheiro do filme Dark Horse, ligado ao dono do Banco Master. Ele nega irregularidade.",
+     "fontes": [
+      "pendentes"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O manifesto pede a reforma do Estado. Na reforma tributária, 75 deputados do partido votaram contra e 20 a favor. Pergunte ao deputado do seu estado de que lado ele ficou, e por quê.",
+    "fontes": [
+     "ppl",
+     "vtributaria"
+    ]
+   },
+   "notaDe": "PR, o nome do partido na época"
+  },
+  {
+   "id": "pt",
+   "sigla": "PT",
+   "nome": "Partido dos Trabalhadores",
+   "numero": 13,
+   "registro": 1982,
+   "deputados": 70,
+   "senadores": 9,
+   "fundo": 615.37,
+   "nota": 2.97,
+   "origem": {
+    "texto": "Teve o registro definitivo em 1982, no fim da ditadura. Governou o país com Lula e Dilma Rousseff, e as aulas de História do Brasil contam esses governos.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "O manifesto aprovado em abril de 2026 quer o Estado como motor do desenvolvimento, crescimento com distribuição de renda e reformas na política, nos impostos, nas plataformas digitais e na Justiça.",
+    "fontes": [
+     "ppt"
+    ]
+   },
+   "em2026": "Reelegeu Lula no segundo turno, numa coligação de sete partidos.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Mensalão",
+     "texto": "O STF condenou em 2012 dirigentes do partido, como José Dirceu, José Genoino e Delúbio Soares, e o deputado João Paulo Cunha. As penas acabaram depois por indulto ou extinção.",
+     "fontes": [
+      "mensalao",
+      "stfparl"
+     ]
+    },
+    {
+     "status": "anulada",
+     "titulo": "Lula, presidente",
+     "texto": "Foi condenado e preso na Lava Jato. Em 2021 o STF anulou as condenações, porque Curitiba não era o lugar certo para julgar, e considerou o juiz Sergio Moro parcial no caso do triplex. Sem condenação, vale a presunção de inocência. Mas o STF não julgou se ele cometeu ou não os crimes.",
+     "fontes": [
+      "lula"
+     ]
+    },
+    {
+     "status": "investigacao",
+     "titulo": "Jaques Wagner, senador",
+     "texto": "Investigado no caso do Banco Master por suspeita de benefícios. Ele nega ter agido pelo banco.",
+     "fontes": [
+      "master"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O PT se colocou contra a PEC da Blindagem, mas 12 dos seus deputados votaram a favor. E não orientou contra o perdão das multas dos próprios partidos. Cobre a diferença entre a posição oficial e o voto.",
+    "fontes": [
+     "vblindagem",
+     "vanistia2"
+    ]
+   },
+   "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+  },
+  {
+   "id": "uniao",
+   "sigla": "União",
+   "nome": "União Brasil",
+   "numero": 44,
+   "registro": 2022,
+   "deputados": 46,
+   "senadores": 5,
+   "fundo": 526.24,
+   "nota": 8.34,
+   "origem": {
+    "texto": "Surgiu em 2022, da união do DEM com o PSL, partido pelo qual Bolsonaro foi eleito em 2018.",
+    "fontes": [
+     "tse",
+     "hpl"
+    ]
+   },
+   "diz": {
+    "texto": "O manifesto da federação com o PP pede um “choque de prosperidade”: modernizar o Estado e crescer com investimento privado. Diz: “O Estado não pode continuar sendo um obstáculo à prosperidade”.",
+    "fontes": [
+     "pup"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+   "casos": [
+    {
+     "status": "prescrita",
+     "titulo": "Cássio Taniguchi e Jairo Ataíde, do antigo DEM",
+     "texto": "Condenados pelo STF em 2011 e 2012 por crime de responsabilidade. As penas prescreveram.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "denuncia",
+     "titulo": "Juscelino Filho, ex-ministro das Comunicações",
+     "texto": "Denunciado em 2025 pela Procuradoria-Geral, por suspeita de corrupção com emendas em Vitorino Freire, no Maranhão. O STF ainda não decidiu se abre o processo. Ele nega. Era do União e foi para o PSDB em março de 2026.",
+     "fontes": [
+      "juscelino",
+      "juscpsdb"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O manifesto critica o tamanho do Estado, e o partido recebeu R$ 526 milhões de dinheiro público para a campanha de 2026, o terceiro maior valor. Pergunte onde ele cortaria primeiro.",
+    "fontes": [
+     "pup",
+     "fundao"
+    ]
+   },
+   "notaDe": "média entre DEM (8,57) e PSL (8,11), que formaram o partido",
+   "federacao": "União Progressista (União e PP)"
+  },
+  {
+   "id": "psd",
+   "sigla": "PSD",
+   "nome": "Partido Social Democrático",
+   "numero": 55,
+   "registro": 2011,
+   "deputados": 43,
+   "senadores": 5,
+   "fundo": 421.01,
+   "nota": 7.09,
+   "origem": {
+    "texto": "Foi registrado em 2011. O nome é o mesmo de um partido antigo, extinto pela ditadura em 1965, mas não é o mesmo partido.",
+    "fontes": [
+     "tse",
+     "bipart"
+    ]
+   },
+   "diz": {
+    "texto": "Defende livre iniciativa, um Estado forte e democrático com foco no social, o agronegócio e o voto distrital. É “contra qualquer tipo de censura, controle, restrição ou regulamentação da mídia”.",
+    "fontes": [
+     "ppsd"
+    ]
+   },
+   "em2026": "Lançou Ronaldo Caiado. No segundo turno liberou os seus integrantes, e Caiado foi para a campanha de Flávio.",
+   "casos": [
+    {
+     "status": "punicao",
+     "titulo": "Éder Mauro, deputado",
+     "texto": "Condenado pelo STF em 2020 a pagar multa por difamação, quando era do PSD.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "arquivada",
+     "titulo": "Gilberto Kassab, dirigente do partido",
+     "texto": "Foi investigado por suposta propina da JBS. O ministro Alexandre de Moraes arquivou o inquérito em junho de 2025, como pediu a Procuradoria-Geral.",
+     "fontes": [
+      "kassab"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido se divide mais que os outros. Na PEC da Blindagem foram 25 votos a favor e 18 contra. Aqui a sigla diz pouco: olhe o voto do candidato.",
+    "fontes": [
+     "vblindagem"
+    ]
+   }
+  },
+  {
+   "id": "pp",
+   "sigla": "PP",
+   "nome": "Progressistas",
+   "numero": 11,
+   "registro": 1995,
+   "deputados": 41,
+   "senadores": 6,
+   "fundo": 417.07,
+   "nota": 8.2,
+   "origem": {
+    "texto": "O registro é de 1995. Hoje se apresenta como Progressistas.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "O manifesto da federação com o União pede modernizar o Estado e atrair investimento privado, com ação forte em saúde, educação e segurança.",
+    "fontes": [
+     "pup"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Nelson Meurer, ex-deputado",
+     "texto": "Foi o primeiro parlamentar condenado pelo STF na Lava Jato, em 2018: 13 anos e 9 meses por corrupção e lavagem.",
+     "fontes": [
+      "meurer"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Paulo Maluf, Pedro Henry e Ivo Cassol",
+     "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013).",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "arquivada",
+     "titulo": "O “quadrilhão do PP”",
+     "texto": "A denúncia de organização criminosa contra parlamentares do partido foi rejeitada pelo STF em 2021.",
+     "fontes": [
+      "ppquad"
+     ]
+    },
+    {
+     "status": "investigacao",
+     "titulo": "Ciro Nogueira, presidente do partido",
+     "texto": "Alvo de operação da Polícia Federal em maio de 2026, por suspeita de receber vantagens do Banco Master. A defesa nega ilegalidade.",
+     "fontes": [
+      "ciro"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido deu 39 votos ao arcabouço fiscal e 40 à reforma tributária, propostas que o governo Lula apoiava, e depois apoiou o adversário dele. Pergunte: o que decide o apoio, a ideia ou o acordo?",
+    "fontes": [
+     "varcabouco",
+     "vtributaria",
+     "t2"
+    ]
+   },
+   "federacao": "União Progressista (União e PP)",
+   "agora": {
+    "texto": "O Cidadania marcou para 21 de novembro de 2026 a votação que o incorporaria ao PP. Não achei o resultado confirmado.",
+    "fontes": [
+     "cidadania"
+    ]
+   }
+  },
+  {
+   "id": "republicanos",
+   "sigla": "Republicanos",
+   "nome": "Republicanos",
+   "numero": 10,
+   "registro": 2005,
+   "deputados": 41,
+   "senadores": 6,
+   "fundo": 348.59,
+   "nota": 7.78,
+   "origem": {
+    "texto": "Foi registrado em 2005 e antes se chamava PRB, Partido Republicano Brasileiro.",
+    "fontes": [
+     "tse",
+     "ideologia"
+    ]
+   },
+   "diz": {
+    "texto": "Diz que existe para dar voz ao conservadorismo e ao liberalismo econômico. Defende a família, a democracia e a inovação, e quer uma bancada alinhada à “direita conservadora”.",
+    "fontes": [
+     "prep"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+   "casos": [
+    {
+     "status": "denuncia",
+     "titulo": "Euclydes Pettersen, ex-deputado",
+     "texto": "Denunciado pela Procuradoria-Geral em dezembro de 2026, com outras 19 pessoas, no caso dos descontos ilegais do INSS. Ele nega participação.",
+     "fontes": [
+      "pettersen"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido põe “coerência entre fala e prática” entre os seus valores. Na PEC da Blindagem foram 42 votos a favor e nenhum contra. Pergunte como isso combina com transparência.",
+    "fontes": [
+     "prep",
+     "vblindagem"
+    ]
+   },
+   "notaDe": "PRB, o nome do partido na época"
+  },
+  {
+   "id": "mdb",
+   "sigla": "MDB",
+   "nome": "Movimento Democrático Brasileiro",
+   "numero": 15,
+   "registro": 1981,
+   "deputados": 36,
+   "senadores": 8,
+   "fundo": 400,
+   "nota": 7.01,
+   "origem": {
+    "texto": "Nasceu em 1966 como a única oposição permitida pela ditadura. Virou PMDB na reforma dos partidos de 1979, e a Justiça Eleitoral aprovou a volta ao nome MDB em 2018.",
+    "fontes": [
+     "bipart",
+     "mdbnome"
+    ]
+   },
+   "diz": {
+    "texto": "O documento de 2025 quer consolidar a democracia, retomar o investimento e reduzir a desigualdade. Diz: “Nosso caminho é do centro. Do verdadeiro centro”.",
+    "fontes": [
+     "pmdb"
+    ]
+   },
+   "em2026": "Ficou neutro. No segundo turno, 17 dos 27 diretórios estaduais apoiaram Flávio, e outros líderes ficaram com Lula.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Geddel Vieira Lima, ex-ministro",
+     "texto": "Condenado pelo STF em 2019 a 14 anos, no caso dos R$ 51 milhões guardados num apartamento.",
+     "fontes": [
+      "geddel"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Natan Donadon, ex-deputado",
+     "texto": "Condenado em 2010 a 13 anos por desvio de dinheiro público e quadrilha. Perdeu o mandato em 2014.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Zé Gerardo, Marçal Filho, Asdrúbal Bentes e Celso Jacob",
+     "texto": "Os quatro ex-deputados foram condenados pelo STF entre 2010 e 2017, por crimes como compra de votos e falsificação de documento. Só Jacob foi preso. A pena de Marçal Filho prescreveu.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "absolvicao",
+     "titulo": "O “quadrilhão do MDB”",
+     "texto": "Michel Temer, Eduardo Cunha e outros foram absolvidos em 2021. O juiz não viu prova da organização criminosa.",
+     "fontes": [
+      "mdbquad"
+     ]
+    },
+    {
+     "status": "anulada",
+     "titulo": "Eduardo Cunha, ex-presidente da Câmara",
+     "texto": "O STF anulou em 2023 uma condenação dele na Lava Jato.",
+     "fontes": [
+      "cunha"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "Um partido que apoia lados diferentes em cada estado pode ser moderado, ou pode não ter posição. Pergunte ao candidato do MDB com quem ele vai votar, e não só o que ele pensa.",
+    "fontes": [
+     "t2"
+    ]
+   },
+   "agora": {
+    "texto": "Em novembro de 2026, MDB e PSDB conversavam sobre formar uma federação.",
+    "fontes": [
+     "fusoes"
+    ]
+   }
+  },
+  {
+   "id": "podemos",
+   "sigla": "Podemos",
+   "nome": "Podemos",
+   "numero": 20,
+   "registro": 1997,
+   "deputados": 27,
+   "senadores": 2,
+   "fundo": 245.97,
+   "nota": 7.24,
+   "origem": {
+    "texto": "O registro é de 1997. O nome Podemos veio depois.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "Diz seguir três princípios: “Transparência, Participação e Democracia Direta”.",
+    "fontes": [
+     "ppode"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+   "casos": [],
+   "cobrar": {
+    "texto": "Quem defende transparência deveria querer voto aberto. Na PEC da Blindagem, que previa votação secreta, 14 deputados do partido votaram a favor e 3 contra.",
+    "fontes": [
+     "ppode",
+     "vblindagem"
+    ]
+   }
+  },
+  {
+   "id": "psb",
+   "sigla": "PSB",
+   "nome": "Partido Socialista Brasileiro",
+   "numero": 40,
+   "registro": 1988,
+   "deputados": 15,
+   "senadores": 4,
+   "fundo": 152.25,
+   "nota": 4.05,
+   "origem": {
+    "texto": "Teve o registro em 1988, na volta da democracia. Aprovou um programa novo em 2022.",
+    "fontes": [
+     "tse",
+     "ppsb"
+    ]
+   },
+   "diz": {
+    "texto": "O programa de 2022 fala em reforma do Estado, economia verde, igualdade e um “socialismo criativo”.",
+    "fontes": [
+     "ppsb"
+    ]
+   },
+   "em2026": "Fez parte da coligação de Lula.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Abelardo Camarinha, ex-deputado",
+     "texto": "Condenado pelo STF em 2012 por crime de responsabilidade, com pena alternativa.",
+     "fontes": [
+      "stfparl"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido apoiou Lula e se dividiu na PEC da Blindagem: 9 votos a favor e 6 contra. Pergunte qual é a posição dele sobre punir políticos.",
+    "fontes": [
+     "vblindagem"
+    ]
+   },
+   "agora": {
+    "texto": "Em novembro de 2026, negociava uma federação com o PDT.",
+    "fontes": [
+     "fusoes"
+    ]
+   }
+  },
+  {
+   "id": "psol",
+   "sigla": "PSOL",
+   "nome": "Partido Socialismo e Liberdade",
+   "numero": 50,
+   "registro": 2005,
+   "deputados": 14,
+   "senadores": 0,
+   "fundo": 131.51,
+   "nota": 1.28,
+   "origem": {
+    "texto": "Foi registrado em 2005, no primeiro governo Lula.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "É anticapitalista e defende socialismo com democracia. Propõe reforma agrária, tarifa zero no transporte, reverter privatizações, renda básica e aborto legal pelo SUS.",
+    "fontes": [
+     "ppsol"
+    ]
+   },
+   "em2026": "Apoiou Lula nos dois turnos.",
+   "casos": [
+    {
+     "status": "punicao",
+     "titulo": "Glauber Braga, deputado",
+     "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025. Não é uma condenação da Justiça.",
+     "fontes": [
+      "glauber"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O PSOL apoiou Lula, mas deu 12 votos contra o arcabouço fiscal, uma proposta do governo dele. Pergunte de onde viria o dinheiro para o que o programa promete.",
+    "fontes": [
+     "varcabouco",
+     "ppsol"
+    ]
+   },
+   "federacao": "PSOL e Rede",
+   "agora": {
+    "texto": "Em dezembro de 2026, Guilherme Boulos estava de saída para o PT, e outros deputados podiam ir junto.",
+    "fontes": [
+     "boulos"
+    ]
+   }
+  },
+  {
+   "id": "pcdob",
+   "sigla": "PCdoB",
+   "nome": "Partido Comunista do Brasil",
+   "numero": 65,
+   "registro": 1988,
+   "deputados": 11,
+   "senadores": 0,
+   "fundo": 60.53,
+   "nota": 1.92,
+   "origem": {
+    "texto": "Teve o registro em 1988, já na democracia.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "Quer passar do capitalismo a um socialismo “com feição brasileira”, por meio de um projeto nacional de desenvolvimento. Também propõe mandato fixo para os ministros do STF.",
+    "fontes": [
+     "ppcdob"
+    ]
+   },
+   "em2026": "Fez parte da coligação de Lula.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Protógenes Queiroz, ex-deputado",
+     "texto": "Condenado pelo STF em 2014 por violar segredo da função e por fraude processual.",
+     "fontes": [
+      "stfparl"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido diz que “não há passagem direta do capitalismo para o socialismo”. Pergunte como as liberdades e as eleições ficam nesse caminho.",
+    "fontes": [
+     "ppcdob"
+    ]
+   },
+   "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+  },
+  {
+   "id": "psdb",
+   "sigla": "PSDB",
+   "nome": "Partido da Social Democracia Brasileira",
+   "numero": 45,
+   "registro": 1989,
+   "deputados": 11,
+   "senadores": 2,
+   "fundo": 147.9,
+   "nota": 7.11,
+   "origem": {
+    "texto": "Foi registrado em 1989 e governou o país com Fernando Henrique Cardoso, de 1995 a 2002.",
+    "fontes": [
+     "tse",
+     "ppsdb"
+    ]
+   },
+   "diz": {
+    "texto": "O programa fala em democracia, estabilidade da economia, equilíbrio entre Estado e mercado, educação dos jovens e voto distrital.",
+    "fontes": [
+     "ppsdb"
+    ]
+   },
+   "em2026": "Não apoiou ninguém: liberou os seus integrantes nos dois turnos.",
+   "casos": [
+    {
+     "status": "recurso",
+     "titulo": "Eduardo Azeredo, ex-governador de Minas",
+     "texto": "Condenado no caso conhecido como mensalão tucano. Em 2021, o STF mandou o processo para a Justiça Eleitoral, que decidiria se a condenação ainda valia. Não achei o desfecho.",
+     "fontes": [
+      "azeredo"
+     ]
+    },
+    {
+     "status": "absolvicao",
+     "titulo": "Marco Tebaldi, ex-deputado",
+     "texto": "Condenado por crime de responsabilidade e absolvido pelo STF em 2015.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "absolvicao",
+     "titulo": "Aécio Neves, presidente do partido",
+     "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público disse que ia recorrer, e não achei o desfecho.",
+     "fontes": [
+      "aecio"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido diz que nasceu junto com a democracia brasileira. No PL da Dosimetria, foram 10 votos a favor de reduzir as penas e 2 contra. Pergunte como ele explica isso.",
+    "fontes": [
+     "ppsdb",
+     "vdosimetria"
+    ]
+   },
+   "agora": {
+    "texto": "A federação com o Cidadania não continua em 2027. O PSDB conversava com o MDB em novembro de 2026.",
+    "fontes": [
+     "cidadania",
+     "fusoes"
+    ]
+   }
+  },
+  {
+   "id": "novo",
+   "sigla": "Novo",
+   "nome": "Partido Novo",
+   "numero": 30,
+   "registro": 2015,
+   "deputados": 10,
+   "senadores": 3,
+   "fundo": 37.04,
+   "nota": 8.13,
+   "origem": {
+    "texto": "Foi registrado em 2015, por pessoas que queriam um Estado menor.",
+    "fontes": [
+     "tse",
+     "pnovo"
+    ]
+   },
+   "diz": {
+    "texto": "Quer reduzir o tamanho e as funções do Estado, “para torná-lo mais produtivo e mais honesto”, e pouca intervenção na economia.",
+    "fontes": [
+     "pnovo"
+    ]
+   },
+   "em2026": "Lançou Romeu Zema e apoiou Flávio Bolsonaro no segundo turno.",
+   "casos": [],
+   "cobrar": {
+    "texto": "Em 2018 um fundador escreveu que o partido era contra o fundo partidário “em todas as suas modalidades”. Em 2024 o Novo passou a usar o Fundo Eleitoral. O presidente do partido disse: “Decidimos usar as mesmas armas dos nossos adversários”.",
+    "fontes": [
+     "pnovo",
+     "novofundo"
+    ]
+   }
+  },
+  {
+   "id": "pv",
+   "sigla": "PV",
+   "nome": "Partido Verde",
+   "numero": 43,
+   "registro": 1993,
+   "deputados": 7,
+   "senadores": 0,
+   "fundo": 45.18,
+   "nota": 5.29,
+   "origem": {
+    "texto": "Teve o registro em 1993 e faz parte do movimento verde internacional.",
+    "fontes": [
+     "tse",
+     "ppv"
+    ]
+   },
+   "diz": {
+    "texto": "Defende a “ecologia política”: energia limpa, reforma agrária, renda mínima, descriminalizar o uso de drogas e legalizar o aborto.",
+    "fontes": [
+     "ppv"
+    ]
+   },
+   "em2026": "Fez parte da coligação de Lula.",
+   "casos": [],
+   "cobrar": {
+    "texto": "O partido se dividiu ao meio na PEC da Blindagem, 2 a 2. No marco temporal, um deputado votou contra a posição dos outros cinco.",
+    "fontes": [
+     "vblindagem",
+     "vmarco"
+    ]
+   },
+   "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+  },
+  {
+   "id": "pdt",
+   "sigla": "PDT",
+   "nome": "Partido Democrático Trabalhista",
+   "numero": 12,
+   "registro": 1981,
+   "deputados": 6,
+   "senadores": 1,
+   "fundo": 169.29,
+   "nota": 3.92,
+   "origem": {
+    "texto": "Foi registrado em 1981, na volta do sistema com vários partidos. Segue o trabalhismo, a tradição de Getúlio Vargas.",
+    "fontes": [
+     "tse",
+     "ppdt"
+    ]
+   },
+   "diz": {
+    "texto": "Põe crianças e jovens como prioridade máxima. Defende trabalhadores, reforma agrária, ensino gratuito e o Estado nos setores estratégicos.",
+    "fontes": [
+     "ppdt"
+    ]
+   },
+   "em2026": "Fez parte da coligação de Lula.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Acir Gurgacz, ex-senador",
+     "texto": "Condenado pelo STF em 2018 por crime contra o sistema financeiro.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "investigacao",
+     "titulo": "Weverton Rocha, senador",
+     "texto": "Investigado no caso dos descontos do INSS. Ele diz que não há base para isso.",
+     "fontes": [
+      "master",
+      "cpmi"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O programa põe as crianças em primeiro lugar. Em 2025, o partido deu 10 votos à PEC da Blindagem e 5 contra. Pergunte por que proteger parlamentares virou prioridade.",
+    "fontes": [
+     "vblindagem"
+    ]
+   },
+   "agora": {
+    "texto": "Não alcançou a cláusula de desempenho em 2026 e negociava uma federação.",
+    "fontes": [
+     "clausula",
+     "fusoes"
+    ]
+   }
+  },
+  {
+   "id": "avante",
+   "sigla": "Avante",
+   "nome": "Avante",
+   "numero": 70,
+   "registro": 1994,
+   "deputados": 5,
+   "senadores": 0,
+   "fundo": 72.52,
+   "nota": 6.32,
+   "origem": {
+    "texto": "Antes se chamava Partido Trabalhista do Brasil, o PTdoB. Mudou de nome em 2017.",
+    "fontes": [
+     "pavante"
+    ]
+   },
+   "diz": {
+    "texto": "Lista sete valores: compromisso, prosperidade, humanidade, coletividade, diálogo, transparência e liberdade. São palavras com que quase todo partido concordaria.",
+    "fontes": [
+     "pavante"
+    ]
+   },
+   "em2026": "Lançou Augusto Cury, terceiro colocado. Ele apoiou Flávio no segundo turno.",
+   "casos": [
+    {
+     "status": "acordo",
+     "titulo": "André Janones, deputado",
+     "texto": "Investigado por “rachadinha”, ficar com parte do salário de assessores. Fez um acordo com a Procuradoria-Geral, homologado pelo STF em 2025, para devolver dinheiro e encerrar o caso.",
+     "fontes": [
+      "janones"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "Peça uma proposta concreta. Valores bonitos não dizem o que o partido faria com o seu imposto.",
+    "fontes": [
+     "pavante"
+    ]
+   },
+   "agora": {
+    "texto": "Não alcançou a cláusula de desempenho em 2026.",
+    "fontes": [
+     "clausula"
+    ]
+   }
+  },
+  {
+   "id": "prd",
+   "sigla": "PRD",
+   "nome": "Partido Renovação Democrática",
+   "numero": 25,
+   "registro": 2023,
+   "deputados": 5,
+   "senadores": 0,
+   "fundo": 71.82,
+   "nota": 7.33,
+   "origem": {
+    "texto": "Surgiu em 2023, da fusão do PTB com o Patriota. Nenhum dos dois tinha alcançado a cláusula de desempenho em 2022, e juntos voltaram a receber dinheiro público.",
+    "fontes": [
+     "pprd"
+    ]
+   },
+   "diz": {
+    "texto": "É descrito como de direita, com conservadorismo social, religião cristã e liberalismo econômico. O antigo PTB vinha do trabalhismo de Getúlio Vargas, o que mostra como uma sigla pode mudar.",
+    "fontes": [
+     "pprd"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno.",
+   "casos": [
+    {
+     "status": "condenacao",
+     "titulo": "Roberto Jefferson, ex-presidente do PTB",
+     "texto": "Condenado no mensalão. Em 2024, o STF o condenou de novo, por ataques aos Poderes, calúnia e homofobia. Ele ficou fora da direção do PRD.",
+     "fontes": [
+      "mensalao",
+      "jefferson",
+      "pprd"
+     ]
+    },
+    {
+     "status": "condenacao",
+     "titulo": "Daniel Silveira, José Tatico e Nilton Capixaba, do antigo PTB",
+     "texto": "O STF condenou Silveira por ameaças à democracia (2022), Tatico por crimes contra a Previdência (2010) e Capixaba por corrupção (2018).",
+     "fontes": [
+      "stfparl"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "A fusão nasceu também de uma conta: sem ela, os dois perderiam o fundo. Pergunte que ideia une o partido, além do dinheiro.",
+    "fontes": [
+     "pprd"
+    ]
+   },
+   "notaDe": "média entre PTB (6,10) e Patriota (8,55), que formaram o partido",
+   "federacao": "Renovação Solidária (PRD e Solidariedade)",
+   "agora": {
+    "texto": "A federação não alcançou a cláusula de desempenho em 2026.",
+    "fontes": [
+     "clausula"
+    ]
+   }
+  },
+  {
+   "id": "solidariedade",
+   "sigla": "Solidariedade",
+   "nome": "Solidariedade",
+   "numero": 77,
+   "registro": 2013,
+   "deputados": 2,
+   "senadores": 0,
+   "fundo": 88.53,
+   "nota": 6.5,
+   "origem": {
+    "texto": "Foi registrado em 2013. É presidido por Paulo Pereira da Silva, o Paulinho da Força, que veio do movimento sindical.",
+    "fontes": [
+     "tse"
+    ]
+   },
+   "diz": {
+    "texto": "Diz que nasceu “com o objetivo de combater desigualdades e ajudar aqueles que mais precisam”. Defende trabalho, direitos humanos e desenvolvimento sustentável.",
+    "fontes": [
+     "psolid"
+    ]
+   },
+   "em2026": "Ficou neutro no primeiro turno.",
+   "casos": [
+    {
+     "status": "absolvicao",
+     "titulo": "Paulinho da Força, presidente do partido",
+     "texto": "Condenado por uma turma do STF em 2020 e absolvido pelo plenário em 2023.",
+     "fontes": [
+      "stfparl"
+     ]
+    },
+    {
+     "status": "denuncia",
+     "titulo": "Eurípedes Júnior, ex-presidente do partido",
+     "texto": "Virou réu em 2024, acusado de desviar R$ 36 milhões de dinheiro público do antigo PROS, que se juntou ao Solidariedade. Não achei o desfecho.",
+     "fontes": [
+      "euripedes"
+     ]
+    }
+   ],
+   "cobrar": {
+    "texto": "O partido teve 2 deputados eleitos e R$ 88,5 milhões do Fundo Eleitoral. Pergunte como esse dinheiro foi usado.",
+    "fontes": [
+     "bancadas",
+     "fundao"
+    ]
+   },
+   "federacao": "Renovação Solidária (PRD e Solidariedade)",
+   "agora": {
+    "texto": "A federação não alcançou a cláusula de desempenho em 2026.",
+    "fontes": [
+     "clausula"
+    ]
+   }
+  },
+  {
+   "id": "missao",
+   "sigla": "Missão",
+   "nome": "Partido Missão",
+   "numero": 14,
+   "registro": 2025,
+   "deputados": 1,
+   "senadores": 0,
+   "fundo": 3.31,
+   "nota": null,
+   "origem": {
+    "texto": "Foi criado pelo Movimento Brasil Livre (MBL) e registrado em novembro de 2025. É o partido mais novo do país.",
+    "fontes": [
+     "tse",
+     "pmissao"
+    ]
+   },
+   "diz": {
+    "texto": "Apresenta-se como direita liberal que não é bolsonarista, contra o PT e contra o centrão. Defende livre mercado, penas mais duras, guerra ao crime organizado e fim de privilégios.",
+    "fontes": [
+     "pmissao"
+    ]
+   },
+   "em2026": "Lançou Renan Santos e não apoiou ninguém no segundo turno.",
+   "casos": [],
+   "cobrar": {
+    "texto": "O MBL pedia o fim do dinheiro público para partidos, e o Missão decidiu usar o Fundo Eleitoral. Pergunte o que mudou.",
+    "fontes": [
+     "pmissao"
+    ]
+   },
+   "agora": {
+    "texto": "Não alcançou a cláusula de desempenho em 2026.",
+    "fontes": [
+     "clausula"
+    ]
+   }
+  },
+  {
+   "id": "rede",
+   "sigla": "Rede",
+   "nome": "Rede Sustentabilidade",
+   "numero": 18,
+   "registro": 2015,
+   "deputados": 1,
+   "senadores": 1,
+   "fundo": 35.8,
+   "nota": 4.77,
+   "origem": {
+    "texto": "Foi registrada em 2015, com a sustentabilidade como ideia central.",
+    "fontes": [
+     "tse",
+     "prede"
+    ]
+   },
+   "diz": {
+    "texto": "Quer um desenvolvimento “socialmente justo” e “ambientalmente sustentável”, com economia de baixo carbono, mais participação popular e demarcação de terras indígenas.",
+    "fontes": [
+     "prede"
+    ]
+   },
+   "em2026": "Apoiou Lula nos dois turnos.",
+   "casos": [],
+   "cobrar": {
+    "texto": "O partido quer o fim do que chama de “presidencialismo de coalizão”, em que o governo troca espaço por apoio. Pergunte como governar sem maioria.",
+    "fontes": [
+     "prede"
+    ]
+   },
+   "federacao": "PSOL e Rede"
+  }
+ ],
+ "semDeputado": [
+  {
+   "id": "agir",
+   "sigla": "Agir",
+   "numero": 36,
+   "nota": 7.86,
+   "notaDe": "PTC, o nome da época",
+   "texto": "Coligou com o Avante em 2026.",
+   "fontes": [
+    "t1"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "cidadania",
+   "sigla": "Cidadania",
+   "numero": 23,
+   "nota": 4.92,
+   "notaDe": "PPS, o nome da época",
+   "texto": "A federação com o PSDB acabou, e o partido marcou votação para ser incorporado ao PP.",
+   "fontes": [
+    "cidadania"
+   ],
+   "fundo": 60.71
+  },
+  {
+   "id": "dc",
+   "sigla": "DC",
+   "numero": 27,
+   "nota": 8.11,
+   "texto": "Lançou Clariana Barão e apoiou Flávio Bolsonaro no segundo turno.",
+   "fontes": [
+    "t1",
+    "t2"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "democrata",
+   "sigla": "Democrata",
+   "numero": 35,
+   "nota": 6.9,
+   "notaDe": "PMB, o nome da época",
+   "texto": "Lançou Wilson Grassi.",
+   "fontes": [
+    "t1"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "mobiliza",
+   "sigla": "Mobiliza",
+   "numero": 33,
+   "nota": 6.88,
+   "notaDe": "PMN, o nome da época",
+   "texto": "Não aparece entre os candidatos a presidente nem nas coligações de 2026.",
+   "fontes": [
+    "t1"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "pcb",
+   "sigla": "PCB",
+   "numero": 21,
+   "nota": 0.91,
+   "texto": "Lançou Edmilson Costa. No segundo turno apoiou Lula, com críticas ao governo.",
+   "fontes": [
+    "t1",
+    "t2"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "pco",
+   "sigla": "PCO",
+   "numero": 29,
+   "nota": 0.61,
+   "texto": "Lançou Rui Costa Pimenta e orientou voto nulo no segundo turno.",
+   "fontes": [
+    "t1",
+    "t2"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "prtb",
+   "sigla": "PRTB",
+   "numero": 28,
+   "nota": 7.45,
+   "texto": "Lançou Leonardo Avalanche.",
+   "fontes": [
+    "t1"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "pstu",
+   "sigla": "PSTU",
+   "numero": 16,
+   "nota": 0.51,
+   "texto": "Lançou Hertz Dias. No segundo turno apoiou Lula, com críticas ao governo.",
+   "fontes": [
+    "t1",
+    "t2"
+   ],
+   "fundo": 3.31
+  },
+  {
+   "id": "up",
+   "sigla": "UP",
+   "numero": 80,
+   "nota": null,
+   "texto": "Lançou Samara Martins e apoiou Lula no segundo turno.",
+   "fontes": [
+    "t1",
+    "t2"
+   ],
+   "fundo": 3.31
+  }
+ ],
+ "votacoes": [
+  {
+   "id": "arcabouco",
+   "data": "23 de maio de 2023",
+   "nome": "Arcabouço fiscal",
+   "oque": "Criar uma regra nova para limitar o crescimento dos gastos do governo, no lugar do teto de gastos.",
+   "sim": "Dá uma regra que dá para cumprir: controla a dívida sem congelar saúde e educação.",
+   "nao": "Para uns, é frouxa e deixa a dívida crescer. Para outros, ainda corta o que os mais pobres precisam.",
+   "total": [
+    372,
+    108
+   ],
+   "votos": {
+    "pt": [
+     66,
+     0
+    ],
+    "pdt": [
+     18,
+     0
+    ],
+    "psb": [
+     14,
+     0
+    ],
+    "pcdob": [
+     7,
+     0
+    ],
+    "avante": [
+     5,
+     0
+    ],
+    "solidariedade": [
+     4,
+     0
+    ],
+    "cidadania": [
+     3,
+     0
+    ],
+    "psd": [
+     40,
+     2
+    ],
+    "mdb": [
+     32,
+     3
+    ],
+    "uniao": [
+     50,
+     7
+    ],
+    "republicanos": [
+     34,
+     5
+    ],
+    "pp": [
+     39,
+     7
+    ],
+    "podemos": [
+     10,
+     2
+    ],
+    "pv": [
+     4,
+     1
+    ],
+    "psdb": [
+     11,
+     3
+    ],
+    "pl": [
+     30,
+     60
+    ],
+    "psol": [
+     0,
+     12
+    ],
+    "novo": [
+     0,
+     3
+    ],
+    "rede": [
+     0,
+     1
+    ]
+   },
+   "outros": [
+    {
+     "nome": "PSC",
+     "votos": [
+      3,
+      1
+     ]
+    },
+    {
+     "nome": "Patriota",
+     "votos": [
+      2,
+      1
+     ]
+    }
+   ],
+   "fontes": [
+    "varcabouco"
+   ],
+   "repare": "PSOL, Rede e Novo votaram contra por motivos opostos. O mesmo “não” pode ter razões contrárias."
+  },
+  {
+   "id": "marco-temporal",
+   "data": "30 de maio de 2023",
+   "nome": "Marco temporal",
+   "oque": "Dizer que os indígenas só têm direito às terras que ocupavam em 5 de outubro de 1988.",
+   "sim": "Dá segurança a quem comprou e produz na terra, e põe um fim nas disputas.",
+   "nao": "Pune povos que foram expulsos antes de 1988 e contraria a Constituição.",
+   "total": [
+    283,
+    155
+   ],
+   "votos": {
+    "avante": [
+     4,
+     3
+    ],
+    "cidadania": [
+     2,
+     1
+    ],
+    "mdb": [
+     22,
+     8
+    ],
+    "novo": [
+     3,
+     0
+    ],
+    "pcdob": [
+     0,
+     6
+    ],
+    "pdt": [
+     1,
+     14
+    ],
+    "pl": [
+     82,
+     1
+    ],
+    "podemos": [
+     7,
+     3
+    ],
+    "pp": [
+     37,
+     4
+    ],
+    "psb": [
+     3,
+     12
+    ],
+    "psd": [
+     25,
+     8
+    ],
+    "psdb": [
+     10,
+     2
+    ],
+    "psol": [
+     0,
+     12
+    ],
+    "pt": [
+     0,
+     65
+    ],
+    "pv": [
+     1,
+     5
+    ],
+    "rede": [
+     0,
+     1
+    ],
+    "republicanos": [
+     33,
+     4
+    ],
+    "solidariedade": [
+     1,
+     2
+    ],
+    "uniao": [
+     48,
+     2
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Patriota",
+     "votos": [
+      2,
+      2
+     ]
+    },
+    {
+     "nome": "PSC",
+     "votos": [
+      2,
+      0
+     ]
+    }
+   ],
+   "fontes": [
+    "vmarco"
+   ],
+   "ver": {
+    "texto": "O que aconteceu depois com o marco temporal",
+    "rota": "#/aula/brasil-mudancas"
+   }
+  },
+  {
+   "id": "tributaria",
+   "data": "6 de julho de 2023",
+   "nome": "Reforma tributária (1º turno)",
+   "oque": "Trocar vários impostos sobre o consumo por impostos mais simples e iguais no país todo.",
+   "sim": "Simplifica, reduz disputas na Justiça e ajuda a economia a crescer.",
+   "nao": "Pode aumentar o imposto de alguns setores e tirar poder de estados e cidades.",
+   "total": [
+    382,
+    118
+   ],
+   "votos": {
+    "avante": [
+     6,
+     1
+    ],
+    "cidadania": [
+     4,
+     0
+    ],
+    "mdb": [
+     36,
+     6
+    ],
+    "novo": [
+     1,
+     2
+    ],
+    "pcdob": [
+     6,
+     0
+    ],
+    "pdt": [
+     16,
+     1
+    ],
+    "pl": [
+     20,
+     75
+    ],
+    "podemos": [
+     10,
+     2
+    ],
+    "pp": [
+     40,
+     9
+    ],
+    "psb": [
+     15,
+     0
+    ],
+    "psd": [
+     39,
+     4
+    ],
+    "psdb": [
+     12,
+     2
+    ],
+    "psol": [
+     10,
+     0
+    ],
+    "pt": [
+     67,
+     0
+    ],
+    "pv": [
+     6,
+     0
+    ],
+    "rede": [
+     1,
+     0
+    ],
+    "republicanos": [
+     36,
+     3
+    ],
+    "solidariedade": [
+     4,
+     0
+    ],
+    "uniao": [
+     48,
+     11
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Patriota",
+     "votos": [
+      3,
+      1
+     ]
+    },
+    {
+     "nome": "PSC",
+     "votos": [
+      2,
+      1
+     ]
+    }
+   ],
+   "fontes": [
+    "vtributaria"
+   ],
+   "repare": "Houve 3 abstenções, todas do PSOL."
+  },
+  {
+   "id": "blindagem",
+   "data": "16 de setembro de 2025",
+   "nome": "PEC da Blindagem",
+   "oque": "Exigir que a própria Câmara ou o Senado autorize, em votação secreta, abrir processo criminal contra um parlamentar.",
+   "sim": "Protege o mandato de pressões e de perseguição por parte de juízes.",
+   "nao": "Deixa os políticos julgarem os colegas em segredo e dificulta punir crimes.",
+   "total": [
+    353,
+    134
+   ],
+   "votos": {
+    "avante": [
+     6,
+     1
+    ],
+    "cidadania": [
+     3,
+     1
+    ],
+    "mdb": [
+     35,
+     5
+    ],
+    "novo": [
+     0,
+     4
+    ],
+    "pcdob": [
+     0,
+     9
+    ],
+    "pdt": [
+     10,
+     5
+    ],
+    "pl": [
+     83,
+     0
+    ],
+    "pp": [
+     46,
+     3
+    ],
+    "prd": [
+     5,
+     0
+    ],
+    "psb": [
+     9,
+     6
+    ],
+    "psd": [
+     25,
+     18
+    ],
+    "psdb": [
+     6,
+     6
+    ],
+    "psol": [
+     0,
+     14
+    ],
+    "pt": [
+     12,
+     51
+    ],
+    "pv": [
+     2,
+     2
+    ],
+    "podemos": [
+     14,
+     3
+    ],
+    "rede": [
+     0,
+     1
+    ],
+    "republicanos": [
+     42,
+     0
+    ],
+    "solidariedade": [
+     2,
+     1
+    ],
+    "uniao": [
+     53,
+     4
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "vblindagem",
+    "blindagemfim"
+   ],
+   "depois": "Uma comissão do Senado rejeitou a proposta por unanimidade em setembro de 2025, e ela foi arquivada."
+  },
+  {
+   "id": "dosimetria",
+   "data": "10 de dezembro de 2025",
+   "nome": "PL da Dosimetria",
+   "oque": "Reduzir as penas de quem foi condenado pelo 8 de Janeiro e pela tentativa de golpe, inclusive Jair Bolsonaro.",
+   "sim": "As penas foram exageradas para muita gente, e reduzir ajuda a pacificar o país.",
+   "nao": "Alivia quem atacou a democracia e incentiva outra tentativa.",
+   "total": [
+    291,
+    148
+   ],
+   "votos": {
+    "avante": [
+     6,
+     1
+    ],
+    "cidadania": [
+     3,
+     0
+    ],
+    "mdb": [
+     25,
+     5
+    ],
+    "novo": [
+     5,
+     0
+    ],
+    "pcdob": [
+     0,
+     9
+    ],
+    "pdt": [
+     1,
+     13
+    ],
+    "pl": [
+     75,
+     1
+    ],
+    "podemos": [
+     14,
+     1
+    ],
+    "pp": [
+     39,
+     2
+    ],
+    "prd": [
+     5,
+     0
+    ],
+    "psb": [
+     1,
+     12
+    ],
+    "psd": [
+     24,
+     12
+    ],
+    "psdb": [
+     10,
+     2
+    ],
+    "psol": [
+     0,
+     12
+    ],
+    "pt": [
+     0,
+     65
+    ],
+    "pv": [
+     0,
+     3
+    ],
+    "rede": [
+     0,
+     3
+    ],
+    "republicanos": [
+     32,
+     2
+    ],
+    "solidariedade": [
+     4,
+     1
+    ],
+    "uniao": [
+     47,
+     4
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "vdosimetria",
+    "dosimetriafim"
+   ],
+   "depois": "Lula vetou, o Congresso derrubou o veto em maio de 2026, e em dezembro o STF validou a lei por 8 a 2."
+  },
+  {
+   "id": "escala-6x1",
+   "data": "27 de maio de 2026",
+   "nome": "Fim da escala 6x1 (1º turno)",
+   "oque": "Mudar a Constituição para acabar com a escala de seis dias de trabalho por um de folga.",
+   "sim": "Dá descanso, saúde e tempo com a família a quem trabalha.",
+   "nao": "Encarece a contratação, sobretudo em pequenos negócios, e pode tirar empregos.",
+   "total": [
+    472,
+    22
+   ],
+   "votos": {
+    "pl": [
+     83,
+     11
+    ],
+    "pt": [
+     65,
+     0
+    ],
+    "uniao": [
+     46,
+     2
+    ],
+    "psd": [
+     47,
+     1
+    ],
+    "pp": [
+     42,
+     1
+    ],
+    "republicanos": [
+     41,
+     0
+    ],
+    "mdb": [
+     32,
+     2
+    ],
+    "podemos": [
+     27,
+     0
+    ],
+    "psdb": [
+     17,
+     0
+    ],
+    "psb": [
+     17,
+     0
+    ],
+    "psol": [
+     12,
+     0
+    ],
+    "pcdob": [
+     11,
+     0
+    ],
+    "pdt": [
+     8,
+     0
+    ],
+    "solidariedade": [
+     6,
+     0
+    ],
+    "pv": [
+     6,
+     0
+    ],
+    "novo": [
+     0,
+     4
+    ],
+    "avante": [
+     5,
+     0
+    ],
+    "rede": [
+     4,
+     0
+    ],
+    "prd": [
+     2,
+     0
+    ],
+    "missao": [
+     0,
+     1
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v6x1",
+    "6x1fim"
+   ],
+   "diferenca": [
+    1,
+    0
+   ],
+   "depois": "O Senado aprovou em outubro de 2026, e a mudança começou a valer em 15 de dezembro: dois dias de folga e 42 horas por semana, até chegar a 40."
+  }
+ ],
+ "juntos": [
+  {
+   "titulo": "Isenção do imposto de renda até R$ 5 mil",
+   "data": "1º de outubro de 2025",
+   "texto": "Passou por 493 a 0, sem nenhum voto contra. Quem diz “foi o meu partido que deu” esquece essa parte.",
+   "fontes": [
+    "vir"
+   ]
+  },
+  {
+   "titulo": "Perdão de multas dos próprios partidos",
+   "data": "11 de julho de 2024",
+   "texto": "A chamada PEC da Anistia livrou os partidos de multas por não cumprirem as cotas para mulheres e negros. Passou por 344 a 89. Só o Novo e a federação PSOL e Rede orientaram contra. PL e PT, rivais em quase tudo, não orientaram contra, e houve deputados dos dois que discordaram.",
+   "fontes": [
+    "vanistia",
+    "vanistia2"
+   ]
+  }
+ ],
+ "comoFunciona": [
+  {
+   "nome": "O que é um partido",
+   "texto": "Um grupo registrado na Justiça Eleitoral que disputa eleições para governar segundo um programa. No Brasil, só se candidata quem é filiado a um. Eram 30 em dezembro de 2026.",
+   "fontes": [
+    "tse"
+   ]
+  },
+  {
+   "nome": "Federação",
+   "texto": "Partidos que atuam como um só, na eleição e no Congresso, mas mantêm nome e programa. Em 2026 eram cinco: PT, PCdoB e PV; União e PP; PSOL e Rede; PRD e Solidariedade; PSDB e Cidadania. Esta última não vai continuar em 2027.",
+   "fontes": [
+    "clausula",
+    "cidadania"
+   ]
+  },
+  {
+   "nome": "Cláusula de desempenho",
+   "texto": "Votos ou deputados mínimos para receber o fundo partidário e ter tempo de rádio e TV. Em 2026: 2,5% dos votos para deputado federal, com 1,5% em nove estados, ou 13 deputados em nove estados. Quem não alcança continua existindo. PDT, Avante, Missão e a federação PRD e Solidariedade ficaram de fora. PSOL e Rede entraram depois que o TSE mudou a regra de arredondamento.",
+   "fontes": [
+    "clausula",
+    "psolclausula"
+   ]
+  },
+  {
+   "nome": "Esquerda, centro e direita",
+   "texto": "São resumos. Quase sempre falam de quanto o Estado deve agir na economia e de quanto a sociedade deve mudar os costumes. O mesmo partido pode ser de um lado num tema e de outro em outro. A nota de 0 a 10 nesta área é a média do que 519 cientistas políticos responderam em 2018, antes de Bolsonaro entrar no PL.",
+   "fontes": [
+    "ideologia"
+   ]
+  }
+ ],
+ "dinheiro": [
+  {
+   "nome": "Fundo Eleitoral",
+   "texto": "R$ 4,9 bilhões de dinheiro público para a campanha de 2026. A maior parte vai para quem elegeu mais deputados e teve mais votos na eleição anterior.",
+   "fontes": [
+    "fundao",
+    "regrafundao"
+   ]
+  },
+  {
+   "nome": "Fundo Partidário",
+   "texto": "Dinheiro público de todo ano, para manter o partido. Foram R$ 1,126 bilhão em 2025, para 19 partidos. O PL recebeu R$ 192 milhões, e o PT, R$ 140 milhões.",
+   "fontes": [
+    "fp"
+   ]
+  },
+  {
+   "nome": "Doações",
+   "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas estão proibidas desde 2015. Em dezembro de 2026, o Senado aprovou uma proposta que permitiria a volta delas em certos anos, e o texto foi para a Câmara.",
+   "fontes": [
+    "doacao"
+   ]
+  }
+ ],
+ "polarizacao": {
+  "numeros": [
+   {
+    "valor": "62%",
+    "texto": "dos eleitores dizem que nenhum partido os representa. O PT representa 18%, e o PL, 14%.",
+    "ano": "novembro de 2026",
+    "fontes": [
+     "quaest"
+    ]
+   },
+   {
+    "valor": "De 3% a 21%",
+    "texto": "é o quanto cresceu a rejeição ao PL de 2022 a 2026. A rejeição ao PT foi de 21% para 25%.",
+    "ano": "2022 e 2026",
+    "fontes": [
+     "quaest"
+    ]
+   },
+   {
+    "valor": "54%",
+    "texto": "dos brasileiros estão nos dois grupos do meio, os que o estudo chama de “invisíveis”. Os dois grupos mais militantes, um de cada lado, somam 11%.",
+    "ano": "estudo da More in Common",
+    "fontes": [
+     "invisivel"
+    ]
+   }
+  ],
+  "imagina": {
+   "texto": "Uma pesquisa perguntou o que cada lado pensa e o que imagina que o outro pensa. A nota vai de 0 a 100 e mede o quanto a pessoa concorda.",
+   "itens": [
+    {
+     "de": "Apoiadores de Bolsonaro",
+     "por": "apoiadores de Lula",
+     "frase": "É bom que pobres possam andar de avião",
+     "real": 86,
+     "imaginado": 69
+    },
+    {
+     "de": "Apoiadores de Bolsonaro",
+     "por": "apoiadores de Lula",
+     "frase": "Homens e mulheres devem ganhar igual",
+     "real": 94,
+     "imaginado": 73
+    },
+    {
+     "de": "Apoiadores de Bolsonaro",
+     "por": "apoiadores de Lula",
+     "frase": "Defender a democracia",
+     "real": 71,
+     "imaginado": 65
+    },
+    {
+     "de": "Apoiadores de Lula",
+     "por": "apoiadores de Bolsonaro",
+     "frase": "A pobreza não justifica o crime",
+     "real": 86,
+     "imaginado": 67
+    },
+    {
+     "de": "Apoiadores de Lula",
+     "por": "apoiadores de Bolsonaro",
+     "frase": "Cada um deve ter a sua renda, sem depender do governo",
+     "real": 84,
+     "imaginado": 65
+    },
+    {
+     "de": "Apoiadores de Lula",
+     "por": "apoiadores de Bolsonaro",
+     "frase": "A família é a base de tudo",
+     "real": 95,
+     "imaginado": 72
+    }
+   ],
+   "limite": "Foram 2.000 entrevistas em agosto de 2026. Concordar com uma frase bonita é fácil; as brigas aparecem quando se decide como fazer. Mesmo assim, os dois lados erram para o mesmo lado: imaginam o outro pior do que ele diz ser.",
+   "fontes": [
+    "ipsos"
+   ]
+  },
+  "ideia": {
+   "titulo": "Discordar e odiar são coisas diferentes",
+   "texto": [
+    "Os pesquisadores separam duas polarizações. A de ideias é a distância entre o que os grupos defendem. A afetiva é o quanto um grupo desgosta e desconfia do outro.",
+    "A segunda pode crescer sem a primeira. Nela, o partido vira identidade, como um time ou uma religião. Criticar o partido passa a parecer um ataque à pessoa. É a ideia do bezerro de ouro: adorar uma coisa que nós mesmos fizemos.",
+    "No Brasil, um estudo com 5.400 pessoas viu que nove em cada dez exageravam o quanto petistas e antipetistas são “típicos”. Quem mais exagerava via os dois lados mais distantes e queria menos contato com o outro."
+   ],
+   "fontes": [
+    "iyengar",
+    "samuels"
+   ]
+  },
+  "leituras": [
+   {
+    "nome": "O partido virou identidade",
+    "texto": "Nós separamos o mundo em “nós” e “eles”. Quando religião, região e partido andam juntos, a rivalidade fica mais forte.",
+    "limite": "A maior parte destes estudos é dos Estados Unidos. No Brasil, a maioria nem tem partido.",
+    "fontes": [
+     "iyengar",
+     "quaest"
+    ]
+   },
+   {
+    "nome": "A mídia e as redes aumentam a briga",
+    "texto": "Mensagens de ataque estão ligadas a mais hostilidade contra o outro lado.",
+    "limite": "Os autores da revisão dizem que as provas sobre mídia e “bolhas” são mistas. Culpar só a internet é simples demais.",
+    "fontes": [
+     "iyengar"
+    ]
+   },
+   {
+    "nome": "Há motivos reais para o conflito",
+    "texto": "Os partidos votam mesmo de forma oposta em temas graves. Houve uma tentativa de golpe julgada pelo STF, e houve corrupção condenada em vários partidos. Indignar-se com isso não é irracional.",
+    "limite": "O motivo explica a raiva contra um ato ou um líder. Não explica odiar o vizinho que votou diferente.",
+    "fontes": [
+     "vdosimetria",
+     "dosimetriafim",
+     "stfparl"
+    ]
+   }
+  ],
+  "historia": [
+   {
+    "titulo": "Constantinopla, 532: torcidas que viraram partidos",
+    "texto": "Azuis e verdes eram torcidas das corridas de carros. O imperador Justiniano apoiava os azuis. Em janeiro de 532, as duas se uniram contra ele, e o exército matou, segundo o cronista Procópio, mais de 30 mil pessoas no hipódromo.",
+    "parecido": "A cor do grupo dizia quem era amigo e quem era inimigo.",
+    "diferente": "Não havia eleição nem Justiça para resolver o conflito. E o número de mortos vem de cronistas da época, então é incerto.",
+    "fontes": [
+     "nika"
+    ]
+   },
+   {
+    "titulo": "Florença, séculos 13 e 14: guelfos e gibelinos",
+    "texto": "Os guelfos apoiavam o papa, e os gibelinos, o imperador. Na cidade, a disputa se misturou com brigas de família, como um noivado desfeito que terminou em assassinato. Depois de vencer, os guelfos se dividiram em brancos e negros.",
+    "parecido": "Uma disputa distante virou ódio entre vizinhos. E, quando um lado venceu, ele próprio rachou.",
+    "diferente": "Eram famílias armadas numa cidade, e não partidos com milhões de eleitores.",
+    "fontes": [
+     "florenca",
+     "dante"
+    ]
+   },
+   {
+    "titulo": "Brasil, 1954: Getúlio e a UDN",
+    "texto": "A oposição, liderada pela UDN, pressionava Getúlio Vargas a sair. Um atentado contra o jornalista Carlos Lacerda matou um major da Aeronáutica, e a suspeita caiu sobre o governo. Getúlio se matou em 24 de agosto, e milhares de pessoas foram se despedir.",
+    "parecido": "O país se dividiu em torno de uma pessoa, mais do que de um programa.",
+    "diferente": "Havia militares dispostos a intervir. Dez anos depois veio o golpe de 1964.",
+    "fontes": [
+     "getulio",
+     "getulio2"
+    ]
+   },
+   {
+    "titulo": "Brasil, 1965: e se acabassem os partidos?",
+    "texto": "A ditadura extinguiu todos os partidos em 27 de outubro de 1965 e permitiu só dois: a Arena, do governo, e o MDB, a oposição autorizada. Vários partidos só voltaram a existir em 1979.",
+    "parecido": "Muita gente hoje também diz que partido não serve para nada.",
+    "diferente": "Acabar com os partidos não acabou com o conflito. Só tirou das pessoas o jeito legal de disputar o poder.",
+    "fontes": [
+     "bipart"
+    ]
+   }
+  ],
+  "melhora": {
+   "texto": "A revisão de pesquisas aponta dois caminhos com algum resultado: corrigir a ideia exagerada que temos do outro lado e lembrar uma identidade que os dois têm em comum. O contato entre os grupos parece promissor, mas ainda foi pouco testado. No Brasil, 90% das pessoas dizem querer que os partidos trabalhem juntos.",
+   "fontes": [
+    "iyengar",
+    "invisivel"
+   ]
+  }
+ },
+ "julgar": {
+  "passos": [
+   {
+    "nome": "Escolha o que importa para você",
+    "texto": "Renda, segurança, liberdade, família, natureza. Escreva antes de olhar as siglas."
+   },
+   {
+    "nome": "Leia o que o partido diz",
+    "texto": "O programa mostra a promessa. Se ele só tem palavras bonitas, isso também é informação."
+   },
+   {
+    "nome": "Veja como ele votou",
+    "texto": "O voto mostra a prática. Compare o voto com a promessa."
+   },
+   {
+    "nome": "Separe acusação de condenação",
+    "texto": "Investigado não é culpado. Condenado também não prova que todos do partido são iguais."
+   },
+   {
+    "nome": "Use a mesma régua dos dois lados",
+    "texto": "Se um caso é grave no partido que você rejeita, é grave no que você prefere."
+   },
+   {
+    "nome": "Julgue a pessoa candidata",
+    "texto": "Em quase toda votação há deputados que contrariam o próprio partido."
+   }
+  ],
+  "pergunta": "O que faria um partido fazer mal ao país? Escreva o seu critério e teste em dois partidos de lados opostos."
+ },
+ "cartoes": [
+  {
+   "id": "d.partidos-1",
+   "modulo": "direito:partidos",
+   "nivel": 1,
+   "frente": "O que é uma federação de partidos?",
+   "verso": "Partidos que atuam como um só na eleição e no Congresso, mas mantêm nome e programa próprios."
+  },
+  {
+   "id": "d.partidos-2",
+   "modulo": "direito:partidos",
+   "nivel": 1,
+   "frente": "O que é a cláusula de desempenho?",
+   "verso": "O mínimo de votos ou deputados para o partido receber o fundo partidário e ter tempo de rádio e TV."
+  },
+  {
+   "id": "d.partidos-3",
+   "modulo": "direito:partidos",
+   "nivel": 1,
+   "frente": "Qual é a diferença entre polarização de ideias e polarização afetiva?",
+   "verso": "A de ideias é a distância entre o que os grupos defendem. A afetiva é o quanto um grupo desgosta e desconfia do outro."
+  },
+  {
+   "id": "d.partidos-4",
+   "modulo": "direito:partidos",
+   "nivel": 2,
+   "frente": "Quem pode doar dinheiro para uma campanha no Brasil?",
+   "verso": "Pessoas, até 10% da renda do ano anterior. Empresas estão proibidas desde 2015."
+  },
+  {
+   "id": "d.partidos-5",
+   "modulo": "direito:partidos",
+   "nivel": 2,
+   "frente": "Em 2026, a maioria dos eleitores se dizia representada por algum partido?",
+   "verso": "Não. Na pesquisa Quaest de novembro, 62% disseram que nenhum partido os representa."
+  },
+  {
+   "id": "d.partidos-6",
+   "modulo": "direito:partidos",
+   "nivel": 2,
+   "frente": "O que a ditadura fez com os partidos em 1965?",
+   "verso": "Extinguiu todos e permitiu só dois: a Arena, do governo, e o MDB, a oposição autorizada."
+  },
+  {
+   "id": "d.partidos-7",
+   "modulo": "direito:partidos",
+   "nivel": 3,
+   "frente": "PSOL e Novo votaram contra o arcabouço fiscal. Isso quer dizer que pensam igual?",
+   "verso": "Não. Para o PSOL, a regra ainda limitava demais o gasto social. Para o Novo, era frouxa com a dívida."
+  },
+  {
+   "id": "d.partidos-8",
+   "modulo": "direito:partidos",
+   "nivel": 3,
+   "frente": "Um político teve a condenação anulada. O que isso prova?",
+   "verso": "Que o processo tinha um defeito e que ele volta a ser presumido inocente. Não prova que ele fez nem que não fez."
+  },
+  {
+   "id": "d.partidos-9",
+   "modulo": "direito:partidos",
+   "nivel": 4,
+   "frente": "Por que “usar a mesma régua” não é dizer que todos os partidos são iguais?",
+   "verso": "A régua é o critério, e o resultado pode ser diferente. Ser justo é medir igual, e não dar a mesma nota."
+  }
+ ],
+ "fontes": [
+  {
+   "id": "tse",
+   "nome": "TSE, partidos registrados",
+   "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/registrados-no-tse"
+  },
+  {
+   "id": "bancadas",
+   "nome": "CNN Brasil, as bancadas da Câmara e do Senado para 2027",
+   "url": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-como-fica-o-tamanho-das-bancadas-partidarias-do-congresso/"
+  },
+  {
+   "id": "fundao",
+   "nome": "News PB e Estadão, o Fundo Eleitoral de 2026 por partido (dados do TSE)",
+   "url": "https://newspb.com.br/tse-divulga-distribuicao-de-r-49-bi-do-fundo-eleitoral-pl-pt-e-uniao-ficam-com-40-do-total/"
+  },
+  {
+   "id": "regrafundao",
+   "nome": "Correio Braziliense, como o Fundo Eleitoral é dividido",
+   "url": "https://www.correiobraziliense.com.br/politica/2026/06/7434806-fundo-eleitoral-veja-quanto-cada-partido-recebera-dos-rs-49-bi-para-2026.html"
+  },
+  {
+   "id": "fp",
+   "nome": "TSE, Fundo Partidário em 2025",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Janeiro/fundo-partidario-19-partidos-receberam-mais-de-r-1-bilhao-em-2025"
+  },
+  {
+   "id": "doacao",
+   "nome": "Band, quem pode doar para campanhas e a proposta de 2026",
+   "url": "https://www.band.com.br/politica/quando-a-doacao-empresarial-a-campanhas-politicas-foi-proibida-no-brasil"
+  },
+  {
+   "id": "clausula",
+   "nome": "Hub Político, a cláusula de desempenho em 2026",
+   "url": "https://hubpolitico.com.br/inteligencia/relatorios/eleicao-2026/clausula-de-barreira"
+  },
+  {
+   "id": "psolclausula",
+   "nome": "Exame, o TSE e a cláusula do PSOL e da Rede (outubro de 2026)",
+   "url": "https://exame.com/brasil/tse-muda-regra-de-arredondamento-e-psol-rede-supera-clausula-de-barreira/"
+  },
+  {
+   "id": "ideologia",
+   "nome": "Bolognesi, Ribeiro e Codato, classificação dos partidos (revista Dados, 2023)",
+   "url": "https://www.scielo.br/j/dados/a/zzyM3gzHD4P45WWdytXjZWg/?format=html&lang=pt"
+  },
+  {
+   "id": "t1",
+   "nome": "Alex News, as alianças dos candidatos a presidente em 2026",
+   "url": "https://www.alexnews.com.br/coligacoes-2026-alianca-candidatos-presidencia-flavio-lula-partidos-neutros/"
+  },
+  {
+   "id": "t2",
+   "nome": "O Brasilianista, apoios no 2º turno de 2026",
+   "url": "https://obrasilianista.com.br/2026/10/14/politica/o-mapa-de-apoios-de-lula-e-flavio/"
+  },
+  {
+   "id": "fusoes",
+   "nome": "Jornal Grande Bahia, fusões e federações em negociação (novembro de 2026)",
+   "url": "https://jornalgrandebahia.com.br/2026/11/pos-eleicoes-2026-cidadania-negocia-incorporacao-ao-pp-mdb-e-psdb-discutem-federacao-e-congresso-de-2027-pode-mudar/"
+  },
+  {
+   "id": "cidadania",
+   "nome": "Gazeta do Povo, o Cidadania depois da federação com o PSDB",
+   "url": "https://www.gazetadopovo.com.br/republica/cidadania-negocia-incorporacao-ao-pp-apos-fim-da-federacao-com-psdb/"
+  },
+  {
+   "id": "boulos",
+   "nome": "Exame, Boulos a caminho do PT (dezembro de 2026)",
+   "url": "https://exame.com/brasil/guilheme-boulos-decide-deixar-psol-rumo-ao-pt-erika-hilton-e-outros-deputados-devem-segui-lo/"
+  },
+  {
+   "id": "stfparl",
+   "nome": "Congresso em Foco, parlamentares condenados pelo STF de 2010 a 2025",
+   "url": "https://www.congressoemfoco.com.br/noticia/111479/stf-ja-condenou-mais-de-20-parlamentares-desde-2010"
+  },
+  {
+   "id": "mensalao",
+   "nome": "Gazeta do Povo, os condenados do mensalão 20 anos depois",
+   "url": "https://www.gazetadopovo.com.br/ideias/mensalao-20-anos-como-estao-hoje-condenados-soltos-presos/"
+  },
+  {
+   "id": "varcabouco",
+   "nome": "Money Times, votos por partido no arcabouço fiscal",
+   "url": "https://www.moneytimes.com.br/partido-de-bolsonaro-ajuda-lula-na-aprovacao-de-arcabouco-fiscal-enquanto-psol-faz-oposicao-veja-como-cada-partido-votou/"
+  },
+  {
+   "id": "vmarco",
+   "nome": "Correio Braziliense, votos por partido no marco temporal",
+   "url": "https://www.correiobraziliense.com.br/politica/2023/05/5098379-demarcacao-de-terras-veja-como-votou-cada-partido-no-pl-do-marco-temporal.html"
+  },
+  {
+   "id": "vtributaria",
+   "nome": "Folha de Pernambuco, votos por partido na reforma tributária",
+   "url": "https://www.folhape.com.br/noticia/amp/279385/reforma-tributaria-veja-como-votou-cada-deputado-e-partido/"
+  },
+  {
+   "id": "vblindagem",
+   "nome": "InfoMoney, votos por partido na PEC da Blindagem",
+   "url": "https://www.infomoney.com.br/politica/pec-da-blindagem-veja-como-votou-cada-partido/"
+  },
+  {
+   "id": "blindagemfim",
+   "nome": "Migalhas, a PEC da Blindagem é arquivada (2025)",
+   "url": "https://www.migalhas.com.br/quentes/440873/alcolumbre-arquiva-pec-da-blindagem-apos-decisao-unanime-da-ccj"
+  },
+  {
+   "id": "vdosimetria",
+   "nome": "Exame, votos por partido no PL da Dosimetria",
+   "url": "https://exame.com/brasil/dosimetria-como-cada-partido-votou-no-pl-que-pode-reduzir-pena-de-bolsonaro/"
+  },
+  {
+   "id": "dosimetriafim",
+   "nome": "Observador, o STF aplica a Lei da Dosimetria (dezembro de 2026)",
+   "url": "https://observador.pt/2026/12/19/supremo-tribunal-brasileiro-reduz-penas-a-condenados-por-tentativa-de-golpe"
+  },
+  {
+   "id": "v6x1",
+   "nome": "SBT News, votos por partido no fim da escala 6x1",
+   "url": "https://sbtnews.sbt.com.br/noticia/politica/fim-da-escala-6x1-veja-como-votou-cada-partido-no-plenario"
+  },
+  {
+   "id": "6x1fim",
+   "nome": "Agência Brasil, quando começa a valer o fim da escala 6x1 (outubro de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1"
+  },
+  {
+   "id": "vir",
+   "nome": "Gazeta do Povo, a votação da isenção do imposto de renda",
+   "url": "https://www.gazetadopovo.com.br/economia/como-votou-cada-deputado-na-isencao-do-ir/"
+  },
+  {
+   "id": "vanistia",
+   "nome": "Gazeta do Povo, a PEC da Anistia aos partidos",
+   "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-da-anistia/"
+  },
+  {
+   "id": "vanistia2",
+   "nome": "Brasil de Fato, dissidências na PEC da Anistia",
+   "url": "https://www.brasildefato.com.br/2024/07/12/com-dissidencias-em-varias-siglas-camara-aprova-pec-que-anistia-dividas-de-partidos/"
+  },
+  {
+   "id": "ppl",
+   "nome": "Manifesto do Partido Liberal",
+   "url": "https://partidoliberal.org.br/wp-content/uploads/2022/06/manifesto-do-partido-liberal.pdf"
+  },
+  {
+   "id": "hpl",
+   "nome": "Politize!, a história do PL",
+   "url": "https://www.politize.com.br/partido-liberal/"
+  },
+  {
+   "id": "ppt",
+   "nome": "Congresso em Foco, o manifesto do PT de 2026",
+   "url": "https://www.congressoemfoco.com.br/noticia/118374/pt-aprova-manifesto-com-defesa-de-reformas-e-acenos-ao-centro"
+  },
+  {
+   "id": "pup",
+   "nome": "Jornal Opção, o manifesto da União Progressista (2025)",
+   "url": "https://jornalopcao.com.br/ultimas-noticias/federacao-uniao-progressista-lanca-manifesto-por-choque-de-prosperidade-e-defende-modernizacao-do-estado-705924/"
+  },
+  {
+   "id": "ppsd",
+   "nome": "PSD, princípios e valores",
+   "url": "https://psd.org.br/principios-e-valores/"
+  },
+  {
+   "id": "prep",
+   "nome": "Republicanos, sobre o partido",
+   "url": "https://republicanos10.org.br/sobre-o-republicanos"
+  },
+  {
+   "id": "pmdb",
+   "nome": "Jornal de Brasília, o documento do MDB de 2025",
+   "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/mdb-mira-discurso-social-e-desenvolvimentista-dez-anos-apos-liberalismo-fiscal-de-ponte-para-o-futuro/"
+  },
+  {
+   "id": "ppode",
+   "nome": "Podemos, quem somos",
+   "url": "https://podemos.org.br/quem-somos"
+  },
+  {
+   "id": "ppsb",
+   "nome": "PSB, o novo programa de 2022",
+   "url": "https://psb40.org.br/psb-reelege-carlos-siqueira-presidente-nacional-e-aprova-novo-programa-e-manifesto/"
+  },
+  {
+   "id": "ppsol",
+   "nome": "PSOL, programa do partido",
+   "url": "https://psol50.org.br/programa/"
+  },
+  {
+   "id": "ppsdb",
+   "nome": "PSDB, programa do partido",
+   "url": "https://www.psdb.org.br/conheca/programa/"
+  },
+  {
+   "id": "ppcdob",
+   "nome": "PCdoB, programa do partido",
+   "url": "https://pcdob.org.br/programa/"
+  },
+  {
+   "id": "pnovo",
+   "nome": "Interesse Nacional, artigo de um fundador do Novo (2018)",
+   "url": "https://interessenacional.com.br/o-partido-novo-origens-ideias-e-objetivos/"
+  },
+  {
+   "id": "novofundo",
+   "nome": "Correio Braziliense, o Novo passa a usar o Fundo Eleitoral (2024)",
+   "url": "https://www.correiobraziliense.com.br/politica/2024/02/6807923-partido-novo-muda-diretriz-e-usara-dinheiro-do-fundo-eleitoral.html"
+  },
+  {
+   "id": "ppv",
+   "nome": "PV, programa do partido",
+   "url": "https://pv.org.br/opartido/programa/"
+  },
+  {
+   "id": "ppdt",
+   "nome": "PDT, programa do partido",
+   "url": "https://www.pdt.org.br/wp-content/uploads/2016/10/programa.pdf"
+  },
+  {
+   "id": "pavante",
+   "nome": "Avante, sobre o partido",
+   "url": "https://avante70.org.br/sobre-o-partido-avante/"
+  },
+  {
+   "id": "pprd",
+   "nome": "Politize!, o que é o PRD",
+   "url": "https://www.politize.com.br/prd/"
+  },
+  {
+   "id": "prede",
+   "nome": "PSOL e Rede, diretrizes da federação (2022)",
+   "url": "https://psol50.org.br/file/2022/06/DIRETRIZES-PROGRAMATICAS-FEDERACAO-PSOL-E-REDE.pdf"
+  },
+  {
+   "id": "pmissao",
+   "nome": "Politize!, você conhece o partido Missão?",
+   "url": "https://www.politize.com.br/voce-conhece-o-partido-missao/"
+  },
+  {
+   "id": "bipart",
+   "nome": "Congresso em Foco, quando o país passou a ter só dois partidos",
+   "url": "https://congressoemfoco.com.br/noticia/47269/ha-50-anos-pais-passava-a-ter-so-2-partidos"
+  },
+  {
+   "id": "bolsodef",
+   "nome": "Gazeta do Povo, o que diz a defesa de Bolsonaro",
+   "url": "https://www.gazetadopovo.com.br/republica/defesa-de-bolsonaro-diz-que-penas-causam-indignacao-e-sao-excessivas/"
+  },
+  {
+   "id": "plemendas",
+   "nome": "CartaCapital, deputados do PL condenados por emendas (2026)",
+   "url": "https://www.cartacapital.com.br/politica/as-penas-de-deputados-do-pl-condenados-pelo-stf-por-desvio-de-emendas/"
+  },
+  {
+   "id": "plmulta",
+   "nome": "TSE, a multa ao PL (2022)",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Dezembro/tse-confirma-multa-de-r-22-9-milhoes-ao-pl-por-litigancia-de-ma-fe"
+  },
+  {
+   "id": "pendentes",
+   "nome": "A Crítica, casos pendentes no STF (dezembro de 2026)",
+   "url": "https://acritica.net/justica/stf-flavio-bolsonaro-lulinha-investigacoes-2027"
+  },
+  {
+   "id": "lula",
+   "nome": "O Povo, Lula foi inocentado ou não? (2022)",
+   "url": "https://www.opovo.com.br/noticias/politica/2022/05/24/amp/apos-stf-anular-processos-da-lava-jato-lula-foi-inocentado-ou-nao-entenda.html"
+  },
+  {
+   "id": "master",
+   "nome": "Agência Pública, o caso Master e os políticos (outubro de 2026)",
+   "url": "https://apublica.org/2026/10/escandalo-master-pesa-na-urna-para-uns-e-passa-batido-para-outros/"
+  },
+  {
+   "id": "ciro",
+   "nome": "Painel Político, a operação contra Ciro Nogueira (maio de 2026)",
+   "url": "https://painelpolitico.com/ciro-nogueira-e-alvo-da-pf-em-operacao-sobre-banco-master"
+  },
+  {
+   "id": "meurer",
+   "nome": "Migalhas, a condenação de Nelson Meurer",
+   "url": "https://www.migalhas.com.br/quentes/300933/stf-mantem-condenacao-do-ex-deputado-federal-nelson-meurer-na-lava-jato"
+  },
+  {
+   "id": "ppquad",
+   "nome": "Migalhas, o STF rejeita a denúncia do “quadrilhão do PP” (2021)",
+   "url": "https://www.migalhas.com.br/quentes/341030/stf-rejeita-denuncia-contra-arthur-lira-no-quadrilhao-do-pp"
+  },
+  {
+   "id": "geddel",
+   "nome": "Jovem Pan, o STF condena Geddel (2019)",
+   "url": "https://jovempan.com.br/brasil/stf-condena-geddel-a-14-anos-de-prisao/"
+  },
+  {
+   "id": "mdbnome",
+   "nome": "TSE, o PMDB volta a se chamar MDB (2018)",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2018/Maio/aprovada-mudanca-do-nome-do-partido-do-movimento-democratico-brasileiro-pmdb"
+  },
+  {
+   "id": "juscpsdb",
+   "nome": "Teletime, Juscelino Filho vai para o PSDB (março de 2026)",
+   "url": "https://teletime.com.br/24/03/2026/ex-juscelino-filho-psdb/"
+  },
+  {
+   "id": "mdbquad",
+   "nome": "CNN Brasil, a absolvição no “quadrilhão do MDB” (2021)",
+   "url": "https://www.cnnbrasil.com.br/politica/justica-absolve-integrantes-do-quadrilhao-do-mdb/"
+  },
+  {
+   "id": "cunha",
+   "nome": "CNN Brasil, o STF anula condenação de Eduardo Cunha (2023)",
+   "url": "https://www.cnnbrasil.com.br/politica/stf-anula-condenacao-da-lava-jato-a-eduardo-cunha/"
+  },
+  {
+   "id": "kassab",
+   "nome": "CartaCapital, Moraes arquiva inquérito contra Kassab",
+   "url": "https://www.cartacapital.com.br/politica/moraes-arquiva-inquerito-contra-kassab-por-suposta-propina-da-jbs/"
+  },
+  {
+   "id": "pettersen",
+   "nome": "O Fator, a denúncia contra Euclydes Pettersen (dezembro de 2026)",
+   "url": "https://ofator.com.br/informacao/pgr-denuncia-euclydes-pettersen-stf-fraude-inss/"
+  },
+  {
+   "id": "glauber",
+   "nome": "Agência Pública, a suspensão de Glauber Braga (2025)",
+   "url": "https://apublica.org/2025/12/glauber-braga-suspenso-por-6-meses/"
+  },
+  {
+   "id": "azeredo",
+   "nome": "Agência Brasil, o processo de Eduardo Azeredo (2021)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2021-06/stf-envia-para-justica-eleitoral-processo-sobre-ex-governador-de-minas"
+  },
+  {
+   "id": "aecio",
+   "nome": "SBT News, Aécio Neves é absolvido no caso JBS",
+   "url": "https://sbtnews.sbt.com.br/noticia/justica/200542-aecio-neves-e-absolvido-da-acusacao-de-corrupcao-passiva-envolvendo-a-jbs"
+  },
+  {
+   "id": "janones",
+   "nome": "STF, o acordo de André Janones",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-entre-deputado-andre-janones-e-pgr-sobre-rachadinha/"
+  },
+  {
+   "id": "jefferson",
+   "nome": "CNN Brasil, a condenação de Roberto Jefferson (2024)",
+   "url": "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-condenar-roberto-jefferson/"
+  },
+  {
+   "id": "euripedes",
+   "nome": "Jornal Opção, ex-presidente do Solidariedade vira réu (2024)",
+   "url": "https://jornalopcao.com.br/ultimas-noticias/justica-eleitoral-aceita-denuncia-e-torna-reu-o-ex-presidente-do-solidariedade-616766/"
+  },
+  {
+   "id": "cpmi",
+   "nome": "Agência Senado, a CPMI do INSS terminou sem relatório (2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/03/28/cpmi-do-inss-termina-sem-relatorio-final"
+  },
+  {
+   "id": "juscelino",
+   "nome": "BP Money, o STF adia o caso Juscelino Filho (dezembro de 2026)",
+   "url": "https://bpmoney.com.br/politica/stf-adia-denuncia-ex-ministro-juscelino-filho/"
+  },
+  {
+   "id": "quaest",
+   "nome": "NC News, pesquisa Quaest sobre partidos (novembro de 2026)",
+   "url": "https://ncnews.com.br/2026/11/12/pt-chega-a-18-e-pl-a-14-mas-62-dos-eleitores-rejeitam-identificacao-partidaria/"
+  },
+  {
+   "id": "ipsos",
+   "nome": "Ipsos, o que cada lado imagina do outro (agosto de 2026)",
+   "url": "https://www.ipsos.com/pt-br/simpatizantes-de-lula-e-de-flavio-compartilham-valores"
+  },
+  {
+   "id": "invisivel",
+   "nome": "More in Common, O Brasil invisível",
+   "url": "https://moreincommon.org.br/o-brasil-invisivel/"
+  },
+  {
+   "id": "samuels",
+   "nome": "Samuels, Mello e Zucco, estereótipos partidários no Brasil (2023)",
+   "url": "https://www.cambridge.org/core/product/2F11FF3E4FB1C4B37069FA05515F29DA/core-reader"
+  },
+  {
+   "id": "iyengar",
+   "nome": "Iyengar e outros, revisão sobre polarização afetiva (2019)",
+   "url": "https://annualreviews.org/doi/pdf/10.1146/annurev-polisci-051117-073034"
+  },
+  {
+   "id": "nika",
+   "nome": "Universidade de Chicago, a revolta de Nika",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/circusmaximus/nika.html"
+  },
+  {
+   "id": "florenca",
+   "nome": "Washington and Lee University, guelfos e gibelinos em Florença",
+   "url": "https://florenceasitwas.wlu.edu/culture/guelphs-ghibellines"
+  },
+  {
+   "id": "dante",
+   "nome": "Universidade do Texas, os partidos de Florença no tempo de Dante",
+   "url": "https://danteworlds.laits.utexas.edu/textpopup/inf1002.html"
+  },
+  {
+   "id": "getulio",
+   "nome": "Rádio Senado, os 70 anos da morte de Getúlio Vargas",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2024/08/23/24-de-agosto-70-anos-da-morte-de-getulio-vargas"
+  },
+  {
+   "id": "getulio2",
+   "nome": "Arquivo S, o Senado e a morte de Getúlio",
+   "url": "https://www12.senado.leg.br/institucional/arquivo/arquivo-s/arquivos-pdf/senado-ficou-perplexo-ante-suicidio-de-getulio"
+  },
+  {
+   "id": "psolid",
+   "nome": "Solidariedade, o que defendemos",
+   "url": "https://solidariedade.org.br/o-que-defendemos/"
+  }
+ ]
+}

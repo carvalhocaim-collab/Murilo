@@ -8,7 +8,7 @@
     "build": "tsc -p tsconfig.json && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "conteudo": "node scripts/gerar-conteudo.mjs && node scripts/gerar-biblioteca.mjs && node scripts/gerar-aulas.mjs && node scripts/gerar-mundo.mjs && node scripts/gerar-enem.mjs && node scripts/gerar-brasil.mjs && node scripts/gerar-direitos.mjs"
+    "conteudo": "node scripts/gerar-conteudo.mjs && node scripts/gerar-biblioteca.mjs && node scripts/gerar-aulas.mjs && node scripts/gerar-mundo.mjs && node scripts/gerar-enem.mjs && node scripts/gerar-brasil.mjs && node scripts/gerar-direitos.mjs && node scripts/gerar-partidos.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",

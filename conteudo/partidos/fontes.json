@@ -1,0 +1,338 @@
+{
+  "tse": {
+    "nome": "TSE, partidos registrados",
+    "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/registrados-no-tse"
+  },
+  "bancadas": {
+    "nome": "CNN Brasil, as bancadas da Câmara e do Senado para 2027",
+    "url": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-como-fica-o-tamanho-das-bancadas-partidarias-do-congresso/"
+  },
+  "fundao": {
+    "nome": "News PB e Estadão, o Fundo Eleitoral de 2026 por partido (dados do TSE)",
+    "url": "https://newspb.com.br/tse-divulga-distribuicao-de-r-49-bi-do-fundo-eleitoral-pl-pt-e-uniao-ficam-com-40-do-total/"
+  },
+  "regrafundao": {
+    "nome": "Correio Braziliense, como o Fundo Eleitoral é dividido",
+    "url": "https://www.correiobraziliense.com.br/politica/2026/06/7434806-fundo-eleitoral-veja-quanto-cada-partido-recebera-dos-rs-49-bi-para-2026.html"
+  },
+  "fp": {
+    "nome": "TSE, Fundo Partidário em 2025",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Janeiro/fundo-partidario-19-partidos-receberam-mais-de-r-1-bilhao-em-2025"
+  },
+  "doacao": {
+    "nome": "Band, quem pode doar para campanhas e a proposta de 2026",
+    "url": "https://www.band.com.br/politica/quando-a-doacao-empresarial-a-campanhas-politicas-foi-proibida-no-brasil"
+  },
+  "clausula": {
+    "nome": "Hub Político, a cláusula de desempenho em 2026",
+    "url": "https://hubpolitico.com.br/inteligencia/relatorios/eleicao-2026/clausula-de-barreira"
+  },
+  "psolclausula": {
+    "nome": "Exame, o TSE e a cláusula do PSOL e da Rede (outubro de 2026)",
+    "url": "https://exame.com/brasil/tse-muda-regra-de-arredondamento-e-psol-rede-supera-clausula-de-barreira/"
+  },
+  "ideologia": {
+    "nome": "Bolognesi, Ribeiro e Codato, classificação dos partidos (revista Dados, 2023)",
+    "url": "https://www.scielo.br/j/dados/a/zzyM3gzHD4P45WWdytXjZWg/?format=html&lang=pt"
+  },
+  "t1": {
+    "nome": "Alex News, as alianças dos candidatos a presidente em 2026",
+    "url": "https://www.alexnews.com.br/coligacoes-2026-alianca-candidatos-presidencia-flavio-lula-partidos-neutros/"
+  },
+  "t2": {
+    "nome": "O Brasilianista, apoios no 2º turno de 2026",
+    "url": "https://obrasilianista.com.br/2026/10/14/politica/o-mapa-de-apoios-de-lula-e-flavio/"
+  },
+  "fusoes": {
+    "nome": "Jornal Grande Bahia, fusões e federações em negociação (novembro de 2026)",
+    "url": "https://jornalgrandebahia.com.br/2026/11/pos-eleicoes-2026-cidadania-negocia-incorporacao-ao-pp-mdb-e-psdb-discutem-federacao-e-congresso-de-2027-pode-mudar/"
+  },
+  "cidadania": {
+    "nome": "Gazeta do Povo, o Cidadania depois da federação com o PSDB",
+    "url": "https://www.gazetadopovo.com.br/republica/cidadania-negocia-incorporacao-ao-pp-apos-fim-da-federacao-com-psdb/"
+  },
+  "boulos": {
+    "nome": "Exame, Boulos a caminho do PT (dezembro de 2026)",
+    "url": "https://exame.com/brasil/guilheme-boulos-decide-deixar-psol-rumo-ao-pt-erika-hilton-e-outros-deputados-devem-segui-lo/"
+  },
+  "stfparl": {
+    "nome": "Congresso em Foco, parlamentares condenados pelo STF de 2010 a 2025",
+    "url": "https://www.congressoemfoco.com.br/noticia/111479/stf-ja-condenou-mais-de-20-parlamentares-desde-2010"
+  },
+  "mensalao": {
+    "nome": "Gazeta do Povo, os condenados do mensalão 20 anos depois",
+    "url": "https://www.gazetadopovo.com.br/ideias/mensalao-20-anos-como-estao-hoje-condenados-soltos-presos/"
+  },
+  "varcabouco": {
+    "nome": "Money Times, votos por partido no arcabouço fiscal",
+    "url": "https://www.moneytimes.com.br/partido-de-bolsonaro-ajuda-lula-na-aprovacao-de-arcabouco-fiscal-enquanto-psol-faz-oposicao-veja-como-cada-partido-votou/"
+  },
+  "vmarco": {
+    "nome": "Correio Braziliense, votos por partido no marco temporal",
+    "url": "https://www.correiobraziliense.com.br/politica/2023/05/5098379-demarcacao-de-terras-veja-como-votou-cada-partido-no-pl-do-marco-temporal.html"
+  },
+  "vtributaria": {
+    "nome": "Folha de Pernambuco, votos por partido na reforma tributária",
+    "url": "https://www.folhape.com.br/noticia/amp/279385/reforma-tributaria-veja-como-votou-cada-deputado-e-partido/"
+  },
+  "vblindagem": {
+    "nome": "InfoMoney, votos por partido na PEC da Blindagem",
+    "url": "https://www.infomoney.com.br/politica/pec-da-blindagem-veja-como-votou-cada-partido/"
+  },
+  "blindagemfim": {
+    "nome": "Migalhas, a PEC da Blindagem é arquivada (2025)",
+    "url": "https://www.migalhas.com.br/quentes/440873/alcolumbre-arquiva-pec-da-blindagem-apos-decisao-unanime-da-ccj"
+  },
+  "vdosimetria": {
+    "nome": "Exame, votos por partido no PL da Dosimetria",
+    "url": "https://exame.com/brasil/dosimetria-como-cada-partido-votou-no-pl-que-pode-reduzir-pena-de-bolsonaro/"
+  },
+  "dosimetriafim": {
+    "nome": "Observador, o STF aplica a Lei da Dosimetria (dezembro de 2026)",
+    "url": "https://observador.pt/2026/12/19/supremo-tribunal-brasileiro-reduz-penas-a-condenados-por-tentativa-de-golpe"
+  },
+  "v6x1": {
+    "nome": "SBT News, votos por partido no fim da escala 6x1",
+    "url": "https://sbtnews.sbt.com.br/noticia/politica/fim-da-escala-6x1-veja-como-votou-cada-partido-no-plenario"
+  },
+  "6x1fim": {
+    "nome": "Agência Brasil, quando começa a valer o fim da escala 6x1 (outubro de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1"
+  },
+  "vir": {
+    "nome": "Gazeta do Povo, a votação da isenção do imposto de renda",
+    "url": "https://www.gazetadopovo.com.br/economia/como-votou-cada-deputado-na-isencao-do-ir/"
+  },
+  "vanistia": {
+    "nome": "Gazeta do Povo, a PEC da Anistia aos partidos",
+    "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-da-anistia/"
+  },
+  "vanistia2": {
+    "nome": "Brasil de Fato, dissidências na PEC da Anistia",
+    "url": "https://www.brasildefato.com.br/2024/07/12/com-dissidencias-em-varias-siglas-camara-aprova-pec-que-anistia-dividas-de-partidos/"
+  },
+  "ppl": {
+    "nome": "Manifesto do Partido Liberal",
+    "url": "https://partidoliberal.org.br/wp-content/uploads/2022/06/manifesto-do-partido-liberal.pdf"
+  },
+  "hpl": {
+    "nome": "Politize!, a história do PL",
+    "url": "https://www.politize.com.br/partido-liberal/"
+  },
+  "ppt": {
+    "nome": "Congresso em Foco, o manifesto do PT de 2026",
+    "url": "https://www.congressoemfoco.com.br/noticia/118374/pt-aprova-manifesto-com-defesa-de-reformas-e-acenos-ao-centro"
+  },
+  "pup": {
+    "nome": "Jornal Opção, o manifesto da União Progressista (2025)",
+    "url": "https://jornalopcao.com.br/ultimas-noticias/federacao-uniao-progressista-lanca-manifesto-por-choque-de-prosperidade-e-defende-modernizacao-do-estado-705924/"
+  },
+  "ppsd": {
+    "nome": "PSD, princípios e valores",
+    "url": "https://psd.org.br/principios-e-valores/"
+  },
+  "prep": {
+    "nome": "Republicanos, sobre o partido",
+    "url": "https://republicanos10.org.br/sobre-o-republicanos"
+  },
+  "pmdb": {
+    "nome": "Jornal de Brasília, o documento do MDB de 2025",
+    "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/mdb-mira-discurso-social-e-desenvolvimentista-dez-anos-apos-liberalismo-fiscal-de-ponte-para-o-futuro/"
+  },
+  "ppode": {
+    "nome": "Podemos, quem somos",
+    "url": "https://podemos.org.br/quem-somos"
+  },
+  "ppsb": {
+    "nome": "PSB, o novo programa de 2022",
+    "url": "https://psb40.org.br/psb-reelege-carlos-siqueira-presidente-nacional-e-aprova-novo-programa-e-manifesto/"
+  },
+  "ppsol": {
+    "nome": "PSOL, programa do partido",
+    "url": "https://psol50.org.br/programa/"
+  },
+  "ppsdb": {
+    "nome": "PSDB, programa do partido",
+    "url": "https://www.psdb.org.br/conheca/programa/"
+  },
+  "ppcdob": {
+    "nome": "PCdoB, programa do partido",
+    "url": "https://pcdob.org.br/programa/"
+  },
+  "pnovo": {
+    "nome": "Interesse Nacional, artigo de um fundador do Novo (2018)",
+    "url": "https://interessenacional.com.br/o-partido-novo-origens-ideias-e-objetivos/"
+  },
+  "novofundo": {
+    "nome": "Correio Braziliense, o Novo passa a usar o Fundo Eleitoral (2024)",
+    "url": "https://www.correiobraziliense.com.br/politica/2024/02/6807923-partido-novo-muda-diretriz-e-usara-dinheiro-do-fundo-eleitoral.html"
+  },
+  "ppv": {
+    "nome": "PV, programa do partido",
+    "url": "https://pv.org.br/opartido/programa/"
+  },
+  "ppdt": {
+    "nome": "PDT, programa do partido",
+    "url": "https://www.pdt.org.br/wp-content/uploads/2016/10/programa.pdf"
+  },
+  "pavante": {
+    "nome": "Avante, sobre o partido",
+    "url": "https://avante70.org.br/sobre-o-partido-avante/"
+  },
+  "pprd": {
+    "nome": "Politize!, o que é o PRD",
+    "url": "https://www.politize.com.br/prd/"
+  },
+  "prede": {
+    "nome": "PSOL e Rede, diretrizes da federação (2022)",
+    "url": "https://psol50.org.br/file/2022/06/DIRETRIZES-PROGRAMATICAS-FEDERACAO-PSOL-E-REDE.pdf"
+  },
+  "pmissao": {
+    "nome": "Politize!, você conhece o partido Missão?",
+    "url": "https://www.politize.com.br/voce-conhece-o-partido-missao/"
+  },
+  "bipart": {
+    "nome": "Congresso em Foco, quando o país passou a ter só dois partidos",
+    "url": "https://congressoemfoco.com.br/noticia/47269/ha-50-anos-pais-passava-a-ter-so-2-partidos"
+  },
+  "bolsodef": {
+    "nome": "Gazeta do Povo, o que diz a defesa de Bolsonaro",
+    "url": "https://www.gazetadopovo.com.br/republica/defesa-de-bolsonaro-diz-que-penas-causam-indignacao-e-sao-excessivas/"
+  },
+  "plemendas": {
+    "nome": "CartaCapital, deputados do PL condenados por emendas (2026)",
+    "url": "https://www.cartacapital.com.br/politica/as-penas-de-deputados-do-pl-condenados-pelo-stf-por-desvio-de-emendas/"
+  },
+  "plmulta": {
+    "nome": "TSE, a multa ao PL (2022)",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Dezembro/tse-confirma-multa-de-r-22-9-milhoes-ao-pl-por-litigancia-de-ma-fe"
+  },
+  "pendentes": {
+    "nome": "A Crítica, casos pendentes no STF (dezembro de 2026)",
+    "url": "https://acritica.net/justica/stf-flavio-bolsonaro-lulinha-investigacoes-2027"
+  },
+  "lula": {
+    "nome": "O Povo, Lula foi inocentado ou não? (2022)",
+    "url": "https://www.opovo.com.br/noticias/politica/2022/05/24/amp/apos-stf-anular-processos-da-lava-jato-lula-foi-inocentado-ou-nao-entenda.html"
+  },
+  "master": {
+    "nome": "Agência Pública, o caso Master e os políticos (outubro de 2026)",
+    "url": "https://apublica.org/2026/10/escandalo-master-pesa-na-urna-para-uns-e-passa-batido-para-outros/"
+  },
+  "ciro": {
+    "nome": "Painel Político, a operação contra Ciro Nogueira (maio de 2026)",
+    "url": "https://painelpolitico.com/ciro-nogueira-e-alvo-da-pf-em-operacao-sobre-banco-master"
+  },
+  "meurer": {
+    "nome": "Migalhas, a condenação de Nelson Meurer",
+    "url": "https://www.migalhas.com.br/quentes/300933/stf-mantem-condenacao-do-ex-deputado-federal-nelson-meurer-na-lava-jato"
+  },
+  "ppquad": {
+    "nome": "Migalhas, o STF rejeita a denúncia do “quadrilhão do PP” (2021)",
+    "url": "https://www.migalhas.com.br/quentes/341030/stf-rejeita-denuncia-contra-arthur-lira-no-quadrilhao-do-pp"
+  },
+  "geddel": {
+    "nome": "Jovem Pan, o STF condena Geddel (2019)",
+    "url": "https://jovempan.com.br/brasil/stf-condena-geddel-a-14-anos-de-prisao/"
+  },
+  "mdbnome": {
+    "nome": "TSE, o PMDB volta a se chamar MDB (2018)",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2018/Maio/aprovada-mudanca-do-nome-do-partido-do-movimento-democratico-brasileiro-pmdb"
+  },
+  "juscpsdb": {
+    "nome": "Teletime, Juscelino Filho vai para o PSDB (março de 2026)",
+    "url": "https://teletime.com.br/24/03/2026/ex-juscelino-filho-psdb/"
+  },
+  "mdbquad": {
+    "nome": "CNN Brasil, a absolvição no “quadrilhão do MDB” (2021)",
+    "url": "https://www.cnnbrasil.com.br/politica/justica-absolve-integrantes-do-quadrilhao-do-mdb/"
+  },
+  "cunha": {
+    "nome": "CNN Brasil, o STF anula condenação de Eduardo Cunha (2023)",
+    "url": "https://www.cnnbrasil.com.br/politica/stf-anula-condenacao-da-lava-jato-a-eduardo-cunha/"
+  },
+  "kassab": {
+    "nome": "CartaCapital, Moraes arquiva inquérito contra Kassab",
+    "url": "https://www.cartacapital.com.br/politica/moraes-arquiva-inquerito-contra-kassab-por-suposta-propina-da-jbs/"
+  },
+  "pettersen": {
+    "nome": "O Fator, a denúncia contra Euclydes Pettersen (dezembro de 2026)",
+    "url": "https://ofator.com.br/informacao/pgr-denuncia-euclydes-pettersen-stf-fraude-inss/"
+  },
+  "glauber": {
+    "nome": "Agência Pública, a suspensão de Glauber Braga (2025)",
+    "url": "https://apublica.org/2025/12/glauber-braga-suspenso-por-6-meses/"
+  },
+  "azeredo": {
+    "nome": "Agência Brasil, o processo de Eduardo Azeredo (2021)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2021-06/stf-envia-para-justica-eleitoral-processo-sobre-ex-governador-de-minas"
+  },
+  "aecio": {
+    "nome": "SBT News, Aécio Neves é absolvido no caso JBS",
+    "url": "https://sbtnews.sbt.com.br/noticia/justica/200542-aecio-neves-e-absolvido-da-acusacao-de-corrupcao-passiva-envolvendo-a-jbs"
+  },
+  "janones": {
+    "nome": "STF, o acordo de André Janones",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-entre-deputado-andre-janones-e-pgr-sobre-rachadinha/"
+  },
+  "jefferson": {
+    "nome": "CNN Brasil, a condenação de Roberto Jefferson (2024)",
+    "url": "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-condenar-roberto-jefferson/"
+  },
+  "euripedes": {
+    "nome": "Jornal Opção, ex-presidente do Solidariedade vira réu (2024)",
+    "url": "https://jornalopcao.com.br/ultimas-noticias/justica-eleitoral-aceita-denuncia-e-torna-reu-o-ex-presidente-do-solidariedade-616766/"
+  },
+  "cpmi": {
+    "nome": "Agência Senado, a CPMI do INSS terminou sem relatório (2026)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/03/28/cpmi-do-inss-termina-sem-relatorio-final"
+  },
+  "juscelino": {
+    "nome": "BP Money, o STF adia o caso Juscelino Filho (dezembro de 2026)",
+    "url": "https://bpmoney.com.br/politica/stf-adia-denuncia-ex-ministro-juscelino-filho/"
+  },
+  "quaest": {
+    "nome": "NC News, pesquisa Quaest sobre partidos (novembro de 2026)",
+    "url": "https://ncnews.com.br/2026/11/12/pt-chega-a-18-e-pl-a-14-mas-62-dos-eleitores-rejeitam-identificacao-partidaria/"
+  },
+  "ipsos": {
+    "nome": "Ipsos, o que cada lado imagina do outro (agosto de 2026)",
+    "url": "https://www.ipsos.com/pt-br/simpatizantes-de-lula-e-de-flavio-compartilham-valores"
+  },
+  "invisivel": {
+    "nome": "More in Common, O Brasil invisível",
+    "url": "https://moreincommon.org.br/o-brasil-invisivel/"
+  },
+  "samuels": {
+    "nome": "Samuels, Mello e Zucco, estereótipos partidários no Brasil (2023)",
+    "url": "https://www.cambridge.org/core/product/2F11FF3E4FB1C4B37069FA05515F29DA/core-reader"
+  },
+  "iyengar": {
+    "nome": "Iyengar e outros, revisão sobre polarização afetiva (2019)",
+    "url": "https://annualreviews.org/doi/pdf/10.1146/annurev-polisci-051117-073034"
+  },
+  "nika": {
+    "nome": "Universidade de Chicago, a revolta de Nika",
+    "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/circusmaximus/nika.html"
+  },
+  "florenca": {
+    "nome": "Washington and Lee University, guelfos e gibelinos em Florença",
+    "url": "https://florenceasitwas.wlu.edu/culture/guelphs-ghibellines"
+  },
+  "dante": {
+    "nome": "Universidade do Texas, os partidos de Florença no tempo de Dante",
+    "url": "https://danteworlds.laits.utexas.edu/textpopup/inf1002.html"
+  },
+  "getulio": {
+    "nome": "Rádio Senado, os 70 anos da morte de Getúlio Vargas",
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2024/08/23/24-de-agosto-70-anos-da-morte-de-getulio-vargas"
+  },
+  "getulio2": {
+    "nome": "Arquivo S, o Senado e a morte de Getúlio",
+    "url": "https://www12.senado.leg.br/institucional/arquivo/arquivo-s/arquivos-pdf/senado-ficou-perplexo-ante-suicidio-de-getulio"
+  },
+  "psolid": {
+    "nome": "Solidariedade, o que defendemos",
+    "url": "https://solidariedade.org.br/o-que-defendemos/"
+  }
+}

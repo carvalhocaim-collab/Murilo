@@ -27,7 +27,7 @@ const temas = readdirSync(join(pasta, 'temas')).filter((f) => f.endsWith('.json'
   data(t, f);
   t.tipo ??= 'direito';
   if (!['direito', 'dever'].includes(t.tipo)) erro(`${f}: tipo desconhecido ${t.tipo}`);
-  if (['poderes', 'leis', 'judiciario'].includes(t.id)) erro(`${f}: id reservado`);
+  if (['poderes', 'leis', 'judiciario', 'partidos'].includes(t.id)) erro(`${f}: id reservado`);
   for (const l of t.leis) {
     exigir(l, ['id', 'nome', 'norma', 'diz', 'porque', 'exemplos', 'limites', 'usar', 'fontes'], `${t.id}/${l.id}`);
     usar(l.fontes, `${t.id}/${l.id}`);

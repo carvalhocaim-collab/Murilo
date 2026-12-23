@@ -1,0 +1,50 @@
+/* ---- Os partidos ---- */
+/* As duas cores das votações não são as de nenhum lado: azul é sim, ocre é não. */
+:root { --voto-sim: #2b5fb4; --voto-nao: #b5700f; }
+:root[data-tema='escuro'] { --voto-sim: #4f86e0; --voto-nao: #c07a1c; }
+@media (prefers-color-scheme: dark) { :root[data-tema='auto'] { --voto-sim: #4f86e0; --voto-nao: #c07a1c; } }
+.lista-partidos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.lista-partidos a { height: 100%; display: flex; flex-direction: column; gap: 4px; padding: 14px; background: var(--superficie); border: 1px solid var(--borda); color: var(--texto); text-decoration: none; line-height: 1.35; }
+.lista-partidos a:hover { border-color: var(--terracota); }
+.lista-partidos strong { font-family: var(--fonte-titulo); font-size: 1.4rem; font-weight: 600; line-height: 1.1; overflow-wrap: anywhere; }
+.lista-partidos .nota-lateral { margin-top: auto; }
+.barra-voto { display: flex; gap: 2px; height: 12px; min-width: 0; }
+.barra-voto i { display: block; flex: 1 1 0; border-radius: 2px; }
+.barra-voto i[style*='width'] { flex: none; }
+.voto-sim { background: var(--voto-sim); }
+.voto-nao { background: var(--voto-nao); }
+.barra-fundo { background: var(--destaque); }
+.legenda-voto { display: flex; gap: 18px; margin: 0; }
+.legenda-voto span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda-voto i { width: 12px; height: 12px; border-radius: 2px; }
+.linhas-voto { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.linhas-voto li { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 7.5em; gap: 4px 12px; align-items: center; }
+.linhas-voto.larga li { grid-template-columns: 15em minmax(0, 1fr) 7.5em; }
+.linha-voto-nome { overflow-wrap: anywhere; }
+.linha-voto-placar { font-size: 0.88rem; font-variant-numeric: tabular-nums; text-align: right; }
+.tabela-partidos { width: 100%; border-collapse: collapse; }
+.tabela-partidos th, .tabela-partidos td { padding: 8px 4px; border-bottom: 1px solid var(--borda); text-align: left; }
+.tabela-partidos td { font-variant-numeric: tabular-nums; text-align: right; }
+.tabela-partidos thead th:last-child { text-align: right; }
+.lista-imagina { list-style: none; margin: 8px 0; padding: 0; display: flex; flex-direction: column; gap: 20px; }
+.lista-imagina li { display: flex; flex-direction: column; gap: 6px; }
+.imagina-linha { display: grid; grid-template-columns: 17em minmax(0, 1fr) 2em; gap: 4px 12px; align-items: center; font-size: 0.92rem; }
+.imagina-linha b { text-align: right; font-variant-numeric: tabular-nums; }
+.ficha-partido { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.ficha-partido > div { padding: 12px 14px; background: var(--superficie); border: 1px solid var(--borda); }
+.ficha-partido dt { font-size: 0.8rem; font-weight: 700; color: var(--suave); }
+.ficha-partido dd { margin: 4px 0 0; font-family: var(--fonte-titulo); font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
+.ficha-partido small { font-family: var(--fonte-texto); font-size: 0.8rem; font-weight: 400; color: var(--suave); }
+.escala-partido { position: relative; height: 4px; margin: 14px 8px 8px; background: var(--borda); border-radius: 2px; }
+.escala-partido i { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--destaque); box-shadow: 0 0 0 2px var(--superficie); }
+.escala-nomes { display: flex; justify-content: space-between; }
+.casos-partido { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.casos-partido > li { gap: 8px; }
+.casos-partido h3 { margin: 0; font-family: var(--fonte-titulo); font-size: 1.35rem; font-weight: 600; line-height: 1.2; }
+.etiqueta-caso { align-self: flex-start; padding: 2px 10px; font-size: 0.78rem; font-weight: 700; border: 1px solid var(--campo-borda); background: var(--superficie-2); color: var(--texto); }
+@media (max-width: 700px) {
+  .linhas-voto li, .linhas-voto.larga li { grid-template-columns: minmax(0, 1fr) auto; }
+  .linhas-voto .barra-voto { grid-column: 1 / -1; grid-row: 2; }
+  .imagina-linha { grid-template-columns: minmax(0, 1fr) 2em; }
+  .imagina-linha > span:first-child { grid-column: 1 / -1; }
+}

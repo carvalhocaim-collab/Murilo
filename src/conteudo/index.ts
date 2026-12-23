@@ -10,6 +10,7 @@ import { CARTOES_LINGUAS, ehFraseMinha } from '../dados/linguas';
 import dadosEnem from './enem.json';
 import dadosBrasil from './brasil.json';
 import dadosDireitos from './direitos.json';
+import dadosPartidos from './partidos.json';
 
 export type Rotulado = { rotulo: string; texto: string };
 export type Conceito = { nome: string; disciplina: string; definicao: string };
@@ -249,8 +250,62 @@ export const temaDireitoPorId = new Map(direitos.temas.map((t) => [t.id, t]));
 export const cargoPorId = new Map(direitos.poderes.cargos.map((c) => [c.id, c]));
 export const cartoesDeDireitos = [...direitos.temas.flatMap((t) => t.cartoes), ...direitos.poderes.cartoes, ...direitos.comoFunciona.cartoes, ...direitos.judiciario.cartoes];
 
+type ComFonte = { texto: string; fontes: string[] };
+type NomeComFonte = ComFonte & { nome: string };
+/** Em que pé está um caso. Os rótulos e explicações ficam em src/dados/partidos.ts. */
+export type SituacaoCaso = 'condenacao' | 'denuncia' | 'investigacao' | 'absolvicao' | 'anulada' | 'arquivada' | 'prescrita' | 'punicao' | 'acordo' | 'recurso';
+export type Partido = {
+  id: string; sigla: string; nome: string; numero: number; registro: number;
+  deputados: number; senadores: number;
+  /** Fundo Eleitoral de 2026, em milhões de reais */
+  fundo: number;
+  /** média dos cientistas políticos em 2018: 0 é esquerda, 10 é direita. null: o partido não existia */
+  nota: number | null;
+  /** quando a nota é de um nome antigo ou dos partidos que se juntaram */
+  notaDe?: string;
+  origem: ComFonte; diz: ComFonte; em2026: string;
+  casos: (ComFonte & { status: SituacaoCaso; titulo: string })[];
+  /** compara o que o partido diz com o que fez, e deixa uma pergunta */
+  cobrar: ComFonte;
+  federacao?: string;
+  agora?: ComFonte;
+};
+/** Votos por partido, sempre [sim, não]. */
+export type VotacaoPartidos = {
+  id: string; data: string; nome: string; oque: string; sim: string; nao: string; total: number[];
+  votos: Record<string, number[]>;
+  /** partidos que já não existem */
+  outros: { nome: string; votos: number[] }[];
+  fontes: string[]; repare?: string; depois?: string;
+  /** o que falta para a soma por partido bater com o total da fonte */
+  diferenca?: number[];
+  ver?: { texto: string; rota: string };
+};
+export type DadosPartidos = {
+  conferido: string;
+  partidos: Partido[];
+  semDeputado: { id: string; sigla: string; numero: number; nota: number | null; notaDe?: string; texto: string; fontes: string[]; fundo: number }[];
+  votacoes: VotacaoPartidos[];
+  juntos: (ComFonte & { titulo: string; data: string })[];
+  comoFunciona: NomeComFonte[];
+  dinheiro: NomeComFonte[];
+  polarizacao: {
+    numeros: (ComFonte & { valor: string; ano: string })[];
+    imagina: ComFonte & { limite: string; itens: { de: string; por: string; frase: string; real: number; imaginado: number }[] };
+    ideia: { titulo: string; texto: string[]; fontes: string[] };
+    leituras: (NomeComFonte & { limite: string })[];
+    historia: (ComFonte & { titulo: string; parecido: string; diferente: string })[];
+    melhora: ComFonte;
+  };
+  julgar: { passos: Rotulo[]; pergunta: string };
+  cartoes: CartaoConteudo[];
+  fontes: Fonte[];
+};
+export const dadosDosPartidos = dadosPartidos as unknown as DadosPartidos;
+export const partidoPorId = new Map(dadosDosPartidos.partidos.map((p) => [p.id, p]));
+
 export const moduloPorId = new Map(modulos.map((m) => [m.id, m]));
-export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...cartoesDeDireitos, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
+export const cartaoPorId = new Map<string, CartaoConteudo>([...cartoes, ...cartoesDeAulas, ...cartoesDePaises, ...cartoesDePessoas, ...cartoesDoBrasil, ...cartoesDeDireitos, ...dadosDosPartidos.cartoes, ...CARTOES_RELACOES, ...CARTOES_TRILHA_REL, ...CARTOES_PSI, ...CARTOES_CAP, ...CARTOES_LINGUAS].map((c) => [c.id, c]));
 /** Cartões da trilha (os que erguem o templo), sem os das aulas, dos países, das pessoas, de Brasil hoje, de Direitos, de Relações, de Capacidades e de Línguas. */
 export const ehCartaoDaTrilha = (id: string) => !id.startsWith('p.') && !id.startsWith('g.') && !id.startsWith('h.') && !id.startsWith('b.') && !id.startsWith('d.') && !id.startsWith('r.') && !id.startsWith('c.') && !id.startsWith('l.');
 /** O país de onde veio um cartão, se ele for de país. */
@@ -264,7 +319,7 @@ export const temaBrasilDoCartao = (c: CartaoConteudo) =>
   c.modulo.startsWith('brasil:') ? temaBrasilPorId.get(c.modulo.slice(7)) : undefined;
 /** O nome da parte de Direitos de onde veio um cartão, se ele for de lá. */
 /** Páginas de Política que ficam em conteudo/direitos, mas não são temas de lei. */
-const NOME_DA_POLITICA: Record<string, string> = { poderes: 'Quem faz o quê', leis: 'Como a lei funciona', judiciario: 'Como a Justiça funciona' };
+const NOME_DA_POLITICA: Record<string, string> = { poderes: 'Quem faz o quê', leis: 'Como a lei funciona', judiciario: 'Como a Justiça funciona', partidos: 'Os partidos' };
 export const direitoDoCartao = (c: CartaoConteudo) => {
   if (!c.modulo.startsWith('direito:')) return undefined;
   const id = c.modulo.slice(8);
