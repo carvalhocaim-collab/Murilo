@@ -8,6 +8,7 @@ import {
   diasPorSemana, filaRevisoes, State, inicioDoDia, moduloAtual, nivelAtual, situacaoModulo,
 } from '../dados/srs';
 import { AvisoCopia } from '../componentes/AvisoCopia';
+import { ideiasGuardadas } from '../dados/conferir';
 import { AntesDeDormir } from '../componentes/Pausas';
 import { useMatematicaDoDia, useTreinosDoDia } from './Capacidades';
 import { ROTULO_MATEMATICA } from '../dados/matematicaDoDia';
@@ -78,6 +79,7 @@ export function Inicio() {
     },
   ];
 
+  const paraReler = ideiasGuardadas(escritas, agora).filter((x) => x.diasParaReler === 0).length;
   const treinos = useTreinosDoDia();
   passos.push({
     feito: treinouHoje(treinos, agora),
@@ -151,6 +153,12 @@ export function Inicio() {
           {rotina ? <>{frasePlano(rotina)} · <a href="#/ajustes">mudar o plano</a></> : <>Um horário fixo ajuda a começar. <a href="#/ajustes">Montar meu plano</a></>}
         </p>
       </section>
+
+      {paraReler > 0 && (
+        <p className="aviso">
+          {paraReler === 1 ? 'Uma ideia sua está na hora de reler.' : `${paraReler} ideias suas estão na hora de reler.`} <a href="#/politica/conferir">Ver o que faria você mudar</a>
+        </p>
+      )}
 
       <AntesDeDormir vencidas={vencidas} />
 
