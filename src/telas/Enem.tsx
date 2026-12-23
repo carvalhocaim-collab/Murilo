@@ -7,6 +7,7 @@ import {
 } from '../conteudo';
 import { carregarRespostasEnem, mudarMotivoEnem, salvarRespostaEnem, type MotivoErro, type RespostaEnem } from '../dados/db';
 import { areaDaHabilidade, habilidadePorId } from '../dados/capacidades';
+import './matematica.css';
 import { NaoEncontrado } from './Modulo';
 
 const oficiais = questoesEnem.filter((q) => q.oficial);
@@ -225,6 +226,30 @@ function Ligacoes({ t }: { t: TemaEnem }) {
   );
 }
 
+/** Exemplo resolvido: um passo por vez, para tentar antes de ver. */
+function ExemploResolvido({ exemplo }: { exemplo: NonNullable<TemaEnem['exemplo']> }) {
+  const [vistos, setVistos] = useState(0);
+  const { problema, passos, resposta } = exemplo;
+  const acabou = vistos >= passos.length;
+  return (
+    <section className="painel exemplo-enem" aria-labelledby="t-exemplo">
+      <h2 id="t-exemplo" className="titulo-secao">Exemplo resolvido</h2>
+      <p className="texto-leitura">{problema}</p>
+      <ol className="mat-passos" aria-live="polite">
+        {passos.slice(0, vistos).map((p, i) => <li key={i}><strong>{p.faz}</strong><span>{p.porque}</span></li>)}
+      </ol>
+      {acabou
+        ? <p className="resposta-exemplo"><strong>Resposta:</strong> {resposta}</p>
+        : (
+          <>
+            <p className="nota-lateral">{vistos ? 'Tente adivinhar o próximo passo antes de tocar.' : 'Tente resolver no papel antes de ver o primeiro passo.'}</p>
+            <button type="button" className="botao-secundario" onClick={() => setVistos(vistos + 1)}>{vistos ? 'Próximo passo' : 'Ver o primeiro passo'} ({vistos + 1} de {passos.length})</button>
+          </>
+        )}
+    </section>
+  );
+}
+
 export function TemaEnemTela({ id }: { id?: string }) {
   const t = id ? temaEnemPorId.get(id) : undefined;
   if (!t) return <NaoEncontrado />;
@@ -252,6 +277,7 @@ export function TemaEnemTela({ id }: { id?: string }) {
         <h2 id="t-armadilhas" className="titulo-secao">Armadilhas comuns</h2>
         <ul className="lista">{t.armadilhas.map((s, i) => <li key={i}>{s}</li>)}</ul>
       </section>
+      {t.exemplo && <ExemploResolvido key={t.id} exemplo={t.exemplo} />}
       <Ligacoes t={t} />
       <section className="painel painel-escuro" aria-labelledby="t-treinar">
         <h2 id="t-treinar" className="sobretitulo">Treinar este tema</h2>
