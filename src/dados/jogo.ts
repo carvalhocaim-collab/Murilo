@@ -69,6 +69,8 @@ export const CONQUISTAS: Conquista[] = [
   { id: 'arche', nome: 'O começo', grego: 'Archḗ', descricao: 'Fez a primeira lição da trilha.' },
   { id: 'leitor', nome: 'Leitor de pessoas', grego: 'Anagnṓstēs', descricao: 'Terminou o trecho Ler.' },
   { id: 'orador', nome: 'Boa conversa', grego: 'Rhḗtōr', descricao: 'Terminou o trecho Falar.' },
+  { id: 'cuidador', nome: 'Quem cuida', grego: 'Epiméleia', descricao: 'Terminou o trecho Cuidar.' },
+  { id: 'pacificador', nome: 'Fazer as pazes', grego: 'Eirḗnē', descricao: 'Terminou o trecho Consertar.' },
   { id: 'retratista', nome: 'Retratista', grego: 'Eikṓn', descricao: 'Completou o retrato de duas pessoas.' },
   { id: 'oraculo', nome: 'Oráculo', grego: 'Manteîon', descricao: 'Acertou cinco previsões.' },
   { id: 'charis', nome: 'Gratidão', grego: 'Cháris', descricao: 'Anotou sete gratidões.' },
@@ -89,6 +91,8 @@ export function conquistas(pessoas: Pessoa[], escritas: Escrita[], hoje = new Da
   if (feitas.size >= 1) ganhou.add('arche');
   if (todas('ler')) ganhou.add('leitor');
   if (todas('falar')) ganhou.add('orador');
+  if (todas('cuidar')) ganhou.add('cuidador');
+  if (todas('consertar')) ganhou.add('pacificador');
   if (pessoas.filter((p) => p.retrato && p.retrato.respostas.filter((v) => v > 0).length === ITENS_RETRATO.length).length >= 2) ganhou.add('retratista');
   if (pessoas.flatMap((p) => p.previsoes ?? []).filter((v) => v.resultado === 'acertei').length >= 5) ganhou.add('oraculo');
   if (pessoas.flatMap((p) => p.gratidao ?? []).length >= 7) ganhou.add('charis');
