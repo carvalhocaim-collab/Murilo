@@ -5,9 +5,9 @@
   "ano": 1905,
   "ficha": "viktor-frankl",
   "contexto": [
-    "Viktor Frankl nasceu em Viena, numa família judia. Ainda adolescente, trocou cartas com Freud. Formou-se em medicina e se especializou em psiquiatria e neurologia. Nos anos 1930 organizou centros de aconselhamento para jovens na época de entrega dos boletins, quando os suicídios de estudantes aumentavam, e o número caiu.",
-    "Com a anexação da Áustria pelos nazistas em 1938, passou a atender só pacientes judeus. Em 1942 foi deportado com a família para o gueto de Theresienstadt. Até 1945 passou por quatro campos, entre eles Auschwitz e um anexo de Dachau. Perdeu a mulher, Tilly, os pais e o irmão.",
-    "Libertado, voltou a Viena e, em nove dias, ditou o livro Em busca de sentido (1946), que vendeu milhões de exemplares. Criou a logoterapia, chamada de “terceira escola vienense de psicoterapia”, depois de Freud e Adler. Foi professor em Viena até os 85 anos e tirou licença de piloto aos 67."
+    "Viktor Frankl nasceu em Viena, numa família judia. Ainda adolescente, trocou cartas com Freud. Formou-se em medicina e se especializou em psiquiatria e neurologia. Entre 1928 e 1930 organizou centros gratuitos de aconselhamento para jovens, com atenção especial à época de entrega dos boletins. O instituto que cuida da sua obra conta que os suicídios de estudantes caíram bastante.",
+    "Com a anexação da Áustria pelos nazistas em 1938, passou a atender só pacientes judeus. Em 1942 foi deportado com a família para o gueto de Theresienstadt. Até 1945 passou por quatro campos: Theresienstadt, Auschwitz (onde ficou poucos dias, em 1944) e dois anexos de Dachau. Perdeu a mulher, Tilly, os pais e o irmão.",
+    "Libertado, voltou a Viena e, em nove dias, ditou o livro Em busca de sentido (1946), que vendeu milhões de exemplares. Criou a logoterapia, chamada de “terceira escola vienense de psicoterapia”, depois de Freud e Adler. Dirigiu por 25 anos a policlínica neurológica de Viena e, já com mais de 65 anos, aprendeu a pilotar avião."
   ],
   "pergunta": "O que resta de liberdade quando quase tudo nos é tirado?",
   "conceitos": [
@@ -52,18 +52,81 @@
     "fonte": "Viktor Frankl, Em busca de sentido (1946)."
   },
   "criticas": [
-    { "quem": "Sobreviventes e historiadores (Lawrence Langer e outros)", "texto": "Sugerir que a sobrevivência dependia de atitude interior pode desrespeitar quem morreu: nos campos, a sobrevivência dependia sobretudo de sorte, saúde e circunstâncias." },
-    { "quem": "Historiadores da biografia (Timothy Pytell)", "texto": "Frankl passou bem menos tempo em Auschwitz do que muitos leitores imaginam, e houve controvérsias sobre experimentos e sobre sua relação com o pós-guerra austríaco." },
-    { "quem": "Críticos sociais", "texto": "Enfatizar a liberdade de atitude pode servir para pedir resignação diante de sofrimentos que deveriam ser combatidos, e não apenas suportados." }
+    {
+      "quem": "Sobreviventes e historiadores (Lawrence Langer e outros)",
+      "texto": "Sugerir que a sobrevivência dependia de atitude interior pode desrespeitar quem morreu: nos campos, a sobrevivência dependia sobretudo de sorte, saúde e circunstâncias."
+    },
+    {
+      "quem": "Historiadores da biografia (Timothy Pytell)",
+      "texto": "Frankl passou bem menos tempo em Auschwitz do que muitos leitores imaginam, e houve controvérsias sobre experimentos e sobre sua relação com o pós-guerra austríaco."
+    },
+    {
+      "quem": "Críticos sociais",
+      "texto": "Enfatizar a liberdade de atitude pode servir para pedir resignação diante de sofrimentos que deveriam ser combatidos, e não apenas suportados."
+    }
   ],
   "ligacao": "Frankl ajuda o Rascunho a pensar o sentido do esforço. A terceira crítica é fundamental: escolher a atitude não substitui mudar condições injustas. Nota: se algum tema desta aula mexer com você, o CVV atende pelo 188.",
   "leia": "Viktor Frankl, Em busca de sentido, primeira parte (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a vontade de sentido?", "verso": "Para Frankl, a motivação mais básica do ser humano é buscar sentido, mais que prazer ou poder." },
-    { "nivel": 1, "frente": "O que é “a última das liberdades humanas”?", "verso": "A liberdade de escolher a atitude diante do que acontece, que resta mesmo quando tudo é tirado." },
-    { "nivel": 1, "frente": "Quais os três caminhos para o sentido em Frankl?", "verso": "Criar ou fazer algo, viver algo ou amar alguém, e assumir uma atitude diante do sofrimento inevitável." },
-    { "nivel": 1, "frente": "O que é o vazio existencial?", "verso": "A sensação de falta de sentido, com tédio e apatia, comum em sociedades de abundância." },
-    { "nivel": 1, "frente": "O que é logoterapia?", "verso": "A psicoterapia criada por Frankl, centrada na busca de sentido." },
-    { "nivel": 4, "frente": "Qual a crítica de sobreviventes à visão de Frankl?", "verso": "Nos campos, sobreviver dependia sobretudo de sorte e circunstâncias, não de atitude interior." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a vontade de sentido?",
+      "verso": "Para Frankl, a motivação mais básica do ser humano é buscar sentido, mais que prazer ou poder."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é “a última das liberdades humanas”?",
+      "verso": "A liberdade de escolher a atitude diante do que acontece, que resta mesmo quando tudo é tirado."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os três caminhos para o sentido em Frankl?",
+      "verso": "Criar ou fazer algo, viver algo ou amar alguém, e assumir uma atitude diante do sofrimento inevitável."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o vazio existencial?",
+      "verso": "A sensação de falta de sentido, com tédio e apatia, comum em sociedades de abundância."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é logoterapia?",
+      "verso": "A psicoterapia criada por Frankl, centrada na busca de sentido."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de sobreviventes à visão de Frankl?",
+      "verso": "Nos campos, sobreviver dependia sobretudo de sorte e circunstâncias, não de atitude interior."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Frankl (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "nome": "Instituto Viktor Frankl, biografia (em inglês)",
+        "url": "https://www.viktorfrankl.org/biography.html"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Os centros para jovens apareciam como sendo dos anos 1930.",
+        "depois": "Eles começaram em 1928.",
+        "fonte": "https://www.viktorfrankl.org/biography.html"
+      },
+      {
+        "antes": "Não dizia que ele ficou poucos dias em Auschwitz.",
+        "depois": "A maior parte do tempo foi em Theresienstadt e em anexos de Dachau.",
+        "fonte": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "antes": "Dizia que ele deu aulas até os 85 e tirou licença de piloto aos 67.",
+        "depois": "Não achamos essas idades nas fontes. A biografia oficial conta que ele começou a voar em 1971 e voou sozinho em 1973.",
+        "fonte": "https://www.viktorfrankl.org/biography.html"
+      }
+    ]
+  }
 }

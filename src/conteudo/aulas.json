@@ -16675,6 +16675,16 @@
     "verso": "As mesmas reações corporais aparecem em emoções diferentes; a emoção não é só a sensação do corpo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, William James (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/William_James"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -16774,8 +16784,8 @@
   "ficha": "sigmund-freud",
   "contexto": [
    "Sigmund Freud nasceu em Freiberg, na Morávia (hoje Příbor, na República Tcheca), numa família judia de comerciantes, e cresceu em Viena. Formou-se em medicina e pesquisou neurologia. Como judeu, teve a carreira universitária travada pelo antissemitismo.",
-   "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, com o médico Josef Breuer, atendeu pacientes com sintomas físicos sem causa orgânica e descobriu que falar livremente sobre lembranças aliviava esses sintomas. Daí nasceu a psicanálise.",
-   "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs morreram em campos de concentração."
+   "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, trabalhou com o médico Josef Breuer, que já vinha tratando uma paciente, conhecida como Anna O., deixando-a falar sobre suas lembranças. Os dois publicaram Estudos sobre a histeria em 1895. Daí nasceu a psicanálise.",
+   "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs foram assassinadas em campos nazistas."
   ],
   "pergunta": "Somos donos de nós mesmos, ou há em nós forças que não conhecemos?",
   "conceitos": [
@@ -16886,6 +16896,22 @@
     "verso": "Não pode ser refutada: qualquer comportamento e o seu contrário podem ser explicados por ela."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Freud (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A cura pela fala parecia uma descoberta de Freud depois de Paris.",
+     "depois": "Breuer já tratava Anna O. assim desde 1880, antes da viagem de Freud.",
+     "fonte": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -17098,6 +17124,16 @@
     "verso": "Crianças produzem frases que nunca ouviram, o que o reforço não explica e indica estruturas mentais inatas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Skinner (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/B._F._Skinner"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -17197,7 +17233,7 @@
   "ano": 1896,
   "ficha": "jean-piaget-e-lev-vigotski",
   "contexto": [
-   "Jean Piaget nasceu em Neuchâtel, na Suíça, filho de um professor de literatura medieval. Foi um menino prodígio: aos onze anos publicou um artigo sobre um pardal albino e, aos vinte e poucos, já tinha doutorado em biologia, estudando moluscos.",
+   "Jean Piaget nasceu em Neuchâtel, na Suíça, filho de um professor de literatura medieval. Foi um menino prodígio: aos onze anos publicou um artigo sobre um pardal albino e, aos vinte e poucos, já tinha doutorado em ciências naturais, com uma tese sobre moluscos.",
    "Em Paris, trabalhou aplicando testes de inteligência com Théodore Simon, colaborador de Alfred Binet. Percebeu que os erros das crianças eram mais interessantes que os acertos: crianças da mesma idade erravam do mesmo jeito, o que mostrava uma lógica própria.",
    "Passou a vida no Instituto Jean-Jacques Rousseau e na Universidade de Genebra, observando crianças, inclusive os próprios três filhos. Chamou sua área de “epistemologia genética”: estudar como o conhecimento se forma e se desenvolve. Escreveu dezenas de livros, como O nascimento da inteligência na criança (1936)."
   ],
@@ -17296,6 +17332,26 @@
     "verso": "Com tarefas mais adequadas, crianças mostram capacidades bem mais cedo do que ele previa."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Piaget (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Jean_Piaget"
+    },
+    {
+     "nome": "Encyclopedia.com, Piaget (em inglês)",
+     "url": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/piaget-jean-1896-1980"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O doutorado aparecia como sendo em biologia.",
+     "depois": "Foi em ciências naturais, em 1918, com uma tese sobre moluscos.",
+     "fonte": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/piaget-jean-1896-1980"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -17379,8 +17435,8 @@
   "ano": 1896,
   "ficha": "jean-piaget-e-lev-vigotski",
   "contexto": [
-   "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio e estudou Direito em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
-   "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em 1924 fez uma conferência sobre psicologia em Leningrado que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
+   "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio, começou em Medicina, mudou logo para Direito, em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
+   "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em janeiro de 1924 fez uma conferência sobre psicologia em Petrogrado (que naquele mês passou a se chamar Leningrado) que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
    "Tinha tuberculose e trabalhou de forma febril por cerca de dez anos, com colaboradores como Alexander Luria e Alexei Leontiev. Morreu aos 37 anos. Pensamento e linguagem saiu no ano da sua morte, 1934. Pouco depois, sua obra foi censurada no regime de Stálin e só foi redescoberta no Ocidente a partir dos anos 1960."
   ],
   "pergunta": "Aprendemos sozinhos, ou primeiro com os outros?",
@@ -17485,6 +17541,22 @@
     "verso": "É usada de forma vaga e difícil de medir, virando sinônimo genérico de ajudar o aluno."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Vigotski (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Lev_Vygotsky"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A cidade da conferência aparecia como Leningrado.",
+     "depois": "No começo de janeiro de 1924 ela ainda se chamava Petrogrado.",
+     "fonte": "https://en.wikipedia.org/wiki/Lev_Vygotsky"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -17568,9 +17640,9 @@
   "ano": 1905,
   "ficha": "viktor-frankl",
   "contexto": [
-   "Viktor Frankl nasceu em Viena, numa família judia. Ainda adolescente, trocou cartas com Freud. Formou-se em medicina e se especializou em psiquiatria e neurologia. Nos anos 1930 organizou centros de aconselhamento para jovens na época de entrega dos boletins, quando os suicídios de estudantes aumentavam, e o número caiu.",
-   "Com a anexação da Áustria pelos nazistas em 1938, passou a atender só pacientes judeus. Em 1942 foi deportado com a família para o gueto de Theresienstadt. Até 1945 passou por quatro campos, entre eles Auschwitz e um anexo de Dachau. Perdeu a mulher, Tilly, os pais e o irmão.",
-   "Libertado, voltou a Viena e, em nove dias, ditou o livro Em busca de sentido (1946), que vendeu milhões de exemplares. Criou a logoterapia, chamada de “terceira escola vienense de psicoterapia”, depois de Freud e Adler. Foi professor em Viena até os 85 anos e tirou licença de piloto aos 67."
+   "Viktor Frankl nasceu em Viena, numa família judia. Ainda adolescente, trocou cartas com Freud. Formou-se em medicina e se especializou em psiquiatria e neurologia. Entre 1928 e 1930 organizou centros gratuitos de aconselhamento para jovens, com atenção especial à época de entrega dos boletins. O instituto que cuida da sua obra conta que os suicídios de estudantes caíram bastante.",
+   "Com a anexação da Áustria pelos nazistas em 1938, passou a atender só pacientes judeus. Em 1942 foi deportado com a família para o gueto de Theresienstadt. Até 1945 passou por quatro campos: Theresienstadt, Auschwitz (onde ficou poucos dias, em 1944) e dois anexos de Dachau. Perdeu a mulher, Tilly, os pais e o irmão.",
+   "Libertado, voltou a Viena e, em nove dias, ditou o livro Em busca de sentido (1946), que vendeu milhões de exemplares. Criou a logoterapia, chamada de “terceira escola vienense de psicoterapia”, depois de Freud e Adler. Dirigiu por 25 anos a policlínica neurológica de Viena e, já com mais de 65 anos, aprendeu a pilotar avião."
   ],
   "pergunta": "O que resta de liberdade quando quase tudo nos é tirado?",
   "conceitos": [
@@ -17674,6 +17746,36 @@
     "verso": "Nos campos, sobreviver dependia sobretudo de sorte e circunstâncias, não de atitude interior."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Frankl (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+    },
+    {
+     "nome": "Instituto Viktor Frankl, biografia (em inglês)",
+     "url": "https://www.viktorfrankl.org/biography.html"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Os centros para jovens apareciam como sendo dos anos 1930.",
+     "depois": "Eles começaram em 1928.",
+     "fonte": "https://www.viktorfrankl.org/biography.html"
+    },
+    {
+     "antes": "Não dizia que ele ficou poucos dias em Auschwitz.",
+     "depois": "A maior parte do tempo foi em Theresienstadt e em anexos de Dachau.",
+     "fonte": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+    },
+    {
+     "antes": "Dizia que ele deu aulas até os 85 e tirou licença de piloto aos 67.",
+     "depois": "Não achamos essas idades nas fontes. A biografia oficial conta que ele começou a voar em 1971 e voou sozinho em 1973.",
+     "fonte": "https://www.viktorfrankl.org/biography.html"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -17757,9 +17859,9 @@
   "ano": 1934,
   "ficha": "daniel-kahneman",
   "contexto": [
-   "Daniel Kahneman nasceu em Tel Aviv, quando a família estava de visita, e cresceu em Paris. Na França ocupada pelos nazistas, viveu escondido com a família judia; o pai morreu pouco antes do fim da guerra. Em 1948 emigrou para o recém-criado Estado de Israel.",
+   "Daniel Kahneman nasceu em Tel Aviv, quando a família estava de visita, e cresceu em Paris. Na França ocupada pelos nazistas, viveu escondido com a família judia; o pai morreu pouco antes do fim da guerra. Em 1948 a família se mudou para a Palestina, pouco antes da criação do Estado de Israel.",
    "Estudou psicologia e matemática em Jerusalém e serviu no exército israelense, onde criou um sistema de entrevista para avaliar recrutas que foi usado por décadas. Ali percebeu como os avaliadores confiavam demais nas próprias impressões.",
-   "A partir de 1969, trabalhou com Amos Tversky. Juntos, mostraram que as pessoas erram de modo previsível ao julgar e decidir. Em 2002 ganhou o Nobel de Economia, sem nunca ter feito um curso de economia; Tversky já tinha morrido. Escreveu Rápido e devagar (2011)."
+   "A partir de 1969, trabalhou com Amos Tversky. Juntos, mostraram que as pessoas erram de modo previsível ao julgar e decidir. Em 2002 ganhou o Nobel de Economia, dividido com Vernon Smith, sem nunca ter feito um curso de economia; Tversky já tinha morrido. Escreveu Rápido e devagar (2011)."
   ],
   "pergunta": "Por que pessoas inteligentes erram de forma previsível?",
   "conceitos": [
@@ -17870,6 +17972,31 @@
     "verso": "Heurísticas não são defeitos: em ambientes reais e incertos, muitas vezes funcionam melhor que cálculos complexos."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Kahneman (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+    },
+    {
+     "nome": "Retraction Watch, Kahneman reconhece o erro (em inglês)",
+     "url": "https://retractionwatch.com/2017/02/20/placed-much-faith-underpowered-studies-nobel-prize-winner-admits-mistakes"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Dizia que ele emigrou para um Israel já criado.",
+     "depois": "A família chegou em 1948, pouco antes da criação do país.",
+     "fonte": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+    },
+    {
+     "antes": "O Nobel parecia ser só dele.",
+     "depois": "Foi dividido com o economista Vernon Smith.",
+     "fonte": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -18079,6 +18206,20 @@
     "verso": "Ela seria ampla demais para ser refutada, e subestimaria a base biológica comum que aparece em estudos entre culturas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Lisa Feldman Barrett (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Lisa_Feldman_Barrett"
+    },
+    {
+     "nome": "Barrett e colegas (2019), a revisão sobre rostos (em inglês)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -18180,7 +18321,7 @@
   "contexto": [
    "Roy Baumeister é um psicólogo social americano que estudou autoestima, pertencimento e autocontrole. Em 1995, com Mark Leary, publicou um artigo influente defendendo que a necessidade de pertencer a um grupo é uma das motivações humanas mais fortes.",
    "Nos anos 1990 propôs a teoria da depleção do ego: a força de vontade seria como um músculo que cansa com o uso. A ideia virou best-seller no livro Força de vontade (2011), escrito com o jornalista John Tierney.",
-   "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios não encontraram o efeito. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
+   "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios, em 2016 e 2021, quase não encontraram o efeito. Em 2025, outro teste grande, com uma tarefa bem mais longa, encontrou um efeito pequeno, e a discussão continua. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
   ],
   "pergunta": "Mudar de vida depende de força de vontade ou de hábitos?",
   "conceitos": [
@@ -18189,7 +18330,7 @@
     "explicacao": "A hipótese de que o autocontrole gasta uma reserva limitada: depois de resistir a uma tentação, você teria menos força para a próxima.",
     "exemplo": "Resistir aos doces de manhã e, por isso, desistir de estudar à noite.",
     "selo": "fraca",
-    "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro em 2021 encontraram efeito quase nulo."
+    "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro com 36 (2021) encontraram efeito quase nulo. Em 2025, um teste com 2.078 pessoas e uma tarefa de 30 a 40 minutos achou um efeito pequeno. Ainda está em debate."
    },
    {
     "nome": "Hábito",
@@ -18200,10 +18341,10 @@
    },
    {
     "nome": "Quanto tempo leva um hábito",
-    "explicacao": "Num estudo de Phillippa Lally (2010), a média para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
+    "explicacao": "Num estudo de Phillippa Lally (2010), o tempo típico para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
     "exemplo": "Não desanimar se, depois de três semanas, estudar ainda exige esforço.",
     "selo": "media",
-    "seloNota": "Estudo pequeno (96 pessoas), mas muito citado e coerente com outros."
+    "seloNota": "Estudo pequeno (96 pessoas). Uma revisão de 2024 achou tempos típicos parecidos, de 59 a 66 dias, com variação de 4 a 335."
    },
    {
     "nome": "Pessoas “disciplinadas” usam menos força de vontade",
@@ -18224,7 +18365,7 @@
    "titulo": "Por que apostar em hábitos e não só em força de vontade",
    "passos": [
     "Se o autocontrole fosse um músculo que cansa, a melhor estratégia seria poupá-lo.",
-    "Mas os grandes testes não confirmaram que ele se esgote dessa forma.",
+    "Mas os grandes testes discordam: dois quase não acharam esse cansaço, e um mais recente achou um efeito pequeno.",
     "O que se confirma é que comportamentos repetidos no mesmo contexto ficam automáticos.",
     "Quem parece disciplinado costuma ter montado ambientes e rotinas que evitam a tentação.",
     "Logo, para mudar, vale mais mudar o ambiente e repetir na mesma hora e lugar do que contar com garra."
@@ -18234,7 +18375,7 @@
   "criticas": [
    {
     "quem": "Projetos de replicação",
-    "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem somar um efeito que não existe."
+    "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em dois testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem fazer um efeito parecer bem maior do que é."
    },
    {
     "quem": "Carol Dweck e colegas",
@@ -18262,8 +18403,8 @@
     "id": "p.baumeister-3",
     "modulo": "aula:baumeister",
     "nivel": 2,
-    "frente": "Quanto tempo levou, em média, para um hábito ficar automático no estudo de Lally (2010)?",
-    "verso": "66 dias em média, variando de 18 a 254. Falhar um dia não estragou o processo."
+    "frente": "Quanto tempo costumou levar para um hábito ficar automático no estudo de Lally (2010)?",
+    "verso": "66 dias foi o tempo típico, variando de 18 a 254. Falhar um dia não estragou o processo."
    },
    {
     "id": "p.baumeister-4",
@@ -18277,16 +18418,49 @@
     "modulo": "aula:baumeister",
     "nivel": 3,
     "frente": "O que aconteceu com a depleção do ego na crise de replicação?",
-    "verso": "Estudos grandes com muitos laboratórios (2016 e 2021) encontraram efeito quase nulo."
+    "verso": "Dois estudos grandes (2016 e 2021) acharam efeito quase nulo. Um de 2025, com tarefa mais longa, achou um efeito pequeno. O debate continua."
    },
    {
     "id": "p.baumeister-6",
     "modulo": "aula:baumeister",
     "nivel": 4,
     "frente": "Que lição sobre ciência a história da depleção do ego ensina?",
-    "verso": "Muitos estudos pequenos podem somar um efeito que não existe; testes grandes e pré-registrados corrigem a ciência."
+    "verso": "Muitos estudos pequenos podem exagerar um efeito; testes grandes e pré-registrados ajudam a ciência a se corrigir, e a resposta pode mudar de novo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Baumeister (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Roy_Baumeister"
+    },
+    {
+     "nome": "Wikipédia, a depleção do ego (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Ego_depletion"
+    },
+    {
+     "nome": "Dang e colegas (2025), novo teste com vários laboratórios (em inglês)",
+     "url": "https://journals.sagepub.com/doi/10.1177/18344909251386084"
+    },
+    {
+     "nome": "PubMed, revisão de 2024 sobre a formação de hábitos (em inglês)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A aula tratava a depleção do ego como caso encerrado.",
+     "depois": "Um teste grande de 2025, com tarefa mais longa, encontrou um efeito pequeno.",
+     "fonte": "https://journals.sagepub.com/doi/10.1177/18344909251386084"
+    },
+    {
+     "antes": "Os 66 dias apareciam como média.",
+     "depois": "São a mediana: metade levou menos e metade levou mais.",
+     "fonte": "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -18295,12 +18469,12 @@
      "pergunta": "O que dizia a teoria da depleção do ego, e o que aconteceu com ela?",
      "esperadas": [
       "O autocontrole gastaria uma reserva que se esgota com o uso",
-      "Testes grandes, em muitos laboratórios, não encontraram o efeito"
+      "Testes grandes, em 2016 e 2021, quase não encontraram o efeito, e um de 2025 achou um efeito pequeno"
      ],
      "erros": [
       {
        "erro": "Continuar a usar como fato que a força de vontade acaba",
-       "correcao": "Muitos livros ainda dizem isso, mas a evidência atual é fraca."
+       "correcao": "Muitos livros ainda dizem isso, mas os testes grandes discordam entre si, e o efeito, se existe, é pequeno."
       }
      ],
      "palavra": "músculo"
@@ -18325,13 +18499,13 @@
      "pergunta": "É verdade que um hábito se forma em 21 dias? O que o estudo de Lally mostrou?",
      "esperadas": [
       "Não há esse número mágico",
-      "A média foi de cerca de dois meses, com variação de 18 a 254 dias",
+      "O tempo típico foi de cerca de dois meses, com variação de 18 a 254 dias",
       "Falhar um dia não estragou o processo"
      ],
      "erros": [
       {
        "erro": "Trocar o mito dos 21 pelo mito de outro número fixo",
-       "correcao": "A média esconde uma variação enorme entre pessoas e ações."
+       "correcao": "O número típico esconde uma variação enorme entre pessoas e ações."
       }
      ],
      "palavra": "66 dias"
@@ -18373,7 +18547,7 @@
      "Muda o ambiente, como celular em outro cômodo",
      "Liga o estudo a uma pista fixa, de hora ou lugar",
      "Espera semanas ou meses e aceita falhas",
-     "Cita que a depleção não se confirmou"
+     "Cita que a depleção do ego é discutida e, se existe, é pequena"
     ]
    }
   }
@@ -18386,7 +18560,7 @@
   "ficha": "gerd-gigerenzer",
   "contexto": [
    "Gerd Gigerenzer nasceu na Alemanha, em 1947. Antes de ser psicólogo, tocou banjo profissionalmente em grupos de jazz, o que ajudou a pagar os estudos.",
-   "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos, que ensina médicos e o público a entender estatísticas de saúde.",
+   "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos (desde 2020 na Universidade de Potsdam), que ensina médicos e o público a entender estatísticas de saúde.",
    "Ficou conhecido como o grande crítico de Kahneman e Tversky. Para ele, as heurísticas não são defeitos da mente: são ferramentas inteligentes para um mundo incerto. Escreveu O poder da intuição (2007)."
   ],
   "pergunta": "Os atalhos mentais nos enganam ou nos salvam?",
@@ -18494,6 +18668,22 @@
     "verso": "Que nunca disseram que heurísticas são ruins, só que geram erros previsíveis, que aparecem também fora do laboratório."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Gigerenzer (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Não dizia onde está hoje o Centro Harding.",
+     "depois": "Desde 2020 ele fica na Universidade de Potsdam.",
+     "fonte": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -18596,7 +18786,7 @@
   "ano": 1902,
   "ficha": "erik-erikson",
   "contexto": [
-   "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era chamado de gentio pelos judeus e de judeu pelos colegas da escola. A pergunta “quem sou eu?” marcou sua vida.",
+   "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era alvo de zombaria na escola judaica por parecer nórdico e na escola comum por ser judeu. A pergunta “quem sou eu?” marcou sua vida.",
    "Não fez faculdade. Viajou pela Europa como artista e foi dar aulas numa escola em Viena para filhos de pacientes de Freud. Ali se formou em psicanálise com Anna Freud. Em 1933, com a ascensão do nazismo, emigrou para os Estados Unidos e mais tarde adotou o nome Erik Homburger Erikson.",
    "Em Infância e sociedade (1950), propôs que o desenvolvimento não termina na infância: continua a vida inteira, em oito estágios. Foi ele quem popularizou a expressão “crise de identidade”."
   ],
@@ -18709,6 +18899,22 @@
     "verso": "A teoria toma como modelo homens ocidentais; para muitas mulheres, intimidade e identidade se constroem juntas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Erikson (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Erik_Erikson"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Os apelidos estavam vagos.",
+     "depois": "A zombaria vinha das duas escolas, por motivos opostos.",
+     "fonte": "https://en.wikipedia.org/wiki/Erik_Erikson"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -18831,7 +19037,7 @@
    },
    {
     "nome": "Efeito de testagem",
-    "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. O esforço de buscar a resposta é o que fixa.",
+    "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. No estudo de 2006, reler ganhou por pouco depois de 5 minutos, mas uma semana depois quem se testou lembrava 56%, contra 42% de quem releu. O esforço de buscar a resposta é o que fixa.",
     "exemplo": "Fechar o caderno e escrever tudo o que lembra antes de conferir.",
     "selo": "forte",
     "seloNota": "Um dos resultados mais sólidos da psicologia da educação (Roediger e Karpicke, 2006)."
@@ -18917,6 +19123,30 @@
     "verso": "Que lembranças podem ser alteradas por sugestão: lembrar é reconstruir, não reproduzir uma gravação."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, a curva do esquecimento (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+    },
+    {
+     "nome": "Wikipédia, o paciente H.M. (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Henry_Molaison"
+    },
+    {
+     "nome": "Roediger e Karpicke (2006), o estudo original (em inglês)",
+     "url": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Faltavam os números do efeito de testagem.",
+     "depois": "Uma semana depois, 56% contra 42%. Logo depois de estudar, reler ainda ganha.",
+     "fonte": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -19124,6 +19354,20 @@
     "verso": "Porque a vontade muitas vezes vem depois de começar. Planos concretos e hábitos funcionam melhor."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, a teoria da autodeterminação (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Self-determination_theory"
+    },
+    {
+     "nome": "Wikipédia, a garra (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Grit_(personality_trait)"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -19333,6 +19577,16 @@
     "verso": "Quando é intensa, frequente e atrapalha a vida por semanas. Tem tratamento."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Hans Selye (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Hans_Selye"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [
@@ -19431,7 +19685,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Reforma Psiquiátrica (Lei 10.216, de 2001) trocou os manicômios por uma rede de cuidado na comunidade, com os CAPS.",
+   "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Lei 10.216, de 2001, marco da Reforma Psiquiátrica, deu preferência ao cuidado na comunidade e deixou a internação para quando os outros recursos não bastam. A mudança é gradual: de 2013 a 2023, os leitos psiquiátricos do SUS caíram de 33 mil para 16 mil, e os CAPS passaram de 2.224 para 3.343.",
    "Nos anos 1960, o psiquiatra americano Aaron Beck percebeu que pessoas deprimidas tinham pensamentos automáticos negativos e distorcidos sobre si, o mundo e o futuro. Criou a terapia cognitiva, que ensina a identificar e testar esses pensamentos.",
    "Hoje se entende a saúde mental como um contínuo, influenciado por biologia, história de vida, relações e condições sociais como pobreza e violência."
   ],
@@ -19467,7 +19721,7 @@
    },
    {
     "nome": "Pedir ajuda",
-    "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou ligar para o CVV (188, gratuito, 24 horas) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
+    "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou falar com o CVV (telefone 188, gratuito, 24 horas, ou pelo site cvv.org.br) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
     "exemplo": "Contar a um amigo que está mal em vez de esconder.",
     "selo": "forte",
     "seloNota": "Tratamentos para depressão e ansiedade têm eficácia comprovada em estudos controlados."
@@ -19529,7 +19783,7 @@
     "modulo": "aula:saude-mental",
     "nivel": 3,
     "frente": "O que foi a Reforma Psiquiátrica no Brasil?",
-    "verso": "A troca dos manicômios por cuidado na comunidade, como os CAPS (Lei 10.216, de 2001)."
+    "verso": "A mudança, aos poucos, dos manicômios para o cuidado na comunidade, como os CAPS. A Lei 10.216, de 2001, deixou a internação como último recurso."
    },
    {
     "id": "p.saude-mental-6",
@@ -19539,6 +19793,39 @@
     "verso": "Mudar pensamentos não resolve pobreza e violência, que também causam sofrimento."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Lei 10.216, de 2001",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm"
+    },
+    {
+     "nome": "O Tempo, leitos psiquiátricos e CAPS de 2013 a 2023",
+     "url": "https://www.otempo.com.br/brasil/2025/3/2/em-dez-anos-leitos-psiquiatricos-caem-mais-da-metade-no-sus-e-crescem-19-no-setor-privado"
+    },
+    {
+     "nome": "Wikipédia, Aaron Beck (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Aaron_Beck"
+    },
+    {
+     "nome": "CVV, como pedir ajuda",
+     "url": "https://cvv.org.br/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A lei parecia ter acabado com os manicômios de uma vez.",
+     "depois": "Ela pôs a internação como último recurso, e a troca foi gradual.",
+     "fonte": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm"
+    },
+    {
+     "antes": "Faltavam números.",
+     "depois": "De 2013 a 2023, os leitos psiquiátricos do SUS caíram pela metade e os CAPS cresceram.",
+     "fonte": "https://www.otempo.com.br/brasil/2025/3/2/em-dez-anos-leitos-psiquiatricos-caem-mais-da-metade-no-sus-e-crescem-19-no-setor-privado"
+    }
+   ]
+  },
   "area": "psicologia",
   "guiada": {
    "passos": [

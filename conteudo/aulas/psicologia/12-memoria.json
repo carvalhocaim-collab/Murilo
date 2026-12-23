@@ -28,7 +28,7 @@
     },
     {
       "nome": "Efeito de testagem",
-      "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. O esforço de buscar a resposta é o que fixa.",
+      "explicacao": "Tentar lembrar sem olhar fortalece a memória mais do que reler. No estudo de 2006, reler ganhou por pouco depois de 5 minutos, mas uma semana depois quem se testou lembrava 56%, contra 42% de quem releu. O esforço de buscar a resposta é o que fixa.",
       "exemplo": "Fechar o caderno e escrever tudo o que lembra antes de conferir.",
       "selo": "forte",
       "seloNota": "Um dos resultados mais sólidos da psicologia da educação (Roediger e Karpicke, 2006)."
@@ -101,5 +101,29 @@
       "frente": "O que Elizabeth Loftus mostrou sobre a memória?",
       "verso": "Que lembranças podem ser alteradas por sugestão: lembrar é reconstruir, não reproduzir uma gravação."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, a curva do esquecimento (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+      },
+      {
+        "nome": "Wikipédia, o paciente H.M. (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Henry_Molaison"
+      },
+      {
+        "nome": "Roediger e Karpicke (2006), o estudo original (em inglês)",
+        "url": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Faltavam os números do efeito de testagem.",
+        "depois": "Uma semana depois, 56% contra 42%. Logo depois de estudar, reler ainda ganha.",
+        "fonte": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf"
+      }
+    ]
+  }
 }

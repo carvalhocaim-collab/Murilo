@@ -59,18 +59,61 @@
     "fonte": "Skinner, O mito da liberdade (Beyond Freedom and Dignity, 1971); Ciência e comportamento humano (1953)."
   },
   "criticas": [
-    { "quem": "Noam Chomsky (resenha de 1959)", "texto": "O behaviorismo não explica a linguagem: crianças produzem frases que nunca ouviram nem foram reforçadas, o que indica estruturas mentais inatas." },
-    { "quem": "Psicologia cognitiva", "texto": "Ignorar os processos mentais internos (memória, atenção, raciocínio) deixa de fora o que mais importa para explicar o comportamento humano." },
-    { "quem": "Críticos éticos e políticos", "texto": "Uma sociedade planejada por engenheiros do comportamento, como em Walden II, levanta a pergunta: quem controla os controladores?" }
+    {
+      "quem": "Noam Chomsky (resenha de 1959)",
+      "texto": "O behaviorismo não explica a linguagem: crianças produzem frases que nunca ouviram nem foram reforçadas, o que indica estruturas mentais inatas."
+    },
+    {
+      "quem": "Psicologia cognitiva",
+      "texto": "Ignorar os processos mentais internos (memória, atenção, raciocínio) deixa de fora o que mais importa para explicar o comportamento humano."
+    },
+    {
+      "quem": "Críticos éticos e políticos",
+      "texto": "Uma sociedade planejada por engenheiros do comportamento, como em Walden II, levanta a pergunta: quem controla os controladores?"
+    }
   ],
   "ligacao": "Skinner dá ao Centro de Estudos uma ideia prática: para manter o estudo, mude o ambiente e as recompensas, não confie só na força de vontade. E explica por que o celular puxa tanto a atenção.",
   "leia": "Skinner, Ciência e comportamento humano, capítulos 5 e 6 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é condicionamento operante?", "verso": "Um comportamento se torna mais ou menos provável conforme as consequências que produz." },
-    { "nivel": 1, "frente": "Qual a diferença entre reforço positivo e negativo?", "verso": "Ambos aumentam o comportamento: o positivo acrescenta algo bom; o negativo retira algo ruim." },
-    { "nivel": 1, "frente": "Por que reforços intermitentes são tão poderosos?", "verso": "Recompensas imprevisíveis produzem comportamentos muito persistentes, como em caça-níqueis e redes sociais." },
-    { "nivel": 1, "frente": "O que é modelagem?", "verso": "Ensinar comportamentos complexos reforçando aproximações sucessivas, passo a passo." },
-    { "nivel": 1, "frente": "O que diz o behaviorismo radical sobre o “eu” livre?", "verso": "É uma ficção: o comportamento, inclusive pensamentos, é explicado pela história de reforço." },
-    { "nivel": 4, "frente": "Qual a crítica de Chomsky a Skinner?", "verso": "Crianças produzem frases que nunca ouviram, o que o reforço não explica e indica estruturas mentais inatas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é condicionamento operante?",
+      "verso": "Um comportamento se torna mais ou menos provável conforme as consequências que produz."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre reforço positivo e negativo?",
+      "verso": "Ambos aumentam o comportamento: o positivo acrescenta algo bom; o negativo retira algo ruim."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que reforços intermitentes são tão poderosos?",
+      "verso": "Recompensas imprevisíveis produzem comportamentos muito persistentes, como em caça-níqueis e redes sociais."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é modelagem?",
+      "verso": "Ensinar comportamentos complexos reforçando aproximações sucessivas, passo a passo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diz o behaviorismo radical sobre o “eu” livre?",
+      "verso": "É uma ficção: o comportamento, inclusive pensamentos, é explicado pela história de reforço."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Chomsky a Skinner?",
+      "verso": "Crianças produzem frases que nunca ouviram, o que o reforço não explica e indica estruturas mentais inatas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Skinner (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/B._F._Skinner"
+      }
+    ],
+    "correcoes": []
+  }
 }

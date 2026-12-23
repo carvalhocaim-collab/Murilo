@@ -102,8 +102,8 @@ Lisa Feldman Barrett (1963–) Psicóloga e neurocientista canadense, professora
 - Cuidado: a teoria é debatida; outros pesquisadores, na linha de Paul Ekman, defendem emoções básicas universais.
 Roy Baumeister (1953–) Psicólogo social americano, um dos pesquisadores mais citados sobre autocontrole e pertencimento.
 - Ideia central: o autocontrole funciona como um músculo que cansa (o “esgotamento do ego”).
-- Cuidado: grandes replicações, como a de Hagger e colegas em 2016, não confirmaram o esgotamento do ego. Hábitos explicam melhor o autocontrole do dia a dia (Wendy Wood; Lally e colegas, 2010).
-Gerd Gigerenzer (1947–) Psicólogo alemão, dirigiu o Instituto Max Planck para o Desenvolvimento Humano, em Berlim. Antes da carreira acadêmica, tocava banjo profissionalmente.
+- Cuidado: grandes replicações, como a de Hagger e colegas em 2016, não confirmaram o esgotamento do ego; em 2025, um teste com tarefa mais longa achou um efeito pequeno, e o debate continua. Hábitos explicam melhor o autocontrole do dia a dia (Wendy Wood; Lally e colegas, 2010).
+Gerd Gigerenzer (1947–) Psicólogo alemão, foi um dos diretores do Instituto Max Planck para o Desenvolvimento Humano, em Berlim. Antes da carreira acadêmica, tocava banjo profissionalmente.
 - Ideia central: atalhos mentais (heurísticas) não são só defeitos; em ambientes certos, regras simples acertam mais que cálculos complicados.
 - Ligação com o Rascunho: o contraponto a Kahneman, para não sair achando que toda intuição é erro.
 Erik Erikson (1902–1994) Psicanalista nascido na Alemanha, nunca fez faculdade e foi aluno de Anna Freud em Viena. Fugiu do nazismo para os Estados Unidos e cunhou a expressão “crise de identidade”.

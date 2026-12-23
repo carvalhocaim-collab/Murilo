@@ -101,5 +101,15 @@
       "frente": "Quando a ansiedade pode ser um transtorno?",
       "verso": "Quando é intensa, frequente e atrapalha a vida por semanas. Tem tratamento."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Hans Selye (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Hans_Selye"
+      }
+    ],
+    "correcoes": []
+  }
 }

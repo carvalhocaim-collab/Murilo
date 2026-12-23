@@ -7,7 +7,7 @@
   "contexto": [
     "Roy Baumeister é um psicólogo social americano que estudou autoestima, pertencimento e autocontrole. Em 1995, com Mark Leary, publicou um artigo influente defendendo que a necessidade de pertencer a um grupo é uma das motivações humanas mais fortes.",
     "Nos anos 1990 propôs a teoria da depleção do ego: a força de vontade seria como um músculo que cansa com o uso. A ideia virou best-seller no livro Força de vontade (2011), escrito com o jornalista John Tierney.",
-    "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios não encontraram o efeito. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
+    "Depois, a depleção do ego virou um dos casos mais famosos da crise de replicação: grandes estudos com muitos laboratórios, em 2016 e 2021, quase não encontraram o efeito. Em 2025, outro teste grande, com uma tarefa bem mais longa, encontrou um efeito pequeno, e a discussão continua. A história de Baumeister ensina tanto sobre hábitos quanto sobre como a ciência se corrige."
   ],
   "pergunta": "Mudar de vida depende de força de vontade ou de hábitos?",
   "conceitos": [
@@ -16,7 +16,7 @@
       "explicacao": "A hipótese de que o autocontrole gasta uma reserva limitada: depois de resistir a uma tentação, você teria menos força para a próxima.",
       "exemplo": "Resistir aos doces de manhã e, por isso, desistir de estudar à noite.",
       "selo": "fraca",
-      "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro em 2021 encontraram efeito quase nulo."
+      "seloNota": "Um estudo com 23 laboratórios (Hagger e colegas, 2016) e outro com 36 (2021) encontraram efeito quase nulo. Em 2025, um teste com 2.078 pessoas e uma tarefa de 30 a 40 minutos achou um efeito pequeno. Ainda está em debate."
     },
     {
       "nome": "Hábito",
@@ -27,10 +27,10 @@
     },
     {
       "nome": "Quanto tempo leva um hábito",
-      "explicacao": "Num estudo de Phillippa Lally (2010), a média para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
+      "explicacao": "Num estudo de Phillippa Lally (2010), o tempo típico para uma ação ficar automática foi de 66 dias, variando de 18 a 254. Falhar um dia não estragou o processo.",
       "exemplo": "Não desanimar se, depois de três semanas, estudar ainda exige esforço.",
       "selo": "media",
-      "seloNota": "Estudo pequeno (96 pessoas), mas muito citado e coerente com outros."
+      "seloNota": "Estudo pequeno (96 pessoas). Uma revisão de 2024 achou tempos típicos parecidos, de 59 a 66 dias, com variação de 4 a 335."
     },
     {
       "nome": "Pessoas “disciplinadas” usam menos força de vontade",
@@ -51,7 +51,7 @@
     "titulo": "Por que apostar em hábitos e não só em força de vontade",
     "passos": [
       "Se o autocontrole fosse um músculo que cansa, a melhor estratégia seria poupá-lo.",
-      "Mas os grandes testes não confirmaram que ele se esgote dessa forma.",
+      "Mas os grandes testes discordam: dois quase não acharam esse cansaço, e um mais recente achou um efeito pequeno.",
       "O que se confirma é que comportamentos repetidos no mesmo contexto ficam automáticos.",
       "Quem parece disciplinado costuma ter montado ambientes e rotinas que evitam a tentação.",
       "Logo, para mudar, vale mais mudar o ambiente e repetir na mesma hora e lugar do que contar com garra."
@@ -61,7 +61,7 @@
   "criticas": [
     {
       "quem": "Projetos de replicação",
-      "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem somar um efeito que não existe."
+      "texto": "A depleção do ego, que parecia sólida em centenas de estudos, quase desapareceu em dois testes grandes e pré-registrados. Isso mostra que muitos estudos pequenos podem fazer um efeito parecer bem maior do que é."
     },
     {
       "quem": "Carol Dweck e colegas",
@@ -83,8 +83,8 @@
     },
     {
       "nivel": 2,
-      "frente": "Quanto tempo levou, em média, para um hábito ficar automático no estudo de Lally (2010)?",
-      "verso": "66 dias em média, variando de 18 a 254. Falhar um dia não estragou o processo."
+      "frente": "Quanto tempo costumou levar para um hábito ficar automático no estudo de Lally (2010)?",
+      "verso": "66 dias foi o tempo típico, variando de 18 a 254. Falhar um dia não estragou o processo."
     },
     {
       "nivel": 2,
@@ -94,12 +94,45 @@
     {
       "nivel": 3,
       "frente": "O que aconteceu com a depleção do ego na crise de replicação?",
-      "verso": "Estudos grandes com muitos laboratórios (2016 e 2021) encontraram efeito quase nulo."
+      "verso": "Dois estudos grandes (2016 e 2021) acharam efeito quase nulo. Um de 2025, com tarefa mais longa, achou um efeito pequeno. O debate continua."
     },
     {
       "nivel": 4,
       "frente": "Que lição sobre ciência a história da depleção do ego ensina?",
-      "verso": "Muitos estudos pequenos podem somar um efeito que não existe; testes grandes e pré-registrados corrigem a ciência."
+      "verso": "Muitos estudos pequenos podem exagerar um efeito; testes grandes e pré-registrados ajudam a ciência a se corrigir, e a resposta pode mudar de novo."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Baumeister (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Roy_Baumeister"
+      },
+      {
+        "nome": "Wikipédia, a depleção do ego (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Ego_depletion"
+      },
+      {
+        "nome": "Dang e colegas (2025), novo teste com vários laboratórios (em inglês)",
+        "url": "https://journals.sagepub.com/doi/10.1177/18344909251386084"
+      },
+      {
+        "nome": "PubMed, revisão de 2024 sobre a formação de hábitos (em inglês)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A aula tratava a depleção do ego como caso encerrado.",
+        "depois": "Um teste grande de 2025, com tarefa mais longa, encontrou um efeito pequeno.",
+        "fonte": "https://journals.sagepub.com/doi/10.1177/18344909251386084"
+      },
+      {
+        "antes": "Os 66 dias apareciam como média.",
+        "depois": "São a mediana: metade levou menos e metade levou mais.",
+        "fonte": "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+      }
+    ]
+  }
 }

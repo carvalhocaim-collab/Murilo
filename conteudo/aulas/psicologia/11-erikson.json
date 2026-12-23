@@ -5,7 +5,7 @@
   "ano": 1902,
   "ficha": "erik-erikson",
   "contexto": [
-    "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era chamado de gentio pelos judeus e de judeu pelos colegas da escola. A pergunta “quem sou eu?” marcou sua vida.",
+    "Erik Erikson nasceu em Frankfurt, na Alemanha. Nunca conheceu o pai biológico e foi criado com o sobrenome do padrasto, um pediatra judeu. Sentia-se deslocado: alto e loiro, era alvo de zombaria na escola judaica por parecer nórdico e na escola comum por ser judeu. A pergunta “quem sou eu?” marcou sua vida.",
     "Não fez faculdade. Viajou pela Europa como artista e foi dar aulas numa escola em Viena para filhos de pacientes de Freud. Ali se formou em psicanálise com Anna Freud. Em 1933, com a ascensão do nazismo, emigrou para os Estados Unidos e mais tarde adotou o nome Erik Homburger Erikson.",
     "Em Infância e sociedade (1950), propôs que o desenvolvimento não termina na infância: continua a vida inteira, em oito estágios. Foi ele quem popularizou a expressão “crise de identidade”."
   ],
@@ -105,5 +105,21 @@
       "frente": "Qual a crítica de Carol Gilligan a Erikson?",
       "verso": "A teoria toma como modelo homens ocidentais; para muitas mulheres, intimidade e identidade se constroem juntas."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Erikson (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Erik_Erikson"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Os apelidos estavam vagos.",
+        "depois": "A zombaria vinha das duas escolas, por motivos opostos.",
+        "fonte": "https://en.wikipedia.org/wiki/Erik_Erikson"
+      }
+    ]
+  }
 }

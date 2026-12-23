@@ -101,5 +101,19 @@
       "frente": "Por que esperar a vontade é uma estratégia fraca?",
       "verso": "Porque a vontade muitas vezes vem depois de começar. Planos concretos e hábitos funcionam melhor."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, a teoria da autodeterminação (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Self-determination_theory"
+      },
+      {
+        "nome": "Wikipédia, a garra (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Grit_(personality_trait)"
+      }
+    ],
+    "correcoes": []
+  }
 }
