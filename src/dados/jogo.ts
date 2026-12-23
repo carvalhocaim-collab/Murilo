@@ -39,6 +39,10 @@ export function eventos(pessoas: Pessoa[], escritas: Escrita[]): Evento[] {
       out.push({ tipo: 'previsao', em: new Date(v.em), pontos: 2 });
       if (v.resultado && v.conferidaEm) out.push({ tipo: 'conferida', em: new Date(v.conferidaEm), pontos: v.resultado === 'acertei' ? 8 : 5 });
     }
+    for (const r of p.mapa ?? []) {
+      out.push({ tipo: 'previsao', em: new Date(r.em), pontos: 2 });
+      if (r.resultado && r.conferidaEm) out.push({ tipo: 'conferida', em: new Date(r.conferidaEm), pontos: r.resultado === 'acertei' ? 8 : 5 });
+    }
   }
   return out;
 }

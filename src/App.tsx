@@ -34,6 +34,7 @@ import { AulaPsicologia, TrilhaPsicologia } from './telas/RelacoesPsicologia';
 import { MeConhecer } from './telas/MeConhecer';
 import { LicaoRelacao, TrilhaRelacoes } from './telas/RelacoesTrilha';
 import { EnsaioConversa } from './telas/RelacoesEnsaio';
+import { CirculosProximidade } from './telas/RelacoesAproximar';
 import { Capacidades, HabilidadeTela, TesteCapacidade, TreinoDoDia } from './telas/Capacidades';
 import { Personagens, PersonagemTela } from './telas/Personagens';
 import { AreaEnemTela, CadernoErros, Enem, Simulado, TemaEnemTela } from './telas/Enem';
@@ -244,6 +245,7 @@ export function App() {
             : arg === 'trilha' ? <TrilhaRelacoes />
               : arg === 'licao' ? <LicaoRelacao id={partes[2]} key={partes[2]} />
               : arg === 'ensaio' ? <EnsaioConversa />
+              : arg === 'circulos' ? <CirculosProximidade />
                 : <Relacoes />;
       break;
     case 'pessoa':
