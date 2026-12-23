@@ -23,10 +23,10 @@ export type Parte = { id: string; nome: string; conteudo: ReactNode };
  * Partes de uma página, uma por vez, com os botões no alto. Com `seguir`, cada parte termina no botão da próxima.
  * As partes já abertas continuam montadas, então um texto começado não se perde ao trocar.
  */
-export function Partes({ chave, partes, rotulo, seguir = false }: { chave: string; partes: (Parte | false | undefined | null)[]; rotulo: string; seguir?: boolean }) {
+export function Partes({ chave, partes, rotulo, seguir = false, inicial }: { chave: string; partes: (Parte | false | undefined | null)[]; rotulo: string; seguir?: boolean; inicial?: string }) {
   const lista = partes.filter((p): p is Parte => !!p);
   const [atual, setAtual] = useState(() => {
-    const g = guardado(chave);
+    const g = inicial ?? guardado(chave);
     return lista.some((p) => p.id === g) ? g! : lista[0].id;
   });
   const [abertas, setAbertas] = useState(() => new Set([atual]));

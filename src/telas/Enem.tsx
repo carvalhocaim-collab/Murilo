@@ -65,37 +65,24 @@ export function Enem() {
       <header className="cabeca-pagina">
         <span className="sobretitulo">ENEM</span>
         <h1>Estudar para a prova</h1>
-        <p className="subtitulo">
-          As quatro áreas da prova, com os temas que caem, como eles aparecem e questões para treinar com cronômetro.
-        </p>
       </header>
 
-      <div className="grade-enem">
-        <section className="painel painel-escuro" aria-labelledby="t-prova">
-          <h2 id="t-prova" className="sobretitulo">Como é a prova</h2>
-          <ul className="lista">
-            <li>São 180 questões e uma redação, em dois dias. No 1º: Linguagens, Humanas e redação, em 5h30. No 2º: Natureza e Matemática, em 5 horas. Dá cerca de 3 minutos por questão.</li>
-            <li>Quase toda questão traz um texto, uma figura ou um gráfico. O ENEM cobra mais interpretar e relacionar do que decorar.</li>
-            <li>A nota usa a TRI: errar questões fáceis e acertar difíceis parece chute e vale menos. Garanta primeiro as fáceis.</li>
-          </ul>
-        </section>
-        <section className="painel" aria-labelledby="t-treino">
-          <h2 id="t-treino" className="sobretitulo">Seu treino</h2>
-          {feitas === 0 ? (
-            <p>Você ainda não respondeu nenhuma questão. Comece com um simulado curto de 5.</p>
-          ) : (
-            <p className="placar-enem">
-              <span><strong>{feitas}</strong> de {questoesEnem.length} questões feitas</span>
-              <span><strong>{Math.round((certas / feitas) * 100)}%</strong> de acerto</span>
-              <span><strong>{erros}</strong> no caderno de erros</span>
-            </p>
-          )}
-          <div className="acoes">
-            <a className="botao" href="#/enem/simulado">Simulado das quatro áreas</a>
-            <a className="botao-secundario" href="#/enem/erros">Caderno de erros{erros ? ` (${erros})` : ''}</a>
-          </div>
-        </section>
-      </div>
+      <section className="painel" aria-labelledby="t-treino">
+        <h2 id="t-treino" className="sobretitulo">Seu treino</h2>
+        {feitas === 0 ? (
+          <p>Comece com um simulado curto, de 5 questões.</p>
+        ) : (
+          <p className="placar-enem">
+            <span><strong>{feitas}</strong> de {questoesEnem.length} questões feitas</span>
+            <span><strong>{Math.round((certas / feitas) * 100)}%</strong> de acerto</span>
+            <span><strong>{erros}</strong> no caderno de erros</span>
+          </p>
+        )}
+        <div className="acoes">
+          <a className="botao" href="#/enem/simulado">Simulado das quatro áreas</a>
+          <a className="botao-secundario" href="#/enem/erros">Caderno de erros{erros ? ` (${erros})` : ''}</a>
+        </div>
+      </section>
 
       <section aria-labelledby="t-areas" className="disciplina-enem">
         <h2 id="t-areas" className="titulo-secao">Escolha uma área</h2>
@@ -123,6 +110,15 @@ export function Enem() {
         <strong className="titulo-modulo pequeno">Treino de redação com a Coruja</strong>
         <span>8 temas no formato do ENEM. Escreva, e a Coruja corrige nas 5 competências e mostra o que fazer para subir a nota.</span>
       </a>
+
+      <details className="painel mais-info">
+        <summary>Como é a prova</summary>
+        <ul className="lista">
+          <li>São 180 questões e uma redação, em dois dias. No 1º: Linguagens, Humanas e redação, em 5h30. No 2º: Natureza e Matemática, em 5 horas. Dá cerca de 3 minutos por questão.</li>
+          <li>Quase toda questão traz um texto, uma figura ou um gráfico. O ENEM cobra mais interpretar e relacionar do que decorar.</li>
+          <li>A nota usa a TRI: errar questões fáceis e acertar difíceis parece chute e vale menos. Garanta primeiro as fáceis.</li>
+        </ul>
+      </details>
 
       <AvisoOrigem />
     </div>

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Partes } from '../componentes/Dividir';
 import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Sincronia } from '../componentes/Sincronia';
 import { VersaoAndroid } from '../componentes/VersaoAndroid';
@@ -21,7 +22,8 @@ const COPIA_GUARDADA = noAndroid()
   : 'Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.';
 const COPIA_FALHOU = 'Não deu para guardar a cópia. Tente de novo e escolha outro lugar.';
 
-export function Ajustes() {
+/** `parte` abre os ajustes já na parte pedida, como #/ajustes/coruja. */
+export function Ajustes({ parte }: { parte?: string }) {
   const { ajustes, mudarAjustes, recarregar, estados, escritas } = useEstado();
   const [mensagem, setMensagem] = useState('');
   const arquivo = useRef<HTMLInputElement>(null);
@@ -101,146 +103,151 @@ export function Ajustes() {
         <h1>Do seu jeito</h1>
       </header>
 
-      <ChaveCoruja />
-
-      <section className="painel" id="rotina">
-        <h2 className="sobretitulo">Plano de estudo</h2>
-        <PlanoRotina />
-      </section>
-
-      <section className="painel">
-        <h2 className="sobretitulo">Leitura</h2>
-        <fieldset className="opcoes">
-          <legend>Tema</legend>
-          {(
-            [
-              ['auto', 'Igual ao aparelho'],
-              ['claro', 'Claro (pergaminho)'],
-              ['escuro', 'Escuro (vaso)'],
-            ] as const
-          ).map(([v, r]) => (
-            <label key={v}>
-              <input type="radio" name="tema" checked={ajustes.tema === v} onChange={() => mudarAjustes({ tema: v })} />
-              {r}
+      <Partes key={parte} chave="ajustes" inicial={parte} rotulo="Partes dos ajustes" partes={[
+        { id: 'estudo', nome: 'Estudo', conteudo: <>
+          <section className="painel" id="rotina">
+            <h2 className="sobretitulo">Plano de estudo</h2>
+            <PlanoRotina />
+          </section>
+          <section className="painel">
+            <h2 className="sobretitulo">Revisões</h2>
+            <label className="rotulo" htmlFor="retencao">
+              Meta de lembrança
             </label>
-          ))}
-        </fieldset>
-        <label className="rotulo" htmlFor="escala">
-          Tamanho da letra: {Math.round(ajustes.escala * 100)}%
-        </label>
-        <input
-          id="escala"
-          type="range"
-          min={0.85}
-          max={1.4}
-          step={0.05}
-          value={ajustes.escala}
-          onChange={(e) => mudarAjustes({ escala: +e.target.value })}
-        />
-        <SonsLigados />
-      </section>
-
-      <section className="painel">
-        <h2 className="sobretitulo">Revisões</h2>
-        <label className="rotulo" htmlFor="retencao">
-          Meta de lembrança
-        </label>
-        <select id="retencao" value={ajustes.retencao} onChange={(e) => mudarAjustes({ retencao: +e.target.value })}>
-          <option value={0.85}>85%: menos revisões, mais esquecimento</option>
-          <option value={0.9}>90%: equilíbrio (recomendado)</option>
-          <option value={0.95}>95%: mais revisões, menos esquecimento</option>
-        </select>
-        <p className="nota-lateral">
-          O algoritmo FSRS marca cada revisão para quando a chance de você lembrar cair até essa meta.
-        </p>
-        <label className="rotulo" htmlFor="novos">
-          Cartões novos por dia
-        </label>
-        <input
-          id="novos"
-          type="number"
-          min={1}
-          max={40}
-          value={ajustes.novosPorDia}
-          onChange={(e) => mudarAjustes({ novosPorDia: Math.max(1, Math.min(40, +e.target.value || 1)) })}
-        />
-        <p className="nota-lateral">Cada cartão novo gera algumas revisões nas semanas seguintes.</p>
-      </section>
-
-      <LembretePausaAjuste />
-
-      <Sincronia />
-
-      <section className="painel">
-        <h2 className="sobretitulo">Seus dados</h2>
-        <p>
-          Tudo fica guardado neste aparelho. Só sai daqui o que você mandar: a cópia de segurança ou a sincronização acima,
-          que vai cifrada para a sua conta do GitHub. Restaurar uma cópia troca o que está aqui.
-        </p>
-        <p className="nota-lateral">
-          {ultima ? `Última cópia: ${dataHora(ultima)}.` : 'Você ainda não fez nenhuma cópia neste aparelho.'}{' '}
-          {persistente === true && 'O navegador garantiu que não vai apagar os dados do app sozinho.'}
-          {persistente === false && 'O navegador pode apagar os dados se o aparelho ficar sem espaço; faça cópias.'}
-        </p>
-        <div className="acoes">
-          <button type="button" className="botao" onClick={guardar}>
-            Guardar cópia (Drive, WhatsApp, e-mail)
-          </button>
-          <button type="button" className="botao-secundario" onClick={baixar}>
-            Baixar arquivo
-          </button>
-          <label className="botao-secundario">
-            Restaurar cópia
+            <select id="retencao" value={ajustes.retencao} onChange={(e) => mudarAjustes({ retencao: +e.target.value })}>
+              <option value={0.85}>85%: menos revisões, mais esquecimento</option>
+              <option value={0.9}>90%: equilíbrio (recomendado)</option>
+              <option value={0.95}>95%: mais revisões, menos esquecimento</option>
+            </select>
+            <p className="nota-lateral">
+              O algoritmo FSRS marca cada revisão para quando a chance de você lembrar cair até essa meta.
+            </p>
+            <label className="rotulo" htmlFor="novos">
+              Cartões novos por dia
+            </label>
             <input
-              ref={arquivo}
-              type="file"
-              accept="application/json,.json"
-              className="escondido"
-              onChange={(e) => e.target.files?.[0] && restaurar(e.target.files[0])}
+              id="novos"
+              type="number"
+              min={1}
+              max={40}
+              value={ajustes.novosPorDia}
+              onChange={(e) => mudarAjustes({ novosPorDia: Math.max(1, Math.min(40, +e.target.value || 1)) })}
             />
-          </label>
-        </div>
-        {temCopiaAutomatica() && (
-          <div className="copia-automatica">
-            <h3 className="titulo-pequeno">Cópia automática</h3>
-            {automatico ? (
-              <>
-                <p>Ligada no arquivo <strong>{automatico}</strong>. O app regrava a cópia sempre que você sai dele. Se a pasta estiver no Google Drive ou no OneDrive do computador, a cópia vai para a nuvem sozinha.</p>
-                <div className="acoes">
-                  <button type="button" className="botao-secundario" onClick={async () => setMensagem((await reativarArquivoAutomatico()) ? 'Cópia gravada agora.' : 'Não deu para gravar. Escolha o arquivo de novo.')}>Gravar agora</button>
-                  <button type="button" className="botao-perigo" onClick={async () => { await desligarArquivoAutomatico(); setAutomatico(null); }}>Desligar</button>
-                </div>
-              </>
-            ) : (
-              <>
-                <p>Escolha um arquivo uma vez (de preferência numa pasta do Google Drive ou do OneDrive) e o app regrava a cópia nele sozinho.</p>
-                <button type="button" className="botao-secundario" onClick={ligarAutomatico}>Escolher arquivo da cópia automática</button>
-              </>
+            <p className="nota-lateral">Cada cartão novo gera algumas revisões nas semanas seguintes.</p>
+          </section>
+          <LembretePausaAjuste />
+        </> },
+        { id: 'leitura', nome: 'Leitura e som', conteudo: <>
+          <section className="painel">
+            <h2 className="sobretitulo">Leitura e som</h2>
+            <fieldset className="opcoes">
+              <legend>Tema</legend>
+              {(
+                [
+                  ['auto', 'Igual ao aparelho'],
+                  ['claro', 'Claro (pergaminho)'],
+                  ['escuro', 'Escuro (vaso)'],
+                ] as const
+              ).map(([v, r]) => (
+                <label key={v}>
+                  <input type="radio" name="tema" checked={ajustes.tema === v} onChange={() => mudarAjustes({ tema: v })} />
+                  {r}
+                </label>
+              ))}
+            </fieldset>
+            <label className="rotulo" htmlFor="escala">
+              Tamanho da letra: {Math.round(ajustes.escala * 100)}%
+            </label>
+            <input
+              id="escala"
+              type="range"
+              min={0.85}
+              max={1.4}
+              step={0.05}
+              value={ajustes.escala}
+              onChange={(e) => mudarAjustes({ escala: +e.target.value })}
+            />
+            <SonsLigados />
+          </section>
+        </> },
+        { id: 'coruja', nome: 'Coruja', conteudo: <>
+          <ChaveCoruja />
+        </> },
+        { id: 'dados', nome: 'Seus dados', conteudo: <>
+          <Sincronia />
+          <section className="painel">
+            <h2 className="sobretitulo">Seus dados</h2>
+            <p>
+              Tudo fica guardado neste aparelho. Só sai daqui o que você mandar: a cópia de segurança ou a sincronização acima,
+              que vai cifrada para a sua conta do GitHub. Restaurar uma cópia troca o que está aqui.
+            </p>
+            <p className="nota-lateral">
+              {ultima ? `Última cópia: ${dataHora(ultima)}.` : 'Você ainda não fez nenhuma cópia neste aparelho.'}{' '}
+              {persistente === true && 'O navegador garantiu que não vai apagar os dados do app sozinho.'}
+              {persistente === false && 'O navegador pode apagar os dados se o aparelho ficar sem espaço; faça cópias.'}
+            </p>
+            <div className="acoes">
+              <button type="button" className="botao" onClick={guardar}>
+                Guardar cópia (Drive, WhatsApp, e-mail)
+              </button>
+              <button type="button" className="botao-secundario" onClick={baixar}>
+                Baixar arquivo
+              </button>
+              <label className="botao-secundario">
+                Restaurar cópia
+                <input
+                  ref={arquivo}
+                  type="file"
+                  accept="application/json,.json"
+                  className="escondido"
+                  onChange={(e) => e.target.files?.[0] && restaurar(e.target.files[0])}
+                />
+              </label>
+            </div>
+            {temCopiaAutomatica() && (
+              <div className="copia-automatica">
+                <h3 className="titulo-pequeno">Cópia automática</h3>
+                {automatico ? (
+                  <>
+                    <p>Ligada no arquivo <strong>{automatico}</strong>. O app regrava a cópia sempre que você sai dele. Se a pasta estiver no Google Drive ou no OneDrive do computador, a cópia vai para a nuvem sozinha.</p>
+                    <div className="acoes">
+                      <button type="button" className="botao-secundario" onClick={async () => setMensagem((await reativarArquivoAutomatico()) ? 'Cópia gravada agora.' : 'Não deu para gravar. Escolha o arquivo de novo.')}>Gravar agora</button>
+                      <button type="button" className="botao-perigo" onClick={async () => { await desligarArquivoAutomatico(); setAutomatico(null); }}>Desligar</button>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <p>Escolha um arquivo uma vez (de preferência numa pasta do Google Drive ou do OneDrive) e o app regrava a cópia nele sozinho.</p>
+                    <button type="button" className="botao-secundario" onClick={ligarAutomatico}>Escolher arquivo da cópia automática</button>
+                  </>
+                )}
+              </div>
             )}
-          </div>
-        )}
-        <p role="status" className="nota-lateral">
-          {mensagem}
-        </p>
-        <button type="button" className="botao-perigo" onClick={apagar}>
-          Apagar tudo deste aparelho
-        </button>
-      </section>
-
-      <VersaoAndroid />
-
-      <section className="painel">
-        <h2 className="sobretitulo">Método e fontes</h2>
-        <p>Como o app ensina e as pesquisas por trás: <a href="#/metodo">abrir o Método</a>.</p>
-      </section>
-
-      <section className="painel">
-        <h2 className="sobretitulo">Instalar</h2>
-        <p>
-          No celular, abra o menu do navegador e escolha “Adicionar à tela inicial” (ou “Instalar app”). No computador,
-          use o ícone de instalar na barra de endereço. Depois de aberto uma vez, o app funciona sem internet.
-        </p>
-      </section>
+            <p role="status" className="nota-lateral">
+              {mensagem}
+            </p>
+            <button type="button" className="botao-perigo" onClick={apagar}>
+              Apagar tudo deste aparelho
+            </button>
+          </section>
+        </> },
+        { id: 'app', nome: 'Sobre o app', conteudo: <>
+          <VersaoAndroid />
+          <section className="painel">
+            <h2 className="sobretitulo">Método e fontes</h2>
+            <p>Como o app ensina e as pesquisas por trás: <a href="#/metodo">abrir o Método</a>.</p>
+          </section>
+          {!noAndroid() && (
+            <section className="painel">
+              <h2 className="sobretitulo">Instalar</h2>
+              <p>
+                No celular, abra o menu do navegador e escolha “Adicionar à tela inicial” (ou “Instalar app”). No computador,
+                use o ícone de instalar na barra de endereço. Depois de aberto uma vez, o app funciona sem internet.
+              </p>
+            </section>
+          )}
+        </> },
+      ]} />
     </div>
   );
 }

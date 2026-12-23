@@ -1,5 +1,4 @@
 import { Retrato, pessoaDoRetrato, retratoDaAula } from '../componentes/Imagens';
-import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { Coruja } from '../componentes/Templo';
 import { EsquemasDaAula } from '../componentes/Esquema';
 import { esquemas } from '../conteudo/esquemas';
@@ -47,7 +46,9 @@ export function Aulas({ area }: { area?: string }) {
   if (area && !a) return <NaoEncontrado />;
   const lista = a ? aulasDaArea(a.id) : aulas;
   if (!lista.length) return <NaoEncontrado />;
-  const estudadas = lista.filter((x) => x.cartoes.some((c) => estados.has(c.id))).length;
+  const comecada = (x: Aula) => x.cartoes.some((c) => estados.has(c.id));
+  const estudadas = lista.filter(comecada).length;
+  const proxima = lista.find((x) => !comecada(x));
   const areasComAula = areas.filter((ar) => aulasDaArea(ar.id).length);
   return (
     <div className="pagina">
@@ -56,13 +57,11 @@ export function Aulas({ area }: { area?: string }) {
         <span className="sobretitulo">Aulas dos pensadores{a && ` · ${a.nome}`}</span>
         <h1>{a ? `Linha do tempo ${daArea(a.nome)}` : 'Linha do tempo de todas as áreas'}</h1>
         <p className="subtitulo">
-          {lista.length} aulas em ordem histórica. Cada uma conta quem foi o pensador, em que mundo viveu, as ideias
-          centrais, um argumento passo a passo e as críticas que recebeu. Os cartões de cada aula entram nas suas
-          revisões.
+          {lista.length} aulas em ordem histórica{estudadas > 0 && `, ${estudadas} já ${estudadas === 1 ? 'começada' : 'começadas'}`}.
         </p>
-        <p className="nota-lateral">{estudadas} de {lista.length} aulas começadas.</p>
+        {proxima && <a className="botao" href={`#/aula/${proxima.id}`}>{estudadas ? 'Próxima aula' : 'Começar'}: {proxima.nome}</a>}
       </header>
-      <nav className="filtro-areas" aria-label="Escolher área">
+      <nav className="filtro-areas filtro-linha" aria-label="Escolher área" ref={(n) => n?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })}>
         <a href="#/aulas" aria-current={!a ? 'page' : undefined}>Todas</a>
         {areasComAula.map((ar) => (
           <a key={ar.id} href={`#/aulas/${ar.id}`} aria-current={a?.id === ar.id ? 'page' : undefined}>
@@ -70,7 +69,6 @@ export function Aulas({ area }: { area?: string }) {
           </a>
         ))}
       </nav>
-      <p className="aviso-pequeno">Aulas escritas pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
       {a ? (
         <ol className="linha-tempo">{lista.map((x) => <li key={x.id}><ItemLinha a={x} /></li>)}</ol>
       ) : (
@@ -135,7 +133,7 @@ export function AulaTela({ id }: { id: string }) {
   return (
     <div className="pagina estreita">
       <a href={`#/aulas/${a.area}`} className="voltar">‹ Linha do tempo</a>
-      <header className="cabeca-pagina">
+      <header className="cabeca-pagina cabeca-aula">
         <Retrato chave={retratoDaAula(a)} nome={a.tema ? (pessoaDoRetrato(retratoDaAula(a)) ?? a.nome) : a.nome} />
         <span className="sobretitulo">
           Aula {pos + 1} de {lista.length} · {area?.nome ?? a.area}
@@ -150,41 +148,27 @@ export function AulaTela({ id }: { id: string }) {
       ) : (
         <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
       )}
-      {a.guiada && (
-        <a className="ensinar-coruja guiada-entrada" href={`#/guiada/${a.id}`}>
-          <Coruja tamanho={28} />
-          <span>
-            <strong>{versoes(`aula:${a.id}`, 'guiada').length ? 'Refazer a aula com a Coruja' : 'Aula com a Coruja, passo a passo'}</strong>
-            <small>Ela explica cada ideia, pergunta e só avança quando você acerta, com ajuda em degraus. Cerca de 25 minutos.</small>
-          </span>
-        </a>
+      {abriu ? (
+        <p className="pergunta-aberta">
+          <strong>{a.pergunta}</strong>{' '}
+          {versoes(`aula:${a.id}`, 'abertura')[0] ? 'Sua resposta está guardada e volta no fim da aula.' : 'Você responde no fim da aula.'}
+        </p>
+      ) : (
+        <section className="painel painel-faixa">
+          <span className="sobretitulo">Antes de ler</span>
+          <p className="pergunta-grande">{a.pergunta}</p>
+          <Escrita
+            modulo={`aula:${a.id}`}
+            tipo="abertura"
+            linhas={3}
+            rotulo="O que você pensa hoje, em duas ou três linhas? Tentar antes de ler ajuda a lembrar."
+            aoSalvar={() => setAbriu(true)}
+          />
+          <button type="button" className="botao-secundario" onClick={() => setAbriu(true)}>
+            Pular e ler direto
+          </button>
+        </section>
       )}
-      <PerguntarCoruja tipo="aula" id={a.id} texto={`Tirar dúvidas sobre ${a.nome} com a Coruja`} />
-
-      <section className="painel painel-faixa">
-        <span className="sobretitulo">Antes de ler</span>
-        <p className="pergunta-grande">{a.pergunta}</p>
-        {abriu ? (
-          <p className="nota-lateral">
-            {versoes(`aula:${a.id}`, 'abertura')[0]
-              ? 'Sua resposta está guardada. Releia no fim da aula e veja o que mudou.'
-              : 'Você pulou esta pergunta. Ela volta no fim da aula, para responder depois de ler.'}
-          </p>
-        ) : (
-          <>
-            <Escrita
-              modulo={`aula:${a.id}`}
-              tipo="abertura"
-              linhas={4}
-              rotulo="Responda em duas ou três linhas o que você pensa hoje. Tentar antes de ler ajuda a lembrar depois."
-              aoSalvar={() => setAbriu(true)}
-            />
-            <button type="button" className="botao-secundario" onClick={() => setAbriu(true)}>
-              Pular e ler direto
-            </button>
-          </>
-        )}
-      </section>
 
       {abriu && !pretestou && <PreTeste aula={a} aoTerminar={() => { setPretestou(true); requestAnimationFrame(() => document.querySelector('.partes-nav')?.scrollIntoView()); }} />}
 
@@ -309,6 +293,25 @@ export function AulaTela({ id }: { id: string }) {
       ]} />
         </>
       )}
+
+      <nav className="coruja-aula" aria-label="Estudar com a Coruja">
+        {a.guiada && (
+          <a href={`#/guiada/${a.id}`}>
+            <Coruja tamanho={28} />
+            <span>
+              <strong>{versoes(`aula:${a.id}`, 'guiada').length ? 'Refazer a aula com a Coruja' : 'Aula com a Coruja'}</strong>
+              <small>Passo a passo, cerca de 25 min</small>
+            </span>
+          </a>
+        )}
+        <a href={`#/coruja/aula/${a.id}`}>
+          <Coruja tamanho={28} />
+          <span>
+            <strong>Tirar dúvidas</strong>
+            <small>Pergunte sobre esta aula</small>
+          </span>
+        </a>
+      </nav>
 
       <nav className="vizinhos" aria-label="Outras aulas">
         {pos > 0 ? <a href={`#/aula/${lista[pos - 1].id}`}>‹ {lista[pos - 1].nome}</a> : <span />}
