@@ -33,6 +33,7 @@ export function leisGuardadas(escritas: Escrita[]): { tema: TemaDireito; lei: Le
 /** As páginas que explicam o governo e a Justiça. Ficam na matéria Política. */
 export const PAGINAS_POLITICA = [
   { rota: '#/politica/partidos', titulo: 'Os partidos', resumo: 'O que defendem, como votaram, quanto recebem e por que o país se dividiu.' },
+  { rota: '#/politica/conferir', titulo: 'Conferir antes de torcer', resumo: 'Frases dos dois lados com a prova, conversar com quem discorda e o que faria você mudar de ideia.' },
   { rota: '#/politica/poderes', titulo: 'Quem faz o quê', resumo: 'Presidente, ministros, senadores, governadores, prefeitos.' },
   { rota: '#/politica/judiciario', titulo: 'Como a Justiça funciona', resumo: 'Juiz, promotor, defensor, tribunais e o caminho de um processo.' },
   { rota: '#/politica/leis', titulo: 'Como uma lei funciona', resumo: 'Como ela nasce, quem pode mudar e como ler um artigo.' },
