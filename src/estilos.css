@@ -1875,3 +1875,19 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .coruja-aula span { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; }
 .coruja-aula small { color: var(--suave); }
 .comecar-passo { margin: 4px 0 16px; }
+
+/* ===== Relações, Fase 2: ensaio ===== */
+.cenas-ensaio { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin: 8px 0 18px; }
+.cena-ensaio {
+  display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 12px 14px; border-radius: 14px; font: inherit; cursor: pointer;
+  border: 2px solid var(--borda); background: var(--campo); color: var(--texto); box-shadow: 0 4px 0 var(--borda);
+}
+.cena-ensaio span { font-size: 0.9rem; color: var(--suave); }
+.cena-ensaio.ativa { border-color: var(--destaque); box-shadow: 0 4px 0 var(--destaque-forte); background: color-mix(in srgb, var(--destaque) 10%, var(--campo)); }
+.cena-ensaio:active { transform: translateY(3px); box-shadow: none; }
+.objetivo-ensaio { padding: 10px 14px; border-left: 3px solid var(--ouro); background: var(--superficie-2); border-radius: 0 10px 10px 0; }
+.quem-fala { display: block; font-family: var(--fonte-rotulo); font-size: 0.72rem; letter-spacing: 0.05em; color: var(--destaque); }
+.retorno-ensaio { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--borda); }
+.estrelas { font-size: 1.6rem; color: #c9a24a; letter-spacing: 2px; margin: 4px 0; }
+.estrelas span { color: var(--pedra); }
+.licoes-ligadas { padding-left: 18px; }

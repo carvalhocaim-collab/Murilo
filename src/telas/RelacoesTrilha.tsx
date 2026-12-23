@@ -92,7 +92,7 @@ export function TrilhaRelacoes() {
       <section className="painel painel-escuro painel-trilha-rel">
         <BarraNivel nivel={pl.nivel} noNivel={pl.noNivel} pontos={pl.pontos} />
         <MetaSemana feitos={pl.semana} />
-        <p className="nota-lateral claro">Contam como cuidado: lições, conversas registradas, gratidões, missões e previsões conferidas.</p>
+        <p className="nota-lateral claro">Contam como cuidado: lições, ensaios, conversas registradas, gratidões, missões e previsões conferidas.</p>
       </section>
 
       {TRECHOS.map((t) => {

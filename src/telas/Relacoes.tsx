@@ -130,6 +130,11 @@ export function Relacoes() {
       {pessoas && <PainelTrilha pessoas={pessoas} />}
 
       <nav className="atalhos-psi" aria-label="Aprender sobre relações">
+        <a href="#/relacoes/ensaio" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Ensaiar</span>
+          <strong>Treinar uma conversa</strong>
+          <span>Puxar assunto, consolar, discordar, pedir desculpas: com um personagem inventado e retorno no fim.</span>
+        </a>
         <a href="#/relacoes/aprender" className="painel painel-escuro atalho-psi">
           <span className="sobretitulo">Aprender</span>
           <strong>Psicologia das relações</strong>
