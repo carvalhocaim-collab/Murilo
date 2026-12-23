@@ -44,18 +44,65 @@
     "fonte": "Goffman, A representação do eu na vida cotidiana (1956/1959), introdução."
   },
   "criticas": [
-    { "quem": "Alvin Gouldner", "texto": "A sociologia de Goffman descreve um mundo de aparências e manipulação, mas quase não fala de poder, classe e economia, que definem quem tem que representar para quem." },
-    { "quem": "Leitores céticos do modelo teatral", "texto": "Se tudo é representação, sobra pouco espaço para sinceridade e para um eu autêntico; a metáfora pode ir longe demais." },
-    { "quem": "Críticos do método", "texto": "Muitos achados vêm de observação pessoal e de exemplos escolhidos, difíceis de verificar ou repetir." }
+    {
+      "quem": "Alvin Gouldner",
+      "texto": "A sociologia de Goffman descreve um mundo de aparências e manipulação, mas quase não fala de poder, classe e economia, que definem quem tem que representar para quem."
+    },
+    {
+      "quem": "Leitores céticos do modelo teatral",
+      "texto": "Se tudo é representação, sobra pouco espaço para sinceridade e para um eu autêntico; a metáfora pode ir longe demais."
+    },
+    {
+      "quem": "Críticos do método",
+      "texto": "Muitos achados vêm de observação pessoal e de exemplos escolhidos, difíceis de verificar ou repetir."
+    }
   ],
   "ligacao": "Goffman ajuda a ler as redes sociais como palco permanente e a escola como lugar de papéis. O conceito de estigma serve ao Rascunho para falar de quem precisa esconder de onde vem para ser bem tratado.",
   "leia": "Goffman, Estigma (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é gerenciamento de impressões?", "verso": "O esforço de controlar a imagem que os outros têm de nós em cada situação, como num papel de teatro." },
-    { "nivel": 1, "frente": "Qual a diferença entre palco e bastidores em Goffman?", "verso": "No palco mantemos o papel diante do público; nos bastidores relaxamos e preparamos a cena." },
-    { "nivel": 1, "frente": "O que é uma instituição total?", "verso": "Lugar onde as pessoas vivem todas as dimensões da vida separadas da sociedade, sob autoridade única e regras rígidas." },
-    { "nivel": 1, "frente": "O que é mortificação do eu?", "verso": "A perda de objetos, roupa, nome e rotina próprios ao entrar numa instituição total." },
-    { "nivel": 1, "frente": "O que é estigma para Goffman?", "verso": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, a alguém marcado." },
-    { "nivel": 4, "frente": "Qual a crítica de Gouldner a Goffman?", "verso": "Descreve aparências e interações, mas quase não fala de poder, classe e economia." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é gerenciamento de impressões?",
+      "verso": "O esforço de controlar a imagem que os outros têm de nós em cada situação, como num papel de teatro."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre palco e bastidores em Goffman?",
+      "verso": "No palco mantemos o papel diante do público; nos bastidores relaxamos e preparamos a cena."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é uma instituição total?",
+      "verso": "Lugar onde as pessoas vivem todas as dimensões da vida separadas da sociedade, sob autoridade única e regras rígidas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é mortificação do eu?",
+      "verso": "A perda de objetos, roupa, nome e rotina próprios ao entrar numa instituição total."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é estigma para Goffman?",
+      "verso": "Um atributo que desacredita a pessoa e a reduz, aos olhos dos outros, a alguém marcado."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Gouldner a Goffman?",
+      "verso": "Descreve aparências e interações, mas quase não fala de poder, classe e economia."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Goffman (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Erving_Goffman"
+      },
+      {
+        "nome": "Wikipédia, Manicômios, prisões e conventos (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Asylums_(book)"
+      }
+    ],
+    "correcoes": []
+  }
 }

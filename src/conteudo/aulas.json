@@ -19929,7 +19929,7 @@
   "ficha": "karl-marx",
   "contexto": [
    "Karl Marx nasceu em Trier, na Prússia, filho de um advogado de família judia que se converteu ao protestantismo para poder exercer a profissão. Estudou Direito e Filosofia em Bonn e Berlim, onde conviveu com os jovens hegelianos, e virou jornalista. Seu jornal foi fechado pela censura em 1843.",
-   "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: três dos seus filhos morreram pequenos. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
+   "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: dos sete filhos, só três chegaram à idade adulta. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
    "Era a Revolução Industrial: fábricas com jornadas de 14 horas, crianças trabalhando, cidades inchadas. Marx passou anos na biblioteca do Museu Britânico estudando economia para escrever O capital, cujo primeiro volume saiu em 1867."
   ],
   "pergunta": "Por que quem trabalha mais nem sempre é quem ganha mais?",
@@ -20038,6 +20038,22 @@
     "verso": "O valor não vem do trabalho, mas da utilidade e escassez percebidas; a teoria do valor-trabalho não explica preços."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Marx (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Karl_Marx"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Dizia que três filhos morreram pequenos.",
+     "depois": "Foram sete filhos, e só três chegaram à idade adulta.",
+     "fonte": "https://en.wikipedia.org/wiki/Karl_Marx"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -20257,6 +20273,16 @@
     "verso": "Os números dependem de como médicos e famílias classificam as mortes, o que varia com a religião e o estigma."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Durkheim (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -20365,8 +20391,8 @@
   "ficha": "max-weber",
   "contexto": [
    "Max Weber nasceu em Erfurt, na Prússia, numa família rica: o pai era político liberal, e a mãe, uma protestante muito religiosa. Estudou Direito, História e Economia e virou professor cedo, em Freiburg e Heidelberg.",
-   "Em 1897 brigou feio com o pai, que morreu semanas depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
-   "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Ajudou a redigir a Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
+   "Em 1897 brigou feio com o pai, que morreu dois meses depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
+   "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Foi um dos conselheiros na redação da Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
   ],
   "pergunta": "Por que obedecemos a quem manda, e por que a vida moderna parece tão organizada e tão fria?",
   "conceitos": [
@@ -20474,6 +20500,27 @@
     "verso": "Já havia capitalismo antes da Reforma em cidades católicas, como Veneza e Florença."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Weber (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Max_Weber"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O pai teria morrido semanas depois da briga.",
+     "depois": "Foram dois meses.",
+     "fonte": "https://en.wikipedia.org/wiki/Max_Weber"
+    },
+    {
+     "antes": "Parecia que ele tinha escrito a Constituição de Weimar.",
+     "depois": "Ele aconselhou quem a redigiu.",
+     "fonte": "https://en.wikipedia.org/wiki/Max_Weber"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -20577,7 +20624,7 @@
   "contexto": [
    "Charles Wright Mills nasceu em Waco, no Texas, filho de um corretor de seguros. Estudou na Universidade do Texas e fez doutorado em Wisconsin. Andava de moto, construiu a própria casa e brigou com boa parte da sociologia americana do seu tempo.",
    "Foi professor na Universidade Columbia, em Nova York, no auge da Guerra Fria e do macarthismo. Escreveu A nova classe média (White Collar, 1951), sobre os trabalhadores de escritório, A elite do poder (1956), sobre a ligação entre grandes empresas, militares e governo, e A imaginação sociológica (1959).",
-   "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba depois da revolução e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
+   "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba em 1960, depois da revolução, e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
   ],
   "pergunta": "Quando um problema é só meu, e quando ele é de muita gente ao mesmo tempo?",
   "conceitos": [
@@ -20666,6 +20713,26 @@
     "verso": "O poder estaria mais disperso entre grupos que competem entre si (Robert Dahl)."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Mills (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/C._Wright_Mills"
+    },
+    {
+     "nome": "The Nation, artigo sobre Mills (em inglês)",
+     "url": "https://www.thenation.com/article/archive/c-wright-mills-his-time/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Não dizia quando ele foi a Cuba.",
+     "depois": "Foi em agosto de 1960, por 16 dias.",
+     "fonte": "https://en.wikipedia.org/wiki/C._Wright_Mills"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -20846,6 +20913,20 @@
     "verso": "Descreve aparências e interações, mas quase não fala de poder, classe e economia."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Goffman (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Erving_Goffman"
+    },
+    {
+     "nome": "Wikipédia, Manicômios, prisões e conventos (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Asylums_(book)"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21039,6 +21120,16 @@
     "verso": "Ninguém tem um habitus único e coerente: carregamos disposições plurais e às vezes contraditórias."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Bourdieu (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21146,7 +21237,7 @@
   "contexto": [
    "Florestan Fernandes nasceu em São Paulo, filho de uma imigrante portuguesa analfabeta que trabalhava como empregada doméstica. Não conheceu o pai. Começou a trabalhar aos seis anos, como engraxate, ajudante de barbearia e garçom, e largou a escola cedo.",
    "Voltou a estudar adulto, fez o curso de madureza (o supletivo da época) e entrou em Ciências Sociais na USP em 1941. Virou professor catedrático e um dos criadores da sociologia científica no Brasil, a chamada “escola paulista”, com alunos como Fernando Henrique Cardoso e Octavio Ianni.",
-   "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (1964) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
+   "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (tese de 1964, livro em 1965) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
   ],
   "pergunta": "Se a escravidão acabou em 1888, por que a desigualdade racial continua tão forte no Brasil?",
   "conceitos": [
@@ -21231,8 +21322,8 @@
     "id": "p.florestan-5",
     "modulo": "aula:florestan",
     "nivel": 1,
-    "frente": "Em que ano saiu A integração do negro na sociedade de classes?",
-    "verso": "1964."
+    "frente": "De quando é A integração do negro na sociedade de classes?",
+    "verso": "Foi uma tese na USP em 1964 e saiu em livro em 1965."
    },
    {
     "id": "p.florestan-6",
@@ -21242,6 +21333,26 @@
     "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Florestan Fernandes",
+     "url": "https://pt.wikipedia.org/wiki/Florestan_Fernandes"
+    },
+    {
+     "nome": "Revista de História da USP, sobre o livro",
+     "url": "https://revistas.usp.br/revhistoria/article/download/131955/128100/251977"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O livro aparecia só como de 1964.",
+     "depois": "A tese é de 1964, e o livro saiu em 1965.",
+     "fonte": "https://revistas.usp.br/revhistoria/article/download/131955/128100/251977"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21328,8 +21439,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "O Brasil está entre os países mais desiguais do mundo. Segundo dados do IBGE, os 10% mais ricos ficam com cerca de 40% da renda, e o 1% mais rico ganha dezenas de vezes mais que a metade mais pobre.",
-   "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia.",
+   "O Brasil está entre os países mais desiguais do mundo. Segundo o IBGE, em 2025 os 10% mais ricos ficaram com 40,3% da renda e ganharam, em média, 13,8 vezes o que ganharam os 40% mais pobres. A desigualdade caiu em relação a 2019, mas subiu um pouco entre 2024 e 2025.",
+   "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia: em 2025 eram 55,1% dos trabalhadores e 30,7% dos gerentes.",
    "Sociólogos como Florestan Fernandes, Lélia Gonzalez e Silvio Almeida mostraram que isso não é acaso: vem da escravidão e se reproduz por mecanismos atuais de escola, trabalho, moradia e justiça."
   ],
   "pergunta": "Por que a desigualdade no Brasil é tão grande e tão persistente?",
@@ -21372,7 +21483,7 @@
    },
    {
     "quem": "Classe ou raça?",
-    "texto": "Há debate sobre o peso de cada uma. Estudos mostram que, mesmo com renda e escolaridade iguais, pessoas negras ganham menos, o que indica que raça pesa por si."
+    "texto": "Há debate sobre o peso de cada uma. Em 2025, entre quem tinha ensino superior, brancos ganhavam em média R$ 46,10 por hora, e pretos e pardos, R$ 33,00. Isso indica que a raça pesa mesmo com a mesma escolaridade, embora curso e profissão também influam."
    }
   ],
   "ligacao": "Entender a desigualdade ajuda a ler a própria trajetória sem culpa e sem ilusão, e é tema frequente de redação no ENEM.",
@@ -21411,9 +21522,38 @@
     "modulo": "aula:desigualdade",
     "nivel": 4,
     "frente": "Que dado mostra que raça pesa por si?",
-    "verso": "Mesmo com renda e escolaridade iguais, pessoas negras ganham menos."
+    "verso": "Mesmo com ensino superior, pessoas negras ganham menos: R$ 33,00 por hora, contra R$ 46,10 dos brancos (IBGE, 2025)."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "IBGE, rendimento de todas as fontes em 2025",
+     "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/01a76679f450b86e5fff76c6887b0b2b.pdf"
+    },
+    {
+     "nome": "IstoÉ Dinheiro, os 10% mais ricos em 2025",
+     "url": "https://istoedinheiro.com.br/ibge-ricos-brasil"
+    },
+    {
+     "nome": "Agência Brasil, desigualdade por cor em 2025",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pretos-e-pardos-ocupam-apenas-307-dos-cargos-gerenciais-mostra-ibge"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Os números de renda estavam vagos e sem data.",
+     "depois": "Agora são os do IBGE para 2025.",
+     "fonte": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/01a76679f450b86e5fff76c6887b0b2b.pdf"
+    },
+    {
+     "antes": "Dizia que negros ganham menos “com renda igual”, o que não faz sentido.",
+     "depois": "A comparação certa é com a mesma escolaridade.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pretos-e-pardos-ocupam-apenas-307-dos-cargos-gerenciais-mostra-ibge"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21500,8 +21640,8 @@
   "tema": true,
   "contexto": [
    "Em 1911, Frederick Taylor publicou os Princípios da administração científica: dividir o trabalho em tarefas simples e cronometradas. Henry Ford juntou isso à linha de montagem. Era a produção em massa.",
-   "A partir dos anos 1970, no Japão, o toyotismo trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
-   "Hoje, aplicativos organizam o trabalho de milhões de pessoas sem vínculo empregatício. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
+   "O toyotismo nasceu no Japão, na Toyota, entre 1948 e 1975, e se espalhou pelo mundo depois. Trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
+   "Hoje, aplicativos organizam o trabalho de cerca de 2 milhões de pessoas no Brasil (IBGE, 2025), em geral sem vínculo de emprego. O STF discute se esse vínculo existe e terminou 2026 sem decidir. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
   ],
   "pergunta": "Como o trabalho mudou, e o que isso faz com a vida das pessoas?",
   "conceitos": [
@@ -21534,7 +21674,7 @@
     "Mas também transfere riscos para o trabalhador: sem salário fixo, sem previdência, sem proteção em acidentes.",
     "O debate atual é como garantir proteção sem acabar com as formas novas de trabalho."
    ],
-   "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (2023)."
+   "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (dados de 2025)."
   },
   "criticas": [
    {
@@ -21585,6 +21725,40 @@
     "verso": "O algoritmo controla preços, rotas e punições."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, o sistema Toyota (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Production_System"
+    },
+    {
+     "nome": "Agência Brasil, trabalho por aplicativos em 2025",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-tem-2-milhoes-de-pessoas-que-trabalham-por-meio-de-aplicativos"
+    },
+    {
+     "nome": "Terra Brasil Notícias, o STF e os motoristas de aplicativo",
+     "url": "https://terrabrasilnoticias.com/2026/12/stf-encerra-2026-sem-decidir-vinculo-de-motoristas-de-app/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O toyotismo aparecia como sendo dos anos 1970.",
+     "depois": "Foi criado na Toyota entre 1948 e 1975.",
+     "fonte": "https://en.wikipedia.org/wiki/Toyota_Production_System"
+    },
+    {
+     "antes": "Falava em “milhões” de trabalhadores de aplicativo.",
+     "depois": "No Brasil, eram 1,96 milhão em 2025.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-tem-2-milhoes-de-pessoas-que-trabalham-por-meio-de-aplicativos"
+    },
+    {
+     "antes": "Não falava da discussão no STF.",
+     "depois": "O julgamento começou em outubro de 2025 e não terminou em 2026.",
+     "fonte": "https://terrabrasilnoticias.com/2026/12/stf-encerra-2026-sem-decidir-vinculo-de-motoristas-de-app/"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21757,6 +21931,16 @@
     "verso": "O público reinterpreta o que consome, e a cultura de massa também cria arte e resistência."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, a Dialética do esclarecimento (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Dialectic_of_Enlightenment"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -21926,6 +22110,20 @@
     "verso": "Sociais primeiro (Vargas), antes de direitos políticos e civis estáveis."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, T. H. Marshall (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/T._H._Marshall"
+    },
+    {
+     "nome": "Jus, a ordem dos direitos no Brasil",
+     "url": "https://jus.com.br/artigos/64742/direitos-civis-politicos-e-sociais-no-brasil-uma-inversao-logica"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [
@@ -22012,7 +22210,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Formou-se em História e Filosofia e foi professora universitária.",
+   "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Mudou-se ainda criança para o Rio de Janeiro, formou-se em História e Geografia e depois em Filosofia, e foi professora universitária.",
    "Foi uma das fundadoras do Movimento Negro Unificado (1978) e atuou na redemocratização. Criticou o mito da democracia racial, a ideia de que no Brasil não há racismo porque houve mistura.",
    "Criou o conceito de amefricanidade, para pensar a formação cultural das Américas a partir das heranças africanas e indígenas, e analisou como racismo e sexismo se combinam na vida das mulheres negras."
   ],
@@ -22098,6 +22296,26 @@
     "verso": "Porque a cor ainda prevê diferenças de renda, educação e violência."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Lélia Gonzalez",
+     "url": "https://pt.wikipedia.org/wiki/L%C3%A9lia_Gonzalez"
+    },
+    {
+     "nome": "Prefeitura de Belo Horizonte, Lélia Gonzalez",
+     "url": "https://prefeitura.pbh.gov.br/cultura/ric/personalidades-negras/lelia-gonzalez"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Faltava Geografia na formação dela.",
+     "depois": "Ela se formou em História e Geografia e depois em Filosofia.",
+     "fonte": "https://prefeitura.pbh.gov.br/cultura/ric/personalidades-negras/lelia-gonzalez"
+    }
+   ]
+  },
   "area": "sociologia",
   "guiada": {
    "passos": [

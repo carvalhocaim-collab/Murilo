@@ -6,7 +6,7 @@
   "ficha": "karl-marx",
   "contexto": [
     "Karl Marx nasceu em Trier, na Prússia, filho de um advogado de família judia que se converteu ao protestantismo para poder exercer a profissão. Estudou Direito e Filosofia em Bonn e Berlim, onde conviveu com os jovens hegelianos, e virou jornalista. Seu jornal foi fechado pela censura em 1843.",
-    "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: três dos seus filhos morreram pequenos. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
+    "Expulso da Alemanha, da França e da Bélgica, foi para Londres em 1849 e ficou lá até morrer. Viveu muitas vezes na miséria: dos sete filhos, só três chegaram à idade adulta. Foi sustentado em boa parte pelo amigo Friedrich Engels, filho de um industrial têxtil, com quem escreveu o Manifesto Comunista (1848).",
     "Era a Revolução Industrial: fábricas com jornadas de 14 horas, crianças trabalhando, cidades inchadas. Marx passou anos na biblioteca do Museu Britânico estudando economia para escrever O capital, cujo primeiro volume saiu em 1867."
   ],
   "pergunta": "Por que quem trabalha mais nem sempre é quem ganha mais?",
@@ -49,19 +49,72 @@
     "fonte": "Marx, O capital (1867), livro I, seções 2 e 3."
   },
   "criticas": [
-    { "quem": "Economistas marginalistas (Böhm-Bawerk)", "texto": "O valor não vem do trabalho, mas da utilidade e da escassez percebidas por quem compra; a teoria do valor-trabalho não explica os preços reais." },
-    { "quem": "Max Weber", "texto": "A economia não determina tudo: ideias e crenças religiosas também moldaram o capitalismo." },
-    { "quem": "Historiadores do século XX", "texto": "As revoluções feitas em nome de Marx, como na URSS, criaram regimes autoritários; e o proletariado dos países ricos não ficou cada vez mais pobre como ele previa." }
+    {
+      "quem": "Economistas marginalistas (Böhm-Bawerk)",
+      "texto": "O valor não vem do trabalho, mas da utilidade e da escassez percebidas por quem compra; a teoria do valor-trabalho não explica os preços reais."
+    },
+    {
+      "quem": "Max Weber",
+      "texto": "A economia não determina tudo: ideias e crenças religiosas também moldaram o capitalismo."
+    },
+    {
+      "quem": "Historiadores do século XX",
+      "texto": "As revoluções feitas em nome de Marx, como na URSS, criaram regimes autoritários; e o proletariado dos países ricos não ficou cada vez mais pobre como ele previa."
+    }
   ],
   "ligacao": "Marx dá ao Rascunho a ideia de que o tempo do trabalhador é apropriado por outro. Quando se fala de tempo confiscado e de esforço que não vira renda, é com ele que se conversa, junto com as críticas sobre o que suas previsões erraram.",
   "leia": "Marx e Engels, Manifesto Comunista (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o materialismo histórico?", "verso": "A ideia de que o modo de produzir a vida material é a base sobre a qual se erguem leis, Estado e ideias." },
-    { "nivel": 1, "frente": "Quais as duas classes centrais do capitalismo para Marx?", "verso": "Burguesia, dona dos meios de produção, e proletariado, que só tem a força de trabalho para vender." },
-    { "nivel": 1, "frente": "O que é mais-valia?", "verso": "O valor que o trabalhador produz além do que recebe de salário, apropriado pelo capitalista. É a origem do lucro." },
-    { "nivel": 1, "frente": "O que é alienação do trabalho?", "verso": "A separação do trabalhador do produto, do próprio ato de trabalhar, dos outros e da sua capacidade criativa." },
-    { "nivel": 1, "frente": "O que é o fetichismo da mercadoria?", "verso": "As mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram." },
-    { "nivel": 3, "frente": "Por que, para Marx, o lucro não vem da troca?", "verso": "Na troca de equivalentes ninguém ganha. O lucro vem da força de trabalho, que produz mais valor do que custa." },
-    { "nivel": 4, "frente": "Qual a crítica marginalista a Marx?", "verso": "O valor não vem do trabalho, mas da utilidade e escassez percebidas; a teoria do valor-trabalho não explica preços." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o materialismo histórico?",
+      "verso": "A ideia de que o modo de produzir a vida material é a base sobre a qual se erguem leis, Estado e ideias."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as duas classes centrais do capitalismo para Marx?",
+      "verso": "Burguesia, dona dos meios de produção, e proletariado, que só tem a força de trabalho para vender."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é mais-valia?",
+      "verso": "O valor que o trabalhador produz além do que recebe de salário, apropriado pelo capitalista. É a origem do lucro."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é alienação do trabalho?",
+      "verso": "A separação do trabalhador do produto, do próprio ato de trabalhar, dos outros e da sua capacidade criativa."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o fetichismo da mercadoria?",
+      "verso": "As mercadorias parecem ter valor por si mesmas, escondendo as relações de trabalho que as produziram."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que, para Marx, o lucro não vem da troca?",
+      "verso": "Na troca de equivalentes ninguém ganha. O lucro vem da força de trabalho, que produz mais valor do que custa."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica marginalista a Marx?",
+      "verso": "O valor não vem do trabalho, mas da utilidade e escassez percebidas; a teoria do valor-trabalho não explica preços."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Marx (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Karl_Marx"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Dizia que três filhos morreram pequenos.",
+        "depois": "Foram sete filhos, e só três chegaram à idade adulta.",
+        "fonte": "https://en.wikipedia.org/wiki/Karl_Marx"
+      }
+    ]
+  }
 }

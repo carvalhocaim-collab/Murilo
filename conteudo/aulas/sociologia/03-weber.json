@@ -6,8 +6,8 @@
   "ficha": "max-weber",
   "contexto": [
     "Max Weber nasceu em Erfurt, na Prússia, numa família rica: o pai era político liberal, e a mãe, uma protestante muito religiosa. Estudou Direito, História e Economia e virou professor cedo, em Freiburg e Heidelberg.",
-    "Em 1897 brigou feio com o pai, que morreu semanas depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
-    "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Ajudou a redigir a Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
+    "Em 1897 brigou feio com o pai, que morreu dois meses depois sem que se reconciliassem. Weber entrou numa crise nervosa que o afastou da universidade por anos. Voltou a escrever com força com A ética protestante e o espírito do capitalismo (1904–1905).",
+    "Viveu a unificação e a industrialização acelerada da Alemanha, a burocratização do Estado e a Primeira Guerra. Foi um dos conselheiros na redação da Constituição de Weimar e morreu em 1920 de pneumonia, provavelmente ligada à gripe espanhola. Economia e sociedade saiu depois de sua morte, organizada pela esposa, Marianne Weber."
   ],
   "pergunta": "Por que obedecemos a quem manda, e por que a vida moderna parece tão organizada e tão fria?",
   "conceitos": [
@@ -49,19 +49,77 @@
     "fonte": "Weber, A ética protestante e o espírito do capitalismo (1904–1905)."
   },
   "criticas": [
-    { "quem": "Historiadores econômicos (Tawney, Braudel)", "texto": "Formas de capitalismo já existiam antes da Reforma, em cidades católicas como Veneza e Florença; a relação com o protestantismo seria mais fraca do que Weber supõe." },
-    { "quem": "Marxistas", "texto": "Weber inverte a ordem: foram as mudanças econômicas que tornaram certas ideias religiosas atraentes." },
-    { "quem": "Sociólogos quantitativos", "texto": "Estudos posteriores sugerem que a vantagem dos protestantes pode se explicar pela alfabetização (ler a Bíblia), e não pela ética do trabalho." }
+    {
+      "quem": "Historiadores econômicos (Tawney, Braudel)",
+      "texto": "Formas de capitalismo já existiam antes da Reforma, em cidades católicas como Veneza e Florença; a relação com o protestantismo seria mais fraca do que Weber supõe."
+    },
+    {
+      "quem": "Marxistas",
+      "texto": "Weber inverte a ordem: foram as mudanças econômicas que tornaram certas ideias religiosas atraentes."
+    },
+    {
+      "quem": "Sociólogos quantitativos",
+      "texto": "Estudos posteriores sugerem que a vantagem dos protestantes pode se explicar pela alfabetização (ler a Bíblia), e não pela ética do trabalho."
+    }
   ],
   "ligacao": "A jaula de aço descreve a escola e o trabalho medidos só por metas e notas. O Rascunho pode usar Weber para perguntar: essa regra serve para quê, e quem decidiu que ela vale?",
   "leia": "Weber, A ciência como vocação (nível 3); depois A ética protestante (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "Quais os quatro tipos de ação social em Weber?", "verso": "Racional com relação a fins, racional com relação a valores, afetiva e tradicional." },
-    { "nivel": 1, "frente": "O que é um tipo ideal?", "verso": "Um modelo construído exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não quer dizer “bom”." },
-    { "nivel": 1, "frente": "Quais os três tipos de dominação legítima?", "verso": "Tradicional (costume), carismática (qualidades extraordinárias do líder) e racional-legal (regras e leis impessoais)." },
-    { "nivel": 1, "frente": "O que é o desencantamento do mundo?", "verso": "A troca de explicações mágicas e religiosas por cálculo, técnica e ciência na modernidade." },
-    { "nivel": 1, "frente": "O que é a jaula de aço?", "verso": "A racionalização que traz eficiência mas prende as pessoas em regras e metas sem sentido próprio." },
-    { "nivel": 3, "frente": "Como, segundo Weber, a ética calvinista favoreceu o capitalismo?", "verso": "A angústia da predestinação levou a buscar sinais de salvação no trabalho metódico sem gastar com luxo, o que gera acumulação." },
-    { "nivel": 4, "frente": "Qual a crítica histórica à tese de A ética protestante?", "verso": "Já havia capitalismo antes da Reforma em cidades católicas, como Veneza e Florença." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Quais os quatro tipos de ação social em Weber?",
+      "verso": "Racional com relação a fins, racional com relação a valores, afetiva e tradicional."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é um tipo ideal?",
+      "verso": "Um modelo construído exagerando traços essenciais de um fenômeno, para comparar com a realidade. Não quer dizer “bom”."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os três tipos de dominação legítima?",
+      "verso": "Tradicional (costume), carismática (qualidades extraordinárias do líder) e racional-legal (regras e leis impessoais)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o desencantamento do mundo?",
+      "verso": "A troca de explicações mágicas e religiosas por cálculo, técnica e ciência na modernidade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a jaula de aço?",
+      "verso": "A racionalização que traz eficiência mas prende as pessoas em regras e metas sem sentido próprio."
+    },
+    {
+      "nivel": 3,
+      "frente": "Como, segundo Weber, a ética calvinista favoreceu o capitalismo?",
+      "verso": "A angústia da predestinação levou a buscar sinais de salvação no trabalho metódico sem gastar com luxo, o que gera acumulação."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica histórica à tese de A ética protestante?",
+      "verso": "Já havia capitalismo antes da Reforma em cidades católicas, como Veneza e Florença."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Weber (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Max_Weber"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O pai teria morrido semanas depois da briga.",
+        "depois": "Foram dois meses.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Weber"
+      },
+      {
+        "antes": "Parecia que ele tinha escrito a Constituição de Weimar.",
+        "depois": "Ele aconselhou quem a redigiu.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Weber"
+      }
+    ]
+  }
 }

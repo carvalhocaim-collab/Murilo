@@ -7,7 +7,7 @@
   "contexto": [
     "Florestan Fernandes nasceu em São Paulo, filho de uma imigrante portuguesa analfabeta que trabalhava como empregada doméstica. Não conheceu o pai. Começou a trabalhar aos seis anos, como engraxate, ajudante de barbearia e garçom, e largou a escola cedo.",
     "Voltou a estudar adulto, fez o curso de madureza (o supletivo da época) e entrou em Ciências Sociais na USP em 1941. Virou professor catedrático e um dos criadores da sociologia científica no Brasil, a chamada “escola paulista”, com alunos como Fernando Henrique Cardoso e Octavio Ianni.",
-    "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (1964) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
+    "Nos anos 1950, participou da pesquisa patrocinada pela UNESCO sobre relações raciais no Brasil, com Roger Bastide. Escreveu A integração do negro na sociedade de classes (tese de 1964, livro em 1965) e A revolução burguesa no Brasil (1975). Foi aposentado à força pela ditadura em 1969, ensinou no Canadá e depois foi deputado federal constituinte pelo PT."
   ],
   "pergunta": "Se a escravidão acabou em 1888, por que a desigualdade racial continua tão forte no Brasil?",
   "conceitos": [
@@ -44,18 +44,71 @@
     "fonte": "Florestan Fernandes, A integração do negro na sociedade de classes (1964)."
   },
   "criticas": [
-    { "quem": "Carlos Hasenbalg e Nelson do Valle Silva", "texto": "Florestan via o racismo como herança que a modernização tenderia a dissolver; os dados dos anos 1970 em diante mostram que ele se reproduz dentro da própria sociedade de classes moderna." },
-    { "quem": "Historiadores da agência negra", "texto": "A ênfase na desorganização e na marginalidade da população negra apaga as formas de organização, resistência e cultura que ela criou (associações, imprensa negra, irmandades)." },
-    { "quem": "Críticos do recorte regional", "texto": "A pesquisa se concentra em São Paulo, com imigração em massa; em outras regiões a dinâmica foi diferente." }
+    {
+      "quem": "Carlos Hasenbalg e Nelson do Valle Silva",
+      "texto": "Florestan via o racismo como herança que a modernização tenderia a dissolver; os dados dos anos 1970 em diante mostram que ele se reproduz dentro da própria sociedade de classes moderna."
+    },
+    {
+      "quem": "Historiadores da agência negra",
+      "texto": "A ênfase na desorganização e na marginalidade da população negra apaga as formas de organização, resistência e cultura que ela criou (associações, imprensa negra, irmandades)."
+    },
+    {
+      "quem": "Críticos do recorte regional",
+      "texto": "A pesquisa se concentra em São Paulo, com imigração em massa; em outras regiões a dinâmica foi diferente."
+    }
   ],
   "ligacao": "Florestan é a ponte direta entre a tese do Rascunho e a história do Brasil: condições desiguais construídas de propósito e depois chamadas de mérito. A crítica da agência negra lembra de não contar essa história só como derrota.",
   "leia": "Florestan Fernandes, O negro no mundo dos brancos (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que Florestan quer dizer com abolição sem integração?", "verso": "Os escravizados foram libertados sem terra, escola, indenização ou emprego, e largados numa sociedade que preferia o imigrante." },
-    { "nivel": 1, "frente": "O que é o mito da democracia racial?", "verso": "A crença de que o Brasil não tem racismo por causa da mistura, que esconde a desigualdade real e dificulta combatê-la." },
-    { "nivel": 1, "frente": "O que é o “preconceito de ter preconceito”?", "verso": "Condenar o racismo em público e praticá-lo no cotidiano, sem admitir." },
-    { "nivel": 1, "frente": "O que é a revolução burguesa no Brasil para Florestan?", "verso": "Uma modernização capitalista conduzida pelas elites por cima, dependente e sem democratizar a sociedade." },
-    { "nivel": 1, "frente": "Em que ano saiu A integração do negro na sociedade de classes?", "verso": "1964." },
-    { "nivel": 4, "frente": "Qual a crítica de Hasenbalg a Florestan?", "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que Florestan quer dizer com abolição sem integração?",
+      "verso": "Os escravizados foram libertados sem terra, escola, indenização ou emprego, e largados numa sociedade que preferia o imigrante."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o mito da democracia racial?",
+      "verso": "A crença de que o Brasil não tem racismo por causa da mistura, que esconde a desigualdade real e dificulta combatê-la."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o “preconceito de ter preconceito”?",
+      "verso": "Condenar o racismo em público e praticá-lo no cotidiano, sem admitir."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a revolução burguesa no Brasil para Florestan?",
+      "verso": "Uma modernização capitalista conduzida pelas elites por cima, dependente e sem democratizar a sociedade."
+    },
+    {
+      "nivel": 1,
+      "frente": "De quando é A integração do negro na sociedade de classes?",
+      "verso": "Foi uma tese na USP em 1964 e saiu em livro em 1965."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Hasenbalg a Florestan?",
+      "verso": "O racismo não é só herança que a modernização dissolveria: ele se reproduz dentro da sociedade de classes moderna."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Florestan Fernandes",
+        "url": "https://pt.wikipedia.org/wiki/Florestan_Fernandes"
+      },
+      {
+        "nome": "Revista de História da USP, sobre o livro",
+        "url": "https://revistas.usp.br/revhistoria/article/download/131955/128100/251977"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O livro aparecia só como de 1964.",
+        "depois": "A tese é de 1964, e o livro saiu em 1965.",
+        "fonte": "https://revistas.usp.br/revhistoria/article/download/131955/128100/251977"
+      }
+    ]
+  }
 }

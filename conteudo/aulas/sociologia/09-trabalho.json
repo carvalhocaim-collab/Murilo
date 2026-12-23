@@ -7,8 +7,8 @@
   "tema": true,
   "contexto": [
     "Em 1911, Frederick Taylor publicou os Princípios da administração científica: dividir o trabalho em tarefas simples e cronometradas. Henry Ford juntou isso à linha de montagem. Era a produção em massa.",
-    "A partir dos anos 1970, no Japão, o toyotismo trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
-    "Hoje, aplicativos organizam o trabalho de milhões de pessoas sem vínculo empregatício. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
+    "O toyotismo nasceu no Japão, na Toyota, entre 1948 e 1975, e se espalhou pelo mundo depois. Trouxe a produção enxuta, sob demanda (just in time), com trabalhadores que fazem várias funções. Junto vieram terceirização, flexibilização e enfraquecimento dos sindicatos.",
+    "Hoje, aplicativos organizam o trabalho de cerca de 2 milhões de pessoas no Brasil (IBGE, 2025), em geral sem vínculo de emprego. O STF discute se esse vínculo existe e terminou 2026 sem decidir. Sociólogos como Ricardo Antunes chamam isso de uberização: trabalho sob demanda, renda instável e poucos direitos."
   ],
   "pergunta": "Como o trabalho mudou, e o que isso faz com a vida das pessoas?",
   "conceitos": [
@@ -41,7 +41,7 @@
       "Mas também transfere riscos para o trabalhador: sem salário fixo, sem previdência, sem proteção em acidentes.",
       "O debate atual é como garantir proteção sem acabar com as formas novas de trabalho."
     ],
-    "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (2023)."
+    "fonte": "Ricardo Antunes, O privilégio da servidão (2018); IBGE, PNAD Contínua sobre trabalho por aplicativo (dados de 2025)."
   },
   "criticas": [
     {
@@ -81,5 +81,39 @@
       "frente": "Qual a crítica à ideia de “autonomia” nos aplicativos?",
       "verso": "O algoritmo controla preços, rotas e punições."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, o sistema Toyota (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Toyota_Production_System"
+      },
+      {
+        "nome": "Agência Brasil, trabalho por aplicativos em 2025",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-tem-2-milhoes-de-pessoas-que-trabalham-por-meio-de-aplicativos"
+      },
+      {
+        "nome": "Terra Brasil Notícias, o STF e os motoristas de aplicativo",
+        "url": "https://terrabrasilnoticias.com/2026/12/stf-encerra-2026-sem-decidir-vinculo-de-motoristas-de-app/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O toyotismo aparecia como sendo dos anos 1970.",
+        "depois": "Foi criado na Toyota entre 1948 e 1975.",
+        "fonte": "https://en.wikipedia.org/wiki/Toyota_Production_System"
+      },
+      {
+        "antes": "Falava em “milhões” de trabalhadores de aplicativo.",
+        "depois": "No Brasil, eram 1,96 milhão em 2025.",
+        "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-tem-2-milhoes-de-pessoas-que-trabalham-por-meio-de-aplicativos"
+      },
+      {
+        "antes": "Não falava da discussão no STF.",
+        "depois": "O julgamento começou em outubro de 2025 e não terminou em 2026.",
+        "fonte": "https://terrabrasilnoticias.com/2026/12/stf-encerra-2026-sem-decidir-vinculo-de-motoristas-de-app/"
+      }
+    ]
+  }
 }
