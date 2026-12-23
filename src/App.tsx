@@ -287,7 +287,7 @@ export function App() {
       ativa = 'ajustes';
       break;
     case 'ajustes':
-      tela = <Ajustes />;
+      tela = <Ajustes parte={arg} />;
       break;
     default:
       tela = <NaoEncontrado />;
