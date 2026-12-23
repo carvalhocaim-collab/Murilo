@@ -36,7 +36,7 @@ export function CorrecaoCoruja({ cartao, resposta, aoSugerir }: { cartao: Cartao
     }
   }
   useEffect(() => {
-    if (ia && correcaoAutomatica()) pedir();
+    if (ia && !ia.deFora && correcaoAutomatica()) pedir();
     // só quando a IA fica pronta; a resposta não muda depois de conferir
   }, [ia]);
 

@@ -16,14 +16,16 @@ import {
   registrarAvaliacao,
   semEtiquetaParcial,
   sistemaGuiada,
+  aulaInteiraNoClaude,
   type Avaliacao,
   type RegistroGuiada,
   type ResultadoPasso,
 } from '../dados/aulaGuiada';
-import { explicarErro, iaDoClaude, lerChave, perguntarCoruja, salvarChave, type Mensagem } from '../dados/coruja';
+import { dentroDoClaude, explicarErro, perguntarCoruja, type Mensagem } from '../dados/coruja';
+import { continuarNoClaude } from '../dados/ponteClaude';
 import { useEstado } from '../dados/estado';
 import { areaPorId } from '../conteudo/biblioteca';
-import { ConfigurarCoruja, TextoCoruja } from './CorujaTela';
+import { TextoCoruja } from './CorujaTela';
 import { NaoEncontrado } from './Modulo';
 
 type Etapa = 'inicio' | 'revisao' | 'preteste' | 'passo' | 'pratica' | 'fim';
@@ -76,8 +78,6 @@ export function AulaGuiada({ id }: { id: string }) {
 function Guiada({ aula: a }: { aula: Aula }) {
   const { estados, versoes, escrever } = useEstado();
   const g = a.guiada!;
-  const [chave, setChave] = useState(lerChave);
-  const [noClaude, setNoClaude] = useState<boolean | undefined>(undefined);
   const [s, setS] = useState<Sessao>(() => lerSessao(a));
   const [texto, setTexto] = useState('');
   const [chegando, setChegando] = useState('');
@@ -90,13 +90,7 @@ function Guiada({ aula: a }: { aula: Aula }) {
   const jaChutou = versoes(`aula:${a.id}`, 'abertura', 1).length > 0;
 
   useEffect(() => {
-    let vivo = true;
-    const t = setTimeout(() => iaDoClaude().then((ia) => vivo && setNoClaude(!!ia)), (globalThis as { claude?: unknown }).claude ? 0 : 1200);
-    return () => {
-      vivo = false;
-      clearTimeout(t);
-      parar.current?.abort();
-    };
+    return () => parar.current?.abort();
   }, []);
   useEffect(() => {
     try {
@@ -120,7 +114,7 @@ function Guiada({ aula: a }: { aula: Aula }) {
     parar.current = new AbortController();
     try {
       const bruto = await perguntarCoruja({
-        chave, contexto: null, historico: api, sistema: sistemaGuiada(a),
+        contexto: null, historico: api, sistema: sistemaGuiada(a),
         aoEscrever: (t) => setChegando(semEtiquetaParcial(t)), sinal: parar.current.signal,
       });
       const { texto: limpo, avaliacao } = extrairAvaliacao(bruto);
@@ -223,9 +217,6 @@ function Guiada({ aula: a }: { aula: Aula }) {
     setSalvo(true);
   }
 
-  if (!chave && noClaude === undefined) return <div className="carregando" role="status">Chamando a Coruja…</div>;
-  if (!chave && !noClaude) return <ConfigurarCoruja aoSalvar={(c) => { salvarChave(c); setChave(lerChave()); }} />;
-
   const ocupada = s.espera === 'coruja';
   const feitos = s.passos.filter((p) => p.concluido).length;
   const rotuloSeguir =
@@ -272,7 +263,15 @@ function Guiada({ aula: a }: { aula: Aula }) {
             <li><strong>Prática sem ajuda</strong> e um resumo do que você já domina e do que volta na revisão.</li>
           </ol>
           <p className="nota-lateral">Tente responder com suas palavras, mesmo sem certeza. Errar e completar com ajuda faz parte do método. Você pode sair e continuar depois de onde parou.</p>
-          <button type="button" className="botao" onClick={comecar}>Começar a aula</button>
+          {dentroDoClaude() ? (
+            <button type="button" className="botao" onClick={comecar}>Começar a aula</button>
+          ) : (
+            <>
+              <button type="button" className="botao" onClick={() => continuarNoClaude(aulaInteiraNoClaude(a))}>Fazer a aula no Claude</button>
+              <p className="nota-lateral">A aula inteira vai pronta para o app do Claude, e a conversa segue lá, na sua conta. Depois, volte e estude os cartões aqui.</p>
+              <button type="button" className="link-botao" onClick={comecar}>Fazer aqui, copiando cada resposta</button>
+            </>
+          )}
         </section>
       )}
 
@@ -390,8 +389,8 @@ function Guiada({ aula: a }: { aula: Aula }) {
       )}
 
       <p className="aviso-pequeno">
-        A Coruja usa IA e pode errar; o conteúdo da aula foi escrito pelo Claude e ainda está a revisar. A aula guiada precisa de internet. Cada passo
-        faz algumas perguntas à IA, então com a sua chave a aula custa mais que uma conversa curta.
+        A Coruja usa IA e pode errar; o conteúdo da aula foi escrito pelo Claude e ainda está a revisar. A aula guiada precisa de internet
+        e conta no limite do seu plano do Claude.
       </p>
     </div>
   );

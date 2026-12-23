@@ -78,7 +78,7 @@ Tecnologia: React, TypeScript, Vite, vite-plugin-pwa, ts-fsrs e idb. A cada push
 
 ## Coruja, a professora IA
 
-Em `#/coruja` (e nos botões "Perguntar à Coruja" de países, pessoas, marcos, aulas e questões do ENEM) a Coruja explica em níveis, corrige respostas, debate e separa **Fato**, **Hipótese** e **Em debate**. O app não tem servidor: ela chama a API da Anthropic direto do navegador (`@anthropic-ai/sdk` com `dangerouslyAllowBrowser`), modelo `claude-opus-5-5`, com a chave que o próprio estudante cola e que fica só no `localStorage` do aparelho (fora da cópia de segurança). O pedido usa `fallbacks: "default"` para que uma recusa do modelo seja refeita no modelo recomendado. O código está em `src/dados/coruja.ts` e `src/telas/CorujaTela.tsx`.
+Em `#/coruja` (e nos botões "Perguntar à Coruja" de países, pessoas, marcos, aulas e questões do ENEM) a Coruja explica em níveis, corrige respostas, debate e separa **Fato**, **Hipótese** e **Em debate**. O app não tem servidor nem chave: a IA usa só o Claude que o estudante já assina. Aberto dentro do Claude, o app usa a IA de lá (`claude.use('sample')`). Instalado no celular ou aberto no navegador, ele não pode entrar na conta do Claude (a Anthropic não permite isso a apps de terceiros), então leva a pergunta pronta para o app do Claude e recebe a resposta copiada ou compartilhada (`src/dados/ponteClaude.ts`, `src/componentes/PonteClaude.tsx` e, no Android, `PontePlugin.kt`). O código está em `src/dados/coruja.ts` e `src/telas/CorujaTela.tsx`.
 
 ## Revisão de fatos
 

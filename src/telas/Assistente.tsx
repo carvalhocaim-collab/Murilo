@@ -4,6 +4,7 @@ import { Coruja } from '../componentes/Templo';
 import { carregarRespostasEnem } from '../dados/db';
 import { cartoesEscapando, enemVencidas } from '../dados/esquecendo';
 import { useEstado } from '../dados/estado';
+import { SEM_PERMISSAO } from '../dados/coruja';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import { filaRevisoes, inicioDoDia, moduloAtual, placar, State } from '../dados/srs';
 import {
@@ -12,6 +13,7 @@ import {
   arquivoIcs,
   descreverRetrato,
   extrairAcoes,
+  fichasCitadas,
   PEDIDOS_RAPIDOS,
   resultadoDaConsulta,
   ROTULO_DESTINO,
@@ -105,8 +107,14 @@ export function Assistente() {
     setFalas(novasFalas);
     // A IA não tem memória: as instruções e o retrato do dia vão na primeira mensagem.
     const pergunta = api.length ? t : `${SISTEMA_ASSISTENTE}\n\n---\nComo está o app agora:\n${await retrato(pessoas)}\n---\n\nPedido dele:\n${t}`;
-    let conversa: Mensagem[] = [...api, { role: 'user', content: pergunta }];
     const consultou: string[] = [];
+    // Pelo app do Claude, cada ida e volta custa toques: as fichas citadas já vão junto e não há consulta no meio.
+    const citadas = ia.deFora ? fichasCitadas(t, pessoas) : [];
+    citadas.forEach((p) => consultou.push(`ficha de ${p.nome}`));
+    const extra = ia.deFora
+      ? `\n\n[Aviso do app: nesta resposta não use [[ficha]] nem [[buscar]].${citadas.length ? ' As fichas citadas vão abaixo.' : ''}]${citadas.map((p) => `\n\n${resultadoDaConsulta({ tipo: 'ficha', nome: p.nome }, pessoas)}`).join('')}`
+      : '';
+    let conversa: Mensagem[] = [...api, { role: 'user', content: pergunta + extra }];
     parar.current = new AbortController();
     try {
       for (let passo = 0; ; passo++) {
@@ -117,7 +125,7 @@ export function Assistente() {
         const { texto: limpo, acoes } = extrairAcoes(r.text);
         const consultas = acoes.filter((a) => a.tipo === 'ficha' || a.tipo === 'buscar');
         conversa = [...conversa, { role: 'assistant', content: r.text }];
-        if (!consultas.length || passo >= 2) {
+        if (!consultas.length || passo >= 2 || ia.deFora) {
           const botoes = acoes.filter((a) => a.tipo !== 'ficha' && a.tipo !== 'buscar').slice(0, 4);
           setFalas([...novasFalas, { papel: 'coruja', texto: limpo || 'Pronto.', acoes: botoes, consultou }]);
           setApi(conversa);
@@ -212,7 +220,7 @@ export function Assistente() {
 
       {ia === undefined && <p className="coruja-pensando" role="status">Procurando a IA…</p>}
       {ia === null && (
-        <p className="nota-lateral aviso-ia">A Super Coruja usa IA: funciona dentro do Claude ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.</p>
+        <p className="nota-lateral aviso-ia">{SEM_PERMISSAO}</p>
       )}
 
       <div className="coruja-conversa" aria-live="polite">

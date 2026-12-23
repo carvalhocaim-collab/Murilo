@@ -926,8 +926,6 @@ input[type='text'] {
 .coruja-form textarea { width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--campo-borda); background: var(--campo); color: var(--texto); resize: vertical; }
 .coruja-acoes { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
 .erro-coruja { color: var(--perigo); font-weight: 600; }
-.coruja-chave { display: flex; flex-direction: column; gap: 8px; max-width: 420px; }
-.coruja-chave input { font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--campo-borda); background: var(--campo); color: var(--texto); }
 .destaque-coruja { border-left: 4px solid var(--terracota); }
 
 /* ===== Fontes e selo de conferido ===== */

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { aulaPorId } from '../conteudo';
 import { COMPETENCIAS, contarTexto, NOTA_ZERO, PROPOSTAS, propostaPorId, type Proposta } from '../conteudo/redacao';
-import { explicarErro, iaDoClaude, lerChave, perguntarCoruja } from '../dados/coruja';
+import { explicarErro, perguntarCoruja } from '../dados/coruja';
 import { useEstado } from '../dados/estado';
 import { lerCorrecao, lerRedacao, pedidoCorrecao, SISTEMA_CORRETORA, type Correcao, type RedacaoGuardada } from '../dados/redacao';
 import { NaoEncontrado } from './Modulo';
@@ -17,17 +17,6 @@ function useRedacoes() {
     .map((e) => ({ em: e.em, r: lerRedacao(e.texto) }))
     .filter((x): x is { em: Date; r: RedacaoGuardada } => !!x.r)
     .sort((a, b) => b.em.getTime() - a.em.getTime());
-}
-
-/** A Coruja está disponível? (chave guardada, ou o app aberto dentro do Claude) */
-function useCorujaDisponivel() {
-  const [ok, setOk] = useState<boolean | null>(() => (lerChave() ? true : null));
-  useEffect(() => {
-    if (ok) return;
-    const t = setTimeout(() => iaDoClaude().then((ia) => setOk(!!ia)), (globalThis as { claude?: unknown }).claude ? 0 : 1200);
-    return () => clearTimeout(t);
-  }, [ok]);
-  return ok;
 }
 
 export function RedacaoInicio() {
@@ -130,7 +119,6 @@ function Escrever({ p }: { p: Proposta }) {
   const [inicio, setInicio] = useState<number | null>(null);
   const [agora, setAgora] = useState(Date.now());
   const [auto, setAuto] = useState<number[]>(() => versoes[0]?.r.autoavaliacao ?? [0, 0, 0, 0, 0]);
-  const coruja = useCorujaDisponivel();
   const parar = useRef<AbortController | null>(null);
   const { palavras, paragrafos, linhas } = contarTexto(texto);
 
@@ -153,7 +141,6 @@ function Escrever({ p }: { p: Proposta }) {
     parar.current = new AbortController();
     try {
       const resposta = await perguntarCoruja({
-        chave: lerChave(),
         sistema: SISTEMA_CORRETORA,
         contexto: null,
         historico: [{ papel: 'estudante', texto: pedidoCorrecao(p, texto) }],
@@ -238,16 +225,13 @@ function Escrever({ p }: { p: Proposta }) {
         >
           Guardar rascunho
         </button>
-        {coruja && (
-          estado === 'corrigindo' ? (
-            <button type="button" className="botao-secundario" onClick={() => parar.current?.abort()}>Parar</button>
-          ) : (
-            <button type="button" className="botao" disabled={palavras < 60} onClick={corrigir}>
-              Corrigir com a Coruja
-            </button>
-          )
+        {estado === 'corrigindo' ? (
+          <button type="button" className="botao-secundario" onClick={() => parar.current?.abort()}>Parar</button>
+        ) : (
+          <button type="button" className="botao" disabled={palavras < 60} onClick={corrigir}>
+            Corrigir com a Coruja
+          </button>
         )}
-        {coruja === false && <a href="#/coruja" className="nota-lateral">Ligar a Coruja para corrigir</a>}
       </div>
       {estado === 'corrigindo' && <p className="coruja-pensando" role="status">A Coruja está lendo sua redação nas 5 competências…</p>}
       {aviso && <p className="nota-lateral" role="status">{aviso}</p>}

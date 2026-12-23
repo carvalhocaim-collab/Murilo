@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { SEM_PERMISSAO } from '../dados/coruja';
 import { comecos, erroIA, instrucoes, montarConversa, useIA, type Mensagem, type Sample } from '../dados/ia';
 import type { Pessoa } from '../dados/relacoes';
 import { FonteComSelo, LegendaSelos } from '../componentes/Selo';
@@ -29,7 +30,7 @@ export function TextoIA({ texto }: { texto: string }) {
 export function SemIA() {
   return (
     <p className="nota-lateral aviso-ia">
-      O conselheiro usa a mesma IA da Coruja. Ele funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>. Enquanto isso, use o guia abaixo e as ferramentas das outras abas, que rodam no aparelho.
+      {SEM_PERMISSAO}
     </p>
   );
 }
