@@ -29,7 +29,7 @@
       "exemplos": [ { "caso": "Você recebe uma carta do fórum chamando para o júri.", "vale": "É obrigatório ir. O trabalho não pode descontar o dia." }, { "caso": "Você conhece o réu ou a vítima.", "vale": "Avise o juiz. Quem tem ligação com o caso não pode julgar." } ],
       "limites": "Faltar sem motivo pode dar multa. Acima dos 70 anos, a pessoa pode pedir dispensa.",
       "usar": ["Quer ver como é? Os julgamentos em geral são abertos ao público. Pergunte no fórum da sua cidade."],
-      "fontes": ["cpp", "cf", "juri"] }
+      "fontes": ["juri", "cf"] }
   ],
   "debate": { "pergunta": "A idade penal deveria baixar para 16 anos?", "lados": [ { "nome": "Sim", "texto": "Quem tem 16 já pode votar e sabe o que faz. Para quem defende, três anos de internação é pouco diante de um crime grave, e a impunidade atrai o adolescente para o crime." }, { "nome": "Não", "texto": "O adolescente já é punido pelo ECA. Colocá-lo na prisão de adultos o aproxima das facções. E muitos juristas dizem que a idade de 18 é cláusula pétrea, que nem emenda pode mudar." } ], "pensar": "Se a proposta for a votação, o que você diria ao deputado que elegeu?", "fontes": ["maioridade"] },
   "ligacoes": { "aulas": ["constituicao-1988", "cidadania-movimentos"], "temas": ["cidadania", "politica-filo"] },

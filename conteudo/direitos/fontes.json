@@ -104,8 +104,12 @@
     "url": "https://www.enfoquems.com.br/vinculo-de-emprego-em-aplicativos-fica-sem-decisao-do-stf-e-julgamento-segue-para-2027/"
   },
   "cp": {
-    "nome": "Código Penal, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    "nome": "Código Penal, texto atualizado (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  "honra": {
+    "nome": "Crimes contra a honra (Barbieri Advogados)",
+    "url": "https://www.barbieriadvogados.com/crimes-contra-a-honra-entenda-a-diferenca/"
   },
   "l15280": {
     "nome": "Lei 15.280/2025, penas maiores (Planalto)",
@@ -138,6 +142,10 @@
   "bullying": {
     "nome": "Lei 14.811/2024, bullying e cyberbullying (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14811.htm"
+  },
+  "lesao": {
+    "nome": "Lesão corporal e penas (Jurídico AI)",
+    "url": "https://juridico.ai/direito-penal/lesao-corporal-artigo-129-cp/"
   },
   "armas": {
     "nome": "Posse e porte de arma (TJDFT)",
@@ -195,6 +203,14 @@
     "nome": "Resolução Contran 1.031/2026, bafômetro (Ministério dos Transportes)",
     "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file"
   },
+  "crimestransito": {
+    "nome": "Infrações que são crimes de trânsito (AutoPapo)",
+    "url": "https://autopapo.com.br/noticia/cadeia-10-infracoes-crimes-de-transito/"
+  },
+  "celular": {
+    "nome": "Celular ao volante (Doutor Multas)",
+    "url": "https://doutormultas.com.br/celular-ao-volante-quando-o-uso-do-telefone-gera-multa-gravissima/"
+  },
   "estupro": {
     "nome": "Lei 12.015/2009, crimes contra a dignidade sexual (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12015.htm"
@@ -251,6 +267,10 @@
     "nome": "Divórcio em cartório mesmo com filho menor (Agência Brasil, ago. 2024)",
     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-08/mesmo-com-filho-menor-divorcio-pode-ser-feito-em-cartorio"
   },
+  "pensao": {
+    "nome": "Prisão por dívida de pensão (Explica Lei)",
+    "url": "https://explicalei.com.br/prisao-por-divida-de-pensao-alimenticia/"
+  },
   "pensao18": {
     "nome": "Pensão depois dos 18 anos (TJDFT)",
     "url": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-perguntas/direito-civil-e-processual-civil/alimentos/a-maioridade-civil-do-alimentando-por-si-so-extingue-o-dever-de-prestacao-de-alimentos"
@@ -258,6 +278,10 @@
   "inventario": {
     "nome": "Inventário: prazos, cartório e dívidas (Barbieri Advogados)",
     "url": "https://www.barbieriadvogados.com/inventario/"
+  },
+  "herdeiros": {
+    "nome": "Herdeiros necessários (Rocket Lawyer)",
+    "url": "https://www.rocketlawyer.com/br/pt/duvidas-juridicas/duvidas-legais/guia-legal/herdeiros-necessarios"
   },
   "codigocivil": {
     "nome": "Regras atuais valem enquanto o Código Civil é revisto (Terra Brasil, dez. 2026)",
@@ -292,12 +316,12 @@
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
   },
   "eca": {
-    "nome": "Lei 8.069/1990, Estatuto da Criança e do Adolescente, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html"
+    "nome": "Lei 8.069/1990, Estatuto da Criança e do Adolescente (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
   },
   "ctb": {
-    "nome": "Lei 9.503/1997, Código de Trânsito, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9503-23-setembro-1997-372348-normaatualizada-pl.html"
+    "nome": "Lei 9.503/1997, Código de Trânsito, texto atualizado (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
   },
   "cnhbr": {
     "nome": "Novas regras para tirar a CNH (Agência Brasil, fev. 2026)",
@@ -322,17 +346,5 @@
   "cc": {
     "nome": "Lei 10.406/2002, Código Civil, texto atualizado (Câmara)",
     "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html"
-  },
-  "cpc": {
-    "nome": "Lei 13.105/2015, Código de Processo Civil, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html"
-  },
-  "cpp": {
-    "nome": "Código de Processo Penal, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html"
-  },
-  "desarmamento": {
-    "nome": "Lei 10.826/2003, Estatuto do Desarmamento, texto atualizado (Câmara)",
-    "url": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html"
   }
 }

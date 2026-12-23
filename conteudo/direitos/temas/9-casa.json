@@ -36,14 +36,14 @@
       "exemplos": [ { "caso": "O filho fez 18 anos.", "vale": "A pensão não acaba sozinha. Se ele estuda e precisa, em regra segue até por volta dos 24, e só o juiz pode encerrar." }, { "caso": "O pai perdeu o emprego.", "vale": "Ele não pode simplesmente parar. Precisa pedir ao juiz para rever o valor e provar a situação." } ],
       "limites": "A prisão cobra as três últimas parcelas antes do processo e as que vencerem depois. Dívida mais antiga se cobra tirando dinheiro ou bens. Ficar preso não apaga a dívida.",
       "usar": ["Combine sempre por escrito, com decisão do juiz. Acordo de boca é difícil de cobrar.", "Guarde os gastos com o filho: escola, remédio, comida.", "A Defensoria Pública entra com o pedido de graça."],
-      "fontes": ["cpc", "cc", "pensao18"] },
+      "fontes": ["cc", "pensao18", "pensao"] },
     { "id": "heranca", "nome": "Herança", "norma": "Código Civil, arts. 1.829, 1.845 e 1.846",
       "diz": "Metade dos bens de quem morre é reservada por lei aos filhos e netos, aos pais e avós, e ao marido, esposa ou companheiro. A outra metade pode ir para quem a pessoa quiser, por testamento. As dívidas são pagas com os bens que ela deixou.",
       "porque": "A lei quis impedir que a família fosse deixada sem nada, mas manteve uma parte para a vontade de quem morreu.",
       "exemplos": [ { "caso": "O pai morreu devendo R$ 50 mil e deixou só uma moto de R$ 8 mil.", "vale": "A dívida é paga até o valor da moto. O resto não passa para os filhos." }, { "caso": "O banco liga cobrando da filha a dívida da mãe que morreu.", "vale": "Ela não paga do próprio bolso. O banco deve cobrar dentro do inventário." } ],
       "limites": "Para passar os bens é preciso fazer o inventário, que deve começar em até 2 meses. Atrasar pode gerar multa no imposto do estado. O Congresso discute um novo Código Civil, mas em dezembro de 2026 valiam estas regras.",
       "usar": ["Se todos estão de acordo, o inventário pode ser feito em cartório, com advogado.", "Não assine confissão de dívida de quem morreu.", "A Defensoria ajuda quem não pode pagar."],
-      "fontes": ["cc", "cpc", "inventario", "heranca-uniao", "codigocivil"] }
+      "fontes": ["cc", "inventario", "herdeiros", "heranca-uniao", "codigocivil"] }
   ],
   "debate": { "pergunta": "O governo deveria limitar o preço do aluguel?", "lados": [ { "nome": "Sim", "texto": "Morar é direito, não luxo. Quando o aluguel sobe mais que o salário, o pobre é empurrado para longe do trabalho e da escola." }, { "nome": "Não", "texto": "Com preço preso, donos podem deixar de alugar ou de cuidar da casa, e faltaria moradia. Seria melhor construir mais e ajudar quem precisa." } ], "pensar": "Qual dos dois lados explica melhor o que acontece na sua cidade?", "fontes": [] },
   "ligacoes": { "aulas": ["desigualdade", "financas-pessoais"], "temas": ["urbanizacao", "cidadania"] },

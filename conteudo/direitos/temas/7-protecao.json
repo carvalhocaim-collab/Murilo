@@ -13,7 +13,7 @@
       "diz": "Protege a mulher contra violência em casa, na família ou em relação amorosa. A violência pode ser física, psicológica, sexual, patrimonial, moral ou vicária, que é ferir filhos ou parentes para atingir a mulher.",
       "porque": "Maria da Penha ficou paraplégica depois que o marido atirou nela, em 1983. A demora da Justiça levou o Brasil a ser responsabilizado pela Comissão Interamericana de Direitos Humanos em 2001. A lei veio em 2006.",
       "exemplos": [ { "caso": "O namorado controla o celular e o dinheiro e ameaça, mas nunca bateu.", "vale": "Já é violência, psicológica e patrimonial. Ela pode pedir proteção." }, { "caso": "Ela tem medo de registrar um boletim de ocorrência.", "vale": "A medida protetiva não depende do boletim. O juiz decide em até 48 horas." }, { "caso": "O agressor volta a procurar a vítima, mesmo com a ordem de distância.", "vale": "Isso é crime, com pena de 2 a 5 anos de prisão." } ],
-      "limites": "A medida é um papel: precisa de fiscalização para proteger. Desde 2026, se há risco atual ou iminente, o agressor deve usar tornozeleira, com alerta para a vítima.",
+      "limites": "A medida é um papel: precisa de fiscalização para proteger. Desde 2026, o juiz pode mandar o agressor usar tornozeleira, com alerta para a vítima.",
       "usar": ["Em perigo agora, ligue 190.", "O Ligue 180 orienta de graça, 24 horas por dia.", "Se for com alguém que você conhece, ouça, acredite e não pressione. Ajude a achar um lugar seguro."],
       "fontes": ["penha"] },
     { "id": "vitimas", "nome": "Os direitos de quem foi vítima", "norma": "Constituição, art. 5º, LXXX, criado pela Emenda 142/2026", "nova": "Vale desde dezembro de 2026",
