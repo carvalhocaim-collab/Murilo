@@ -3,6 +3,7 @@
 // e abre a tela certa. Regra de ouro: ela sugere, você decide. Nada é enviado ou guardado sem
 // você tocar no botão.
 
+import { TATICAS } from './defesa';
 import { PAGINAS_POLITICA } from './direitos';
 import { aulas, dadosDosPartidos, direitos, paises, pessoas as pessoasHistoria, temasBrasil, temasEnem } from '../conteudo';
 import { contextoPessoa, extrairJson, limparPrivado } from './ia';
@@ -203,7 +204,7 @@ Regras:
 - Sobre pessoas: nada de manipulação, vigiar, ciúme controlador. Se aparecer risco, violência ou crise, oriente a procurar um adulto de confiança ou o CVV (188).
 
 Ações. Você pode escrever comandos entre colchetes duplos, cada um numa linha própria. O app transforma em botões ou busca o que você pediu:
-[[abrir|#/rota|Texto do botão]]  abre uma tela. Rotas: #/revisoes, #/estudar, #/enem, #/enem/erros, #/enem/redacao, #/capacidades/hoje, #/materia/matematica (a aula de matemática de hoje), #/relacoes, #/relacoes/eu, #/mundo, #/brasil (problemas do Brasil atual), #/direitos (leis explicadas: o que não pode fazer e os direitos do cidadão), #/politica/poderes (quem faz o quê na política), #/politica/leis (como uma lei funciona), #/politica/judiciario (como a Justiça funciona), #/politica/partidos (os partidos: o que defendem, votações, dinheiro e polarização), #/politica/conferir (conferir frases políticas, conversar com quem discorda e guardar o que faria mudar de ideia), #/biblioteca, #/rascunho, #/rascunho/caderno, #/coruja (professora), #/responder, #/metodo. Também as rotas que a busca devolver.
+[[abrir|#/rota|Texto do botão]]  abre uma tela. Rotas: #/revisoes, #/estudar, #/enem, #/enem/erros, #/enem/redacao, #/capacidades/hoje, #/materia/matematica (a aula de matemática de hoje), #/relacoes, #/relacoes/eu, #/relacoes/defesa (reconhecer manipulação e responder: táticas, treino, debate, As 48 Leis do Poder), #/mundo, #/brasil (problemas do Brasil atual), #/direitos (leis explicadas: o que não pode fazer e os direitos do cidadão), #/politica/poderes (quem faz o quê na política), #/politica/leis (como uma lei funciona), #/politica/judiciario (como a Justiça funciona), #/politica/partidos (os partidos: o que defendem, votações, dinheiro e polarização), #/politica/conferir (conferir frases políticas, conversar com quem discorda e guardar o que faria mudar de ideia), #/biblioteca, #/rascunho, #/rascunho/caderno, #/coruja (professora), #/responder, #/metodo. Também as rotas que a busca devolver.
 [[ficha|Nome]]  pede a ficha completa de uma pessoa. O app responde com a ficha e você continua. Use antes de dar conselho sobre alguém.
 [[buscar|termo]]  procura aulas, países, temas do ENEM e pessoas da história no app. O app devolve títulos e rotas, e você continua.
 [[responder|Nome]]  botão que abre "Responder com a Coruja" para aquela pessoa.
@@ -274,6 +275,8 @@ export function buscarNoApp(termo: string): { titulo: string; rota: string; tipo
     ...direitos.poderes.cargos.filter((c) => bate(c.nome)).map((c) => ({ titulo: `O que faz: ${c.nome}`, rota: `#/politica/poderes/${c.id}`, tipo: 'quem faz o quê' })),
     ...dadosDosPartidos.partidos.filter((p) => normalizar(p.sigla) === t || (t.length > 3 && bate(p.nome))).map((p) => ({ titulo: `Partido: ${p.sigla}`, rota: `#/politica/partidos/${p.id}`, tipo: 'partido' })),
     ...PAGINAS_POLITICA.filter((x) => bate(x.titulo) || bate(x.resumo)).map((x) => ({ titulo: x.titulo, rota: x.rota, tipo: 'política' })),
+    ...(bate('Lidar com manipulação, manipular, defesa, debate, interromper, As 48 Leis do Poder') ? [{ titulo: 'Lidar com manipulação', rota: '#/relacoes/defesa', tipo: 'relações' }] : []),
+    ...TATICAS.filter((x) => t.length > 3 && bate(x.nome)).map((x) => ({ titulo: `Tática: ${x.nome}`, rota: '#/relacoes/defesa', tipo: 'manipulação' })),
     ...paises.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/pais/${p.id}`, tipo: 'país' })),
     ...pessoasHistoria.filter((p) => bate(p.nome)).map((p) => ({ titulo: p.nome, rota: `#/personagem/${p.id}`, tipo: 'pessoa da história' })),
   ];

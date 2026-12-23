@@ -1,0 +1,7 @@
+/* ---- Lidar com manipulação ---- */
+.frase-defesa { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 14px 16px; background: var(--superficie-2); border-left: 3px solid var(--terracota); font-family: var(--fonte-leitura); font-size: 1.12rem; line-height: 1.5; }
+.fala-rajada:disabled { color: var(--texto); opacity: 1; cursor: default; }
+@media (prefers-reduced-motion: no-preference) {
+  .fala-rajada { animation: chega-fala 0.25s ease-out; }
+}
+@keyframes chega-fala { from { opacity: 0; transform: translateY(8px); } }

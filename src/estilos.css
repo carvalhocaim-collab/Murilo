@@ -962,7 +962,7 @@ input[type='text'] {
 .legenda-selos ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px; }
 
 /* ---- Psicologia das relações ---- */
-.atalhos-psi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.atalhos-psi { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .atalho-psi { display: flex; flex-direction: column; gap: 4px; text-decoration: none; margin: 0; border-left: 3px solid var(--terracota); }
 .atalho-psi strong { font-family: var(--fonte-titulo); font-size: 1.35rem; color: var(--escuro-texto); }
 .atalho-psi span:last-child { color: var(--escuro-suave); font-size: 0.9rem; }
