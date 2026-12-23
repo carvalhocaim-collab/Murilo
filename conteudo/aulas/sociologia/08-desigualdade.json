@@ -6,8 +6,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "O Brasil está entre os países mais desiguais do mundo. Segundo dados do IBGE, os 10% mais ricos ficam com cerca de 40% da renda, e o 1% mais rico ganha dezenas de vezes mais que a metade mais pobre.",
-    "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia.",
+    "O Brasil está entre os países mais desiguais do mundo. Segundo o IBGE, em 2025 os 10% mais ricos ficaram com 40,3% da renda e ganharam, em média, 13,8 vezes o que ganharam os 40% mais pobres. A desigualdade caiu em relação a 2019, mas subiu um pouco entre 2024 e 2025.",
+    "A desigualdade tem cor: pessoas pretas e pardas, que são mais da metade da população, são maioria entre os mais pobres, os desempregados e as vítimas de homicídio, e minoria em cargos de chefia: em 2025 eram 55,1% dos trabalhadores e 30,7% dos gerentes.",
     "Sociólogos como Florestan Fernandes, Lélia Gonzalez e Silvio Almeida mostraram que isso não é acaso: vem da escravidão e se reproduz por mecanismos atuais de escola, trabalho, moradia e justiça."
   ],
   "pergunta": "Por que a desigualdade no Brasil é tão grande e tão persistente?",
@@ -50,7 +50,7 @@
     },
     {
       "quem": "Classe ou raça?",
-      "texto": "Há debate sobre o peso de cada uma. Estudos mostram que, mesmo com renda e escolaridade iguais, pessoas negras ganham menos, o que indica que raça pesa por si."
+      "texto": "Há debate sobre o peso de cada uma. Em 2025, entre quem tinha ensino superior, brancos ganhavam em média R$ 46,10 por hora, e pretos e pardos, R$ 33,00. Isso indica que a raça pesa mesmo com a mesma escolaridade, embora curso e profissão também influam."
     }
   ],
   "ligacao": "Entender a desigualdade ajuda a ler a própria trajetória sem culpa e sem ilusão, e é tema frequente de redação no ENEM.",
@@ -79,7 +79,36 @@
     {
       "nivel": 4,
       "frente": "Que dado mostra que raça pesa por si?",
-      "verso": "Mesmo com renda e escolaridade iguais, pessoas negras ganham menos."
+      "verso": "Mesmo com ensino superior, pessoas negras ganham menos: R$ 33,00 por hora, contra R$ 46,10 dos brancos (IBGE, 2025)."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "IBGE, rendimento de todas as fontes em 2025",
+        "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/01a76679f450b86e5fff76c6887b0b2b.pdf"
+      },
+      {
+        "nome": "IstoÉ Dinheiro, os 10% mais ricos em 2025",
+        "url": "https://istoedinheiro.com.br/ibge-ricos-brasil"
+      },
+      {
+        "nome": "Agência Brasil, desigualdade por cor em 2025",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pretos-e-pardos-ocupam-apenas-307-dos-cargos-gerenciais-mostra-ibge"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Os números de renda estavam vagos e sem data.",
+        "depois": "Agora são os do IBGE para 2025.",
+        "fonte": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/01a76679f450b86e5fff76c6887b0b2b.pdf"
+      },
+      {
+        "antes": "Dizia que negros ganham menos “com renda igual”, o que não faz sentido.",
+        "depois": "A comparação certa é com a mesma escolaridade.",
+        "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pretos-e-pardos-ocupam-apenas-307-dos-cargos-gerenciais-mostra-ibge"
+      }
+    ]
+  }
 }

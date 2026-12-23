@@ -49,19 +49,66 @@
     "fonte": "Bourdieu e Passeron, A reprodução (1970); Bourdieu, “A escola conservadora” (1966)."
   },
   "criticas": [
-    { "quem": "Críticos do determinismo", "texto": "A teoria explica bem por que as coisas se repetem, mas mal por que mudam; os casos de mobilidade (como o do próprio Bourdieu) ficam como exceção pouco explicada." },
-    { "quem": "Bernard Lahire", "texto": "As pessoas não têm um habitus único e coerente: carregam disposições plurais, às vezes contraditórias, vindas de vários contextos." },
-    { "quem": "Pesquisas posteriores sobre gosto", "texto": "Hoje as elites tendem a ser “onívoras”, consumindo tanto cultura erudita quanto popular, o que complica a ideia de distinção por gosto." }
+    {
+      "quem": "Críticos do determinismo",
+      "texto": "A teoria explica bem por que as coisas se repetem, mas mal por que mudam; os casos de mobilidade (como o do próprio Bourdieu) ficam como exceção pouco explicada."
+    },
+    {
+      "quem": "Bernard Lahire",
+      "texto": "As pessoas não têm um habitus único e coerente: carregam disposições plurais, às vezes contraditórias, vindas de vários contextos."
+    },
+    {
+      "quem": "Pesquisas posteriores sobre gosto",
+      "texto": "Hoje as elites tendem a ser “onívoras”, consumindo tanto cultura erudita quanto popular, o que complica a ideia de distinção por gosto."
+    }
   ],
   "ligacao": "Bourdieu é central para o Rascunho: mostra por que o esforço individual não basta quando o jogo já começa com regras de outra classe. E a crítica de Lahire lembra que ninguém é só a sua origem.",
   "leia": "Bourdieu, “A escola conservadora”, em Escritos de educação (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é habitus?", "verso": "Disposições duráveis de pensar, sentir e agir incorporadas pela posição social, que funcionam como um sentido do jogo." },
-    { "nivel": 1, "frente": "Quais os quatro capitais em Bourdieu?", "verso": "Econômico, cultural, social e simbólico." },
-    { "nivel": 1, "frente": "O que é um campo?", "verso": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital." },
-    { "nivel": 1, "frente": "O que é violência simbólica?", "verso": "A imposição de significados e hierarquias que os dominados aceitam como legítimos sem perceber que são arbitrários." },
-    { "nivel": 1, "frente": "O que é capital cultural?", "verso": "Diplomas, conhecimentos e gostos legitimados que uma pessoa tem, muitas vezes herdados da família." },
-    { "nivel": 3, "frente": "Como a escola reproduz a desigualdade, segundo Bourdieu?", "verso": "Cobra uma cultura que as classes altas trazem de casa e trata a vantagem como mérito, legitimando a desigualdade." },
-    { "nivel": 4, "frente": "Qual a crítica de Bernard Lahire a Bourdieu?", "verso": "Ninguém tem um habitus único e coerente: carregamos disposições plurais e às vezes contraditórias." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é habitus?",
+      "verso": "Disposições duráveis de pensar, sentir e agir incorporadas pela posição social, que funcionam como um sentido do jogo."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os quatro capitais em Bourdieu?",
+      "verso": "Econômico, cultural, social e simbólico."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é um campo?",
+      "verso": "Um espaço social com regras próprias em que os agentes disputam um tipo de capital."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é violência simbólica?",
+      "verso": "A imposição de significados e hierarquias que os dominados aceitam como legítimos sem perceber que são arbitrários."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é capital cultural?",
+      "verso": "Diplomas, conhecimentos e gostos legitimados que uma pessoa tem, muitas vezes herdados da família."
+    },
+    {
+      "nivel": 3,
+      "frente": "Como a escola reproduz a desigualdade, segundo Bourdieu?",
+      "verso": "Cobra uma cultura que as classes altas trazem de casa e trata a vantagem como mérito, legitimando a desigualdade."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Bernard Lahire a Bourdieu?",
+      "verso": "Ninguém tem um habitus único e coerente: carregamos disposições plurais e às vezes contraditórias."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Bourdieu (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu"
+      }
+    ],
+    "correcoes": []
+  }
 }

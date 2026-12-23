@@ -49,19 +49,66 @@
     "fonte": "Durkheim, O suicídio (1897), introdução e livro II."
   },
   "criticas": [
-    { "quem": "Sociólogos interpretativos (Jack Douglas, 1967)", "texto": "As estatísticas oficiais de suicídio dependem de como médicos e famílias classificam as mortes, o que varia por religião e por estigma. Os dados não são “coisas” neutras." },
-    { "quem": "Max Weber e a sociologia compreensiva", "texto": "Explicar só por forças externas esquece o sentido que as pessoas dão às próprias ações." },
-    { "quem": "Críticos do funcionalismo", "texto": "Ao destacar coesão e ordem, Durkheim dá pouca atenção ao conflito, ao poder e à desigualdade." }
+    {
+      "quem": "Sociólogos interpretativos (Jack Douglas, 1967)",
+      "texto": "As estatísticas oficiais de suicídio dependem de como médicos e famílias classificam as mortes, o que varia por religião e por estigma. Os dados não são “coisas” neutras."
+    },
+    {
+      "quem": "Max Weber e a sociologia compreensiva",
+      "texto": "Explicar só por forças externas esquece o sentido que as pessoas dão às próprias ações."
+    },
+    {
+      "quem": "Críticos do funcionalismo",
+      "texto": "Ao destacar coesão e ordem, Durkheim dá pouca atenção ao conflito, ao poder e à desigualdade."
+    }
   ],
   "ligacao": "Durkheim ajuda o Rascunho a mostrar que sofrimentos vividos como pessoais têm padrões sociais. A anomia descreve bem a sensação de quem vê as regras do jogo (escola, emprego) mudarem sem aviso.",
   "leia": "Durkheim, As regras do método sociológico, capítulo 1 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Quais as três características do fato social?", "verso": "É exterior ao indivíduo, geral na sociedade e exerce coerção sobre ele." },
-    { "nivel": 1, "frente": "Qual a diferença entre solidariedade mecânica e orgânica?", "verso": "Mecânica: coesão pela semelhança (sociedades simples). Orgânica: coesão pela interdependência da divisão do trabalho (modernas)." },
-    { "nivel": 1, "frente": "O que é anomia?", "verso": "Falta ou enfraquecimento das normas que regulam desejos e condutas, comum em mudanças rápidas." },
-    { "nivel": 1, "frente": "O que é consciência coletiva?", "verso": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade." },
-    { "nivel": 1, "frente": "Quais os quatro tipos de suicídio de Durkheim?", "verso": "Egoísta (pouca integração), altruísta (integração demais), anômico (pouca regulação) e fatalista (regulação demais)." },
-    { "nivel": 3, "frente": "Por que Durkheim diz que o suicídio é um fato social?", "verso": "As taxas são estáveis e variam regularmente entre grupos conforme integração e regulação, o que causas individuais não explicam." },
-    { "nivel": 4, "frente": "Qual a crítica às estatísticas de O suicídio?", "verso": "Os números dependem de como médicos e famílias classificam as mortes, o que varia com a religião e o estigma." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Quais as três características do fato social?",
+      "verso": "É exterior ao indivíduo, geral na sociedade e exerce coerção sobre ele."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre solidariedade mecânica e orgânica?",
+      "verso": "Mecânica: coesão pela semelhança (sociedades simples). Orgânica: coesão pela interdependência da divisão do trabalho (modernas)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é anomia?",
+      "verso": "Falta ou enfraquecimento das normas que regulam desejos e condutas, comum em mudanças rápidas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é consciência coletiva?",
+      "verso": "O conjunto de crenças e sentimentos comuns à média dos membros de uma sociedade."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os quatro tipos de suicídio de Durkheim?",
+      "verso": "Egoísta (pouca integração), altruísta (integração demais), anômico (pouca regulação) e fatalista (regulação demais)."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que Durkheim diz que o suicídio é um fato social?",
+      "verso": "As taxas são estáveis e variam regularmente entre grupos conforme integração e regulação, o que causas individuais não explicam."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica às estatísticas de O suicídio?",
+      "verso": "Os números dependem de como médicos e famílias classificam as mortes, o que varia com a religião e o estigma."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Durkheim (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim"
+      }
+    ],
+    "correcoes": []
+  }
 }

@@ -81,5 +81,19 @@
       "frente": "Qual a ordem dos direitos no Brasil, segundo José Murilo?",
       "verso": "Sociais primeiro (Vargas), antes de direitos políticos e civis estáveis."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, T. H. Marshall (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/T._H._Marshall"
+      },
+      {
+        "nome": "Jus, a ordem dos direitos no Brasil",
+        "url": "https://jus.com.br/artigos/64742/direitos-civis-politicos-e-sociais-no-brasil-uma-inversao-logica"
+      }
+    ],
+    "correcoes": []
+  }
 }

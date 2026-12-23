@@ -7,7 +7,7 @@
   "contexto": [
     "Charles Wright Mills nasceu em Waco, no Texas, filho de um corretor de seguros. Estudou na Universidade do Texas e fez doutorado em Wisconsin. Andava de moto, construiu a própria casa e brigou com boa parte da sociologia americana do seu tempo.",
     "Foi professor na Universidade Columbia, em Nova York, no auge da Guerra Fria e do macarthismo. Escreveu A nova classe média (White Collar, 1951), sobre os trabalhadores de escritório, A elite do poder (1956), sobre a ligação entre grandes empresas, militares e governo, e A imaginação sociológica (1959).",
-    "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba depois da revolução e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
+    "Criticava tanto a “grande teoria” abstrata quanto as pesquisas cheias de números e sem pergunta relevante. Visitou Cuba em 1960, depois da revolução, e escreveu a favor dela. Morreu de ataque cardíaco aos 45 anos."
   ],
   "pergunta": "Quando um problema é só meu, e quando ele é de muita gente ao mesmo tempo?",
   "conceitos": [
@@ -44,17 +44,66 @@
     "fonte": "Mills, A imaginação sociológica (1959), capítulo 1, “A promessa”."
   },
   "criticas": [
-    { "quem": "Sociólogos funcionalistas (Talcott Parsons e seguidores)", "texto": "A tese da elite do poder simplificaria demais: o poder nos EUA estaria mais disperso entre grupos que competem entre si (visão pluralista, de Robert Dahl)." },
-    { "quem": "Pesquisadores empíricos", "texto": "A crítica de Mills aos estudos quantitativos foi injusta: dados bem coletados são indispensáveis para testar as grandes afirmações." },
-    { "quem": "Leitores atentos ao risco oposto", "texto": "Tudo virar “estrutura” pode apagar a responsabilidade e a escolha individual." }
+    {
+      "quem": "Sociólogos funcionalistas (Talcott Parsons e seguidores)",
+      "texto": "A tese da elite do poder simplificaria demais: o poder nos EUA estaria mais disperso entre grupos que competem entre si (visão pluralista, de Robert Dahl)."
+    },
+    {
+      "quem": "Pesquisadores empíricos",
+      "texto": "A crítica de Mills aos estudos quantitativos foi injusta: dados bem coletados são indispensáveis para testar as grandes afirmações."
+    },
+    {
+      "quem": "Leitores atentos ao risco oposto",
+      "texto": "Tudo virar “estrutura” pode apagar a responsabilidade e a escolha individual."
+    }
   ],
   "ligacao": "Mills é quase a tese do Rascunho dita com outras palavras: o Rascunho é individual, mas as condições em que ele é construído não são. É o primeiro livro da escada de Sociologia.",
   "leia": "Mills, A imaginação sociológica, capítulo 1 (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é imaginação sociológica?", "verso": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade." },
-    { "nivel": 1, "frente": "Qual a diferença entre inquietação pessoal e questão pública?", "verso": "A inquietação acontece no mundo imediato de alguém; a questão pública envolve instituições e estruturas." },
-    { "nivel": 1, "frente": "Qual o exemplo de Mills sobre o desemprego?", "verso": "Um desempregado é problema dele; 15 milhões de desempregados são uma questão da estrutura." },
-    { "nivel": 1, "frente": "O que é a elite do poder?", "verso": "O pequeno círculo que concentra as grandes decisões, circulando entre grandes empresas, forças armadas e governo." },
-    { "nivel": 4, "frente": "Qual a crítica pluralista à elite do poder?", "verso": "O poder estaria mais disperso entre grupos que competem entre si (Robert Dahl)." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é imaginação sociológica?",
+      "verso": "A capacidade de ligar a própria biografia à história e à estrutura da sociedade."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre inquietação pessoal e questão pública?",
+      "verso": "A inquietação acontece no mundo imediato de alguém; a questão pública envolve instituições e estruturas."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o exemplo de Mills sobre o desemprego?",
+      "verso": "Um desempregado é problema dele; 15 milhões de desempregados são uma questão da estrutura."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a elite do poder?",
+      "verso": "O pequeno círculo que concentra as grandes decisões, circulando entre grandes empresas, forças armadas e governo."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica pluralista à elite do poder?",
+      "verso": "O poder estaria mais disperso entre grupos que competem entre si (Robert Dahl)."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Mills (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/C._Wright_Mills"
+      },
+      {
+        "nome": "The Nation, artigo sobre Mills (em inglês)",
+        "url": "https://www.thenation.com/article/archive/c-wright-mills-his-time/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Não dizia quando ele foi a Cuba.",
+        "depois": "Foi em agosto de 1960, por 16 dias.",
+        "fonte": "https://en.wikipedia.org/wiki/C._Wright_Mills"
+      }
+    ]
+  }
 }

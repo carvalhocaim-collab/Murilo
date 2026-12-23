@@ -6,7 +6,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Formou-se em História e Filosofia e foi professora universitária.",
+    "Lélia Gonzalez nasceu em Belo Horizonte em 1935, filha de um ferroviário negro e de uma empregada doméstica indígena, a penúltima de 18 irmãos. Mudou-se ainda criança para o Rio de Janeiro, formou-se em História e Geografia e depois em Filosofia, e foi professora universitária.",
     "Foi uma das fundadoras do Movimento Negro Unificado (1978) e atuou na redemocratização. Criticou o mito da democracia racial, a ideia de que no Brasil não há racismo porque houve mistura.",
     "Criou o conceito de amefricanidade, para pensar a formação cultural das Américas a partir das heranças africanas e indígenas, e analisou como racismo e sexismo se combinam na vida das mulheres negras."
   ],
@@ -81,5 +81,25 @@
       "frente": "Por que a mistura não prova igualdade?",
       "verso": "Porque a cor ainda prevê diferenças de renda, educação e violência."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Lélia Gonzalez",
+        "url": "https://pt.wikipedia.org/wiki/L%C3%A9lia_Gonzalez"
+      },
+      {
+        "nome": "Prefeitura de Belo Horizonte, Lélia Gonzalez",
+        "url": "https://prefeitura.pbh.gov.br/cultura/ric/personalidades-negras/lelia-gonzalez"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Faltava Geografia na formação dela.",
+        "depois": "Ela se formou em História e Geografia e depois em Filosofia.",
+        "fonte": "https://prefeitura.pbh.gov.br/cultura/ric/personalidades-negras/lelia-gonzalez"
+      }
+    ]
+  }
 }

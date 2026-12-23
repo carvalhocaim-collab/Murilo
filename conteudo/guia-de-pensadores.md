@@ -170,13 +170,13 @@ Sérgio Buarque de Holanda (1902–1982) Historiador e crítico paulista, viveu 
 ## 4. Sociologia
 De todas as áreas, a sociologia é a mais próxima da tese do Rascunho de que “o Rascunho é individual, mas as condições em que ele é construído não são”. O primeiro livro da escada, de C. Wright Mills, diz quase isso com outras palavras.
 ### Pensadores de referência
-Karl Marx (1818–1883) Nasceu em Trier, na Prússia, filho de um advogado de família judia convertida. Expulso da Alemanha, da França e da Bélgica por seus escritos, viveu de 1849 até a morte em Londres, muitas vezes na miséria e sustentado pelo amigo Friedrich Engels. Três de seus filhos morreram ainda crianças.
+Karl Marx (1818–1883) Nasceu em Trier, na Prússia, filho de um advogado de família judia convertida. Expulso da Alemanha, da França e da Bélgica por seus escritos, viveu de 1849 até a morte em Londres, muitas vezes na miséria e sustentado pelo amigo Friedrich Engels. Dos sete filhos, só três chegaram à idade adulta.
 - Ideia central: as relações de produção moldam a sociedade; o trabalhador é alienado do que produz.
 - Ligação com o Rascunho: o tempo confiscado pelo trabalho é um tema marxista por excelência. Ele reaparece na seção de Economia.
 Émile Durkheim (1858–1917) Filho e neto de rabinos, rompeu com a religião e fez da sociologia uma disciplina universitária na França. Seu filho André morreu na Primeira Guerra, e Durkheim morreu dois anos depois, abalado pela perda.
 - Ideia central: existem “fatos sociais” que pressionam o indivíduo de fora. Até o suicídio, o ato mais íntimo, varia conforme a integração social e a “anomia”.
 - Ligação com o Rascunho: a Erosão Existencial e a lama que entra no indivíduo.
-Max Weber (1864–1920) Jurista e economista alemão. Em 1897 brigou com o pai, que morreu semanas depois, e Weber entrou numa crise nervosa que o afastou do ensino por anos. Voltou com A ética protestante e morreu em 1920, de pneumonia ligada à gripe espanhola.
+Max Weber (1864–1920) Jurista e economista alemão. Em 1897 brigou com o pai, que morreu dois meses depois, e Weber entrou numa crise nervosa que o afastou do ensino por anos. Voltou com A ética protestante e morreu em 1920, de pneumonia ligada à gripe espanhola.
 - Ideia central: ideias e crenças também mudam a economia; a modernidade é um “desencantamento do mundo” e uma “jaula de aço” de racionalidade.
 - Ligação com o Rascunho: os bezerros de ouro, e a diferença entre o que motiva a ação e o que ela produz.
 C. Wright Mills (1916–1962) Texano, andava de moto, construiu a própria casa e brigou com metade da sociologia americana de seu tempo. Morreu de ataque cardíaco aos 45 anos.
