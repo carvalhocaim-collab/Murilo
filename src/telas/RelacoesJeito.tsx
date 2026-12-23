@@ -163,7 +163,7 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
           {noAndroid() ? 'Trazer áudio ou arquivo' : 'Trazer arquivo de texto'}
           <input ref={arquivo} type="file" className="escondido" disabled={!!ocupado} accept={noAndroid() ? 'audio/*,.opus,.ogg,text/plain' : 'text/plain'} onChange={(e) => e.target.files?.[0] && trazer(e.target.files[0])} />
         </label>
-        {ia && <button type="button" className="botao-secundario" disabled={exemplos.length < 3 || !!ocupado} onClick={lerComIA}>{exemplos.length < 3 ? 'Guarde 3 mensagens para a IA ler' : j?.leitura ? 'Ler de novo com a IA' : 'Ler com a IA'}</button>}
+        {ia && <button type="button" className="botao-secundario" disabled={exemplos.length < 3 || !!ocupado} onClick={lerComIA}>{exemplos.length < 3 ? 'Guarde 3 mensagens para a IA ler' : j?.leitura ? `Ler de novo ${ia.deFora ? 'no Claude' : 'com a IA'}` : ia.deFora ? 'Ler no Claude' : 'Ler com a IA'}</button>}
       </div>
       {ocupado && <p className="coruja-pensando" role="status">{ocupado}</p>}
       {erro && <p className="nota-lateral" role="alert">{erro}</p>}
