@@ -21,7 +21,7 @@ import {
 import type { Pessoa } from '../dados/relacoes';
 import { usePessoas } from './Relacoes';
 import { salvarArquivo } from '../dados/arquivo';
-import { avisos, noAndroid, type EstadoAvisos } from '../dados/nativo';
+import { noAndroid } from '../dados/nativo';
 import { TextoCoruja } from './CorujaTela';
 
 type Fala = { papel: 'eu' | 'coruja'; texto: string; acoes?: Acao[]; consultou?: string[] };
@@ -216,7 +216,7 @@ export function Assistente() {
         </div>
       </header>
 
-      <AvisosWhatsApp />
+      <MensagensWhatsApp />
 
       {ia === undefined && <p className="coruja-pensando" role="status">Procurando a IA…</p>}
       {ia === null && (
@@ -294,57 +294,20 @@ export function Assistente() {
   );
 }
 
-/** Ligar os avisos do WhatsApp (só no app Android). No navegador, explica como funciona. */
-function AvisosWhatsApp() {
-  const android = noAndroid();
-  const [e, setE] = useState<EstadoAvisos | null>(null);
-  const [erro, setErro] = useState('');
-  useEffect(() => {
-    if (!android) return;
-    const ler = () => avisos.estado().then(setE).catch(() => setErro('Esta versão do app ainda não tem os avisos.'));
-    ler();
-    // volta das configurações do Android: confere de novo
-    const f = () => { if (document.visibilityState === 'visible') ler(); };
-    document.addEventListener('visibilitychange', f);
-    return () => document.removeEventListener('visibilitychange', f);
-  }, [android]);
-
-  if (!android) {
-    return (
-      <details className="perguntas avisos-whatsapp">
-        <summary>Avisos do WhatsApp (no app Android)</summary>
-        <p className="aviso-pequeno">
-          No app Android do Rascunho, a Coruja pode ler as notificações do WhatsApp. Quando chega mensagem de alguém que tem ficha em Relações, ela mostra um aviso;
-          tocar abre Responder com a Coruja já com a mensagem. Ela nunca responde sozinha. No navegador, use Compartilhar ou cole a mensagem.
-        </p>
-      </details>
-    );
-  }
-  if (erro) return <p className="aviso-pequeno">{erro}</p>;
-  if (!e) return null;
-  const pronto = e.podeLer && e.ligado;
+/** Como levar uma mensagem do WhatsApp para a Coruja. */
+function MensagensWhatsApp() {
   return (
-    <section className="painel avisos-whatsapp" aria-labelledby="t-avisos">
-      <h2 id="t-avisos" className="sobretitulo">Avisos do WhatsApp {pronto ? '· ligados' : ''}</h2>
+    <details className="perguntas avisos-whatsapp">
+      <summary>Mensagens do WhatsApp</summary>
       <p className="aviso-pequeno">
-        Quando chegar mensagem de alguém com ficha, a Coruja avisa; tocar no aviso abre as sugestões de resposta. Ela só lê as notificações do WhatsApp,
-        só de quem tem ficha, e não guarda nem responde nada sozinha.
+        {noAndroid()
+          ? 'Copie a mensagem no WhatsApp e cole em Responder com a Coruja. Se o WhatsApp mostrar Compartilhar, escolha Centro de Estudos: a tela abre já com a mensagem.'
+          : 'Copie a mensagem e cole em Responder com a Coruja. No celular, com o app instalado, dá para usar Compartilhar no WhatsApp.'}
       </p>
-      {!e.podeLer ? (
-        <>
-          <p>1. Permita que o Rascunho leia as notificações. Na tela que abrir, toque em <strong>Centro de Estudos</strong> e em Permitir.</p>
-          <button type="button" className="botao" onClick={() => avisos.abrirPermissao()}>Abrir permissão do Android</button>
-        </>
-      ) : (
-        <div className="coruja-acoes">
-          <label className="interruptor-voz">
-            <input type="checkbox" checked={e.ligado} onChange={async (x) => setE(await avisos.ligar(x.target.checked))} />
-            Avisar quando chegar mensagem de alguém com ficha
-          </label>
-          {e.ligado && !e.podeAvisar && <p className="aviso-pequeno">Falta permitir que o app mostre avisos (Configurações do Android → Apps → Centro de Estudos → Notificações).</p>}
-          <button type="button" className="link-botao" onClick={() => avisos.abrirPermissao()}>Tirar a permissão</button>
-        </div>
-      )}
-    </section>
+      <p className="aviso-pequeno">
+        Os avisos automáticos, quando chegava mensagem de alguém com ficha, não estão disponíveis nesta versão. Para ter esses avisos, o app
+        precisaria ler as notificações do celular, e o Google Play Protect bloqueia a instalação de apps baixados da internet que pedem isso.
+      </p>
+    </details>
   );
 }

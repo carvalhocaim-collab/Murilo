@@ -1,6 +1,6 @@
 name: App Android
 
-# Gera o APK do Rascunho (com os avisos do WhatsApp) a cada mudança.
+# Gera o APK do Rascunho a cada mudança.
 # A assinatura fixa vem do segredo ANDROID_ASSINATURA, no formato senha:arquivo-em-base64.
 # Na main, publica o APK em Releases → "android", para baixar direto no celular.
 
@@ -60,6 +60,12 @@ jobs:
           "$ferramentas/apksigner" verify --print-certs rascunho.apk | tee certificado.txt
           grep -q "CN=Rascunho" certificado.txt
           "$ferramentas/aapt2" dump badging rascunho.apk | grep "versionCode='$VITE_VERSAO_ANDROID'"
+          # Com uma destas permissões, o Play Protect bloqueia a instalação de um APK baixado da internet.
+          "$ferramentas/aapt2" dump xmltree --file AndroidManifest.xml rascunho.apk > manifesto.txt
+          if grep -E "BIND_NOTIFICATION_LISTENER_SERVICE|BIND_ACCESSIBILITY_SERVICE|(READ|RECEIVE)_SMS" manifesto.txt; then
+            echo "::error::O APK pede uma permissão que o Play Protect bloqueia."
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: rascunho-apk

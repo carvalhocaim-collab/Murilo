@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Coruja do app, em branco, para a barra de avisos -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"
-        android:fillColor="#00000000"
-        android:pathData="M5,5l3,3h8l3,-3v9a7,7 0,0 1,-14 0zM9.5,12.5h0.01M14.5,12.5h0.01M11,16l1,1.5 1,-1.5" />
-</vector>
