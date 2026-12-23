@@ -132,3 +132,54 @@ describe('aula do dia', () => {
     expect(impar.at(-1)?.href).toContain('/missoes/cafe');
   });
 });
+
+import { ETAPAS, LICOES, PRONUNCIA, TEXTOS, frasesDe } from '../src/dados/linguas';
+
+describe('fase 2: mais inglês e russo', () => {
+  it('tem 6 etapas no inglês e 5 no russo, e toda etapa depois do alfabeto tem lições', () => {
+    expect(ETAPAS.en).toHaveLength(6);
+    expect(ETAPAS.ru).toHaveLength(5);
+    for (const l of ['en', 'ru'] as const) {
+      for (const e of ETAPAS[l].filter((x) => !(l === 'ru' && x.numero === 1))) {
+        expect(LICOES.some((x) => x.lingua === l && x.etapa === e.numero), `${l} ${e.numero}`).toBe(true);
+      }
+      for (let i = 1; i < ETAPAS[l].length; i++) expect(ETAPAS[l][i].horas).toBeGreaterThan(ETAPAS[l][i - 1].horas);
+    }
+    expect(PRONUNCIA.every((t) => ETAPAS[t.lingua].some((e) => e.numero === t.etapa))).toBe(true);
+  });
+
+  it('as lições vêm em ordem de etapa e não repetem id', () => {
+    for (const l of ['en', 'ru'] as const) {
+      const ls = LICOES.filter((x) => x.lingua === l);
+      expect(new Set(ls.map((x) => x.id)).size).toBe(ls.length);
+      expect(ls.map((x) => x.etapa)).toEqual([...ls.map((x) => x.etapa)].sort((a, b) => a - b));
+    }
+    expect(LICOES.filter((x) => x.lingua === 'en').length).toBeGreaterThanOrEqual(29);
+    expect(LICOES.filter((x) => x.lingua === 'ru').length).toBeGreaterThanOrEqual(19);
+  });
+
+  it('textos: ids únicos, tradução para cada parágrafo e acento de tônica no russo', () => {
+    expect(new Set(TEXTOS.map((t) => t.id)).size).toBe(TEXTOS.length);
+    for (const t of TEXTOS) {
+      expect(t.traducao.length, t.id).toBe(t.paragrafos.length);
+      if (t.lingua === 'ru') {
+        for (const p of t.paragrafos) {
+          const longas = p.split(/[\s,.!?—«»]+/).filter((w) => [...w].filter((c) => 'аеиоуыэюяё'.includes(c.toLowerCase())).length > 1);
+          for (const w of longas) expect(w, `${t.id}: ${w}`).toMatch(/\u0301|ё/i);
+        }
+      }
+    }
+    expect(TEXTOS.filter((t) => t.lingua === 'ru').length).toBeGreaterThanOrEqual(10);
+  });
+
+  it('as palavras novas têm ids únicos e o russo marca a tônica', () => {
+    for (const l of ['en', 'ru'] as const) {
+      const fs = frasesDe(l);
+      expect(new Set(fs.map((f) => f.id)).size).toBe(fs.length);
+    }
+    for (const f of frasesDe('ru').filter((x) => x.id.startsWith('v-'))) {
+      const longas = f.alvo.split(/[\s,.!?]+/).filter((w) => [...w].filter((c) => 'аеиоуыэюяё'.includes(c.toLowerCase())).length > 1);
+      for (const w of longas) expect(w, f.id).toMatch(/\u0301|ё/i);
+    }
+  });
+});

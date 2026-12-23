@@ -4,6 +4,7 @@
 // No russo, o acento agudo (´) marca a sílaba tônica; ele não aparece em textos russos comuns.
 
 import { TEXTOS_INGLES } from './textosIngles';
+import { TEXTOS_NOVOS } from './textosNovos';
 
 export type IdLingua = 'en' | 'ru';
 
@@ -108,6 +109,46 @@ export const FRASES_EN: Frase[] = [
   { id: 'concordo', grupo: 'Para pensar e debater', pt: 'Eu concordo. / Eu não concordo.', alvo: "I agree. / I don't agree.", soa: 'ai a-grí / ai dont a-grí' },
   { id: 'exemplo', grupo: 'Para pensar e debater', pt: 'Por exemplo...', alvo: 'For example...', soa: 'fór ig-zém-pou' },
   { id: 'filosofia', grupo: 'Para pensar e debater', pt: 'Filosofia é o amor à sabedoria.', alvo: 'Philosophy is the love of wisdom.', soa: 'fi-ló-so-fi iz de lâv ov uíz-dom' },
+  { id: 'v-numbers', grupo: 'Mais palavras do dia a dia', pt: 'um, dois, três, dez', alvo: 'one, two, three, ten', soa: 'uân, tu, thri, tén' },
+  { id: 'v-teen-ty', grupo: 'Mais palavras do dia a dia', pt: 'treze e trinta', alvo: 'thirteen and thirty', soa: 'thâr-TIN énd THÂR-ri', nota: 'Em 13 a força vai no fim; em 30, no começo.' },
+  { id: 'v-hundred', grupo: 'Mais palavras do dia a dia', pt: 'cem, mil', alvo: 'a hundred, a thousand', soa: 'â RÂN-dred, â THAU-zând' },
+  { id: 'v-days', grupo: 'Mais palavras do dia a dia', pt: 'segunda, sexta, domingo', alvo: 'Monday, Friday, Sunday', soa: 'MÂN-dei, FRAI-dei, SÂN-dei' },
+  { id: 'v-today', grupo: 'Mais palavras do dia a dia', pt: 'hoje, amanhã, ontem', alvo: 'today, tomorrow, yesterday', soa: 'tu-DEI, tu-MÓ-rou, IÉS-târ-dei' },
+  { id: 'v-morning', grupo: 'Mais palavras do dia a dia', pt: 'de manhã, à tarde, à noite', alvo: 'in the morning, in the afternoon, at night', soa: 'in dâ MÓR-nin, in dâ af-târ-NUN, ét nait' },
+  { id: 'v-time', grupo: 'Mais palavras do dia a dia', pt: 'Que horas são?', alvo: 'What time is it?', soa: 'uót taim iz it' },
+  { id: 'v-want', grupo: 'Mais palavras do dia a dia', pt: 'Eu quero um café.', alvo: 'I want a coffee.', soa: 'ai uónt â CÓ-fi' },
+  { id: 'v-like', grupo: 'Mais palavras do dia a dia', pt: 'Eu gosto de ler.', alvo: 'I like reading.', soa: 'ai laik RI-din' },
+  { id: 'v-know', grupo: 'Mais palavras do dia a dia', pt: 'Eu não sei.', alvo: 'I don\'t know.', soa: 'ai dount nou', nota: 'O k de know não se pronuncia.' },
+  { id: 'v-understand', grupo: 'Mais palavras do dia a dia', pt: 'Eu não entendi.', alvo: 'I didn\'t understand.', soa: 'ai DI-dânt ân-dâr-STÉND' },
+  { id: 'v-repeat', grupo: 'Mais palavras do dia a dia', pt: 'Pode repetir, por favor?', alvo: 'Can you repeat that, please?', soa: 'kén iu ri-PIT dét, pliz' },
+  { id: 'v-slowly', grupo: 'Mais palavras do dia a dia', pt: 'Mais devagar, por favor.', alvo: 'More slowly, please.', soa: 'mór SLOU-li, pliz' },
+  { id: 'v-mean', grupo: 'Mais palavras do dia a dia', pt: 'O que significa isso?', alvo: 'What does it mean?', soa: 'uót dâz it min' },
+  { id: 'v-help', grupo: 'Mais palavras do dia a dia', pt: 'Você pode me ajudar?', alvo: 'Can you help me?', soa: 'kén iu rélp mi' },
+  { id: 'v-eat-drink', grupo: 'Mais palavras do dia a dia', pt: 'comer e beber', alvo: 'eat and drink', soa: 'it énd drink' },
+  { id: 'v-sleep', grupo: 'Mais palavras do dia a dia', pt: 'Eu durmo às onze.', alvo: 'I sleep at eleven.', soa: 'ai slip ét i-LÉ-vân' },
+  { id: 'v-buy-pay', grupo: 'Mais palavras do dia a dia', pt: 'comprar e pagar', alvo: 'buy and pay', soa: 'bai énd pei' },
+  { id: 'v-open-close', grupo: 'Mais palavras do dia a dia', pt: 'abrir e fechar', alvo: 'open and close', soa: 'OU-pân énd clouz' },
+  { id: 'v-start-finish', grupo: 'Mais palavras do dia a dia', pt: 'começar e terminar', alvo: 'start and finish', soa: 'start énd FI-nish' },
+  { id: 'v-live', grupo: 'Mais palavras do dia a dia', pt: 'Eu moro no Brasil.', alvo: 'I live in Brazil.', soa: 'ai liv in brâ-ZIL' },
+  { id: 'v-house', grupo: 'Mais palavras do dia a dia', pt: 'casa, quarto, cozinha', alvo: 'house, bedroom, kitchen', soa: 'raus, BÉD-rum, KI-tchân' },
+  { id: 'v-city', grupo: 'Mais palavras do dia a dia', pt: 'cidade, rua, loja', alvo: 'city, street, shop', soa: 'SI-ri, strit, shóp' },
+  { id: 'v-money', grupo: 'Mais palavras do dia a dia', pt: 'dinheiro, preço, barato, caro', alvo: 'money, price, cheap, expensive', soa: 'MÂ-ni, prais, tchip, iks-PÉN-siv' },
+  { id: 'v-friend', grupo: 'Mais palavras do dia a dia', pt: 'amigo, família, filho', alvo: 'friend, family, child', soa: 'frénd, FÉ-mi-li, tchaild' },
+  { id: 'v-happy-sad', grupo: 'Mais palavras do dia a dia', pt: 'feliz, triste, cansado', alvo: 'happy, sad, tired', soa: 'RÉ-pi, séd, TAI-ârd' },
+  { id: 'v-easy-hard', grupo: 'Mais palavras do dia a dia', pt: 'fácil, difícil', alvo: 'easy, difficult', soa: 'I-zi, DI-fi-cult' },
+  { id: 'v-hot-cold', grupo: 'Mais palavras do dia a dia', pt: 'quente, frio', alvo: 'hot, cold', soa: 'hót, could' },
+  { id: 'v-early-late', grupo: 'Mais palavras do dia a dia', pt: 'cedo, tarde', alvo: 'early, late', soa: 'ÂR-li, leit' },
+  { id: 'v-right-wrong', grupo: 'Mais palavras do dia a dia', pt: 'certo, errado', alvo: 'right, wrong', soa: 'rait, róng', nota: 'O w de wrong não se pronuncia.' },
+  { id: 'v-same-different', grupo: 'Mais palavras do dia a dia', pt: 'igual, diferente', alvo: 'the same, different', soa: 'dâ seim, DI-frânt' },
+  { id: 'v-because', grupo: 'Mais palavras do dia a dia', pt: 'porque', alvo: 'because', soa: 'bi-CÓZ' },
+  { id: 'v-maybe', grupo: 'Mais palavras do dia a dia', pt: 'talvez', alvo: 'maybe', soa: 'MEI-bi' },
+  { id: 'v-really', grupo: 'Mais palavras do dia a dia', pt: 'Sério? / de verdade', alvo: 'Really?', soa: 'RI-li' },
+  { id: 'v-together', grupo: 'Mais palavras do dia a dia', pt: 'juntos, sozinho', alvo: 'together, alone', soa: 'tu-GUÉ-dhâr, â-LOUN' },
+  { id: 'v-question-answer', grupo: 'Mais palavras do dia a dia', pt: 'pergunta e resposta', alvo: 'question and answer', soa: 'KUÉS-tchân énd ÉN-sâr' },
+  { id: 'v-idea', grupo: 'Mais palavras do dia a dia', pt: 'Boa ideia!', alvo: 'Good idea!', soa: 'gud ai-DI-â' },
+  { id: 'v-problem', grupo: 'Mais palavras do dia a dia', pt: 'Sem problema.', alvo: 'No problem.', soa: 'nou PRÓ-blâm' },
+  { id: 'v-of-course', grupo: 'Mais palavras do dia a dia', pt: 'Claro!', alvo: 'Of course!', soa: 'âv cors' },
+  { id: 'v-see-you', grupo: 'Mais palavras do dia a dia', pt: 'Até mais!', alvo: 'See you later!', soa: 'si iu LEI-târ' },
 ];
 
 export const FRASES_RU: Frase[] = [
@@ -183,6 +224,31 @@ export const FRASES_RU: Frase[] = [
   { id: 'filosofiya', grupo: 'Dia a dia', pt: 'Eu gosto de filosofia.', alvo: 'Мне нра́вится филосо́фия.', soa: 'mnie NRÁ-vit-sa fi-la-SÓ-fi-ia' },
   { id: 'skolko', grupo: 'Dia a dia', pt: 'Quanto custa?', alvo: 'Ско́лько сто́ит?', soa: 'SKÓL-ka STÓ-it' },
   { id: 'chisla', grupo: 'Dia a dia', pt: 'um, dois, três', alvo: 'оди́н, два, три', soa: 'a-DÍN, dva, tri' },
+  { id: 'v-chisla', grupo: 'Mais palavras do dia a dia', pt: 'um, dois, três', alvo: 'оди́н, два, три', soa: 'a-DIN, dva, tri' },
+  { id: 'v-desyat', grupo: 'Mais palavras do dia a dia', pt: 'cinco, dez', alvo: 'пять, де́сять', soa: 'piat, DIÉ-siat' },
+  { id: 'v-sto', grupo: 'Mais palavras do dia a dia', pt: 'cem, mil', alvo: 'сто, ты́сяча', soa: 'sto, TÝ-sia-tcha' },
+  { id: 'v-dni', grupo: 'Mais palavras do dia a dia', pt: 'segunda, sábado, domingo', alvo: 'понеде́льник, суббо́та, воскресе́нье', soa: 'pa-nie-DIÉL-nik, su-BÓ-ta, vas-krie-SIÉ-nie' },
+  { id: 'v-zavtra', grupo: 'Mais palavras do dia a dia', pt: 'hoje, amanhã, ontem', alvo: 'сего́дня, за́втра, вчера́', soa: 'sie-VÓ-dnia, ZÁF-tra, ftchie-RÁ', nota: 'Em сего́дня, o г soa como "v".' },
+  { id: 'v-utrom', grupo: 'Mais palavras do dia a dia', pt: 'de manhã, à noite', alvo: 'у́тром, ве́чером', soa: 'U-tram, VIÉ-tchie-ram' },
+  { id: 'v-kotoryy-chas', grupo: 'Mais palavras do dia a dia', pt: 'Que horas são?', alvo: 'Кото́рый час?', soa: 'ka-TÓ-rii tchas' },
+  { id: 'v-ne-ponimayu', grupo: 'Mais palavras do dia a dia', pt: 'Eu não entendo.', alvo: 'Я не понима́ю.', soa: 'ia nie pa-ni-MÁ-iu' },
+  { id: 'v-povtorite', grupo: 'Mais palavras do dia a dia', pt: 'Repita, por favor.', alvo: 'Повтори́те, пожа́луйста.', soa: 'paf-ta-RÍ-tie, pa-JÁ-lus-ta' },
+  { id: 'v-medlennee', grupo: 'Mais palavras do dia a dia', pt: 'Mais devagar, por favor.', alvo: 'Ме́дленнее, пожа́луйста.', soa: 'MIÉD-lie-nie-ie, pa-JÁ-lus-ta' },
+  { id: 'v-chto-znachit', grupo: 'Mais palavras do dia a dia', pt: 'O que significa?', alvo: 'Что зна́чит?', soa: 'chto ZNÁ-tchit' },
+  { id: 'v-lyublyu', grupo: 'Mais palavras do dia a dia', pt: 'Eu amo, eu gosto', alvo: 'Я люблю́', soa: 'ia liu-BLIÚ' },
+  { id: 'v-znayu', grupo: 'Mais palavras do dia a dia', pt: 'Eu sei, eu não sei', alvo: 'Я зна́ю, я не зна́ю', soa: 'ia ZNÁ-iu, ia nie ZNÁ-iu' },
+  { id: 'v-zhivu', grupo: 'Mais palavras do dia a dia', pt: 'Eu moro no Brasil.', alvo: 'Я живу́ в Брази́лии.', soa: 'ia ji-VU v bra-ZÍ-li-i' },
+  { id: 'v-dom', grupo: 'Mais palavras do dia a dia', pt: 'casa, quarto, cozinha', alvo: 'дом, ко́мната, ку́хня', soa: 'dom, KÓM-na-ta, KÚKH-nia' },
+  { id: 'v-gorod', grupo: 'Mais palavras do dia a dia', pt: 'cidade, rua, loja', alvo: 'го́род, у́лица, магази́н', soa: 'GÓ-rat, U-li-tsa, ma-ga-ZÍN' },
+  { id: 'v-dengi', grupo: 'Mais palavras do dia a dia', pt: 'dinheiro, caro, barato', alvo: 'де́ньги, до́рого, дёшево', soa: 'DIÉN-gui, DÓ-ra-ga, DIÓ-shi-va' },
+  { id: 'v-drug', grupo: 'Mais palavras do dia a dia', pt: 'amigo, família, filho', alvo: 'друг, семья́, сын', soa: 'druk, siem-IÁ, syn' },
+  { id: 'v-khorosho', grupo: 'Mais palavras do dia a dia', pt: 'bem, mal', alvo: 'хорошо́, пло́хо', soa: 'kha-ra-SHÓ, PLÓ-kha' },
+  { id: 'v-kholodno', grupo: 'Mais palavras do dia a dia', pt: 'Está frio. Está calor.', alvo: 'Хо́лодно. Жа́рко.', soa: 'KHÓ-lad-na. JÁR-ka' },
+  { id: 'v-legko', grupo: 'Mais palavras do dia a dia', pt: 'fácil, difícil', alvo: 'легко́, тру́дно', soa: 'liekh-KÓ, TRÚD-na', nota: 'Em легко́, o г soa como "kh".' },
+  { id: 'v-potomu-chto', grupo: 'Mais palavras do dia a dia', pt: 'porque', alvo: 'потому́ что', soa: 'pa-ta-MU chta' },
+  { id: 'v-mozhet-byt', grupo: 'Mais palavras do dia a dia', pt: 'talvez', alvo: 'мо́жет быть', soa: 'MÓ-jet byt' },
+  { id: 'v-vmeste', grupo: 'Mais palavras do dia a dia', pt: 'juntos, sozinho', alvo: 'вме́сте, оди́н', soa: 'VMIÉS-tie, a-DIN' },
+  { id: 'v-poka', grupo: 'Mais palavras do dia a dia', pt: 'Tchau! Até logo!', alvo: 'Пока́! До свида́ния!', soa: 'pa-KÁ! da svi-DÁ-ni-ia' },
 ];
 
 /** Um texto curto para ler, ligado a outra matéria do app. */
@@ -202,6 +268,7 @@ export type Texto = {
 
 export const TEXTOS: Texto[] = [
   ...TEXTOS_INGLES,
+  ...TEXTOS_NOVOS,
   {
     id: 'socrates', lingua: 'en', materia: 'Filosofia', nivel: 'Zero', titulo: 'Socrates',
     ligacao: { rotulo: 'Biblioteca de filosofia', href: '#/biblioteca' },
