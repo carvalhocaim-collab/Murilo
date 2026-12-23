@@ -6,8 +6,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Por volta de 1760, na Inglaterra, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
-    "A Inglaterra tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
+    "Por volta de 1760, na Grã-Bretanha, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
+    "A Grã-Bretanha tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
     "A Segunda Revolução Industrial (fim do século XIX) trouxe eletricidade, petróleo, aço e química, e espalhou a indústria para EUA, Alemanha e Japão. Hoje se fala em Terceira (informática) e Quarta (automação e inteligência artificial)."
   ],
   "pergunta": "Como a indústria mudou o trabalho, as cidades e o planeta?",
@@ -25,7 +25,7 @@
     {
       "nome": "Êxodo rural e urbanização",
       "explicacao": "Saída em massa do campo para as cidades em busca de trabalho nas fábricas, muitas vezes para morar em cortiços.",
-      "exemplo": "Manchester passou de cerca de 25 mil habitantes em 1770 para mais de 300 mil em 1850."
+      "exemplo": "Manchester era uma cidade pequena no começo do século XVIII e tinha centenas de milhares de habitantes em 1850."
     },
     {
       "nome": "Luddismo e movimento operário",
@@ -38,7 +38,7 @@
     "passos": [
       "Máquinas e divisão do trabalho multiplicaram a produção por trabalhador.",
       "A riqueza total cresceu como nunca antes na história.",
-      "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 14 horas.",
+      "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 12 a 14 horas.",
       "Só com sindicatos, leis e o Estado de bem-estar os ganhos foram mais divididos, o que mostra que a distribuição depende de política."
     ],
     "fonte": "Eric Hobsbawm, A era das revoluções; Robert Allen, The British Industrial Revolution in Global Perspective."
@@ -59,7 +59,7 @@
     {
       "nivel": 1,
       "frente": "Onde e quando começou a Revolução Industrial?",
-      "verso": "Na Inglaterra, por volta de 1760."
+      "verso": "Na Grã-Bretanha (sobretudo na Inglaterra), por volta de 1760."
     },
     {
       "nivel": 1,
@@ -81,5 +81,30 @@
       "frente": "Qual a ligação entre Revolução Industrial e clima?",
       "verso": "A queima de carvão e petróleo iniciou o aumento do CO₂ e do aquecimento global."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, a Revolução Industrial (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O começo era só na Inglaterra.",
+        "depois": "As fontes falam em Grã-Bretanha, com a Escócia e o País de Gales.",
+        "fonte": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      },
+      {
+        "antes": "As jornadas eram sempre de 14 horas.",
+        "depois": "Nas fábricas de tecido, iam de 12 a 14 horas.",
+        "fonte": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      },
+      {
+        "antes": "Manchester tinha números exatos de habitantes.",
+        "depois": "As fontes que abri dão números diferentes, então ficou só o tamanho do salto."
+      }
+    ]
+  }
 }

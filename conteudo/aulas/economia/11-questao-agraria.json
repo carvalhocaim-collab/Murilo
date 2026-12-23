@@ -6,9 +6,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "O Brasil tem uma das maiores concentrações de terra do mundo. Segundo o Censo Agropecuário de 2017, menos de 1% dos estabelecimentos ocupa perto de metade da área rural.",
-    "A origem vem das sesmarias coloniais e da Lei de Terras de 1850, que só permitiu ter terra comprando. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
-    "Hoje convivem o agronegócio exportador, que é grande parte das exportações brasileiras, e a agricultura familiar, que ocupa a maior parte das pessoas no campo. Movimentos como o MST lutam por reforma agrária."
+    "A terra no Brasil é muito concentrada. Segundo o Censo Agropecuário de 2017, os estabelecimentos com 1.000 hectares ou mais, cerca de 1% do total, ocupam quase metade da área (47,5%).",
+    "A origem vem das sesmarias coloniais e da Lei de Terras de 1850: dali em diante, terra pública só se conseguia comprando. Quem já ocupava e cultivava podia regularizar a posse, mas para ex-escravizados e imigrantes pobres comprar era quase impossível. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
+    "Hoje convivem o agronegócio exportador, que fez quase metade das exportações brasileiras em 2025 (48,5%), e a agricultura familiar, que tem 77% dos estabelecimentos, 23% da área e 67% das pessoas que trabalham no campo. Movimentos como o MST lutam por reforma agrária."
   ],
   "pergunta": "Por que a terra no Brasil é tão concentrada, e que conflitos isso gera?",
   "conceitos": [
@@ -29,7 +29,7 @@
     },
     {
       "nome": "Reforma agrária",
-      "explicacao": "Redistribuir terras improdutivas para famílias sem terra, prevista na Constituição de 1988 (função social da propriedade).",
+      "explicacao": "Redistribuir para famílias sem terra as terras que não cumprem a função social, com indenização ao dono, como prevê a Constituição de 1988.",
       "exemplo": "Assentamentos do Incra."
     }
   ],
@@ -53,7 +53,7 @@
       "texto": "Críticos apontam desmatamento, uso intensivo de agrotóxicos e violência no campo contra indígenas e trabalhadores."
     }
   ],
-  "ligacao": "A questão da terra é um dos temas mais cobrados em geografia no ENEM.",
+  "ligacao": "A questão da terra costuma aparecer em geografia no ENEM.",
   "leia": "A agricultura camponesa no Brasil, de Ariovaldo Umbelino de Oliveira (Contexto).",
   "cartoes": [
     {
@@ -81,5 +81,43 @@
       "frente": "Como a questão agrária afeta as cidades?",
       "verso": "Expulsa trabalhadores do campo, que vão para periferias sem infraestrutura."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "IBGE, Censo Agropecuário 2017, resultados preliminares",
+        "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/21905-censo-agro-2017-resultados-preliminares-mostram-queda-de-2-0-no-numero-de-estabelecimentos-e-alta-de-5-na-area-total.html?lang=pt-BR"
+      },
+      {
+        "nome": "IBGE, Censo Agropecuário 2017, agricultura familiar",
+        "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf"
+      },
+      {
+        "nome": "Lei de Terras (Lei 601, de 1850)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+      },
+      {
+        "nome": "Ministério da Agricultura, exportações de 2025",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agronegocio-brasileiro-fecha-2025-com-recorde-em-exportacoes-de-us-169-bilhoes-e-superavit-de-us-149-07-bilhoes"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A Lei de Terras teria permitido ter terra só comprando.",
+        "depois": "Isso valia para terras públicas dali em diante; quem já cultivava podia regularizar a posse.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+      },
+      {
+        "antes": "“Uma das maiores concentrações de terra do mundo” não tinha fonte.",
+        "depois": "Ficou o dado do Censo: 47,5% da área em estabelecimentos de 1.000 hectares ou mais.",
+        "fonte": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/21905-censo-agro-2017-resultados-preliminares-mostram-queda-de-2-0-no-numero-de-estabelecimentos-e-alta-de-5-na-area-total.html?lang=pt-BR"
+      },
+      {
+        "antes": "Agronegócio e agricultura familiar não tinham números.",
+        "depois": "Entraram a parte nas exportações de 2025 e os dados do Censo.",
+        "fonte": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agronegocio-brasileiro-fecha-2025-com-recorde-em-exportacoes-de-us-169-bilhoes-e-superavit-de-us-149-07-bilhoes"
+      }
+    ]
+  }
 }

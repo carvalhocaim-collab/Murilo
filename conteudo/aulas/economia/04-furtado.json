@@ -49,18 +49,66 @@
     "fonte": "Celso Furtado, Desenvolvimento e subdesenvolvimento (1961); Formação econômica do Brasil (1959)."
   },
   "criticas": [
-    { "quem": "Economistas liberais (Roberto Campos e outros)", "texto": "A industrialização protegida e o planejamento estatal geraram ineficiência, inflação e empresas que não competiam com o exterior." },
-    { "quem": "Teóricos da dependência (Fernando Henrique Cardoso, Ruy Mauro Marini)", "texto": "Furtado subestimaria o papel das classes sociais internas e das alianças das elites locais com o capital estrangeiro." },
-    { "quem": "Experiência histórica", "texto": "O crescimento do “milagre” dos anos 1970 e de países asiáticos mostrou caminhos de industrialização diferentes dos previstos pela Cepal." }
+    {
+      "quem": "Economistas liberais (Roberto Campos e outros)",
+      "texto": "A industrialização protegida e o planejamento estatal geraram ineficiência, inflação e empresas que não competiam com o exterior."
+    },
+    {
+      "quem": "Teóricos da dependência (Fernando Henrique Cardoso, Ruy Mauro Marini)",
+      "texto": "Furtado subestimaria o papel das classes sociais internas e das alianças das elites locais com o capital estrangeiro."
+    },
+    {
+      "quem": "Experiência histórica",
+      "texto": "O crescimento do “milagre” (1968 a 1973) e de países asiáticos mostrou caminhos de industrialização diferentes dos previstos pela Cepal."
+    }
   ],
   "ligacao": "Furtado é a base econômica do Rascunho para falar do Brasil: crescer não é o mesmo que distribuir. Também é muito útil para questões do ENEM sobre ciclos econômicos e desigualdade regional.",
   "leia": "Celso Furtado, Formação econômica do Brasil, partes sobre o café (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Por que, para Furtado, o subdesenvolvimento não é uma etapa?", "verso": "É uma formação histórica própria, criada pela inserção periférica na economia mundial, que tende a se reproduzir." },
-    { "nivel": 1, "frente": "O que é a deterioração dos termos de troca?", "verso": "A queda dos preços dos produtos primários em relação aos industrializados, que transfere riqueza da periferia para o centro." },
-    { "nivel": 1, "frente": "O que é a socialização das perdas?", "verso": "O governo comprava e queimava o café excedente com dinheiro de todos: lucros privados, perdas divididas." },
-    { "nivel": 1, "frente": "O que Furtado criou no governo?", "verso": "A Sudene, para desenvolver o Nordeste; foi também o primeiro ministro do Planejamento." },
-    { "nivel": 1, "frente": "O que é modernização dos padrões de consumo?", "verso": "Uma elite copia o consumo dos países ricos e a indústria se orienta para ela, enquanto a maioria fica excluída." },
-    { "nivel": 4, "frente": "Qual a crítica liberal a Furtado?", "verso": "A industrialização protegida e o planejamento geraram ineficiência, inflação e empresas pouco competitivas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Por que, para Furtado, o subdesenvolvimento não é uma etapa?",
+      "verso": "É uma formação histórica própria, criada pela inserção periférica na economia mundial, que tende a se reproduzir."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a deterioração dos termos de troca?",
+      "verso": "A queda dos preços dos produtos primários em relação aos industrializados, que transfere riqueza da periferia para o centro."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a socialização das perdas?",
+      "verso": "O governo comprava e queimava o café excedente com dinheiro de todos: lucros privados, perdas divididas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Furtado criou no governo?",
+      "verso": "A Sudene, para desenvolver o Nordeste; foi também o primeiro ministro do Planejamento."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é modernização dos padrões de consumo?",
+      "verso": "Uma elite copia o consumo dos países ricos e a indústria se orienta para ela, enquanto a maioria fica excluída."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica liberal a Furtado?",
+      "verso": "A industrialização protegida e o planejamento geraram ineficiência, inflação e empresas pouco competitivas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Celso Furtado",
+        "url": "https://pt.wikipedia.org/wiki/Celso_Furtado"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O “milagre econômico” estava nos anos 1970.",
+        "depois": "O nome costuma ser usado para os anos de 1968 a 1973."
+      }
+    ]
+  }
 }

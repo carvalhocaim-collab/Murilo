@@ -6,8 +6,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "No Brasil, a maior parte das famílias tem alguma dívida, e uma parte grande delas está com contas atrasadas, segundo pesquisas mensais da Confederação Nacional do Comércio. O cartão de crédito é a dívida mais comum.",
-    "Os juros do rotativo do cartão estão entre os mais altos do mundo. Desde janeiro de 2024, juros e encargos do cartão não podem somar mais que o valor original da dívida (Lei 14.690/2023). Mesmo com esse teto, uma dívida pequena ainda pode dobrar em poucos meses.",
+    "No Brasil, cerca de 8 em cada 10 famílias têm alguma dívida, e quase 3 em cada 10 estão com contas atrasadas, segundo a pesquisa da Confederação Nacional do Comércio de novembro de 2026. O cartão de crédito é a dívida mais comum. Ter dívida não é o mesmo que estar atrasado: uma compra parcelada em dia também conta.",
+    "Os juros do rotativo do cartão são altíssimos: em média, 446% ao ano em outubro de 2026, segundo o Banco Central. Desde janeiro de 2024, juros e encargos do cartão não podem somar mais que o valor original da dívida (Lei 14.690/2023). Mesmo com esse teto, uma dívida pequena ainda pode dobrar em poucos meses.",
     "Economistas comportamentais como Richard Thaler (Nobel de 2017) mostram que erros com dinheiro não são só falta de informação: viés do presente, contas mentais e excesso de confiança também pesam."
   ],
   "pergunta": "Como fazer o dinheiro render mais do que some?",
@@ -20,7 +20,7 @@
     {
       "nome": "Juros compostos",
       "explicacao": "Juros sobre juros. Trabalham a seu favor na poupança e contra você na dívida.",
-      "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês chega a quase 2.000 reais em seis meses. Aí a lei manda parar: os juros não podem passar do valor da dívida."
+      "exemplo": "Uma dívida de 1.000 reais a 15% ao mês, perto da média do rotativo em 2026, chega a uns 2.000 reais em cinco meses. Aí a lei manda parar: os juros não podem passar do valor da dívida."
     },
     {
       "nome": "Reserva de emergência",
@@ -81,5 +81,43 @@
       "frente": "Educação financeira resolve tudo?",
       "verso": "Não: ajuda, mas não substitui renda suficiente."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Portal do Comércio (CNC), pesquisa de endividamento de novembro de 2026",
+        "url": "https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/"
+      },
+      {
+        "nome": "Tribuna do Sertão, juros do rotativo segundo o Banco Central (outubro de 2026)",
+        "url": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+      },
+      {
+        "nome": "Lei 14.690/2023, artigo 28",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm"
+      },
+      {
+        "nome": "Wikipédia, Richard Thaler (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Richard_Thaler"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A conta usava 12% ao mês.",
+        "depois": "A média do rotativo em outubro de 2026 foi de 446% ao ano, o que dá cerca de 15% ao mês.",
+        "fonte": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+      },
+      {
+        "antes": "“Entre os mais altos do mundo” não tinha número nem fonte.",
+        "depois": "Entrou a taxa média medida pelo Banco Central.",
+        "fonte": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+      },
+      {
+        "antes": "“Uma parte grande” das famílias atrasadas não dizia quanto.",
+        "depois": "Em novembro de 2026, 81,8% tinham dívidas e 29,2% tinham contas em atraso.",
+        "fonte": "https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/"
+      }
+    ]
+  }
 }

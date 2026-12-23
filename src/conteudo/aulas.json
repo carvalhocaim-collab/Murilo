@@ -2632,7 +2632,7 @@
   "contexto": [
    "Adam Smith nasceu em Kirkcaldy, uma cidade portuária da Escócia. O pai, funcionário da alfândega, morreu antes de ele nascer, e Smith foi criado pela mãe, com quem viveu quase a vida toda. Estudou em Glasgow e em Oxford.",
    "Foi professor de filosofia moral na Universidade de Glasgow e amigo íntimo de David Hume. Em 1759 publicou Teoria dos sentimentos morais, sobre simpatia e julgamento moral, que considerava seu melhor livro. Depois foi preceptor de um jovem duque em viagem pela França, onde conheceu os fisiocratas e Voltaire.",
-   "Passou dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
+   "Passou cerca de dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
   ],
   "pergunta": "Por que alguns países ficam ricos e outros não?",
   "conceitos": [
@@ -2733,6 +2733,24 @@
     "verso": "A expressão virou defesa do mercado sem regras, algo que Smith, desconfiado dos comerciantes, não dizia."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Adam Smith (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Adam_Smith"
+    },
+    {
+     "nome": "Wikipédia, a mão invisível (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Invisible_hand"
+    },
+    {
+     "nome": "Internet Encyclopedia of Philosophy, Adam Smith (em inglês)",
+     "url": "https://iep.utm.edu/smith/"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -2831,9 +2849,9 @@
   "ano": 1883,
   "ficha": "john-maynard-keynes",
   "contexto": [
-   "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres formadas em Cambridge, que depois foi prefeita da cidade. Estudou matemática e foi aluno de Alfred Marshall.",
+   "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres a estudar em Cambridge, que depois foi prefeita da cidade. Estudou matemática, e o economista Alfred Marshall insistiu para que ele mudasse para a economia.",
    "Fez parte do grupo de Bloomsbury, de artistas e intelectuais como Virginia Woolf. Trabalhou no Tesouro britânico e, em 1919, largou a delegação na conferência de paz de Versalhes. Em As consequências econômicas da paz, previu que as reparações impostas à Alemanha trariam desastre.",
-   "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo na bolsa."
+   "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo, depois de quase perder tudo na quebra de 1929, que não previu."
   ],
   "pergunta": "Se há gente querendo trabalhar e fábricas paradas, por que o desemprego não se resolve sozinho?",
   "conceitos": [
@@ -2934,6 +2952,38 @@
     "verso": "A estagflação: inflação e desemprego altos ao mesmo tempo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Keynes (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+    },
+    {
+     "nome": "Wikipédia, Florence Ada Keynes, mãe dele (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Florence_Ada_Keynes"
+    },
+    {
+     "nome": "Wikipédia, a conferência de Bretton Woods (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"
+    },
+    {
+     "nome": "Wikipédia, a Grande Depressão nos Estados Unidos (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_States"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A mãe dele aparecia como formada em Cambridge.",
+     "depois": "Ela estudou no Newnham College, mas Cambridge só passou a dar diploma pleno às mulheres em 1948."
+    },
+    {
+     "antes": "Só dizia que ele ficou rico na bolsa.",
+     "depois": "Ele quase perdeu tudo em 1929 e depois se recuperou.",
+     "fonte": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3033,9 +3083,9 @@
   "ano": 1899,
   "ficha": "friedrich-hayek",
   "contexto": [
-   "Friedrich August von Hayek nasceu em Viena, então capital do Império Austro-Húngaro, numa família de cientistas. Lutou na Primeira Guerra Mundial no front italiano. Formou-se em Direito e Ciência Política e foi aluno de Ludwig von Mises, da Escola Austríaca de economia.",
+   "Friedrich August von Hayek nasceu em Viena, então capital do Império Austro-Húngaro, numa família de cientistas. Lutou na Primeira Guerra Mundial no front italiano. Formou-se em Direito e Ciência Política e depois trabalhou com Ludwig von Mises, da Escola Austríaca de economia, e frequentou o seminário dele.",
    "Em 1931 foi para a London School of Economics e travou um longo debate com Keynes sobre as causas da Grande Depressão. Na época, Keynes venceu e Hayek ficou isolado.",
-   "Em 1944, em plena guerra, publicou O caminho da servidão, alertando que o planejamento econômico central levaria ao totalitarismo. Fundou a Sociedade Mont Pèlerin em 1947, ganhou o Nobel de Economia em 1974 e influenciou os governos de Margaret Thatcher e Ronald Reagan nos anos 1980."
+   "Em 1944, em plena guerra, publicou O caminho da servidão, alertando que o planejamento econômico central levaria ao totalitarismo. Ajudou a fundar a Sociedade Mont Pèlerin em 1947, dividiu o Nobel de Economia de 1974 com o sueco Gunnar Myrdal, de ideias opostas às suas, e influenciou os governos de Margaret Thatcher e Ronald Reagan nos anos 1980."
   ],
   "pergunta": "Um governo pode planejar a economia inteira de um país?",
   "conceitos": [
@@ -3082,7 +3132,7 @@
    },
    {
     "quem": "Críticos políticos",
-    "texto": "Hayek apoiou a ditadura de Pinochet no Chile, dizendo preferir um ditador liberal a uma democracia sem liberalismo, o que contradiz sua defesa da liberdade."
+    "texto": "Hayek apoiou a ditadura de Pinochet no Chile, dizendo preferir uma ditadura liberal a um governo democrático sem liberalismo. Na mesma entrevista, disse ser contra ditaduras como instituição permanente. Para os críticos, isso contradiz sua defesa da liberdade."
    }
   ],
   "ligacao": "Hayek ajuda o Rascunho a ver o que o mercado faz bem, e por que decisões de cima para baixo podem falhar. A segunda crítica lembra que nem todo mundo tem como “votar” com dinheiro.",
@@ -3121,9 +3171,35 @@
     "modulo": "aula:hayek",
     "nivel": 4,
     "frente": "Qual contradição política se aponta em Hayek?",
-    "verso": "Apoiou a ditadura de Pinochet, preferindo um ditador liberal a uma democracia sem liberalismo."
+    "verso": "Apoiou a ditadura de Pinochet, dizendo preferir uma ditadura liberal a um governo democrático sem liberalismo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Hayek (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Hayek aparecia como aluno de Mises.",
+     "depois": "Ele trabalhou com Mises e frequentou o seminário particular dele.",
+     "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+    },
+    {
+     "antes": "O Nobel de 1974 parecia só dele.",
+     "depois": "Foi dividido com Gunnar Myrdal.",
+     "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+    },
+    {
+     "antes": "A frase sobre a ditadura vinha sem o resto da resposta.",
+     "depois": "Ele também disse ser contra ditaduras permanentes.",
+     "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3262,7 +3338,7 @@
    },
    {
     "quem": "Experiência histórica",
-    "texto": "O crescimento do “milagre” dos anos 1970 e de países asiáticos mostrou caminhos de industrialização diferentes dos previstos pela Cepal."
+    "texto": "O crescimento do “milagre” (1968 a 1973) e de países asiáticos mostrou caminhos de industrialização diferentes dos previstos pela Cepal."
    }
   ],
   "ligacao": "Furtado é a base econômica do Rascunho para falar do Brasil: crescer não é o mesmo que distribuir. Também é muito útil para questões do ENEM sobre ciclos econômicos e desigualdade regional.",
@@ -3311,6 +3387,21 @@
     "verso": "A industrialização protegida e o planejamento geraram ineficiência, inflação e empresas pouco competitivas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Celso Furtado",
+     "url": "https://pt.wikipedia.org/wiki/Celso_Furtado"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O “milagre econômico” estava nos anos 1970.",
+     "depois": "O nome costuma ser usado para os anos de 1968 a 1973."
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3412,9 +3503,9 @@
   "ano": 1933,
   "ficha": "amartya-sen",
   "contexto": [
-   "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou cerca de 3 milhões de pessoas. Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
-   "Aos dez anos, viu também um trabalhador muçulmano ser esfaqueado num conflito religioso, por ter ido trabalhar num bairro hindu porque precisava do dinheiro. Ali percebeu como a pobreza tira a liberdade de escolher.",
-   "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Ajudou a criar o Índice de Desenvolvimento Humano (IDH) com Mahbub ul Haq."
+   "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou milhões de pessoas (as estimativas vão de 800 mil a 3,8 milhões). Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
+   "Ainda criança, viu também um trabalhador muçulmano, Kader Mia, entrar sangrando no portão de sua casa. Ele tinha sido esfaqueado num conflito religioso, depois de ir procurar trabalho num bairro hindu porque precisava do dinheiro, e morreu. Ali percebeu como a pobreza tira a liberdade de escolher.",
+   "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Suas ideias são a base do Índice de Desenvolvimento Humano (IDH), criado por Mahbub ul Haq."
   ],
   "pergunta": "Um país que cresce é, por isso, um país que se desenvolve?",
   "conceitos": [
@@ -3431,11 +3522,11 @@
    {
     "nome": "Fomes e titularidades",
     "explicacao": "Fomes não acontecem só por falta de comida, mas porque grupos perdem a capacidade de obter comida (titularidades): o salário cai, o preço sobe, o emprego some.",
-    "exemplo": "Na fome de Bengala, havia comida; os trabalhadores rurais é que perderam renda para comprá-la."
+    "exemplo": "Para Sen, na fome de Bengala havia comida; os trabalhadores rurais é que não tinham renda para comprá-la. Historiadores ainda discutem quanto pesou a queda da colheita."
    },
    {
     "nome": "Democracia e fome",
-    "explicacao": "Nunca houve uma grande fome numa democracia com imprensa livre e eleições, porque o governo seria pressionado a agir.",
+    "explicacao": "Sen afirma que nunca houve fome coletiva numa democracia que funcione, com imprensa livre e eleições, porque o governo é pressionado a agir. Pesquisas posteriores acharam poucas exceções, menores.",
     "exemplo": "A Índia independente e democrática não teve fomes como a de 1943, enquanto a China teve uma fome enorme em 1959–1961."
    },
    {
@@ -3498,7 +3589,7 @@
     "modulo": "aula:sen",
     "nivel": 1,
     "frente": "Qual a relação entre democracia e fome, segundo Sen?",
-    "verso": "Nunca houve grande fome numa democracia com imprensa livre e eleições."
+    "verso": "Para Sen, nunca houve fome coletiva numa democracia que funcione, com imprensa livre e eleições. Há poucas exceções, menores."
    },
    {
     "id": "p.sen-5",
@@ -3515,6 +3606,49 @@
     "verso": "Propôs uma lista de dez capacidades centrais, já que Sen não diz quais são essenciais."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Amartya Sen (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Amartya_Sen"
+    },
+    {
+     "nome": "Wikipédia, a fome de Bengala de 1943 (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+    },
+    {
+     "nome": "Wikipédia, fome coletiva, com a tese de Sen e as exceções (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Famine"
+    },
+    {
+     "nome": "Wikipédia, o IDH (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Sen teria visto o trabalhador ser esfaqueado.",
+     "depois": "O homem, Kader Mia, chegou já ferido ao portão da casa da família.",
+     "fonte": "https://en.wikipedia.org/wiki/Amartya_Sen"
+    },
+    {
+     "antes": "A fome de Bengala tinha um número só: 3 milhões de mortos.",
+     "depois": "As estimativas vão de 800 mil a 3,8 milhões.",
+     "fonte": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+    },
+    {
+     "antes": "A frase sobre democracia e fome aparecia como fato.",
+     "depois": "É uma tese de Sen, com poucas exceções apontadas depois.",
+     "fonte": "https://en.wikipedia.org/wiki/Famine"
+    },
+    {
+     "antes": "O IDH aparecia como criado pelos dois.",
+     "depois": "Foi criado por Haq, a partir das ideias de Sen.",
+     "fonte": "https://en.wikipedia.org/wiki/Human_Development_Index"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3612,9 +3746,9 @@
   "ano": 1933,
   "ficha": "elinor-ostrom",
   "contexto": [
-   "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, disseram que mulher não devia estudar matemática avançada, o que lhe fechou portas na economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
+   "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, foi desestimulada a estudar trigonometria, e a falta dessa base lhe fechou as portas do doutorado em economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
    "No doutorado, estudou como as cidades do sul da Califórnia administravam juntas a água subterrânea, que estava sendo esgotada e invadida pela água do mar. Com o marido, Vincent Ostrom, fundou na Universidade de Indiana um centro de pesquisa interdisciplinar.",
-   "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia."
+   "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia, dividido com Oliver Williamson."
   ],
   "pergunta": "Um recurso que é de todos está condenado a ser destruído?",
   "conceitos": [
@@ -3631,11 +3765,11 @@
    {
     "nome": "Autogestão comunitária",
     "explicacao": "Ostrom mostrou, com dados de campo, que muitas comunidades criaram regras próprias para usar recursos comuns de forma sustentável por séculos, sem privatizar e sem o Estado mandar.",
-    "exemplo": "Aldeias suíças de Törbel administram pastagens alpinas em comum desde a Idade Média."
+    "exemplo": "Os moradores de Törbel, uma aldeia suíça, administram pastagens alpinas em comum desde a Idade Média."
    },
    {
     "nome": "Princípios de desenho",
-    "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar.",
+    "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar. O oitavo vale para recursos grandes: organizar as regras em camadas, do local ao regional.",
     "exemplo": "Pescadores que decidem juntos os turnos de pesca e fiscalizam uns aos outros."
    },
    {
@@ -3715,6 +3849,31 @@
     "verso": "Funcionam em comunidades pequenas e estáveis, mas são difíceis de aplicar a problemas globais como o clima."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Elinor Ostrom (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Törbel aparecia como várias aldeias.",
+     "depois": "É uma aldeia só."
+    },
+    {
+     "antes": "A lista tinha sete princípios.",
+     "depois": "Ostrom descreve oito; o último vale para recursos grandes.",
+     "fonte": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+    },
+    {
+     "antes": "Não dizia que o Nobel foi dividido.",
+     "depois": "Ela dividiu o prêmio com Oliver Williamson.",
+     "fonte": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3817,8 +3976,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Por volta de 1760, na Inglaterra, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
-   "A Inglaterra tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
+   "Por volta de 1760, na Grã-Bretanha, máquinas movidas a água e depois a vapor começaram a substituir o trabalho manual na produção de tecidos. Nasceu a fábrica.",
+   "A Grã-Bretanha tinha carvão, capital acumulado com o comércio e as colônias, e trabalhadores expulsos do campo pelos cercamentos das terras comunais. Em poucas décadas, cidades como Manchester explodiram de tamanho.",
    "A Segunda Revolução Industrial (fim do século XIX) trouxe eletricidade, petróleo, aço e química, e espalhou a indústria para EUA, Alemanha e Japão. Hoje se fala em Terceira (informática) e Quarta (automação e inteligência artificial)."
   ],
   "pergunta": "Como a indústria mudou o trabalho, as cidades e o planeta?",
@@ -3836,7 +3995,7 @@
    {
     "nome": "Êxodo rural e urbanização",
     "explicacao": "Saída em massa do campo para as cidades em busca de trabalho nas fábricas, muitas vezes para morar em cortiços.",
-    "exemplo": "Manchester passou de cerca de 25 mil habitantes em 1770 para mais de 300 mil em 1850."
+    "exemplo": "Manchester era uma cidade pequena no começo do século XVIII e tinha centenas de milhares de habitantes em 1850."
    },
    {
     "nome": "Luddismo e movimento operário",
@@ -3849,7 +4008,7 @@
    "passos": [
     "Máquinas e divisão do trabalho multiplicaram a produção por trabalhador.",
     "A riqueza total cresceu como nunca antes na história.",
-    "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 14 horas.",
+    "Mas no começo os ganhos ficaram com os donos do capital, enquanto operários viviam com salários baixos e jornadas de 12 a 14 horas.",
     "Só com sindicatos, leis e o Estado de bem-estar os ganhos foram mais divididos, o que mostra que a distribuição depende de política."
    ],
    "fonte": "Eric Hobsbawm, A era das revoluções; Robert Allen, The British Industrial Revolution in Global Perspective."
@@ -3872,7 +4031,7 @@
     "modulo": "aula:revolucao-industrial",
     "nivel": 1,
     "frente": "Onde e quando começou a Revolução Industrial?",
-    "verso": "Na Inglaterra, por volta de 1760."
+    "verso": "Na Grã-Bretanha (sobretudo na Inglaterra), por volta de 1760."
    },
    {
     "id": "p.revolucao-industrial-2",
@@ -3903,6 +4062,31 @@
     "verso": "A queima de carvão e petróleo iniciou o aumento do CO₂ e do aquecimento global."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, a Revolução Industrial (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O começo era só na Inglaterra.",
+     "depois": "As fontes falam em Grã-Bretanha, com a Escócia e o País de Gales.",
+     "fonte": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    },
+    {
+     "antes": "As jornadas eram sempre de 14 horas.",
+     "depois": "Nas fábricas de tecido, iam de 12 a 14 horas.",
+     "fonte": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    },
+    {
+     "antes": "Manchester tinha números exatos de habitantes.",
+     "depois": "As fontes que abri dão números diferentes, então ficou só o tamanho do salto."
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -3987,9 +4171,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Inflação é o aumento geral dos preços. Entre 1980 e 1994, o Brasil viveu hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
-   "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989) e Collor (1990), que confiscou poupanças. Em 1994, no governo Itamar Franco, com Fernando Henrique Cardoso no Ministério da Fazenda, veio o Plano Real.",
-   "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação despencou e se manteve controlada, em geral, nas décadas seguintes."
+   "Inflação é o aumento geral dos preços. Dos anos 1980 até 1994, o Brasil viveu inflação altíssima, que virou hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
+   "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989), Collor (1990), que bloqueou por 18 meses a maior parte do dinheiro guardado nos bancos, e Collor II (1991). Em 1994, no governo Itamar Franco, veio o Plano Real, preparado com Fernando Henrique Cardoso no Ministério da Fazenda. Quando a moeda nasceu, em julho, o ministro já era Rubens Ricupero.",
+   "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação caiu de 47,5% em junho para 6,8% em julho e se manteve controlada, em geral, nas décadas seguintes. Em novembro de 2026, somava 4,82% em 12 meses."
   ],
   "pergunta": "Por que os preços sobem, e por que a inflação machuca mais os pobres?",
   "conceitos": [
@@ -4006,12 +4190,12 @@
    {
     "nome": "Juros e Banco Central",
     "explicacao": "Para segurar a inflação, o Banco Central sobe a taxa básica de juros (Selic). Crédito mais caro reduz o consumo e a pressão nos preços.",
-    "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro."
+    "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro. Em dezembro de 2026, ela estava em 13,75% ao ano."
    },
    {
     "nome": "Indexação",
     "explicacao": "Corrigir preços e salários automaticamente pela inflação passada. Protege no curto prazo, mas faz a inflação se perpetuar.",
-    "exemplo": "Nos anos 1980, aluguéis e salários reajustados todo mês."
+    "exemplo": "Nos anos 1980, aluguéis e salários eram reajustados pela inflação que já tinha passado."
    }
   ],
   "argumento": {
@@ -4073,6 +4257,56 @@
     "verso": "Recebem em dinheiro, gastam quase tudo e não têm aplicações que protejam o valor."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "FGV IBRE, 25 anos do Plano Real",
+     "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+    },
+    {
+     "nome": "Agência Senado, a inflação antes do Plano Real",
+     "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+    },
+    {
+     "nome": "Wikipédia, o Plano Collor (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Plano_Collor"
+    },
+    {
+     "nome": "Wikipédia, Rubens Ricupero (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Rubens_Ricupero"
+    },
+    {
+     "nome": "IBGE, IPCA de novembro de 2026",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+    },
+    {
+     "nome": "Suno, decisão do Copom de dezembro de 2026",
+     "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A lista de planos parava no Collor de 1990.",
+     "depois": "Houve também o Collor II, em 1991.",
+     "fonte": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+    },
+    {
+     "antes": "“Confiscou poupanças” não explicava o que houve.",
+     "depois": "O dinheiro ficou bloqueado por 18 meses.",
+     "fonte": "https://en.wikipedia.org/wiki/Plano_Collor"
+    },
+    {
+     "antes": "Parecia que Fernando Henrique era o ministro quando o real nasceu.",
+     "depois": "Ele saiu em abril de 1994, e Rubens Ricupero assumiu.",
+     "fonte": "https://en.wikipedia.org/wiki/Rubens_Ricupero"
+    },
+    {
+     "antes": "Todo o período de 1980 a 1994 era chamado de hiperinflação.",
+     "depois": "A inflação foi altíssima o tempo todo, mas a hiperinflação é do fim do período."
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -4159,8 +4393,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "No Brasil, a maior parte das famílias tem alguma dívida, e uma parte grande delas está com contas atrasadas, segundo pesquisas mensais da Confederação Nacional do Comércio. O cartão de crédito é a dívida mais comum.",
-   "Os juros do rotativo do cartão estão entre os mais altos do mundo. Desde janeiro de 2024, juros e encargos do cartão não podem somar mais que o valor original da dívida (Lei 14.690/2023). Mesmo com esse teto, uma dívida pequena ainda pode dobrar em poucos meses.",
+   "No Brasil, cerca de 8 em cada 10 famílias têm alguma dívida, e quase 3 em cada 10 estão com contas atrasadas, segundo a pesquisa da Confederação Nacional do Comércio de novembro de 2026. O cartão de crédito é a dívida mais comum. Ter dívida não é o mesmo que estar atrasado: uma compra parcelada em dia também conta.",
+   "Os juros do rotativo do cartão são altíssimos: em média, 446% ao ano em outubro de 2026, segundo o Banco Central. Desde janeiro de 2024, juros e encargos do cartão não podem somar mais que o valor original da dívida (Lei 14.690/2023). Mesmo com esse teto, uma dívida pequena ainda pode dobrar em poucos meses.",
    "Economistas comportamentais como Richard Thaler (Nobel de 2017) mostram que erros com dinheiro não são só falta de informação: viés do presente, contas mentais e excesso de confiança também pesam."
   ],
   "pergunta": "Como fazer o dinheiro render mais do que some?",
@@ -4173,7 +4407,7 @@
    {
     "nome": "Juros compostos",
     "explicacao": "Juros sobre juros. Trabalham a seu favor na poupança e contra você na dívida.",
-    "exemplo": "Uma dívida de 1.000 reais no rotativo a 12% ao mês chega a quase 2.000 reais em seis meses. Aí a lei manda parar: os juros não podem passar do valor da dívida."
+    "exemplo": "Uma dívida de 1.000 reais a 15% ao mês, perto da média do rotativo em 2026, chega a uns 2.000 reais em cinco meses. Aí a lei manda parar: os juros não podem passar do valor da dívida."
    },
    {
     "nome": "Reserva de emergência",
@@ -4245,6 +4479,44 @@
     "verso": "Não: ajuda, mas não substitui renda suficiente."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Portal do Comércio (CNC), pesquisa de endividamento de novembro de 2026",
+     "url": "https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/"
+    },
+    {
+     "nome": "Tribuna do Sertão, juros do rotativo segundo o Banco Central (outubro de 2026)",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+    },
+    {
+     "nome": "Lei 14.690/2023, artigo 28",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm"
+    },
+    {
+     "nome": "Wikipédia, Richard Thaler (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Richard_Thaler"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A conta usava 12% ao mês.",
+     "depois": "A média do rotativo em outubro de 2026 foi de 446% ao ano, o que dá cerca de 15% ao mês.",
+     "fonte": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+    },
+    {
+     "antes": "“Entre os mais altos do mundo” não tinha número nem fonte.",
+     "depois": "Entrou a taxa média medida pelo Banco Central.",
+     "fonte": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031563-juro-medio-do-rotativo-do-cartao-de-credito-cai-a-446-ao-ano-em-outubro-aponta-bc"
+    },
+    {
+     "antes": "“Uma parte grande” das famílias atrasadas não dizia quanto.",
+     "depois": "Em novembro de 2026, 81,8% tinham dívidas e 29,2% tinham contas em atraso.",
+     "fonte": "https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -4330,7 +4602,7 @@
   "tema": true,
   "contexto": [
    "Durante décadas, o sucesso de um país foi medido só pelo PIB, o valor de tudo o que ele produz. Mas um PIB alto pode conviver com pobreza, doença e analfabetismo.",
-   "Em 1990, o economista paquistanês Mahbub ul Haq, com Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
+   "Em 1990, o economista paquistanês Mahbub ul Haq, apoiado nas ideias de Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
    "Hoje se discute também o desenvolvimento sustentável: crescer sem destruir as condições de vida das próximas gerações, como definiu o Relatório Brundtland (1987)."
   ],
   "pergunta": "O que significa um país se desenvolver?",
@@ -4343,7 +4615,7 @@
    {
     "nome": "IDH",
     "explicacao": "Índice de 0 a 1 que combina renda, educação e saúde (expectativa de vida).",
-    "exemplo": "Noruega e Suíça estão entre os IDHs mais altos; o Brasil fica na faixa de alto desenvolvimento."
+    "exemplo": "No relatório de 2026, Islândia, Noruega e Suíça tinham os IDHs mais altos. O Brasil tinha 0,798, em 83º lugar entre 193 países, na faixa de alto desenvolvimento."
    },
    {
     "nome": "Desenvolvimento sustentável",
@@ -4369,7 +4641,7 @@
   "criticas": [
    {
     "quem": "IDH também é simples",
-    "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas."
+    "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas. Descontada a desigualdade, o IDH do Brasil no relatório de 2026 cai de 0,798 para 0,642."
    },
    {
     "quem": "Crescer ou não crescer?",
@@ -4415,6 +4687,35 @@
     "verso": "Não mede distribuição, saúde, educação nem destruição ambiental."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "CNN Brasil, o IDH do Brasil no relatório de 2026 do PNUD",
+     "url": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+    },
+    {
+     "nome": "Wikipédia, o IDH (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+    },
+    {
+     "nome": "Wikipédia, o Relatório Brundtland (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Our_Common_Future"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O IDH do Brasil não tinha número.",
+     "depois": "No relatório de 2026: 0,798, em 83º lugar.",
+     "fonte": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+    },
+    {
+     "antes": "A aula não mostrava quanto a desigualdade pesa.",
+     "depois": "Com o ajuste, o índice do Brasil cai para 0,642.",
+     "fonte": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
@@ -4499,9 +4800,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "O Brasil tem uma das maiores concentrações de terra do mundo. Segundo o Censo Agropecuário de 2017, menos de 1% dos estabelecimentos ocupa perto de metade da área rural.",
-   "A origem vem das sesmarias coloniais e da Lei de Terras de 1850, que só permitiu ter terra comprando. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
-   "Hoje convivem o agronegócio exportador, que é grande parte das exportações brasileiras, e a agricultura familiar, que ocupa a maior parte das pessoas no campo. Movimentos como o MST lutam por reforma agrária."
+   "A terra no Brasil é muito concentrada. Segundo o Censo Agropecuário de 2017, os estabelecimentos com 1.000 hectares ou mais, cerca de 1% do total, ocupam quase metade da área (47,5%).",
+   "A origem vem das sesmarias coloniais e da Lei de Terras de 1850: dali em diante, terra pública só se conseguia comprando. Quem já ocupava e cultivava podia regularizar a posse, mas para ex-escravizados e imigrantes pobres comprar era quase impossível. A modernização do campo a partir dos anos 1960 mecanizou a produção e expulsou trabalhadores para as cidades.",
+   "Hoje convivem o agronegócio exportador, que fez quase metade das exportações brasileiras em 2025 (48,5%), e a agricultura familiar, que tem 77% dos estabelecimentos, 23% da área e 67% das pessoas que trabalham no campo. Movimentos como o MST lutam por reforma agrária."
   ],
   "pergunta": "Por que a terra no Brasil é tão concentrada, e que conflitos isso gera?",
   "conceitos": [
@@ -4522,7 +4823,7 @@
    },
    {
     "nome": "Reforma agrária",
-    "explicacao": "Redistribuir terras improdutivas para famílias sem terra, prevista na Constituição de 1988 (função social da propriedade).",
+    "explicacao": "Redistribuir para famílias sem terra as terras que não cumprem a função social, com indenização ao dono, como prevê a Constituição de 1988.",
     "exemplo": "Assentamentos do Incra."
    }
   ],
@@ -4546,7 +4847,7 @@
     "texto": "Críticos apontam desmatamento, uso intensivo de agrotóxicos e violência no campo contra indígenas e trabalhadores."
    }
   ],
-  "ligacao": "A questão da terra é um dos temas mais cobrados em geografia no ENEM.",
+  "ligacao": "A questão da terra costuma aparecer em geografia no ENEM.",
   "leia": "A agricultura camponesa no Brasil, de Ariovaldo Umbelino de Oliveira (Contexto).",
   "cartoes": [
    {
@@ -4585,6 +4886,44 @@
     "verso": "Expulsa trabalhadores do campo, que vão para periferias sem infraestrutura."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "IBGE, Censo Agropecuário 2017, resultados preliminares",
+     "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/21905-censo-agro-2017-resultados-preliminares-mostram-queda-de-2-0-no-numero-de-estabelecimentos-e-alta-de-5-na-area-total.html?lang=pt-BR"
+    },
+    {
+     "nome": "IBGE, Censo Agropecuário 2017, agricultura familiar",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf"
+    },
+    {
+     "nome": "Lei de Terras (Lei 601, de 1850)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+    },
+    {
+     "nome": "Ministério da Agricultura, exportações de 2025",
+     "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agronegocio-brasileiro-fecha-2025-com-recorde-em-exportacoes-de-us-169-bilhoes-e-superavit-de-us-149-07-bilhoes"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A Lei de Terras teria permitido ter terra só comprando.",
+     "depois": "Isso valia para terras públicas dali em diante; quem já cultivava podia regularizar a posse.",
+     "fonte": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+    },
+    {
+     "antes": "“Uma das maiores concentrações de terra do mundo” não tinha fonte.",
+     "depois": "Ficou o dado do Censo: 47,5% da área em estabelecimentos de 1.000 hectares ou mais.",
+     "fonte": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/21905-censo-agro-2017-resultados-preliminares-mostram-queda-de-2-0-no-numero-de-estabelecimentos-e-alta-de-5-na-area-total.html?lang=pt-BR"
+    },
+    {
+     "antes": "Agronegócio e agricultura familiar não tinham números.",
+     "depois": "Entraram a parte nas exportações de 2025 e os dados do Censo.",
+     "fonte": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agronegocio-brasileiro-fecha-2025-com-recorde-em-exportacoes-de-us-169-bilhoes-e-superavit-de-us-149-07-bilhoes"
+    }
+   ]
+  },
   "area": "economia",
   "guiada": {
    "passos": [
