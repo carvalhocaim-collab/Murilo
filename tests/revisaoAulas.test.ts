@@ -10,6 +10,11 @@ describe('aulas conferidas', () => {
       for (const f of a.revisao!.fontes) expect(f.url, a.id).toMatch(/^https:\/\//);
     }
   });
+  it('em História, toda aula está conferida, por um selo ou pelo outro', () => {
+    const historia = aulas.filter((a) => a.area === 'historia');
+    expect(historia).toHaveLength(21);
+    for (const a of historia) expect(!!a.revisao?.fontes.length || !!a.conferido, a.id).toBe(true);
+  });
   it('erros corrigidos não voltam', () => {
     const texto = (id: string) => { const { revisao: _, ...a } = aulas.find((x) => x.id === id)!; return JSON.stringify(a); };
     expect(texto('filosofia-medieval')).not.toContain('“Creio para compreender.”');
@@ -17,6 +22,9 @@ describe('aulas conferidas', () => {
     expect(texto('sartre')).not.toContain('Viveu a vida toda com');
     expect(texto('darwin')).not.toContain('os dois apresentaram juntos');
     expect(texto('mudanca-climatica')).not.toContain('por um mecanismo parecido');
+    expect(texto('ginzburg')).toContain('1939–2026');
+    expect(texto('era-vargas')).not.toContain('se revezando até 1930');
+    expect(texto('brasil-imperio')).not.toContain('Só se podia ter terra comprando');
     expect(texto('genetica')).toContain('Raymond Gosling');
     expect(texto('vacinas-saude-publica')).not.toContain('a primeira doença eliminada');
   });

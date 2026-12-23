@@ -229,7 +229,7 @@
         "esperadas": [
           "Conhecer o passado ajuda a entender o presente",
           "O que se vê hoje ajuda a fazer perguntas ao passado",
-          "Exemplo: os campos da Normandia ajudaram Bloch a entender documentos medievais"
+          "Exemplo: ver os campos de hoje ajuda a entender documentos medievais"
         ],
         "erros": [
           {
@@ -786,7 +786,7 @@
         "erros": [
           {
             "erro": "Achar que o Ventre Livre libertou de fato as crianças",
-            "correcao": "Elas podiam ficar sob tutela do senhor até os 21 anos."
+            "correcao": "Elas ficavam com o senhor da mãe até os 8 anos, e ele podia usar o trabalho delas até os 21."
           },
           {
             "erro": "Dizer que a abolição foi um presente da princesa Isabel",
@@ -799,7 +799,7 @@
         "conceito": "Lei de Terras (1850)",
         "pergunta": "O que a Lei de Terras de 1850 mudou, e quem ela prejudicou?",
         "esperadas": [
-          "Só se podia ter terra pagando por ela",
+          "Terra pública só podia ser obtida pagando por ela",
           "Dificultou o acesso de libertos e pobres",
           "Saiu no mesmo ano do fim do tráfico"
         ],
@@ -938,7 +938,7 @@
         "conceito": "Milagre econômico",
         "pergunta": "O que foi o \"milagre econômico\", e qual foi o seu outro lado?",
         "esperadas": [
-          "Crescimento acima de 10% ao ano, entre 1968 e 1973, com grandes obras",
+          "Crescimento médio acima de 10% ao ano, entre 1968 e 1973, com grandes obras",
           "A riqueza ficou mais desigual",
           "Deixou endividamento externo e depois inflação"
         ],

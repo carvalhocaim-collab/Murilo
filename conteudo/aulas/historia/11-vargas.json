@@ -8,7 +8,7 @@
   "contexto": [
     "A República foi proclamada em 1889 por militares, com pouca participação popular. Na Primeira República (1889–1930), o poder ficou com as oligarquias de São Paulo e Minas, na chamada política do café com leite, sustentada pelo coronelismo e pelo voto de cabresto (o voto era aberto).",
     "Houve muitos conflitos: Canudos (1896–1897), a Revolta da Vacina (1904), a Revolta da Chibata (1910), greves operárias (1917) e o tenentismo. A crise do café de 1929 abalou a ordem.",
-    "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Criou a CLT (1943), o salário mínimo, a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
+    "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Voltou eleito em 1951 e governou até se matar, em agosto de 1954. Criou a CLT (1943), o salário mínimo (1940), a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
   ],
   "pergunta": "Como Vargas mudou o Brasil, e por que ele é lembrado como “pai dos pobres” e ditador ao mesmo tempo?",
   "conceitos": [
@@ -19,13 +19,13 @@
     },
     {
       "nome": "Política do café com leite",
-      "explicacao": "Alternância no poder entre as elites de São Paulo (café) e Minas Gerais (leite e café), apoiada pela política dos governadores.",
-      "exemplo": "Presidentes paulistas e mineiros se revezando até 1930."
+      "explicacao": "O nome dado ao peso das elites de São Paulo (café) e Minas Gerais (leite e café) na escolha dos presidentes, com apoio da política dos governadores. A historiadora Cláudia Viscardi mostra que a aliança era instável, e não um rodízio fixo.",
+      "exemplo": "A maioria dos presidentes vinha dos dois estados, mas houve exceções, como o gaúcho Hermes da Fonseca e o paraibano Epitácio Pessoa."
     },
     {
       "nome": "Trabalhismo",
       "explicacao": "Política de Vargas de dar direitos trabalhistas, organizando os sindicatos sob controle do Estado.",
-      "exemplo": "CLT, carteira de trabalho, férias, salário mínimo."
+      "exemplo": "CLT, carteira de trabalho e salário mínimo. Alguns direitos já existiam para certas categorias, como as férias, de 1925."
     },
     {
       "nome": "Populismo",
@@ -64,7 +64,7 @@
     {
       "nivel": 1,
       "frente": "O que foi a política do café com leite?",
-      "verso": "A alternância de SP e MG na presidência durante a Primeira República."
+      "verso": "O peso de SP e MG na escolha dos presidentes da Primeira República. Não era um rodízio fixo: a aliança era instável."
     },
     {
       "nivel": 1,
@@ -81,5 +81,39 @@
       "frente": "Por que a CLT é vista com ambiguidade?",
       "verso": "Deu direitos, mas atrelou sindicatos ao Estado e deixou os trabalhadores rurais de fora."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Cláudia Viscardi, estudo sobre a aliança entre Minas e São Paulo",
+        "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2351/2215/6568"
+      },
+      {
+        "nome": "Congresso em Foco, como era trabalhar antes da CLT",
+        "url": "https://www.congressoemfoco.com.br/noticia/118517/ferias-jornada-e-salario-como-era-trabalhar-no-brasil-antes-da-clt"
+      },
+      {
+        "nome": "Wikipédia, Getúlio Vargas (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O café com leite aparecia como rodízio de presidentes paulistas e mineiros.",
+        "depois": "A aliança era instável, e houve presidentes de outros estados.",
+        "fonte": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2351/2215/6568"
+      },
+      {
+        "antes": "As férias apareciam como criação de Vargas.",
+        "depois": "Uma lei de 1925 já dava 15 dias a parte dos trabalhadores.",
+        "fonte": "https://www.congressoemfoco.com.br/noticia/118517/ferias-jornada-e-salario-como-era-trabalhar-no-brasil-antes-da-clt"
+      },
+      {
+        "antes": "A aula não dizia que Vargas voltou ao poder.",
+        "depois": "Ele governou de novo de 1951 a 1954.",
+        "fonte": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+      }
+    ]
+  }
 }

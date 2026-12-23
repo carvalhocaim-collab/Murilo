@@ -1,13 +1,13 @@
 {
   "id": "ginzburg",
   "nome": "Carlo Ginzburg",
-  "datas": "1939–",
+  "datas": "1939–2026",
   "ano": 1939,
   "ficha": "carlo-ginzburg",
   "contexto": [
-    "Carlo Ginzburg nasceu em Turim, na Itália, filho de dois escritores, Natalia e Leone Ginzburg. Leone, judeu e antifascista, foi preso e morreu numa prisão nazista em Roma em 1944, quando Carlo tinha quatro anos.",
+    "Carlo Ginzburg nasceu em Turim, na Itália, filho da escritora Natalia Ginzburg e de Leone Ginzburg, professor e um dos fundadores da editora Einaudi. Leone, judeu e antifascista, foi preso e morreu sob tortura numa prisão de Roma ocupada pelos nazistas, em 1944, quando Carlo tinha quatro anos.",
     "Estudou em Pisa e começou a pesquisar arquivos da Inquisição no norte da Itália. Ali encontrou processos que davam voz, ainda que distorcida, a camponeses e artesãos que quase nunca deixavam registros escritos.",
-    "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa."
+    "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa. Morreu em Bolonha, em 17 de junho de 2026, aos 87 anos."
   ],
   "pergunta": "O que um único caso, bem estudado, pode revelar sobre uma época inteira?",
   "conceitos": [
@@ -44,17 +44,75 @@
     "fonte": "Ginzburg, O queijo e os vermes (1976), prefácio."
   },
   "criticas": [
-    { "quem": "Críticos da representatividade", "texto": "Como saber se um caso excepcional como Menocchio representa algo além de si mesmo? O risco é generalizar a partir de um indivíduo singular." },
-    { "quem": "Críticos do uso de fontes repressivas", "texto": "As palavras de Menocchio chegam filtradas pela Inquisição, sob ameaça de morte; reconstruir sua cultura a partir disso exige muita cautela." },
-    { "quem": "Historiadores das estruturas", "texto": "A micro-história pode virar coleção de casos curiosos, sem explicar as grandes transformações econômicas e sociais." }
+    {
+      "quem": "Críticos da representatividade",
+      "texto": "Como saber se um caso excepcional como Menocchio representa algo além de si mesmo? O risco é generalizar a partir de um indivíduo singular."
+    },
+    {
+      "quem": "Críticos do uso de fontes repressivas",
+      "texto": "As palavras de Menocchio chegam filtradas pela Inquisição, sob ameaça de morte; reconstruir sua cultura a partir disso exige muita cautela."
+    },
+    {
+      "quem": "Historiadores das estruturas",
+      "texto": "A micro-história pode virar coleção de casos curiosos, sem explicar as grandes transformações econômicas e sociais."
+    }
   ],
   "ligacao": "Ginzburg mostra ao Rascunho que a vida de uma pessoa comum vale como objeto de conhecimento. O próprio Rascunho é um pouco micro-história: um caso, olhado de perto, que diz algo sobre muitos.",
   "leia": "Ginzburg, O queijo e os vermes (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a micro-história?", "verso": "Reduzir a escala de observação, estudando em detalhe um caso, para ver o que as grandes sínteses não mostram." },
-    { "nivel": 1, "frente": "Quem foi Menocchio?", "verso": "Um moleiro do Friul processado pela Inquisição no século XVI, que dizia que o mundo nasceu como um queijo de onde surgiram vermes." },
-    { "nivel": 1, "frente": "O que é circularidade cultural?", "verso": "A troca constante de influências entre cultura popular e cultura das elites." },
-    { "nivel": 1, "frente": "O que é o paradigma indiciário?", "verso": "Conhecer a partir de pistas pequenas, como fazem o detetive, o médico e o especialista em arte." },
-    { "nivel": 4, "frente": "Qual o principal problema de representatividade na micro-história?", "verso": "Um caso excepcional pode não representar nada além de si mesmo; o risco é generalizar a partir dele." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a micro-história?",
+      "verso": "Reduzir a escala de observação, estudando em detalhe um caso, para ver o que as grandes sínteses não mostram."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quem foi Menocchio?",
+      "verso": "Um moleiro do Friul processado pela Inquisição no século XVI, que dizia que o mundo nasceu como um queijo de onde surgiram vermes."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é circularidade cultural?",
+      "verso": "A troca constante de influências entre cultura popular e cultura das elites."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o paradigma indiciário?",
+      "verso": "Conhecer a partir de pistas pequenas, como fazem o detetive, o médico e o especialista em arte."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual o principal problema de representatividade na micro-história?",
+      "verso": "Um caso excepcional pode não representar nada além de si mesmo; o risco é generalizar a partir dele."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "American Historical Association, Carlo Ginzburg (1939–2026) (em inglês)",
+        "url": "https://www.historians.org/perspectives-article/carlo-ginzburg-1939-2026/"
+      },
+      {
+        "nome": "Wikipédia, Carlo Ginzburg (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Carlo_Ginzburg"
+      },
+      {
+        "nome": "Wikipédia, Menocchio (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Menocchio"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Ginzburg aparecia como vivo.",
+        "depois": "Ele morreu em 17 de junho de 2026, aos 87 anos.",
+        "fonte": "https://www.historians.org/perspectives-article/carlo-ginzburg-1939-2026/"
+      },
+      {
+        "antes": "O pai era chamado de escritor.",
+        "depois": "Leone Ginzburg era professor, crítico e um dos fundadores da editora Einaudi.",
+        "fonte": "https://en.wikipedia.org/wiki/Carlo_Ginzburg"
+      }
+    ]
+  }
 }

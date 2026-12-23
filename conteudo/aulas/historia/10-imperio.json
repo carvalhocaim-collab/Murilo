@@ -6,8 +6,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Brasil virou sede do Império português.",
-    "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e a unidade do território, com uma elite agrária no comando. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
+    "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Rio virou sede do Império português. Em 1815, o Brasil deixou de ser colônia e passou a reino, unido a Portugal.",
+    "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e quase todo o território, com uma elite agrária no comando. A exceção foi a Cisplatina, que se tornou o Uruguai em 1828. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
     "O Segundo Reinado (1840–1889), de D. Pedro II, teve o café como base econômica. A pressão inglesa, as revoltas de escravizados e o movimento abolicionista levaram a leis graduais até a Lei Áurea, em 13 de maio de 1888. No ano seguinte caiu a monarquia."
   ],
   "pergunta": "Por que a independência do Brasil mudou tão pouco a estrutura social?",
@@ -24,19 +24,19 @@
     },
     {
       "nome": "Leis abolicionistas graduais",
-      "explicacao": "Antes da Lei Áurea vieram o fim do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
-      "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam sob tutela do senhor até os 21 anos."
+      "explicacao": "O tráfico de africanos já era proibido desde 1831, mas a proibição foi ignorada. Antes da Lei Áurea vieram o fim efetivo do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
+      "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam com o senhor da mãe até os 8 anos. Depois, ele escolhia entre receber uma indenização do Estado ou usar o trabalho deles até os 21."
     },
     {
       "nome": "Lei de Terras (1850)",
-      "explicacao": "Só se podia ter terra comprando. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
+      "explicacao": "As terras públicas só podiam ser obtidas por compra. Quem já ocupava e cultivava podia legalizar a posse. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
       "exemplo": "Imigrantes e ex-escravizados chegavam sem conseguir comprar terra."
     }
   ],
   "argumento": {
     "titulo": "Por que a abolição sem reforma manteve a desigualdade",
     "passos": [
-      "A Lei Áurea acabou com a escravidão em duas linhas, sem nenhuma medida para os libertos.",
+      "A Lei Áurea acabou com a escravidão num texto curtíssimo, sem nenhuma medida para os libertos.",
       "A Lei de Terras de 1850 já tinha fechado o acesso à terra para quem não tinha dinheiro.",
       "O Estado incentivou a imigração europeia para substituir a mão de obra, inclusive com a ideia racista de “branquear” o país.",
       "Os libertos ficaram sem terra, sem escola e disputando os piores trabalhos: a base da desigualdade racial brasileira."
@@ -74,12 +74,59 @@
     {
       "nivel": 2,
       "frente": "O que fez a Lei de Terras de 1850?",
-      "verso": "Só permitiu ter terra comprando, o que excluiu libertos e pobres."
+      "verso": "Determinou que terras públicas só fossem obtidas por compra, o que dificultou o acesso de libertos e pobres."
     },
     {
       "nivel": 4,
       "frente": "Por que a abolição “sem reforma” é criticada?",
       "verso": "Porque deixou os libertos sem terra, escola ou indenização, base da desigualdade racial."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Império do Brasil (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Empire_of_Brazil"
+      },
+      {
+        "nome": "Planalto, Lei de Terras de 1850",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+      },
+      {
+        "nome": "Senado, Lei do Ventre Livre de 1871",
+        "url": "https://legis.senado.leg.br/norma/543813/publicacao/15631093"
+      },
+      {
+        "nome": "Universidade Brown, a escravidão e a abolição no século XIX (em inglês)",
+        "url": "https://library.brown.edu/create/fivecenturiesofchange/?p=410"
+      },
+      {
+        "nome": "Senado, 200 anos da independência na Bahia",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/06/29/congresso-celebra-200-anos-de-independencia-da-bahia"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A Lei de Terras permitiria ter terra só comprando.",
+        "depois": "A regra valia para as terras públicas. Quem já cultivava podia legalizar a posse.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+      },
+      {
+        "antes": "Os filhos de escravizadas ficariam todos com o senhor até os 21 anos.",
+        "depois": "Aos 8 anos, o senhor escolhia entre a indenização e o trabalho até os 21.",
+        "fonte": "https://legis.senado.leg.br/norma/543813/publicacao/15631093"
+      },
+      {
+        "antes": "O fim do tráfico aparecia só em 1850.",
+        "depois": "Uma proibição anterior, que valia desde 1831, foi ignorada pelos traficantes.",
+        "fonte": "https://library.brown.edu/create/fivecenturiesofchange/?p=410"
+      },
+      {
+        "antes": "O Brasil teria mantido todo o território.",
+        "depois": "Perdeu a Cisplatina, atual Uruguai, em 1828.",
+        "fonte": "https://en.wikipedia.org/wiki/Empire_of_Brazil"
+      }
+    ]
+  }
 }

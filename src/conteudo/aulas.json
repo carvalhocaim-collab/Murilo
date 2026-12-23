@@ -7855,8 +7855,8 @@
   "ano": -484,
   "ficha": "herodoto-e-tucidides",
   "contexto": [
-   "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Envolveu-se em disputas políticas contra o tirano local e teve de deixar a cidade.",
-   "Viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
+   "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Uma fonte escrita muitos séculos depois conta que ele teve de deixar a cidade por causa de disputas com o tirano local, mas não há como confirmar.",
+   "Pelo que escreve, viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Alguns historiadores duvidam de parte dessas viagens. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
    "Escreveu as Histórias, cujo nome grego, historíai, quer dizer “investigações”. O objetivo, diz ele na primeira frase, é que os grandes feitos de gregos e bárbaros não sejam esquecidos, e explicar por que entraram em guerra: as Guerras Médicas (490–479 a.C.). Cícero o chamou de “pai da história”."
   ],
   "pergunta": "Como contar o passado quando quase tudo o que temos são relatos de outras pessoas?",
@@ -7946,6 +7946,31 @@
     "verso": "Escrever para agradar o público com histórias saborosas em vez de verdades verificadas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Heródoto (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Herodotus"
+    },
+    {
+     "nome": "Wikipédia, As Histórias (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Histories_(Herodotus)"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O exílio de Heródoto aparecia como fato certo.",
+     "depois": "A história vem de uma única fonte, a enciclopédia bizantina Suda.",
+     "fonte": "https://en.wikipedia.org/wiki/Herodotus"
+    },
+    {
+     "antes": "As viagens apareciam como certas.",
+     "depois": "Elas são deduzidas do que ele escreveu, sem datas firmes.",
+     "fonte": "https://en.wikipedia.org/wiki/Herodotus"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8136,6 +8161,16 @@
     "verso": "Foram em grande parte compostos por ele, com “o que cada um deveria dizer”, misturando relato e interpretação."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Tucídides (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Thucydides"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8240,7 +8275,7 @@
   "contexto": [
    "Marc Bloch nasceu em Lyon, na França, filho de um professor de história antiga, numa família judia de origem alsaciana. Estudou na École Normale Supérieure e se especializou em história medieval.",
    "Lutou na Primeira Guerra Mundial e foi condecorado. Depois, foi professor em Estrasburgo, onde conheceu Lucien Febvre. Juntos, fundaram em 1929 a revista Annales d’histoire économique et sociale, que mudou a forma de fazer história no século XX. Escreveu Os reis taumaturgos (1924) e A sociedade feudal (1939–1940).",
-   "Aos 53 anos, voltou ao exército na Segunda Guerra. Depois da derrota de 1940, escreveu A estranha derrota, sobre os erros da França. Entrou na Resistência em Lyon, foi preso e torturado pela Gestapo e fuzilado em 16 de junho de 1944. Deixou inacabado Apologia da história ou O ofício de historiador."
+   "Aos 53 anos, voltou ao exército na Segunda Guerra. Depois da derrota de 1940, escreveu A estranha derrota, sobre os erros da França. Entrou na Resistência em Lyon, foi preso e torturado pela Gestapo e fuzilado em 16 de junho de 1944. Deixou inacabado Apologia da história ou O ofício de historiador. Em 23 de junho de 2026, ele e a mulher, Simonne, foram homenageados no Panteão, em Paris."
   ],
   "pergunta": "Para que serve a história?",
   "conceitos": [
@@ -8262,7 +8297,7 @@
    {
     "nome": "Compreender o presente pelo passado e o passado pelo presente",
     "explicacao": "A incompreensão do presente nasce da ignorância do passado, mas também o presente ajuda a entender o passado: o historiador usa o que vê hoje para formular perguntas.",
-    "exemplo": "Bloch dizia que, ao ver os campos da Normandia, entendeu melhor documentos sobre a agricultura medieval."
+    "exemplo": "Observar o desenho dos campos de hoje ajuda a entender documentos antigos sobre a agricultura."
    }
   ],
   "argumento": {
@@ -8326,7 +8361,7 @@
     "modulo": "aula:bloch",
     "nivel": 1,
     "frente": "Como morreu Marc Bloch?",
-    "verso": "Fuzilado pela Gestapo em 1944, por participar da Resistência."
+    "verso": "Fuzilado pelos nazistas em junho de 1944, por participar da Resistência."
    },
    {
     "id": "p.bloch-6",
@@ -8336,6 +8371,34 @@
     "verso": "Falar em mentalidade de uma época pode apagar diferenças entre classes, regiões e indivíduos."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Marc Bloch (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Marc_Bloch"
+    },
+    {
+     "nome": "Panteão de Paris, homenagem a Marc e Simonne Bloch (2026, em francês)",
+     "url": "https://www.paris-pantheon.fr/notre-actualite/hommage-solennel-de-la-nation-a-marc-et-simonne-bloch-au-pantheon"
+    },
+    {
+     "nome": "Marc Bloch, Apologia da história (texto em português)",
+     "url": "https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/apologia_da_historia_-_marc_bloch.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A aula não falava da homenagem no Panteão.",
+     "depois": "Marc e Simonne Bloch entraram no Panteão em 23 de junho de 2026.",
+     "fonte": "https://www.paris-pantheon.fr/notre-actualite/hommage-solennel-de-la-nation-a-marc-et-simonne-bloch-au-pantheon"
+    },
+    {
+     "antes": "Uma lembrança sobre os campos da Normandia era atribuída a Bloch.",
+     "depois": "Não achei a frase no texto que abri. O exemplo ficou, sem dizer que é dele."
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8396,7 +8459,7 @@
      "esperadas": [
       "Conhecer o passado ajuda a entender o presente",
       "O que se vê hoje ajuda a fazer perguntas ao passado",
-      "Exemplo: os campos da Normandia ajudaram Bloch a entender documentos medievais"
+      "Exemplo: ver os campos de hoje ajuda a entender documentos medievais"
      ],
      "erros": [
       {
@@ -8425,8 +8488,8 @@
   "ficha": "fernand-braudel",
   "contexto": [
    "Fernand Braudel nasceu em Luméville, uma aldeia da Lorena, no leste da França, e passou parte da infância com a avó no campo. Foi professor de liceu na Argélia por quase dez anos, onde começou a se interessar pelo Mediterrâneo.",
-   "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que foi no Brasil que se tornou inteligente.",
-   "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II (1949). Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
+   "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que aquele foi o melhor período da sua vida.",
+   "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II, defendida em 1947 e publicada em 1949. Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
   ],
   "pergunta": "Que forças moldam a nossa vida sem que a gente perceba, por serem lentas demais?",
   "conceitos": [
@@ -8522,6 +8585,27 @@
     "verso": "Dá tanto peso às estruturas que sobra pouco lugar para a escolha humana e a política."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Fernand Braudel (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "“Foi no Brasil que se tornou inteligente.”",
+     "depois": "Não confirmei essa frase. A fonte aberta diz que ele chamou o período no Brasil de o melhor da vida.",
+     "fonte": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+    },
+    {
+     "antes": "A tese aparecia só com a data de 1949.",
+     "depois": "Ele a defendeu em 1947, e o livro saiu em 1949.",
+     "fonte": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8612,7 +8696,7 @@
   "ficha": "eric-hobsbawm-e-e-p-thompson",
   "contexto": [
    "Eric Hobsbawm nasceu em Alexandria, no Egito, em 1917, o ano da Revolução Russa, filho de pai inglês e mãe austríaca, ambos judeus. Cresceu em Viena e ficou órfão de pai e mãe aos 14 anos.",
-   "Foi morar com parentes em Berlim, onde viu a ascensão de Hitler e entrou para a juventude comunista. Em 1933 a família mudou-se para Londres. Estudou em Cambridge e permaneceu no Partido Comunista britânico praticamente a vida inteira, mesmo depois da invasão soviética da Hungria em 1956, decisão pela qual foi muito criticado.",
+   "Foi morar com parentes em Berlim, onde viu a ascensão de Hitler e entrou para a juventude comunista. Em 1933 a família mudou-se para Londres. Estudou em Cambridge e permaneceu no Partido Comunista britânico de 1936 até pouco antes de ele acabar, em 1991, mesmo depois da invasão soviética da Hungria em 1956, decisão pela qual foi muito criticado.",
    "Foi professor no Birkbeck College, em Londres, escola noturna para trabalhadores adultos. Escreveu a grande síntese do mundo moderno em quatro “eras”: das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991). Também escreveu sobre bandidos sociais, jazz e A invenção das tradições (1983)."
   ],
   "pergunta": "Como o mundo em que vivemos foi feito nos últimos duzentos anos?",
@@ -8709,6 +8793,26 @@
     "verso": "Ficou no Partido Comunista mesmo depois de 1956 e minimizou os crimes do stalinismo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Eric Hobsbawm (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Eric_Hobsbawm"
+    },
+    {
+     "nome": "London Review of Books, resenha de A invenção das tradições (1983, em inglês)",
+     "url": "https://lrb.co.uk/v05/n13/norman-stone/pastiche"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Ele teria ficado no partido “praticamente a vida inteira”.",
+     "depois": "Ficou de 1936 até pouco antes do fim do partido, em 1991.",
+     "fonte": "https://en.wikipedia.org/wiki/Eric_Hobsbawm"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8794,7 +8898,7 @@
   "ficha": "eric-hobsbawm-e-e-p-thompson",
   "contexto": [
    "Edward Palmer Thompson nasceu em Oxford, filho de pais metodistas que tinham sido missionários na Índia. O irmão mais velho, Frank, foi agente britânico junto aos guerrilheiros antifascistas da Bulgária e foi executado em 1944. Edward também lutou na Segunda Guerra, comandando tanques na Itália.",
-   "Depois da guerra, entrou no Partido Comunista, mas saiu em 1956, depois da invasão soviética da Hungria, e ajudou a fundar a “Nova Esquerda” britânica. Por anos, deu aulas de educação de adultos para trabalhadores em Yorkshire, no norte industrial da Inglaterra.",
+   "Entrou no Partido Comunista quando era estudante em Cambridge e saiu em 1956, depois da invasão soviética da Hungria, e ajudou a fundar a “Nova Esquerda” britânica. Por anos, deu aulas de educação de adultos para trabalhadores em Yorkshire, no norte industrial da Inglaterra.",
    "Dessa experiência saiu A formação da classe operária inglesa (1963), um dos livros de história mais influentes do século XX. Escreveu também sobre a “economia moral da multidão” e sobre o tempo nas fábricas. Nos anos 1980, foi um líder do movimento contra as armas nucleares."
   ],
   "pergunta": "Os trabalhadores apenas sofrem a história, ou também a fazem?",
@@ -8896,6 +9000,22 @@
     "verso": "A classe operária dele é quase toda masculina; ignora o gênero na experiência de classe."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, E. P. Thompson (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/E._P._Thompson"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Thompson teria entrado no Partido Comunista depois da guerra.",
+     "depois": "Entrou ainda estudante, em Cambridge.",
+     "fonte": "https://en.wikipedia.org/wiki/E._P._Thompson"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -8992,13 +9112,13 @@
  {
   "id": "ginzburg",
   "nome": "Carlo Ginzburg",
-  "datas": "1939–",
+  "datas": "1939–2026",
   "ano": 1939,
   "ficha": "carlo-ginzburg",
   "contexto": [
-   "Carlo Ginzburg nasceu em Turim, na Itália, filho de dois escritores, Natalia e Leone Ginzburg. Leone, judeu e antifascista, foi preso e morreu numa prisão nazista em Roma em 1944, quando Carlo tinha quatro anos.",
+   "Carlo Ginzburg nasceu em Turim, na Itália, filho da escritora Natalia Ginzburg e de Leone Ginzburg, professor e um dos fundadores da editora Einaudi. Leone, judeu e antifascista, foi preso e morreu sob tortura numa prisão de Roma ocupada pelos nazistas, em 1944, quando Carlo tinha quatro anos.",
    "Estudou em Pisa e começou a pesquisar arquivos da Inquisição no norte da Itália. Ali encontrou processos que davam voz, ainda que distorcida, a camponeses e artesãos que quase nunca deixavam registros escritos.",
-   "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa."
+   "Publicou Os andarilhos do bem (1966) e O queijo e os vermes (1976), que se tornou o livro mais conhecido da micro-história. Foi professor em Bolonha, na Universidade da Califórnia em Los Angeles e na Escola Normal de Pisa. Morreu em Bolonha, em 17 de junho de 2026, aos 87 anos."
   ],
   "pergunta": "O que um único caso, bem estudado, pode revelar sobre uma época inteira?",
   "conceitos": [
@@ -9087,6 +9207,35 @@
     "verso": "Um caso excepcional pode não representar nada além de si mesmo; o risco é generalizar a partir dele."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "American Historical Association, Carlo Ginzburg (1939–2026) (em inglês)",
+     "url": "https://www.historians.org/perspectives-article/carlo-ginzburg-1939-2026/"
+    },
+    {
+     "nome": "Wikipédia, Carlo Ginzburg (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Carlo_Ginzburg"
+    },
+    {
+     "nome": "Wikipédia, Menocchio (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Menocchio"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Ginzburg aparecia como vivo.",
+     "depois": "Ele morreu em 17 de junho de 2026, aos 87 anos.",
+     "fonte": "https://www.historians.org/perspectives-article/carlo-ginzburg-1939-2026/"
+    },
+    {
+     "antes": "O pai era chamado de escritor.",
+     "depois": "Leone Ginzburg era professor, crítico e um dos fundadores da editora Einaudi.",
+     "fonte": "https://en.wikipedia.org/wiki/Carlo_Ginzburg"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -9171,7 +9320,7 @@
   "ficha": "sergio-buarque-de-holanda",
   "contexto": [
    "Sérgio Buarque de Holanda nasceu em São Paulo e participou, ainda jovem, do movimento modernista de 1922, escrevendo críticas literárias. Formou-se em Direito no Rio de Janeiro e trabalhou como jornalista.",
-   "Entre 1929 e 1930 viveu em Berlim como correspondente. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
+   "A partir de 1929 viveu em Berlim como correspondente de jornal. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
    "Depois, virou historiador profissional e professor da USP, com livros como Monções (1945), Caminhos e fronteiras (1957) e Visão do paraíso (1959). Pediu aposentadoria em 1969 em protesto contra a cassação de colegas pela ditadura. Foi um dos fundadores do PT em 1980 e é pai do músico Chico Buarque."
   ],
   "pergunta": "Por que no Brasil o público e o privado se misturam tanto?",
@@ -9227,7 +9376,7 @@
     "texto": "O contraste entre semeador português e ladrilhador espanhol é exagerado: houve planejamento urbano português e desordem espanhola."
    }
   ],
-  "ligacao": "O homem cordial é um conceito muito cobrado no ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
+  "ligacao": "O homem cordial é um conceito útil para o ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
   "leia": "Sérgio Buarque de Holanda, Raízes do Brasil, capítulo 5 (nível 3).",
   "cartoes": [
    {
@@ -9273,6 +9422,30 @@
     "verso": "Explicar o Brasil por uma cultura ibérica e cordial esconde a desigualdade de classes produzida pela escravidão."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Sérgio Buarque de Holanda",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda"
+    },
+    {
+     "nome": "Pesquisa FAPESP, as centenárias raízes do Brasil",
+     "url": "https://revistapesquisa.fapesp.br/as-centenarias-raizes-do-brasil/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A estada em Berlim aparecia como de 1929 a 1930.",
+     "depois": "A fonte aberta fala em 1929 a 1931. A aula agora diz só quando começou.",
+     "fonte": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda"
+    },
+    {
+     "antes": "“Muito cobrado no ENEM.”",
+     "depois": "Não há contagem que prove isso."
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -9374,15 +9547,15 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
-   "A partir de 1530, Portugal ocupou o território com capitanias hereditárias e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
-   "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,8 milhões de africanos escravizados desembarcaram no Brasil até 1850, o maior número das Américas."
+   "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Uma estimativa da Funai fala em 5 milhões, mas os números variam muito. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
+   "A partir de 1530, Portugal ocupou o território com capitanias hereditárias (de 1534 em diante) e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
+   "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,86 milhões de africanos escravizados desembarcaram no Brasil, quase todos até 1850, o maior número das Américas."
   ],
   "pergunta": "Como a colonização montou as bases de desigualdade que o Brasil ainda carrega?",
   "conceitos": [
    {
     "nome": "Pacto colonial",
-    "explicacao": "A colônia existia para gerar lucro à metrópole: só podia comerciar com Portugal, vendendo matérias-primas e comprando produtos de lá.",
+    "explicacao": "A colônia existia para gerar lucro à metrópole: pela regra, só podia comerciar com Portugal e as outras colônias portuguesas, vendendo matérias-primas e comprando produtos de lá. Na prática, havia contrabando.",
     "exemplo": "O açúcar saía para a Europa; tecidos e ferramentas vinham de Portugal."
    },
    {
@@ -9398,7 +9571,7 @@
    {
     "nome": "Resistência",
     "explicacao": "Indígenas e africanos resistiram de muitas formas: fugas, revoltas, quilombos, preservação de línguas e religiões.",
-    "exemplo": "Palmares, em Alagoas, durou quase um século e teve Zumbi como líder."
+    "exemplo": "Palmares, um conjunto de povoados na capitania de Pernambuco (hoje Alagoas e Pernambuco), durou cerca de um século e teve líderes como Ganga Zumba e Zumbi."
    }
   ],
   "argumento": {
@@ -9429,7 +9602,7 @@
     "modulo": "aula:brasil-colonia",
     "nivel": 1,
     "frente": "O que era o pacto colonial?",
-    "verso": "A colônia só podia comerciar com a metrópole, vendendo matérias-primas e comprando produtos dela."
+    "verso": "A regra de que a colônia só podia comerciar com a metrópole e as outras colônias dela, vendendo matérias-primas e comprando produtos."
    },
    {
     "id": "p.brasil-colonia-2",
@@ -9443,7 +9616,7 @@
     "modulo": "aula:brasil-colonia",
     "nivel": 1,
     "frente": "O que foi Palmares?",
-    "verso": "O maior quilombo da colônia, em Alagoas, que resistiu por quase um século, com Zumbi como líder."
+    "verso": "O maior quilombo da colônia, na capitania de Pernambuco (hoje Alagoas e Pernambuco), que resistiu por cerca de um século, com líderes como Ganga Zumba e Zumbi."
    },
    {
     "id": "p.brasil-colonia-4",
@@ -9460,6 +9633,44 @@
     "verso": "Porque historiadores mostraram a violência sistemática e a alta mortalidade dos escravizados."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Agência Pública, checagem com o banco de dados do tráfico atlântico",
+     "url": "https://apublica.org/2018/08/truco-brasil-foi-o-local-que-mais-recebeu-escravos-nas-americas/"
+    },
+    {
+     "nome": "Pesquisa FAPESP, novos documentos sobre Palmares",
+     "url": "https://revistapesquisa.fapesp.br/documentos-originais-revelam-novos-aspectos-da-historia-de-palmares/"
+    },
+    {
+     "nome": "Wikipédia, Brasil colonial (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Colonial_Brazil"
+    },
+    {
+     "nome": "Pesquisa FAPESP, diversidade brasileira",
+     "url": "https://revistapesquisa.fapesp.br/diversidade-brasileira/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Palmares ficava só em Alagoas e durava “quase um século”.",
+     "depois": "Eram vários povoados, em terras hoje de Alagoas e Pernambuco. O último acabou em 1714, mais de um século depois do começo.",
+     "fonte": "https://revistapesquisa.fapesp.br/documentos-originais-revelam-novos-aspectos-da-historia-de-palmares/"
+    },
+    {
+     "antes": "O pacto colonial parecia funcionar sem exceção.",
+     "depois": "A regra incluía outras colônias portuguesas, e nem sempre era cumprida.",
+     "fonte": "https://en.wikipedia.org/wiki/Colonial_Brazil"
+    },
+    {
+     "antes": "“Milhões de indígenas” vinha sem número.",
+     "depois": "Entrou a estimativa da Funai, de 5 milhões, com o aviso de que os números variam.",
+     "fonte": "https://revistapesquisa.fapesp.br/diversidade-brasileira/"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -9551,8 +9762,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Brasil virou sede do Império português.",
-   "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e a unidade do território, com uma elite agrária no comando. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
+   "Em 1808, fugindo de Napoleão, a corte portuguesa se mudou para o Rio de Janeiro. Os portos foram abertos ao comércio, e o Rio virou sede do Império português. Em 1815, o Brasil deixou de ser colônia e passou a reino, unido a Portugal.",
+   "Em 1822, D. Pedro proclamou a independência. Ao contrário das repúblicas vizinhas, o Brasil virou uma monarquia e manteve a escravidão e quase todo o território, com uma elite agrária no comando. A exceção foi a Cisplatina, que se tornou o Uruguai em 1828. A Constituição de 1824 criou o Poder Moderador, que dava ao imperador a última palavra.",
    "O Segundo Reinado (1840–1889), de D. Pedro II, teve o café como base econômica. A pressão inglesa, as revoltas de escravizados e o movimento abolicionista levaram a leis graduais até a Lei Áurea, em 13 de maio de 1888. No ano seguinte caiu a monarquia."
   ],
   "pergunta": "Por que a independência do Brasil mudou tão pouco a estrutura social?",
@@ -9569,19 +9780,19 @@
    },
    {
     "nome": "Leis abolicionistas graduais",
-    "explicacao": "Antes da Lei Áurea vieram o fim do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
-    "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam sob tutela do senhor até os 21 anos."
+    "explicacao": "O tráfico de africanos já era proibido desde 1831, mas a proibição foi ignorada. Antes da Lei Áurea vieram o fim efetivo do tráfico (Lei Eusébio de Queirós, 1850), a Lei do Ventre Livre (1871) e a dos Sexagenários (1885).",
+    "exemplo": "Os filhos de escravizadas nascidos após 1871 eram “livres”, mas ficavam com o senhor da mãe até os 8 anos. Depois, ele escolhia entre receber uma indenização do Estado ou usar o trabalho deles até os 21."
    },
    {
     "nome": "Lei de Terras (1850)",
-    "explicacao": "Só se podia ter terra comprando. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
+    "explicacao": "As terras públicas só podiam ser obtidas por compra. Quem já ocupava e cultivava podia legalizar a posse. No mesmo ano em que o tráfico acabou, a lei dificultou que libertos e pobres virassem proprietários.",
     "exemplo": "Imigrantes e ex-escravizados chegavam sem conseguir comprar terra."
    }
   ],
   "argumento": {
    "titulo": "Por que a abolição sem reforma manteve a desigualdade",
    "passos": [
-    "A Lei Áurea acabou com a escravidão em duas linhas, sem nenhuma medida para os libertos.",
+    "A Lei Áurea acabou com a escravidão num texto curtíssimo, sem nenhuma medida para os libertos.",
     "A Lei de Terras de 1850 já tinha fechado o acesso à terra para quem não tinha dinheiro.",
     "O Estado incentivou a imigração europeia para substituir a mão de obra, inclusive com a ideia racista de “branquear” o país.",
     "Os libertos ficaram sem terra, sem escola e disputando os piores trabalhos: a base da desigualdade racial brasileira."
@@ -9627,7 +9838,7 @@
     "modulo": "aula:brasil-imperio",
     "nivel": 2,
     "frente": "O que fez a Lei de Terras de 1850?",
-    "verso": "Só permitiu ter terra comprando, o que excluiu libertos e pobres."
+    "verso": "Determinou que terras públicas só fossem obtidas por compra, o que dificultou o acesso de libertos e pobres."
    },
    {
     "id": "p.brasil-imperio-5",
@@ -9637,6 +9848,53 @@
     "verso": "Porque deixou os libertos sem terra, escola ou indenização, base da desigualdade racial."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Império do Brasil (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Empire_of_Brazil"
+    },
+    {
+     "nome": "Planalto, Lei de Terras de 1850",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+    },
+    {
+     "nome": "Senado, Lei do Ventre Livre de 1871",
+     "url": "https://legis.senado.leg.br/norma/543813/publicacao/15631093"
+    },
+    {
+     "nome": "Universidade Brown, a escravidão e a abolição no século XIX (em inglês)",
+     "url": "https://library.brown.edu/create/fivecenturiesofchange/?p=410"
+    },
+    {
+     "nome": "Senado, 200 anos da independência na Bahia",
+     "url": "https://www12.senado.leg.br/noticias/materias/2023/06/29/congresso-celebra-200-anos-de-independencia-da-bahia"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A Lei de Terras permitiria ter terra só comprando.",
+     "depois": "A regra valia para as terras públicas. Quem já cultivava podia legalizar a posse.",
+     "fonte": "https://www.planalto.gov.br/ccivil_03/leis/L0601-1850.htm"
+    },
+    {
+     "antes": "Os filhos de escravizadas ficariam todos com o senhor até os 21 anos.",
+     "depois": "Aos 8 anos, o senhor escolhia entre a indenização e o trabalho até os 21.",
+     "fonte": "https://legis.senado.leg.br/norma/543813/publicacao/15631093"
+    },
+    {
+     "antes": "O fim do tráfico aparecia só em 1850.",
+     "depois": "Uma proibição anterior, que valia desde 1831, foi ignorada pelos traficantes.",
+     "fonte": "https://library.brown.edu/create/fivecenturiesofchange/?p=410"
+    },
+    {
+     "antes": "O Brasil teria mantido todo o território.",
+     "depois": "Perdeu a Cisplatina, atual Uruguai, em 1828.",
+     "fonte": "https://en.wikipedia.org/wiki/Empire_of_Brazil"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -9683,7 +9941,7 @@
      "erros": [
       {
        "erro": "Achar que o Ventre Livre libertou de fato as crianças",
-       "correcao": "Elas podiam ficar sob tutela do senhor até os 21 anos."
+       "correcao": "Elas ficavam com o senhor da mãe até os 8 anos, e ele podia usar o trabalho delas até os 21."
       },
       {
        "erro": "Dizer que a abolição foi um presente da princesa Isabel",
@@ -9696,7 +9954,7 @@
      "conceito": "Lei de Terras (1850)",
      "pergunta": "O que a Lei de Terras de 1850 mudou, e quem ela prejudicou?",
      "esperadas": [
-      "Só se podia ter terra pagando por ela",
+      "Terra pública só podia ser obtida pagando por ela",
       "Dificultou o acesso de libertos e pobres",
       "Saiu no mesmo ano do fim do tráfico"
      ],
@@ -9730,7 +9988,7 @@
   "contexto": [
    "A República foi proclamada em 1889 por militares, com pouca participação popular. Na Primeira República (1889–1930), o poder ficou com as oligarquias de São Paulo e Minas, na chamada política do café com leite, sustentada pelo coronelismo e pelo voto de cabresto (o voto era aberto).",
    "Houve muitos conflitos: Canudos (1896–1897), a Revolta da Vacina (1904), a Revolta da Chibata (1910), greves operárias (1917) e o tenentismo. A crise do café de 1929 abalou a ordem.",
-   "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Criou a CLT (1943), o salário mínimo, a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
+   "Em 1930, Getúlio Vargas chegou ao poder por uma revolução. Ficou até 1945, com uma fase de ditadura, o Estado Novo (1937–1945). Voltou eleito em 1951 e governou até se matar, em agosto de 1954. Criou a CLT (1943), o salário mínimo (1940), a Justiça do Trabalho e indústrias de base, como a CSN, mas censurou, prendeu e perseguiu opositores."
   ],
   "pergunta": "Como Vargas mudou o Brasil, e por que ele é lembrado como “pai dos pobres” e ditador ao mesmo tempo?",
   "conceitos": [
@@ -9741,13 +9999,13 @@
    },
    {
     "nome": "Política do café com leite",
-    "explicacao": "Alternância no poder entre as elites de São Paulo (café) e Minas Gerais (leite e café), apoiada pela política dos governadores.",
-    "exemplo": "Presidentes paulistas e mineiros se revezando até 1930."
+    "explicacao": "O nome dado ao peso das elites de São Paulo (café) e Minas Gerais (leite e café) na escolha dos presidentes, com apoio da política dos governadores. A historiadora Cláudia Viscardi mostra que a aliança era instável, e não um rodízio fixo.",
+    "exemplo": "A maioria dos presidentes vinha dos dois estados, mas houve exceções, como o gaúcho Hermes da Fonseca e o paraibano Epitácio Pessoa."
    },
    {
     "nome": "Trabalhismo",
     "explicacao": "Política de Vargas de dar direitos trabalhistas, organizando os sindicatos sob controle do Estado.",
-    "exemplo": "CLT, carteira de trabalho, férias, salário mínimo."
+    "exemplo": "CLT, carteira de trabalho e salário mínimo. Alguns direitos já existiam para certas categorias, como as férias, de 1925."
    },
    {
     "nome": "Populismo",
@@ -9790,7 +10048,7 @@
     "modulo": "aula:era-vargas",
     "nivel": 1,
     "frente": "O que foi a política do café com leite?",
-    "verso": "A alternância de SP e MG na presidência durante a Primeira República."
+    "verso": "O peso de SP e MG na escolha dos presidentes da Primeira República. Não era um rodízio fixo: a aliança era instável."
    },
    {
     "id": "p.era-vargas-3",
@@ -9814,6 +10072,40 @@
     "verso": "Deu direitos, mas atrelou sindicatos ao Estado e deixou os trabalhadores rurais de fora."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Cláudia Viscardi, estudo sobre a aliança entre Minas e São Paulo",
+     "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2351/2215/6568"
+    },
+    {
+     "nome": "Congresso em Foco, como era trabalhar antes da CLT",
+     "url": "https://www.congressoemfoco.com.br/noticia/118517/ferias-jornada-e-salario-como-era-trabalhar-no-brasil-antes-da-clt"
+    },
+    {
+     "nome": "Wikipédia, Getúlio Vargas (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O café com leite aparecia como rodízio de presidentes paulistas e mineiros.",
+     "depois": "A aliança era instável, e houve presidentes de outros estados.",
+     "fonte": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2351/2215/6568"
+    },
+    {
+     "antes": "As férias apareciam como criação de Vargas.",
+     "depois": "Uma lei de 1925 já dava 15 dias a parte dos trabalhadores.",
+     "fonte": "https://www.congressoemfoco.com.br/noticia/118517/ferias-jornada-e-salario-como-era-trabalhar-no-brasil-antes-da-clt"
+    },
+    {
+     "antes": "A aula não dizia que Vargas voltou ao poder.",
+     "depois": "Ele governou de novo de 1951 a 1954.",
+     "fonte": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -9903,7 +10195,7 @@
   "tema": true,
   "contexto": [
    "Em 1964, um golpe civil-militar derrubou o presidente João Goulart, que defendia reformas como a agrária. Os militares ficaram no poder por 21 anos.",
-   "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de milhares de indígenas mortos.",
+   "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de estimar ao menos 8.350 indígenas mortos, em só dez povos estudados.",
    "O “milagre econômico” (1968–1973) cresceu a economia, mas concentrou renda e terminou em dívida externa e inflação. A pressão popular (greves do ABC, Anistia em 1979, Diretas Já em 1984) levou à redemocratização e à Constituição de 1988."
   ],
   "pergunta": "Como uma ditadura começa, se mantém e termina?",
@@ -9920,13 +10212,13 @@
    },
    {
     "nome": "Milagre econômico",
-    "explicacao": "Crescimento acima de 10% ao ano entre 1968 e 1973, com obras grandes, mas com concentração de renda e endividamento.",
-    "exemplo": "A frase do ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
+    "explicacao": "A economia cresceu 88% em seis anos, de 1968 a 1973, uma média perto de 11% ao ano, com obras grandes, mas com concentração de renda e endividamento.",
+    "exemplo": "A frase ligada ao ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
    },
    {
     "nome": "Abertura lenta, gradual e segura",
     "explicacao": "A transição foi controlada pelos militares: Anistia (1979), volta dos partidos, eleição indireta de Tancredo Neves (1985).",
-    "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje."
+    "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje. Em fevereiro de 2026, o STF começou a julgar se ela vale para crimes que continuaram depois de 1979, como esconder corpos, e o julgamento foi interrompido."
    }
   ],
   "argumento": {
@@ -9988,6 +10280,48 @@
     "verso": "Porque perdoou também agentes do Estado que torturaram e mataram."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Human Rights Watch, o relatório da Comissão da Verdade (2014)",
+     "url": "https://www.hrw.org/pt/news/2014/12/10/brasil-comissao-da-verdade-expoe-atrocidades-da-ditadura"
+    },
+    {
+     "nome": "Agência Pública, os indígenas mortos na ditadura",
+     "url": "https://apublica.org/2025/08/crimes-na-ditadura-entenda-por-que-indigenas-reivindicam-uma-nova-comissao-da-verdade/"
+    },
+    {
+     "nome": "Rádio Câmara, o milagre econômico",
+     "url": "https://www.camara.leg.br/radio/programas/279588-o-milagre-economico-brasileiro/"
+    },
+    {
+     "nome": "Conjur, o julgamento da Lei da Anistia no STF (fevereiro de 2026)",
+     "url": "https://conjur.com.br/2026-fev-13/stf-interrompe-julgamento-sobre-aplicacao-de-lei-de-anistia-para-crimes-permanentes/"
+    },
+    {
+     "nome": "Wikipédia, O golpe de 1964 (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/1964_Brazilian_coup_d%27%C3%A9tat"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "“Milhares de indígenas mortos” vinha sem número.",
+     "depois": "Ao menos 8.350, segundo a Comissão da Verdade, em dez povos.",
+     "fonte": "https://apublica.org/2025/08/crimes-na-ditadura-entenda-por-que-indigenas-reivindicam-uma-nova-comissao-da-verdade/"
+    },
+    {
+     "antes": "“Acima de 10% ao ano” em todos os anos do milagre.",
+     "depois": "Foi a média: 88% em seis anos.",
+     "fonte": "https://www.camara.leg.br/radio/programas/279588-o-milagre-economico-brasileiro/"
+    },
+    {
+     "antes": "A aula não citava o julgamento da Lei da Anistia em 2026.",
+     "depois": "O STF começou a julgar em fevereiro de 2026 e parou por um pedido de vista. Não achei o resultado final.",
+     "fonte": "https://conjur.com.br/2026-fev-13/stf-interrompe-julgamento-sobre-aplicacao-de-lei-de-anistia-para-crimes-permanentes/"
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [
@@ -10027,7 +10361,7 @@
      "conceito": "Milagre econômico",
      "pergunta": "O que foi o \"milagre econômico\", e qual foi o seu outro lado?",
      "esperadas": [
-      "Crescimento acima de 10% ao ano, entre 1968 e 1973, com grandes obras",
+      "Crescimento médio acima de 10% ao ano, entre 1968 e 1973, com grandes obras",
       "A riqueza ficou mais desigual",
       "Deixou endividamento externo e depois inflação"
      ],
@@ -10078,7 +10412,7 @@
    "O século XX teve duas guerras mundiais (1914–1918 e 1939–1945). A segunda incluiu o Holocausto, o assassinato de cerca de 6 milhões de judeus pelo regime nazista, além de ciganos, pessoas com deficiência e outros grupos.",
    "Depois de 1945, EUA (capitalismo) e URSS (socialismo) disputaram influência sem guerra direta entre eles: a Guerra Fria. Ela terminou com a queda do Muro de Berlim (1989) e o fim da URSS (1991)."
   ],
-  "pergunta": "Como as revoluções e guerras dos séculos XIX e XX moldaram o mundo de hoje?",
+  "pergunta": "Como as revoluções e guerras, do fim do século XVIII ao XX, moldaram o mundo de hoje?",
   "conceitos": [
    {
     "nome": "Revolução Francesa",
@@ -10114,7 +10448,7 @@
   "criticas": [
    {
     "quem": "Eurocentrismo",
-    "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), a primeira república fundada por ex-escravizados, e as lutas de independência na África e na Ásia."
+    "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), que criaram o primeiro país fundado por ex-escravizados, e as lutas de independência na África e na Ásia."
    },
    {
     "quem": "“Fim da história”?",
@@ -10157,9 +10491,37 @@
     "modulo": "aula:revolucoes-guerras",
     "nivel": 4,
     "frente": "Por que a Revolução Haitiana importa?",
-    "verso": "Foi a primeira república fundada por ex-escravizados, e mostra uma história além da Europa."
+    "verso": "Criou o primeiro país fundado por ex-escravizados, e mostra uma história além da Europa."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, O Holocausto (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+    },
+    {
+     "nome": "Wikipédia, A Revolução Haitiana (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+    },
+    {
+     "nome": "Wikipédia, O golpe de 1964 (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/1964_Brazilian_coup_d%27%C3%A9tat"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O Haiti aparecia como república desde o começo.",
+     "depois": "As fontes divergem: Dessalines proclamou uma república, mas logo governou como imperador. A aula agora diz “país”.",
+     "fonte": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+    },
+    {
+     "antes": "A pergunta da aula falava só dos séculos XIX e XX.",
+     "depois": "As revoluções Francesa e Industrial começaram no século XVIII."
+    }
+   ]
+  },
   "area": "historia",
   "guiada": {
    "passos": [

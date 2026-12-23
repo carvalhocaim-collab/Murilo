@@ -6,7 +6,7 @@
   "ficha": "sergio-buarque-de-holanda",
   "contexto": [
     "Sérgio Buarque de Holanda nasceu em São Paulo e participou, ainda jovem, do movimento modernista de 1922, escrevendo críticas literárias. Formou-se em Direito no Rio de Janeiro e trabalhou como jornalista.",
-    "Entre 1929 e 1930 viveu em Berlim como correspondente. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
+    "A partir de 1929 viveu em Berlim como correspondente de jornal. Ali leu Max Weber e outros pensadores alemães, o que marcou seu modo de pensar o Brasil. Na volta, escreveu Raízes do Brasil (1936), num momento em que o país discutia que tipo de modernização queria, entre o comunismo e o integralismo.",
     "Depois, virou historiador profissional e professor da USP, com livros como Monções (1945), Caminhos e fronteiras (1957) e Visão do paraíso (1959). Pediu aposentadoria em 1969 em protesto contra a cassação de colegas pela ditadura. Foi um dos fundadores do PT em 1980 e é pai do músico Chico Buarque."
   ],
   "pergunta": "Por que no Brasil o público e o privado se misturam tanto?",
@@ -49,18 +49,75 @@
     "fonte": "Sérgio Buarque de Holanda, Raízes do Brasil (1936), capítulo 5, “O homem cordial”."
   },
   "criticas": [
-    { "quem": "Cassiano Ricardo", "texto": "Leu “cordial” como bondade e defendeu que o brasileiro é pacífico e generoso, o que Sérgio Buarque precisou rebater explicando o sentido da palavra." },
-    { "quem": "Jessé Souza", "texto": "A ideia de herança ibérica e de cordialidade explica os problemas do Brasil por uma suposta cultura nacional e esconde a desigualdade de classes produzida pela escravidão e pelo capitalismo." },
-    { "quem": "Historiadores recentes", "texto": "O contraste entre semeador português e ladrilhador espanhol é exagerado: houve planejamento urbano português e desordem espanhola." }
+    {
+      "quem": "Cassiano Ricardo",
+      "texto": "Leu “cordial” como bondade e defendeu que o brasileiro é pacífico e generoso, o que Sérgio Buarque precisou rebater explicando o sentido da palavra."
+    },
+    {
+      "quem": "Jessé Souza",
+      "texto": "A ideia de herança ibérica e de cordialidade explica os problemas do Brasil por uma suposta cultura nacional e esconde a desigualdade de classes produzida pela escravidão e pelo capitalismo."
+    },
+    {
+      "quem": "Historiadores recentes",
+      "texto": "O contraste entre semeador português e ladrilhador espanhol é exagerado: houve planejamento urbano português e desordem espanhola."
+    }
   ],
-  "ligacao": "O homem cordial é um conceito muito cobrado no ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
+  "ligacao": "O homem cordial é um conceito útil para o ENEM. Para o Rascunho, ele ajuda a explicar por que “quem indica” pesa tanto nas oportunidades, e a crítica de Jessé Souza lembra de não reduzir tudo à cultura.",
   "leia": "Sérgio Buarque de Holanda, Raízes do Brasil, capítulo 5 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que significa “homem cordial” em Sérgio Buarque?", "verso": "Não é bondoso: é quem age pelo coração (afeto, intimidade) e trata as relações públicas como pessoais." },
-    { "nivel": 1, "frente": "O que é patrimonialismo?", "verso": "Tratar os cargos e bens públicos como propriedade de quem os ocupa, preenchidos por confiança pessoal." },
-    { "nivel": 1, "frente": "Qual a diferença entre semeador e ladrilhador?", "verso": "Portugueses semearam cidades desordenadas no litoral; espanhóis ladrilharam cidades planejadas em xadrez." },
-    { "nivel": 1, "frente": "Qual a diferença entre o aventureiro e o trabalhador?", "verso": "O aventureiro busca ganhos rápidos sem esforço metódico; o trabalhador valoriza estabilidade e esforço lento." },
-    { "nivel": 1, "frente": "Em que ano saiu Raízes do Brasil?", "verso": "1936." },
-    { "nivel": 4, "frente": "Qual a crítica de Jessé Souza a Sérgio Buarque?", "verso": "Explicar o Brasil por uma cultura ibérica e cordial esconde a desigualdade de classes produzida pela escravidão." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que significa “homem cordial” em Sérgio Buarque?",
+      "verso": "Não é bondoso: é quem age pelo coração (afeto, intimidade) e trata as relações públicas como pessoais."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é patrimonialismo?",
+      "verso": "Tratar os cargos e bens públicos como propriedade de quem os ocupa, preenchidos por confiança pessoal."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre semeador e ladrilhador?",
+      "verso": "Portugueses semearam cidades desordenadas no litoral; espanhóis ladrilharam cidades planejadas em xadrez."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre o aventureiro e o trabalhador?",
+      "verso": "O aventureiro busca ganhos rápidos sem esforço metódico; o trabalhador valoriza estabilidade e esforço lento."
+    },
+    {
+      "nivel": 1,
+      "frente": "Em que ano saiu Raízes do Brasil?",
+      "verso": "1936."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Jessé Souza a Sérgio Buarque?",
+      "verso": "Explicar o Brasil por uma cultura ibérica e cordial esconde a desigualdade de classes produzida pela escravidão."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Sérgio Buarque de Holanda",
+        "url": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda"
+      },
+      {
+        "nome": "Pesquisa FAPESP, as centenárias raízes do Brasil",
+        "url": "https://revistapesquisa.fapesp.br/as-centenarias-raizes-do-brasil/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A estada em Berlim aparecia como de 1929 a 1930.",
+        "depois": "A fonte aberta fala em 1929 a 1931. A aula agora diz só quando começou.",
+        "fonte": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda"
+      },
+      {
+        "antes": "“Muito cobrado no ENEM.”",
+        "depois": "Não há contagem que prove isso."
+      }
+    ]
+  }
 }

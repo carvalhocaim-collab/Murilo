@@ -10,7 +10,7 @@
     "O século XX teve duas guerras mundiais (1914–1918 e 1939–1945). A segunda incluiu o Holocausto, o assassinato de cerca de 6 milhões de judeus pelo regime nazista, além de ciganos, pessoas com deficiência e outros grupos.",
     "Depois de 1945, EUA (capitalismo) e URSS (socialismo) disputaram influência sem guerra direta entre eles: a Guerra Fria. Ela terminou com a queda do Muro de Berlim (1989) e o fim da URSS (1991)."
   ],
-  "pergunta": "Como as revoluções e guerras dos séculos XIX e XX moldaram o mundo de hoje?",
+  "pergunta": "Como as revoluções e guerras, do fim do século XVIII ao XX, moldaram o mundo de hoje?",
   "conceitos": [
     {
       "nome": "Revolução Francesa",
@@ -46,7 +46,7 @@
   "criticas": [
     {
       "quem": "Eurocentrismo",
-      "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), a primeira república fundada por ex-escravizados, e as lutas de independência na África e na Ásia."
+      "texto": "Contar a história mundial só pela Europa esconde as revoluções do Haiti (1791–1804), que criaram o primeiro país fundado por ex-escravizados, e as lutas de independência na África e na Ásia."
     },
     {
       "quem": "“Fim da história”?",
@@ -79,7 +79,35 @@
     {
       "nivel": 4,
       "frente": "Por que a Revolução Haitiana importa?",
-      "verso": "Foi a primeira república fundada por ex-escravizados, e mostra uma história além da Europa."
+      "verso": "Criou o primeiro país fundado por ex-escravizados, e mostra uma história além da Europa."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, O Holocausto (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+      },
+      {
+        "nome": "Wikipédia, A Revolução Haitiana (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+      },
+      {
+        "nome": "Wikipédia, O golpe de 1964 (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/1964_Brazilian_coup_d%27%C3%A9tat"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O Haiti aparecia como república desde o começo.",
+        "depois": "As fontes divergem: Dessalines proclamou uma república, mas logo governou como imperador. A aula agora diz “país”.",
+        "fonte": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+      },
+      {
+        "antes": "A pergunta da aula falava só dos séculos XIX e XX.",
+        "depois": "As revoluções Francesa e Industrial começaram no século XVIII."
+      }
+    ]
+  }
 }

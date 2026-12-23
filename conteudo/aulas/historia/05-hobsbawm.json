@@ -6,7 +6,7 @@
   "ficha": "eric-hobsbawm-e-e-p-thompson",
   "contexto": [
     "Eric Hobsbawm nasceu em Alexandria, no Egito, em 1917, o ano da Revolução Russa, filho de pai inglês e mãe austríaca, ambos judeus. Cresceu em Viena e ficou órfão de pai e mãe aos 14 anos.",
-    "Foi morar com parentes em Berlim, onde viu a ascensão de Hitler e entrou para a juventude comunista. Em 1933 a família mudou-se para Londres. Estudou em Cambridge e permaneceu no Partido Comunista britânico praticamente a vida inteira, mesmo depois da invasão soviética da Hungria em 1956, decisão pela qual foi muito criticado.",
+    "Foi morar com parentes em Berlim, onde viu a ascensão de Hitler e entrou para a juventude comunista. Em 1933 a família mudou-se para Londres. Estudou em Cambridge e permaneceu no Partido Comunista britânico de 1936 até pouco antes de ele acabar, em 1991, mesmo depois da invasão soviética da Hungria em 1956, decisão pela qual foi muito criticado.",
     "Foi professor no Birkbeck College, em Londres, escola noturna para trabalhadores adultos. Escreveu a grande síntese do mundo moderno em quatro “eras”: das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991). Também escreveu sobre bandidos sociais, jazz e A invenção das tradições (1983)."
   ],
   "pergunta": "Como o mundo em que vivemos foi feito nos últimos duzentos anos?",
@@ -44,18 +44,71 @@
     "fonte": "Hobsbawm e Ranger (orgs.), A invenção das tradições (1983), introdução."
   },
   "criticas": [
-    { "quem": "Críticos de sua militância (Tony Judt e outros)", "texto": "Hobsbawm minimizou os crimes do stalinismo e, numa entrevista de 1994, disse que os milhões de mortos teriam valido a pena se tivessem produzido uma sociedade comunista, frase que gerou forte reação." },
-    { "quem": "Historiadores liberais e conservadores", "texto": "A Era dos Extremos dá peso demais à economia e à luta de classes e pouco à religião, à cultura e às escolhas individuais." },
-    { "quem": "Historiadores do Sul Global", "texto": "Suas sínteses são muito centradas na Europa; a Ásia, a África e a América Latina aparecem como periferia da história." }
+    {
+      "quem": "Críticos de sua militância (Tony Judt e outros)",
+      "texto": "Hobsbawm minimizou os crimes do stalinismo e, numa entrevista de 1994, disse que os milhões de mortos teriam valido a pena se tivessem produzido uma sociedade comunista, frase que gerou forte reação."
+    },
+    {
+      "quem": "Historiadores liberais e conservadores",
+      "texto": "A Era dos Extremos dá peso demais à economia e à luta de classes e pouco à religião, à cultura e às escolhas individuais."
+    },
+    {
+      "quem": "Historiadores do Sul Global",
+      "texto": "Suas sínteses são muito centradas na Europa; a Ásia, a África e a América Latina aparecem como periferia da história."
+    }
   ],
   "ligacao": "Hobsbawm é ótimo para o ENEM, que cobra muito dos séculos XIX e XX. A ideia de tradição inventada ajuda o Rascunho a desconfiar do “sempre foi assim”.",
   "leia": "Hobsbawm, A era dos extremos, capítulo 1 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a dupla revolução para Hobsbawm?", "verso": "A combinação da Revolução Industrial britânica com a Revolução Francesa, que fundou o mundo moderno." },
-    { "nivel": 1, "frente": "Quando começa e termina o breve século XX?", "verso": "De 1914 (Primeira Guerra) a 1991 (fim da URSS)." },
-    { "nivel": 1, "frente": "Quais as quatro eras de Hobsbawm?", "verso": "Das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991)." },
-    { "nivel": 1, "frente": "O que é uma tradição inventada?", "verso": "Uma prática apresentada como antiga, mas criada recentemente para legitimar Estados e criar identidade." },
-    { "nivel": 1, "frente": "O que foi a era de ouro?", "verso": "O período de 1945 a 1973 de crescimento excepcional, pleno emprego e Estado de bem-estar nos países ricos." },
-    { "nivel": 4, "frente": "Por que Hobsbawm foi criticado por sua militância?", "verso": "Ficou no Partido Comunista mesmo depois de 1956 e minimizou os crimes do stalinismo." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a dupla revolução para Hobsbawm?",
+      "verso": "A combinação da Revolução Industrial britânica com a Revolução Francesa, que fundou o mundo moderno."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quando começa e termina o breve século XX?",
+      "verso": "De 1914 (Primeira Guerra) a 1991 (fim da URSS)."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as quatro eras de Hobsbawm?",
+      "verso": "Das Revoluções (1789–1848), do Capital (1848–1875), dos Impérios (1875–1914) e dos Extremos (1914–1991)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é uma tradição inventada?",
+      "verso": "Uma prática apresentada como antiga, mas criada recentemente para legitimar Estados e criar identidade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que foi a era de ouro?",
+      "verso": "O período de 1945 a 1973 de crescimento excepcional, pleno emprego e Estado de bem-estar nos países ricos."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que Hobsbawm foi criticado por sua militância?",
+      "verso": "Ficou no Partido Comunista mesmo depois de 1956 e minimizou os crimes do stalinismo."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Eric Hobsbawm (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Eric_Hobsbawm"
+      },
+      {
+        "nome": "London Review of Books, resenha de A invenção das tradições (1983, em inglês)",
+        "url": "https://lrb.co.uk/v05/n13/norman-stone/pastiche"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Ele teria ficado no partido “praticamente a vida inteira”.",
+        "depois": "Ficou de 1936 até pouco antes do fim do partido, em 1991.",
+        "fonte": "https://en.wikipedia.org/wiki/Eric_Hobsbawm"
+      }
+    ]
+  }
 }
