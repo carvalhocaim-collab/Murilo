@@ -6,8 +6,8 @@
   "ficha": "charles-darwin",
   "contexto": [
     "Charles Darwin nasceu em Shrewsbury, na Inglaterra, numa família rica: o pai era médico e o avô, Erasmus Darwin, já especulava sobre evolução. Começou medicina em Edimburgo, mas não suportava ver cirurgias sem anestesia. Foi para Cambridge estudar para ser pastor anglicano e lá se apaixonou por coletar besouros.",
-    "Aos 22 anos embarcou no navio HMS Beagle numa viagem de cinco anos (1831–1836) ao redor do mundo. Passou pelo Brasil, onde ficou impressionado com a floresta e horrorizado com a escravidão. Nas ilhas Galápagos, observou que tentilhões e tartarugas variavam de ilha para ilha.",
-    "De volta, formulou a teoria da seleção natural por volta de 1838, mas guardou-a por cerca de vinte anos, coletando provas e com medo da reação religiosa. Em 1858 recebeu uma carta de Alfred Russel Wallace com a mesma ideia; os dois apresentaram juntos, e Darwin publicou A origem das espécies em 1859. Sofreu de uma doença crônica misteriosa a vida toda e perdeu a filha Annie aos dez anos."
+    "Aos 22 anos embarcou no navio HMS Beagle numa viagem de cinco anos (1831–1836) ao redor do mundo. Passou pelo Brasil, onde ficou impressionado com a floresta e horrorizado com a escravidão. Nas ilhas Galápagos, notou que os pássaros chamados tordos-imitadores mudavam de ilha para ilha e ouviu que o mesmo valia para as tartarugas. Os famosos tentilhões ele nem reconheceu na hora: foi o ornitólogo John Gould, já em Londres, em 1837, quem mostrou que eram várias espécies.",
+    "De volta, formulou a teoria da seleção natural por volta de 1838, mas só a publicou cerca de vinte anos depois. Nesse tempo juntou provas, fez outros trabalhos e ficou muito doente. Costuma-se dizer que ele teve medo da reação religiosa, mas há historiadores que contestam isso. Em 1858 recebeu uma carta de Alfred Russel Wallace com a mesma ideia; textos dos dois foram lidos na mesma sessão de uma sociedade científica de Londres, sem que nenhum deles estivesse lá, e Darwin publicou A origem das espécies em 1859. Sofreu de uma doença crônica misteriosa a vida toda e perdeu a filha Annie aos dez anos."
   ],
   "pergunta": "Como surge tanta diversidade de seres vivos sem ninguém planejar?",
   "conceitos": [
@@ -49,18 +49,85 @@
     "fonte": "Darwin, A origem das espécies (1859), capítulos 3 e 4."
   },
   "criticas": [
-    { "quem": "Cientistas do século XIX (Fleeming Jenkin, Lord Kelvin)", "texto": "Darwin não sabia como a herança funcionava, e Kelvin calculou que a Terra seria jovem demais para tanta evolução. Ambos os problemas foram resolvidos depois, pela genética de Mendel e pela datação radioativa." },
-    { "quem": "Críticos do darwinismo social", "texto": "A expressão “sobrevivência do mais apto” (de Herbert Spencer) foi usada para justificar desigualdade, racismo e eugenia, algo que distorce a teoria biológica." },
-    { "quem": "Biólogos posteriores (Stephen Jay Gould, Niles Eldredge)", "texto": "A evolução nem sempre é lenta e gradual: há longos períodos de estabilidade e mudanças relativamente rápidas (equilíbrio pontuado)." }
+    {
+      "quem": "Cientistas do século XIX (Fleeming Jenkin, Lord Kelvin)",
+      "texto": "Darwin não sabia como a herança funcionava, e Kelvin calculou que a Terra seria jovem demais para tanta evolução. Ambos os problemas foram resolvidos depois, pela genética de Mendel e pela datação radioativa."
+    },
+    {
+      "quem": "Críticos do darwinismo social",
+      "texto": "A expressão “sobrevivência do mais apto” (de Herbert Spencer) foi usada para justificar desigualdade, racismo e eugenia, algo que distorce a teoria biológica."
+    },
+    {
+      "quem": "Biólogos posteriores (Stephen Jay Gould, Niles Eldredge)",
+      "texto": "A evolução nem sempre é lenta e gradual: há longos períodos de estabilidade e mudanças relativamente rápidas (equilíbrio pontuado)."
+    }
   ],
   "ligacao": "Darwin ensina ao Rascunho como estruturas complexas surgem sem plano, e a segunda crítica alerta para um erro comum: usar a biologia para dizer que a desigualdade social é natural.",
   "leia": "Darwin, A viagem do Beagle, trechos sobre o Brasil (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "Quais os três ingredientes da seleção natural?", "verso": "Variação herdável, excesso de nascimentos (luta pela existência) e sobrevivência diferencial dos mais adaptados ao ambiente." },
-    { "nivel": 1, "frente": "Em que ano saiu A origem das espécies?", "verso": "1859." },
-    { "nivel": 1, "frente": "Quem chegou à mesma ideia que Darwin ao mesmo tempo?", "verso": "Alfred Russel Wallace." },
-    { "nivel": 1, "frente": "O que é ancestralidade comum?", "verso": "Todas as espécies descendem, com modificações, de ancestrais comuns, formando uma árvore da vida." },
-    { "nivel": 1, "frente": "A seleção natural tem um objetivo?", "verso": "Não: só favorece o que funciona naquele ambiente naquele momento, sem plano prévio." },
-    { "nivel": 4, "frente": "O que é o darwinismo social e por que é criticado?", "verso": "O uso da “sobrevivência do mais apto” para justificar desigualdade, racismo e eugenia, distorcendo a biologia." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Quais os três ingredientes da seleção natural?",
+      "verso": "Variação herdável, excesso de nascimentos (luta pela existência) e sobrevivência diferencial dos mais adaptados ao ambiente."
+    },
+    {
+      "nivel": 1,
+      "frente": "Em que ano saiu A origem das espécies?",
+      "verso": "1859."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quem chegou à mesma ideia que Darwin ao mesmo tempo?",
+      "verso": "Alfred Russel Wallace."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é ancestralidade comum?",
+      "verso": "Todas as espécies descendem, com modificações, de ancestrais comuns, formando uma árvore da vida."
+    },
+    {
+      "nivel": 1,
+      "frente": "A seleção natural tem um objetivo?",
+      "verso": "Não: só favorece o que funciona naquele ambiente naquele momento, sem plano prévio."
+    },
+    {
+      "nivel": 4,
+      "frente": "O que é o darwinismo social e por que é criticado?",
+      "verso": "O uso da “sobrevivência do mais apto” para justificar desigualdade, racismo e eugenia, distorcendo a biologia."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Darwin (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+      },
+      {
+        "nome": "Wikipédia, A publicação da teoria de Darwin (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Publication_of_Darwin%27s_theory"
+      },
+      {
+        "nome": "Universidade de Cambridge, a demora de Darwin (em inglês)",
+        "url": "https://cam.ac.uk/node/25573"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Darwin teria visto nas Galápagos que os tentilhões mudavam de ilha para ilha.",
+        "depois": "Ele notou isso nos tordos-imitadores. As espécies de tentilhões foram identificadas por John Gould em Londres.",
+        "fonte": "https://en.wikipedia.org/wiki/Charles_Darwin"
+      },
+      {
+        "antes": "O medo da reação religiosa aparecia como motivo certo da demora.",
+        "depois": "O historiador John van Wyhe contesta: Darwin estava ocupado, doente e reunindo provas.",
+        "fonte": "https://cam.ac.uk/node/25573"
+      },
+      {
+        "antes": "Darwin e Wallace teriam apresentado a teoria juntos.",
+        "depois": "Os textos foram lidos por outra pessoa. Wallace estava na Ásia, e Darwin, no enterro de um filho.",
+        "fonte": "https://en.wikipedia.org/wiki/Publication_of_Darwin%27s_theory"
+      }
+    ]
+  }
 }

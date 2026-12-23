@@ -940,7 +940,7 @@
         "erros": [
           {
             "erro": "Achar que amostra grande resolve tudo",
-            "correcao": "Se ela for mal escolhida, o erro só fica maior e mais convincente."
+            "correcao": "Se ela for mal escolhida, o erro continua e ainda parece mais convincente."
           }
         ],
         "palavra": "acaso"

@@ -7,8 +7,8 @@
   "ficha": "galileu-galilei",
   "contexto": [
    "Galileu Galilei nasceu em Pisa, na Itália, filho de um músico e teórico da música que fazia experimentos com cordas. Começou a estudar medicina, mas largou para se dedicar à matemática. Foi professor em Pisa e depois, por 18 anos, em Pádua, na república de Veneza.",
-   "Em 1609 soube de um instrumento holandês que aproximava objetos distantes, construiu sua própria luneta e a apontou para o céu. Viu montanhas na Lua, as fases de Vênus, manchas no Sol e quatro luas girando em torno de Júpiter. Publicou parte disso em O mensageiro das estrelas (1610) e ficou famoso.",
-   "Defendeu o modelo de Copérnico, em que a Terra gira em torno do Sol. Em 1616 a Igreja proibiu ensinar o copernicanismo como verdade. Em 1632 publicou o Diálogo sobre os dois máximos sistemas do mundo; foi julgado pela Inquisição em 1633, obrigado a renegar a tese e condenado à prisão domiciliar perpétua. Cego no fim da vida, ainda escreveu Duas novas ciências (1638), base da física moderna."
+   "Em 1609 soube de um instrumento holandês que aproximava objetos distantes, construiu sua própria luneta e a apontou para o céu. Viu montanhas na Lua e quatro luas girando em torno de Júpiter, publicou tudo em O mensageiro das estrelas (março de 1610) e ficou famoso. Depois observou também as fases de Vênus, no fim de 1610, e manchas no Sol, tema de um livro de 1613.",
+   "Defendeu o modelo de Copérnico, em que a Terra gira em torno do Sol. Em 1616 a Igreja suspendeu o livro de Copérnico até ser corrigido e mandou Galileu não defender nem ensinar que a Terra se move. Em 1632 publicou o Diálogo sobre os dois máximos sistemas do mundo; foi julgado pela Inquisição em 1633, obrigado a renegar a tese e condenado à prisão domiciliar perpétua. Preso em casa, escreveu Duas novas ciências (1638), uma das bases da física moderna. Ficou cego no ano em que o livro saiu."
   ],
   "pergunta": "Em quem confiar quando a autoridade diz uma coisa e a observação mostra outra?",
   "conceitos": [
@@ -29,7 +29,7 @@
    },
    {
     "nome": "Inércia e relatividade do movimento",
-    "explicacao": "Um corpo em movimento tende a continuar em movimento se nada o impedir. E dentro de um navio que se move suavemente, não dá para perceber o movimento, o que respondia à objeção de que sentiríamos a Terra girar.",
+    "explicacao": "Um corpo em movimento tende a continuar em movimento se nada o impedir. Galileu pensava sobretudo no movimento ao longo da superfície da Terra, que é curva; a versão em linha reta, que se estuda na escola, foi firmada depois, por Descartes e Newton. E dentro de um navio que se move suavemente, não dá para perceber o movimento, o que respondia à objeção de que sentiríamos a Terra girar.",
     "exemplo": "Num avião em velocidade constante, você joga uma moeda para cima e ela cai de volta na sua mão."
    }
   ],
@@ -50,7 +50,7 @@
     "texto": "Na época, não havia prova decisiva de que a Terra se movia; Galileu deveria apresentar o copernicanismo como hipótese matemática, não como verdade."
    },
    {
-    "quem": "Historiadores da ciência (Paul Feyerabend)",
+    "quem": "Paul Feyerabend, filósofo da ciência",
     "texto": "Galileu venceu também pela retórica e pela propaganda, não só pelas provas; sua teoria das marés, que ele usava como prova, estava errada."
    },
    {
@@ -72,7 +72,7 @@
     "id": "p.galileu-2",
     "modulo": "aula:galileu",
     "nivel": 1,
-    "frente": "O que Galileu viu com a luneta em 1609–1610?",
+    "frente": "O que Galileu viu no céu com a luneta?",
     "verso": "Montanhas na Lua, fases de Vênus, manchas solares e quatro luas de Júpiter."
    },
    {
@@ -104,6 +104,45 @@
     "verso": "Não havia prova decisiva de que a Terra se movia; o copernicanismo deveria ser apresentado como hipótese."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Galileu (em inglês)",
+     "url": "https://plato.stanford.edu/entries/galileo/"
+    },
+    {
+     "nome": "Wikipédia, Galileu (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "As fases de Vênus e as manchas do Sol apareciam junto com as descobertas do primeiro livro.",
+     "depois": "Elas vieram depois: Vênus no fim de 1610, e as manchas em livro de 1613.",
+     "fonte": "https://plato.stanford.edu/entries/galileo/"
+    },
+    {
+     "antes": "A Igreja teria proibido só ensinar a tese “como verdade”.",
+     "depois": "A ordem a Galileu foi não sustentar, ensinar nem defender a tese, e o livro de Copérnico foi suspenso.",
+     "fonte": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+    },
+    {
+     "antes": "Ele teria escrito Duas novas ciências já cego.",
+     "depois": "A cegueira total veio em 1638, o ano em que o livro saiu.",
+     "fonte": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+    },
+    {
+     "antes": "A inércia de Galileu aparecia igual à da escola.",
+     "depois": "O texto agora diz que ele pensava num movimento que acompanha a curva da Terra.",
+     "fonte": "https://plato.stanford.edu/entries/galileo/"
+    },
+    {
+     "antes": "Paul Feyerabend era chamado de historiador.",
+     "depois": "Ele era filósofo da ciência."
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -194,8 +233,8 @@
   "ficha": "charles-darwin",
   "contexto": [
    "Charles Darwin nasceu em Shrewsbury, na Inglaterra, numa família rica: o pai era médico e o avô, Erasmus Darwin, já especulava sobre evolução. Começou medicina em Edimburgo, mas não suportava ver cirurgias sem anestesia. Foi para Cambridge estudar para ser pastor anglicano e lá se apaixonou por coletar besouros.",
-   "Aos 22 anos embarcou no navio HMS Beagle numa viagem de cinco anos (1831–1836) ao redor do mundo. Passou pelo Brasil, onde ficou impressionado com a floresta e horrorizado com a escravidão. Nas ilhas Galápagos, observou que tentilhões e tartarugas variavam de ilha para ilha.",
-   "De volta, formulou a teoria da seleção natural por volta de 1838, mas guardou-a por cerca de vinte anos, coletando provas e com medo da reação religiosa. Em 1858 recebeu uma carta de Alfred Russel Wallace com a mesma ideia; os dois apresentaram juntos, e Darwin publicou A origem das espécies em 1859. Sofreu de uma doença crônica misteriosa a vida toda e perdeu a filha Annie aos dez anos."
+   "Aos 22 anos embarcou no navio HMS Beagle numa viagem de cinco anos (1831–1836) ao redor do mundo. Passou pelo Brasil, onde ficou impressionado com a floresta e horrorizado com a escravidão. Nas ilhas Galápagos, notou que os pássaros chamados tordos-imitadores mudavam de ilha para ilha e ouviu que o mesmo valia para as tartarugas. Os famosos tentilhões ele nem reconheceu na hora: foi o ornitólogo John Gould, já em Londres, em 1837, quem mostrou que eram várias espécies.",
+   "De volta, formulou a teoria da seleção natural por volta de 1838, mas só a publicou cerca de vinte anos depois. Nesse tempo juntou provas, fez outros trabalhos e ficou muito doente. Costuma-se dizer que ele teve medo da reação religiosa, mas há historiadores que contestam isso. Em 1858 recebeu uma carta de Alfred Russel Wallace com a mesma ideia; textos dos dois foram lidos na mesma sessão de uma sociedade científica de Londres, sem que nenhum deles estivesse lá, e Darwin publicou A origem das espécies em 1859. Sofreu de uma doença crônica misteriosa a vida toda e perdeu a filha Annie aos dez anos."
   ],
   "pergunta": "Como surge tanta diversidade de seres vivos sem ninguém planejar?",
   "conceitos": [
@@ -296,6 +335,40 @@
     "verso": "O uso da “sobrevivência do mais apto” para justificar desigualdade, racismo e eugenia, distorcendo a biologia."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Darwin (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+    },
+    {
+     "nome": "Wikipédia, A publicação da teoria de Darwin (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Publication_of_Darwin%27s_theory"
+    },
+    {
+     "nome": "Universidade de Cambridge, a demora de Darwin (em inglês)",
+     "url": "https://cam.ac.uk/node/25573"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Darwin teria visto nas Galápagos que os tentilhões mudavam de ilha para ilha.",
+     "depois": "Ele notou isso nos tordos-imitadores. As espécies de tentilhões foram identificadas por John Gould em Londres.",
+     "fonte": "https://en.wikipedia.org/wiki/Charles_Darwin"
+    },
+    {
+     "antes": "O medo da reação religiosa aparecia como motivo certo da demora.",
+     "depois": "O historiador John van Wyhe contesta: Darwin estava ocupado, doente e reunindo provas.",
+     "fonte": "https://cam.ac.uk/node/25573"
+    },
+    {
+     "antes": "Darwin e Wallace teriam apresentado a teoria juntos.",
+     "depois": "Os textos foram lidos por outra pessoa. Wallace estava na Ásia, e Darwin, no enterro de um filho.",
+     "fonte": "https://en.wikipedia.org/wiki/Publication_of_Darwin%27s_theory"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -397,7 +470,7 @@
   "ficha": "marie-curie",
   "contexto": [
    "Maria Skłodowska nasceu em Varsóvia, na Polônia, então ocupada pelo Império Russo, que proibia o ensino da língua e da história polonesas. Os pais eram professores. A mãe morreu de tuberculose quando Maria tinha dez anos.",
-   "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e se formou em física e matemática.",
+   "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e tirou dois diplomas: o de física em 1893 e um segundo em 1894.",
    "Casou-se com o físico Pierre Curie. Em 1903 dividiu com ele e Henri Becquerel o Nobel de Física. Pierre morreu atropelado por uma carroça em 1906, e Marie assumiu a cátedra dele, sendo a primeira mulher professora na Sorbonne. Em 1911 ganhou o Nobel de Química. Na Primeira Guerra, criou unidades móveis de raio X para tratar soldados. Morreu em 1934 de anemia aplásica, provavelmente causada pela radiação."
   ],
   "pergunta": "Como se descobre algo que ninguém consegue ver?",
@@ -410,7 +483,7 @@
    {
     "nome": "Polônio e rádio",
     "explicacao": "Ao medir minerais de urânio, os Curie perceberam que alguns eram mais radioativos do que o urânio que continham. Concluíram que havia elementos novos e, em 1898, descobriram o polônio (nome em homenagem à Polônia) e o rádio.",
-    "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trabalharam com toneladas de minério num galpão mal ventilado."
+    "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trataram cerca de uma tonelada de minério num galpão mal ventilado."
    },
    {
     "nome": "Medir com precisão",
@@ -420,7 +493,7 @@
    {
     "nome": "Ciência e sociedade",
     "explicacao": "Curie recusou-se a patentear o processo de isolamento do rádio, para que outros pesquisassem livremente. A radioatividade levou à radioterapia contra o câncer e, mais tarde, também à energia e às armas nucleares.",
-    "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas em mais de um milhão de exames, segundo estimativas."
+    "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas. Estima-se que mais de um milhão de feridos passaram por elas."
    }
   ],
   "argumento": {
@@ -437,7 +510,7 @@
   "criticas": [
    {
     "quem": "Imprensa e academia da época",
-    "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um voto, e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica."
+    "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um ou dois votos (as fontes variam), e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica."
    },
    {
     "quem": "Historiadores da ciência",
@@ -494,6 +567,41 @@
     "verso": "Apaga o trabalho coletivo do laboratório e as condições inseguras de exposição à radiação."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Marie Curie (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+     "nome": "American Institute of Physics, Marie Curie em 1911 (em inglês)",
+     "url": "https://history.aip.org/exhibits/curie/scandal1_text.htm"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A derrota na Academia aparecia como sendo por um voto.",
+     "depois": "As fontes falam em um ou dois votos.",
+     "fonte": "https://history.aip.org/exhibits/curie/scandal1_text.htm"
+    },
+    {
+     "antes": "“Toneladas de minério” para um décimo de grama de cloreto de rádio.",
+     "depois": "Foi cerca de uma tonelada.",
+     "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+     "antes": "O segundo diploma aparecia como de matemática, sem ressalva.",
+     "depois": "As fontes divergem: algumas dizem que foi de química.",
+     "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+     "antes": "“Mais de um milhão de exames.”",
+     "depois": "A estimativa é de feridos atendidos, e não de exames.",
+     "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -580,7 +688,7 @@
   "ficha": "karl-popper-e-thomas-kuhn",
   "contexto": [
    "Karl Popper nasceu em Viena, numa família de origem judia convertida ao protestantismo; o pai era advogado e tinha uma biblioteca enorme. Depois da Primeira Guerra, a família empobreceu. Popper foi aprendiz de marceneiro, assistente social com crianças e professor primário enquanto estudava.",
-   "Aos 17 anos passou um tempo próximo dos comunistas e se decepcionou quando viu jovens morrerem num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
+   "Em 1919, antes de completar 17 anos, passou alguns meses próximo dos comunistas e se decepcionou depois que a polícia matou manifestantes desarmados num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
    "Publicou A lógica da pesquisa científica em 1934. Com o avanço nazista, emigrou em 1937 para a Nova Zelândia, onde escreveu A sociedade aberta e seus inimigos (1945). Depois foi professor na London School of Economics por mais de vinte anos."
   ],
   "pergunta": "O que separa a ciência de outras formas de explicar o mundo?",
@@ -677,6 +785,26 @@
     "verso": "Uma teoria é testada junto com hipóteses auxiliares; diante de uma refutação, pode-se culpar uma delas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Popper (em inglês)",
+     "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+     "nome": "Wikipédia, Popper (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Karl_Popper"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Popper teria 17 anos na época do protesto.",
+     "depois": "Foi em junho de 1919, e ele só fez 17 em julho.",
+     "fonte": "https://en.wikipedia.org/wiki/Karl_Popper"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -870,6 +998,20 @@
     "verso": "Ele usa “paradigma” em pelo menos 21 sentidos diferentes, o que torna o conceito vago."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Kuhn (em inglês)",
+     "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    },
+    {
+     "nome": "Wikipédia, Kuhn (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Kuhn"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -988,7 +1130,7 @@
    },
    {
     "nome": "Explicar com palavras simples",
-    "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Feynman preparava aulas para calouros como teste do próprio entendimento.",
+    "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Um colega contou que Feynman prometeu preparar uma aula para calouros sobre um tema difícil, não conseguiu e concluiu: “isso quer dizer que não entendemos de verdade”.",
     "exemplo": "Tentar explicar um conceito para um irmão mais novo e descobrir onde você trava."
    },
    {
@@ -1023,8 +1165,8 @@
     "texto": "Seus livros narram com orgulho atitudes machistas, como técnicas para abordar mulheres em bares, o que hoje é muito criticado."
    },
    {
-    "quem": "Educadores brasileiros",
-    "texto": "Sua crítica ao ensino no Brasil de 1952 continua atual em parte, mas ignorava as condições materiais das escolas e dos professores."
+    "quem": "Um limite da crítica ao Brasil",
+    "texto": "A crítica dele ao ensino no Brasil dos anos 1950 continua atual em parte, mas não tratava das condições materiais das escolas e dos professores."
    }
   ],
   "ligacao": "Feynman é o espírito do Centro de Estudos: escrever de memória com suas palavras é o teste de Feynman. Se não sai, você ainda não entendeu, e tudo bem: é para isso que o cartão volta.",
@@ -1055,7 +1197,7 @@
     "id": "p.feynman-4",
     "modulo": "aula:feynman",
     "nivel": 1,
-    "frente": "Qual teste de entendimento Feynman propunha?",
+    "frente": "Que teste de entendimento é ligado a Feynman?",
     "verso": "Explicar com palavras simples; se não consegue, talvez ainda não tenha entendido."
    },
    {
@@ -1073,6 +1215,34 @@
     "verso": "O gênio brincalhão foi construído por ele mesmo, e os livros narram com orgulho atitudes machistas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Feynman (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    },
+    {
+     "nome": "Caltech, o discurso Cargo Cult Science, de 1974 (em inglês)",
+     "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+    },
+    {
+     "nome": "Kottke, a história da aula para calouros contada por David Goodstein (em inglês)",
+     "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Feynman teria usado as aulas para calouros como teste de rotina.",
+     "depois": "O que se conhece é um caso, contado pelo colega David Goodstein.",
+     "fonte": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"
+    },
+    {
+     "antes": "Uma crítica era atribuída a “educadores brasileiros”, sem dizer quem.",
+     "depois": "Ela agora aparece como um limite da crítica, sem autor inventado."
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -1178,7 +1348,7 @@
   "conceitos": [
    {
     "nome": "Afirmações extraordinárias",
-    "explicacao": "“Afirmações extraordinárias exigem evidências extraordinárias.” Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova.",
+    "explicacao": "“Afirmações extraordinárias exigem evidências extraordinárias.” Quanto mais uma afirmação contraria o que já sabemos, mais forte deve ser a prova. A frase ficou famosa com Sagan, mas a ideia é mais antiga: Laplace já dizia algo parecido.",
     "exemplo": "Dizer que choveu ontem exige pouca prova; dizer que alienígenas sequestraram alguém exige muita."
    },
    {
@@ -1216,11 +1386,11 @@
   "criticas": [
    {
     "quem": "Cientistas da época",
-    "texto": "Parte da comunidade científica via com desconfiança sua fama na TV; em 1992 ele não foi aceito na Academia Nacional de Ciências dos EUA, o que muitos atribuíram a ciúme da popularidade."
+    "texto": "Parte da comunidade científica via com desconfiança sua fama na TV; ele não foi aceito na Academia Nacional de Ciências dos EUA, o que muitos atribuíram a ciúme da popularidade."
    },
    {
     "quem": "Debate sobre o inverno nuclear",
-    "texto": "As primeiras previsões do inverno nuclear foram consideradas exageradas por alguns cientistas; modelos posteriores confirmaram efeitos sérios, mas menores."
+    "texto": "As primeiras previsões do inverno nuclear foram consideradas exageradas por alguns cientistas; estudos com modelos modernos, a partir de 2007, voltaram a apontar efeitos graves e mais duradouros do que se pensava. O debate continua."
    },
    {
     "quem": "Críticos do cientificismo",
@@ -1273,6 +1443,39 @@
     "verso": "Quando vira desprezo por religiões e culturas, pode afastar as pessoas em vez de convencê-las."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Sagan (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
+    },
+    {
+     "nome": "Wikipédia, O pálido ponto azul (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
+    },
+    {
+     "nome": "NASA, o pálido ponto azul (em inglês)",
+     "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot"
+    },
+    {
+     "nome": "Robock e outros, inverno nuclear com modelo moderno (2007, em inglês)",
+     "url": "https://climate.envsci.rutgers.edu/pdf/RobockNW2006JD008235.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Os modelos posteriores do inverno nuclear teriam mostrado efeitos menores.",
+     "depois": "O estudo de 2007 reforçou a ideia e apontou efeitos mais longos.",
+     "fonte": "https://climate.envsci.rutgers.edu/pdf/RobockNW2006JD008235.pdf"
+    },
+    {
+     "antes": "A frase das afirmações extraordinárias parecia ser ideia só de Sagan.",
+     "depois": "Ele a tornou famosa. Marcello Truzzi e Laplace disseram coisas parecidas antes.",
+     "fonte": "https://en.wikipedia.org/wiki/Carl_Sagan"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -1372,16 +1575,16 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra alguns graus. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
+   "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra uns 5 ou 6 °C. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
    "Desde 1958, medições no Havaí (curva de Keeling) mostram o CO₂ subindo sem parar, de cerca de 315 para mais de 420 partes por milhão. A causa principal é a queima de carvão, petróleo e gás, além do desmatamento.",
-   "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já está cerca de 1,1 °C mais quente que no período pré-industrial."
+   "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já estava cerca de 1,1 °C mais quente que no período pré-industrial. Os anos seguintes foram ainda mais quentes: 2024 ficou 1,55 °C acima, e 2025, 1,43 °C."
   ],
   "pergunta": "Como sabemos que o clima está mudando por causa de nós?",
   "conceitos": [
    {
     "nome": "Efeito estufa",
     "explicacao": "Gases como CO₂ e metano deixam a luz do Sol entrar e seguram parte do calor que a Terra devolveria ao espaço.",
-    "exemplo": "Um carro fechado no sol esquenta por dentro, por um mecanismo parecido."
+    "exemplo": "Funciona como um cobertor: ele não cria calor, só faz o calor demorar mais a sair. O carro fechado no sol é uma comparação comum, mas imperfeita, porque ele esquenta sobretudo por prender o ar quente."
    },
    {
     "nome": "Aquecimento global",
@@ -1395,7 +1598,7 @@
    },
    {
     "nome": "Desmatamento no Brasil",
-    "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado.",
+    "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado. Em 2025 ela respondeu por 39% do total, menos que os 44% de 2024.",
     "exemplo": "Queimadas para abrir pasto."
    }
   ],
@@ -1403,7 +1606,7 @@
    "titulo": "Por que o consenso científico é forte",
    "passos": [
     "Física básica, medida em laboratório desde o século XIX, mostra que o CO₂ retém calor.",
-    "Medições mostram o CO₂ e a temperatura subindo juntos desde a Revolução Industrial.",
+    "Medições mostram que o CO₂ subiu quase 50% desde 1750 e que a temperatura média também subiu, com altos e baixos de um ano para outro.",
     "A “impressão digital” do aquecimento (a alta atmosfera esfriando enquanto a baixa esquenta) é a esperada pelo efeito estufa, não por mudanças no Sol.",
     "Modelos de décadas atrás previram razoavelmente o aquecimento que veio, o que reforça a explicação."
    ],
@@ -1458,6 +1661,53 @@
     "verso": "Não: há incerteza sobre o quanto e o quão rápido, mas não sobre a causa humana."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "NASA, causas da mudança climática (em inglês)",
+     "url": "https://science.nasa.gov/climate-change/causes/"
+    },
+    {
+     "nome": "American Institute of Physics, a história do CO₂ e do clima (em inglês)",
+     "url": "https://history.aip.org/climate/co2.htm"
+    },
+    {
+     "nome": "Organização Meteorológica Mundial, Estado do clima 2025 (em inglês)",
+     "url": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf"
+    },
+    {
+     "nome": "Portal Amazônia, emissões do Brasil em 2025 segundo o SEEG",
+     "url": "https://portalamazonia.com/meio-ambiente/emissoes-desmatamento-terra-seeg/"
+    },
+    {
+     "nome": "Universidade Estadual da Pensilvânia, por que a estufa engana (em inglês)",
+     "url": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O carro fechado aparecia como mecanismo “parecido” com o efeito estufa.",
+     "depois": "Carros e estufas esquentam sobretudo porque o ar quente não sai. Na atmosfera, os gases dificultam a saída da radiação.",
+     "fonte": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html"
+    },
+    {
+     "antes": "Arrhenius teria previsto “alguns graus”.",
+     "depois": "Ele calculou de 5 a 6 °C para o dobro de CO₂.",
+     "fonte": "https://history.aip.org/climate/co2.htm"
+    },
+    {
+     "antes": "O aquecimento parava no número de 2021.",
+     "depois": "Entraram 2024 (1,55 °C) e 2025 (1,43 °C). São valores de um ano só, que variam mais que a média de décadas.",
+     "fonte": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf"
+    },
+    {
+     "antes": "A parte do desmatamento nas emissões vinha sem número.",
+     "depois": "Mudança no uso da terra: 39% das emissões do Brasil em 2025.",
+     "fonte": "https://portalamazonia.com/meio-ambiente/emissoes-desmatamento-terra-seeg/"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -1546,21 +1796,21 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Ninguém deu atenção até 1900.",
-   "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita no laboratório de Rosalind Franklin, cujo papel só foi reconhecido muito depois.",
-   "Em 2003, o Projeto Genoma Humano terminou de sequenciar o DNA humano. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
+   "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Quase ninguém deu atenção até 1900.",
+   "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita em 1952 por Raymond Gosling, aluno orientado por Rosalind Franklin. Watson viu a imagem sem que ela soubesse, e o papel dela só foi reconhecido muito depois.",
+   "Em 2003, o Projeto Genoma Humano terminou, com cerca de 92% do DNA humano sequenciado. A parte que faltava só foi publicada em 2022. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
   ],
   "pergunta": "Como as características passam de uma geração para outra?",
   "conceitos": [
    {
     "nome": "Gene e DNA",
-    "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele que orientam a produção de proteínas.",
-    "exemplo": "O gene que influencia a cor dos olhos."
+    "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele, e muitos orientam a produção de proteínas.",
+    "exemplo": "Os genes OCA2 e HERC2, que têm grande influência na cor dos olhos."
    },
    {
     "nome": "Dominante e recessivo",
     "explicacao": "Um alelo dominante se manifesta mesmo com uma cópia; o recessivo só com duas.",
-    "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo."
+    "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo. É um modelo simplificado: na realidade, vários genes participam da cor dos olhos."
    },
    {
     "nome": "Genótipo e fenótipo",
@@ -1601,7 +1851,7 @@
     "modulo": "aula:genetica",
     "nivel": 1,
     "frente": "O que é um gene?",
-    "verso": "Trecho do DNA que orienta a produção de uma proteína."
+    "verso": "Trecho do DNA com instruções para a célula, muitas vezes para produzir uma proteína."
    },
    {
     "id": "p.genetica-2",
@@ -1622,7 +1872,7 @@
     "modulo": "aula:genetica",
     "nivel": 2,
     "frente": "Qual foi o papel de Rosalind Franklin?",
-    "verso": "Sua imagem de raios X do DNA (Foto 51) foi essencial para descobrir a dupla hélice."
+    "verso": "As imagens de raios X do DNA feitas pelo grupo dela, como a Foto 51, foram essenciais para descobrir a dupla hélice."
    },
    {
     "id": "p.genetica-5",
@@ -1632,6 +1882,57 @@
     "verso": "Há mais variação genética dentro dos grupos do que entre eles."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Mendel (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    },
+    {
+     "nome": "Wikipédia, Foto 51 (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Photo_51"
+    },
+    {
+     "nome": "Instituto Nacional de Pesquisa do Genoma Humano dos EUA, o genoma completo (em inglês)",
+     "url": "https://genome.gov/T2T"
+    },
+    {
+     "nome": "MedlinePlus, a genética da cor dos olhos (em inglês)",
+     "url": "https://medlineplus.gov/genetics/understanding/traits/eyecolor"
+    },
+    {
+     "nome": "Wikipédia, Raça e genética (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Race_and_genetics"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O genoma humano teria sido todo sequenciado em 2003.",
+     "depois": "Em 2003 eram cerca de 92%. O primeiro genoma completo saiu em 2022.",
+     "fonte": "https://genome.gov/T2T"
+    },
+    {
+     "antes": "A Foto 51 aparecia como imagem feita pela própria Rosalind Franklin.",
+     "depois": "Quem a fez foi Raymond Gosling, aluno orientado por ela.",
+     "fonte": "https://en.wikipedia.org/wiki/Photo_51"
+    },
+    {
+     "antes": "A cor dos olhos parecia depender de um gene só.",
+     "depois": "Vários genes participam, e o caso castanho e azul é uma simplificação.",
+     "fonte": "https://medlineplus.gov/genetics/understanding/traits/eyecolor"
+    },
+    {
+     "antes": "Todo gene orientaria a produção de uma proteína.",
+     "depois": "Muitos fazem isso, mas não todos."
+    },
+    {
+     "antes": "“Ninguém deu atenção” a Mendel até 1900.",
+     "depois": "O trabalho foi citado umas três vezes nesse tempo.",
+     "fonte": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -1722,8 +2023,8 @@
   "tema": true,
   "contexto": [
    "Em 1796, o médico inglês Edward Jenner inoculou material de feridas de varíola bovina num menino e mostrou que ele ficava protegido da varíola humana. A palavra vacina vem de vacca, vaca em latim.",
-   "No Brasil, em 1904, a vacinação obrigatória contra a varíola no Rio, conduzida por Oswaldo Cruz de forma autoritária, provocou a Revolta da Vacina. Em 1980, a varíola foi declarada erradicada do mundo, a primeira doença eliminada pela ação humana.",
-   "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite e já foi referência mundial em vacinação."
+   "No Brasil, em 1904, a lei da vacinação obrigatória contra a varíola provocou no Rio a Revolta da Vacina. A campanha de Oswaldo Cruz usava a força, com brigadas que entravam nas casas, e a reforma da cidade já tinha expulsado muitos moradores pobres do centro. Em 1980, a varíola foi declarada erradicada do mundo, a única doença humana erradicada até hoje.",
+   "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite (último caso em 1989, certificado em 1994) e já foi referência mundial em vacinação."
   ],
   "pergunta": "Como as vacinas funcionam, e por que a vacinação é uma decisão coletiva?",
   "conceitos": [
@@ -1734,7 +2035,7 @@
    },
    {
     "nome": "Como a vacina funciona",
-    "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida do micróbio, sem causar a doença, para criar memória imune.",
+    "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida ou inativada do micróbio, ou dá às células a receita de uma parte dele, para criar memória imune sem precisar passar pela doença.",
     "exemplo": "Vacinas de vírus inativado, de proteína ou de RNA mensageiro."
    },
    {
@@ -1753,7 +2054,7 @@
    "passos": [
     "Algumas doenças passam de pessoa para pessoa com muita facilidade, como o sarampo.",
     "Se a cobertura cai abaixo de certo nível, o micróbio volta a circular.",
-    "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado.",
+    "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado. O país perdeu o certificado em 2019 e só o recuperou em 2024.",
     "Por isso vacinar-se protege a si e aos outros."
    ],
    "fonte": "Ministério da Saúde, Programa Nacional de Imunizações; OMS, Immunization coverage."
@@ -1783,7 +2084,7 @@
     "modulo": "aula:vacinas-saude-publica",
     "nivel": 1,
     "frente": "Como uma vacina funciona?",
-    "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio para criar memória imune."
+    "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio, ou a receita de uma parte dele, para criar memória imune."
    },
    {
     "id": "p.vacinas-saude-publica-3",
@@ -1804,9 +2105,55 @@
     "modulo": "aula:vacinas-saude-publica",
     "nivel": 4,
     "frente": "Por que o sarampo voltou ao Brasil em 2018?",
-    "verso": "Porque a cobertura vacinal caiu."
+    "verso": "Porque a cobertura vacinal caiu. O Brasil recuperou o certificado de eliminação em 2024."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "OMS, história da vacina contra a varíola (em inglês)",
+     "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    },
+    {
+     "nome": "Ministério da Saúde, sarampo no Brasil (novembro de 2026)",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-mantem-eliminacao-do-sarampo-apos-avanco-da-doenca-em-paises-das-americas"
+    },
+    {
+     "nome": "OPAS, 25 anos sem poliomielite nas Américas",
+     "url": "https://www.paho.org/pt/noticias/4-9-2019-regiao-das-americas-completa-25-anos-eliminacao-da-poliomielite"
+    },
+    {
+     "nome": "Wikipédia, Revolta da Vacina (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Vaccine_Revolt"
+    },
+    {
+     "nome": "PBS, a retirada do estudo sobre vacina e autismo (2010, em inglês)",
+     "url": "https://www.pbs.org/newshour/health/europe-jan-june10-lancet_0204"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A varíola era chamada de primeira doença eliminada.",
+     "depois": "Ela é, segundo a OMS, a única doença humana erradicada até hoje.",
+     "fonte": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    },
+    {
+     "antes": "O texto parava na volta do sarampo em 2018.",
+     "depois": "O Brasil perdeu o certificado em 2019, recuperou em 2024 e o mantinha em novembro de 2026.",
+     "fonte": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-mantem-eliminacao-do-sarampo-apos-avanco-da-doenca-em-paises-das-americas"
+    },
+    {
+     "antes": "A Revolta da Vacina aparecia só como reação à vacina.",
+     "depois": "A entrada à força nas casas e a reforma urbana também pesaram.",
+     "fonte": "https://en.wikipedia.org/wiki/Vaccine_Revolt"
+    },
+    {
+     "antes": "As vacinas de RNA não cabiam na explicação de como a vacina funciona.",
+     "depois": "Elas levam a receita de uma parte do micróbio, e o corpo produz essa parte."
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -1890,8 +2237,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Toda atividade humana usa energia: transporte, indústria, comida, celular. A forma como um país produz energia chama-se matriz energética.",
-   "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar.",
+   "Toda atividade humana usa energia: transporte, indústria, comida, celular. O conjunto das fontes de energia que um país usa chama-se matriz energética.",
+   "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar. Em 2025, cerca de 50% de toda a energia e 86,8% da eletricidade vieram de fontes renováveis.",
    "Toda fonte tem custos: hidrelétricas alagam áreas e deslocam populações, como em Belo Monte; usinas nucleares geram lixo radioativo; eólicas e solares dependem de vento e sol."
   ],
   "pergunta": "De onde vem a energia que usamos, e qual o custo de cada fonte?",
@@ -1921,7 +2268,7 @@
    "titulo": "Por que não existe energia sem impacto",
    "passos": [
     "Toda transformação de energia exige construir algo e ocupar algum espaço.",
-    "Fósseis emitem CO₂; hidrelétricas alagam florestas e terras indígenas; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
+    "Fósseis emitem CO₂; hidrelétricas alagam florestas e mudam os rios de que vivem povos indígenas e ribeirinhos; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
     "Por isso a escolha não é entre fontes “limpas” e “sujas”, mas entre impactos diferentes.",
     "Um bom plano combina fontes, reduz desperdício e ouve quem é afetado."
    ],
@@ -1930,7 +2277,7 @@
   "criticas": [
    {
     "quem": "Belo Monte",
-    "texto": "A usina no Pará gera energia renovável, mas foi criticada por impactos sobre povos indígenas e ribeirinhos e pelo rio Xingu."
+    "texto": "A usina no Pará gera energia renovável, mas desvia cerca de 80% da água de um trecho de 100 km do rio Xingu. Indígenas e ribeirinhos relatam falta de peixe e de água; a empresa que opera a usina nega impactos significativos."
    },
    {
     "quem": "Transição justa",
@@ -1976,6 +2323,35 @@
     "verso": "Alaga áreas, desloca populações e afeta rios, como em Belo Monte."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Empresa de Pesquisa Energética, Balanço Energético Nacional 2026",
+     "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2026"
+    },
+    {
+     "nome": "Pesquisa FAPESP, o dilema de Belo Monte",
+     "url": "https://revistapesquisa.fapesp.br/o-dilema-de-belo-monte-mudancas-climaticas-tendem-a-agravar-conflito-por-agua-do-rio-xingu/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Matriz energética aparecia como “a forma de produzir energia”.",
+     "depois": "É o conjunto das fontes que o país usa."
+    },
+    {
+     "antes": "A matriz do Brasil vinha sem números.",
+     "depois": "Renováveis em 2025: cerca de 50% de toda a energia e 86,8% da eletricidade.",
+     "fonte": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2026"
+    },
+    {
+     "antes": "O impacto de Belo Monte vinha sem detalhe e sem a posição da empresa.",
+     "depois": "Entraram o desvio de cerca de 80% da água num trecho de 100 km e a resposta da empresa.",
+     "fonte": "https://revistapesquisa.fapesp.br/o-dilema-de-belo-monte-mudancas-climaticas-tendem-a-agravar-conflito-por-agua-do-rio-xingu/"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -2089,7 +2465,7 @@
    {
     "nome": "Revisão por pares e replicação",
     "explicacao": "Um resultado fica mais confiável quando é revisado por outros cientistas e confirmado por estudos independentes.",
-    "exemplo": "A crise de replicação mostrou que vários resultados famosos não se confirmaram."
+    "exemplo": "Em 2015, pesquisadores repetiram 100 estudos de psicologia, e só 36% deram de novo um resultado significativo."
    }
   ],
   "argumento": {
@@ -2151,6 +2527,26 @@
     "verso": "Pode ser acaso ou viés; revisões de muitos estudos são mais seguras."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "British Medical Journal, o ensaio da estreptomicina de 1948 (em inglês)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114162"
+    },
+    {
+     "nome": "British Psychological Society, a tentativa de repetir 100 estudos (em inglês)",
+     "url": "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A crise de replicação vinha sem número.",
+     "depois": "Só 36% de 100 estudos de psicologia deram de novo resultado significativo.",
+     "fonte": "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings"
+    }
+   ]
+  },
   "area": "ciencias",
   "guiada": {
    "passos": [
@@ -2195,7 +2591,7 @@
      "erros": [
       {
        "erro": "Achar que amostra grande resolve tudo",
-       "correcao": "Se ela for mal escolhida, o erro só fica maior e mais convincente."
+       "correcao": "Se ela for mal escolhida, o erro continua e ainda parece mais convincente."
       }
      ],
      "palavra": "acaso"

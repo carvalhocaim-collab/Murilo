@@ -49,19 +49,70 @@
     "fonte": "Thomas Kuhn, A estrutura das revoluções científicas (1962)."
   },
   "criticas": [
-    { "quem": "Karl Popper e seguidores", "texto": "A ciência normal, acrítica, seria um perigo, e Kuhn tornaria a escolha de teorias uma questão de psicologia de grupo, quase irracional." },
-    { "quem": "Margaret Masterman (1970)", "texto": "Kuhn usa a palavra “paradigma” em pelo menos 21 sentidos diferentes no livro, o que a torna vaga; ele depois propôs termos mais precisos." },
-    { "quem": "Críticos do relativismo", "texto": "Se paradigmas são incomensuráveis, como dizer que a ciência progride? Kuhn respondeu que teorias novas resolvem mais e melhores problemas, mas o debate continua." }
+    {
+      "quem": "Karl Popper e seguidores",
+      "texto": "A ciência normal, acrítica, seria um perigo, e Kuhn tornaria a escolha de teorias uma questão de psicologia de grupo, quase irracional."
+    },
+    {
+      "quem": "Margaret Masterman (1970)",
+      "texto": "Kuhn usa a palavra “paradigma” em pelo menos 21 sentidos diferentes no livro, o que a torna vaga; ele depois propôs termos mais precisos."
+    },
+    {
+      "quem": "Críticos do relativismo",
+      "texto": "Se paradigmas são incomensuráveis, como dizer que a ciência progride? Kuhn respondeu que teorias novas resolvem mais e melhores problemas, mas o debate continua."
+    }
   ],
   "ligacao": "Kuhn ajuda o Rascunho a entender por que é difícil mudar de ideia: não se troca só uma opinião, mas um jeito de ver. E lembra que as anomalias que você encontra são valiosas.",
   "leia": "Thomas Kuhn, A estrutura das revoluções científicas, capítulos 1 a 3 (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é um paradigma para Kuhn?", "verso": "O conjunto de teorias, métodos, problemas e valores compartilhados por uma comunidade científica num período." },
-    { "nivel": 1, "frente": "O que é ciência normal?", "verso": "Resolver quebra-cabeças dentro do paradigma aceito, sem questioná-lo." },
-    { "nivel": 1, "frente": "O que é uma anomalia?", "verso": "Um resultado que o paradigma não consegue explicar." },
-    { "nivel": 1, "frente": "O que é uma revolução científica?", "verso": "A troca de um paradigma por outro, que muda o modo de ver o mundo." },
-    { "nivel": 1, "frente": "O que é incomensurabilidade?", "verso": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra." },
-    { "nivel": 3, "frente": "Qual a principal diferença entre Popper e Kuhn?", "verso": "Popper: a ciência avança por refutações. Kuhn: alterna ciência normal e revoluções, e anomalias não derrubam o paradigma de imediato." },
-    { "nivel": 4, "frente": "Qual a crítica de Margaret Masterman a Kuhn?", "verso": "Ele usa “paradigma” em pelo menos 21 sentidos diferentes, o que torna o conceito vago." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é um paradigma para Kuhn?",
+      "verso": "O conjunto de teorias, métodos, problemas e valores compartilhados por uma comunidade científica num período."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é ciência normal?",
+      "verso": "Resolver quebra-cabeças dentro do paradigma aceito, sem questioná-lo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é uma anomalia?",
+      "verso": "Um resultado que o paradigma não consegue explicar."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é uma revolução científica?",
+      "verso": "A troca de um paradigma por outro, que muda o modo de ver o mundo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é incomensurabilidade?",
+      "verso": "Paradigmas diferentes não podem ser comparados ponto a ponto com uma régua neutra."
+    },
+    {
+      "nivel": 3,
+      "frente": "Qual a principal diferença entre Popper e Kuhn?",
+      "verso": "Popper: a ciência avança por refutações. Kuhn: alterna ciência normal e revoluções, e anomalias não derrubam o paradigma de imediato."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Margaret Masterman a Kuhn?",
+      "verso": "Ele usa “paradigma” em pelo menos 21 sentidos diferentes, o que torna o conceito vago."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Kuhn (em inglês)",
+        "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+      },
+      {
+        "nome": "Wikipédia, Kuhn (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Kuhn"
+      }
+    ],
+    "correcoes": []
+  }
 }

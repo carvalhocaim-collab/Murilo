@@ -6,7 +6,7 @@
   "ficha": "karl-popper-e-thomas-kuhn",
   "contexto": [
     "Karl Popper nasceu em Viena, numa família de origem judia convertida ao protestantismo; o pai era advogado e tinha uma biblioteca enorme. Depois da Primeira Guerra, a família empobreceu. Popper foi aprendiz de marceneiro, assistente social com crianças e professor primário enquanto estudava.",
-    "Aos 17 anos passou um tempo próximo dos comunistas e se decepcionou quando viu jovens morrerem num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
+    "Em 1919, antes de completar 17 anos, passou alguns meses próximo dos comunistas e se decepcionou depois que a polícia matou manifestantes desarmados num protesto. Na mesma época, ficou impressionado com a teoria da relatividade de Einstein, que fazia previsões arriscadas que podiam dar errado, ao contrário do marxismo e da psicanálise, que pareciam explicar tudo.",
     "Publicou A lógica da pesquisa científica em 1934. Com o avanço nazista, emigrou em 1937 para a Nova Zelândia, onde escreveu A sociedade aberta e seus inimigos (1945). Depois foi professor na London School of Economics por mais de vinte anos."
   ],
   "pergunta": "O que separa a ciência de outras formas de explicar o mundo?",
@@ -44,18 +44,71 @@
     "fonte": "Popper, A lógica da pesquisa científica (1934); Conjecturas e refutações (1963)."
   },
   "criticas": [
-    { "quem": "Thomas Kuhn", "texto": "Na história real, cientistas não abandonam uma teoria na primeira refutação: tratam as anomalias como problemas a resolver dentro do paradigma." },
-    { "quem": "Imre Lakatos e a tese de Duhem-Quine", "texto": "Uma teoria nunca é testada sozinha, mas junto com hipóteses auxiliares; diante de uma refutação, pode-se sempre culpar uma delas." },
-    { "quem": "Biólogos e cientistas sociais", "texto": "Algumas ciências históricas, como a evolução, não fazem previsões tão precisas quanto a física, mas são científicas mesmo assim (Popper chegou a mudar de ideia sobre o darwinismo)." }
+    {
+      "quem": "Thomas Kuhn",
+      "texto": "Na história real, cientistas não abandonam uma teoria na primeira refutação: tratam as anomalias como problemas a resolver dentro do paradigma."
+    },
+    {
+      "quem": "Imre Lakatos e a tese de Duhem-Quine",
+      "texto": "Uma teoria nunca é testada sozinha, mas junto com hipóteses auxiliares; diante de uma refutação, pode-se sempre culpar uma delas."
+    },
+    {
+      "quem": "Biólogos e cientistas sociais",
+      "texto": "Algumas ciências históricas, como a evolução, não fazem previsões tão precisas quanto a física, mas são científicas mesmo assim (Popper chegou a mudar de ideia sobre o darwinismo)."
+    }
   ],
   "ligacao": "Popper dá ao Rascunho uma postura: procurar o que poderia mostrar que você está errado. É também a lógica do placar honesto do Centro de Estudos: testar a memória é tentar refutar a sensação de que você sabe.",
   "leia": "Popper, Conjecturas e refutações, capítulo 1 (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é falseabilidade?", "verso": "Uma teoria é científica se pode ser refutada por alguma observação possível." },
-    { "nivel": 1, "frente": "Por que, para Popper, confirmações não provam uma lei?", "verso": "Nenhum número finito de casos prova uma afirmação universal, mas um único contraexemplo a derruba." },
-    { "nivel": 1, "frente": "O que são conjecturas e refutações?", "verso": "A ciência avança propondo hipóteses ousadas e tentando derrubá-las com testes severos." },
-    { "nivel": 1, "frente": "O que é a sociedade aberta?", "verso": "A que permite crítica e correção de erros, e a troca de governantes sem violência." },
-    { "nivel": 1, "frente": "Por que Popper achava a psicanálise não científica?", "verso": "Porque explica qualquer comportamento e o seu contrário, sem poder ser refutada." },
-    { "nivel": 4, "frente": "Qual a crítica de Duhem-Quine a Popper?", "verso": "Uma teoria é testada junto com hipóteses auxiliares; diante de uma refutação, pode-se culpar uma delas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é falseabilidade?",
+      "verso": "Uma teoria é científica se pode ser refutada por alguma observação possível."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que, para Popper, confirmações não provam uma lei?",
+      "verso": "Nenhum número finito de casos prova uma afirmação universal, mas um único contraexemplo a derruba."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são conjecturas e refutações?",
+      "verso": "A ciência avança propondo hipóteses ousadas e tentando derrubá-las com testes severos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a sociedade aberta?",
+      "verso": "A que permite crítica e correção de erros, e a troca de governantes sem violência."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Popper achava a psicanálise não científica?",
+      "verso": "Porque explica qualquer comportamento e o seu contrário, sem poder ser refutada."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Duhem-Quine a Popper?",
+      "verso": "Uma teoria é testada junto com hipóteses auxiliares; diante de uma refutação, pode-se culpar uma delas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Popper (em inglês)",
+        "url": "https://plato.stanford.edu/entries/popper/"
+      },
+      {
+        "nome": "Wikipédia, Popper (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Karl_Popper"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Popper teria 17 anos na época do protesto.",
+        "depois": "Foi em junho de 1919, e ele só fez 17 em julho.",
+        "fonte": "https://en.wikipedia.org/wiki/Karl_Popper"
+      }
+    ]
+  }
 }

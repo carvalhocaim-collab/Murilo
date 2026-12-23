@@ -6,21 +6,21 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Ninguém deu atenção até 1900.",
-    "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita no laboratório de Rosalind Franklin, cujo papel só foi reconhecido muito depois.",
-    "Em 2003, o Projeto Genoma Humano terminou de sequenciar o DNA humano. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
+    "Em 1866, o monge Gregor Mendel publicou seus experimentos com ervilhas e descobriu que características passam de pais para filhos em “fatores” que hoje chamamos de genes. Quase ninguém deu atenção até 1900.",
+    "Em 1953, James Watson e Francis Crick descreveram a dupla hélice do DNA, usando uma imagem de raios X (a Foto 51) feita em 1952 por Raymond Gosling, aluno orientado por Rosalind Franklin. Watson viu a imagem sem que ela soubesse, e o papel dela só foi reconhecido muito depois.",
+    "Em 2003, o Projeto Genoma Humano terminou, com cerca de 92% do DNA humano sequenciado. A parte que faltava só foi publicada em 2022. Hoje a técnica CRISPR permite editar genes, o que abre possibilidades de cura e grandes debates éticos."
   ],
   "pergunta": "Como as características passam de uma geração para outra?",
   "conceitos": [
     {
       "nome": "Gene e DNA",
-      "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele que orientam a produção de proteínas.",
-      "exemplo": "O gene que influencia a cor dos olhos."
+      "explicacao": "O DNA é a molécula que guarda as instruções da célula; genes são trechos dele, e muitos orientam a produção de proteínas.",
+      "exemplo": "Os genes OCA2 e HERC2, que têm grande influência na cor dos olhos."
     },
     {
       "nome": "Dominante e recessivo",
       "explicacao": "Um alelo dominante se manifesta mesmo com uma cópia; o recessivo só com duas.",
-      "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo."
+      "exemplo": "Dois pais de olhos castanhos podem ter um filho de olhos azuis se os dois carregam o alelo recessivo. É um modelo simplificado: na realidade, vários genes participam da cor dos olhos."
     },
     {
       "nome": "Genótipo e fenótipo",
@@ -59,7 +59,7 @@
     {
       "nivel": 1,
       "frente": "O que é um gene?",
-      "verso": "Trecho do DNA que orienta a produção de uma proteína."
+      "verso": "Trecho do DNA com instruções para a célula, muitas vezes para produzir uma proteína."
     },
     {
       "nivel": 1,
@@ -74,12 +74,63 @@
     {
       "nivel": 2,
       "frente": "Qual foi o papel de Rosalind Franklin?",
-      "verso": "Sua imagem de raios X do DNA (Foto 51) foi essencial para descobrir a dupla hélice."
+      "verso": "As imagens de raios X do DNA feitas pelo grupo dela, como a Foto 51, foram essenciais para descobrir a dupla hélice."
     },
     {
       "nivel": 4,
       "frente": "Por que raça não é uma categoria genética?",
       "verso": "Há mais variação genética dentro dos grupos do que entre eles."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Mendel (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+      },
+      {
+        "nome": "Wikipédia, Foto 51 (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Photo_51"
+      },
+      {
+        "nome": "Instituto Nacional de Pesquisa do Genoma Humano dos EUA, o genoma completo (em inglês)",
+        "url": "https://genome.gov/T2T"
+      },
+      {
+        "nome": "MedlinePlus, a genética da cor dos olhos (em inglês)",
+        "url": "https://medlineplus.gov/genetics/understanding/traits/eyecolor"
+      },
+      {
+        "nome": "Wikipédia, Raça e genética (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Race_and_genetics"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O genoma humano teria sido todo sequenciado em 2003.",
+        "depois": "Em 2003 eram cerca de 92%. O primeiro genoma completo saiu em 2022.",
+        "fonte": "https://genome.gov/T2T"
+      },
+      {
+        "antes": "A Foto 51 aparecia como imagem feita pela própria Rosalind Franklin.",
+        "depois": "Quem a fez foi Raymond Gosling, aluno orientado por ela.",
+        "fonte": "https://en.wikipedia.org/wiki/Photo_51"
+      },
+      {
+        "antes": "A cor dos olhos parecia depender de um gene só.",
+        "depois": "Vários genes participam, e o caso castanho e azul é uma simplificação.",
+        "fonte": "https://medlineplus.gov/genetics/understanding/traits/eyecolor"
+      },
+      {
+        "antes": "Todo gene orientaria a produção de uma proteína.",
+        "depois": "Muitos fazem isso, mas não todos."
+      },
+      {
+        "antes": "“Ninguém deu atenção” a Mendel até 1900.",
+        "depois": "O trabalho foi citado umas três vezes nesse tempo.",
+        "fonte": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+      }
+    ]
+  }
 }
