@@ -1,5 +1,6 @@
 import { GUIAS, type TipoVinculo } from './vinculos';
 import type { Circulo, RespostaMapa } from './aproximar';
+import type { JeitoFalar } from './jeitoFalar';
 import type { Retrato } from './retrato';
 // Relações: fichas dos amigos. Tudo fica só no aparelho.
 
@@ -71,6 +72,8 @@ export type Pessoa = {
   mapa?: RespostaMapa[];
   /** círculo de proximidade escolhido (1 = mais próximos) */
   circulo?: Circulo;
+  /** como a pessoa escreve: exemplos guardados, leitura da IA e pistas */
+  jeito?: JeitoFalar;
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -337,6 +340,15 @@ export function lerFicha(texto: string, agora = new Date()): Pessoa {
     }));
   }
   if ([1, 2, 3, 4].includes(e.circulo)) p.circulo = e.circulo;
+  if (e.jeito && Array.isArray(e.jeito.exemplos)) {
+    const fontes = new Set(['texto', 'audio', 'print']);
+    p.jeito = {
+      exemplos: e.jeito.exemplos.filter((x: { texto?: unknown }) => typeof x?.texto === 'string' && x.texto.trim())
+        .map((x: { texto: string; fonte?: string; em?: Date }) => ({ id: novoId(), texto: x.texto.trim(), fonte: (fontes.has(x.fonte ?? '') ? x.fonte : 'texto') as 'texto', em: x.em ? new Date(x.em) : agora })),
+      ...(e.jeito.leitura?.resumo ? { leitura: { resumo: String(e.jeito.leitura.resumo), dicas: Array.isArray(e.jeito.leitura.dicas) ? e.jeito.leitura.dicas.map(String) : [], em: e.jeito.leitura.em ? new Date(e.jeito.leitura.em) : agora } } : {}),
+      ...(Array.isArray(e.jeito.pistas) ? { pistas: e.jeito.pistas.filter((x: { traco?: string; trecho?: string }) => x?.traco && x?.trecho).map((x: object) => ({ ...x, id: novoId() })) } : {}),
+    };
+  }
   for (const k of ['gratidao', 'limites'] as const) {
     const notas = lista(e[k]).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
     if (notas.length) p[k] = notas;
@@ -376,6 +388,12 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     previsoes: [...(atual.previsoes ?? []), ...(nova.previsoes ?? []).filter((x) => !(atual.previsoes ?? []).some((y) => y.pergunta === x.pergunta && y.previsao === x.previsao))],
     mapa: [...(atual.mapa ?? []), ...(nova.mapa ?? []).filter((x) => !(atual.mapa ?? []).some((y) => y.id === x.id))],
     circulo: atual.circulo ?? nova.circulo,
+    jeito: !nova.jeito ? atual.jeito : !atual.jeito ? nova.jeito : {
+      ...atual.jeito,
+      exemplos: [...atual.jeito.exemplos, ...nova.jeito.exemplos.filter((x) => !atual.jeito!.exemplos.some((y) => y.texto === x.texto))],
+      leitura: atual.jeito.leitura ?? nova.jeito.leitura,
+      pistas: [...(atual.jeito.pistas ?? []), ...(nova.jeito.pistas ?? []).filter((x) => !(atual.jeito!.pistas ?? []).some((y) => y.traco === x.traco && y.trecho === x.trecho))],
+    },
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
     conversas: [...atual.conversas, ...nova.conversas.filter((x) => !atual.conversas.some((y) => y.plano === x.plano && y.reflexao === x.reflexao))],

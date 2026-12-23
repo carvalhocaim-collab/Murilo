@@ -3,6 +3,7 @@
 // a resposta (ponteClaude.ts). Nos dois casos conta só a sua assinatura.
 // A IA sugere; você decide.
 
+import { jeitoParaPrompt } from './jeitoFalar';
 import { useEffect, useState } from 'react';
 import { dentroDoClaude, explicarErro, iaDoClaude } from './coruja';
 import { noAndroid } from './nativo';
@@ -92,6 +93,7 @@ export function contextoPessoa(p: Pessoa, hoje = new Date()) {
     lista('Datas', p.datas.map((d) => `${d.titulo}: ${d.dia.split('-').reverse().join('/')}`)),
     lista('Últimas conversas registradas', conversas),
     `Plano de aproximação: ${plano.feitas} de ${plano.total} missões feitas.`,
+    jeitoParaPrompt(p.nome, p.jeito),
   ].filter(Boolean).join('\n\n'));
 }
 
