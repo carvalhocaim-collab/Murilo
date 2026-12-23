@@ -107,6 +107,7 @@
         }
       ],
       "fontes": [
+        "camara-arcabouco",
         "varcabouco"
       ],
       "repare": "PSOL, Rede e Novo votaram contra por motivos opostos. O mesmo “não” pode ter razões contrárias."
@@ -217,6 +218,7 @@
         }
       ],
       "fontes": [
+        "camara-marco-temporal",
         "vmarco"
       ],
       "ver": {
@@ -330,6 +332,7 @@
         }
       ],
       "fontes": [
+        "camara-tributaria",
         "vtributaria"
       ],
       "repare": "Houve 3 abstenções, todas do PSOL."
@@ -429,6 +432,7 @@
       },
       "outros": [],
       "fontes": [
+        "camara-blindagem",
         "vblindagem",
         "blindagemfim"
       ],
@@ -529,6 +533,7 @@
       },
       "outros": [],
       "fontes": [
+        "camara-dosimetria",
         "vdosimetria",
         "dosimetriafim"
       ],
@@ -625,16 +630,17 @@
         "missao": [
           0,
           1
+        ],
+        "cidadania": [
+          1,
+          0
         ]
       },
       "outros": [],
       "fontes": [
+        "camara-escala-6x1",
         "v6x1",
         "6x1fim"
-      ],
-      "diferenca": [
-        1,
-        0
       ],
       "depois": "O Senado aprovou em outubro de 2026, e a mudança começou a valer em 15 de dezembro: dois dias de folga e 42 horas por semana, até chegar a 40."
     }

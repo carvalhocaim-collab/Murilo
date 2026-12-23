@@ -124,7 +124,6 @@ function PlacarPorPartido({ v }: { v: VotacaoPartidos }) {
         {dados.semDeputado.filter((p) => v.votos[p.id]).map((p) => <LinhaVoto key={p.id} nome={p.sigla} votos={v.votos[p.id]} />)}
         {v.outros.map((o) => <LinhaVoto key={o.nome} nome={`${o.nome} (extinto)`} votos={o.votos} />)}
       </ul>
-      {v.diferenca && <p className="nota-lateral">A soma por partido dá {v.total[0] - v.diferenca[0]} a {v.total[1] - v.diferenca[1]}. A própria fonte informa o total de {v.total[0]} a {v.total[1]}.</p>}
     </>
   );
 }
@@ -198,7 +197,7 @@ function Comparar() {
     <>
       <section aria-labelledby="t-votacoes">
         <h2 id="t-votacoes" className="titulo-secao">Como votaram na Câmara</h2>
-        <p className="nota-lateral">Seis votações conhecidas, de 2023 a 2026. Os placares vêm da imprensa e contam os partidos como eram no dia.</p>
+        <p className="nota-lateral">Seis votações conhecidas, de 2023 a 2026. Os placares foram conferidos com os votos registrados na Câmara e contam os partidos como eram no dia.</p>
         <Capitulos inicial={null} itens={dados.votacoes.map((v) => ({
           id: v.id, titulo: v.nome, sobre: `${v.data} · ${v.total[0]} a ${v.total[1]}`,
           conteudo: (

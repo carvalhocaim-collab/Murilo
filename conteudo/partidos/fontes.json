@@ -334,5 +334,29 @@
   "psolid": {
     "nome": "Solidariedade, o que defendemos",
     "url": "https://solidariedade.org.br/o-que-defendemos/"
+  },
+  "camara-arcabouco": {
+    "nome": "Câmara, os votos de cada deputado (Arcabouço fiscal)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-47/votos"
+  },
+  "camara-marco-temporal": {
+    "nome": "Câmara, os votos de cada deputado (Marco temporal)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/345311-270/votos"
+  },
+  "camara-tributaria": {
+    "nome": "Câmara, os votos de cada deputado (Reforma tributária)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2196833-326/votos"
+  },
+  "camara-blindagem": {
+    "nome": "Câmara, os votos de cada deputado (PEC da Blindagem)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270800-135/votos"
+  },
+  "camara-dosimetria": {
+    "nome": "Câmara, os votos de cada deputado (PL da Dosimetria)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2358548-89/votos"
+  },
+  "camara-escala-6x1": {
+    "nome": "Câmara, os votos de cada deputado (Fim da escala 6x1)",
+    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2233802-424/votos"
   }
 }

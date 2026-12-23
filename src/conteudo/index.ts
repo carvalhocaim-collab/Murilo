@@ -277,8 +277,6 @@ export type VotacaoPartidos = {
   /** partidos que já não existem */
   outros: { nome: string; votos: number[] }[];
   fontes: string[]; repare?: string; depois?: string;
-  /** o que falta para a soma por partido bater com o total da fonte */
-  diferenca?: number[];
   ver?: { texto: string; rota: string };
 };
 export type DadosPartidos = {

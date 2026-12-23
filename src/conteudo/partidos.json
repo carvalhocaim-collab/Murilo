@@ -1266,6 +1266,7 @@
     }
    ],
    "fontes": [
+    "camara-arcabouco",
     "varcabouco"
    ],
    "repare": "PSOL, Rede e Novo votaram contra por motivos opostos. O mesmo “não” pode ter razões contrárias."
@@ -1376,6 +1377,7 @@
     }
    ],
    "fontes": [
+    "camara-marco-temporal",
     "vmarco"
    ],
    "ver": {
@@ -1489,6 +1491,7 @@
     }
    ],
    "fontes": [
+    "camara-tributaria",
     "vtributaria"
    ],
    "repare": "Houve 3 abstenções, todas do PSOL."
@@ -1588,6 +1591,7 @@
    },
    "outros": [],
    "fontes": [
+    "camara-blindagem",
     "vblindagem",
     "blindagemfim"
    ],
@@ -1688,6 +1692,7 @@
    },
    "outros": [],
    "fontes": [
+    "camara-dosimetria",
     "vdosimetria",
     "dosimetriafim"
    ],
@@ -1784,16 +1789,17 @@
     "missao": [
      0,
      1
+    ],
+    "cidadania": [
+     1,
+     0
     ]
    },
    "outros": [],
    "fontes": [
+    "camara-escala-6x1",
     "v6x1",
     "6x1fim"
-   ],
-   "diferenca": [
-    1,
-    0
    ],
    "depois": "O Senado aprovou em outubro de 2026, e a mudança começou a valer em 15 de dezembro: dois dias de folga e 42 horas por semana, até chegar a 40."
   }
@@ -2554,6 +2560,36 @@
    "id": "psolid",
    "nome": "Solidariedade, o que defendemos",
    "url": "https://solidariedade.org.br/o-que-defendemos/"
+  },
+  {
+   "id": "camara-arcabouco",
+   "nome": "Câmara, os votos de cada deputado (Arcabouço fiscal)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-47/votos"
+  },
+  {
+   "id": "camara-marco-temporal",
+   "nome": "Câmara, os votos de cada deputado (Marco temporal)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/345311-270/votos"
+  },
+  {
+   "id": "camara-tributaria",
+   "nome": "Câmara, os votos de cada deputado (Reforma tributária)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2196833-326/votos"
+  },
+  {
+   "id": "camara-blindagem",
+   "nome": "Câmara, os votos de cada deputado (PEC da Blindagem)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270800-135/votos"
+  },
+  {
+   "id": "camara-dosimetria",
+   "nome": "Câmara, os votos de cada deputado (PL da Dosimetria)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2358548-89/votos"
+  },
+  {
+   "id": "camara-escala-6x1",
+   "nome": "Câmara, os votos de cada deputado (Fim da escala 6x1)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2233802-424/votos"
   }
  ]
 }

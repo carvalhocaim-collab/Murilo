@@ -42,9 +42,8 @@ if (soma(partidos, (p) => p.senadores) + semPartido.senadores !== 81) erro('os s
 for (const v of votacoes.lista) {
   usar(v.fontes, v.id);
   for (const id of Object.keys(v.votos)) if (!ids.has(id)) erro(`${v.id}: partido desconhecido ${id}`);
-  // Quando a soma da fonte não bate com o total que ela mesma dá, a diferença fica declarada e a tela avisa.
   [0, 1].forEach((i) => {
-    const total = soma([...Object.values(v.votos), ...v.outros.map((o) => o.votos)], (x) => x[i]) + (v.diferenca?.[i] ?? 0);
+    const total = soma([...Object.values(v.votos), ...v.outros.map((o) => o.votos)], (x) => x[i]);
     if (total !== v.total[i]) erro(`${v.id}: ${i ? 'não' : 'sim'} soma ${total}, e o total é ${v.total[i]}`);
   });
 }
