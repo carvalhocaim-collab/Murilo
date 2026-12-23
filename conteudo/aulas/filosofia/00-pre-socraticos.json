@@ -29,7 +29,7 @@
     },
     {
       "nome": "Relativismo sofista",
-      "explicacao": "A ideia de que a verdade depende de quem julga, e que o importante é saber convencer.",
+      "explicacao": "A ideia de que a verdade depende de quem julga. Entre os sofistas, as fontes antigas só a atribuem a Protágoras. O que eles tinham em comum era ensinar, por dinheiro, a falar e a argumentar bem.",
       "exemplo": "“O homem é a medida de todas as coisas” (Protágoras)."
     }
   ],
@@ -81,5 +81,25 @@
       "frente": "Por que se critica a ideia de “milagre grego”?",
       "verso": "Porque a filosofia grega deve muito a saberes da Babilônia e do Egito."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Pré-socráticos (em inglês)",
+        "url": "https://plato.stanford.edu/archives/win2019/entries/presocratics/"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Sofistas (em inglês)",
+        "url": "https://plato.stanford.edu/entries/sophists/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O relativismo aparecia como ideia de todos os sofistas.",
+        "depois": "Só Protágoras é ligado a ele nas fontes antigas. O que unia os sofistas era ensinar por pagamento.",
+        "fonte": "https://plato.stanford.edu/entries/sophists/"
+      }
+    ]
+  }
 }

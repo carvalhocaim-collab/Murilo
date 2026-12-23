@@ -43,17 +43,60 @@
     "fonte": "Platão, Críton, 49a–54e."
   },
   "criticas": [
-    { "quem": "Aristóteles", "texto": "O intelectualismo ignora a fraqueza da vontade: muita gente sabe o que é melhor e age contra." },
-    { "quem": "Nietzsche", "texto": "Em O crepúsculo dos ídolos, vê em Sócrates o início de uma confiança excessiva na razão, que desvaloriza o instinto e a vida." },
-    { "quem": "Leitores do Críton", "texto": "O argumento do acordo é discutido: ninguém escolheu explicitamente nascer em Atenas, e obedecer a uma lei injusta pode ser cumplicidade." }
+    {
+      "quem": "Aristóteles",
+      "texto": "O intelectualismo ignora a fraqueza da vontade: muita gente sabe o que é melhor e age contra."
+    },
+    {
+      "quem": "Nietzsche",
+      "texto": "Em O crepúsculo dos ídolos, vê em Sócrates o início de uma confiança excessiva na razão, que desvaloriza o instinto e a vida."
+    },
+    {
+      "quem": "Leitores do Críton",
+      "texto": "O argumento do acordo é discutido: ninguém escolheu explicitamente nascer em Atenas, e obedecer a uma lei injusta pode ser cumplicidade."
+    }
   ],
   "ligacao": "O elenco é o próprio gesto de rasurar: testar uma convicção até achar a falha. É também o modelo da professora IA do aplicativo, que pergunta em vez de concordar.",
   "leia": "Platão, Apologia de Sócrates e Críton (nível 3 da escada de Filosofia).",
   "cartoes": [
-    { "nivel": 1, "frente": "Como funciona o elenco, o método de Sócrates?", "verso": "Pede uma definição, aceita a resposta e faz perguntas até mostrar que ela contradiz outras crenças da própria pessoa. Costuma terminar sem resposta final, mas com a ignorância reconhecida." },
-    { "nivel": 1, "frente": "O que é a “ignorância reconhecida” de Sócrates?", "verso": "Sua única vantagem sobre os outros: não achar que sabe o que não sabe (Apologia). “Só sei que nada sei” é um resumo posterior, não está assim em Platão." },
-    { "nivel": 1, "frente": "O que é o intelectualismo moral?", "verso": "A tese de que ninguém erra de propósito: quem sabe de verdade o que é bom faz o bem, e o erro vem da ignorância." },
-    { "nivel": 3, "frente": "Reconstrua o argumento do Críton para Sócrates não fugir.", "verso": "Nunca se deve cometer injustiça, nem em resposta a outra. Viver em Atenas foi aceitar o acordo de obedecer às leis. Fugir quebraria o acordo e seria injustiça. Logo, não deve fugir." },
-    { "nivel": 4, "frente": "Qual a objeção de Aristóteles ao intelectualismo de Sócrates?", "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Como funciona o elenco, o método de Sócrates?",
+      "verso": "Pede uma definição, aceita a resposta e faz perguntas até mostrar que ela contradiz outras crenças da própria pessoa. Costuma terminar sem resposta final, mas com a ignorância reconhecida."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a “ignorância reconhecida” de Sócrates?",
+      "verso": "Sua única vantagem sobre os outros: não achar que sabe o que não sabe (Apologia). “Só sei que nada sei” é um resumo posterior, não está assim em Platão."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o intelectualismo moral?",
+      "verso": "A tese de que ninguém erra de propósito: quem sabe de verdade o que é bom faz o bem, e o erro vem da ignorância."
+    },
+    {
+      "nivel": 3,
+      "frente": "Reconstrua o argumento do Críton para Sócrates não fugir.",
+      "verso": "Nunca se deve cometer injustiça, nem em resposta a outra. Viver em Atenas foi aceitar o acordo de obedecer às leis. Fugir quebraria o acordo e seria injustiça. Logo, não deve fugir."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a objeção de Aristóteles ao intelectualismo de Sócrates?",
+      "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Sócrates (em inglês)",
+        "url": "https://plato.stanford.edu/entries/socrates/"
+      },
+      {
+        "nome": "Famous Trials, o julgamento de Sócrates (em inglês)",
+        "url": "https://famous-trials.com/socrates/830-criminalprocedure"
+      }
+    ],
+    "correcoes": []
+  }
 }

@@ -6,7 +6,7 @@
   "ficha": "socrates-e-platao",
   "contexto": [
     "Platão nasceu numa família aristocrática de Atenas e cresceu durante a Guerra do Peloponeso. Parentes seus participaram do governo dos Trinta Tiranos, e depois a democracia restaurada condenou seu mestre Sócrates. Essa experiência o deixou desconfiado tanto da tirania quanto da democracia.",
-    "Por volta de 387 a.C. fundou a Academia, escola que funcionou por séculos e onde estudou Aristóteles. Escreveu diálogos, quase sempre com Sócrates como personagem principal. Nos primeiros, o Sócrates de Platão só pergunta; nos do meio, como A República, ele expõe teorias que provavelmente já são do próprio Platão."
+    "Entre 387 e 383 a.C. (as fontes divergem), fundou a Academia, escola que funcionou por séculos e onde estudou Aristóteles. Escreveu diálogos, quase sempre com Sócrates como personagem principal. Nos primeiros, o Sócrates de Platão só pergunta; nos do meio, como A República, ele expõe teorias que provavelmente já são do próprio Platão."
   ],
   "pergunta": "O que é real e estável num mundo em que tudo muda, e como organizar a alma e a cidade de acordo com isso?",
   "conceitos": [
@@ -42,17 +42,70 @@
     "fonte": "Platão, A República, livro IV, 436b–439d."
   },
   "criticas": [
-    { "quem": "Aristóteles", "texto": "Separar as Formas das coisas cria um segundo mundo que não explica o nosso. É o argumento do “terceiro homem”, que o próprio Platão já discute no Parmênides." },
-    { "quem": "Karl Popper", "texto": "Em A sociedade aberta e seus inimigos (1945), acusa a República de ser um projeto autoritário, com censura e uma elite que decide por todos." },
-    { "quem": "Empiristas", "texto": "De Aristóteles a Hume, sustentam que o conhecimento começa pelos sentidos, não por Formas acessíveis só à razão." }
+    {
+      "quem": "Aristóteles",
+      "texto": "Separar as Formas das coisas cria um segundo mundo que não explica o nosso. É o argumento do “terceiro homem”, que o próprio Platão já discute no Parmênides."
+    },
+    {
+      "quem": "Karl Popper",
+      "texto": "Em A sociedade aberta e seus inimigos (1945), acusa a República de ser um projeto autoritário, com censura e uma elite que decide por todos."
+    },
+    {
+      "quem": "Empiristas",
+      "texto": "De Aristóteles a Hume, sustentam que o conhecimento começa pelos sentidos, não por Formas acessíveis só à razão."
+    }
   ],
   "ligacao": "A caverna conversa com a Cegueira do Rascunho: enxergamos o que nossos hábitos deixam ver. Mas o filósofo-rei choca com a ideia de que cada pessoa escreve o próprio Rascunho.",
   "leia": "Platão, A República, livro VII (alegoria da caverna), com um comentário ao lado (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a teoria das Formas de Platão?", "verso": "As coisas sensíveis mudam e são imperfeitas; as Formas (o círculo perfeito, a justiça em si) são reais, estáveis e conhecidas pela razão. As coisas apenas participam delas." },
-    { "nivel": 1, "frente": "O que a alegoria da caverna representa?", "verso": "A educação como conversão do olhar: das sombras (opiniões, sentidos) para a luz (conhecimento das Formas). Quem volta para contar é ridicularizado." },
-    { "nivel": 1, "frente": "Quais são as três partes da alma em Platão, e o que é a justiça nela?", "verso": "Razão, ânimo e apetite. Justiça é cada parte cumprir seu papel, com a razão governando." },
-    { "nivel": 3, "frente": "Reconstrua o argumento de Platão para a alma ter partes.", "verso": "Nada faz coisas opostas na mesma parte ao mesmo tempo. Às vezes temos sede e recusamos beber. Desejar e recusar são opostos. Logo, a alma tem ao menos duas partes: uma deseja, outra calcula." },
-    { "nivel": 4, "frente": "Qual a crítica de Popper à República?", "verso": "Em A sociedade aberta e seus inimigos (1945), vê nela um projeto autoritário: censura e uma elite de filósofos decidindo por todos." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a teoria das Formas de Platão?",
+      "verso": "As coisas sensíveis mudam e são imperfeitas; as Formas (o círculo perfeito, a justiça em si) são reais, estáveis e conhecidas pela razão. As coisas apenas participam delas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que a alegoria da caverna representa?",
+      "verso": "A educação como conversão do olhar: das sombras (opiniões, sentidos) para a luz (conhecimento das Formas). Quem volta para contar é ridicularizado."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais são as três partes da alma em Platão, e o que é a justiça nela?",
+      "verso": "Razão, ânimo e apetite. Justiça é cada parte cumprir seu papel, com a razão governando."
+    },
+    {
+      "nivel": 3,
+      "frente": "Reconstrua o argumento de Platão para a alma ter partes.",
+      "verso": "Nada faz coisas opostas na mesma parte ao mesmo tempo. Às vezes temos sede e recusamos beber. Desejar e recusar são opostos. Logo, a alma tem ao menos duas partes: uma deseja, outra calcula."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Popper à República?",
+      "verso": "Em A sociedade aberta e seus inimigos (1945), vê nela um projeto autoritário: censura e uma elite de filósofos decidindo por todos."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Platão (em inglês)",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      },
+      {
+        "nome": "Internet Encyclopedia of Philosophy, A Academia (em inglês)",
+        "url": "https://iep.utm.edu/plato-academy/"
+      },
+      {
+        "nome": "World History Encyclopedia, Vida de Platão (em inglês)",
+        "url": "https://www.worldhistory.org/article/2241/life-of-plato-of-athens/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A Academia tinha uma data só: 387 a.C.",
+        "depois": "Entre 387 e 383 a.C., porque as fontes divergem.",
+        "fonte": "https://iep.utm.edu/plato-academy/"
+      }
+    ]
+  }
 }

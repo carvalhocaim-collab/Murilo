@@ -7,7 +7,7 @@
   "contexto": [
     "Lúcio Aneu Sêneca nasceu em Córdoba, na Hispânia romana, numa família rica, e foi educado em Roma. Foi advogado e senador, sofreu de doenças respiratórias a vida toda e passou oito anos exilado na Córsega por ordem do imperador Cláudio.",
     "Chamado de volta, tornou-se tutor e depois conselheiro do jovem Nero, e um dos homens mais ricos de Roma. Quando Nero virou tirano, Sêneca tentou se afastar. Em 65, acusado de participar de uma conspiração, recebeu ordem de se matar e obedeceu.",
-    "Escreveu tragédias, tratados e as Cartas a Lucílio, 124 cartas sobre como viver. É o estoico mais lido de todos os tempos, e também o mais acusado de não viver o que pregava."
+    "Escreveu tragédias, tratados e as Cartas a Lucílio, 124 cartas sobre como viver. É um dos estoicos mais lidos até hoje, e também um dos mais acusados de não viver o que pregava."
   ],
   "pergunta": "Por que a vida parece curta, e como usar bem o tempo que temos?",
   "conceitos": [
@@ -43,17 +43,69 @@
     "fonte": "Sêneca, Sobre a brevidade da vida, 1–3; Cartas a Lucílio, 1."
   },
   "criticas": [
-    { "quem": "Contemporâneos e historiadores", "texto": "Pregava a simplicidade sendo riquíssimo, e o historiador Cássio Dião relata que emprestava dinheiro a juros altos. O próprio Sêneca responde que não se diz sábio, apenas alguém em progresso." },
-    { "quem": "Críticos sociais", "texto": "Tratar o tempo como questão de escolha pessoal ignora quem não controla a própria agenda: o trabalhador, o escravizado, quem cuida de alguém." },
-    { "quem": "Leitores céticos", "texto": "A preparação para a adversidade pode virar ansiedade antecipada para algumas pessoas." }
+    {
+      "quem": "Contemporâneos e historiadores",
+      "texto": "Pregava a simplicidade sendo riquíssimo, e o historiador Cássio Dião relata que emprestava dinheiro a juros altos. O próprio Sêneca responde que não se diz sábio, apenas alguém em progresso."
+    },
+    {
+      "quem": "Críticos sociais",
+      "texto": "Tratar o tempo como questão de escolha pessoal ignora quem não controla a própria agenda: o trabalhador, o escravizado, quem cuida de alguém."
+    },
+    {
+      "quem": "Leitores céticos",
+      "texto": "A preparação para a adversidade pode virar ansiedade antecipada para algumas pessoas."
+    }
   ],
   "ligacao": "Sobre a brevidade da vida conversa diretamente com o tempo confiscado. A tensão do Rascunho é a mesma da segunda crítica: separar o tempo que desperdiçamos do tempo que nos é tomado por condições injustas.",
   "leia": "Sêneca, Sobre a brevidade da vida (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Por que, segundo Sêneca, a vida parece curta?", "verso": "Não porque seja breve, mas porque a desperdiçamos em ambição, negócios alheios, agradar os outros e adiar." },
-    { "nivel": 1, "frente": "O que Sêneca diz sobre o tempo na primeira carta a Lucílio?", "verso": "Tudo é alheio, só o tempo é nosso; mesmo assim deixamos que o tirem. É preciso reivindicar a si mesmo e guardar o tempo." },
-    { "nivel": 1, "frente": "O que é a preparação para a adversidade?", "verso": "Imaginar com antecedência perdas e dificuldades para não ser pego de surpresa e valorizar o presente." },
-    { "nivel": 4, "frente": "Qual a acusação de hipocrisia contra Sêneca, e como ele responde?", "verso": "Pregava simplicidade sendo riquíssimo (e, segundo Cássio Dião, emprestava a juros altos). Responde que não se diz sábio, só alguém em progresso." },
-    { "nivel": 4, "frente": "Que limite social tem a tese de Sêneca sobre o tempo?", "verso": "Trata o tempo como escolha pessoal e ignora quem não controla a própria agenda: trabalhadores, escravizados, cuidadores." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Por que, segundo Sêneca, a vida parece curta?",
+      "verso": "Não porque seja breve, mas porque a desperdiçamos em ambição, negócios alheios, agradar os outros e adiar."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Sêneca diz sobre o tempo na primeira carta a Lucílio?",
+      "verso": "Tudo é alheio, só o tempo é nosso; mesmo assim deixamos que o tirem. É preciso reivindicar a si mesmo e guardar o tempo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a preparação para a adversidade?",
+      "verso": "Imaginar com antecedência perdas e dificuldades para não ser pego de surpresa e valorizar o presente."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a acusação de hipocrisia contra Sêneca, e como ele responde?",
+      "verso": "Pregava simplicidade sendo riquíssimo (e, segundo Cássio Dião, emprestava a juros altos). Responde que não se diz sábio, só alguém em progresso."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que limite social tem a tese de Sêneca sobre o tempo?",
+      "verso": "Trata o tempo como escolha pessoal e ignora quem não controla a própria agenda: trabalhadores, escravizados, cuidadores."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Sêneca (em inglês)",
+        "url": "https://plato.stanford.edu/entries/seneca/"
+      },
+      {
+        "nome": "Internet Encyclopedia of Philosophy, Sêneca (em inglês)",
+        "url": "https://iep.utm.edu/seneca"
+      },
+      {
+        "nome": "Wikipédia, Sêneca (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "“O estoico mais lido de todos os tempos.”",
+        "depois": "“Um dos estoicos mais lidos até hoje.” Não achei como provar a frase antiga."
+      }
+    ]
+  }
 }

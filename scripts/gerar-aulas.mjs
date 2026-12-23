@@ -50,6 +50,20 @@ function validarFontes(a) {
   }
 }
 
+// Aulas conferidas: data, fontes com link e correções que apontam para uma dessas fontes.
+function validarRevisao(a) {
+  if (!a.revisao) return;
+  const { em, fontes, correcoes } = a.revisao;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(em ?? '')) throw new Error(`${a.id}: falta o dia da revisão`);
+  if (!fontes?.length) throw new Error(`${a.id}: revisão sem fontes`);
+  for (const f of fontes) if (!f.nome || !f.url?.startsWith('https://')) throw new Error(`${a.id}: fonte incompleta ${f.nome}`);
+  const urls = new Set(fontes.map((f) => f.url));
+  for (const c of correcoes) {
+    if (!c.antes || !c.depois) throw new Error(`${a.id}: correção incompleta`);
+    if (c.fonte && !urls.has(c.fonte)) throw new Error(`${a.id}: correção com fonte fora da lista`);
+  }
+}
+
 const aulas = [];
 const ids = new Set();
 for (const area of readdirSync(pasta).sort()) {
@@ -60,6 +74,7 @@ for (const area of readdirSync(pasta).sort()) {
     ids.add(a.id);
     a.area = area;
     validarFontes(a);
+    validarRevisao(a);
     a.cartoes = a.cartoes.map((c, i) => {
       if (![1, 2, 3, 4].includes(c.nivel)) throw new Error(`${a.id}: nível inválido`);
       return { id: `p.${a.id}-${i + 1}`, modulo: `aula:${a.id}`, nivel: c.nivel, frente: c.frente, verso: c.verso };

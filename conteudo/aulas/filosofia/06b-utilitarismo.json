@@ -8,13 +8,13 @@
   "contexto": [
     "Jeremy Bentham nasceu em Londres em 1748. Defendeu reformas radicais para a época: fim da escravidão, direitos das mulheres, fim da pena por homossexualidade e atenção ao sofrimento dos animais.",
     "John Stuart Mill, nascido em 1806, foi educado pelo pai, amigo de Bentham, para ser um gênio: aprendeu grego aos 3 anos. Aos 20, teve uma crise depressiva e saiu dela lendo poesia, o que mudou sua visão de felicidade.",
-    "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859) e, com Harriet Taylor, A sujeição das mulheres (1869). Foi deputado e defendeu o voto feminino no Parlamento inglês."
+    "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859), que dedicou a Harriet Taylor, sua esposa e parceira de ideias, e A sujeição das mulheres (1869), publicado depois da morte dela e próximo do que ela já defendia num ensaio de 1851. Foi deputado e defendeu o voto feminino no Parlamento inglês."
   ],
   "pergunta": "Uma ação é certa quando produz mais felicidade?",
   "conceitos": [
     {
       "nome": "Princípio de utilidade",
-      "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas.",
+      "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas. O próprio Bentham depois preferiu dizer só “maior felicidade”, para não parecer que a maioria pode sacrificar a minoria.",
       "exemplo": "Uma política que melhora a vida de muitos e prejudica pouco."
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "nome": "Princípio do dano",
-      "explicacao": "Em Sobre a liberdade, Mill diz que o Estado só pode limitar a liberdade de alguém para evitar dano a outros.",
+      "explicacao": "Em Sobre a liberdade, Mill diz que o Estado e a sociedade só podem limitar a liberdade de alguém para evitar dano a outros. Ele inclui a pressão da opinião pública, e não só a lei.",
       "exemplo": "Proibir dirigir bêbado, mas não proibir alguém de ter uma opinião impopular."
     }
   ],
@@ -41,7 +41,7 @@
       "Pelo cálculo utilitarista, salvar cinco e perder um é melhor.",
       "Mas muita gente sente que empurrar uma pessoa para parar o bonde seria errado, mesmo com a mesma conta, o que mostra os limites do cálculo."
     ],
-    "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976), sobre o problema do bonde."
+    "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976 e 1985), sobre o problema do bonde."
   },
   "criticas": [
     {
@@ -69,7 +69,7 @@
     {
       "nivel": 1,
       "frente": "O que é o princípio do dano de Mill?",
-      "verso": "O Estado só pode limitar a liberdade para evitar dano a outros."
+      "verso": "O Estado e a sociedade só podem limitar a liberdade de alguém para evitar dano a outros."
     },
     {
       "nivel": 2,
@@ -81,5 +81,43 @@
       "frente": "Qual a crítica kantiana ao utilitarismo?",
       "verso": "Pessoas não podem ser usadas só como meio, mesmo para um bem maior."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Bentham (em inglês)",
+        "url": "https://plato.stanford.edu/entries/bentham/"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, John Stuart Mill (em inglês)",
+        "url": "https://plato.stanford.edu/entries/mill/"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Harriet Taylor Mill (em inglês)",
+        "url": "https://plato.stanford.edu/entries/harriet-mill/"
+      },
+      {
+        "nome": "Cambridge University Press, introdução a um livro sobre o problema do bonde (em inglês)",
+        "url": "https://assets.cambridge.org/97810092/55622/excerpt/9781009255622_excerpt.pdf"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A sujeição das mulheres aparecia como escrita com Harriet Taylor.",
+        "depois": "O livro é de Mill. Ela morreu em 1858 e influenciou as ideias dele.",
+        "fonte": "https://plato.stanford.edu/entries/harriet-mill/"
+      },
+      {
+        "antes": "O princípio do dano limitava só o Estado.",
+        "depois": "Limita também a sociedade, como a pressão da opinião pública.",
+        "fonte": "https://plato.stanford.edu/entries/mill/"
+      },
+      {
+        "antes": "“Maior número” aparecia sem ressalva.",
+        "depois": "O texto conta que Bentham depois abandonou essa parte da fórmula.",
+        "fonte": "https://plato.stanford.edu/entries/bentham/"
+      }
+    ]
+  }
 }

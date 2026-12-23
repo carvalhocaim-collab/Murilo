@@ -49,19 +49,74 @@
     "fonte": "Camus, O mito de Sísifo (1942)."
   },
   "criticas": [
-    { "quem": "Jean-Paul Sartre e Francis Jeanson", "texto": "Na ruptura de 1952, acusaram O homem revoltado de moralismo abstrato: condenar a violência revolucionária sem propor saída concreta deixaria intacta a injustiça existente." },
-    { "quem": "Críticos anticoloniais", "texto": "Na guerra da Argélia, Camus recusou a independência total e disse preferir a mãe à justiça se a violência a ameaçasse. Muitos viram nisso o limite de um francês da colônia." },
-    { "quem": "Filósofos técnicos", "texto": "Camus usa “absurdo” e “suicídio filosófico” de modo mais literário que rigoroso; sua leitura de Kierkegaard e Husserl é considerada apressada." }
+    {
+      "quem": "Jean-Paul Sartre e Francis Jeanson",
+      "texto": "Na ruptura de 1952, acusaram O homem revoltado de moralismo abstrato: condenar a violência revolucionária sem propor saída concreta deixaria intacta a injustiça existente."
+    },
+    {
+      "quem": "Críticos anticoloniais",
+      "texto": "Na guerra da Argélia, Camus recusou a independência total e disse preferir a mãe à justiça se a violência a ameaçasse. Muitos viram nisso o limite de um francês da colônia."
+    },
+    {
+      "quem": "Filósofos técnicos",
+      "texto": "Camus usa “absurdo” e “suicídio filosófico” de modo mais literário que rigoroso; sua leitura de Kierkegaard e Husserl é considerada apressada."
+    }
   ],
   "ligacao": "Camus conversa com quem vive o trabalho repetitivo e cansativo. A tensão com o Rascunho é real: imaginar Sísifo feliz não pode virar desculpa para aceitar a pedra. Por isso a revolta coletiva de O homem revoltado é parte da resposta.",
   "leia": "Camus, O mito de Sísifo, o capítulo final (nível 3); A peste (nível 2, como romance).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o absurdo para Camus?", "verso": "O confronto entre o desejo humano de sentido e o silêncio do mundo. Não está só no mundo nem só em nós." },
-    { "nivel": 1, "frente": "O que é o “suicídio filosófico”?", "verso": "Fugir do absurdo saltando para uma esperança que promete sentido fora desta vida. Camus o recusa, assim como o suicídio físico." },
-    { "nivel": 1, "frente": "Quais as três consequências de viver o absurdo com lucidez?", "verso": "Revolta, liberdade e paixão." },
-    { "nivel": 1, "frente": "Por que “é preciso imaginar Sísifo feliz”?", "verso": "Consciente do seu destino, Sísifo é superior à pedra: a luta em si basta para encher um coração humano." },
-    { "nivel": 1, "frente": "O que significa “Eu me revolto, logo nós somos”?", "verso": "A revolta individual revela algo comum a todos: ela cria solidariedade (O homem revoltado, 1951)." },
-    { "nivel": 4, "frente": "Qual foi a crítica de Sartre e Jeanson a O homem revoltado?", "verso": "Moralismo abstrato: condenar a violência revolucionária sem saída concreta deixaria a injustiça intacta." },
-    { "nivel": 4, "frente": "Que crítica Camus recebeu por sua posição sobre a Argélia?", "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o absurdo para Camus?",
+      "verso": "O confronto entre o desejo humano de sentido e o silêncio do mundo. Não está só no mundo nem só em nós."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o “suicídio filosófico”?",
+      "verso": "Fugir do absurdo saltando para uma esperança que promete sentido fora desta vida. Camus o recusa, assim como o suicídio físico."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as três consequências de viver o absurdo com lucidez?",
+      "verso": "Revolta, liberdade e paixão."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que “é preciso imaginar Sísifo feliz”?",
+      "verso": "Consciente do seu destino, Sísifo é superior à pedra: a luta em si basta para encher um coração humano."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa “Eu me revolto, logo nós somos”?",
+      "verso": "A revolta individual revela algo comum a todos: ela cria solidariedade (O homem revoltado, 1951)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual foi a crítica de Sartre e Jeanson a O homem revoltado?",
+      "verso": "Moralismo abstrato: condenar a violência revolucionária sem saída concreta deixaria a injustiça intacta."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que crítica Camus recebeu por sua posição sobre a Argélia?",
+      "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Camus (em inglês)",
+        "url": "https://plato.stanford.edu/entries/camus/"
+      },
+      {
+        "nome": "Wikipédia, Camus (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Albert_Camus"
+      },
+      {
+        "nome": "EBSCO Research Starters, Albert Camus (em inglês)",
+        "url": "https://ebsco.com/research-starters/history/albert-camus"
+      }
+    ],
+    "correcoes": []
+  }
 }

@@ -49,19 +49,80 @@
     "fonte": "Nietzsche, Genealogia da moral (1887), primeira dissertação."
   },
   "criticas": [
-    { "quem": "Historiadores do texto", "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, montado a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele." },
-    { "quem": "Leitores democráticos e igualitários", "texto": "O elogio aos fortes e o desprezo pela compaixão e pela igualdade podem servir para justificar hierarquias e crueldade." },
-    { "quem": "Lógicos (falácia genética)", "texto": "Mostrar a origem de um valor não prova que ele seja falso ou ruim: uma ideia pode nascer de ressentimento e ainda assim ser correta." }
+    {
+      "quem": "Historiadores do texto",
+      "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, que ela e Peter Gast, amigo dele, montaram a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele."
+    },
+    {
+      "quem": "Leitores democráticos e igualitários",
+      "texto": "O elogio aos fortes e o desprezo pela compaixão e pela igualdade podem servir para justificar hierarquias e crueldade."
+    },
+    {
+      "quem": "Lógicos (falácia genética)",
+      "texto": "Mostrar a origem de um valor não prova que ele seja falso ou ruim: uma ideia pode nascer de ressentimento e ainda assim ser correta."
+    }
   ],
   "ligacao": "A genealogia é uma ferramenta do Rascunho: perguntar de onde vem uma regra “natural” e a quem ela serve. O cuidado é o da terceira crítica: descobrir a origem de um valor não dispensa discutir se ele é justo.",
   "leia": "Nietzsche, A Gaia Ciência, §125 e §341 (nível 3); depois Genealogia da moral, primeira dissertação (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que significa “Deus está morto” em Nietzsche?", "verso": "Um diagnóstico cultural: a Europa deixou de viver pela fé que sustentava seus valores, sem perceber o tamanho disso (Gaia Ciência §125)." },
-    { "nivel": 1, "frente": "O que é o niilismo para Nietzsche?", "verso": "A sensação de que nada tem valor quando os valores antigos perdem a base. Ele quer atravessá-lo e criar novos valores." },
-    { "nivel": 1, "frente": "Qual a diferença entre moral de senhores e moral de escravos?", "verso": "Senhores chamam de bom o forte e nobre; escravos, por ressentimento, chamam o forte de mau e a fraqueza de virtude." },
-    { "nivel": 1, "frente": "O que é o perspectivismo?", "verso": "Todo conhecimento é a partir de uma perspectiva; quanto mais perspectivas, mais completo o entendimento." },
-    { "nivel": 1, "frente": "O que é o eterno retorno como teste?", "verso": "Imaginar viver a mesma vida infinitas vezes e perguntar se você a quereria assim (Gaia Ciência §341)." },
-    { "nivel": 4, "frente": "Por que é preciso cuidado com A vontade de poder?", "verso": "Foi montado pela irmã a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava." },
-    { "nivel": 4, "frente": "O que é a falácia genética, usada contra Nietzsche?", "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que significa “Deus está morto” em Nietzsche?",
+      "verso": "Um diagnóstico cultural: a Europa deixou de viver pela fé que sustentava seus valores, sem perceber o tamanho disso (Gaia Ciência §125)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o niilismo para Nietzsche?",
+      "verso": "A sensação de que nada tem valor quando os valores antigos perdem a base. Ele quer atravessá-lo e criar novos valores."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre moral de senhores e moral de escravos?",
+      "verso": "Senhores chamam de bom o forte e nobre; escravos, por ressentimento, chamam o forte de mau e a fraqueza de virtude."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o perspectivismo?",
+      "verso": "Todo conhecimento é a partir de uma perspectiva; quanto mais perspectivas, mais completo o entendimento."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o eterno retorno como teste?",
+      "verso": "Imaginar viver a mesma vida infinitas vezes e perguntar se você a quereria assim (Gaia Ciência §341)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que é preciso cuidado com A vontade de poder?",
+      "verso": "Foi montado pela irmã e por Peter Gast a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava."
+    },
+    {
+      "nivel": 4,
+      "frente": "O que é a falácia genética, usada contra Nietzsche?",
+      "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Internet Encyclopedia of Philosophy, Nietzsche (em inglês)",
+        "url": "https://iep.utm.edu/nietzsch/"
+      },
+      {
+        "nome": "Wikipédia, Nietzsche (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+      },
+      {
+        "nome": "Wikipédia, A vontade de poder (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/The_Will_to_Power_(manuscript)"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A vontade de poder teria sido montado só pela irmã.",
+        "depois": "Foi montado por ela e por Peter Gast, amigo de Nietzsche.",
+        "fonte": "https://en.wikipedia.org/wiki/The_Will_to_Power_(manuscript)"
+      }
+    ]
+  }
 }

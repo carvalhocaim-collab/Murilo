@@ -7,7 +7,7 @@
   "tema": true,
   "contexto": [
     "Agostinho nasceu em 354 em Tagaste, no norte da África (atual Argélia). Depois de uma juventude agitada, converteu-se ao cristianismo e virou bispo de Hipona. Escreveu Confissões e A cidade de Deus, unindo a fé cristã a ideias de Platão.",
-    "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, recém-redescoberto pelos europeus graças a tradutores árabes e judeus, para mostrar que fé e razão não se contradizem.",
+    "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, que os europeus tinham voltado a ler havia pouco, em traduções para o latim feitas do árabe e do grego, para mostrar que fé e razão não se contradizem.",
     "A filosofia medieval não foi um período de “trevas”: houve universidades, debates e a transmissão do saber grego por pensadores islâmicos como Avicena e Averróis."
   ],
   "pergunta": "Fé e razão podem conviver?",
@@ -15,7 +15,7 @@
     {
       "nome": "Crer para compreender",
       "explicacao": "Para Agostinho, a fé ilumina a razão: é preciso crer para entender as verdades mais altas.",
-      "exemplo": "“Creio para compreender.”"
+      "exemplo": "“Crê para que compreendas” (Sermão 43). A versão “creio para compreender” é de Anselmo, uns sete séculos depois, inspirada em Agostinho."
     },
     {
       "nome": "Livre-arbítrio e o mal",
@@ -38,7 +38,7 @@
     "passos": [
       "Vemos que as coisas mudam e se movem.",
       "Tudo o que se move é movido por outra coisa.",
-      "Não pode haver uma cadeia infinita de motores, senão nada começaria a se mover.",
+      "Não pode haver uma cadeia infinita de motores que dependem um do outro agora: sem um primeiro, nenhum moveria nada. Tomás não fala aqui do começo do mundo no tempo.",
       "Logo, existe um primeiro motor que não é movido por nada, e a esse chamamos Deus."
     ],
     "fonte": "Tomás de Aquino, Suma teológica, I, questão 2, artigo 3."
@@ -81,5 +81,47 @@
       "frente": "Qual a crítica à primeira via de Tomás?",
       "verso": "Por que a cadeia infinita seria impossível, e por que o primeiro motor seria o Deus cristão."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Agostinho (em inglês)",
+        "url": "https://plato.stanford.edu/entries/augustine/"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Tomás de Aquino (em inglês)",
+        "url": "https://plato.stanford.edu/entries/aquinas/"
+      },
+      {
+        "nome": "Centro de Pesquisa sobre Agostinho, Würzburg, “Crede ut intellegas” (em alemão)",
+        "url": "https://www.augustinus.de/crede-ut-intellegas/"
+      },
+      {
+        "nome": "Wikipédia, Credo ut intelligam (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Credo_ut_intelligam"
+      },
+      {
+        "nome": "Wikipédia, Guilherme de Moerbeke (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/William_of_Moerbeke"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A frase “Creio para compreender” era dada como de Agostinho.",
+        "depois": "A dele é “Crê para que compreendas”. A outra forma é de Anselmo.",
+        "fonte": "https://en.wikipedia.org/wiki/Credo_ut_intelligam"
+      },
+      {
+        "antes": "Aristóteles teria voltado à Europa só por tradutores árabes e judeus.",
+        "depois": "Houve traduções do árabe e também diretas do grego.",
+        "fonte": "https://en.wikipedia.org/wiki/William_of_Moerbeke"
+      },
+      {
+        "antes": "A primeira via parecia falar do começo do movimento no passado.",
+        "depois": "Ela fala de causas que dependem uma da outra ao mesmo tempo.",
+        "fonte": "https://plato.stanford.edu/entries/aquinas/"
+      }
+    ]
+  }
 }

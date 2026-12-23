@@ -6,9 +6,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Viveu a vida toda com Simone de Beauvoir, numa relação aberta e de parceria intelectual.",
+    "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Teve com Simone de Beauvoir, até morrer, uma relação aberta e uma parceria intelectual, mas os dois nunca moraram na mesma casa.",
     "Escreveu O ser e o nada (1943), romances como A náusea e peças de teatro. Em 1945 deu a conferência O existencialismo é um humanismo, que virou um manifesto popular.",
-    "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu dezenas de milhares de pessoas em Paris."
+    "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu de 50 mil a 100 mil pessoas em Paris, segundo as estimativas."
   ],
   "pergunta": "Se não há uma natureza humana pronta, quem decide quem você é?",
   "conceitos": [
@@ -81,5 +81,29 @@
       "frente": "Qual a principal crítica à liberdade sartriana?",
       "verso": "Pobreza, opressão e hábitos limitam muito as escolhas reais."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Sartre (em inglês)",
+        "url": "https://plato.stanford.edu/entries/sartre/"
+      },
+      {
+        "nome": "The New York Review of Books, a carta de Sartre sobre o Nobel (1964, em inglês)",
+        "url": "https://www.nybooks.com/articles/1964/12/17/sartre-on-the-nobel-prize/"
+      },
+      {
+        "nome": "Internet Encyclopedia of Philosophy, Beauvoir (em inglês)",
+        "url": "https://iep.utm.edu/simone-de-beauvoir/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Sartre teria vivido a vida toda com Beauvoir.",
+        "depois": "Foram parceiros até o fim, mas nunca moraram na mesma casa.",
+        "fonte": "https://iep.utm.edu/simone-de-beauvoir/"
+      }
+    ]
+  }
 }

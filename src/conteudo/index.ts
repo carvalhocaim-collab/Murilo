@@ -57,6 +57,15 @@ export type FatoDatado = { data: string; titulo: string; texto: string; fontes: 
 export type Leituras = { pergunta: string; itens: { nome: string; quem: string; texto: string; limite: string; fontes: string[] }[] };
 export type Comparacao = { tema: string; antes: string; quandoAntes: string; depois: string; quandoDepois: string; fontes: string[] };
 
+/** Conferência de uma aula: as fontes abertas e cada trecho corrigido. */
+export type RevisaoAula = {
+  /** AAAA-MM-DD */
+  em: string;
+  fontes: { nome: string; url: string }[];
+  /** fonte: endereço de uma das fontes acima; falta quando a frase foi só suavizada por não ter como provar */
+  correcoes: { antes: string; depois: string; fonte?: string }[];
+};
+
 export type Aula = {
   id: string;
   area: string;
@@ -81,6 +90,8 @@ export type Aula = {
   guiada?: Guiada;
   /** dia em que os fatos foram conferidos (só nas aulas de história recente) */
   conferido?: string;
+  /** conferência dos fatos nas outras aulas, matéria por matéria */
+  revisao?: RevisaoAula;
   linha?: FatoDatado[];
   comparacao?: Comparacao[];
   leituras?: Leituras[];

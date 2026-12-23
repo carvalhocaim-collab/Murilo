@@ -7,7 +7,7 @@
   "contexto": [
     "David Hume nasceu em Edimburgo, na Escócia, numa família de pequena nobreza sem muito dinheiro. Estudou na universidade da cidade, desistiu do Direito e, aos vinte e poucos anos, foi para a França escrever o Tratado da natureza humana (1739–1740).",
     "O livro, nas palavras dele, “saiu natimorto da gráfica”. Hume então reescreveu as ideias em textos mais curtos e claros, como a Investigação sobre o entendimento humano (1748), e ficou famoso como historiador com uma História da Inglaterra em seis volumes.",
-    "Foi recusado duas vezes como professor universitário por ser considerado ateu. Viveu o auge do Iluminismo escocês, foi amigo de Adam Smith e é lembrado como o grande cético do empirismo: aquele que levou a sério a ideia de que todo conhecimento vem da experiência, até as últimas consequências."
+    "Foi recusado duas vezes como professor universitário em parte pela fama de cético e ateu. Viveu o auge do Iluminismo escocês, foi amigo de Adam Smith e é lembrado como o grande cético do empirismo: aquele que levou a sério a ideia de que todo conhecimento vem da experiência, até as últimas consequências."
   ],
   "pergunta": "Como sabemos que o sol vai nascer amanhã, se nunca vimos o amanhã?",
   "conceitos": [
@@ -24,7 +24,7 @@
     {
       "nome": "O problema da indução e o hábito",
       "explicacao": "Esperamos que o futuro seja como o passado, mas nenhum raciocínio prova isso sem já supor o que quer provar. O que nos leva a esperar é o hábito (costume), não a razão. Para Hume, isso não é motivo para parar de agir, e sim para ser modesto.",
-      "exemplo": "O peru que é alimentado todo dia às 9h e “conclui” que sempre será, até a véspera do Natal (exemplo popularizado depois por Bertrand Russell)."
+      "exemplo": "A galinha que é alimentada todo dia e “conclui” que sempre será, até o dia em que o dono lhe torce o pescoço (exemplo de Bertrand Russell, que muita gente reconta com um peru)."
     },
     {
       "nome": "A razão é escrava das paixões",
@@ -49,19 +49,81 @@
     "fonte": "Hume, Investigação sobre o entendimento humano (1748), seções IV e V."
   },
   "criticas": [
-    { "quem": "Immanuel Kant", "texto": "Disse que Hume o “despertou do sono dogmático”, mas respondeu que a causalidade não vem do hábito: é uma das formas que a própria mente usa para organizar qualquer experiência possível." },
-    { "quem": "Karl Popper", "texto": "Aceitou que a indução não se justifica, mas disse que a ciência não precisa dela: avança propondo hipóteses e tentando refutá-las, não acumulando confirmações." },
-    { "quem": "Thomas Reid e o senso comum", "texto": "O ceticismo de Hume levaria a duvidar de coisas que ninguém consegue de fato duvidar; se a teoria chega aí, o erro está na teoria das impressões e ideias." }
+    {
+      "quem": "Immanuel Kant",
+      "texto": "Disse que Hume o “despertou do sono dogmático”, mas respondeu que a causalidade não vem do hábito: é uma das formas que a própria mente usa para organizar qualquer experiência possível."
+    },
+    {
+      "quem": "Karl Popper",
+      "texto": "Aceitou que a indução não se justifica, mas disse que a ciência não precisa dela: avança propondo hipóteses e tentando refutá-las, não acumulando confirmações."
+    },
+    {
+      "quem": "Thomas Reid e o senso comum",
+      "texto": "O ceticismo de Hume levaria a duvidar de coisas que ninguém consegue de fato duvidar; se a teoria chega aí, o erro está na teoria das impressões e ideias."
+    }
   ],
   "ligacao": "Hume ajuda o Rascunho sempre que alguém diz “é assim porque sempre foi”: a passagem do fato ao dever ser precisa de argumento. E o problema da indução lembra que estatísticas sobre o passado não garantem o futuro de ninguém.",
   "leia": "Hume, Investigação sobre o entendimento humano, seções IV e V (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "Qual a diferença entre impressão e ideia em Hume?", "verso": "Impressão é o que sentimos agora, vivo e forte; ideia é a cópia mais fraca de uma impressão." },
-    { "nivel": 1, "frente": "O que, segundo Hume, realmente observamos quando dizemos que A causa B?", "verso": "Só que B costuma vir depois de A. Não vemos nenhuma força ou conexão necessária entre eles." },
-    { "nivel": 1, "frente": "De onde vem a expectativa de que o futuro será como o passado, segundo Hume?", "verso": "Do hábito (costume), não da razão. Nenhum raciocínio prova isso sem andar em círculo." },
-    { "nivel": 1, "frente": "O que significa “a razão é escrava das paixões”?", "verso": "A razão mostra fatos e meios, mas quem nos move a agir são desejos e sentimentos. A moral nasce do sentimento." },
-    { "nivel": 1, "frente": "O que é a lei de Hume?", "verso": "Não se pode passar de frases sobre como as coisas são para frases sobre como devem ser sem justificar o salto." },
-    { "nivel": 4, "frente": "Como Kant respondeu a Hume sobre a causalidade?", "verso": "A causalidade não vem do hábito: é uma forma que a própria mente usa para organizar toda experiência possível." },
-    { "nivel": 4, "frente": "Como Popper lidou com o problema da indução?", "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre impressão e ideia em Hume?",
+      "verso": "Impressão é o que sentimos agora, vivo e forte; ideia é a cópia mais fraca de uma impressão."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que, segundo Hume, realmente observamos quando dizemos que A causa B?",
+      "verso": "Só que B costuma vir depois de A. Não vemos nenhuma força ou conexão necessária entre eles."
+    },
+    {
+      "nivel": 1,
+      "frente": "De onde vem a expectativa de que o futuro será como o passado, segundo Hume?",
+      "verso": "Do hábito (costume), não da razão. Nenhum raciocínio prova isso sem andar em círculo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa “a razão é escrava das paixões”?",
+      "verso": "A razão mostra fatos e meios, mas quem nos move a agir são desejos e sentimentos. A moral nasce do sentimento."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a lei de Hume?",
+      "verso": "Não se pode passar de frases sobre como as coisas são para frases sobre como devem ser sem justificar o salto."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como Kant respondeu a Hume sobre a causalidade?",
+      "verso": "A causalidade não vem do hábito: é uma forma que a própria mente usa para organizar toda experiência possível."
+    },
+    {
+      "nivel": 4,
+      "frente": "Como Popper lidou com o problema da indução?",
+      "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Hume (em inglês)",
+        "url": "https://plato.stanford.edu/entries/hume/"
+      },
+      {
+        "nome": "Bertrand Russell, trecho sobre a indução em Os problemas da filosofia (em inglês)",
+        "url": "https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/slides/induction_senses/Russell_Problems_Philosophy.pdf"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O exemplo de Russell era contado com um peru no Natal.",
+        "depois": "No texto de Russell é uma galinha. O peru veio em versões posteriores.",
+        "fonte": "https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/slides/induction_senses/Russell_Problems_Philosophy.pdf"
+      },
+      {
+        "antes": "Hume teria perdido as duas vagas de professor só por ser considerado ateu.",
+        "depois": "A fama de cético e ateu pesou em parte.",
+        "fonte": "https://plato.stanford.edu/entries/hume/"
+      }
+    ]
+  }
 }

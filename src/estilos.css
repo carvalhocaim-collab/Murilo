@@ -933,6 +933,8 @@ input[type='text'] {
 .destaque-coruja { border-left: 4px solid var(--terracota); }
 
 /* ===== Fontes e selo de conferido ===== */
+.revisao-aula { margin: 0 0 20px; }
+.revisao-aula summary { cursor: pointer; padding: 10px 0; font-size: 0.9rem; }
 .selo-conferido { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 1px 8px; border-radius: 6px; background: #2e6b3a; color: #fff; margin-right: 4px; }
 .lista-correcoes { padding-left: 20px; }
 .lista-correcoes li { margin-bottom: 18px; }
