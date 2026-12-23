@@ -46,7 +46,7 @@
   "criticas": [
     {
       "quem": "Constituição longa demais?",
-      "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (já são mais de 130)."
+      "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (eram 143 em dezembro de 2026)."
     },
     {
       "quem": "Direito no papel",
@@ -81,5 +81,25 @@
       "frente": "Por que a Constituição de 1988 é chamada de Cidadã?",
       "verso": "Pela ampla participação popular e pelos direitos que garantiu."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Constituição de 1988, texto atual",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "nome": "Planalto, lista das emendas constitucionais",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/quadro_emc.htm"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "“Mais de 130” emendas estava desatualizado.",
+        "depois": "A mais recente é a de número 143, de 11 de dezembro de 2026.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/quadro_emc.htm"
+      }
+    ]
+  }
 }

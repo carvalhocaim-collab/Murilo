@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { aulas } from '../src/conteudo';
 
 describe('aulas conferidas', () => {
-  it.each([['filosofia', 15], ['ciencias', 12], ['economia', 11]])('a matéria %s inteira tem fontes com link', (area, total) => {
+  it.each([['filosofia', 15], ['ciencias', 12], ['economia', 11], ['politica', 13]])('a matéria %s inteira tem fontes com link', (area, total) => {
     const daArea = aulas.filter((a) => a.area === area);
     expect(daArea).toHaveLength(total);
     for (const a of daArea) {
@@ -28,6 +28,9 @@ describe('aulas conferidas', () => {
     expect(texto('genetica')).toContain('Raymond Gosling');
     expect(texto('vacinas-saude-publica')).not.toContain('a primeira doença eliminada');
     expect(texto('questao-agraria')).not.toContain('só permitiu ter terra comprando');
+    expect(texto('rousseau')).toContain('Aos 15 anos fugiu');
+    expect(texto('direitos-humanos')).toContain('a competência 5 fica com nota zero');
+    expect(texto('geopolitica')).not.toContain('União Europeia, BRICS');
     expect(texto('sen')).not.toContain('viu também um trabalhador muçulmano ser esfaqueado');
     expect(texto('hayek')).not.toContain('foi aluno de Ludwig von Mises');
     expect(texto('financas-pessoais')).toContain('15% ao mês');

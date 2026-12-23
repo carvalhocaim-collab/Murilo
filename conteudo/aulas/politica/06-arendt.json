@@ -6,7 +6,7 @@
   "ficha": "hannah-arendt",
   "contexto": [
     "Hannah Arendt nasceu perto de Hanôver, na Alemanha, numa família judia secular, e cresceu em Königsberg, a cidade de Kant. Estudou filosofia com Martin Heidegger, com quem teve um romance, e com Karl Jaspers.",
-    "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Foi apátrida por 18 anos, até ganhar a cidadania americana em 1951.",
+    "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Perdeu a cidadania alemã em 1937 e ficou sem pátria até ganhar a americana, em 1951.",
     "Publicou As origens do totalitarismo (1951) e A condição humana (1958). Em 1961 cobriu, para a revista The New Yorker, o julgamento do nazista Adolf Eichmann em Jerusalém, que virou o livro Eichmann em Jerusalém (1963) e uma enorme polêmica."
   ],
   "pergunta": "Como pessoas comuns participam de crimes monstruosos?",
@@ -49,18 +49,75 @@
     "fonte": "Arendt, Eichmann em Jerusalém: um relato sobre a banalidade do mal (1963)."
   },
   "criticas": [
-    { "quem": "Historiadores (David Cesarani, Bettina Stangneth)", "texto": "Documentos encontrados depois mostram que Eichmann era um antissemita convicto e ativo, que encenou no julgamento o papel de burocrata obediente. Arendt teria acreditado na encenação." },
-    { "quem": "Gershom Scholem e líderes judeus", "texto": "Arendt foi dura e injusta ao criticar a cooperação dos conselhos judeus com os nazistas, culpando em parte as vítimas." },
-    { "quem": "Críticos de A condição humana", "texto": "A separação rígida entre o social e o político deixaria fora da política questões como pobreza, trabalho e racismo (ela criticou, por exemplo, a dessegregação das escolas em Little Rock, em 1959)." }
+    {
+      "quem": "Historiadores (David Cesarani, Bettina Stangneth)",
+      "texto": "Documentos encontrados depois mostram que Eichmann era um antissemita convicto e ativo, que encenou no julgamento o papel de burocrata obediente. Arendt teria acreditado na encenação."
+    },
+    {
+      "quem": "Gershom Scholem e líderes judeus",
+      "texto": "Arendt foi dura e injusta ao criticar a cooperação dos conselhos judeus com os nazistas, culpando em parte as vítimas."
+    },
+    {
+      "quem": "Críticos de A condição humana",
+      "texto": "A separação rígida entre o social e o político deixaria fora da política questões como pobreza, trabalho e racismo (ela criticou, por exemplo, a dessegregação das escolas em Little Rock, em 1959)."
+    }
   ],
   "ligacao": "A banalidade do mal serve ao Rascunho como alerta: obedecer sem pensar é uma escolha política. E a distinção entre trabalho e ação ajuda a perguntar se a vida de quem só trabalha para sobreviver deixa espaço para agir no mundo.",
   "leia": "Arendt, Eichmann em Jerusalém, pós-escrito (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a banalidade do mal?", "verso": "O mal extremo pode vir da incapacidade de pensar e de pessoas comuns que obedecem, e não de uma maldade demoníaca." },
-    { "nivel": 1, "frente": "O que diferencia o totalitarismo da tirania antiga?", "verso": "Domina toda a vida com ideologia e terror, mobiliza massas isoladas e destrói o espaço de pensar e agir juntos." },
-    { "nivel": 1, "frente": "Quais as três atividades de A condição humana?", "verso": "Trabalho (mantém a vida), obra (cria objetos duráveis) e ação (política, entre as pessoas, pela palavra)." },
-    { "nivel": 1, "frente": "O que é o direito a ter direitos?", "verso": "O direito de pertencer a uma comunidade política, sem o qual os direitos humanos não protegem ninguém." },
-    { "nivel": 1, "frente": "O que é pluralidade para Arendt?", "verso": "A condição de que existem homens no plural, iguais e diferentes; a política lida com isso pela palavra." },
-    { "nivel": 4, "frente": "Qual a crítica histórica à tese sobre Eichmann?", "verso": "Documentos mostram que ele era antissemita convicto e encenou o papel de burocrata obediente no julgamento." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a banalidade do mal?",
+      "verso": "O mal extremo pode vir da incapacidade de pensar e de pessoas comuns que obedecem, e não de uma maldade demoníaca."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diferencia o totalitarismo da tirania antiga?",
+      "verso": "Domina toda a vida com ideologia e terror, mobiliza massas isoladas e destrói o espaço de pensar e agir juntos."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as três atividades de A condição humana?",
+      "verso": "Trabalho (mantém a vida), obra (cria objetos duráveis) e ação (política, entre as pessoas, pela palavra)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o direito a ter direitos?",
+      "verso": "O direito de pertencer a uma comunidade política, sem o qual os direitos humanos não protegem ninguém."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é pluralidade para Arendt?",
+      "verso": "A condição de que existem homens no plural, iguais e diferentes; a política lida com isso pela palavra."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica histórica à tese sobre Eichmann?",
+      "verso": "Documentos mostram que ele era antissemita convicto e encenou o papel de burocrata obediente no julgamento."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Hannah Arendt (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Hannah Arendt (em inglês)",
+        "url": "https://plato.stanford.edu/entries/arendt/"
+      },
+      {
+        "nome": "Wikipédia, Adolf Eichmann (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Adolf_Eichmann"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Ela teria sido apátrida por 18 anos.",
+        "depois": "Perdeu a cidadania alemã em 1937, então foram cerca de 14 anos. Os 18 contam desde a fuga, em 1933.",
+        "fonte": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+      }
+    ]
+  }
 }

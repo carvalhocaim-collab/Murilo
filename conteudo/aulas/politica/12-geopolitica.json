@@ -6,9 +6,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados.",
+    "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados, em 1961.",
     "Com o fim da URSS em 1991, os EUA ficaram como única superpotência por um tempo. A globalização acelerou: comércio, finanças, informação e empresas passaram a funcionar em escala mundial.",
-    "No século XXI, a China cresceu e passou a disputar influência com os EUA. Blocos como o BRICS (com o Brasil) e o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
+    "No século XXI, a China cresceu e passou a disputar influência com os EUA. Grupos como o BRICS (com o Brasil) e blocos como o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
   ],
   "pergunta": "Quem tem poder no mundo hoje, e como isso afeta o Brasil?",
   "conceitos": [
@@ -25,7 +25,7 @@
     {
       "nome": "Blocos econômicos",
       "explicacao": "Acordos entre países para facilitar comércio e coordenar políticas.",
-      "exemplo": "Mercosul (1991), União Europeia, BRICS."
+      "exemplo": "Mercosul (1991) e União Europeia. Um acordo de comércio entre os dois passou a valer, de forma provisória, em 1º de maio de 2026."
     },
     {
       "nome": "Soft power",
@@ -73,13 +73,42 @@
     },
     {
       "nivel": 2,
-      "frente": "Cite dois blocos de que o Brasil faz parte.",
-      "verso": "Mercosul e BRICS."
+      "frente": "Cite um bloco econômico e um grupo de países de que o Brasil faz parte.",
+      "verso": "Mercosul (bloco econômico) e BRICS (grupo de cooperação, sem livre-comércio entre os membros)."
     },
     {
       "nivel": 4,
       "frente": "Qual a crítica de Milton Santos à globalização?",
       "verso": "É vendida como união do mundo, mas aprofunda a desigualdade (globalização perversa)."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, o BRICS (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/BRICS"
+      },
+      {
+        "nome": "Wikipédia, o Movimento dos Não Alinhados (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement"
+      },
+      {
+        "nome": "Agência Brasil, o acordo Mercosul e União Europeia",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O BRICS aparecia como bloco econômico.",
+        "depois": "É um grupo de cooperação entre países, e não um bloco de comércio.",
+        "fonte": "https://en.wikipedia.org/wiki/BRICS"
+      },
+      {
+        "antes": "Faltava o acordo entre Mercosul e União Europeia.",
+        "depois": "Ele passou a valer, de forma provisória, em 1º de maio de 2026.",
+        "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos"
+      }
+    ]
+  }
 }

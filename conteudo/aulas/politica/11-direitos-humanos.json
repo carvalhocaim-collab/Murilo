@@ -29,8 +29,8 @@
     },
     {
       "nome": "Direitos humanos na redação do ENEM",
-      "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos, senão a competência 5 perde pontos.",
-      "exemplo": "Propor pena de morte ou “castigo” violento fere os direitos humanos."
+      "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos. Se desrespeitar, a competência 5 fica com nota zero (são 200 pontos a menos). A redação inteira não é zerada por isso.",
+      "exemplo": "Defender tortura, execução ou “justiça com as próprias mãos” fere os direitos humanos."
     }
   ],
   "argumento": {
@@ -53,7 +53,7 @@
       "texto": "Os direitos são universais no papel, mas violados todos os dias. A declaração é um padrão para cobrar, não uma descrição do mundo."
     }
   ],
-  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos tira pontos. Na vida, eles são a base de qualquer convivência justa.",
+  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos zera a competência 5. Na vida, eles são a base de qualquer convivência justa.",
   "leia": "A invenção dos direitos humanos, de Lynn Hunt (Companhia das Letras).",
   "cartoes": [
     {
@@ -74,12 +74,37 @@
     {
       "nivel": 2,
       "frente": "Como os direitos humanos aparecem na redação do ENEM?",
-      "verso": "A proposta de intervenção deve respeitá-los, senão perde pontos na competência 5."
+      "verso": "A proposta de intervenção deve respeitá-los, senão a competência 5 fica com nota zero."
     },
     {
       "nivel": 4,
       "frente": "Qual a resposta à crítica de que os direitos humanos são “ocidentais”?",
       "verso": "A declaração foi redigida com participação de vários países e culturas."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "ONU, a Declaração Universal dos Direitos Humanos (em inglês)",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      },
+      {
+        "nome": "Inep, cartilha da redação do Enem 2026",
+        "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A aula dizia que a competência 5 só “perde pontos”.",
+        "depois": "Pela cartilha do Inep, a nota da competência 5 é zero.",
+        "fonte": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+      },
+      {
+        "antes": "O exemplo do que evitar era nosso.",
+        "depois": "Agora são exemplos da própria cartilha.",
+        "fonte": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+      }
+    ]
+  }
 }

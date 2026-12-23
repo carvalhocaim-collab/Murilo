@@ -44,18 +44,61 @@
     "fonte": "Rawls, Uma teoria da justiça (1971), capítulos 1 a 3."
   },
   "criticas": [
-    { "quem": "Robert Nozick", "texto": "Redistribuir renda para ajudar os mais pobres viola a liberdade de quem a ganhou legitimamente; tributar o trabalho seria como trabalho forçado." },
-    { "quem": "Comunitaristas (Michael Sandel)", "texto": "Não existe um “eu” sem comunidade, história e valores, como supõe o véu da ignorância; a justiça não pode ser pensada no vazio." },
-    { "quem": "Charles Mills e Susan Okin", "texto": "A teoria ideal de Rawls ignora a injustiça racial real (Mills) e a família como lugar de desigualdade de gênero (Okin)." }
+    {
+      "quem": "Robert Nozick",
+      "texto": "Redistribuir renda para ajudar os mais pobres viola a liberdade de quem a ganhou legitimamente; tributar o trabalho seria como trabalho forçado."
+    },
+    {
+      "quem": "Comunitaristas (Michael Sandel)",
+      "texto": "Não existe um “eu” sem comunidade, história e valores, como supõe o véu da ignorância; a justiça não pode ser pensada no vazio."
+    },
+    {
+      "quem": "Charles Mills e Susan Okin",
+      "texto": "A teoria ideal de Rawls ignora a injustiça racial real (Mills) e a família como lugar de desigualdade de gênero (Okin)."
+    }
   ],
   "ligacao": "O véu da ignorância é uma ferramenta perfeita para o Rascunho: perguntar se uma regra seria aceita por quem não sabe se vai nascer na periferia ou no centro. A loteria natural desmonta a ideia de mérito puro.",
   "leia": "Michael Sandel, Justiça, capítulo sobre Rawls (nível 2); depois Rawls, Justiça como equidade: uma reformulação (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o véu da ignorância?", "verso": "Escolher as regras da sociedade sem saber que lugar ocuparia nela, o que garante imparcialidade." },
-    { "nivel": 1, "frente": "Qual o primeiro princípio de justiça de Rawls?", "verso": "Liberdades básicas iguais para todos, o mais amplas possível, e ele vem antes do segundo." },
-    { "nivel": 1, "frente": "O que é o princípio da diferença?", "verso": "Desigualdades só são justas se beneficiarem os menos favorecidos, com igualdade equitativa de oportunidades." },
-    { "nivel": 1, "frente": "O que é a loteria natural?", "verso": "Ninguém merece os talentos nem a família em que nasceu; a sociedade deve corrigir essas sortes." },
-    { "nivel": 3, "frente": "Por que, sob o véu, escolheríamos o princípio da diferença?", "verso": "Sem saber se ficaria entre os mais pobres, ninguém arriscaria uma sociedade em que eles ficam na miséria." },
-    { "nivel": 4, "frente": "Qual a crítica de Nozick a Rawls?", "verso": "Redistribuir viola a liberdade de quem ganhou legitimamente; tributar o trabalho seria como trabalho forçado." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o véu da ignorância?",
+      "verso": "Escolher as regras da sociedade sem saber que lugar ocuparia nela, o que garante imparcialidade."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o primeiro princípio de justiça de Rawls?",
+      "verso": "Liberdades básicas iguais para todos, o mais amplas possível, e ele vem antes do segundo."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o princípio da diferença?",
+      "verso": "Desigualdades só são justas se beneficiarem os menos favorecidos, com igualdade equitativa de oportunidades."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a loteria natural?",
+      "verso": "Ninguém merece os talentos nem a família em que nasceu; a sociedade deve corrigir essas sortes."
+    },
+    {
+      "nivel": 3,
+      "frente": "Por que, sob o véu, escolheríamos o princípio da diferença?",
+      "verso": "Sem saber se ficaria entre os mais pobres, ninguém arriscaria uma sociedade em que eles ficam na miséria."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Nozick a Rawls?",
+      "verso": "Redistribuir viola a liberdade de quem ganhou legitimamente; tributar o trabalho seria como trabalho forçado."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Rawls (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/John_Rawls"
+      }
+    ],
+    "correcoes": []
+  }
 }

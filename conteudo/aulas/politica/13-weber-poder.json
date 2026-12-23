@@ -80,5 +80,19 @@
       "frente": "Legitimidade é o mesmo que justiça para Weber?",
       "verso": "Não: ele descreve por que se obedece, não se o governo é justo."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, A política como vocação (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Politics_as_a_Vocation"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Max Weber (em inglês)",
+        "url": "https://plato.stanford.edu/entries/weber/"
+      }
+    ],
+    "correcoes": []
+  }
 }

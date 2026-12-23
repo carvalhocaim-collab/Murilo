@@ -5,8 +5,8 @@
   "ano": 1909,
   "ficha": "norberto-bobbio",
   "contexto": [
-    "Norberto Bobbio nasceu em Turim, na Itália, filho de um médico. Cresceu sob o fascismo de Mussolini, que chegou ao poder em 1922. Formou-se em Direito e Filosofia e, como muitos professores da época, chegou a escrever uma carta de submissão ao regime para manter o emprego, fato que lamentou publicamente décadas depois.",
-    "Aproximou-se dos grupos antifascistas liberais-socialistas, foi preso em 1943 e, depois da guerra, virou professor de filosofia do direito e de filosofia política em Turim por décadas.",
+    "Norberto Bobbio nasceu em Turim, na Itália, filho de um médico. Cresceu sob o fascismo de Mussolini, que chegou ao poder em 1922. Formou-se em Direito e Filosofia e, em 1935, foi preso com um grupo antifascista. Escreveu então a Mussolini para se livrar da punição, fato que lamentou publicamente décadas depois.",
+    "Aproximou-se dos grupos antifascistas liberais-socialistas, foi preso de novo em dezembro de 1943 e, a partir de 1948, foi professor em Turim por décadas, de filosofia do direito e depois de política.",
     "Escreveu muito para jornais e livros curtos e claros, como O futuro da democracia (1984), A era dos direitos (1990) e Direita e esquerda (1994). Foi nomeado senador vitalício da Itália em 1984."
   ],
   "pergunta": "O que, afinal, separa a direita da esquerda, e o que torna uma democracia de verdade?",
@@ -44,17 +44,71 @@
     "fonte": "Bobbio, Direita e esquerda: razões e significados de uma distinção política (1994)."
   },
   "criticas": [
-    { "quem": "Críticos da visão procedimental", "texto": "Definir democracia só por regras do jogo deixa de fora a desigualdade social, que torna o voto de alguns muito mais poderoso que o de outros." },
-    { "quem": "Pensadores conservadores", "texto": "Usar a igualdade como critério central favorece a esquerda, que aparece como defensora de um valor universal, e a direita como defensora da desigualdade." },
-    { "quem": "Cientistas políticos recentes", "texto": "Hoje há divisões que não cabem num só eixo (globalismo e nacionalismo, costumes e economia, ecologia), o que torna a díade insuficiente." }
+    {
+      "quem": "Críticos da visão procedimental",
+      "texto": "Definir democracia só por regras do jogo deixa de fora a desigualdade social, que torna o voto de alguns muito mais poderoso que o de outros."
+    },
+    {
+      "quem": "Pensadores conservadores",
+      "texto": "Usar a igualdade como critério central favorece a esquerda, que aparece como defensora de um valor universal, e a direita como defensora da desigualdade."
+    },
+    {
+      "quem": "Cientistas políticos recentes",
+      "texto": "Hoje há divisões que não cabem num só eixo (globalismo e nacionalismo, costumes e economia, ecologia), o que torna a díade insuficiente."
+    }
   ],
   "ligacao": "Bobbio ajuda o Rascunho a discutir política sem gritaria: dá um critério claro (a igualdade) e lembra que democracia são regras que protegem também quem perde. Ótimo para redação do ENEM.",
   "leia": "Bobbio, Direita e esquerda (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "Qual a definição mínima de democracia de Bobbio?", "verso": "Regras do jogo sobre quem decide e como: sufrágio amplo, maioria, alternativas reais e liberdades de opinião e organização." },
-    { "nivel": 1, "frente": "Qual o critério de Bobbio para distinguir direita e esquerda?", "verso": "A atitude diante da igualdade: desigualdades vistas como sociais e elimináveis (esquerda) ou naturais e inevitáveis (direita)." },
-    { "nivel": 1, "frente": "O que Bobbio diz sobre os direitos humanos em A era dos direitos?", "verso": "São históricos, conquistados em gerações; o problema hoje não é fundamentá-los, mas protegê-los." },
-    { "nivel": 1, "frente": "Quais promessas a democracia não cumpriu, segundo Bobbio?", "verso": "O fim do poder invisível e das oligarquias, e o cidadão educado e participante." },
-    { "nivel": 4, "frente": "Qual a crítica à definição procedimental de democracia?", "verso": "Deixa de fora a desigualdade social, que dá mais poder ao voto de uns do que de outros." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Qual a definição mínima de democracia de Bobbio?",
+      "verso": "Regras do jogo sobre quem decide e como: sufrágio amplo, maioria, alternativas reais e liberdades de opinião e organização."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o critério de Bobbio para distinguir direita e esquerda?",
+      "verso": "A atitude diante da igualdade: desigualdades vistas como sociais e elimináveis (esquerda) ou naturais e inevitáveis (direita)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Bobbio diz sobre os direitos humanos em A era dos direitos?",
+      "verso": "São históricos, conquistados em gerações; o problema hoje não é fundamentá-los, mas protegê-los."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais promessas a democracia não cumpriu, segundo Bobbio?",
+      "verso": "O fim do poder invisível e das oligarquias, e o cidadão educado e participante."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica à definição procedimental de democracia?",
+      "verso": "Deixa de fora a desigualdade social, que dá mais poder ao voto de uns do que de outros."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Bobbio (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Norberto_Bobbio"
+      },
+      {
+        "nome": "Wikipédia, Bobbio (em italiano)",
+        "url": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A carta ao regime parecia ser só para manter o emprego.",
+        "depois": "Ele tinha sido preso em maio de 1935 e escreveu a Mussolini quando foi chamado a se explicar.",
+        "fonte": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+      },
+      {
+        "antes": "Só aparecia a prisão de 1943.",
+        "depois": "Ele foi preso também em 1935.",
+        "fonte": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+      }
+    ]
+  }
 }

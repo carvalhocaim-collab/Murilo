@@ -7,7 +7,7 @@
   "contexto": [
     "Thomas Hobbes nasceu em Malmesbury, na Inglaterra, em 1588, o ano em que a Armada Espanhola ameaçava invadir o país. Dizia que a mãe deu à luz gêmeos, “eu e o medo”. Estudou em Oxford e passou a vida como preceptor da família aristocrática Cavendish.",
     "Viajou pela Europa, conheceu Galileu e se apaixonou pela geometria, que via como modelo de raciocínio. Quis construir uma ciência da política com a mesma certeza.",
-    "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento, que terminou com a execução do rei Carlos I. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
+    "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento. O rei Carlos I foi executado em 1649, e a guerra ainda durou mais dois anos. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
   ],
   "pergunta": "Por que aceitamos obedecer a um governo, se nascemos livres?",
   "conceitos": [
@@ -44,18 +44,71 @@
     "fonte": "Hobbes, Leviatã (1651), capítulos 13 e 17."
   },
   "criticas": [
-    { "quem": "John Locke", "texto": "É absurdo fugir do perigo das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos. O poder precisa de limites." },
-    { "quem": "Jean-Jacques Rousseau", "texto": "Hobbes descreve como “natural” o homem já corrompido pela sociedade; a guerra de todos contra todos seria um retrato do homem civilizado, não do natural." },
-    { "quem": "Antropólogos", "texto": "Sociedades sem Estado não vivem necessariamente em guerra permanente; há muitas formas de cooperação sem soberano." }
+    {
+      "quem": "John Locke",
+      "texto": "É absurdo fugir do perigo das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos. O poder precisa de limites."
+    },
+    {
+      "quem": "Jean-Jacques Rousseau",
+      "texto": "Hobbes descreve como “natural” o homem já corrompido pela sociedade; a guerra de todos contra todos seria um retrato do homem civilizado, não do natural."
+    },
+    {
+      "quem": "Antropólogos",
+      "texto": "Sociedades sem Estado não vivem necessariamente em guerra permanente; há muitas formas de cooperação sem soberano."
+    }
   ],
   "ligacao": "Hobbes explica por que o medo é um argumento político poderoso: em nome da segurança, aceita-se muita coisa. O Rascunho pode perguntar quem paga o preço dessa troca entre liberdade e ordem.",
   "leia": "Hobbes, Leviatã, capítulo 13 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Como é o estado de natureza para Hobbes?", "verso": "Uma guerra de todos contra todos, por competição, desconfiança e glória." },
-    { "nivel": 1, "frente": "Como Hobbes descreve a vida no estado de natureza?", "verso": "“Solitária, pobre, sórdida, brutal e curta”." },
-    { "nivel": 1, "frente": "O que é o contrato social em Hobbes?", "verso": "Um pacto em que cada um transfere seu direito de se governar a um soberano, desde que todos façam o mesmo." },
-    { "nivel": 1, "frente": "Por que o soberano deve ter poder absoluto?", "verso": "Porque poder dividido leva de volta à guerra civil." },
-    { "nivel": 1, "frente": "Qual o único limite à obediência em Hobbes?", "verso": "O súdito pode resistir se o soberano ameaçar sua vida." },
-    { "nivel": 4, "frente": "Qual a crítica de Locke a Hobbes?", "verso": "Fugir das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Como é o estado de natureza para Hobbes?",
+      "verso": "Uma guerra de todos contra todos, por competição, desconfiança e glória."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como Hobbes descreve a vida no estado de natureza?",
+      "verso": "“Solitária, pobre, sórdida, brutal e curta”."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o contrato social em Hobbes?",
+      "verso": "Um pacto em que cada um transfere seu direito de se governar a um soberano, desde que todos façam o mesmo."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que o soberano deve ter poder absoluto?",
+      "verso": "Porque poder dividido leva de volta à guerra civil."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o único limite à obediência em Hobbes?",
+      "verso": "O súdito pode resistir se o soberano ameaçar sua vida."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Locke a Hobbes?",
+      "verso": "Fugir das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Hobbes (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+      },
+      {
+        "nome": "Wikipédia, a guerra civil inglesa (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/English_Civil_War"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A guerra civil teria terminado com a execução do rei.",
+        "depois": "Carlos I foi executado em 1649, e a guerra foi até 1651.",
+        "fonte": "https://en.wikipedia.org/wiki/English_Civil_War"
+      }
+    ]
+  }
 }

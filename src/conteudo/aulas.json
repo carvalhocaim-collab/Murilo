@@ -13960,7 +13960,7 @@
   "contexto": [
    "Nicolau Maquiavel nasceu em Florença, numa família de pouca riqueza, filho de um advogado que tinha muitos livros. A Itália da época era dividida em cidades e pequenos Estados que viviam em guerra, invadidos por França e Espanha.",
    "Em 1498, depois da queda do frade Savonarola, virou secretário da Segunda Chancelaria da república florentina. Em missões diplomáticas, conheceu de perto reis, papas e o impiedoso César Bórgia, e organizou uma milícia de cidadãos para Florença.",
-   "Em 1512 os Médici voltaram ao poder, a república caiu e Maquiavel foi preso e torturado sob suspeita de conspiração. Solto, exilou-se no seu sítio perto de Florença, onde escreveu O príncipe (1513) e os Discursos sobre a primeira década de Tito Lívio, que defendem a república."
+   "Em 1512 os Médici voltaram ao poder, a república caiu e Maquiavel foi preso e torturado sob suspeita de conspiração. Solto, exilou-se no seu sítio perto de Florença, onde escreveu O príncipe (por volta de 1513, publicado só em 1532, depois de sua morte) e os Discursos sobre a primeira década de Tito Lívio, que defendem a república."
   ],
   "pergunta": "Um governante pode ser bom e, ao mesmo tempo, eficaz? Ou às vezes precisa agir mal para proteger o Estado?",
   "conceitos": [
@@ -14056,6 +14056,22 @@
     "verso": "Ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo; nos Discursos ele defende a república."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Maquiavel (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Não dizia quando O príncipe foi publicado.",
+     "depois": "Saiu em 1532, cinco anos depois da morte dele.",
+     "fonte": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -14146,7 +14162,7 @@
   "contexto": [
    "Thomas Hobbes nasceu em Malmesbury, na Inglaterra, em 1588, o ano em que a Armada Espanhola ameaçava invadir o país. Dizia que a mãe deu à luz gêmeos, “eu e o medo”. Estudou em Oxford e passou a vida como preceptor da família aristocrática Cavendish.",
    "Viajou pela Europa, conheceu Galileu e se apaixonou pela geometria, que via como modelo de raciocínio. Quis construir uma ciência da política com a mesma certeza.",
-   "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento, que terminou com a execução do rei Carlos I. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
+   "Viveu a guerra civil inglesa (1642–1651), entre o rei e o Parlamento. O rei Carlos I foi executado em 1649, e a guerra ainda durou mais dois anos. Exilado em Paris, escreveu o Leviatã (1651), tentando responder: como evitar que uma sociedade caia de novo na guerra de todos contra todos?"
   ],
   "pergunta": "Por que aceitamos obedecer a um governo, se nascemos livres?",
   "conceitos": [
@@ -14242,6 +14258,26 @@
     "verso": "Fugir das raposas para se entregar a um leão: um soberano absoluto pode ser mais perigoso que os vizinhos."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Hobbes (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+    },
+    {
+     "nome": "Wikipédia, a guerra civil inglesa (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/English_Civil_War"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A guerra civil teria terminado com a execução do rei.",
+     "depois": "Carlos I foi executado em 1649, e a guerra foi até 1651.",
+     "fonte": "https://en.wikipedia.org/wiki/English_Civil_War"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -14428,6 +14464,20 @@
     "verso": "Serviu para tomar terras indígenas “não cultivadas”, e Locke investiu no tráfico de escravizados."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Locke (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/John_Locke"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, a filosofia política de Locke (em inglês)",
+     "url": "https://plato.stanford.edu/entries/locke-political/"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -14528,9 +14578,9 @@
   "ano": 1712,
   "ficha": "john-locke-e-jean-jacques-rousseau",
   "contexto": [
-   "Jean-Jacques Rousseau nasceu em Genebra, filho de um relojoeiro. A mãe morreu dias depois do parto. Aos 16 anos fugiu da cidade e viveu anos como andarilho, criado, professor de música e secretário, quase sem educação formal.",
+   "Jean-Jacques Rousseau nasceu em Genebra, filho de um relojoeiro. A mãe morreu dias depois do parto. Aos 15 anos fugiu da cidade e viveu anos como andarilho, criado, professor de música e secretário, quase sem educação formal.",
    "Em Paris, conviveu com os iluministas da Enciclopédia, como Diderot. Em 1750 ganhou um concurso da Academia de Dijon defendendo que as ciências e as artes não tinham melhorado a moral, e ficou famoso por ir contra o otimismo da época.",
-   "Escreveu o Discurso sobre a origem da desigualdade (1755), O contrato social e Emílio (1762). Os dois últimos foram queimados em Paris e Genebra, e ele viveu fugindo. Abandonou os cinco filhos que teve com Thérèse Levasseur num orfanato, fato que admitiu nas Confissões. Suas ideias inspiraram os revolucionários franceses depois de sua morte."
+   "Escreveu o Discurso sobre a origem da desigualdade (1755), O contrato social e Emílio (1762). Os dois últimos foram proibidos na França e queimados em Genebra, e ele viveu fugindo. Nas Confissões, contou que entregou a um orfanato os cinco filhos que teve com Thérèse Levasseur. Suas ideias inspiraram os revolucionários franceses depois de sua morte."
   ],
   "pergunta": "Se o ser humano nasce bom, de onde vem a desigualdade entre as pessoas?",
   "conceitos": [
@@ -14626,6 +14676,31 @@
     "verso": "No Emílio, ele quer a mulher educada para agradar e servir o homem, contradizendo seu discurso de igualdade."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Rousseau (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    },
+    {
+     "nome": "Wikipédia, O contrato social (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/The_Social_Contract"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Rousseau teria fugido de Genebra aos 16 anos.",
+     "depois": "Foi em março de 1728, quando ele tinha 15.",
+     "fonte": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    },
+    {
+     "antes": "Os dois livros teriam sido queimados em Paris e Genebra.",
+     "depois": "O contrato social foi queimado em Genebra e proibido em Paris.",
+     "fonte": "https://en.wikipedia.org/wiki/The_Social_Contract"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -14804,6 +14879,16 @@
     "verso": "Defendeu a colonização francesa, inclusive com métodos violentos, apesar de seu liberalismo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Tocqueville (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -14892,7 +14977,7 @@
   "ficha": "hannah-arendt",
   "contexto": [
    "Hannah Arendt nasceu perto de Hanôver, na Alemanha, numa família judia secular, e cresceu em Königsberg, a cidade de Kant. Estudou filosofia com Martin Heidegger, com quem teve um romance, e com Karl Jaspers.",
-   "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Foi apátrida por 18 anos, até ganhar a cidadania americana em 1951.",
+   "Em 1933, com a subida de Hitler, foi presa pela Gestapo por pesquisar propaganda antissemita, conseguiu ser solta e fugiu para Paris. Em 1940 ficou presa no campo de Gurs, no sul da França, escapou e chegou a Nova York em 1941. Perdeu a cidadania alemã em 1937 e ficou sem pátria até ganhar a americana, em 1951.",
    "Publicou As origens do totalitarismo (1951) e A condição humana (1958). Em 1961 cobriu, para a revista The New Yorker, o julgamento do nazista Adolf Eichmann em Jerusalém, que virou o livro Eichmann em Jerusalém (1963) e uma enorme polêmica."
   ],
   "pergunta": "Como pessoas comuns participam de crimes monstruosos?",
@@ -14994,6 +15079,30 @@
     "verso": "Documentos mostram que ele era antissemita convicto e encenou o papel de burocrata obediente no julgamento."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Hannah Arendt (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Hannah Arendt (em inglês)",
+     "url": "https://plato.stanford.edu/entries/arendt/"
+    },
+    {
+     "nome": "Wikipédia, Adolf Eichmann (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Adolf_Eichmann"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Ela teria sido apátrida por 18 anos.",
+     "depois": "Perdeu a cidadania alemã em 1937, então foram cerca de 14 anos. Os 18 contam desde a fuga, em 1933.",
+     "fonte": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15196,6 +15305,16 @@
     "verso": "Redistribuir viola a liberdade de quem ganhou legitimamente; tributar o trabalho seria como trabalho forçado."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Rawls (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/John_Rawls"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15279,8 +15398,8 @@
   "ano": 1909,
   "ficha": "norberto-bobbio",
   "contexto": [
-   "Norberto Bobbio nasceu em Turim, na Itália, filho de um médico. Cresceu sob o fascismo de Mussolini, que chegou ao poder em 1922. Formou-se em Direito e Filosofia e, como muitos professores da época, chegou a escrever uma carta de submissão ao regime para manter o emprego, fato que lamentou publicamente décadas depois.",
-   "Aproximou-se dos grupos antifascistas liberais-socialistas, foi preso em 1943 e, depois da guerra, virou professor de filosofia do direito e de filosofia política em Turim por décadas.",
+   "Norberto Bobbio nasceu em Turim, na Itália, filho de um médico. Cresceu sob o fascismo de Mussolini, que chegou ao poder em 1922. Formou-se em Direito e Filosofia e, em 1935, foi preso com um grupo antifascista. Escreveu então a Mussolini para se livrar da punição, fato que lamentou publicamente décadas depois.",
+   "Aproximou-se dos grupos antifascistas liberais-socialistas, foi preso de novo em dezembro de 1943 e, a partir de 1948, foi professor em Turim por décadas, de filosofia do direito e depois de política.",
    "Escreveu muito para jornais e livros curtos e claros, como O futuro da democracia (1984), A era dos direitos (1990) e Direita e esquerda (1994). Foi nomeado senador vitalício da Itália em 1984."
   ],
   "pergunta": "O que, afinal, separa a direita da esquerda, e o que torna uma democracia de verdade?",
@@ -15370,6 +15489,31 @@
     "verso": "Deixa de fora a desigualdade social, que dá mais poder ao voto de uns do que de outros."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Bobbio (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Norberto_Bobbio"
+    },
+    {
+     "nome": "Wikipédia, Bobbio (em italiano)",
+     "url": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A carta ao regime parecia ser só para manter o emprego.",
+     "depois": "Ele tinha sido preso em maio de 1935 e escreveu a Mussolini quando foi chamado a se explicar.",
+     "fonte": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+    },
+    {
+     "antes": "Só aparecia a prisão de 1943.",
+     "depois": "Ele foi preso também em 1935.",
+     "fonte": "https://it.wikipedia.org/wiki/Norberto_Bobbio"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15500,7 +15644,7 @@
   "criticas": [
    {
     "quem": "Constituição longa demais?",
-    "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (já são mais de 130)."
+    "texto": "Críticos dizem que ela detalha demais e precisa de emendas o tempo todo (eram 143 em dezembro de 2026)."
    },
    {
     "quem": "Direito no papel",
@@ -15546,6 +15690,26 @@
     "verso": "Pela ampla participação popular e pelos direitos que garantiu."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Constituição de 1988, texto atual",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "nome": "Planalto, lista das emendas constitucionais",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/quadro_emc.htm"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "“Mais de 130” emendas estava desatualizado.",
+     "depois": "A mais recente é a de número 143, de 11 de dezembro de 2026.",
+     "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/quadro_emc.htm"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15715,6 +15879,28 @@
     "verso": "Por dentro, com líderes eleitos que enfraquecem as instituições aos poucos."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, Clístenes (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Cleisthenes"
+    },
+    {
+     "nome": "Wikipédia, Como as democracias morrem (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/How_Democracies_Die"
+    },
+    {
+     "nome": "Câmara dos Deputados, a conquista do voto feminino",
+     "url": "https://www.camara.leg.br/internet/agencia/infograficos-html5/a-conquista-do-voto-feminino/index.html"
+    },
+    {
+     "nome": "Constituição de 1988, texto atual",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15822,8 +16008,8 @@
    },
    {
     "nome": "Direitos humanos na redação do ENEM",
-    "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos, senão a competência 5 perde pontos.",
-    "exemplo": "Propor pena de morte ou “castigo” violento fere os direitos humanos."
+    "explicacao": "A proposta de intervenção da redação deve respeitar os direitos humanos. Se desrespeitar, a competência 5 fica com nota zero (são 200 pontos a menos). A redação inteira não é zerada por isso.",
+    "exemplo": "Defender tortura, execução ou “justiça com as próprias mãos” fere os direitos humanos."
    }
   ],
   "argumento": {
@@ -15846,7 +16032,7 @@
     "texto": "Os direitos são universais no papel, mas violados todos os dias. A declaração é um padrão para cobrar, não uma descrição do mundo."
    }
   ],
-  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos tira pontos. Na vida, eles são a base de qualquer convivência justa.",
+  "ligacao": "Na redação do ENEM, propor algo que fere os direitos humanos zera a competência 5. Na vida, eles são a base de qualquer convivência justa.",
   "leia": "A invenção dos direitos humanos, de Lynn Hunt (Companhia das Letras).",
   "cartoes": [
    {
@@ -15875,7 +16061,7 @@
     "modulo": "aula:direitos-humanos",
     "nivel": 2,
     "frente": "Como os direitos humanos aparecem na redação do ENEM?",
-    "verso": "A proposta de intervenção deve respeitá-los, senão perde pontos na competência 5."
+    "verso": "A proposta de intervenção deve respeitá-los, senão a competência 5 fica com nota zero."
    },
    {
     "id": "p.direitos-humanos-5",
@@ -15885,6 +16071,31 @@
     "verso": "A declaração foi redigida com participação de vários países e culturas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "ONU, a Declaração Universal dos Direitos Humanos (em inglês)",
+     "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+     "nome": "Inep, cartilha da redação do Enem 2026",
+     "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A aula dizia que a competência 5 só “perde pontos”.",
+     "depois": "Pela cartilha do Inep, a nota da competência 5 é zero.",
+     "fonte": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+    },
+    {
+     "antes": "O exemplo do que evitar era nosso.",
+     "depois": "Agora são exemplos da própria cartilha.",
+     "fonte": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -15946,7 +16157,7 @@
      "erros": [
       {
        "erro": "Achar que qualquer desrespeito zera a redação inteira",
-       "correcao": "O efeito é na competência 5, a da proposta."
+       "correcao": "O efeito é na competência 5, a da proposta, que fica com nota zero."
       }
      ],
      "palavra": "proposta de intervenção"
@@ -15970,9 +16181,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados.",
+   "Depois de 1945, o mundo se dividiu entre o bloco capitalista (EUA) e o socialista (URSS). Muitos países recém-independentes da Ásia e da África formaram o Movimento dos Não Alinhados, em 1961.",
    "Com o fim da URSS em 1991, os EUA ficaram como única superpotência por um tempo. A globalização acelerou: comércio, finanças, informação e empresas passaram a funcionar em escala mundial.",
-   "No século XXI, a China cresceu e passou a disputar influência com os EUA. Blocos como o BRICS (com o Brasil) e o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
+   "No século XXI, a China cresceu e passou a disputar influência com os EUA. Grupos como o BRICS (com o Brasil) e blocos como o Mercosul, guerras como a da Ucrânia e a crise climática redesenham o mapa do poder."
   ],
   "pergunta": "Quem tem poder no mundo hoje, e como isso afeta o Brasil?",
   "conceitos": [
@@ -15989,7 +16200,7 @@
    {
     "nome": "Blocos econômicos",
     "explicacao": "Acordos entre países para facilitar comércio e coordenar políticas.",
-    "exemplo": "Mercosul (1991), União Europeia, BRICS."
+    "exemplo": "Mercosul (1991) e União Europeia. Um acordo de comércio entre os dois passou a valer, de forma provisória, em 1º de maio de 2026."
    },
    {
     "nome": "Soft power",
@@ -16045,8 +16256,8 @@
     "id": "p.geopolitica-4",
     "modulo": "aula:geopolitica",
     "nivel": 2,
-    "frente": "Cite dois blocos de que o Brasil faz parte.",
-    "verso": "Mercosul e BRICS."
+    "frente": "Cite um bloco econômico e um grupo de países de que o Brasil faz parte.",
+    "verso": "Mercosul (bloco econômico) e BRICS (grupo de cooperação, sem livre-comércio entre os membros)."
    },
    {
     "id": "p.geopolitica-5",
@@ -16056,6 +16267,35 @@
     "verso": "É vendida como união do mundo, mas aprofunda a desigualdade (globalização perversa)."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, o BRICS (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/BRICS"
+    },
+    {
+     "nome": "Wikipédia, o Movimento dos Não Alinhados (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement"
+    },
+    {
+     "nome": "Agência Brasil, o acordo Mercosul e União Europeia",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O BRICS aparecia como bloco econômico.",
+     "depois": "É um grupo de cooperação entre países, e não um bloco de comércio.",
+     "fonte": "https://en.wikipedia.org/wiki/BRICS"
+    },
+    {
+     "antes": "Faltava o acordo entre Mercosul e União Europeia.",
+     "depois": "Ele passou a valer, de forma provisória, em 1º de maio de 2026.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos"
+    }
+   ]
+  },
   "area": "politica",
   "guiada": {
    "passos": [
@@ -16225,6 +16465,20 @@
     "verso": "Não: ele descreve por que se obedece, não se o governo é justo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Wikipédia, A política como vocação (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Politics_as_a_Vocation"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Max Weber (em inglês)",
+     "url": "https://plato.stanford.edu/entries/weber/"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "politica",
   "guiada": {
    "passos": [

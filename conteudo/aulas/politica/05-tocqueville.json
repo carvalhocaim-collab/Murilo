@@ -44,17 +44,56 @@
     "fonte": "Tocqueville, A democracia na América (1840), vol. II, parte 4, capítulo 6."
   },
   "criticas": [
-    { "quem": "Historiadores da escravidão e dos povos indígenas", "texto": "Tocqueville descreveu a escravidão e o massacre dos indígenas, mas tratou a democracia americana como de “condições iguais” num país em que milhões estavam excluídos." },
-    { "quem": "Críticos do colonialismo", "texto": "Em textos sobre a Argélia, defendeu a colonização francesa e até métodos violentos, o que contradiz seu liberalismo." },
-    { "quem": "Pensadores de esquerda", "texto": "Seu medo do Estado e da maioria pode servir para frear reformas sociais e preservar privilégios em nome da liberdade." }
+    {
+      "quem": "Historiadores da escravidão e dos povos indígenas",
+      "texto": "Tocqueville descreveu a escravidão e o massacre dos indígenas, mas tratou a democracia americana como de “condições iguais” num país em que milhões estavam excluídos."
+    },
+    {
+      "quem": "Críticos do colonialismo",
+      "texto": "Em textos sobre a Argélia, defendeu a colonização francesa e até métodos violentos, o que contradiz seu liberalismo."
+    },
+    {
+      "quem": "Pensadores de esquerda",
+      "texto": "Seu medo do Estado e da maioria pode servir para frear reformas sociais e preservar privilégios em nome da liberdade."
+    }
   ],
   "ligacao": "Tocqueville ajuda o Rascunho a valorizar o que se constrói junto: grêmio, associação de bairro, coletivo. Ele mostra que a liberdade não se mantém sozinha, só com o voto.",
   "leia": "Tocqueville, A democracia na América, trechos selecionados (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é igualdade de condições em Tocqueville?", "verso": "O fim das hierarquias de nascimento, que ele via como movimento inevitável das sociedades modernas." },
-    { "nivel": 1, "frente": "O que é tirania da maioria?", "verso": "A opressão das minorias e o sufocamento do pensamento divergente pela maioria democrática." },
-    { "nivel": 1, "frente": "O que protege a liberdade na América, segundo Tocqueville?", "verso": "As associações civis e o governo local, onde os cidadãos aprendem a cuidar juntos do que é comum." },
-    { "nivel": 1, "frente": "O que é o despotismo brando?", "verso": "Um poder tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir." },
-    { "nivel": 4, "frente": "Qual a contradição de Tocqueville sobre a Argélia?", "verso": "Defendeu a colonização francesa, inclusive com métodos violentos, apesar de seu liberalismo." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é igualdade de condições em Tocqueville?",
+      "verso": "O fim das hierarquias de nascimento, que ele via como movimento inevitável das sociedades modernas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é tirania da maioria?",
+      "verso": "A opressão das minorias e o sufocamento do pensamento divergente pela maioria democrática."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que protege a liberdade na América, segundo Tocqueville?",
+      "verso": "As associações civis e o governo local, onde os cidadãos aprendem a cuidar juntos do que é comum."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o despotismo brando?",
+      "verso": "Um poder tutelar que não tiraniza, mas infantiliza: cuida de tudo e tira dos cidadãos o hábito de agir."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a contradição de Tocqueville sobre a Argélia?",
+      "verso": "Defendeu a colonização francesa, inclusive com métodos violentos, apesar de seu liberalismo."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Tocqueville (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville"
+      }
+    ],
+    "correcoes": []
+  }
 }

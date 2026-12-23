@@ -219,12 +219,12 @@ Nicolau Maquiavel (1469–1527) Diplomata da República de Florença por 14 anos
 - Cuidado: “os fins justificam os meios” é uma frase que ele não escreveu.
 Thomas Hobbes (1588–1679) Nasceu prematuro, segundo ele porque a mãe se assustou com a chegada da Armada espanhola: “o medo e eu nascemos gêmeos”. Viveu a guerra civil inglesa, que o levou ao exílio em Paris.
 - Ideia central: sem um poder comum, a vida seria “solitária, pobre, sórdida, brutal e curta”. Por isso aceitamos um soberano forte.
-John Locke (1632–1704) e Jean-Jacques Rousseau (1712–1778) Locke era médico e conselheiro de um líder da oposição e precisou fugir para a Holanda. Rousseau nasceu em Genebra, perdeu a mãe no parto, foi autodidata e viveu entre fugas e brigas com quase todos os amigos. Entregou os cinco filhos a um orfanato, fato que os críticos lembram até hoje.
+John Locke (1632–1704) e Jean-Jacques Rousseau (1712–1778) Locke era médico e conselheiro de um líder da oposição e precisou fugir para a Holanda. Rousseau nasceu em Genebra, perdeu a mãe dias depois do parto, foi autodidata e viveu entre fugas e brigas com quase todos os amigos. Entregou os cinco filhos a um orfanato, fato que os críticos lembram até hoje.
 - Ideia central: Locke funda o liberalismo (direitos naturais, governo limitado, direito de resistência). Rousseau diz que a propriedade e a sociedade criaram a desigualdade e propõe a “vontade geral”.
 - Ligação com o Rascunho: o Discurso sobre a desigualdade, de Rousseau, é leitura obrigatória para o tema da lama.
 Alexis de Tocqueville (1805–1859) Aristócrata francês cujos avós foram guilhotinados na Revolução. Em 1831 viajou aos Estados Unidos para estudar prisões e voltou com um estudo sobre a democracia inteira.
 - Ideia central: a democracia traz igualdade, mas também o risco da “tirania da maioria” e de um individualismo que afasta as pessoas da vida pública.
-Hannah Arendt (1906–1975) Judia alemã, aluna de Heidegger e Jaspers. Foi presa pela Gestapo em 1933, fugiu para a França, passou por um campo de internamento e chegou aos EUA em 1941. Ficou 18 anos apátrida. Em 1961 cobriu o julgamento do nazista Adolf Eichmann em Jerusalém.
+Hannah Arendt (1906–1975) Judia alemã, aluna de Heidegger e Jaspers. Foi presa pela Gestapo em 1933, fugiu para a França, passou por um campo de internamento e chegou aos EUA em 1941. Perdeu a cidadania alemã em 1937 e ficou sem pátria até 1951. Em 1961 cobriu o julgamento do nazista Adolf Eichmann em Jerusalém.
 - Ideia central: o totalitarismo destrói o espaço comum; a “banalidade do mal” mostra que grandes crimes podem ser cometidos por pessoas que simplesmente deixam de pensar.
 - Ligação com o Rascunho: a normalização da lama e o consenso impotente.
 John Rawls (1921–2002) Americano. Na infância, dois irmãos mais novos morreram de doenças que pegaram dele, o que ele associou depois ao peso do acaso na vida. Lutou no Pacífico e passou por Hiroshima pouco depois da bomba.

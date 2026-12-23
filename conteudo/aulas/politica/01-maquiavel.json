@@ -7,7 +7,7 @@
   "contexto": [
     "Nicolau Maquiavel nasceu em Florença, numa família de pouca riqueza, filho de um advogado que tinha muitos livros. A Itália da época era dividida em cidades e pequenos Estados que viviam em guerra, invadidos por França e Espanha.",
     "Em 1498, depois da queda do frade Savonarola, virou secretário da Segunda Chancelaria da república florentina. Em missões diplomáticas, conheceu de perto reis, papas e o impiedoso César Bórgia, e organizou uma milícia de cidadãos para Florença.",
-    "Em 1512 os Médici voltaram ao poder, a república caiu e Maquiavel foi preso e torturado sob suspeita de conspiração. Solto, exilou-se no seu sítio perto de Florença, onde escreveu O príncipe (1513) e os Discursos sobre a primeira década de Tito Lívio, que defendem a república."
+    "Em 1512 os Médici voltaram ao poder, a república caiu e Maquiavel foi preso e torturado sob suspeita de conspiração. Solto, exilou-se no seu sítio perto de Florença, onde escreveu O príncipe (por volta de 1513, publicado só em 1532, depois de sua morte) e os Discursos sobre a primeira década de Tito Lívio, que defendem a república."
   ],
   "pergunta": "Um governante pode ser bom e, ao mesmo tempo, eficaz? Ou às vezes precisa agir mal para proteger o Estado?",
   "conceitos": [
@@ -44,18 +44,67 @@
     "fonte": "Maquiavel, O príncipe (1513), capítulo 17."
   },
   "criticas": [
-    { "quem": "Tradição moral e cristã", "texto": "Separar a política da moral autoriza crueldade e mentira em nome do poder; daí o adjetivo “maquiavélico”." },
-    { "quem": "Leitores republicanos (Rousseau, Gramsci)", "texto": "Rousseau disse que O príncipe é “o livro dos republicanos”: ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo. Os Discursos mostram que ele preferia a república." },
-    { "quem": "Críticos da visão pessimista", "texto": "A ideia de que os homens são maus em geral é uma premissa não demonstrada, que justifica tratá-los com dureza." }
+    {
+      "quem": "Tradição moral e cristã",
+      "texto": "Separar a política da moral autoriza crueldade e mentira em nome do poder; daí o adjetivo “maquiavélico”."
+    },
+    {
+      "quem": "Leitores republicanos (Rousseau, Gramsci)",
+      "texto": "Rousseau disse que O príncipe é “o livro dos republicanos”: ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo. Os Discursos mostram que ele preferia a república."
+    },
+    {
+      "quem": "Críticos da visão pessimista",
+      "texto": "A ideia de que os homens são maus em geral é uma premissa não demonstrada, que justifica tratá-los com dureza."
+    }
   ],
   "ligacao": "Maquiavel ajuda o Rascunho a separar o que os poderosos dizem do que fazem, e a ler a política pelos efeitos. A tensão é saber até onde “o fim justifica os meios”, frase que, aliás, ele nunca escreveu assim.",
   "leia": "Maquiavel, O príncipe, capítulos 15 a 18 e 25 (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a “verdade efetiva das coisas” em Maquiavel?", "verso": "Tratar a política como ela é, e não como deveria ser." },
-    { "nivel": 1, "frente": "O que são virtù e fortuna?", "verso": "Fortuna: o acaso e as circunstâncias. Virtù: a capacidade do governante de agir com energia e oportunidade para dominá-las." },
-    { "nivel": 1, "frente": "É melhor ser amado ou temido, segundo Maquiavel?", "verso": "Temido, se não puder ser os dois, mas sem ser odiado." },
-    { "nivel": 1, "frente": "O que é a autonomia da política?", "verso": "A política tem lógica própria, distinta da moral privada e da religião." },
-    { "nivel": 1, "frente": "Por que Maquiavel é considerado fundador da ciência política moderna?", "verso": "Porque analisa o poder como ele funciona de fato, separado da moral e da religião." },
-    { "nivel": 4, "frente": "Por que Rousseau chamou O príncipe de “livro dos republicanos”?", "verso": "Ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo; nos Discursos ele defende a república." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a “verdade efetiva das coisas” em Maquiavel?",
+      "verso": "Tratar a política como ela é, e não como deveria ser."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são virtù e fortuna?",
+      "verso": "Fortuna: o acaso e as circunstâncias. Virtù: a capacidade do governante de agir com energia e oportunidade para dominá-las."
+    },
+    {
+      "nivel": 1,
+      "frente": "É melhor ser amado ou temido, segundo Maquiavel?",
+      "verso": "Temido, se não puder ser os dois, mas sem ser odiado."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a autonomia da política?",
+      "verso": "A política tem lógica própria, distinta da moral privada e da religião."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Maquiavel é considerado fundador da ciência política moderna?",
+      "verso": "Porque analisa o poder como ele funciona de fato, separado da moral e da religião."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que Rousseau chamou O príncipe de “livro dos republicanos”?",
+      "verso": "Ao mostrar como os tiranos agem, Maquiavel estaria alertando o povo; nos Discursos ele defende a república."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Maquiavel (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Não dizia quando O príncipe foi publicado.",
+        "depois": "Saiu em 1532, cinco anos depois da morte dele.",
+        "fonte": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+      }
+    ]
+  }
 }
