@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
+import { salvarArquivo } from '../dados/arquivo';
 import { SINCRONIZOU } from '../dados/sincronia';
 import { sincronizarNomes } from '../dados/nativo';
 import {
@@ -811,12 +812,8 @@ function Ideias({ p }: { p: Pessoa }) {
 }
 
 function baixarFicha(p: Pessoa) {
-  const url = URL.createObjectURL(new Blob([exportarFicha(p)], { type: 'application/json' }));
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `ficha-${p.nome.toLowerCase().replace(/[^a-z0-9à-ú]+/gi, '-')}.json`;
-  a.click();
-  URL.revokeObjectURL(url);
+  salvarArquivo(`ficha-${p.nome.toLowerCase().replace(/[^a-z0-9à-ú]+/gi, '-')}.json`, exportarFicha(p), 'application/json')
+    .catch(() => window.alert('Não deu para guardar a ficha. Tente de novo.'));
 }
 
 function Lembrar({ p }: { p: Pessoa }) {

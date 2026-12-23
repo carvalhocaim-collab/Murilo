@@ -20,6 +20,7 @@ import {
 } from '../dados/superCoruja';
 import type { Pessoa } from '../dados/relacoes';
 import { usePessoas } from './Relacoes';
+import { salvarArquivo } from '../dados/arquivo';
 import { avisos, noAndroid, type EstadoAvisos } from '../dados/nativo';
 import { TextoCoruja } from './CorujaTela';
 
@@ -167,10 +168,12 @@ export function Assistente() {
       if (!p) { setErro(`Não achei a ficha de ${a.nome}.`); return; }
       await salvar(anotarNaFicha(p, a.destino, a.texto));
     } else if (a.tipo === 'lembrete') {
-      const url = URL.createObjectURL(new Blob([arquivoIcs(a.texto, a.quando)], { type: 'text/calendar' }));
-      const link = Object.assign(document.createElement('a'), { href: url, download: 'lembrete-coruja.ics' });
-      link.click();
-      setTimeout(() => URL.revokeObjectURL(url), 5000);
+      try {
+        if (!(await salvarArquivo('lembrete-coruja.ics', arquivoIcs(a.texto, a.quando), 'text/calendar'))) return;
+      } catch {
+        setErro('Não deu para guardar o lembrete. Tente de novo.');
+        return;
+      }
     }
     setFeitas((s) => new Set(s).add(chave));
   }
@@ -329,7 +332,7 @@ function AvisosWhatsApp() {
       </p>
       {!e.podeLer ? (
         <>
-          <p>1. Permita que o Rascunho leia as notificações. Na tela que abrir, toque em <strong>Rascunho</strong> e em Permitir.</p>
+          <p>1. Permita que o Rascunho leia as notificações. Na tela que abrir, toque em <strong>Centro de Estudos</strong> e em Permitir.</p>
           <button type="button" className="botao" onClick={() => avisos.abrirPermissao()}>Abrir permissão do Android</button>
         </>
       ) : (
@@ -338,7 +341,7 @@ function AvisosWhatsApp() {
             <input type="checkbox" checked={e.ligado} onChange={async (x) => setE(await avisos.ligar(x.target.checked))} />
             Avisar quando chegar mensagem de alguém com ficha
           </label>
-          {e.ligado && !e.podeAvisar && <p className="aviso-pequeno">Falta permitir que o app mostre avisos (Configurações do Android → Apps → Rascunho → Notificações).</p>}
+          {e.ligado && !e.podeAvisar && <p className="aviso-pequeno">Falta permitir que o app mostre avisos (Configurações do Android → Apps → Centro de Estudos → Notificações).</p>}
           <button type="button" className="link-botao" onClick={() => avisos.abrirPermissao()}>Tirar a permissão</button>
         </div>
       )}

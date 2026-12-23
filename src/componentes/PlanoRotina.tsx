@@ -1,3 +1,4 @@
+import { salvarArquivo } from '../dados/arquivo';
 import { useState } from 'react';
 import { arquivoIcs, frasePlano, linkGoogleAgenda, NOMES_DIAS } from '../dados/calendario';
 import type { Rotina } from '../dados/db';
@@ -27,14 +28,13 @@ export function PlanoRotina({ aoSalvar }: { aoSalvar?: () => void }) {
     aoSalvar?.();
   }
 
-  function baixarIcs(rot: Rotina) {
-    const url = URL.createObjectURL(new Blob([arquivoIcs(rot)], { type: 'text/calendar' }));
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'rotina-de-estudo.ics';
-    a.click();
-    URL.revokeObjectURL(url);
-    setAviso('Arquivo baixado. Abra-o para adicionar o lembrete ao seu calendário.');
+  async function baixarIcs(rot: Rotina) {
+    try {
+      const ok = await salvarArquivo('rotina-de-estudo.ics', arquivoIcs(rot), 'text/calendar');
+      if (ok) setAviso('Arquivo guardado. Abra-o para adicionar o lembrete ao seu calendário.');
+    } catch {
+      setAviso('Não deu para guardar o arquivo. Tente de novo.');
+    }
   }
 
   if (r && !editando) {

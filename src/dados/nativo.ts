@@ -22,6 +22,13 @@ export const avisos = {
   ligar: (ligado: boolean, grupos?: boolean) => plugin.ligar({ ligado, grupos }),
 };
 
+const arquivos = registerPlugin<{ guardar(o: { nome: string; texto: string; tipo: string }): Promise<{ guardado: boolean }> }>('Arquivos');
+
+/** Abre a tela do Android para escolher onde guardar. Devolve false se a pessoa desistiu. */
+export async function guardarNoAndroid(nome: string, texto: string, tipo: string) {
+  return (await arquivos.guardar({ nome, texto, tipo })).guardado;
+}
+
 /** Passa ao Android só os nomes das fichas, para ele saber de quem avisar. */
 export function sincronizarNomes(nomes: string[]) {
   if (!noAndroid()) return;
