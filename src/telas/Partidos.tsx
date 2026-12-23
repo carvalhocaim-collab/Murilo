@@ -70,7 +70,7 @@ function Lista() {
             </li>
           ))}
         </ul>
-        <p><Fontes ids={['bancadas', 'tse']} /></p>
+        <p><Fontes ids={['eleitos', 'bancadas', 'senadores', 'tse']} /></p>
       </section>
       <details className="painel">
         <summary>Os {dados.semDeputado.length} partidos sem deputados</summary>
@@ -344,7 +344,7 @@ function UmPartido({ p }: { p: Partido }) {
         <div><dt>Fundo Eleitoral</dt><dd>{milhoes(p.fundo)}</dd></div>
         <div><dt>Registro</dt><dd>{p.registro}</dd></div>
       </dl>
-      <p><Fontes ids={['bancadas', 'fundao', 'tse']} /></p>
+      <p><Fontes ids={['eleitos', 'bancadas', 'senadores', 'fundao', 'tse']} /></p>
 
       <section aria-labelledby="t-diz">
         <h2 id="t-diz" className="titulo-secao">O que ele diz de si</h2>

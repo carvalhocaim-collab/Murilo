@@ -51,7 +51,7 @@ for (const j of votacoes.juntos) usar(j.fontes, j.titulo);
 
 const { polarizacao: pol } = guia;
 for (const x of [...guia.comoFunciona, ...guia.dinheiro, ...pol.numeros, ...pol.leituras, ...pol.historia, pol.imagina, pol.ideia, pol.melhora]) usar(x.fontes, x.nome ?? x.titulo ?? 'polarização');
-for (const k of ['ideologia', 'bancadas', 'fundao', 't1', 't2']) usadas.add(k);
+for (const k of ['ideologia', 'bancadas', 'eleitos', 'senadores', 'fundao', 't1', 't2']) usadas.add(k);
 for (const id of Object.keys(fontes)) if (!usadas.has(id)) erro(`fonte sem uso ${id}`);
 
 const cartoes = guia.cartoes.map((c, i) => ({ id: `d.partidos-${i + 1}`, modulo: 'direito:partidos', ...c }));

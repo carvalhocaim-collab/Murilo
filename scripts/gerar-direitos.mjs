@@ -1,5 +1,5 @@
 // Lê conteudo/direitos/ (temas, poderes, como a lei funciona, Judiciário) e gera src/conteudo/direitos.json.
-// Confere se cada lei tem fonte, motivo, exemplo e limite, e se as ligações existem no app.
+// Confere se cada lei tem fonte oficial, motivo, exemplo e limite, e se as ligações existem no app.
 // Rode com: npm run conteudo
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -15,6 +15,8 @@ const existe = {
 };
 const fontes = json(join(pasta, 'fontes.json'));
 const usadas = new Set();
+// Site de governo, Congresso, Justiça ou Ministério Público, ou agência pública de notícias.
+const oficial = (id) => /(^|\.)((gov|leg|jus|mp)\.br|agenciabrasil\.ebc\.com\.br|agenciagov\.ebc\.com\.br)$/.test(new URL(fontes[id].url).hostname);
 const erro = (m) => { throw new Error(`direitos: ${m}`); };
 const exigir = (o, campos, onde) => campos.forEach((k) => { if (!o[k]?.length) erro(`${onde}: falta "${k}"`); });
 const usar = (ids, onde) => ids.forEach((id) => { if (!fontes[id]) erro(`${onde}: fonte desconhecida ${id}`); usadas.add(id); });
@@ -31,6 +33,7 @@ const temas = readdirSync(join(pasta, 'temas')).filter((f) => f.endsWith('.json'
   for (const l of t.leis) {
     exigir(l, ['id', 'nome', 'norma', 'diz', 'porque', 'exemplos', 'limites', 'usar', 'fontes'], `${t.id}/${l.id}`);
     usar(l.fontes, `${t.id}/${l.id}`);
+    if (!l.fontes.some(oficial)) erro(`${t.id}/${l.id}: falta uma fonte oficial`);
   }
   if (t.debate.lados.length < 2) erro(`${t.id}: debate com um lado só`);
   usar(t.debate.fontes, `${t.id}: debate`);

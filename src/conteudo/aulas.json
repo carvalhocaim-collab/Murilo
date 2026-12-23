@@ -13211,9 +13211,10 @@
    {
     "data": "4 de outubro",
     "titulo": "Um novo Congresso",
-    "texto": "O PL elegeu a maior bancada da Câmara, com 121 dos 513 deputados. O PT elegeu 70. No Senado, o PL passa de 15 para 28 das 81 cadeiras.",
+    "texto": "O PL elegeu a maior bancada da Câmara, com 121 dos 513 deputados. O PT elegeu 70. No Senado, o PL passa de 15 para 29 das 81 cadeiras, já contando os suplentes de quem virou governador.",
     "fontes": [
-     "bancadas"
+     "bancadas",
+     "senadores"
     ]
    },
    {
@@ -13407,7 +13408,7 @@
     "modulo": "aula:brasil-eleicoes-2026",
     "nivel": 3,
     "frente": "Por que se pode dizer que a direita cresceu mesmo perdendo a Presidência?",
-    "verso": "O PL elegeu a maior bancada da Câmara (121) e vai de 15 para 28 cadeiras no Senado."
+    "verso": "O PL elegeu a maior bancada da Câmara (121) e vai de 15 para 29 cadeiras no Senado."
    },
    {
     "id": "p.brasil-eleicoes-2026-6",
@@ -13425,6 +13426,11 @@
     "id": "t1",
     "nome": "CartaCapital, resultado final do 1º turno de 2026",
     "url": "https://www.cartacapital.com.br/politica/tse-encerra-apuracao-do-1o-turno/"
+   },
+   {
+    "id": "senadores",
+    "nome": "Agência Senado, os senadores por partido em 2027",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/25/fim-da-eleicao-define-composicao-do-senado-em-2027-com-13-partidos"
    },
    {
     "id": "bancadas",

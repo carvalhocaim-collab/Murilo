@@ -8,7 +8,7 @@
    "numero": 22,
    "registro": 2006,
    "deputados": 121,
-   "senadores": 28,
+   "senadores": 29,
    "fundo": 881.66,
    "nota": 7.78,
    "origem": {
@@ -100,7 +100,7 @@
    "numero": 13,
    "registro": 1982,
    "deputados": 70,
-   "senadores": 9,
+   "senadores": 10,
    "fundo": 615.37,
    "nota": 2.97,
    "origem": {
@@ -212,7 +212,7 @@
    "numero": 55,
    "registro": 2011,
    "deputados": 43,
-   "senadores": 5,
+   "senadores": 4,
    "fundo": 421.01,
    "nota": 7.09,
    "origem": {
@@ -334,7 +334,7 @@
    "numero": 10,
    "registro": 2005,
    "deputados": 41,
-   "senadores": 6,
+   "senadores": 5,
    "fundo": 348.59,
    "nota": 7.78,
    "origem": {
@@ -1061,7 +1061,7 @@
    "fontes": [
     "cidadania"
    ],
-   "fundo": 60.71
+   "fundo": 60.17
   },
   {
    "id": "dc",
@@ -1873,8 +1873,10 @@
   },
   {
    "nome": "Doações",
-   "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas estão proibidas desde 2015. Em dezembro de 2026, o Senado aprovou uma proposta que permitiria a volta delas em certos anos, e o texto foi para a Câmara.",
+   "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas não doavam desde 2015, por decisão do STF. A Emenda 143, publicada em 13 de dezembro de 2026, voltou a permitir, “nos termos da lei”, sem fixar um limite. A Câmara tirou do texto o teto de 30% do Fundo Eleitoral. Não achei ainda a lei com as regras.",
    "fontes": [
+    "ec143",
+    "ec143camara",
     "doacao"
    ]
   }
@@ -2102,7 +2104,7 @@
    "modulo": "direito:partidos",
    "nivel": 2,
    "frente": "Quem pode doar dinheiro para uma campanha no Brasil?",
-   "verso": "Pessoas, até 10% da renda do ano anterior. Empresas estão proibidas desde 2015."
+   "verso": "Pessoas, até 10% da renda do ano anterior. Empresas não doavam desde 2015, mas a Emenda 143, de dezembro de 2026, voltou a permitir, nos termos da lei."
   },
   {
    "id": "d.partidos-5",
@@ -2148,13 +2150,13 @@
   },
   {
    "id": "bancadas",
-   "nome": "CNN Brasil, as bancadas da Câmara e do Senado para 2027",
-   "url": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-como-fica-o-tamanho-das-bancadas-partidarias-do-congresso/"
+   "nome": "Agência Senado, os deputados eleitos por partido em 2026",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca"
   },
   {
    "id": "fundao",
-   "nome": "News PB e Estadão, o Fundo Eleitoral de 2026 por partido (dados do TSE)",
-   "url": "https://newspb.com.br/tse-divulga-distribuicao-de-r-49-bi-do-fundo-eleitoral-pl-pt-e-uniao-ficam-com-40-do-total/"
+   "nome": "TSE, o Fundo Eleitoral de 2026 por partido",
+   "url": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/prestacao-de-contas/distribuicao-dos-recursos-do-fundo-especial-de-financiamento-de-campanha-fefc-eleicoes-2026"
   },
   {
    "id": "regrafundao",
@@ -2178,8 +2180,8 @@
   },
   {
    "id": "psolclausula",
-   "nome": "Exame, o TSE e a cláusula do PSOL e da Rede (outubro de 2026)",
-   "url": "https://exame.com/brasil/tse-muda-regra-de-arredondamento-e-psol-rede-supera-clausula-de-barreira/"
+   "nome": "TSE, a cláusula de desempenho e a regra de arredondamento (outubro de 2026)",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/tse-firma-entendimento-para-afericao-de-clausula-de-desempenho-para-partidos-e-federacoes"
   },
   {
    "id": "ideologia",
@@ -2590,6 +2592,26 @@
    "id": "camara-escala-6x1",
    "nome": "Câmara, os votos de cada deputado (Fim da escala 6x1)",
    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2233802-424/votos"
+  },
+  {
+   "id": "senadores",
+   "nome": "Agência Senado, os senadores por partido em 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/25/fim-da-eleicao-define-composicao-do-senado-em-2027-com-13-partidos"
+  },
+  {
+   "id": "ec143",
+   "nome": "Emenda Constitucional 143/2026, art. 17, § 10 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
+  },
+  {
+   "id": "ec143camara",
+   "nome": "Agência Senado, a Câmara retira o limite para doações de empresas (dezembro de 2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao"
+  },
+  {
+   "id": "eleitos",
+   "nome": "TSE, dados abertos com todos os eleitos de 2026 (arquivo para baixar)",
+   "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip"
   }
  ]
 }

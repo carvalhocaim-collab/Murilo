@@ -29,7 +29,7 @@
       "exemplos": [ { "caso": "A campanha da Ficha Limpa juntou mais de 1,5 milhão de assinaturas.", "vale": "Virou lei em 2010 e barra a candidatura de políticos condenados por um tribunal em vários crimes." } ],
       "limites": "O Congresso pode mudar ou rejeitar o projeto. E juntar tantas assinaturas é difícil: aconteceu poucas vezes.",
       "usar": ["Comece perto: estados e cidades também aceitam projeto popular. Na cidade, são 5% dos eleitores.", "Outra saída é levar a ideia a um vereador ou a uma comissão."],
-      "fontes": ["cf", "processo", "ficha"] },
+      "fontes": ["cf", "ficha"] },
     { "id": "acao-popular", "nome": "Processar quem lesa o que é de todos", "norma": "Constituição, art. 5º, LXXIII",
       "diz": "Todo cidadão, ou seja, quem tem título de eleitor, pode pedir ao juiz que anule um ato que prejudique o dinheiro público, a moralidade, o meio ambiente ou o patrimônio histórico.",
       "porque": "Fiscalizar o governo não é só tarefa de autoridade. A lei dá essa força a uma pessoa comum.",
