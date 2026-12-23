@@ -4,6 +4,7 @@
 // A IA sugere; você decide.
 
 import Anthropic from '@anthropic-ai/sdk';
+import { jeitoParaPrompt } from './jeitoFalar';
 import { useEffect, useState } from 'react';
 import { explicarErro, iaDoClaude, lerChave, MODELO_CORUJA } from './coruja';
 import { CATEGORIAS, diasDesde, progressoPlano, type Pessoa } from './relacoes';
@@ -123,6 +124,7 @@ export function contextoPessoa(p: Pessoa, hoje = new Date()) {
     lista('Datas', p.datas.map((d) => `${d.titulo}: ${d.dia.split('-').reverse().join('/')}`)),
     lista('Últimas conversas registradas', conversas),
     `Plano de aproximação: ${plano.feitas} de ${plano.total} missões feitas.`,
+    jeitoParaPrompt(p.nome, p.jeito),
   ].filter(Boolean).join('\n\n'));
 }
 

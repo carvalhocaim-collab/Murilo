@@ -1931,3 +1931,14 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .lista-circulo .avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; flex: none; }
 .lista-circulo .mover .filtro { min-width: 40px; text-align: center; }
 .nota-lateral.cheio { color: var(--perigo); }
+
+/* ===== Relações: jeito de falar ===== */
+.estilo-lido, .leitura-ia, .pistas-jeito { margin: 10px 0 14px; padding: 12px 14px; border-radius: 12px; background: var(--superficie-2); }
+.estilo-lido ul, .leitura-ia ul { margin: 6px 0 0; padding-left: 18px; }
+.leitura-ia p { margin: 6px 0; }
+.pistas-jeito ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 10px; }
+.pistas-jeito li { display: flex; flex-direction: column; gap: 6px; padding: 10px; border-radius: 10px; border: 1px dashed var(--ouro); background: var(--superficie); }
+.exemplos-jeito { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+.exemplos-jeito li { display: flex; align-items: flex-start; gap: 8px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--borda); }
+.exemplos-jeito li > span:first-child { flex: 1; white-space: pre-wrap; }
+.guardar-jeito { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 12px 0; padding: 10px 12px; border-radius: 10px; background: var(--superficie-2); }

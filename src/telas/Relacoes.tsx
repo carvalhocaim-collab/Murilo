@@ -16,6 +16,7 @@ import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, Trei
 import { Conselheiro, GuiaVinculo } from './RelacoesIA';
 import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
+import { JeitoDeFalar } from './RelacoesJeito';
 import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
@@ -979,6 +980,7 @@ export function PessoaTela({ id }: { id?: string }) {
         </div>
         <div className="coluna-ficha">
           <RetratoPessoa p={p} salvar={salvar} />
+          <JeitoDeFalar p={p} salvar={salvar} />
           <MapaDescobertas p={p} />
           <Datas p={p} salvar={salvar} />
           <Gratidao p={p} salvar={salvar} />

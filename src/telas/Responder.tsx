@@ -5,7 +5,8 @@ import { pegarArquivoCompartilhado, prepararImagem, tipoDoArquivo, transcrever }
 import { erroIA, useIA, type Imagem } from '../dados/ia';
 import { noAndroid } from '../dados/nativo';
 import { pegarCompartilhado } from '../dados/compartilhado';
-import type { Pessoa } from '../dados/relacoes';
+import { adicionarExemplo } from '../dados/jeitoFalar';
+import { novoId, type Pessoa } from '../dados/relacoes';
 import {
   acharPessoa,
   anotarNaFicha,
@@ -40,6 +41,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
   const [print, setPrint] = useState<Imagem | null>(null);
   const [preparando, setPreparando] = useState('');
   const [deAudio, setDeAudio] = useState(false);
+  const [exemploGuardado, setExemploGuardado] = useState(false);
   const parar = useRef<AbortController | null>(null);
   const arquivo = useRef<HTMLInputElement>(null);
 
@@ -104,6 +106,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
     setErro('');
     setRes(null);
     setGuardados(new Set());
+    setExemploGuardado(false);
     parar.current = new AbortController();
     try {
       const v = await ia.json(promptResposta({ pessoa, remetente: nomeDetectado, mensagem, print: !!print, objetivo, meuJeito }), { modelTier: 'default', signal: parar.current.signal, ...(print ? { imagem: print } : {}) });
@@ -123,6 +126,15 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
       await navigator.clipboard.writeText(editadas[i]);
       setCopiado(i);
     } catch { /* sem área de transferência */ }
+  }
+
+  /** Guarda a mensagem como exemplo do jeito de falar da pessoa (na ficha). */
+  async function guardarExemplo() {
+    if (!pessoa || !res) return;
+    const t = print ? res.lido : mensagem;
+    if (!t.trim()) return;
+    await salvar({ ...pessoa, jeito: adicionarExemplo(pessoa.jeito, t, print ? 'print' : deAudio ? 'audio' : 'texto', novoId()) });
+    setExemploGuardado(true);
   }
 
   async function guardar(i: number) {
@@ -235,6 +247,13 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
             ))}
           </ul>
           <p className="aviso-pequeno">“Abrir no WhatsApp” leva o texto pronto; você escolhe a conversa e toca em enviar.</p>
+
+          {pessoa && (print ? res.lido : mensagem) && (
+            <div className="guardar-jeito">
+              <span>Guardar esta mensagem para o app aprender o jeito de {pessoa.nome.split(/\s+/)[0]} escrever?</span>
+              <button type="button" className="link-botao" disabled={exemploGuardado} onClick={guardarExemplo}>{exemploGuardado ? 'Guardada no Jeito de falar' : 'Guardar'}</button>
+            </div>
+          )}
 
           {pessoa && res.guardar.length > 0 && (
             <>
