@@ -50,8 +50,10 @@
     },
     {
       "nome": "Doações",
-      "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas estão proibidas desde 2015. Em dezembro de 2026, o Senado aprovou uma proposta que permitiria a volta delas em certos anos, e o texto foi para a Câmara.",
+      "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas não doavam desde 2015, por decisão do STF. A Emenda 143, publicada em 13 de dezembro de 2026, voltou a permitir, “nos termos da lei”, sem fixar um limite. A Câmara tirou do texto o teto de 30% do Fundo Eleitoral. Não achei ainda a lei com as regras.",
       "fontes": [
+        "ec143",
+        "ec143camara",
         "doacao"
       ]
     }
@@ -271,7 +273,7 @@
     {
       "nivel": 2,
       "frente": "Quem pode doar dinheiro para uma campanha no Brasil?",
-      "verso": "Pessoas, até 10% da renda do ano anterior. Empresas estão proibidas desde 2015."
+      "verso": "Pessoas, até 10% da renda do ano anterior. Empresas não doavam desde 2015, mas a Emenda 143, de dezembro de 2026, voltou a permitir, nos termos da lei."
     },
     {
       "nivel": 2,

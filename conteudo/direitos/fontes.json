@@ -12,8 +12,8 @@
     "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1"
   },
   "ec142": {
-    "nome": "O que muda com a Emenda 142/2026 (Jusdocs)",
-    "url": "https://jusdocs.com/blog/pec-seguranca-publica-ec-142-2026-o-que-muda"
+    "nome": "Emenda Constitucional 142/2026, segurança pública (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm"
   },
   "edupol": {
     "nome": "Lei 15.468/2026, educação política (Senado)",
@@ -60,8 +60,8 @@
     "url": "https://stj.jus.br/publicacaoinstitucional/index.php/JuriTeses/article/download/13066/13166"
   },
   "silencio": {
-    "nome": "STF suspende julgamento sobre direito ao silêncio na abordagem (Conjur, abr. 2026)",
-    "url": "https://conjur.com.br/2026-abr-15/alexandre-pede-vista-e-suspende-julgamento-sobre-direito-ao-silencio-em-abordagem-policial-2/"
+    "nome": "STF suspende julgamento sobre direito ao silêncio na abordagem (Agência Brasil, abr. 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/stf-suspende-julgamento-sobre-direto-silencio-em-abordagem-policial"
   },
   "penha": {
     "nome": "Lei 11.340/2006, Lei Maria da Penha (Planalto)",
@@ -80,8 +80,8 @@
     "url": "https://www12.senado.leg.br/noticias/materias/2026/04/07/sancionado-estatuto-dos-direitos-do-paciente-entra-em-vigor"
   },
   "paternidade": {
-    "nome": "Licença-paternidade, Lei 15.371/2026 (Barbieri Advogados)",
-    "url": "https://www.barbieriadvogados.com/licenca-paternidade/"
+    "nome": "Lei 15.371/2026, licença-paternidade (Câmara)",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15371-31-marco-2026-798908-publicacaooriginal-178711-pl.html"
   },
   "tse": {
     "nome": "O que acontece com quem não vota nem justifica (TSE)",
@@ -99,21 +99,9 @@
     "nome": "PEC da reeleição deve ficar para 2027 (Agenda do Poder, dez. 2026)",
     "url": "https://agendadopoder.com.br/pec-que-acaba-com-a-reeleicao-deve-ficar-para-2027-por-falta-de-acordo-no-senado/"
   },
-  "processo": {
-    "nome": "Constituição, arts. 59 a 69, processo legislativo (Justia)",
-    "url": "https://brasil.justia.com/nacionales/constituicao-da-republica-federativa-do-brasil-de-1988/titulo-iv/capitulo-i/secao-viii"
-  },
   "apps": {
     "nome": "STF deixa vínculo em aplicativos para 2027 (Enfoque MS)",
     "url": "https://www.enfoquems.com.br/vinculo-de-emprego-em-aplicativos-fica-sem-decisao-do-stf-e-julgamento-segue-para-2027/"
-  },
-  "stf": {
-    "nome": "Constituição, art. 101, composição do STF (Jurídico AI)",
-    "url": "https://juridico.ai/leis/constituicao-federal/art-101/"
-  },
-  "senado": {
-    "nome": "Constituição, art. 52, o que só o Senado faz (Jurídico AI)",
-    "url": "https://juridico.ai/leis/constituicao-federal/art-52/"
   },
   "cp": {
     "nome": "Código Penal, texto atualizado (Planalto)",
@@ -128,36 +116,32 @@
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm"
   },
   "l15487": {
-    "nome": "Lei 15.487/2026, violência sexual digital (Smargiassi)",
-    "url": "https://smargiassi.com.br/blog/lei-15487-2026-violencia-sexual-digital/"
+    "nome": "Lei 15.487/2026, violência sexual digital contra crianças e adolescentes (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15487.htm"
   },
   "deepfake": {
-    "nome": "Deepfake e montagem íntima (Barbieri Advogados)",
-    "url": "https://www.barbieriadvogados.com/deepfake-o-que-e-como-funciona-brasil/"
+    "nome": "Decreto 12.976/2026, retirada de conteúdo íntimo em 2 horas (Ministério das Mulheres)",
+    "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/noticias/2026/defeso-eleitoral/decreto-que-estabelece-diretrizes-de-protecao-as-mulheres-na-internet-ja-esta-em-vigor"
   },
   "l15397": {
     "nome": "Lei 15.397/2026, furto, roubo e golpes (Senado)",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/05/04/sancionado-aumento-de-penas-para-furto-roubo-e-receptacao"
   },
   "l15397b": {
-    "nome": "Lei 15.397/2026 explicada (Jurídico AI)",
-    "url": "https://juridico.ai/blog/direito-penal/lei-15397-2026/"
+    "nome": "Lei 15.397/2026, texto da lei (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm"
   },
   "invasao": {
-    "nome": "Código Penal, art. 154-A, invasão de dispositivo (Jurídico AI)",
-    "url": "https://juridico.ai/leis/codigo-penal/art-154-a/"
+    "nome": "Lei 14.155/2021, invasão de dispositivo e golpe eletrônico (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm"
   },
   "stalking": {
     "nome": "Stalking, crime de perseguição (TJDFT)",
     "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/stalking-1"
   },
-  "ameaca": {
-    "nome": "Violência na internet e ameaça (CNN Brasil)",
-    "url": "https://www.cnnbrasil.com.br/nacional/brasil/direito-delas-o-que-muda-quando-a-violencia-acontece-na-internet/"
-  },
   "bullying": {
-    "nome": "Lei 14.811/2024, bullying e cyberbullying (Migalhas)",
-    "url": "https://www.migalhas.com.br/depeso/400904/nova-lei-faz-o-enfrentamento-ao-bullying-e-cyberbullying"
+    "nome": "Lei 14.811/2024, bullying e cyberbullying (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14811.htm"
   },
   "lesao": {
     "nome": "Lesão corporal e penas (Jurídico AI)",
@@ -200,24 +184,24 @@
     "url": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/trafico-ilicito-de-drogas"
   },
   "eca243": {
-    "nome": "Bebida para menores, Lei 15.234/2025 (Amdepol)",
-    "url": "https://amdepol.org/sindepo/2025/10/bebidas-alcoolicas-para-menores-aumento-de-pena-pela-lei-15-234-25/"
+    "nome": "Lei 15.234/2025, aumento da pena se o menor consumir (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15234.htm"
   },
   "vape": {
     "nome": "Cigarros eletrônicos, nota técnica (Ministério Público do Ceará)",
     "url": "https://mpce.mp.br/wp-content/uploads/2026/05/2026-Nota-Tecnica-0001.2026.CAOPIJ.CAOEDUC-Cigarros-eletronicos-e-Escolas.pdf"
   },
   "semcnh": {
-    "nome": "Multa por dirigir sem CNH em 2026 (CNH Simulado)",
-    "url": "https://cnhsimulado.com.br/blog/multa-dirigir-sem-cnh-2026"
+    "nome": "Dirigir sem CNH: multa e crime (Detran-RS)",
+    "url": "https://www.detran.rs.gov.br/dirigir-sem-cnh-ou-permissao"
   },
   "cnhnova": {
     "nome": "Regras novas da CNH (Estuda CNH)",
     "url": "https://www.estudacnh.com.br/blog/nova-lei-cnh"
   },
   "leiseca": {
-    "nome": "Lei seca, Resolução Contran 1.031/2026 (Jacobi)",
-    "url": "https://advocaciajacobi.com.br/nova-lei-seca-2026-o-que-mudou-na-resolucao-contran-no-1-031/"
+    "nome": "Resolução Contran 1.031/2026, bafômetro (Ministério dos Transportes)",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file"
   },
   "crimestransito": {
     "nome": "Infrações que são crimes de trânsito (AutoPapo)",
@@ -228,24 +212,24 @@
     "url": "https://doutormultas.com.br/celular-ao-volante-quando-o-uso-do-telefone-gera-multa-gravissima/"
   },
   "estupro": {
-    "nome": "Código Penal, art. 213 (Jurídico AI)",
-    "url": "https://juridico.ai/leis/codigo-penal/art-213/"
+    "nome": "Lei 12.015/2009, crimes contra a dignidade sexual (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12015.htm"
   },
   "estuproPl": {
-    "nome": "Projeto de Lei 3.984/2025 vai ao Senado (Gran Cursos)",
-    "url": "https://blog.grancursosonline.com.br/camara-aprova-aumento-de-pena-para-estupro-2026/"
+    "nome": "Senado muda o Projeto de Lei 3.984/2025, que volta à Câmara (Rádio Senado, dez. 2026)",
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/11/senado-aprova-aumento-de-pena-dos-crimes-contra-a-dignidade-sexual"
   },
   "vulneravel": {
     "nome": "Lei 15.353/2026, vulnerabilidade absoluta (Agência Gov)",
     "url": "https://agenciagov.ebc.com.br/noticias/202603/presidente-lula-sanciona-lei-que-torna-explicita-a-presuncao-absoluta-de-vulnerabilidade-em-casos-de-estupro"
   },
   "importunacao": {
-    "nome": "Importunação sexual e como denunciar (3ou4)",
-    "url": "https://3ou4.com/blog/importunacao-sexual-o-que-e"
+    "nome": "Lei 13.718/2018, importunação sexual (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13718.htm"
   },
   "maioridade": {
-    "nome": "PEC da maioridade penal (O Tempo, dez. 2026)",
-    "url": "https://www.otempo.com.br/politica/congresso/2026/12/14/reducao-da-maioridade-penal-entenda-o-que-pode-mudar-com-a-pec-em-discussao-no-congresso"
+    "nome": "Comissão aprova a PEC da maioridade penal (Câmara, 8 dez. 2026)",
+    "url": "https://www.camara.leg.br/noticias/1327405-comissao-especial-aprova-reducao-da-maioridade-penal-para-16-anos-para-todos-os-crimes"
   },
   "infracional": {
     "nome": "O que o ECA prevê para adolescentes (Jornal de Brasília)",
@@ -256,8 +240,8 @@
     "url": "https://eumilitar.com/blog/alistamento-militar-atrasado-o-que-fazer/"
   },
   "ir": {
-    "nome": "Imposto de renda 2027 (IstoÉ)",
-    "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao"
+    "nome": "Lei 15.270/2025, isenção do imposto de renda (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm"
   },
   "juri": {
     "nome": "Cartilha do Jurado (TJSC)",
@@ -280,8 +264,8 @@
     "url": "https://www.ribeirocavalcante.com.br/?p=334306"
   },
   "divorcio": {
-    "nome": "Divórcio e inventário em cartório (Migalhas)",
-    "url": "https://www.migalhas.com.br/depeso/414555/cnj-autoriza-inventario-partilha-e-divorcio-pela-via-extrajudicial"
+    "nome": "Divórcio em cartório mesmo com filho menor (Agência Brasil, ago. 2024)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-08/mesmo-com-filho-menor-divorcio-pode-ser-feito-em-cartorio"
   },
   "pensao": {
     "nome": "Prisão por dívida de pensão (Explica Lei)",
@@ -322,5 +306,45 @@
   "acaopenal": {
     "nome": "Ação penal pública e privada (Politize)",
     "url": "https://www.politize.com.br/acao-penal-publica/"
+  },
+  "l14132": {
+    "nome": "Lei 14.132/2021, crime de perseguição (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14132.htm"
+  },
+  "drogas": {
+    "nome": "Lei 11.343/2006, Lei de Drogas (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
+  },
+  "eca": {
+    "nome": "Lei 8.069/1990, Estatuto da Criança e do Adolescente (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+  },
+  "ctb": {
+    "nome": "Lei 9.503/1997, Código de Trânsito, texto atualizado (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  },
+  "cnhbr": {
+    "nome": "Novas regras para tirar a CNH (Agência Brasil, fev. 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-02/saiba-mais-sobre-novas-regras-nacionais-para-tirar-cnh"
+  },
+  "racha": {
+    "nome": "Lei 12.971/2014, penas do racha (Planalto)",
+    "url": "https://planalto.gov.br/CCIVIL_03/_Ato2011-2014/2014/Lei/L12971.htm"
+  },
+  "alcoolmorte": {
+    "nome": "Lei 13.546/2017, morte causada por motorista que bebeu (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13546.htm"
+  },
+  "maioridade2": {
+    "nome": "Líderes decidem não votar a maioridade penal neste ano (Câmara, 16 dez. 2026)",
+    "url": "https://www.camara.leg.br/noticias/1330428-lideres-decidem-nao-votar-neste-ano-a-proposta-de-reducao-da-maioridade-penal-para-16-anos"
+  },
+  "militar": {
+    "nome": "Perguntas sobre o serviço militar (Ministério da Defesa)",
+    "url": "https://www.gov.br/defesa/pt-br/assuntos/servico-militar/perguntas-frequentes-servico-militar"
+  },
+  "cc": {
+    "nome": "Lei 10.406/2002, Código Civil, texto atualizado (Câmara)",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html"
   }
 }

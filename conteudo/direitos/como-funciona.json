@@ -39,7 +39,7 @@
     "debate": "Quem defende diz que sem isso o voto fica no escuro e o mais pobre perde mais. Quem critica teme aula com lado político, ou mais um conteúdo sem professor preparado e sem tempo no horário.",
     "fontes": ["edupol", "ldb"]
   },
-  "fontes": ["cf", "processo", "edupol", "paternidade"],
+  "fontes": ["cf", "edupol", "paternidade"],
   "cartoes": [
     { "nivel": 1, "frente": "O que acontece com uma lei que vai contra a Constituição?", "verso": "O STF pode declará-la inconstitucional, e ela deixa de valer. A Constituição está acima de todas as outras regras." },
     { "nivel": 2, "frente": "Qual a diferença entre uma emenda à Constituição e uma lei comum?", "verso": "A emenda muda a Constituição: exige 3/5 dos votos, em dois turnos, nas duas casas, e não passa pela sanção do presidente. A lei comum exige menos votos e vai para sanção ou veto." },
