@@ -10,9 +10,12 @@ import { CATEGORIAS, diasDesde, progressoPlano, type Pessoa } from './relacoes';
 import { guiaDe, tipoDe, type Guia } from './vinculos';
 
 export type Mensagem = { role: 'user' | 'assistant'; content: string };
-type Opcoes = { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; cache?: boolean; signal?: AbortSignal };
+export type Imagem = { tipo: 'image/jpeg'; dados: string };
+type Opcoes = { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; cache?: boolean; signal?: AbortSignal; /** vai junto da última mensagem; só com a chave própria */ imagem?: Imagem };
 export type Sample = ((input: string | Mensagem[], opts?: Opcoes) => Promise<{ text: string; truncated?: boolean }>) & {
   json: (input: string | Mensagem[], opts?: Opcoes) => Promise<unknown>;
+  /** true quando esta IA aceita `imagem` */
+  veImagem?: boolean;
 };
 
 /** Tira o primeiro objeto JSON de um texto (a IA às vezes escreve algo em volta). */
@@ -22,6 +25,18 @@ export function extrairJson(texto: string): unknown {
   const fim = limpo.lastIndexOf('}');
   if (ini < 0 || fim <= ini) return null;
   try { return JSON.parse(limpo.slice(ini, fim + 1)); } catch { return null; }
+}
+
+function comImagem(mensagens: Mensagem[], imagem?: Imagem): Anthropic.Beta.BetaMessageParam[] {
+  if (!imagem) return mensagens;
+  const fim = mensagens.length - 1;
+  return mensagens.map((m, i) => i !== fim ? m : {
+    role: m.role,
+    content: [
+      { type: 'image', source: { type: 'base64', media_type: imagem.tipo, data: imagem.dados } },
+      { type: 'text', text: m.content },
+    ],
+  });
 }
 
 /** A mesma chamada da Coruja, com a chave guardada no aparelho, no formato de "sample". */
@@ -36,7 +51,7 @@ export function amostraPelaChave(chave: string): Sample {
         betas: ['server-side-fallback-2026-07-01'],
         fallbacks: 'default',
         output_config: { effort: opts.modelTier === 'quick' ? 'low' : 'medium' },
-        messages: mensagens,
+        messages: comImagem(mensagens, opts.imagem),
       },
       { signal: opts.signal },
     );
@@ -50,6 +65,7 @@ export function amostraPelaChave(chave: string): Sample {
     return { text: texto, truncated: final.stop_reason === 'max_tokens' };
   };
   return Object.assign(chamar, {
+    veImagem: true,
     json: async (input: string | Mensagem[], opts?: Opcoes) => {
       const pedido = typeof input === 'string' ? `${input}\n\nResponda só com o JSON, sem texto antes ou depois.` : input;
       return extrairJson((await chamar(pedido, opts)).text);

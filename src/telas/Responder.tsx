@@ -1,7 +1,9 @@
 import { AbasArea } from '../componentes/Dividir';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Coruja } from '../componentes/Templo';
-import { erroIA, useIA } from '../dados/ia';
+import { pegarArquivoCompartilhado, prepararImagem, tipoDoArquivo, transcrever } from '../dados/anexo';
+import { erroIA, useIA, type Imagem } from '../dados/ia';
+import { noAndroid } from '../dados/nativo';
 import { pegarCompartilhado } from '../dados/compartilhado';
 import type { Pessoa } from '../dados/relacoes';
 import {
@@ -35,14 +37,48 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
   const [erro, setErro] = useState('');
   const [copiado, setCopiado] = useState(-1);
   const [guardados, setGuardados] = useState<Set<number>>(new Set());
+  const [print, setPrint] = useState<Imagem | null>(null);
+  const [preparando, setPreparando] = useState('');
+  const [deAudio, setDeAudio] = useState(false);
   const parar = useRef<AbortController | null>(null);
+  const arquivo = useRef<HTMLInputElement>(null);
 
-  // Texto compartilhado do WhatsApp
+  /** Print vai para a IA junto do pedido; áudio e arquivo de texto viram texto no campo, para conferir antes. */
+  async function trazer(f: File) {
+    setErro('');
+    setRes(null);
+    const tipo = tipoDoArquivo(f);
+    if (!tipo) { setErro('A Coruja só abre prints, áudios e arquivos de texto.'); return; }
+    setPreparando(tipo === 'audio' ? 'Transformando o áudio em texto no seu celular. Na primeira vez pode demorar mais…' : 'Abrindo o arquivo…');
+    try {
+      if (tipo === 'imagem') {
+        setPrint(await prepararImagem(f));
+      } else {
+        const t = tipo === 'audio' ? await transcrever(f) : await f.text();
+        setBruto((b) => (b.trim() ? `${b.trim()}\n${t}` : t));
+        setRemetente('');
+        setDeAudio(tipo === 'audio');
+      }
+    } catch (e) {
+      setErro(e instanceof Error ? e.message : 'Não foi possível abrir o arquivo.');
+    } finally {
+      setPreparando('');
+      if (arquivo.current) arquivo.current.value = '';
+    }
+  }
+
+  // O que veio pelo Compartilhar do WhatsApp
   useEffect(() => {
     const c = pegarCompartilhado();
     if (c) {
       setBruto(c.texto);
       if (c.de) setRemetente(c.de);
+      if (c.arquivo) {
+        pegarArquivoCompartilhado(c.arquivo).catch(() => null).then((f) => {
+          if (f) return trazer(f);
+          setErro('Não foi possível abrir o que você compartilhou. O arquivo pode ser grande demais; o limite é 16 MB.');
+        });
+      }
     }
     return () => parar.current?.abort();
   }, []);
@@ -62,7 +98,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
   const mensagem = (remetente ? bruto : lida.texto).trim();
 
   async function sugerir() {
-    if (!ia || !mensagem || ocupado) return;
+    if (!ia || (!mensagem && !print) || ocupado) return;
     salvarMeuJeito(meuJeito);
     setOcupado(true);
     setErro('');
@@ -70,7 +106,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
     setGuardados(new Set());
     parar.current = new AbortController();
     try {
-      const v = await ia.json(promptResposta({ pessoa, remetente: nomeDetectado, mensagem, objetivo, meuJeito }), { modelTier: 'default', signal: parar.current.signal });
+      const v = await ia.json(promptResposta({ pessoa, remetente: nomeDetectado, mensagem, print: !!print, objetivo, meuJeito }), { modelTier: 'default', signal: parar.current.signal, ...(print ? { imagem: print } : {}) });
       const s = lerSugestoes(v);
       if (!s) throw new Error('A Coruja não devolveu sugestões desta vez. Tente de novo.');
       setRes(s);
@@ -104,18 +140,42 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         <div>
           <span className="sobretitulo">Coruja</span>
           <h1>Responder com a Coruja</h1>
-          <p className="subtitulo">Cole ou compartilhe a mensagem que chegou. A Coruja lê a ficha da pessoa e sugere três respostas no seu jeito. Ela não envia nada: você escolhe, edita e manda.</p>
+          <p className="subtitulo">Traga a mensagem que chegou: texto, print ou áudio. A Coruja lê a ficha da pessoa e sugere três respostas no seu jeito. Ela não envia nada: você escolhe, edita e manda.</p>
         </div>
       </header>
 
       <section className="painel">
         <label htmlFor="msg-recebida" className="sobretitulo">Mensagem que chegou</label>
         <textarea
-          id="msg-recebida" rows={4} value={bruto} onChange={(e) => { setBruto(e.target.value); setRemetente(''); }}
+          id="msg-recebida" rows={4} value={bruto} onChange={(e) => { setBruto(e.target.value); setRemetente(''); setDeAudio(false); }}
           placeholder={'Cole aqui. Ex.: "Rafa: bora no cinema sábado?"'}
         />
+        {deAudio && <p className="aviso-pequeno">Este texto veio do áudio. O celular pode ter entendido alguma palavra errada: confira antes de pedir as respostas.</p>}
+        <div className="coruja-acoes">
+          <label className="botao-secundario">
+            {noAndroid() ? 'Escolher print ou áudio' : 'Escolher print'}
+            <input
+              ref={arquivo} type="file" className="escondido" disabled={!!preparando || ocupado}
+              accept={noAndroid() ? 'image/*,audio/*,.opus,.ogg,text/plain' : 'image/*,text/plain'}
+              onChange={(e) => e.target.files?.[0] && trazer(e.target.files[0])}
+            />
+          </label>
+        </div>
+        {preparando && <p className="coruja-pensando" role="status">{preparando}</p>}
+        {print && (
+          <figure className="print-recebido">
+            <img src={`data:${print.tipo};base64,${print.dados}`} alt="Print que você escolheu" />
+            <figcaption>
+              {ia && !ia.veImagem
+                ? 'Aqui a Coruja não consegue ler prints: isso precisa da sua chave da Anthropic, em Ajustes. Você pode escrever a mensagem acima.'
+                : 'O print vai inteiro para a IA. Corte antes o que não quiser mostrar, como telefones.'}{' '}
+              <button type="button" className="link-botao" onClick={() => setPrint(null)}>Tirar o print</button>
+            </figcaption>
+          </figure>
+        )}
         <p className="aviso-pequeno">
-          Dica: no WhatsApp, segure a mensagem, toque em ⋮ e em Compartilhar (ou Copiar). Com o app instalado no Android, “Rascunho” aparece na lista de compartilhar.
+          Dica: no WhatsApp, segure a mensagem ou o áudio e toque em Compartilhar.{' '}
+          {noAndroid() ? 'Escolha “Centro de Estudos” na lista.' : 'Com o app instalado no Android, ele aparece na lista.'} Se não houver Compartilhar, copie e cole.
         </p>
 
         <label htmlFor="msg-pessoa" className="sobretitulo">Quem mandou</label>
@@ -147,7 +207,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         <div className="coruja-acoes">
           {ocupado
             ? <button type="button" className="botao-secundario" onClick={() => parar.current?.abort()}>Parar</button>
-            : <button type="button" className="botao" disabled={!ia || !mensagem} onClick={sugerir}>Sugerir respostas</button>}
+            : <button type="button" className="botao" disabled={!ia || !!preparando || (print ? !ia.veImagem : !mensagem)} onClick={sugerir}>Sugerir respostas</button>}
         </div>
         {ocupado && <p className="coruja-pensando" role="status">A Coruja está lendo a mensagem e a ficha…</p>}
         {erro && <p className="erro-coruja" role="alert">{erro}</p>}
@@ -156,6 +216,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
       {res && (
         <section className="painel" aria-labelledby="t-sugestoes">
           <h2 id="t-sugestoes" className="sobretitulo">O que a Coruja leu</h2>
+          {res.lido && <p><strong>No print:</strong> {res.lido}</p>}
           {res.fato && <p className="coruja-marca marca-fato"><span className="coruja-selo">Fato</span> {res.fato}</p>}
           {res.hipotese && <p className="coruja-marca marca-hipotese"><span className="coruja-selo">Hipótese</span> {res.hipotese}</p>}
           {res.cuidado && <p className="coruja-marca marca-correcao"><span className="coruja-selo">Cuidado</span> {res.cuidado}</p>}
@@ -191,7 +252,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         </section>
       )}
       <p className="aviso-pequeno">
-        A mensagem e a ficha são enviadas à IA só para gerar as sugestões; telefones, e-mails e números de documento são tirados antes. Nada fica guardado fora deste aparelho.
+        A mensagem e a ficha são enviadas à IA só para gerar as sugestões; telefones, e-mails e números de documento são tirados do texto antes. O áudio vira texto no próprio celular e não é enviado. Nada fica guardado fora deste aparelho.
       </p>
     </div>
   );

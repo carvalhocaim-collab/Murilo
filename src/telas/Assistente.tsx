@@ -301,8 +301,8 @@ function MensagensWhatsApp() {
       <summary>Mensagens do WhatsApp</summary>
       <p className="aviso-pequeno">
         {noAndroid()
-          ? 'Copie a mensagem no WhatsApp e cole em Responder com a Coruja. Se o WhatsApp mostrar Compartilhar, escolha Centro de Estudos: a tela abre já com a mensagem.'
-          : 'Copie a mensagem e cole em Responder com a Coruja. No celular, com o app instalado, dá para usar Compartilhar no WhatsApp.'}
+          ? <>Mande textos, prints e áudios para <a href="#/responder">Responder com a Coruja</a>. No WhatsApp, use Compartilhar e escolha Centro de Estudos, ou copie e cole.</>
+          : <>Cole a mensagem ou escolha um print em <a href="#/responder">Responder com a Coruja</a>. No app Android, dá para mandar áudios também.</>}
       </p>
       <p className="aviso-pequeno">
         Os avisos automáticos, quando chegava mensagem de alguém com ficha, não estão disponíveis nesta versão. Para ter esses avisos, o app

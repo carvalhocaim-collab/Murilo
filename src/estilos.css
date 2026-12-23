@@ -1231,6 +1231,9 @@ input[type='text'] {
 .resposta-sugerida { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--borda); border-left: 4px solid var(--terracota); border-radius: 12px; }
 .resposta-sugerida .chip-tipo { align-self: flex-start; }
 .resposta-sugerida .botao { text-decoration: none; }
+.print-recebido { margin: 12px 0; display: flex; gap: 12px; align-items: flex-start; }
+.print-recebido img { width: 110px; max-height: 200px; object-fit: contain; border: 1px solid var(--borda); border-radius: 8px; }
+.print-recebido figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--suave); }
 .lista-guardar { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .lista-guardar li { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
 .avisos-whatsapp { margin: 12px 0; }
