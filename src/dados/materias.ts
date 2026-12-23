@@ -5,6 +5,7 @@
  */
 import { aulas, aulaPorId, cartaoPorId, ehCartaoDaTrilha, moduloPorId, temaBrasilPorId, type Aula } from '../conteudo';
 import type { Escrita } from './db';
+import { MODULO_DEFESA } from './defesa';
 import { State, type Estados, type RegistroRevisao } from './srs';
 
 export type TipoMateria = 'aulas' | 'capacidade' | 'rascunho';
@@ -49,6 +50,7 @@ export function materiaDoCartao(id: string): string | undefined {
   if (c?.modulo.startsWith('aula:')) return aulaPorId.get(c.modulo.slice(5))?.area;
   if (c?.modulo.startsWith('brasil:')) return temaBrasilPorId.get(c.modulo.slice(7))?.area;
   if (c?.modulo.startsWith('direito:')) return 'politica';
+  if (c?.modulo === MODULO_DEFESA) return 'psicologia';
   if (id.startsWith('c.')) return undefined; // capacidades contam pelas sessões
   if (c && ehCartaoDaTrilha(id)) return 'rascunho';
   return undefined;
@@ -63,6 +65,7 @@ export function materiaDaEscrita(e: Escrita): string | undefined {
   if (e.modulo.startsWith('brasil:')) return temaBrasilPorId.get(e.modulo.slice(7))?.area;
   // guardar um direito é só um marcador, não conta como estudo
   if (e.modulo.startsWith('direito:')) return e.tipo === 'decisao' ? undefined : 'politica';
+  if (e.modulo === MODULO_DEFESA) return 'psicologia';
   if (e.modulo.startsWith('area:')) return e.modulo.slice(5);
   if (e.modulo === 'capacidades' && e.tipo === 'questionario') return INDICE_CAP.get(e.indice);
   if (MODULOS_RASCUNHO_ESCRITA.has(e.tipo) || e.modulo.startsWith('rascunho:')) return 'rascunho';
