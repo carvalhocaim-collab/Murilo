@@ -6,7 +6,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Reforma Psiquiátrica (Lei 10.216, de 2001) trocou os manicômios por uma rede de cuidado na comunidade, com os CAPS.",
+    "Durante séculos, sofrimento mental foi tratado com isolamento e preconceito. No Brasil, a Lei 10.216, de 2001, marco da Reforma Psiquiátrica, deu preferência ao cuidado na comunidade e deixou a internação para quando os outros recursos não bastam. A mudança é gradual: de 2013 a 2023, os leitos psiquiátricos do SUS caíram de 33 mil para 16 mil, e os CAPS passaram de 2.224 para 3.343.",
     "Nos anos 1960, o psiquiatra americano Aaron Beck percebeu que pessoas deprimidas tinham pensamentos automáticos negativos e distorcidos sobre si, o mundo e o futuro. Criou a terapia cognitiva, que ensina a identificar e testar esses pensamentos.",
     "Hoje se entende a saúde mental como um contínuo, influenciado por biologia, história de vida, relações e condições sociais como pobreza e violência."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "nome": "Pedir ajuda",
-      "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou ligar para o CVV (188, gratuito, 24 horas) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
+      "explicacao": "Conversar com alguém de confiança, procurar a UBS ou o CAPS, ou falar com o CVV (telefone 188, gratuito, 24 horas, ou pelo site cvv.org.br) são caminhos reais. Psicoterapia e, quando indicado, remédio funcionam para muita gente.",
       "exemplo": "Contar a um amigo que está mal em vez de esconder.",
       "selo": "forte",
       "seloNota": "Tratamentos para depressão e ansiedade têm eficácia comprovada em estudos controlados."
@@ -94,12 +94,45 @@
     {
       "nivel": 3,
       "frente": "O que foi a Reforma Psiquiátrica no Brasil?",
-      "verso": "A troca dos manicômios por cuidado na comunidade, como os CAPS (Lei 10.216, de 2001)."
+      "verso": "A mudança, aos poucos, dos manicômios para o cuidado na comunidade, como os CAPS. A Lei 10.216, de 2001, deixou a internação como último recurso."
     },
     {
       "nivel": 4,
       "frente": "Qual a crítica social à terapia cognitiva?",
       "verso": "Mudar pensamentos não resolve pobreza e violência, que também causam sofrimento."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Lei 10.216, de 2001",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm"
+      },
+      {
+        "nome": "O Tempo, leitos psiquiátricos e CAPS de 2013 a 2023",
+        "url": "https://www.otempo.com.br/brasil/2025/3/2/em-dez-anos-leitos-psiquiatricos-caem-mais-da-metade-no-sus-e-crescem-19-no-setor-privado"
+      },
+      {
+        "nome": "Wikipédia, Aaron Beck (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Aaron_Beck"
+      },
+      {
+        "nome": "CVV, como pedir ajuda",
+        "url": "https://cvv.org.br/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A lei parecia ter acabado com os manicômios de uma vez.",
+        "depois": "Ela pôs a internação como último recurso, e a troca foi gradual.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm"
+      },
+      {
+        "antes": "Faltavam números.",
+        "depois": "De 2013 a 2023, os leitos psiquiátricos do SUS caíram pela metade e os CAPS cresceram.",
+        "fonte": "https://www.otempo.com.br/brasil/2025/3/2/em-dez-anos-leitos-psiquiatricos-caem-mais-da-metade-no-sus-e-crescem-19-no-setor-privado"
+      }
+    ]
+  }
 }

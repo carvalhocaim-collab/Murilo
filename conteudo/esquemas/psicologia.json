@@ -28,7 +28,7 @@
   ],
   "baumeister": [
     {"tipo":"ciclo","titulo":"O circuito do hábito","itens":[{"t":"Pista","d":"lugar, hora ou ação anterior"},{"t":"Ação","d":"sempre a mesma"},{"t":"Repetição no mesmo contexto"},{"t":"Fica mais automático"}]},
-    {"tipo":"linha","titulo":"Quanto tempo leva? (estudo de Lally, 2010)","itens":[{"t":"18 dias","d":"o mais rápido"},{"t":"66 dias","d":"a média"},{"t":"254 dias","d":"o mais lento"}]}
+    {"tipo":"linha","titulo":"Quanto tempo leva? (estudo de Lally, 2010)","itens":[{"t":"18 dias","d":"o mais rápido"},{"t":"66 dias","d":"o tempo típico"},{"t":"254 dias","d":"o mais lento"}]}
   ],
   "gigerenzer": [
     {"tipo":"fluxo","titulo":"Um exame, contado em pessoas (números inventados)","itens":[{"t":"1.000 pessoas fazem o exame"},{"t":"10 têm a doença","d":"9 dão positivo"},{"t":"990 não têm","d":"cerca de 90 dão positivo mesmo assim"},{"t":"99 positivos ao todo"},{"t":"Só 9 em 99 estão doentes","d":"cerca de 9%"}]}

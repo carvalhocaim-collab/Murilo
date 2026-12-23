@@ -5,7 +5,7 @@
   "ano": 1896,
   "ficha": "jean-piaget-e-lev-vigotski",
   "contexto": [
-    "Jean Piaget nasceu em Neuchâtel, na Suíça, filho de um professor de literatura medieval. Foi um menino prodígio: aos onze anos publicou um artigo sobre um pardal albino e, aos vinte e poucos, já tinha doutorado em biologia, estudando moluscos.",
+    "Jean Piaget nasceu em Neuchâtel, na Suíça, filho de um professor de literatura medieval. Foi um menino prodígio: aos onze anos publicou um artigo sobre um pardal albino e, aos vinte e poucos, já tinha doutorado em ciências naturais, com uma tese sobre moluscos.",
     "Em Paris, trabalhou aplicando testes de inteligência com Théodore Simon, colaborador de Alfred Binet. Percebeu que os erros das crianças eram mais interessantes que os acertos: crianças da mesma idade erravam do mesmo jeito, o que mostrava uma lógica própria.",
     "Passou a vida no Instituto Jean-Jacques Rousseau e na Universidade de Genebra, observando crianças, inclusive os próprios três filhos. Chamou sua área de “epistemologia genética”: estudar como o conhecimento se forma e se desenvolve. Escreveu dezenas de livros, como O nascimento da inteligência na criança (1936)."
   ],
@@ -52,17 +52,66 @@
     "fonte": "Piaget, A psicologia da inteligência (1947); O nascimento da inteligência na criança (1936)."
   },
   "criticas": [
-    { "quem": "Lev Vigotski", "texto": "Piaget põe a criança como pequena cientista sozinha diante do mundo, subestimando o papel da linguagem, da cultura e dos outros no desenvolvimento." },
-    { "quem": "Pesquisas posteriores (Margaret Donaldson, Renée Baillargeon)", "texto": "Com tarefas mais adequadas e familiares, crianças mostram capacidades bem mais cedo do que Piaget previa." },
-    { "quem": "Estudos interculturais", "texto": "Muitos adultos, em várias culturas, não usam o pensamento operatório formal no dia a dia; os estágios dependem também da escolarização." }
+    {
+      "quem": "Lev Vigotski",
+      "texto": "Piaget põe a criança como pequena cientista sozinha diante do mundo, subestimando o papel da linguagem, da cultura e dos outros no desenvolvimento."
+    },
+    {
+      "quem": "Pesquisas posteriores (Margaret Donaldson, Renée Baillargeon)",
+      "texto": "Com tarefas mais adequadas e familiares, crianças mostram capacidades bem mais cedo do que Piaget previa."
+    },
+    {
+      "quem": "Estudos interculturais",
+      "texto": "Muitos adultos, em várias culturas, não usam o pensamento operatório formal no dia a dia; os estágios dependem também da escolarização."
+    }
   ],
   "ligacao": "Piaget explica por que o Centro de Estudos pede para você tentar responder antes de ler: o conhecimento se constrói quando a ideia que você tem entra em conflito com a nova.",
   "leia": "Piaget, Seis estudos de psicologia (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é construtivismo em Piaget?", "verso": "O conhecimento é construído pela criança ao agir sobre o mundo e reorganizar suas ideias." },
-    { "nivel": 1, "frente": "Qual a diferença entre assimilação e acomodação?", "verso": "Assimilar: encaixar o novo nos esquemas que já temos. Acomodar: mudar os esquemas quando o novo não cabe." },
-    { "nivel": 1, "frente": "Quais os quatro estágios de Piaget?", "verso": "Sensório-motor (0–2), pré-operatório (2–7), operatório concreto (7–11) e operatório formal (11–12 em diante)." },
-    { "nivel": 1, "frente": "O que é conservação?", "verso": "Entender que a quantidade não muda quando muda a aparência; surge no operatório concreto." },
-    { "nivel": 4, "frente": "Qual a crítica de pesquisas posteriores aos estágios de Piaget?", "verso": "Com tarefas mais adequadas, crianças mostram capacidades bem mais cedo do que ele previa." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é construtivismo em Piaget?",
+      "verso": "O conhecimento é construído pela criança ao agir sobre o mundo e reorganizar suas ideias."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre assimilação e acomodação?",
+      "verso": "Assimilar: encaixar o novo nos esquemas que já temos. Acomodar: mudar os esquemas quando o novo não cabe."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais os quatro estágios de Piaget?",
+      "verso": "Sensório-motor (0–2), pré-operatório (2–7), operatório concreto (7–11) e operatório formal (11–12 em diante)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é conservação?",
+      "verso": "Entender que a quantidade não muda quando muda a aparência; surge no operatório concreto."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de pesquisas posteriores aos estágios de Piaget?",
+      "verso": "Com tarefas mais adequadas, crianças mostram capacidades bem mais cedo do que ele previa."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Piaget (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Jean_Piaget"
+      },
+      {
+        "nome": "Encyclopedia.com, Piaget (em inglês)",
+        "url": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/piaget-jean-1896-1980"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O doutorado aparecia como sendo em biologia.",
+        "depois": "Foi em ciências naturais, em 1918, com uma tese sobre moluscos.",
+        "fonte": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/piaget-jean-1896-1980"
+      }
+    ]
+  }
 }

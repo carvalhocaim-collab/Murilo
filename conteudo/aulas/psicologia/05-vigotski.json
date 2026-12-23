@@ -5,8 +5,8 @@
   "ano": 1896,
   "ficha": "jean-piaget-e-lev-vigotski",
   "contexto": [
-    "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio e estudou Direito em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
-    "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em 1924 fez uma conferência sobre psicologia em Leningrado que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
+    "Lev Semionovitch Vigotski nasceu em Orsha, hoje na Bielorrússia, e cresceu em Gomel, numa família judia culta. No Império Russo havia cotas que limitavam a entrada de judeus na universidade; ele entrou por sorteio, começou em Medicina, mudou logo para Direito, em Moscou, enquanto frequentava cursos de história, filosofia e literatura.",
+    "Depois da Revolução Russa de 1917, foi professor em Gomel e trabalhou com crianças com deficiência. Em janeiro de 1924 fez uma conferência sobre psicologia em Petrogrado (que naquele mês passou a se chamar Leningrado) que impressionou tanto que foi convidado para o Instituto de Psicologia de Moscou.",
     "Tinha tuberculose e trabalhou de forma febril por cerca de dez anos, com colaboradores como Alexander Luria e Alexei Leontiev. Morreu aos 37 anos. Pensamento e linguagem saiu no ano da sua morte, 1934. Pouco depois, sua obra foi censurada no regime de Stálin e só foi redescoberta no Ocidente a partir dos anos 1960."
   ],
   "pergunta": "Aprendemos sozinhos, ou primeiro com os outros?",
@@ -52,18 +52,67 @@
     "fonte": "Vigotski, A formação social da mente (coletânea, 1978), capítulo 6; Pensamento e linguagem (1934)."
   },
   "criticas": [
-    { "quem": "Piaget (resposta de 1962)", "texto": "Piaget concordou em parte, mas defendeu que a fala egocêntrica desaparece porque a criança se socializa, e não porque vira fala interior." },
-    { "quem": "Pesquisadores atuais", "texto": "O conceito de zona de desenvolvimento proximal é usado de forma vaga e difícil de medir; muitas vezes vira sinônimo genérico de “ajudar o aluno”." },
-    { "quem": "Historiadores da obra", "texto": "As traduções ocidentais foram cortadas e editadas, e parte do que se atribui a Vigotski é interpretação de seus seguidores." }
+    {
+      "quem": "Piaget (resposta de 1962)",
+      "texto": "Piaget concordou em parte, mas defendeu que a fala egocêntrica desaparece porque a criança se socializa, e não porque vira fala interior."
+    },
+    {
+      "quem": "Pesquisadores atuais",
+      "texto": "O conceito de zona de desenvolvimento proximal é usado de forma vaga e difícil de medir; muitas vezes vira sinônimo genérico de “ajudar o aluno”."
+    },
+    {
+      "quem": "Historiadores da obra",
+      "texto": "As traduções ocidentais foram cortadas e editadas, e parte do que se atribui a Vigotski é interpretação de seus seguidores."
+    }
   ],
   "ligacao": "Vigotski justifica estudar com outras pessoas e pedir ajuda: o que você faz hoje com alguém, amanhã faz sozinho. O Centro de Estudos funciona como um colega mais experiente, mas não substitui conversar com gente.",
   "leia": "Vigotski, A formação social da mente, capítulo 6 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a zona de desenvolvimento proximal?", "verso": "A distância entre o que a criança faz sozinha e o que faz com a ajuda de alguém mais experiente." },
-    { "nivel": 1, "frente": "Como aparecem as funções mentais superiores, segundo Vigotski?", "verso": "Primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica)." },
-    { "nivel": 1, "frente": "O que é mediação em Vigotski?", "verso": "A relação com o mundo passa por instrumentos e signos (linguagem, números) criados pela cultura." },
-    { "nivel": 1, "frente": "O que acontece com a fala egocêntrica, para Vigotski?", "verso": "Vira fala interior e passa a organizar o pensamento." },
-    { "nivel": 1, "frente": "Qual a principal diferença entre Piaget e Vigotski?", "verso": "Piaget enfatiza a construção individual em estágios; Vigotski, o papel dos outros, da linguagem e da cultura." },
-    { "nivel": 4, "frente": "Qual a crítica ao uso atual da zona de desenvolvimento proximal?", "verso": "É usada de forma vaga e difícil de medir, virando sinônimo genérico de ajudar o aluno." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a zona de desenvolvimento proximal?",
+      "verso": "A distância entre o que a criança faz sozinha e o que faz com a ajuda de alguém mais experiente."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como aparecem as funções mentais superiores, segundo Vigotski?",
+      "verso": "Primeiro entre pessoas (interpsicológica), depois dentro da criança (intrapsicológica)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é mediação em Vigotski?",
+      "verso": "A relação com o mundo passa por instrumentos e signos (linguagem, números) criados pela cultura."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que acontece com a fala egocêntrica, para Vigotski?",
+      "verso": "Vira fala interior e passa a organizar o pensamento."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a principal diferença entre Piaget e Vigotski?",
+      "verso": "Piaget enfatiza a construção individual em estágios; Vigotski, o papel dos outros, da linguagem e da cultura."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica ao uso atual da zona de desenvolvimento proximal?",
+      "verso": "É usada de forma vaga e difícil de medir, virando sinônimo genérico de ajudar o aluno."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Vigotski (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Lev_Vygotsky"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A cidade da conferência aparecia como Leningrado.",
+        "depois": "No começo de janeiro de 1924 ela ainda se chamava Petrogrado.",
+        "fonte": "https://en.wikipedia.org/wiki/Lev_Vygotsky"
+      }
+    ]
+  }
 }

@@ -6,7 +6,7 @@
   "ficha": "gerd-gigerenzer",
   "contexto": [
     "Gerd Gigerenzer nasceu na Alemanha, em 1947. Antes de ser psicólogo, tocou banjo profissionalmente em grupos de jazz, o que ajudou a pagar os estudos.",
-    "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos, que ensina médicos e o público a entender estatísticas de saúde.",
+    "Dirigiu por muitos anos o Centro de Comportamento Adaptativo e Cognição do Instituto Max Planck, em Berlim, e criou o Centro Harding de Alfabetização em Riscos (desde 2020 na Universidade de Potsdam), que ensina médicos e o público a entender estatísticas de saúde.",
     "Ficou conhecido como o grande crítico de Kahneman e Tversky. Para ele, as heurísticas não são defeitos da mente: são ferramentas inteligentes para um mundo incerto. Escreveu O poder da intuição (2007)."
   ],
   "pergunta": "Os atalhos mentais nos enganam ou nos salvam?",
@@ -101,5 +101,21 @@
       "frente": "Como Kahneman e Tversky responderam a Gigerenzer?",
       "verso": "Que nunca disseram que heurísticas são ruins, só que geram erros previsíveis, que aparecem também fora do laboratório."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Gigerenzer (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Não dizia onde está hoje o Centro Harding.",
+        "depois": "Desde 2020 ele fica na Universidade de Potsdam.",
+        "fonte": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer"
+      }
+    ]
+  }
 }

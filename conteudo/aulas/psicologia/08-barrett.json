@@ -101,5 +101,19 @@
       "frente": "Qual a principal crítica à teoria de Barrett?",
       "verso": "Ela seria ampla demais para ser refutada, e subestimaria a base biológica comum que aparece em estudos entre culturas."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Lisa Feldman Barrett (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Lisa_Feldman_Barrett"
+      },
+      {
+        "nome": "Barrett e colegas (2019), a revisão sobre rostos (em inglês)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856"
+      }
+    ],
+    "correcoes": []
+  }
 }

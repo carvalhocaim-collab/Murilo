@@ -117,7 +117,7 @@ export function PlanoRotina({ aoSalvar }: { aoSalvar?: () => void }) {
         </div>
       </div>
       <p className="nota-lateral">
-        Um hábito leva em média 66 dias para ficar automático, e varia muito de pessoa para pessoa. Faltar um dia quase
+        Um hábito costuma levar uns dois meses para ficar automático, e varia muito de pessoa para pessoa. Faltar um dia quase
         não atrapalha. As primeiras semanas são as mais difíceis, e isso é normal.
       </p>
       <div className="acoes">

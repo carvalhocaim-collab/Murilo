@@ -59,18 +59,61 @@
     "fonte": "William James, Princípios de psicologia (1890), capítulo 4, “Hábito”."
   },
   "criticas": [
-    { "quem": "Walter Cannon e Philip Bard (1927)", "texto": "A teoria James-Lange falha: as mesmas reações corporais aparecem em emoções diferentes, e animais sem retorno das sensações do corpo ainda mostram emoção." },
-    { "quem": "Behavioristas (John Watson)", "texto": "Estudar a consciência por introspecção não é científico; a psicologia deveria estudar só o comportamento observável." },
-    { "quem": "Críticos do pragmatismo (Bertrand Russell)", "texto": "Definir a verdade pelas consequências práticas confunde o que é verdadeiro com o que é útil acreditar." }
+    {
+      "quem": "Walter Cannon e Philip Bard (1927)",
+      "texto": "A teoria James-Lange falha: as mesmas reações corporais aparecem em emoções diferentes, e animais sem retorno das sensações do corpo ainda mostram emoção."
+    },
+    {
+      "quem": "Behavioristas (John Watson)",
+      "texto": "Estudar a consciência por introspecção não é científico; a psicologia deveria estudar só o comportamento observável."
+    },
+    {
+      "quem": "Críticos do pragmatismo (Bertrand Russell)",
+      "texto": "Definir a verdade pelas consequências práticas confunde o que é verdadeiro com o que é útil acreditar."
+    }
   ],
   "ligacao": "James é o patrono do jeito do Centro de Estudos: hábito diário, atenção escolhida e estudo que precisa fazer diferença prática. A frase do caráter “como gesso” é exagerada, mas o conselho de começar cedo vale.",
   "leia": "William James, Princípios de psicologia, capítulo 4, “Hábito” (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o fluxo de consciência?", "verso": "A consciência é um rio contínuo e mutável, não pedaços separados." },
-    { "nivel": 1, "frente": "Por que James chama o hábito de “volante da sociedade”?", "verso": "Ele torna as ações automáticas, poupa esforço e define o caráter e a vida social." },
-    { "nivel": 1, "frente": "O que diz a teoria James-Lange da emoção?", "verso": "O corpo reage primeiro, e a emoção é a sensação dessas mudanças corporais." },
-    { "nivel": 1, "frente": "O que é o pragmatismo?", "verso": "O significado e a verdade de uma ideia se medem pelas consequências práticas na experiência." },
-    { "nivel": 1, "frente": "Que conselho James dá para criar hábitos?", "verso": "Começar com decisão forte, não abrir exceções e tornar cedo automáticas as ações úteis." },
-    { "nivel": 4, "frente": "Qual a crítica de Cannon e Bard à teoria James-Lange?", "verso": "As mesmas reações corporais aparecem em emoções diferentes; a emoção não é só a sensação do corpo." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o fluxo de consciência?",
+      "verso": "A consciência é um rio contínuo e mutável, não pedaços separados."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que James chama o hábito de “volante da sociedade”?",
+      "verso": "Ele torna as ações automáticas, poupa esforço e define o caráter e a vida social."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diz a teoria James-Lange da emoção?",
+      "verso": "O corpo reage primeiro, e a emoção é a sensação dessas mudanças corporais."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o pragmatismo?",
+      "verso": "O significado e a verdade de uma ideia se medem pelas consequências práticas na experiência."
+    },
+    {
+      "nivel": 1,
+      "frente": "Que conselho James dá para criar hábitos?",
+      "verso": "Começar com decisão forte, não abrir exceções e tornar cedo automáticas as ações úteis."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Cannon e Bard à teoria James-Lange?",
+      "verso": "As mesmas reações corporais aparecem em emoções diferentes; a emoção não é só a sensação do corpo."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, William James (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/William_James"
+      }
+    ],
+    "correcoes": []
+  }
 }

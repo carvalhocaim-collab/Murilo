@@ -678,12 +678,12 @@
         "pergunta": "O que dizia a teoria da depleção do ego, e o que aconteceu com ela?",
         "esperadas": [
           "O autocontrole gastaria uma reserva que se esgota com o uso",
-          "Testes grandes, em muitos laboratórios, não encontraram o efeito"
+          "Testes grandes, em 2016 e 2021, quase não encontraram o efeito, e um de 2025 achou um efeito pequeno"
         ],
         "erros": [
           {
             "erro": "Continuar a usar como fato que a força de vontade acaba",
-            "correcao": "Muitos livros ainda dizem isso, mas a evidência atual é fraca."
+            "correcao": "Muitos livros ainda dizem isso, mas os testes grandes discordam entre si, e o efeito, se existe, é pequeno."
           }
         ],
         "palavra": "músculo"
@@ -708,13 +708,13 @@
         "pergunta": "É verdade que um hábito se forma em 21 dias? O que o estudo de Lally mostrou?",
         "esperadas": [
           "Não há esse número mágico",
-          "A média foi de cerca de dois meses, com variação de 18 a 254 dias",
+          "O tempo típico foi de cerca de dois meses, com variação de 18 a 254 dias",
           "Falhar um dia não estragou o processo"
         ],
         "erros": [
           {
             "erro": "Trocar o mito dos 21 pelo mito de outro número fixo",
-            "correcao": "A média esconde uma variação enorme entre pessoas e ações."
+            "correcao": "O número típico esconde uma variação enorme entre pessoas e ações."
           }
         ],
         "palavra": "66 dias"
@@ -756,7 +756,7 @@
         "Muda o ambiente, como celular em outro cômodo",
         "Liga o estudo a uma pista fixa, de hora ou lugar",
         "Espera semanas ou meses e aceita falhas",
-        "Cita que a depleção não se confirmou"
+        "Cita que a depleção do ego é discutida e, se existe, é pequena"
       ]
     }
   },

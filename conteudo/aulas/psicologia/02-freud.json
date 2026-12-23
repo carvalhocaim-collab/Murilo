@@ -6,8 +6,8 @@
   "ficha": "sigmund-freud",
   "contexto": [
     "Sigmund Freud nasceu em Freiberg, na Morávia (hoje Příbor, na República Tcheca), numa família judia de comerciantes, e cresceu em Viena. Formou-se em medicina e pesquisou neurologia. Como judeu, teve a carreira universitária travada pelo antissemitismo.",
-    "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, com o médico Josef Breuer, atendeu pacientes com sintomas físicos sem causa orgânica e descobriu que falar livremente sobre lembranças aliviava esses sintomas. Daí nasceu a psicanálise.",
-    "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs morreram em campos de concentração."
+    "Em 1885 estudou em Paris com Jean-Martin Charcot, que tratava a histeria com hipnose. De volta a Viena, trabalhou com o médico Josef Breuer, que já vinha tratando uma paciente, conhecida como Anna O., deixando-a falar sobre suas lembranças. Os dois publicaram Estudos sobre a histeria em 1895. Daí nasceu a psicanálise.",
+    "Publicou A interpretação dos sonhos em 1899 (com data de 1900). Depois vieram textos sobre sexualidade, o inconsciente e a cultura, como O mal-estar na civilização (1930). Em 1938, com a anexação da Áustria pela Alemanha nazista, fugiu para Londres, onde morreu de câncer no ano seguinte. Quatro de suas irmãs foram assassinadas em campos nazistas."
   ],
   "pergunta": "Somos donos de nós mesmos, ou há em nós forças que não conhecemos?",
   "conceitos": [
@@ -59,18 +59,67 @@
     "fonte": "Freud, “O inconsciente” (1915); A interpretação dos sonhos (1900)."
   },
   "criticas": [
-    { "quem": "Karl Popper", "texto": "A psicanálise não é científica porque não pode ser refutada: qualquer comportamento, e o seu contrário, pode ser explicado por ela." },
-    { "quem": "Feministas (Karen Horney, Kate Millett)", "texto": "Freud descreve a mulher como homem incompleto, com “inveja do pênis”, o que reflete os preconceitos de sua época e não a natureza feminina." },
-    { "quem": "Psicologia científica atual", "texto": "Muitas teses específicas (sobre os sonhos ou o complexo de Édipo) não têm apoio experimental, embora a existência de processos mentais inconscientes seja hoje aceita." }
+    {
+      "quem": "Karl Popper",
+      "texto": "A psicanálise não é científica porque não pode ser refutada: qualquer comportamento, e o seu contrário, pode ser explicado por ela."
+    },
+    {
+      "quem": "Feministas (Karen Horney, Kate Millett)",
+      "texto": "Freud descreve a mulher como homem incompleto, com “inveja do pênis”, o que reflete os preconceitos de sua época e não a natureza feminina."
+    },
+    {
+      "quem": "Psicologia científica atual",
+      "texto": "Muitas teses específicas (sobre os sonhos ou o complexo de Édipo) não têm apoio experimental, embora a existência de processos mentais inconscientes seja hoje aceita."
+    }
   ],
   "ligacao": "Freud ajuda o Rascunho a lembrar que nem toda escolha é transparente para quem escolhe. E o mal-estar na civilização dialoga com o custo de engolir frustrações todos os dias.",
   "leia": "Freud, O mal-estar na civilização (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o inconsciente para Freud?", "verso": "A parte da vida mental (desejos, medos, lembranças) que não acessamos diretamente, mas que nos influencia." },
-    { "nivel": 1, "frente": "O que são id, ego e superego?", "verso": "Id: impulsos por prazer imediato. Superego: consciência moral. Ego: concilia os dois com a realidade." },
-    { "nivel": 1, "frente": "O que é recalque?", "verso": "O mecanismo que afasta da consciência ideias e desejos insuportáveis." },
-    { "nivel": 1, "frente": "Por que Freud chama os sonhos de “via régia para o inconsciente”?", "verso": "Porque realizam desejos inconscientes de forma disfarçada e permitem acessá-los." },
-    { "nivel": 1, "frente": "Qual a tese de O mal-estar na civilização?", "verso": "A civilização exige renunciar a impulsos sexuais e agressivos, o que permite a vida em comum mas produz sofrimento e culpa." },
-    { "nivel": 4, "frente": "Qual a crítica de Popper à psicanálise?", "verso": "Não pode ser refutada: qualquer comportamento e o seu contrário podem ser explicados por ela." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o inconsciente para Freud?",
+      "verso": "A parte da vida mental (desejos, medos, lembranças) que não acessamos diretamente, mas que nos influencia."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são id, ego e superego?",
+      "verso": "Id: impulsos por prazer imediato. Superego: consciência moral. Ego: concilia os dois com a realidade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é recalque?",
+      "verso": "O mecanismo que afasta da consciência ideias e desejos insuportáveis."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Freud chama os sonhos de “via régia para o inconsciente”?",
+      "verso": "Porque realizam desejos inconscientes de forma disfarçada e permitem acessá-los."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a tese de O mal-estar na civilização?",
+      "verso": "A civilização exige renunciar a impulsos sexuais e agressivos, o que permite a vida em comum mas produz sofrimento e culpa."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Popper à psicanálise?",
+      "verso": "Não pode ser refutada: qualquer comportamento e o seu contrário podem ser explicados por ela."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Freud (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A cura pela fala parecia uma descoberta de Freud depois de Paris.",
+        "depois": "Breuer já tratava Anna O. assim desde 1880, antes da viagem de Freud.",
+        "fonte": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+      }
+    ]
+  }
 }
