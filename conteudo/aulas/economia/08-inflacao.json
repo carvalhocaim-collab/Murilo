@@ -6,9 +6,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Inflação é o aumento geral dos preços. Entre 1980 e 1994, o Brasil viveu hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
-    "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989) e Collor (1990), que confiscou poupanças. Em 1994, no governo Itamar Franco, com Fernando Henrique Cardoso no Ministério da Fazenda, veio o Plano Real.",
-    "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação despencou e se manteve controlada, em geral, nas décadas seguintes."
+    "Inflação é o aumento geral dos preços. Dos anos 1980 até 1994, o Brasil viveu inflação altíssima, que virou hiperinflação: em 1993, os preços subiram mais de 2.000% no ano. Supermercados remarcavam preços várias vezes por dia.",
+    "Vários planos falharam: Cruzado (1986), Bresser (1987), Verão (1989), Collor (1990), que bloqueou por 18 meses a maior parte do dinheiro guardado nos bancos, e Collor II (1991). Em 1994, no governo Itamar Franco, veio o Plano Real, preparado com Fernando Henrique Cardoso no Ministério da Fazenda. Quando a moeda nasceu, em julho, o ministro já era Rubens Ricupero.",
+    "O plano usou uma moeda de transição, a URV, para alinhar preços e salários, e depois lançou o real em 1º de julho de 1994. A inflação caiu de 47,5% em junho para 6,8% em julho e se manteve controlada, em geral, nas décadas seguintes. Em novembro de 2026, somava 4,82% em 12 meses."
   ],
   "pergunta": "Por que os preços sobem, e por que a inflação machuca mais os pobres?",
   "conceitos": [
@@ -25,12 +25,12 @@
     {
       "nome": "Juros e Banco Central",
       "explicacao": "Para segurar a inflação, o Banco Central sobe a taxa básica de juros (Selic). Crédito mais caro reduz o consumo e a pressão nos preços.",
-      "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro."
+      "exemplo": "Quando a Selic sobe, o financiamento da moto fica mais caro. Em dezembro de 2026, ela estava em 13,75% ao ano."
     },
     {
       "nome": "Indexação",
       "explicacao": "Corrigir preços e salários automaticamente pela inflação passada. Protege no curto prazo, mas faz a inflação se perpetuar.",
-      "exemplo": "Nos anos 1980, aluguéis e salários reajustados todo mês."
+      "exemplo": "Nos anos 1980, aluguéis e salários eram reajustados pela inflação que já tinha passado."
     }
   ],
   "argumento": {
@@ -81,5 +81,55 @@
       "frente": "Por que a inflação pesa mais para os pobres?",
       "verso": "Recebem em dinheiro, gastam quase tudo e não têm aplicações que protejam o valor."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "FGV IBRE, 25 anos do Plano Real",
+        "url": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+      },
+      {
+        "nome": "Agência Senado, a inflação antes do Plano Real",
+        "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+      },
+      {
+        "nome": "Wikipédia, o Plano Collor (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Plano_Collor"
+      },
+      {
+        "nome": "Wikipédia, Rubens Ricupero (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Rubens_Ricupero"
+      },
+      {
+        "nome": "IBGE, IPCA de novembro de 2026",
+        "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+      },
+      {
+        "nome": "Suno, decisão do Copom de dezembro de 2026",
+        "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A lista de planos parava no Collor de 1990.",
+        "depois": "Houve também o Collor II, em 1991.",
+        "fonte": "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real"
+      },
+      {
+        "antes": "“Confiscou poupanças” não explicava o que houve.",
+        "depois": "O dinheiro ficou bloqueado por 18 meses.",
+        "fonte": "https://en.wikipedia.org/wiki/Plano_Collor"
+      },
+      {
+        "antes": "Parecia que Fernando Henrique era o ministro quando o real nasceu.",
+        "depois": "Ele saiu em abril de 1994, e Rubens Ricupero assumiu.",
+        "fonte": "https://en.wikipedia.org/wiki/Rubens_Ricupero"
+      },
+      {
+        "antes": "Todo o período de 1980 a 1994 era chamado de hiperinflação.",
+        "depois": "A inflação foi altíssima o tempo todo, mas a hiperinflação é do fim do período."
+      }
+    ]
+  }
 }

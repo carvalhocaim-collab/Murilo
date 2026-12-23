@@ -7,7 +7,7 @@
   "tema": true,
   "contexto": [
     "Durante décadas, o sucesso de um país foi medido só pelo PIB, o valor de tudo o que ele produz. Mas um PIB alto pode conviver com pobreza, doença e analfabetismo.",
-    "Em 1990, o economista paquistanês Mahbub ul Haq, com Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
+    "Em 1990, o economista paquistanês Mahbub ul Haq, apoiado nas ideias de Amartya Sen, criou para a ONU o Índice de Desenvolvimento Humano (IDH), que junta renda, educação e expectativa de vida.",
     "Hoje se discute também o desenvolvimento sustentável: crescer sem destruir as condições de vida das próximas gerações, como definiu o Relatório Brundtland (1987)."
   ],
   "pergunta": "O que significa um país se desenvolver?",
@@ -20,7 +20,7 @@
     {
       "nome": "IDH",
       "explicacao": "Índice de 0 a 1 que combina renda, educação e saúde (expectativa de vida).",
-      "exemplo": "Noruega e Suíça estão entre os IDHs mais altos; o Brasil fica na faixa de alto desenvolvimento."
+      "exemplo": "No relatório de 2026, Islândia, Noruega e Suíça tinham os IDHs mais altos. O Brasil tinha 0,798, em 83º lugar entre 193 países, na faixa de alto desenvolvimento."
     },
     {
       "nome": "Desenvolvimento sustentável",
@@ -46,7 +46,7 @@
   "criticas": [
     {
       "quem": "IDH também é simples",
-      "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas."
+      "texto": "O IDH deixa de fora desigualdade, liberdade política e meio ambiente; por isso há versões ajustadas. Descontada a desigualdade, o IDH do Brasil no relatório de 2026 cai de 0,798 para 0,642."
     },
     {
       "quem": "Crescer ou não crescer?",
@@ -81,5 +81,34 @@
       "frente": "Por que o PIB não basta para medir desenvolvimento?",
       "verso": "Não mede distribuição, saúde, educação nem destruição ambiental."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "CNN Brasil, o IDH do Brasil no relatório de 2026 do PNUD",
+        "url": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+      },
+      {
+        "nome": "Wikipédia, o IDH (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+      },
+      {
+        "nome": "Wikipédia, o Relatório Brundtland (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Our_Common_Future"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O IDH do Brasil não tinha número.",
+        "depois": "No relatório de 2026: 0,798, em 83º lugar.",
+        "fonte": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+      },
+      {
+        "antes": "A aula não mostrava quanto a desigualdade pesa.",
+        "depois": "Com o ajuste, o índice do Brasil cai para 0,642.",
+        "fonte": "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/"
+      }
+    ]
+  }
 }

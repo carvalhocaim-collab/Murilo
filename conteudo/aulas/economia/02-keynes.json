@@ -5,9 +5,9 @@
   "ano": 1883,
   "ficha": "john-maynard-keynes",
   "contexto": [
-    "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres formadas em Cambridge, que depois foi prefeita da cidade. Estudou matemática e foi aluno de Alfred Marshall.",
+    "John Maynard Keynes nasceu em Cambridge, na Inglaterra, filho de um economista e de uma das primeiras mulheres a estudar em Cambridge, que depois foi prefeita da cidade. Estudou matemática, e o economista Alfred Marshall insistiu para que ele mudasse para a economia.",
     "Fez parte do grupo de Bloomsbury, de artistas e intelectuais como Virginia Woolf. Trabalhou no Tesouro britânico e, em 1919, largou a delegação na conferência de paz de Versalhes. Em As consequências econômicas da paz, previu que as reparações impostas à Alemanha trariam desastre.",
-    "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo na bolsa."
+    "Veio a crise de 1929 e a Grande Depressão, com milhões de desempregados. Keynes respondeu com A teoria geral do emprego, do juro e da moeda (1936). Em 1944, ajudou a desenhar o sistema de Bretton Woods, que criou o FMI e o Banco Mundial. Também ficou rico investindo, depois de quase perder tudo na quebra de 1929, que não previu."
   ],
   "pergunta": "Se há gente querendo trabalhar e fábricas paradas, por que o desemprego não se resolve sozinho?",
   "conceitos": [
@@ -49,18 +49,83 @@
     "fonte": "Keynes, A teoria geral do emprego, do juro e da moeda (1936)."
   },
   "criticas": [
-    { "quem": "Friedrich Hayek", "texto": "O gasto público e o crédito fácil criam distorções e bolhas; a crise é a correção de investimentos errados, e intervir só adia o ajuste." },
-    { "quem": "Milton Friedman e os monetaristas", "texto": "A estagflação dos anos 1970 (inflação e desemprego juntos) mostrou os limites do keynesianismo; a política deveria focar no controle da moeda." },
-    { "quem": "Críticos da dívida pública", "texto": "Na prática, os governos gastam mais nas crises, mas raramente economizam nos tempos bons, e a dívida cresce sem parar." }
+    {
+      "quem": "Friedrich Hayek",
+      "texto": "O gasto público e o crédito fácil criam distorções e bolhas; a crise é a correção de investimentos errados, e intervir só adia o ajuste."
+    },
+    {
+      "quem": "Milton Friedman e os monetaristas",
+      "texto": "A estagflação dos anos 1970 (inflação e desemprego juntos) mostrou os limites do keynesianismo; a política deveria focar no controle da moeda."
+    },
+    {
+      "quem": "Críticos da dívida pública",
+      "texto": "Na prática, os governos gastam mais nas crises, mas raramente economizam nos tempos bons, e a dívida cresce sem parar."
+    }
   ],
   "ligacao": "Keynes mostra ao Rascunho que o desemprego em massa não é falta de esforço individual, mas falta de demanda. É um argumento direto contra culpar quem não acha emprego numa crise.",
   "leia": "Keynes, “Possibilidades econômicas para os nossos netos” (1930) (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é demanda efetiva?", "verso": "A demanda total da economia (consumo, investimento, gasto público, exportações), que determina produção e emprego." },
-    { "nivel": 1, "frente": "O que é equilíbrio com desemprego?", "verso": "A economia pode ficar parada com muito desemprego por muito tempo; o mercado não garante pleno emprego sozinho." },
-    { "nivel": 1, "frente": "O que é o paradoxo da poupança?", "verso": "Se todos poupam ao mesmo tempo numa crise, a demanda e a renda caem, e a poupança total pode até diminuir." },
-    { "nivel": 1, "frente": "O que é política fiscal anticíclica?", "verso": "O governo gasta mais e cobra menos impostos nas crises para sustentar a demanda, e economiza nos tempos bons." },
-    { "nivel": 1, "frente": "O que são os espíritos animais?", "verso": "O impulso espontâneo de agir que move os investimentos diante de um futuro incerto." },
-    { "nivel": 4, "frente": "Que fato dos anos 1970 enfraqueceu o keynesianismo?", "verso": "A estagflação: inflação e desemprego altos ao mesmo tempo." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é demanda efetiva?",
+      "verso": "A demanda total da economia (consumo, investimento, gasto público, exportações), que determina produção e emprego."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é equilíbrio com desemprego?",
+      "verso": "A economia pode ficar parada com muito desemprego por muito tempo; o mercado não garante pleno emprego sozinho."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o paradoxo da poupança?",
+      "verso": "Se todos poupam ao mesmo tempo numa crise, a demanda e a renda caem, e a poupança total pode até diminuir."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é política fiscal anticíclica?",
+      "verso": "O governo gasta mais e cobra menos impostos nas crises para sustentar a demanda, e economiza nos tempos bons."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são os espíritos animais?",
+      "verso": "O impulso espontâneo de agir que move os investimentos diante de um futuro incerto."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que fato dos anos 1970 enfraqueceu o keynesianismo?",
+      "verso": "A estagflação: inflação e desemprego altos ao mesmo tempo."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Keynes (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+      },
+      {
+        "nome": "Wikipédia, Florence Ada Keynes, mãe dele (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Florence_Ada_Keynes"
+      },
+      {
+        "nome": "Wikipédia, a conferência de Bretton Woods (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"
+      },
+      {
+        "nome": "Wikipédia, a Grande Depressão nos Estados Unidos (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_States"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A mãe dele aparecia como formada em Cambridge.",
+        "depois": "Ela estudou no Newnham College, mas Cambridge só passou a dar diploma pleno às mulheres em 1948."
+      },
+      {
+        "antes": "Só dizia que ele ficou rico na bolsa.",
+        "depois": "Ele quase perdeu tudo em 1929 e depois se recuperou.",
+        "fonte": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+      }
+    ]
+  }
 }

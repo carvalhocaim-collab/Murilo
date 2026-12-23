@@ -7,7 +7,7 @@
   "contexto": [
     "Adam Smith nasceu em Kirkcaldy, uma cidade portuária da Escócia. O pai, funcionário da alfândega, morreu antes de ele nascer, e Smith foi criado pela mãe, com quem viveu quase a vida toda. Estudou em Glasgow e em Oxford.",
     "Foi professor de filosofia moral na Universidade de Glasgow e amigo íntimo de David Hume. Em 1759 publicou Teoria dos sentimentos morais, sobre simpatia e julgamento moral, que considerava seu melhor livro. Depois foi preceptor de um jovem duque em viagem pela França, onde conheceu os fisiocratas e Voltaire.",
-    "Passou dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
+    "Passou cerca de dez anos escrevendo A riqueza das nações (1776), publicada no ano da independência dos Estados Unidos, no começo da Revolução Industrial. No fim da vida, curiosamente, foi comissário da alfândega, como o pai."
   ],
   "pergunta": "Por que alguns países ficam ricos e outros não?",
   "conceitos": [
@@ -49,18 +49,69 @@
     "fonte": "Adam Smith, A riqueza das nações (1776), livro I, capítulos 1 a 3."
   },
   "criticas": [
-    { "quem": "Karl Marx", "texto": "Smith via a troca como harmonia, mas não explicou que o lucro nasce do trabalho não pago; a divisão do trabalho também é divisão de poder." },
-    { "quem": "Historiadores do pensamento (Emma Rothschild e outros)", "texto": "A “mão invisível” foi transformada depois em dogma do mercado sem regras, algo que o próprio Smith, com sua defesa da escola pública e sua desconfiança dos comerciantes, não dizia." },
-    { "quem": "Economistas do desenvolvimento", "texto": "A defesa do livre-comércio favorece quem já é industrializado; países pobres que se especializam em matéria-prima podem ficar presos nela." }
+    {
+      "quem": "Karl Marx",
+      "texto": "Smith via a troca como harmonia, mas não explicou que o lucro nasce do trabalho não pago; a divisão do trabalho também é divisão de poder."
+    },
+    {
+      "quem": "Historiadores do pensamento (Emma Rothschild e outros)",
+      "texto": "A “mão invisível” foi transformada depois em dogma do mercado sem regras, algo que o próprio Smith, com sua defesa da escola pública e sua desconfiança dos comerciantes, não dizia."
+    },
+    {
+      "quem": "Economistas do desenvolvimento",
+      "texto": "A defesa do livre-comércio favorece quem já é industrializado; países pobres que se especializam em matéria-prima podem ficar presos nela."
+    }
   ],
   "ligacao": "Smith é útil ao Rascunho de dois jeitos: mostra a força dos mercados e também alerta, já em 1776, que o trabalho repetitivo embrutece e que o povo precisa de escola pública.",
   "leia": "Adam Smith, A riqueza das nações, livro I, capítulo 1 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Qual a principal causa da riqueza das nações para Smith?", "verso": "A divisão do trabalho, que aumenta enormemente a produtividade." },
-    { "nivel": 1, "frente": "O que mostra o exemplo da fábrica de alfinetes?", "verso": "Dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; sozinhos, cada um mal faria vinte." },
-    { "nivel": 1, "frente": "O que é a mão invisível?", "verso": "Buscando o próprio ganho, o indivíduo promove sem querer o interesse da sociedade." },
-    { "nivel": 1, "frente": "O que Smith pensava dos comerciantes e monopólios?", "verso": "Desconfiava deles: tendem a conspirar contra o público; defendia a concorrência." },
-    { "nivel": 1, "frente": "Que alerta Smith faz sobre a divisão do trabalho?", "verso": "Ela pode embrutecer o trabalhador, por isso defende escolas públicas para o povo." },
-    { "nivel": 4, "frente": "Qual a crítica à leitura dogmática da mão invisível?", "verso": "A expressão virou defesa do mercado sem regras, algo que Smith, desconfiado dos comerciantes, não dizia." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Qual a principal causa da riqueza das nações para Smith?",
+      "verso": "A divisão do trabalho, que aumenta enormemente a produtividade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que mostra o exemplo da fábrica de alfinetes?",
+      "verso": "Dez trabalhadores especializados faziam cerca de 48 mil alfinetes por dia; sozinhos, cada um mal faria vinte."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a mão invisível?",
+      "verso": "Buscando o próprio ganho, o indivíduo promove sem querer o interesse da sociedade."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Smith pensava dos comerciantes e monopólios?",
+      "verso": "Desconfiava deles: tendem a conspirar contra o público; defendia a concorrência."
+    },
+    {
+      "nivel": 1,
+      "frente": "Que alerta Smith faz sobre a divisão do trabalho?",
+      "verso": "Ela pode embrutecer o trabalhador, por isso defende escolas públicas para o povo."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica à leitura dogmática da mão invisível?",
+      "verso": "A expressão virou defesa do mercado sem regras, algo que Smith, desconfiado dos comerciantes, não dizia."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Adam Smith (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Adam_Smith"
+      },
+      {
+        "nome": "Wikipédia, a mão invisível (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Invisible_hand"
+      },
+      {
+        "nome": "Internet Encyclopedia of Philosophy, Adam Smith (em inglês)",
+        "url": "https://iep.utm.edu/smith/"
+      }
+    ],
+    "correcoes": []
+  }
 }

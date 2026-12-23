@@ -5,9 +5,9 @@
   "ano": 1899,
   "ficha": "friedrich-hayek",
   "contexto": [
-    "Friedrich August von Hayek nasceu em Viena, então capital do Império Austro-Húngaro, numa família de cientistas. Lutou na Primeira Guerra Mundial no front italiano. Formou-se em Direito e Ciência Política e foi aluno de Ludwig von Mises, da Escola Austríaca de economia.",
+    "Friedrich August von Hayek nasceu em Viena, então capital do Império Austro-Húngaro, numa família de cientistas. Lutou na Primeira Guerra Mundial no front italiano. Formou-se em Direito e Ciência Política e depois trabalhou com Ludwig von Mises, da Escola Austríaca de economia, e frequentou o seminário dele.",
     "Em 1931 foi para a London School of Economics e travou um longo debate com Keynes sobre as causas da Grande Depressão. Na época, Keynes venceu e Hayek ficou isolado.",
-    "Em 1944, em plena guerra, publicou O caminho da servidão, alertando que o planejamento econômico central levaria ao totalitarismo. Fundou a Sociedade Mont Pèlerin em 1947, ganhou o Nobel de Economia em 1974 e influenciou os governos de Margaret Thatcher e Ronald Reagan nos anos 1980."
+    "Em 1944, em plena guerra, publicou O caminho da servidão, alertando que o planejamento econômico central levaria ao totalitarismo. Ajudou a fundar a Sociedade Mont Pèlerin em 1947, dividiu o Nobel de Economia de 1974 com o sueco Gunnar Myrdal, de ideias opostas às suas, e influenciou os governos de Margaret Thatcher e Ronald Reagan nos anos 1980."
   ],
   "pergunta": "Um governo pode planejar a economia inteira de um país?",
   "conceitos": [
@@ -44,17 +44,72 @@
     "fonte": "Hayek, “O uso do conhecimento na sociedade” (1945); O caminho da servidão (1944)."
   },
   "criticas": [
-    { "quem": "Keynesianos", "texto": "O mercado não se autorregula sempre: crises, desemprego em massa e falta de demanda exigem ação do Estado." },
-    { "quem": "Críticos da desigualdade", "texto": "Preços transmitem informação, mas também refletem quem tem dinheiro: o mercado atende a desejos dos ricos antes de necessidades dos pobres." },
-    { "quem": "Críticos políticos", "texto": "Hayek apoiou a ditadura de Pinochet no Chile, dizendo preferir um ditador liberal a uma democracia sem liberalismo, o que contradiz sua defesa da liberdade." }
+    {
+      "quem": "Keynesianos",
+      "texto": "O mercado não se autorregula sempre: crises, desemprego em massa e falta de demanda exigem ação do Estado."
+    },
+    {
+      "quem": "Críticos da desigualdade",
+      "texto": "Preços transmitem informação, mas também refletem quem tem dinheiro: o mercado atende a desejos dos ricos antes de necessidades dos pobres."
+    },
+    {
+      "quem": "Críticos políticos",
+      "texto": "Hayek apoiou a ditadura de Pinochet no Chile, dizendo preferir uma ditadura liberal a um governo democrático sem liberalismo. Na mesma entrevista, disse ser contra ditaduras como instituição permanente. Para os críticos, isso contradiz sua defesa da liberdade."
+    }
   ],
   "ligacao": "Hayek ajuda o Rascunho a ver o que o mercado faz bem, e por que decisões de cima para baixo podem falhar. A segunda crítica lembra que nem todo mundo tem como “votar” com dinheiro.",
   "leia": "Hayek, “O uso do conhecimento na sociedade” (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é o conhecimento disperso em Hayek?", "verso": "O conhecimento econômico está espalhado em milhões de pessoas, em informações locais e tácitas que ninguém concentra." },
-    { "nivel": 1, "frente": "Qual a função dos preços para Hayek?", "verso": "Resumir e transmitir o conhecimento disperso, coordenando as ações de todos." },
-    { "nivel": 1, "frente": "O que é ordem espontânea?", "verso": "Uma ordem complexa que surge da ação de muitos sem que ninguém a tenha planejado, como a língua e o mercado." },
-    { "nivel": 1, "frente": "Qual a tese de O caminho da servidão?", "verso": "O planejamento econômico central concentra poder e acaba com a liberdade, mesmo com boas intenções." },
-    { "nivel": 4, "frente": "Qual contradição política se aponta em Hayek?", "verso": "Apoiou a ditadura de Pinochet, preferindo um ditador liberal a uma democracia sem liberalismo." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é o conhecimento disperso em Hayek?",
+      "verso": "O conhecimento econômico está espalhado em milhões de pessoas, em informações locais e tácitas que ninguém concentra."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a função dos preços para Hayek?",
+      "verso": "Resumir e transmitir o conhecimento disperso, coordenando as ações de todos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é ordem espontânea?",
+      "verso": "Uma ordem complexa que surge da ação de muitos sem que ninguém a tenha planejado, como a língua e o mercado."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a tese de O caminho da servidão?",
+      "verso": "O planejamento econômico central concentra poder e acaba com a liberdade, mesmo com boas intenções."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual contradição política se aponta em Hayek?",
+      "verso": "Apoiou a ditadura de Pinochet, dizendo preferir uma ditadura liberal a um governo democrático sem liberalismo."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Hayek (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Hayek aparecia como aluno de Mises.",
+        "depois": "Ele trabalhou com Mises e frequentou o seminário particular dele.",
+        "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+      },
+      {
+        "antes": "O Nobel de 1974 parecia só dele.",
+        "depois": "Foi dividido com Gunnar Myrdal.",
+        "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+      },
+      {
+        "antes": "A frase sobre a ditadura vinha sem o resto da resposta.",
+        "depois": "Ele também disse ser contra ditaduras permanentes.",
+        "fonte": "https://en.wikipedia.org/wiki/Friedrich_Hayek"
+      }
+    ]
+  }
 }

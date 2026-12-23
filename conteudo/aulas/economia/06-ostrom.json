@@ -5,9 +5,9 @@
   "ano": 1933,
   "ficha": "elinor-ostrom",
   "contexto": [
-    "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, disseram que mulher não devia estudar matemática avançada, o que lhe fechou portas na economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
+    "Elinor Ostrom nasceu em Los Angeles, durante a Grande Depressão, filha de uma família de poucas posses. Na escola, foi desestimulada a estudar trigonometria, e a falta dessa base lhe fechou as portas do doutorado em economia; por isso, fez carreira na ciência política, na Universidade da Califórnia em Los Angeles.",
     "No doutorado, estudou como as cidades do sul da Califórnia administravam juntas a água subterrânea, que estava sendo esgotada e invadida pela água do mar. Com o marido, Vincent Ostrom, fundou na Universidade de Indiana um centro de pesquisa interdisciplinar.",
-    "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia."
+    "Estudou casos no mundo todo: pastagens na Suíça, irrigação no Nepal e nas Filipinas, pesca na Turquia, florestas no Japão. Publicou Governando os comuns (1990) e, em 2009, foi a primeira mulher a ganhar o Nobel de Economia, dividido com Oliver Williamson."
   ],
   "pergunta": "Um recurso que é de todos está condenado a ser destruído?",
   "conceitos": [
@@ -24,11 +24,11 @@
     {
       "nome": "Autogestão comunitária",
       "explicacao": "Ostrom mostrou, com dados de campo, que muitas comunidades criaram regras próprias para usar recursos comuns de forma sustentável por séculos, sem privatizar e sem o Estado mandar.",
-      "exemplo": "Aldeias suíças de Törbel administram pastagens alpinas em comum desde a Idade Média."
+      "exemplo": "Os moradores de Törbel, uma aldeia suíça, administram pastagens alpinas em comum desde a Idade Média."
     },
     {
       "nome": "Princípios de desenho",
-      "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar.",
+      "explicacao": "As comunidades bem-sucedidas têm em comum: limites claros de quem pode usar, regras adaptadas ao lugar, participação dos usuários nas regras, monitoramento, punições graduais, formas baratas de resolver conflitos e reconhecimento externo do direito de se organizar. O oitavo vale para recursos grandes: organizar as regras em camadas, do local ao regional.",
       "exemplo": "Pescadores que decidem juntos os turnos de pesca e fiscalizam uns aos outros."
     },
     {
@@ -49,18 +49,76 @@
     "fonte": "Elinor Ostrom, Governando os comuns (1990), capítulos 1 e 3."
   },
   "criticas": [
-    { "quem": "Críticos de escala", "texto": "As soluções funcionam bem em comunidades pequenas e estáveis, mas é difícil aplicá-las a problemas globais, como o clima ou os oceanos, com bilhões de usuários." },
-    { "quem": "Pensadores críticos", "texto": "A ênfase nas regras locais pode ignorar desigualdades de poder dentro das comunidades e pressões externas do mercado." },
-    { "quem": "Economistas tradicionais", "texto": "Os estudos de caso são ricos, mas difíceis de generalizar; o sucesso pode depender de condições muito específicas." }
+    {
+      "quem": "Críticos de escala",
+      "texto": "As soluções funcionam bem em comunidades pequenas e estáveis, mas é difícil aplicá-las a problemas globais, como o clima ou os oceanos, com bilhões de usuários."
+    },
+    {
+      "quem": "Pensadores críticos",
+      "texto": "A ênfase nas regras locais pode ignorar desigualdades de poder dentro das comunidades e pressões externas do mercado."
+    },
+    {
+      "quem": "Economistas tradicionais",
+      "texto": "Os estudos de caso são ricos, mas difíceis de generalizar; o sucesso pode depender de condições muito específicas."
+    }
   ],
   "ligacao": "Ostrom dá ao Rascunho uma resposta ao “cada um por si”: pessoas comuns, organizadas, conseguem cuidar do que é de todos. Combina com Tocqueville e com a ideia de agir junto.",
   "leia": "Elinor Ostrom, Governando os comuns, capítulo 1 (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a tragédia dos comuns?", "verso": "A tese de Hardin: num recurso aberto a todos, cada um ganha usando mais, e o recurso acaba destruído." },
-    { "nivel": 1, "frente": "O que Ostrom mostrou sobre os comuns?", "verso": "Muitas comunidades criam regras próprias e mantêm recursos comuns por séculos, sem privatizar nem depender do Estado." },
-    { "nivel": 1, "frente": "Cite três princípios de desenho de Ostrom.", "verso": "Limites claros de quem usa, participação dos usuários nas regras, monitoramento e punições graduais (entre outros)." },
-    { "nivel": 1, "frente": "O que é policentrismo?", "verso": "Governar problemas complexos com vários centros de decisão em escalas diferentes." },
-    { "nivel": 1, "frente": "Por que Ostrom é um marco no Nobel de Economia?", "verso": "Foi a primeira mulher a ganhá-lo, em 2009." },
-    { "nivel": 4, "frente": "Qual o limite de escala apontado nas ideias de Ostrom?", "verso": "Funcionam em comunidades pequenas e estáveis, mas são difíceis de aplicar a problemas globais como o clima." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a tragédia dos comuns?",
+      "verso": "A tese de Hardin: num recurso aberto a todos, cada um ganha usando mais, e o recurso acaba destruído."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Ostrom mostrou sobre os comuns?",
+      "verso": "Muitas comunidades criam regras próprias e mantêm recursos comuns por séculos, sem privatizar nem depender do Estado."
+    },
+    {
+      "nivel": 1,
+      "frente": "Cite três princípios de desenho de Ostrom.",
+      "verso": "Limites claros de quem usa, participação dos usuários nas regras, monitoramento e punições graduais (entre outros)."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é policentrismo?",
+      "verso": "Governar problemas complexos com vários centros de decisão em escalas diferentes."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Ostrom é um marco no Nobel de Economia?",
+      "verso": "Foi a primeira mulher a ganhá-lo, em 2009."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual o limite de escala apontado nas ideias de Ostrom?",
+      "verso": "Funcionam em comunidades pequenas e estáveis, mas são difíceis de aplicar a problemas globais como o clima."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Elinor Ostrom (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Törbel aparecia como várias aldeias.",
+        "depois": "É uma aldeia só."
+      },
+      {
+        "antes": "A lista tinha sete princípios.",
+        "depois": "Ostrom descreve oito; o último vale para recursos grandes.",
+        "fonte": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+      },
+      {
+        "antes": "Não dizia que o Nobel foi dividido.",
+        "depois": "Ela dividiu o prêmio com Oliver Williamson.",
+        "fonte": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+      }
+    ]
+  }
 }

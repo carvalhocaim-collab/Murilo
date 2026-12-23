@@ -5,9 +5,9 @@
   "ano": 1933,
   "ficha": "amartya-sen",
   "contexto": [
-    "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou cerca de 3 milhões de pessoas. Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
-    "Aos dez anos, viu também um trabalhador muçulmano ser esfaqueado num conflito religioso, por ter ido trabalhar num bairro hindu porque precisava do dinheiro. Ali percebeu como a pobreza tira a liberdade de escolher.",
-    "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Ajudou a criar o Índice de Desenvolvimento Humano (IDH) com Mahbub ul Haq."
+    "Amartya Sen nasceu em Santiniketan, em Bengala, na Índia britânica, no campus da escola fundada pelo poeta Rabindranath Tagore, que escolheu seu nome. Aos nove anos, viu a grande fome de Bengala de 1943, que matou milhões de pessoas (as estimativas vão de 800 mil a 3,8 milhões). Lembra-se de gente morrendo de fome na rua enquanto as lojas tinham comida.",
+    "Ainda criança, viu também um trabalhador muçulmano, Kader Mia, entrar sangrando no portão de sua casa. Ele tinha sido esfaqueado num conflito religioso, depois de ir procurar trabalho num bairro hindu porque precisava do dinheiro, e morreu. Ali percebeu como a pobreza tira a liberdade de escolher.",
+    "Estudou em Calcutá e Cambridge e foi professor na Índia, na Inglaterra e em Harvard. Ganhou o Nobel de Economia em 1998 por seus trabalhos sobre bem-estar, pobreza e fome. Escreveu Pobreza e fomes (1981) e Desenvolvimento como liberdade (1999). Suas ideias são a base do Índice de Desenvolvimento Humano (IDH), criado por Mahbub ul Haq."
   ],
   "pergunta": "Um país que cresce é, por isso, um país que se desenvolve?",
   "conceitos": [
@@ -24,11 +24,11 @@
     {
       "nome": "Fomes e titularidades",
       "explicacao": "Fomes não acontecem só por falta de comida, mas porque grupos perdem a capacidade de obter comida (titularidades): o salário cai, o preço sobe, o emprego some.",
-      "exemplo": "Na fome de Bengala, havia comida; os trabalhadores rurais é que perderam renda para comprá-la."
+      "exemplo": "Para Sen, na fome de Bengala havia comida; os trabalhadores rurais é que não tinham renda para comprá-la. Historiadores ainda discutem quanto pesou a queda da colheita."
     },
     {
       "nome": "Democracia e fome",
-      "explicacao": "Nunca houve uma grande fome numa democracia com imprensa livre e eleições, porque o governo seria pressionado a agir.",
+      "explicacao": "Sen afirma que nunca houve fome coletiva numa democracia que funcione, com imprensa livre e eleições, porque o governo é pressionado a agir. Pesquisas posteriores acharam poucas exceções, menores.",
       "exemplo": "A Índia independente e democrática não teve fomes como a de 1943, enquanto a China teve uma fome enorme em 1959–1961."
     },
     {
@@ -49,18 +49,94 @@
     "fonte": "Amartya Sen, Desenvolvimento como liberdade (1999), introdução e capítulo 1."
   },
   "criticas": [
-    { "quem": "Martha Nussbaum", "texto": "Sen não diz quais capacidades são essenciais; ela propõe uma lista de dez capacidades centrais para tornar a teoria mais útil para políticas públicas." },
-    { "quem": "Críticos marxistas", "texto": "A abordagem das capacidades é individualista e evita falar da estrutura de classes e do poder que produzem a privação." },
-    { "quem": "Economistas práticos", "texto": "Capacidades são difíceis de medir; índices como o IDH simplificam demais o que Sen quer dizer." }
+    {
+      "quem": "Martha Nussbaum",
+      "texto": "Sen não diz quais capacidades são essenciais; ela propõe uma lista de dez capacidades centrais para tornar a teoria mais útil para políticas públicas."
+    },
+    {
+      "quem": "Críticos marxistas",
+      "texto": "A abordagem das capacidades é individualista e evita falar da estrutura de classes e do poder que produzem a privação."
+    },
+    {
+      "quem": "Economistas práticos",
+      "texto": "Capacidades são difíceis de medir; índices como o IDH simplificam demais o que Sen quer dizer."
+    }
   ],
   "ligacao": "Sen é perfeito para a redação do ENEM e para o Rascunho: troca a pergunta “quanto você ganha?” por “o que você é realmente livre para fazer?”.",
   "leia": "Amartya Sen, Desenvolvimento como liberdade, introdução (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é desenvolvimento para Amartya Sen?", "verso": "A expansão das liberdades reais das pessoas de levar a vida que valorizam; a renda é meio, não fim." },
-    { "nivel": 1, "frente": "O que são capacidades?", "verso": "O que as pessoas são realmente capazes de ser e fazer: estar nutrido, saber ler, ter saúde, participar da política." },
-    { "nivel": 1, "frente": "Por que, para Sen, fomes acontecem mesmo com comida?", "verso": "Porque grupos perdem a capacidade de obter comida (titularidades): renda cai, preço sobe, emprego some." },
-    { "nivel": 1, "frente": "Qual a relação entre democracia e fome, segundo Sen?", "verso": "Nunca houve grande fome numa democracia com imprensa livre e eleições." },
-    { "nivel": 1, "frente": "Quais as três dimensões do IDH?", "verso": "Renda, educação e saúde (expectativa de vida)." },
-    { "nivel": 4, "frente": "Qual a contribuição de Martha Nussbaum à teoria de Sen?", "verso": "Propôs uma lista de dez capacidades centrais, já que Sen não diz quais são essenciais." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é desenvolvimento para Amartya Sen?",
+      "verso": "A expansão das liberdades reais das pessoas de levar a vida que valorizam; a renda é meio, não fim."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que são capacidades?",
+      "verso": "O que as pessoas são realmente capazes de ser e fazer: estar nutrido, saber ler, ter saúde, participar da política."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que, para Sen, fomes acontecem mesmo com comida?",
+      "verso": "Porque grupos perdem a capacidade de obter comida (titularidades): renda cai, preço sobe, emprego some."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a relação entre democracia e fome, segundo Sen?",
+      "verso": "Para Sen, nunca houve fome coletiva numa democracia que funcione, com imprensa livre e eleições. Há poucas exceções, menores."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais as três dimensões do IDH?",
+      "verso": "Renda, educação e saúde (expectativa de vida)."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a contribuição de Martha Nussbaum à teoria de Sen?",
+      "verso": "Propôs uma lista de dez capacidades centrais, já que Sen não diz quais são essenciais."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Amartya Sen (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Amartya_Sen"
+      },
+      {
+        "nome": "Wikipédia, a fome de Bengala de 1943 (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+      },
+      {
+        "nome": "Wikipédia, fome coletiva, com a tese de Sen e as exceções (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Famine"
+      },
+      {
+        "nome": "Wikipédia, o IDH (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Sen teria visto o trabalhador ser esfaqueado.",
+        "depois": "O homem, Kader Mia, chegou já ferido ao portão da casa da família.",
+        "fonte": "https://en.wikipedia.org/wiki/Amartya_Sen"
+      },
+      {
+        "antes": "A fome de Bengala tinha um número só: 3 milhões de mortos.",
+        "depois": "As estimativas vão de 800 mil a 3,8 milhões.",
+        "fonte": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+      },
+      {
+        "antes": "A frase sobre democracia e fome aparecia como fato.",
+        "depois": "É uma tese de Sen, com poucas exceções apontadas depois.",
+        "fonte": "https://en.wikipedia.org/wiki/Famine"
+      },
+      {
+        "antes": "O IDH aparecia como criado pelos dois.",
+        "depois": "Foi criado por Haq, a partir das ideias de Sen.",
+        "fonte": "https://en.wikipedia.org/wiki/Human_Development_Index"
+      }
+    ]
+  }
 }
