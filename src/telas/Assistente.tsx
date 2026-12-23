@@ -22,6 +22,7 @@ import type { Pessoa } from '../dados/relacoes';
 import { usePessoas } from './Relacoes';
 import { salvarArquivo } from '../dados/arquivo';
 import { noAndroid } from '../dados/nativo';
+import { falar, parar as pararVoz, temVoz } from '../dados/voz';
 import { TextoCoruja } from './CorujaTela';
 
 type Fala = { papel: 'eu' | 'coruja'; texto: string; acoes?: Acao[]; consultou?: string[] };
@@ -40,21 +41,12 @@ function lerGuardado(): { falas: Fala[]; api: Mensagem[] } {
   }
 }
 
-// ---- voz: ouvir (reconhecimento do navegador) e falar (síntese de voz) ----
+// ---- voz: ouvir (reconhecimento do navegador) e falar ----
 type Reconhecedor = { lang: string; interimResults: boolean; start: () => void; stop: () => void; onresult: (e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void; onend: () => void; onerror: () => void };
 const ReconhecedorVoz = (globalThis as { SpeechRecognition?: new () => Reconhecedor; webkitSpeechRecognition?: new () => Reconhecedor }).SpeechRecognition
   ?? (globalThis as { webkitSpeechRecognition?: new () => Reconhecedor }).webkitSpeechRecognition;
 
-function falar(texto: string) {
-  const s = globalThis.speechSynthesis;
-  if (!s) return;
-  s.cancel();
-  const u = new SpeechSynthesisUtterance(texto.replace(/\*\*/g, '').replace(/^- /gm, ''));
-  u.lang = 'pt-BR';
-  const voz = s.getVoices().find((v) => v.lang.toLowerCase().startsWith('pt-br'));
-  if (voz) u.voice = voz;
-  s.speak(u);
-}
+const falarCoruja = (texto: string) => void falar(texto, 'pt-BR', 1);
 
 /** A Super Coruja: conversa sobre o seu dia, estudos, pessoas e ideias, com botões para agir. */
 export function Assistente() {
@@ -82,7 +74,7 @@ export function Assistente() {
     } catch { /* sem espaço */ }
   }, [falas, api]);
   useEffect(() => { fim.current?.scrollIntoView?.({ block: 'end' }); }, [falas.length, parcial]);
-  useEffect(() => () => { parar.current?.abort(); ouvido.current?.stop(); globalThis.speechSynthesis?.cancel(); }, []);
+  useEffect(() => () => { parar.current?.abort(); ouvido.current?.stop(); pararVoz(); }, []);
 
   async function retrato(lista: Pessoa[]) {
     const agora = new Date();
@@ -108,7 +100,7 @@ export function Assistente() {
     setErro('');
     setOcupado(true);
     setParcial('');
-    globalThis.speechSynthesis?.cancel();
+    pararVoz();
     const novasFalas: Fala[] = [...falas, { papel: 'eu', texto: t }];
     setFalas(novasFalas);
     // A IA não tem memória: as instruções e o retrato do dia vão na primeira mensagem.
@@ -129,7 +121,7 @@ export function Assistente() {
           const botoes = acoes.filter((a) => a.tipo !== 'ficha' && a.tipo !== 'buscar').slice(0, 4);
           setFalas([...novasFalas, { papel: 'coruja', texto: limpo || 'Pronto.', acoes: botoes, consultou }]);
           setApi(conversa);
-          if (vozLigada && limpo) falar(limpo);
+          if (vozLigada && limpo) falarCoruja(limpo);
           break;
         }
         // Ela pediu uma ficha ou uma busca: o app responde e ela continua.
@@ -243,8 +235,8 @@ export function Assistente() {
                 {f.acoes.map((a, j) => <Botao key={j} a={a} chave={`${i}-${j}`} />)}
               </div>
             )}
-            {f.papel === 'coruja' && globalThis.speechSynthesis && (
-              <button type="button" className="link-botao discreto" onClick={() => falar(f.texto)}>Ouvir</button>
+            {f.papel === 'coruja' && temVoz() && (
+              <button type="button" className="link-botao discreto" onClick={() => falarCoruja(f.texto)}>Ouvir</button>
             )}
           </div>
         ))}
@@ -275,7 +267,7 @@ export function Assistente() {
               {ouvindo ? 'Parar de ouvir' : 'Falar'}
             </button>
           )}
-          {globalThis.speechSynthesis && (
+          {temVoz() && (
             <label className="interruptor-voz">
               <input type="checkbox" checked={vozLigada} onChange={(e) => { setVozLigada(e.target.checked); localStorage.setItem('rascunho.coruja.voz', e.target.checked ? '1' : '0'); }} />
               Ler respostas em voz alta

@@ -13,6 +13,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(ArquivosPlugin.class);
         registerPlugin(MensagensPlugin.class);
+        registerPlugin(VozPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         abrirMensagem(getIntent());

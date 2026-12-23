@@ -1,0 +1,9 @@
+.ouvir-aula { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border: 1px solid var(--borda); }
+.ouvir-aula-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.ouvir-aula .link-botao { min-height: 44px; }
+.ouvir-aula .link-botao:disabled { opacity: 0.45; cursor: default; }
+.ouvir-aula progress { width: 100%; height: 6px; accent-color: var(--destaque); }
+.ouvir-aula-velocidade { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9rem; }
+.ouvir-aula-velocidade select { font: inherit; min-height: 44px; padding: 4px 8px; }
+.botao-ouvir { display: inline-flex; align-items: center; gap: 8px; }
+.falta-voz { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
