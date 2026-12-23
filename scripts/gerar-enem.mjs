@@ -25,6 +25,8 @@ const temas = readdirSync(pasta).filter((f) => f.startsWith('temas-')).sort().fl
   json(join(pasta, f)).map((t) => {
     for (const k of ['id', 'disciplina', 'titulo', 'peso', 'comoCai', 'saber', 'armadilhas', 'ligacoes'])
       if (t[k] === undefined) throw new Error(`${f}/${t.id}: falta "${k}"`);
+    if (t.exemplo && !(t.exemplo.problema && t.exemplo.resposta && t.exemplo.passos?.length >= 3 && t.exemplo.passos.every((p) => p.faz && p.porque)))
+      throw new Error(`${f}/${t.id}: exemplo resolvido incompleto`);
     if (!DISCIPLINAS.includes(t.disciplina)) throw new Error(`${f}/${t.id}: disciplina ${t.disciplina}`);
     for (const [tipo, ids] of Object.entries(t.ligacoes))
       if (tipo !== 'capacidades')

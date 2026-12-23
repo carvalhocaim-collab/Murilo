@@ -4,6 +4,8 @@ import { habilidadePorId } from '../src/dados/capacidades';
 
 // X = questão anulada
 const GABARITO: Record<number, string> = {
+  2020: 'AAEDCCEAACBAEBBEDACDBAADADDEBBEBAAADEACAAADBBDABCBDDDAEDBECECBBEDEBDEECBCCCBACDCCADEBDECDDDDBACBDDDECDAEDCCCEDBDDCBDDCAAECEDDACCBAEDCDXDABCCAEDBBCCCABCACCBDXCCCBEEEDBBACCDACBAEBAEC',
+  2022: 'DCBDEEAAACABBDBEBACCBEEECCBBDCAAADCCABEDBDECEDEABEEDAEBAAECBECBABCDDAAADBCEDAEACDBBCDCBECAADBADABEABCEEEACCBDDADDCBBCCAEBAEBEBEACCCDDDEECDABEBDCEECDBDCCCCBCXCBAACDBAAACEBABDDEDAEBE',
   2023: 'BBDABDACEEDCCDBADBDEDCCEBCACEACAACAACACBBEAAECDAEECABAACEAADECBDAABCDCABADCDEABAABCDDEBADBDBEABDABDCACDBECDDDBCAAABBACCCADEBECCCEDAEEEDBCCDEEABCBEDCEABBEBDABDDADDAXECAADDCCBEBEABCC',
   2024: 'CAAAEECBECEDDCBDEDDCECBDCBCEADBBDBDDCBEDADEEBCECEBEBCDBADDEBBABCDCAECEDADBAEABEADCEDADACBCBCEAACDEDCAAEDDDEBBDDBECCAEDBBAAACCAEEXCBBCEDABBABBADDDBBCECEADCEBCCCDBADCBEDAECADACDBCECE',
   2025: 'DDDEAECDCEBCECAECAEBCBCBEBABABDEBCEDABCABADDCEDECADCEEDCADBDEBBACDDECBADABBCABACEEDDBCBCEADDCDCBDDCDAEAAEAECEEBDBBCCDCBBBDXBBDCEAEEXABACBECECCADDBECBDDDACBECCDEABBADEDEABEAAXCCBEAD',
@@ -38,6 +40,17 @@ describe('ENEM', () => {
       const certa = GABARITO[q.oficial.ano][q.oficial.numero - 1];
       expect('ABCDE'[q.correta], q.id).toBe(certa);
     }
+  });
+
+  it('física, química, literatura e inglês têm questões de prova e um exemplo resolvido em cada tema', () => {
+    for (const t of temasEnem.filter((x) => ['fisica', 'quimica', 'literatura', 'ingles'].includes(x.disciplina))) {
+      expect(questoesEnem.filter((q) => q.tema === t.id && q.oficial).length, t.id).toBeGreaterThanOrEqual(3);
+      expect(t.exemplo?.passos.length ?? 0, t.id).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('questão com figura cita um arquivo e descreve a figura', () => {
+    for (const q of questoesEnem) if (q.imagem) expect(q.imagem.descricao.length, q.id).toBeGreaterThan(30);
   });
 
   it('os degraus de matemática ligados aos temas existem', () => {

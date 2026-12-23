@@ -47,3 +47,9 @@
 .mat-tabela { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 .mat-tabela th, .mat-tabela td { text-align: right; padding: 8px 6px; border-bottom: 1px solid var(--borda); }
 .mat-tabela th { color: var(--suave); font-size: 0.85rem; font-weight: 600; }
+
+/* exemplo resolvido nos temas do ENEM */
+.exemplo-enem { display: flex; flex-direction: column; gap: 14px; }
+.exemplo-enem > * { margin: 0; }
+.exemplo-enem > button { align-self: flex-start; }
+.exemplo-enem .resposta-exemplo { border-top: 1px solid var(--borda); padding-top: 12px; line-height: 1.5; }

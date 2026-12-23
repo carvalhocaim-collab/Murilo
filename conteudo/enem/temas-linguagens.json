@@ -104,6 +104,77 @@
    "aulas": [
     "lelia-gonzalez"
    ]
+  },
+  "exemplo": {
+   "problema": "Leia o começo de Dom Casmurro: “Uma noite destas, vindo da cidade para o Engenho Novo, encontrei no trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu.” Quem narra, e que efeito isso tem?",
+   "passos": [
+    {
+     "faz": "Procure os verbos e pronomes: “encontrei”, “eu conheço”.",
+     "porque": "Primeira pessoa: quem conta participa da história."
+    },
+    {
+     "faz": "Pergunte o que esse narrador sabe.",
+     "porque": "Ele só sabe o que viu e só conta o que quer. Os outros personagens não se defendem."
+    },
+    {
+     "faz": "Repare no tom: “conheço de vista e de chapéu”.",
+     "porque": "É conversa, com humor. O chapéu é só o cumprimento na rua: eles mal se conhecem."
+    },
+    {
+     "faz": "Junte tudo para responder.",
+     "porque": "Na prova, a alternativa certa costuma ligar o tipo de narrador ao efeito: aproximar o leitor e, ao mesmo tempo, dar uma versão só."
+    }
+   ],
+   "resposta": "Narrador em primeira pessoa. Ele conversa com o leitor e conta apenas o lado dele."
+  }
+ },
+ {
+  "id": "lin-escolas",
+  "disciplina": "literatura",
+  "titulo": "Escolas literárias: do Romantismo a 1930",
+  "peso": "",
+  "competencia": "C5: textos literários e seu contexto",
+  "comoCai": "Um trecho de romance ou conto e o nome da escola ou da época na pergunta. A resposta certa junta uma marca da escola com uma prova no trecho.",
+  "saber": [
+   "Romantismo (1836 a 1881): amor ideal, nação, emoção. José de Alencar, Maria Firmina dos Reis, Castro Alves.",
+   "Realismo (a partir de 1881): ironia, crítica aos costumes, o que as pessoas escondem. Machado de Assis.",
+   "Naturalismo (mesma época): o ser humano explicado pela biologia e pelo meio. Aluísio Azevedo.",
+   "Pré-Modernismo (cerca de 1902 a 1922): os problemas do Brasil real. Lima Barreto, Euclides da Cunha.",
+   "Modernismo (a partir de 1922): fala brasileira, humor, verso livre. O Romance de 30 mostra seca e pobreza: Graciliano Ramos, Rachel de Queiroz."
+  ],
+  "armadilhas": [
+   "Decorar datas e esquecer do trecho. A prova pede a marca que aparece no texto.",
+   "Ler Machado ao pé da letra: muitas vezes o narrador diz uma coisa e quer mostrar outra."
+  ],
+  "ligacoes": {
+   "marcos": [
+    "his-1888"
+   ],
+   "pessoas": [],
+   "paises": [],
+   "aulas": []
+  },
+  "exemplo": {
+   "problema": "De que escola é este trecho de O cortiço? “E naquela terra encharcada e fumegante, naquela umidade quente e lodosa, começou a minhocar, a esfervilhar, a crescer, um mundo, uma coisa viva, uma geração, que parecia brotar espontânea, ali mesmo, daquele lameiro, e multiplicar-se como larvas no esterco.”",
+   "passos": [
+    {
+     "faz": "Sublinhe as palavras fortes: “minhocar”, “brotar”, “larvas no esterco”.",
+     "porque": "São palavras de bicho e de planta, usadas para falar de gente."
+    },
+    {
+     "faz": "Pergunte: o ser humano aparece ideal, irônico ou como animal?",
+     "porque": "Ideal seria Romantismo. Irônico seria Realismo. Aqui, como animal."
+    },
+    {
+     "faz": "Veja o lugar: calor, umidade e lama fazem a vida nascer.",
+     "porque": "O meio determina as pessoas. É uma ideia da ciência daquela época."
+    },
+    {
+     "faz": "Ligue a marca à escola: Naturalismo.",
+     "porque": "Aluísio Azevedo publicou O cortiço em 1890. Você chegou à resposta pelo trecho, sem depender da data."
+    }
+   ],
+   "resposta": "Naturalismo: pessoas descritas como animais, moldadas pelo ambiente."
   }
  },
  {
@@ -112,7 +183,7 @@
   "titulo": "Inglês: ler para entender a ideia",
   "peso": "",
   "competencia": "C2: língua estrangeira moderna como acesso a informações e culturas",
-  "comoCai": "São 5 questões com texto em inglês e pergunta em português: letra de música, poema, tirinha, notícia. Quem escolhe espanhol na inscrição responde a outras 5 no lugar.",
+  "comoCai": "São 5 questões com texto em inglês e pergunta em português. Este tema é para as de texto: notícia, crônica, poema, letra de música. Quem escolhe espanhol na inscrição responde a outras 5 no lugar.",
   "saber": [
    "Leia primeiro a pergunta, em português. Ela já conta o assunto do texto.",
    "Use palavras parecidas com o português (continent, music, problem) e o contexto.",
@@ -131,6 +202,77 @@
     "reino-unido"
    ],
    "aulas": []
+  },
+  "exemplo": {
+   "problema": "“Although plastic bags are cheap, they cost the ocean a lot.” Segundo a frase, qual é o problema das sacolas?",
+   "passos": [
+    {
+     "faz": "Leia as palavras parecidas: plastic, ocean, cost.",
+     "porque": "Já dá o assunto: plástico, oceano e custo."
+    },
+    {
+     "faz": "Ache o conectivo: although = embora.",
+     "porque": "Ele avisa que vem um contraste entre as duas partes."
+    },
+    {
+     "faz": "Parte 1: cheap = baratas. Parte 2: “cost the ocean a lot” = custam muito ao oceano.",
+     "porque": "Se você não sabe cheap, use o contraste: é o contrário de custar muito."
+    },
+    {
+     "faz": "Junte: baratas para quem compra, caras para o mar.",
+     "porque": "“Cost” aqui não é dinheiro, é dano. A alternativa certa fala do impacto no ambiente."
+    }
+   ],
+   "resposta": "Elas custam pouco para as pessoas, mas causam grande dano ao oceano."
+  }
+ },
+ {
+  "id": "lin-ingles-imagem",
+  "disciplina": "ingles",
+  "titulo": "Inglês: cartazes, charges e tirinhas",
+  "peso": "",
+  "competencia": "C2: língua estrangeira moderna como acesso a informações e culturas",
+  "comoCai": "Uma imagem com pouco texto em inglês, e a pergunta quer o objetivo do cartaz ou a graça da tirinha. A imagem já entrega metade da resposta.",
+  "saber": [
+   "Olhe a imagem antes das palavras: quem aparece, o que faz, o que está estranho.",
+   "Em charge, procure a contradição entre o que está escrito e o que está desenhado.",
+   "Em campanha, procure o verbo no imperativo: keep (mantenha), stop (pare), eat (coma), don’t (não faça).",
+   "Should é “deveria” e shouldn’t é “não deveria”. Can’t é “não pode” ou “não consegue”."
+  ],
+  "armadilhas": [
+   "Traduzir a frase e esquecer o desenho: em charge, a frase pode dizer o contrário do que o autor pensa.",
+   "Falsos cognatos: costume é “fantasia”, library é “biblioteca”, push é “empurre”."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [
+    "estados-unidos",
+    "reino-unido"
+   ],
+   "aulas": []
+  },
+  "exemplo": {
+   "problema": "Imagine uma charge: um homem na praia, deitado, com o celular na mão. A legenda diz: “I’m finally offline.” Qual é a graça?",
+   "passos": [
+    {
+     "faz": "Olhe a imagem: praia, descanso, celular na mão.",
+     "porque": "O detalhe estranho costuma ser a chave. Aqui é o celular."
+    },
+    {
+     "faz": "Leia a legenda: “finally offline” = finalmente desconectado.",
+     "porque": "Finally é parecido com “finalmente”."
+    },
+    {
+     "faz": "Compare: ele diz que está desconectado, mas está usando o celular.",
+     "porque": "A frase e o desenho se contradizem. É a ironia."
+    },
+    {
+     "faz": "Diga a crítica: não conseguimos largar o celular nem no descanso.",
+     "porque": "A pergunta da prova seria: “a charge critica...”. A resposta fala do comportamento, e não da praia."
+    }
+   ],
+   "resposta": "A contradição entre o que ele diz e o que faz: uma crítica à dependência do celular."
   }
  }
 ]

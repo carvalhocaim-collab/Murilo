@@ -476,7 +476,7 @@
  },
  {
   "id": "of-2023-108",
-  "tema": "fis-energia",
+  "tema": "fis-eletricidade",
   "oficial": {
    "ano": 2023,
    "numero": 108,
@@ -721,5 +721,991 @@
   ],
   "correta": 2,
   "explicacao": "Oxidar um álcool secundário dá uma cetona. O grupo precisa estar no mesmo carbono, o 3: hexan-3-ol vira hexan-3-ona. Um álcool primário, como o hexan-1-ol, dá aldeído e depois ácido."
+ },
+ {
+  "id": "of-2022-100",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2022,
+   "numero": 100,
+   "caderno": "azul"
+  },
+  "texto": "Em um dia de calor intenso, dois colegas estão a brincar com a água da mangueira. Um deles quer saber até que altura o jato de água alcança, a partir da saída de água, quando a mangueira está posicionada totalmente na direção vertical. O outro colega propõe então o seguinte experimento: eles posicionarem a saída de água da mangueira na direção horizontal, a 1 m de altura em relação ao chão, e então medirem a distância horizontal entre a mangueira e o local onde a água atinge o chão. A medida dessa distância foi de 3 m, e a partir disso eles calcularam o alcance vertical do jato de água. Considere a aceleração da gravidade de 10 m s⁻².",
+  "enunciado": "O resultado que eles obtiveram foi de",
+  "alternativas": [
+   "1,50 m.",
+   "2,25 m.",
+   "4,00 m.",
+   "4,50 m.",
+   "5,00 m."
+  ],
+  "correta": 1,
+  "explicacao": "1) Queda de 1 m: h = g·t²/2, então 1 = 5t² e t² = 0,2.\n2) Na horizontal a água anda 3 m nesse tempo: v = 3/t, então v² = 9/0,2 = 45.\n3) Para cima, com a mesma velocidade: h = v²/(2g) = 45/20 = 2,25 m."
+ },
+ {
+  "id": "of-2022-105",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2022,
+   "numero": 105,
+   "caderno": "azul"
+  },
+  "texto": "Em um autódromo, os carros podem derrapar em uma curva e bater na parede de proteção. Para diminuir o impacto de uma batida, pode-se colocar na parede uma barreira de pneus, isso faz com que a colisão seja mais demorada e o carro retorne com velocidade reduzida. Outra opção é colocar uma barreira de blocos de um material que se deforma, tornando-a tão demorada quanto a colisão com os pneus, mas que não permite a volta do carro após a colisão.",
+  "enunciado": "Comparando as duas situações, como ficam a força média exercida sobre o carro e a energia mecânica dissipada?",
+  "alternativas": [
+   "A força é maior na colisão com a barreira de pneus, e a energia dissipada é maior na colisão com a barreira de blocos.",
+   "A força é maior na colisão com a barreira de blocos, e a energia dissipada é maior na colisão com a barreira de pneus.",
+   "A força é maior na colisão com a barreira de blocos, e a energia dissipada é a mesma nas duas situações.",
+   "A força é maior na colisão com a barreira de pneus, e a energia dissipada é maior na colisão com a barreira de pneus.",
+   "A força é maior na colisão com a barreira de blocos, e a energia dissipada é maior na colisão com a barreira de blocos."
+  ],
+  "correta": 0,
+  "explicacao": "O tempo da batida é igual nas duas. Com pneus o carro volta, então a velocidade muda mais (de ida para volta) e a força média é maior. Com blocos o carro para: toda a energia do movimento se perde, então a energia dissipada é maior."
+ },
+ {
+  "id": "of-2022-112",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2022,
+   "numero": 112,
+   "caderno": "azul"
+  },
+  "texto": "Um pai faz um balanço utilizando dois segmentos paralelos e iguais da mesma corda para fixar uma tábua a uma barra horizontal. Por segurança, opta por um tipo de corda cuja tensão de ruptura seja 25% superior à tensão máxima calculada nas seguintes condições:\n• O ângulo máximo atingido pelo balanço em relação à vertical é igual a 90°;\n• Os filhos utilizarão o balanço até que tenham uma massa de 24 kg.\nAlém disso, ele aproxima o movimento do balanço para o movimento circular uniforme, considera que a aceleração da gravidade é igual a 10 m/s² e despreza forças dissipativas.",
+  "enunciado": "Qual é a tensão de ruptura da corda escolhida?",
+  "alternativas": [
+   "120 N",
+   "300 N",
+   "360 N",
+   "450 N",
+   "900 N"
+  ],
+  "correta": 3,
+  "explicacao": "Largado a 90°, o balanço perde a altura do comprimento L da corda: m·g·L = m·v²/2, então v² = 2gL.\nEmbaixo a tensão é máxima: T = mg + mv²/L = mg + 2mg = 3mg = 3 × 240 = 720 N.\nSão duas cordas: 360 N em cada uma. Com 25% a mais: 360 × 1,25 = 450 N."
+ },
+ {
+  "id": "of-2022-123",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2022,
+   "numero": 123,
+   "caderno": "azul"
+  },
+  "texto": "Um Buraco Negro é um corpo celeste que possui uma grande quantidade de matéria concentrada em uma pequena região do espaço, de modo que sua força gravitacional é tão grande que qualquer partícula fica aprisionada em sua superfície, inclusive a luz. O raio dessa região caracteriza uma superfície-limite, chamada de horizonte de eventos, da qual nada consegue escapar. Considere que o Sol foi instantaneamente substituído por um Buraco Negro com a mesma massa solar, de modo que o seu horizonte de eventos seja de aproximadamente 3,0 km.",
+  "fonte": "SCHWARZSCHILD, K. On the Gravitational Field of a Mass Point According to Einstein’s Theory. Disponível em: arxiv.org. Acesso em: 26 maio 2022 (adaptado).",
+  "enunciado": "Após a substituição descrita, o que aconteceria aos planetas do Sistema Solar?",
+  "alternativas": [
+   "Eles se moveriam em órbitas espirais, aproximando-se sucessivamente do Buraco Negro.",
+   "Eles oscilariam aleatoriamente em torno de suas órbitas elípticas originais.",
+   "Eles se moveriam em direção ao centro do Buraco Negro.",
+   "Eles passariam a precessionar mais rapidamente.",
+   "Eles manteriam suas órbitas inalteradas."
+  ],
+  "correta": 4,
+  "explicacao": "A atração da gravidade depende da massa e da distância. O Buraco Negro teria a mesma massa do Sol e ficaria no mesmo lugar, então a força sobre os planetas seria igual e as órbitas não mudariam. Ele não é um “aspirador”."
+ },
+ {
+  "id": "of-2020-99",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2020,
+   "numero": 99,
+   "caderno": "azul"
+  },
+  "texto": "Você foi contratado para sincronizar os quatro semáforos de uma avenida, indicados pelas letras O, A, B e C, conforme a figura. Os semáforos estão separados por uma distância de 500 m. Segundo os dados estatísticos da companhia controladora de trânsito, um veículo, que está inicialmente parado no semáforo O, tipicamente parte com aceleração constante de 1 m s⁻² até atingir a velocidade de 72 km h⁻¹ e, a partir daí, prossegue com velocidade constante. Você deve ajustar os semáforos A, B e C de modo que eles mudem para a cor verde quando o veículo estiver a 100 m de cruzá-los, para que ele não tenha que reduzir a velocidade em nenhum momento.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-99.png",
+   "descricao": "Avenida reta com quatro semáforos marcados por setas: O no começo, depois A, B e C, igualmente separados."
+  },
+  "enunciado": "Considerando essas condições, aproximadamente quanto tempo depois da abertura do semáforo O os semáforos A, B e C devem abrir, respectivamente?",
+  "alternativas": [
+   "20 s, 45 s e 70 s.",
+   "25 s, 50 s e 75 s.",
+   "28 s, 42 s e 53 s.",
+   "30 s, 55 s e 80 s.",
+   "35 s, 60 s e 85 s."
+  ],
+  "correta": 3,
+  "explicacao": "72 km/h = 20 m/s. Com 1 m/s², leva 20 s para chegar lá e anda 20²/2 = 200 m.\nO semáforo A abre quando o carro está em 500 − 100 = 400 m. Faltam 200 m a 20 m/s: mais 10 s. Total: 30 s.\nCada semáforo seguinte está 500 m adiante: 500/20 = 25 s a mais. Fica 30, 55 e 80 s."
+ },
+ {
+  "id": "of-2020-113",
+  "tema": "fis-movimento",
+  "oficial": {
+   "ano": 2020,
+   "numero": 113,
+   "caderno": "azul"
+  },
+  "texto": "Nos desenhos animados, com frequência se vê um personagem correndo na direção de um abismo, mas, ao invés de cair, ele continua andando no vazio e só quando percebe que não há nada sob seus pés é que ele para de andar e cai verticalmente. No entanto, para observar uma trajetória de queda num experimento real, pode-se lançar uma bolinha, com velocidade constante (V₀), sobre a superfície de uma mesa e verificar o seu movimento de queda até o chão.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-113.png",
+   "descricao": "Cinco figuras de uma bolinha que sai da mesa para a direita. A: segue reta e depois cai na vertical. B: desce em linha reta inclinada. C: cai na vertical, junto da mesa. D: curva que começa horizontal e desce cada vez mais rápido. E: curva que começa descendo muito e termina quase horizontal no solo."
+  },
+  "enunciado": "Qual figura melhor representa a trajetória de queda da bolinha?",
+  "alternativas": [
+   "Figura A.",
+   "Figura B.",
+   "Figura C.",
+   "Figura D.",
+   "Figura E."
+  ],
+  "correta": 3,
+  "explicacao": "Ao sair da mesa a bolinha continua para a frente (inércia) e, ao mesmo tempo, cai cada vez mais rápido (gravidade). As duas coisas juntas dão uma curva que começa horizontal e vai ficando mais inclinada: a parábola da figura D."
+ },
+ {
+  "id": "of-2020-106",
+  "tema": "fis-fluidos",
+  "oficial": {
+   "ano": 2020,
+   "numero": 106,
+   "caderno": "azul"
+  },
+  "texto": "Um mergulhador fica preso ao explorar uma caverna no oceano. Dentro da caverna formou-se um bolsão de ar, como mostrado na figura, onde o mergulhador se abrigou. Durante o resgate, para evitar danos a seu organismo, foi necessário que o mergulhador passasse por um processo de descompressão antes de retornar à superfície para que seu corpo ficasse novamente sob pressão atmosférica. O gráfico mostra a relação entre os tempos de descompressão recomendados para indivíduos nessa situação e a variação de pressão. Considere que a aceleração da gravidade seja igual a 10 m s⁻² e que a densidade da água seja de ρ = 1 000 kg m⁻³.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-106.png",
+   "descricao": "Em cima: a superfície do mar está a 1,0 × 10⁵ Pa; a entrada da caverna está 50 m abaixo da superfície e o bolsão de ar fica 30 m para dentro, na mesma profundidade. Embaixo: gráfico do tempo de descompressão, em minutos, pela variação de pressão, em kPa. Pontos: 100 kPa e 20 min; 400 kPa e 40 min; 500 kPa e 60 min; 600 kPa e 80 min; 700 kPa e 100 min."
+  },
+  "enunciado": "Em minutos, qual é o tempo de descompressão a que o mergulhador deverá ser submetido?",
+  "alternativas": [
+   "100",
+   "80",
+   "60",
+   "40",
+   "20"
+  ],
+  "correta": 2,
+  "explicacao": "A pressão da água a 50 m é ρ·g·h = 1 000 × 10 × 50 = 500 000 Pa = 500 kPa. Os 30 m são na horizontal e não contam: só a profundidade importa. No gráfico, 500 kPa corresponde a 60 minutos."
+ },
+ {
+  "id": "of-2020-107",
+  "tema": "fis-fluidos",
+  "oficial": {
+   "ano": 2020,
+   "numero": 107,
+   "caderno": "azul"
+  },
+  "texto": "A Torre Eiffel, com seus 324 metros de altura, feita com treliças de ferro, pesava 7 300 toneladas quando terminou de ser construída em 1889. Um arquiteto resolve construir um protótipo dessa torre em escala 1:100, usando os mesmos materiais (cada dimensão linear em escala de 1:100 do monumento real). Considere que a torre real tenha uma massa M(torre) e exerça na fundação sobre a qual foi erguida uma pressão P(torre). O modelo construído pelo arquiteto terá uma massa M(modelo) e exercerá uma pressão P(modelo).",
+  "enunciado": "Como a pressão exercida pela torre se compara com a pressão exercida pelo protótipo? Ou seja, qual é a razão entre as pressões P(torre)/P(modelo)?",
+  "alternativas": [
+   "10⁰",
+   "10¹",
+   "10²",
+   "10⁴",
+   "10⁶"
+  ],
+  "correta": 2,
+  "explicacao": "Pressão = peso ÷ área. Na escala 1:100, o volume (e o peso) da torre real é 100³ vezes maior, e a área da base é 100² vezes maior. A razão das pressões é 100³ ÷ 100² = 100 = 10²."
+ },
+ {
+  "id": "of-2020-134",
+  "tema": "fis-fluidos",
+  "oficial": {
+   "ano": 2020,
+   "numero": 134,
+   "caderno": "azul"
+  },
+  "texto": "As moedas despertam o interesse de colecionadores, numismatas e investidores há bastante tempo. Uma moeda de 100% cobre, circulante no período do Brasil Colônia, pode ser bastante valiosa. O elevado valor gera a necessidade de realização de testes que validem a procedência da moeda, bem como a veracidade de sua composição. Sabendo que a densidade do cobre metálico é próxima de 9 g cm⁻³, um investidor negocia a aquisição de um lote de quatro moedas A, B, C e D fabricadas supostamente de 100% cobre e massas 26 g, 27 g, 10 g e 36 g, respectivamente. Com o objetivo de testar a densidade das moedas, foi realizado um procedimento em que elas foram sequencialmente inseridas em uma proveta contendo 5 mL de água, conforme esquematizado.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-134.png",
+   "descricao": "Gráfico do volume de água, em mL, em cinco provetas. Só água: 5. Com a moeda A: 7. Com A e B: 10. Com A, B e C: 12. Com A, B, C e D: 16."
+  },
+  "enunciado": "Com base nos dados obtidos, o investidor adquiriu as moedas",
+  "alternativas": [
+   "A e B.",
+   "A e C.",
+   "B e C.",
+   "B e D.",
+   "C e D."
+  ],
+  "correta": 3,
+  "explicacao": "Densidade = massa ÷ volume. O volume de cada moeda é quanto a água subiu.\nA: 7 − 5 = 2 mL, 26/2 = 13. B: 10 − 7 = 3 mL, 27/3 = 9. C: 12 − 10 = 2 mL, 10/2 = 5. D: 16 − 12 = 4 mL, 36/4 = 9.\nSó B e D têm 9 g/cm³, a densidade do cobre."
+ },
+ {
+  "id": "of-2022-93",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2022,
+   "numero": 93,
+   "caderno": "azul"
+  },
+  "texto": "Em 2017, foi inaugurado, no estado da Bahia, o Parque Solar Lapa, composto por duas usinas (Bom Jesus da Lapa e Lapa) e capaz de gerar cerca de 300 GWh de energia por ano. Considere que cada usina apresente potência igual a 75 MW, com o parque totalizando uma potência instalada de 150 MW. Considere ainda que a irradiância solar média é de 1 500 W/m² e que a eficiência dos painéis é de 20%.",
+  "fonte": "Parque Solar Lapa entra em operação. Disponível em: www.canalbioenergia.com.br. Acesso em: 9 jun. 2022 (adaptado).",
+  "enunciado": "Nessas condições, a área total dos painéis solares que compõem o Parque Solar Lapa é mais próxima de:",
+  "alternativas": [
+   "1 000 000 m²",
+   "500 000 m²",
+   "250 000 m²",
+   "100 000 m²",
+   "20 000 m²"
+  ],
+  "correta": 1,
+  "explicacao": "De cada 1 500 W que chegam em 1 m², os painéis aproveitam 20%: 300 W.\nA potência total é 150 MW = 150 000 000 W. Área = 150 000 000 ÷ 300 = 500 000 m²."
+ },
+ {
+  "id": "of-2022-116",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2022,
+   "numero": 116,
+   "caderno": "azul"
+  },
+  "texto": "O manual de uma ducha elétrica informa que seus três níveis de aquecimento (morno, quente e superquente) apresentam as seguintes variações de temperatura da água em função de sua vazão:\n• Vazão de 3 L/min: morno 10 °C, quente 20 °C, superquente 30 °C\n• Vazão de 6 L/min: morno 5 °C, quente 10 °C, superquente 15 °C\nUtiliza-se um disjuntor para proteger o circuito dessa ducha contra sobrecargas elétricas em qualquer nível de aquecimento. Por padrão, o disjuntor é especificado pela corrente nominal igual ao múltiplo de 5 A imediatamente superior à corrente máxima do circuito. Considere que a ducha deve ser ligada em 220 V e que toda a energia é dissipada através da resistência do chuveiro e convertida em energia térmica transferida para a água, que apresenta calor específico de 4,2 J/(g °C) e densidade de 1 000 g/L.",
+  "enunciado": "O disjuntor adequado para a proteção dessa ducha é especificado por:",
+  "alternativas": [
+   "60 A",
+   "30 A",
+   "20 A",
+   "10 A",
+   "5 A"
+  ],
+  "correta": 1,
+  "explicacao": "O pior caso é o superquente. Em 1 minuto passam 3 L = 3 000 g de água, que esquentam 30 °C: Q = 3 000 × 4,2 × 30 = 378 000 J.\nPotência = 378 000 ÷ 60 s = 6 300 W. Corrente = P ÷ V = 6 300 ÷ 220 ≈ 28,6 A.\nO múltiplo de 5 logo acima é 30 A."
+ },
+ {
+  "id": "of-2022-119",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2022,
+   "numero": 119,
+   "caderno": "azul"
+  },
+  "texto": "Uma lanterna funciona com três pilhas de resistência interna igual a 0,5 Ω cada, ligadas em série. Quando posicionadas corretamente, devem acender a lâmpada incandescente de especificações 4,5 W e 4,5 V. Cada pilha na posição correta gera uma f.e.m. (força eletromotriz) de 1,5 V. Uma pessoa, ao trocar as pilhas da lanterna, comete o equívoco de inverter a posição de uma das pilhas. Considere que as pilhas mantêm contato independentemente da posição.",
+  "enunciado": "Com esse equívoco, qual é a intensidade de corrente que passa pela lâmpada ao se ligar a lanterna?",
+  "alternativas": [
+   "0,25 A",
+   "0,33 A",
+   "0,75 A",
+   "1,00 A",
+   "1,33 A"
+  ],
+  "correta": 0,
+  "explicacao": "Lâmpada: i = P/V = 4,5/4,5 = 1 A, então R = 4,5 Ω.\nUma pilha invertida desconta a tensão de outra: 1,5 + 1,5 − 1,5 = 1,5 V. As três resistências internas continuam no caminho: 3 × 0,5 = 1,5 Ω.\nCorrente = 1,5 ÷ (4,5 + 1,5) = 0,25 A."
+ },
+ {
+  "id": "of-2022-128",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2022,
+   "numero": 128,
+   "caderno": "azul"
+  },
+  "texto": "A fim de classificar as melhores rotas em um aplicativo de trânsito, um pesquisador propõe um modelo com base em circuitos elétricos. Nesse modelo, a corrente representa o número de carros que passam por um ponto da pista no intervalo de 1 s. A diferença de potencial (d.d.p.) corresponde à quantidade de energia por carro necessária para o deslocamento de 1 m. De forma análoga à lei de Ohm, cada via é classificada pela sua resistência, sendo a de maior resistência a mais congestionada. O aplicativo mostra as rotas em ordem crescente, ou seja, da rota de menor para a de maior resistência.\nComo teste para o sistema, são utilizadas três possíveis vias para uma viagem de A até B, com os valores de d.d.p. e corrente conforme a tabela.\n• Rota 1: d.d.p. de 510 J/(carro · m) e corrente de 4 carros/s\n• Rota 2: d.d.p. de 608 J/(carro · m) e corrente de 4 carros/s\n• Rota 3: d.d.p. de 575 J/(carro · m) e corrente de 3 carros/s",
+  "enunciado": "Nesse teste, a ordenação das rotas indicadas pelo aplicativo será:",
+  "alternativas": [
+   "1, 2, 3.",
+   "1, 3, 2.",
+   "2, 1, 3.",
+   "3, 1, 2.",
+   "3, 2, 1."
+  ],
+  "correta": 0,
+  "explicacao": "Pela lei de Ohm, R = ddp ÷ corrente. Rota 1: 510/4 = 127,5. Rota 2: 608/4 = 152. Rota 3: 575/3 ≈ 191,7. Da menor para a maior: 1, 2, 3."
+ },
+ {
+  "id": "of-2020-98",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2020,
+   "numero": 98,
+   "caderno": "azul"
+  },
+  "texto": "Em uma usina geradora de energia elétrica, seja através de uma queda-d’água ou através de vapor sob pressão, as pás do gerador são postas a girar. O movimento relativo de um ímã em relação a um conjunto de bobinas produz um fluxo magnético variável através delas, gerando uma diferença de potencial em seus terminais. Durante o funcionamento de um dos geradores, o operador da usina percebeu que houve um aumento inesperado da diferença de potencial elétrico nos terminais das bobinas.",
+  "enunciado": "Nessa situação, o aumento do módulo da diferença de potencial obtida nos terminais das bobinas resulta do aumento do(a)",
+  "alternativas": [
+   "intervalo de tempo em que as bobinas ficam imersas no campo magnético externo, por meio de uma diminuição de velocidade no eixo de rotação do gerador.",
+   "fluxo magnético através das bobinas, por meio de um aumento em sua área interna exposta ao campo magnético aplicado.",
+   "intensidade do campo magnético no qual as bobinas estão imersas, por meio de aplicação de campos magnéticos mais intensos.",
+   "rapidez com que o fluxo magnético varia através das bobinas, por meio de um aumento em sua velocidade angular.",
+   "resistência interna do condutor que constitui as bobinas, por meio de um aumento na espessura dos terminais."
+  ],
+  "correta": 3,
+  "explicacao": "A tensão do gerador depende de quão rápido o fluxo magnético muda (lei de Faraday). Se as pás giram mais depressa, o fluxo varia mais rápido e a tensão sobe. O ímã e as bobinas não mudaram de tamanho durante o funcionamento."
+ },
+ {
+  "id": "of-2020-116",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2020,
+   "numero": 116,
+   "caderno": "azul"
+  },
+  "texto": "Um estudante tem uma fonte de tensão com corrente contínua que opera em tensão fixa de 12 V. Como precisa alimentar equipamentos que operam em tensões menores, ele emprega quatro resistores de 100 Ω para construir um divisor de tensão. Obtém-se este divisor associando os resistores, como exibido na figura. Os aparelhos podem ser ligados entre os pontos A, B, C, D e E, dependendo da tensão especificada. Ele tem um equipamento que opera em 9,0 V com uma resistência interna de 10 kΩ.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-116.png",
+   "descricao": "Circuito: uma fonte de 12 V ligada a quatro resistores de 100 Ω em série. Os pontos A, B, C, D e E ficam nas pontas e entre os resistores: A, resistor, B, resistor, C, resistor, D, resistor, E."
+  },
+  "enunciado": "Entre quais pontos do divisor de tensão esse equipamento deve ser ligado para funcionar corretamente e qual será o valor da intensidade da corrente nele estabelecida?",
+  "alternativas": [
+   "Entre A e C; 30 mA.",
+   "Entre B e E; 30 mA.",
+   "Entre A e D; 1,2 mA.",
+   "Entre B e E; 0,9 mA.",
+   "Entre A e E; 0,9 mA."
+  ],
+  "correta": 3,
+  "explicacao": "Os quatro resistores iguais dividem os 12 V: 3 V em cada um. Para ter 9 V é preciso pegar três seguidos: de A até D ou de B até E.\nCorrente no aparelho: i = V/R = 9 ÷ 10 000 = 0,0009 A = 0,9 mA. Só a alternativa D junta os dois."
+ },
+ {
+  "id": "of-2020-133",
+  "tema": "fis-eletricidade",
+  "oficial": {
+   "ano": 2020,
+   "numero": 133,
+   "caderno": "azul"
+  },
+  "texto": "Há muitos mitos em relação a como se proteger de raios, cobrir espelhos e não pegar em facas, garfos e outros objetos metálicos, por exemplo. Mas, de fato, se houver uma tempestade com raios, alguns cuidados são importantes, como evitar ambientes abertos. Um bom abrigo para proteção é o interior de um automóvel, desde que este não seja conversível.",
+  "fonte": "OLIVEIRA, A. Raios nas tempestades de verão. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 10 dez. 2014 (adaptado).",
+  "enunciado": "Qual o motivo físico da proteção fornecida pelos automóveis, conforme citado no texto?",
+  "alternativas": [
+   "Isolamento elétrico dos pneus.",
+   "Efeito de para-raios da antena.",
+   "Blindagem pela carcaça metálica.",
+   "Escoamento da água pela lataria.",
+   "Aterramento pelo fio terra da bateria."
+  ],
+  "correta": 2,
+  "explicacao": "A carcaça de metal faz a carga elétrica do raio correr por fora, e o campo elétrico lá dentro fica zero. É a gaiola de Faraday, ou blindagem. Os pneus não protegem: o raio já atravessou quilômetros de ar, que também é isolante."
+ },
+ {
+  "id": "of-2020-111",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2020,
+   "numero": 111,
+   "caderno": "azul"
+  },
+  "texto": "Os fones de ouvido tradicionais transmitem a música diretamente para os nossos ouvidos. Já os modelos dotados de tecnologia redutora de ruído — Cancelamento de Ruído (CR) — além de transmitirem música, também reduzem todo ruído inconsistente à nossa volta, como o barulho de turbinas de avião e aspiradores de pó. Os fones de ouvido CR não reduzem realmente barulhos irregulares como discursos e choros de bebês. Mesmo assim, a supressão do ronco das turbinas do avião contribui para reduzir a “fadiga de ruído”, um cansaço persistente provocado pela exposição a um barulho alto por horas a fio. Esses aparelhos também permitem que nós ouçamos músicas ou assistamos a vídeos no trem ou no avião a um volume muito menor (e mais seguro).",
+  "fonte": "Disponível em: http://tecnologia.uol.com.br. Acesso em: 21 abr. 2015 (adaptado).",
+  "enunciado": "A tecnologia redutora de ruído CR utilizada na produção de fones de ouvido baseia-se em qual fenômeno ondulatório?",
+  "alternativas": [
+   "Absorção.",
+   "Interferência.",
+   "Polarização.",
+   "Reflexão.",
+   "Difração."
+  ],
+  "correta": 1,
+  "explicacao": "O fone cria uma onda igual ao ruído, mas invertida. Quando as duas se encontram, o alto de uma cai no baixo da outra e elas se anulam: interferência destrutiva. Só funciona bem com ruído constante, como o da turbina."
+ },
+ {
+  "id": "of-2020-114",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2020,
+   "numero": 114,
+   "caderno": "azul"
+  },
+  "texto": "Dois engenheiros estão verificando se uma cavidade perfurada no solo está de acordo com o planejamento de uma obra, cuja profundidade requerida é de 30 m. O teste é feito por um dispositivo denominado oscilador de áudio de frequência variável, que permite relacionar a profundidade com os valores da frequência de duas ressonâncias consecutivas, assim como em um tubo sonoro fechado. A menor frequência de ressonância que o aparelho mediu foi 135 Hz. Considere que a velocidade do som dentro da cavidade perfurada é de 360 m s⁻¹.",
+  "enunciado": "Se a profundidade estiver de acordo com o projeto, qual será o valor da próxima frequência de ressonância que será medida?",
+  "alternativas": [
+   "137 Hz.",
+   "138 Hz.",
+   "141 Hz.",
+   "144 Hz.",
+   "159 Hz."
+  ],
+  "correta": 2,
+  "explicacao": "Um tubo fechado ressoa em frequências separadas por v/(2L) = 360 ÷ 60 = 6 Hz. A seguinte a 135 Hz é 135 + 6 = 141 Hz."
+ },
+ {
+  "id": "of-2022-134",
+  "tema": "fis-ondas",
+  "oficial": {
+   "ano": 2022,
+   "numero": 134,
+   "caderno": "azul"
+  },
+  "texto": "O sinal sonoro oriundo da queda de um grande bloco de gelo de uma geleira é detectado por dois dispositivos situados em um barco, sendo que o detector A está imerso em água e o B, na proa da embarcação. Sabe-se que a velocidade do som na água é de 1 540 m/s e no ar é de 340 m/s.\nOs gráficos indicam, em tempo real, o sinal sonoro detectado pelos dois dispositivos, os quais foram ligados simultaneamente em um instante anterior à queda do bloco de gelo. Ao comparar pontos correspondentes desse sinal em cada dispositivo, é possível obter informações sobre a onda sonora.",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-134.png",
+   "descricao": "Em cima: barco e geleira separados pela distância L; o detector A está na água e o B, na proa. Embaixo: dois gráficos do sinal pelo tempo, em segundos. O mesmo desenho de onda aparece em volta de 220 s no detector A e em volta de 232 s no detector B."
+  },
+  "enunciado": "A distância L, em metro, entre o barco e a geleira é mais próxima de",
+  "alternativas": [
+   "339 000.",
+   "78 900.",
+   "14 400.",
+   "5 240.",
+   "100."
+  ],
+  "correta": 3,
+  "explicacao": "O mesmo ponto do sinal aparece 12 s depois no detector B (ar) do que no A (água): 232 − 220.\nTempo no ar − tempo na água = 12: L/340 − L/1 540 = 12.\nL × (1 540 − 340)/(340 × 1 540) = 12, então L = 12 × 523 600 ÷ 1 200 ≈ 5 240 m."
+ },
+ {
+  "id": "of-2020-105",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 105,
+   "caderno": "azul"
+  },
+  "texto": "Os manuais de refrigerador apresentam a recomendação de que o equipamento não deve ser instalado próximo a fontes de calor, como fogão e aquecedores, ou em local onde incida diretamente a luz do sol. A instalação em local inadequado prejudica o funcionamento do refrigerador e aumenta o consumo de energia.",
+  "enunciado": "O não atendimento dessa recomendação resulta em aumento do consumo de energia porque",
+  "alternativas": [
+   "o fluxo de calor por condução no condensador sofre considerável redução.",
+   "a temperatura da substância refrigerante no condensador diminui mais rapidamente.",
+   "o fluxo de calor promove significativa elevação da temperatura no interior do refrigerador.",
+   "a liquefação da substância refrigerante no condensador exige mais trabalho do compressor.",
+   "as correntes de convecção nas proximidades do condensador ocorrem com maior dificuldade."
+  ],
+  "correta": 3,
+  "explicacao": "Atrás da geladeira fica o condensador, que joga o calor para fora. Se o ar em volta está quente, é mais difícil soltar esse calor e o gás demora a virar líquido. O motor (compressor) precisa trabalhar mais e gasta mais energia."
+ },
+ {
+  "id": "of-2020-109",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 109,
+   "caderno": "azul"
+  },
+  "texto": "As panelas de pressão reduzem o tempo de cozimento dos alimentos por elevar a temperatura de ebulição da água. Os usuários conhecedores do utensílio normalmente abaixam a intensidade do fogo em panelas de pressão após estas iniciarem a saída dos vapores.",
+  "enunciado": "Ao abaixar o fogo, reduz-se a chama, pois assim evita-se o(a)",
+  "alternativas": [
+   "aumento da pressão interna e os riscos de explosão.",
+   "dilatação da panela e a desconexão com sua tampa.",
+   "perda da qualidade nutritiva do alimento.",
+   "deformação da borracha de vedação.",
+   "consumo de gás desnecessário."
+  ],
+  "correta": 4,
+  "explicacao": "Quando a panela já solta vapor, a água está fervendo na temperatura máxima daquela pressão. Fogo alto não esquenta mais: só evapora água mais rápido. Abaixar economiza gás sem demorar mais."
+ },
+ {
+  "id": "of-2020-128",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 128,
+   "caderno": "azul"
+  },
+  "texto": "Mesmo para peixes de aquário, como o peixe arco-íris, a temperatura da água fora da faixa ideal (26 °C a 28 °C), bem como sua variação brusca, pode afetar a saúde do animal. Para manter a temperatura da água dentro do aquário na média desejada, utilizam-se dispositivos de aquecimento com termostato. Por exemplo, para um aquário de 50 L, pode-se utilizar um sistema de aquecimento de 50 W otimizado para suprir sua taxa de resfriamento. Essa taxa pode ser considerada praticamente constante, já que a temperatura externa ao aquário é mantida pelas estufas. Utilize para a água o calor específico 4,0 kJ kg⁻¹ K⁻¹ e a densidade 1 kg L⁻¹.",
+  "enunciado": "Se o sistema de aquecimento for desligado por 1 h, qual o valor mais próximo para a redução da temperatura da água do aquário?",
+  "alternativas": [
+   "4,0 °C",
+   "3,6 °C",
+   "0,9 °C",
+   "0,6 °C",
+   "0,3 °C"
+  ],
+  "correta": 2,
+  "explicacao": "O aquecedor de 50 W repõe o calor que o aquário perde. Em 1 h, a perda é 50 × 3 600 s = 180 000 J = 180 kJ.\nQ = m·c·ΔT: 180 = 50 × 4 × ΔT, então ΔT = 0,9 °C."
+ },
+ {
+  "id": "of-2022-115",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2022,
+   "numero": 115,
+   "caderno": "azul"
+  },
+  "texto": "A variação da incidência de radiação solar sobre a superfície da Terra resulta em uma variação de temperatura ao longo de um dia denominada amplitude térmica. Edificações e pavimentações realizadas nas áreas urbanas contribuem para alterar as amplitudes térmicas dessas regiões, em comparação com regiões que mantêm suas características naturais, com presença de vegetação e água, já que o calor específico do concreto é inferior ao da água. Assim, parte da avaliação do impacto ambiental que a presença de concreto proporciona às áreas urbanas consiste em considerar a substituição da área concretada por um mesmo volume de água e comparar as variações de temperatura devido à absorção da radiação solar nas duas situações (concretada e alagada). Desprezando os efeitos da evaporação e considerando que toda a radiação é absorvida, essa avaliação pode ser realizada com os seguintes dados:\n• Água: densidade de 1 000 kg/m³ e calor específico de 4,2 J/(g °C)\n• Concreto: densidade de 2 500 kg/m³ e calor específico de 0,8 J/(g °C)",
+  "fonte": "ROMERO, M. A. B. et al. Mudanças climáticas e ilhas de calor urbanas. Brasília: UnB; ETB, 2019 (adaptado).",
+  "enunciado": "A razão entre as variações de temperatura nas áreas concretada e alagada é mais próxima de",
+  "alternativas": [
+   "1,0.",
+   "2,1.",
+   "2,5.",
+   "5,3.",
+   "13,1."
+  ],
+  "correta": 1,
+  "explicacao": "Mesmo volume e mesma energia: ΔT é menor onde densidade × calor específico é maior.\nÁgua: 1 000 × 4,2 = 4 200. Concreto: 2 500 × 0,8 = 2 000.\nRazão = 4 200 ÷ 2 000 = 2,1: o concreto esquenta 2,1 vezes mais."
+ },
+ {
+  "id": "of-2020-130",
+  "tema": "fis-energia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 130,
+   "caderno": "azul"
+  },
+  "texto": "Herschel, em 1880, começou a escrever sobre a condensação da luz solar no foco de uma lente e queria verificar de que maneira os raios coloridos contribuem para o aquecimento. Para isso, ele projetou sobre um anteparo o espectro solar obtido com um prisma, colocou termômetros nas diversas faixas de cores e verificou nos dados obtidos que um dos termômetros iluminados indicou um aumento de temperatura maior para uma determinada faixa de frequências.\nPara verificar a hipótese de Herschel, um estudante montou o dispositivo apresentado na figura. Nesse aparato, cinco recipientes contendo água, à mesma temperatura inicial, e separados por um material isolante térmico e refletor são posicionados lado a lado (A, B, C, D e E) no interior de uma caixa de material isolante térmico e opaco. A luz solar, ao entrar na caixa, atravessa o prisma e incide sobre os recipientes. O estudante aguarda até que ocorra o aumento da temperatura e a afere em cada recipiente.",
+  "fonte": "SAYURI, M.; GASPAR, M. B. Infravermelho na sala de aula. Disponível em: www.cienciamao.usp.br. Acesso em: 15 ago. 2016 (adaptado).",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-130.png",
+   "descricao": "Caixa fechada com um prisma no alto. A luz do sol entra, é decomposta e cai sobre cinco recipientes em fila: A, B, C, D e E. O espectro visível, do vermelho ao violeta, cobre os recipientes de B a E. O recipiente A fica do lado de fora do vermelho."
+  },
+  "enunciado": "Em qual dos recipientes a água terá maior temperatura ao final do experimento?",
+  "alternativas": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "correta": 0,
+  "explicacao": "O prisma espalha as cores. Herschel descobriu que o termômetro posto logo depois do vermelho, onde não se vê luz, era o que mais esquentava: ali chega o infravermelho. Na figura, esse lugar é o recipiente A."
+ },
+ {
+  "id": "of-2022-108",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2022,
+   "numero": 108,
+   "caderno": "azul"
+  },
+  "texto": "O ácido tartárico é o principal ácido do vinho e está diretamente relacionado com sua qualidade. Na avaliação de um vinho branco em produção, uma analista neutralizou uma alíquota de 25,0 mL do vinho com NaOH a 0,10 mol L⁻¹, consumindo um volume igual a 8,0 mL dessa base. A reação para esse processo de titulação é representada pela equação química da figura.",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-108.png",
+   "descricao": "Equação química: 1 ácido tartárico (massa molar 150 g/mol) + 2 NaOH formam 1 tartarato de sódio + 2 H₂O."
+  },
+  "enunciado": "A concentração de ácido tartárico no vinho analisado é mais próxima de:",
+  "alternativas": [
+   "1,8 g L⁻¹",
+   "2,4 g L⁻¹",
+   "3,6 g L⁻¹",
+   "4,8 g L⁻¹",
+   "9,6 g L⁻¹"
+  ],
+  "correta": 1,
+  "explicacao": "Mols de NaOH: 0,10 mol/L × 0,008 L = 0,0008 mol. A equação diz 2 NaOH para 1 ácido: 0,0004 mol de ácido.\nMassa: 0,0004 × 150 = 0,06 g. Isso estava em 25 mL = 0,025 L: 0,06 ÷ 0,025 = 2,4 g/L."
+ },
+ {
+  "id": "of-2020-96",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2020,
+   "numero": 96,
+   "caderno": "azul"
+  },
+  "texto": "A sacarase (ou invertase) é uma enzima que atua no intestino humano hidrolisando o dissacarídeo sacarose nos monossacarídeos glicose e frutose. Em um estudo cinético da reação de hidrólise da sacarose (C₁₂H₂₂O₁₁), foram dissolvidos 171 g de sacarose em 500 mL de água. Observou-se que, a cada 100 minutos de reação, a concentração de sacarose foi reduzida à metade, qualquer que fosse o momento escolhido como tempo inicial. As massas molares dos elementos H, C e O são iguais a 1, 12 e 16 g mol⁻¹, respectivamente.",
+  "enunciado": "Qual é a concentração de sacarose depois de 400 minutos do início da reação de hidrólise?",
+  "alternativas": [
+   "2,50 × 10⁻³ mol L⁻¹",
+   "6,25 × 10⁻² mol L⁻¹",
+   "1,25 × 10⁻¹ mol L⁻¹",
+   "2,50 × 10⁻¹ mol L⁻¹",
+   "4,27 × 10⁻¹ mol L⁻¹"
+  ],
+  "correta": 1,
+  "explicacao": "Massa molar da sacarose: 12×12 + 22×1 + 11×16 = 342 g/mol. Então 171 g = 0,5 mol em 0,5 L: 1 mol/L.\n400 minutos são 4 vezes 100: a concentração cai à metade 4 vezes. 1 → 0,5 → 0,25 → 0,125 → 0,0625 = 6,25 × 10⁻² mol/L."
+ },
+ {
+  "id": "of-2020-120",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2020,
+   "numero": 120,
+   "caderno": "azul"
+  },
+  "texto": "O crescimento da frota de veículos em circulação no mundo tem levado à busca e desenvolvimento de tecnologias que permitam minimizar emissões de poluentes atmosféricos. O uso de veículos elétricos é uma das propostas mais propagandeadas por serem de emissão zero. Podemos comparar a emissão de carbono na forma de CO₂ (massa molar igual a 44 g mol⁻¹) para os dois tipos de carros (a combustão e elétrico). Considere que os veículos tradicionais a combustão, movidos a etanol (massa molar igual a 46 g mol⁻¹), emitem uma média de 2,6 mol de CO₂ por quilômetro rodado, e os elétricos emitem o equivalente a 0,45 mol de CO₂ por quilômetro rodado (considerando as emissões na geração e transmissão da eletricidade). A reação de combustão do etanol pode ser representada pela equação química:\nC₂H₅OH (l) + 3 O₂ (g) → 2 CO₂ (g) + 3 H₂O (g)\nForam analisadas as emissões de CO₂ envolvidas em dois veículos, um movido a etanol e outro elétrico, em um mesmo trajeto de 1 000 km.",
+  "fonte": "CHIARADIA, C. A. Estudo da viabilidade da implantação de frotas de veículos elétricos e híbridos elétricos no atual cenário econômico, político, energético e ambiental brasileiro. Guaratinguetá: Unesp, 2015 (adaptado).",
+  "enunciado": "A quantidade equivalente de etanol economizada, em quilograma, com o uso do veículo elétrico nesse trajeto, é mais próxima de",
+  "alternativas": [
+   "50.",
+   "60.",
+   "95.",
+   "99.",
+   "120."
+  ],
+  "correta": 0,
+  "explicacao": "Diferença por km: 2,6 − 0,45 = 2,15 mol de CO₂. Em 1 000 km: 2 150 mol.\nCada mol de etanol gera 2 de CO₂: 2 150 ÷ 2 = 1 075 mol de etanol.\nMassa: 1 075 × 46 ≈ 49 450 g ≈ 50 kg."
+ },
+ {
+  "id": "of-2022-109",
+  "tema": "qui-contas",
+  "oficial": {
+   "ano": 2022,
+   "numero": 109,
+   "caderno": "azul"
+  },
+  "texto": "O elemento iodo (I) tem função biológica e é acumulado na tireoide. Nos acidentes nucleares de Chernobyl e Fukushima, ocorreu a liberação para a atmosfera do radioisótopo ¹³¹I, responsável por enfermidades nas pessoas que foram expostas a ele. O decaimento de uma massa de 12 microgramas do isótopo ¹³¹I foi monitorado por 14 dias, conforme o quadro.\n• Dia 0: 12,0 µg\n• Dia 2: 10,1 µg\n• Dia 4: 8,5 µg\n• Dia 5: 7,8 µg\n• Dia 6: 7,2 µg\n• Dia 8: 6,0 µg\n• Dia 14: 3,6 µg",
+  "enunciado": "Após o período de 40 dias, a massa residual desse isótopo é mais próxima de",
+  "alternativas": [
+   "2,4 µg.",
+   "1,5 µg.",
+   "0,8 µg.",
+   "0,4 µg.",
+   "0,2 µg."
+  ],
+  "correta": 3,
+  "explicacao": "No quadro, 12,0 vira 6,0 em 8 dias: a meia-vida é 8 dias.\n40 ÷ 8 = 5 meias-vidas. 12 → 6 → 3 → 1,5 → 0,75 → 0,375, perto de 0,4 µg."
+ },
+ {
+  "id": "of-2022-126",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2022,
+   "numero": 126,
+   "caderno": "azul"
+  },
+  "texto": "A água bruta coletada de mananciais apresenta alto índice de sólidos suspensos, o que a deixa com um aspecto turvo. Para se obter uma água límpida e potável, ela deve passar por um processo de purificação numa estação de tratamento de água. Nesse processo, as principais etapas são, nesta ordem: coagulação, decantação, filtração, desinfecção e fluoretação.",
+  "enunciado": "Qual é a etapa de retirada de grande parte desses sólidos?",
+  "alternativas": [
+   "Coagulação.",
+   "Decantação.",
+   "Filtração.",
+   "Desinfecção.",
+   "Fluoretação."
+  ],
+  "correta": 1,
+  "explicacao": "Na coagulação os sólidos pequenos se juntam em flocos pesados. Na decantação esses flocos descem para o fundo e saem: é aí que a maior parte é retirada. O filtro só pega o que sobrou."
+ },
+ {
+  "id": "of-2022-97",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2022,
+   "numero": 97,
+   "caderno": "azul"
+  },
+  "texto": "O urânio é empregado como fonte de energia em reatores nucleares. Para tanto, o seu mineral deve ser refinado, convertido a hexafluoreto de urânio e posteriormente enriquecido, para aumentar de 0,7% a 3% a abundância de um isótopo específico — o urânio-235. Uma das formas de enriquecimento utiliza a pequena diferença de massa entre os hexafluoretos de urânio-235 e de urânio-238 para separá-los por efusão, precedida pela vaporização. Esses vapores devem efundir repetidamente milhares de vezes através de barreiras porosas formadas por telas com grande número de pequenos orifícios. No entanto, devido à complexidade e à grande quantidade de energia envolvida, cientistas e engenheiros continuam a pesquisar procedimentos alternativos de enriquecimento.",
+  "fonte": "ATKINS, P.; JONES, L. Princípios de química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman, 2006 (adaptado).",
+  "enunciado": "Considerando a diferença de massa mencionada entre os dois isótopos, que tipo de procedimento alternativo ao da efusão pode ser empregado para tal finalidade?",
+  "alternativas": [
+   "Peneiração.",
+   "Centrifugação.",
+   "Extração por solvente.",
+   "Destilação fracionada.",
+   "Separação magnética."
+  ],
+  "correta": 1,
+  "explicacao": "As duas substâncias são iguais na química e só diferem um pouco na massa. A centrífuga gira muito rápido e empurra mais para fora as moléculas mais pesadas. É assim que se enriquece urânio hoje."
+ },
+ {
+  "id": "of-2020-122",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 122,
+   "caderno": "azul"
+  },
+  "texto": "O exame parasitológico de fezes é utilizado para detectar ovos de parasitos. Um dos métodos utilizados, denominado de centrífugo-flutuação, considera a densidade dos ovos em relação a uma solução de densidade 1,15 g mL⁻¹. Assim, ovos que flutuam na superfície dessa solução são detectados. Os dados de densidade dos ovos de alguns parasitos estão apresentados na tabela.\n• Ancylostoma: 1,06 g mL⁻¹\n• Ascaris lumbricoides: 1,11 g mL⁻¹\n• Ascaris suum: 1,13 g mL⁻¹\n• Schistosoma mansoni: 1,18 g mL⁻¹\n• Taenia saginata: 1,30 g mL⁻¹",
+  "fonte": "ZERBINI, A. M. Identificação e análise de viabilidade de ovos de helmintos em um sistema de tratamento de esgotos domésticos constituídos de reatores anaeróbios e rampas de escoamento superficial. Belo Horizonte: Prosab, 2001 (adaptado).",
+  "enunciado": "Considerando-se a densidade dos ovos e da solução, ovos de quais parasitos podem ser detectados por esse método?",
+  "alternativas": [
+   "A. lumbricoides, A. suum e S. mansoni.",
+   "S. mansoni, T. saginata e Ancylostoma.",
+   "Ancylostoma, A. lumbricoides e A. suum.",
+   "T. saginata, S. mansoni e A. lumbricoides.",
+   "A. lumbricoides, A. suum e T. saginata."
+  ],
+  "correta": 2,
+  "explicacao": "Flutua o que é menos denso que a solução de 1,15 g/mL. Abaixo disso estão Ancylostoma (1,06), A. lumbricoides (1,11) e A. suum (1,13). Os outros dois são mais densos e afundam."
+ },
+ {
+  "id": "of-2020-123",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 123,
+   "caderno": "azul"
+  },
+  "texto": "Em seu laboratório, um técnico em química foi incumbido de tratar um resíduo, evitando seu descarte direto no meio ambiente. Ao encontrar o frasco, observou a seguinte informação: “Resíduo: mistura de acetato de etila e água”. Considere os dados do acetato de etila:\n• Baixa solubilidade em água;\n• Massa específica = 0,9 g cm⁻³;\n• Temperatura de fusão = −83 °C;\n• Pressão de vapor maior que a da água.",
+  "enunciado": "A fim de tratar o resíduo, recuperando o acetato de etila, o técnico deve",
+  "alternativas": [
+   "evaporar o acetato de etila sem alterar o conteúdo de água.",
+   "filtrar a mistura utilizando um funil comum e um papel de filtro.",
+   "realizar uma destilação simples para separar a água do acetato de etila.",
+   "proceder a uma centrifugação da mistura para remover o acetato de etila.",
+   "decantar a mistura separando os dois componentes em um funil adequado."
+  ],
+  "correta": 4,
+  "explicacao": "O acetato de etila quase não se dissolve na água e é menos denso (0,9): forma uma camada por cima. Dois líquidos que não se misturam se separam por decantação, no funil de decantação (ou de bromo): abre-se a torneira e a camada de baixo sai primeiro."
+ },
+ {
+  "id": "of-2020-102",
+  "tema": "qui-materia",
+  "oficial": {
+   "ano": 2020,
+   "numero": 102,
+   "caderno": "azul"
+  },
+  "texto": "A obtenção de óleos vegetais, de maneira geral, passa pelas etapas descritas no quadro.\nPreparação da matéria-prima:\n• Seleção dos grãos: separação das sujidades mais grossas\n• Descascamento: separação de polpa e casca\n• Trituração: rompimento dos tecidos e das paredes das células\n• Cozimento: aumento da permeabilidade das membranas celulares\nExtração do óleo bruto:\n• Prensagem: remoção parcial do óleo\n• Extração: obtenção do óleo bruto com hexano\n• Destilação: separação do óleo e do solvente",
+  "enunciado": "Qual das subetapas do processo é realizada em função apenas da polaridade das substâncias?",
+  "alternativas": [
+   "Trituração.",
+   "Cozimento.",
+   "Prensagem.",
+   "Extração.",
+   "Destilação."
+  ],
+  "correta": 3,
+  "explicacao": "O óleo é apolar e o hexano também: apolar dissolve apolar. Na extração, o hexano puxa o óleo que ficou no grão por causa da polaridade. Na destilação, o que separa é a temperatura de ebulição; na prensagem, a força."
+ },
+ {
+  "id": "of-2022-131",
+  "tema": "qui-organica",
+  "oficial": {
+   "ano": 2022,
+   "numero": 131,
+   "caderno": "azul"
+  },
+  "texto": "De modo geral, a palavra “aromático” invoca associações agradáveis, como cheiro de café fresco ou de um pão doce de canela. Associações similares ocorriam no passado da história da química orgânica, quando os compostos ditos “aromáticos” apresentavam um odor agradável e foram isolados de óleos naturais. À medida que as estruturas desses compostos eram elucidadas, foi se descobrindo que vários deles continham uma unidade estrutural específica. Os compostos aromáticos que continham essa unidade estrutural tornaram-se parte de uma grande família, muito mais com base em suas estruturas eletrônicas do que nos seus cheiros, como as substâncias a seguir, encontradas em óleos vegetais.",
+  "fonte": "SOLOMONS, T. W. G.; FRYHLE, C. B. Química orgânica. Rio de Janeiro: LTC, 2009 (adaptado).",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-131.png",
+   "descricao": "Fórmulas de seis substâncias: benzaldeído, salicilato de metila, anetol, vanilina, eugenol e cinamaldeído. Todas têm um hexágono com três ligações duplas alternadas; o que muda são os grupos ligados a ele."
+  },
+  "enunciado": "A característica estrutural dessa família de compostos é a presença de",
+  "alternativas": [
+   "ramificações.",
+   "insaturações.",
+   "anel benzênico.",
+   "átomos de oxigênio.",
+   "carbonos assimétricos."
+  ],
+  "correta": 2,
+  "explicacao": "Olhe as seis figuras: a única parte que aparece em todas é o hexágono com três ligações duplas alternadas, o anel benzênico. Insaturações e oxigênio também existem em outras famílias, por isso não definem os aromáticos."
+ },
+ {
+  "id": "of-2020-100",
+  "tema": "qui-organica",
+  "oficial": {
+   "ano": 2020,
+   "numero": 100,
+   "caderno": "azul"
+  },
+  "texto": "Nos dias atuais, o amplo uso de objetos de plástico gera bastante lixo, que muitas vezes é eliminado pela população por meio da queima. Esse procedimento é prejudicial ao meio ambiente por lançar substâncias poluentes. Para constatar esse problema, um estudante analisou a decomposição térmica do policloreto de vinila (PVC), um tipo de plástico, cuja estrutura é representada na figura. Para realizar esse experimento, o estudante colocou uma amostra de filme de PVC em um tubo de ensaio e o aqueceu, promovendo a decomposição térmica. Houve a liberação majoritária de um gás diatômico heteronuclear que foi recolhido em um recipiente acoplado ao tubo de ensaio. Esse gás, quando borbulhado em solução alcalina diluída contendo indicador ácido-base, alterou a cor da solução. Além disso, em contato com uma solução aquosa de carbonato de sódio (Na₂CO₃), liberou gás carbônico.",
+  "imagem": {
+   "arquivo": "imagens/enem/2020-100.png",
+   "descricao": "Unidade que se repete no PVC: dois carbonos ligados. Um carbono tem dois hidrogênios; o outro tem um hidrogênio e um cloro. Entre colchetes, com n."
+  },
+  "enunciado": "Qual foi o gás liberado majoritariamente na decomposição térmica desse tipo de plástico?",
+  "alternativas": [
+   "H₂",
+   "Cl₂",
+   "CO",
+   "CO₂",
+   "HCl"
+  ],
+  "correta": 4,
+  "explicacao": "O PVC tem carbono, hidrogênio e cloro. “Diatômico heteronuclear” quer dizer dois átomos diferentes: entre as opções, HCl e CO. O PVC não tem oxigênio, então CO não pode ser. E o gás é ácido, porque muda o indicador e solta CO₂ do carbonato: é HCl."
+ },
+ {
+  "id": "of-2022-107",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2022,
+   "numero": 107,
+   "caderno": "azul"
+  },
+  "texto": "A biomassa celulósica pode ser utilizada para a produção de etanol de segunda geração. Entretanto, é necessário que os polissacarídeos sejam convertidos em mono e dissacarídeos, processo que pode ser conduzido em meio ácido, conforme mostra o esquema.",
+  "fonte": "OGEDA, T. L.; PETRI, D. F. S. [...] Química Nova, n. 7, 2010 (adaptado).",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-107.png",
+   "descricao": "Esquema em etapas: um H⁺ se liga ao oxigênio que une dois açúcares; a ligação se quebra e os açúcares se separam; uma molécula de água entra; no fim, o açúcar fica solto e o H⁺ é devolvido."
+  },
+  "enunciado": "Nessa conversão de polissacarídeos, a função do íon H⁺ é",
+  "alternativas": [
+   "dissolver os reagentes.",
+   "deslocar o equilíbrio químico.",
+   "aumentar a velocidade da reação.",
+   "mudar a constante de equilíbrio da reação.",
+   "formar ligações de hidrogênio com o polissacarídeo."
+  ],
+  "correta": 2,
+  "explicacao": "No esquema, o H⁺ entra no começo e reaparece igual no fim: não foi gasto. É o que faz um catalisador, que acelera a reação. Catalisador não desloca o equilíbrio nem muda a constante."
+ },
+ {
+  "id": "of-2022-117",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2022,
+   "numero": 117,
+   "caderno": "azul"
+  },
+  "texto": "Um grupo de alunos realizou um experimento para observar algumas propriedades dos ácidos, adicionando um pedaço de mármore (CaCO₃) a uma solução aquosa de ácido clorídrico (HCl), observando a liberação de um gás e o aumento da temperatura.",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-117.png",
+   "descricao": "Um frasco com ácido e um pedaço de mármore, fechado com rolha. Um tubo leva o gás do frasco para um copo com líquido, onde aparecem bolhas."
+  },
+  "enunciado": "O gás obtido no experimento é o:",
+  "alternativas": [
+   "H₂",
+   "O₂",
+   "CO₂",
+   "CO",
+   "Cl₂"
+  ],
+  "correta": 2,
+  "explicacao": "Ácido com carbonato solta gás carbônico: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. As bolhas são de CO₂. É a mesma reação da chuva ácida que gasta estátuas de mármore. H₂ sairia se fosse ácido com metal."
+ },
+ {
+  "id": "of-2022-113",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2022,
+   "numero": 113,
+   "caderno": "azul"
+  },
+  "texto": "A nanotecnologia é responsável pelo aprimoramento de diversos materiais, incluindo os que são impactados com a presença de poluentes e da umidade na atmosfera, causadores de corrosão. O processo de corrosão é espontâneo e provoca a deterioração de metais como o ferro, que, em presença de oxigênio e água, sofre oxidação, conforme ilustra a equação química:\n4 Fe (s) + 2 H₂O (l) + 3 O₂ (g) → 2 Fe₂O₃ · H₂O (s)\nUma forma de garantir a durabilidade da estrutura metálica e a sua resistência à umidade consiste na deposição de filmes finos nanocerâmicos à base de zircônia (ZrO₂) e alumina (Al₂O₃) sobre a superfície do objeto que se deseja proteger.",
+  "fonte": "CLEMENTE, G. A. B. F. et al. O uso de materiais híbridos ou nanocompósitos como revestimentos anticorrosivos do aço. Química Nova, n. 9, 2021 (adaptado).",
+  "enunciado": "Essa nanotecnologia aplicada na proteção contra a corrosão se baseia no(a)",
+  "alternativas": [
+   "proteção catódica, que utiliza um metal fortemente redutor.",
+   "uso de metais de sacrifício, que se oxidam no lugar do ferro.",
+   "passivação do ferro, que fica revestido pelo seu próprio óxido.",
+   "efeito de barreira, que impede o contato com o agente oxidante.",
+   "galvanização, que usa outros metais de menor potencial de redução."
+  ],
+  "correta": 3,
+  "explicacao": "Para enferrujar, o ferro precisa tocar oxigênio e água. O filme de cerâmica cobre o metal e impede esse contato: é uma barreira, como a tinta. Não há outro metal se gastando no lugar (sacrifício ou galvanização)."
+ },
+ {
+  "id": "of-2020-110",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2020,
+   "numero": 110,
+   "caderno": "azul"
+  },
+  "texto": "A nanotecnologia pode ser caracterizada quando os compostos estão na ordem de milionésimos de milímetros, como na utilização de nanomateriais catalíticos nos processos industriais. O uso desses materiais aumenta a eficiência da produção, consome menos energia e gera menores quantidades de resíduos. O sucesso dessa aplicação tecnológica muitas vezes está relacionado ao aumento da velocidade da reação química envolvida.",
+  "enunciado": "O êxito da aplicação dessa tecnologia é por causa da realização de reações químicas que ocorrem em condições de",
+  "alternativas": [
+   "alta pressão.",
+   "alta temperatura.",
+   "excesso de reagentes.",
+   "maior superfície de contato.",
+   "elevada energia de ativação."
+  ],
+  "correta": 3,
+  "explicacao": "Quanto menor o grão, mais área exposta para reagir. O mesmo catalisador em pedacinhos minúsculos tem muito mais superfície de contato, e a reação fica mais rápida. É por isso que comprimido triturado se dissolve antes do inteiro."
+ },
+ {
+  "id": "of-2020-112",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2020,
+   "numero": 112,
+   "caderno": "azul"
+  },
+  "texto": "Para garantir que produtos eletrônicos estejam armazenados de forma adequada antes da venda, algumas empresas utilizam cartões indicadores de umidade nas embalagens desses produtos. Alguns desses cartões contêm um sal de cobalto que muda de cor em presença de água, de acordo com a equação química:\nCoCl₂ (s) + 6 H₂O (g) ⇌ CoCl₂ · 6 H₂O (s)   ∆H < 0\nO CoCl₂ é azul e o CoCl₂ · 6 H₂O é rosa.",
+  "enunciado": "Como você procederia para reutilizar, num curto intervalo de tempo, um cartão que já estivesse com a coloração rosa?",
+  "alternativas": [
+   "Resfriaria no congelador.",
+   "Borrifaria com spray de água.",
+   "Envolveria com papel alumínio.",
+   "Aqueceria com secador de cabelos.",
+   "Embrulharia em guardanapo de papel."
+  ],
+  "correta": 3,
+  "explicacao": "O cartão rosa está com água. Para voltar ao azul é preciso inverter a reação. ΔH < 0 quer dizer que a ida solta calor; a volta gasta calor. Esquentar com o secador favorece a volta e ainda leva a umidade embora."
+ },
+ {
+  "id": "of-2022-106",
+  "tema": "qui-reacoes",
+  "oficial": {
+   "ano": 2022,
+   "numero": 106,
+   "caderno": "azul"
+  },
+  "texto": "A penicilamina é um medicamento de uso oral utilizado no tratamento de várias doenças. Esse composto é excretado na urina, cujo pH se situa entre 5 e 7. A penicilamina, cuja fórmula estrutural plana está apresentada, possui três grupos funcionais que podem ser ionizados:\n• carboxila: —COOH, cujo pKa é igual a 1,8;\n• amino: —NH₂, que pode ser convertido em amínio (—NH₃⁺, cujo pKa é igual a 7,9);\n• tiol: —SH, cujo pKa é igual a 10,5.\nSabe-se que pKa = −log Ka.",
+  "imagem": {
+   "arquivo": "imagens/enem/2022-106.png",
+   "descricao": "No alto, a penicilamina, com HS, NH₂ e COOH. Depois, cinco estruturas. A: S⁻, NH₂ e COO⁻. B: S⁻, NH₂ e COOH. C: HS, NH₃⁺ e COO⁻. D: S⁻, NH₃⁺ e COOH. E: HS, NH₃⁺ e COOH."
+  },
+  "enunciado": "Qual estrutura derivada da penicilamina é predominantemente encontrada na urina?",
+  "alternativas": [
+   "Estrutura A.",
+   "Estrutura B.",
+   "Estrutura C.",
+   "Estrutura D.",
+   "Estrutura E."
+  ],
+  "correta": 2,
+  "explicacao": "Regra: se o pH está acima do pKa, o grupo perde H⁺; se está abaixo, fica com H⁺. O pH da urina é 5 a 7.\nCarboxila (1,8): perdeu, vira COO⁻. Amino (7,9): guardou, fica NH₃⁺. Tiol (10,5): guardou, fica SH. É a estrutura C."
+ },
+ {
+  "id": "of-2020-103",
+  "tema": "qui-ambiente",
+  "oficial": {
+   "ano": 2020,
+   "numero": 103,
+   "caderno": "azul"
+  },
+  "texto": "O dióxido de carbono passa para o estado sólido (gelo seco) a −78 °C e retorna ao estado gasoso à temperatura ambiente. O gás é facilmente solubilizado em água, capaz de absorver radiação infravermelha da superfície da terra e não conduz eletricidade. Ele é utilizado como matéria-prima para a fotossíntese até o limite de saturação. Após a fixação pelos organismos autotróficos, o gás retorna ao meio ambiente pela respiração aeróbica, fermentação, decomposição ou por resíduos industriais, queima de combustíveis fósseis e queimadas. Apesar da sua importância ecológica, seu excesso causa perturbações no equilíbrio ambiental.",
+  "enunciado": "Considerando as propriedades descritas, o aumento atmosférico da substância afetará os organismos aquáticos em razão da",
+  "alternativas": [
+   "redução do potencial hidrogeniônico da água.",
+   "restrição da aerobiose pelo excesso de poluentes.",
+   "diminuição da emissão de oxigênio pelos autótrofos.",
+   "limitação de transferência de energia entre os seres vivos.",
+   "retração dos oceanos pelo congelamento do gás nos polos."
+  ],
+  "correta": 0,
+  "explicacao": "CO₂ dissolvido na água forma ácido carbônico: CO₂ + H₂O ⇌ H₂CO₃. Mais ácido, menor o pH (potencial hidrogeniônico). É a acidificação dos oceanos, que prejudica corais e conchas."
+ },
+ {
+  "id": "of-2020-124",
+  "tema": "qui-ambiente",
+  "oficial": {
+   "ano": 2020,
+   "numero": 124,
+   "caderno": "azul"
+  },
+  "texto": "Em 2011, uma falha no processo de perfuração realizado por uma empresa petrolífera ocasionou derramamento de petróleo na bacia hidrográfica de Campos, no Rio de Janeiro.",
+  "enunciado": "Os impactos decorrentes desse derramamento ocorrem porque os componentes do petróleo",
+  "alternativas": [
+   "reagem com a água do mar e sofrem degradação, gerando compostos com elevada toxicidade.",
+   "acidificam o meio, promovendo o desgaste das conchas calcárias de moluscos e a morte de corais.",
+   "dissolvem-se na água, causando a mortandade dos seres marinhos por ingestão da água contaminada.",
+   "têm caráter hidrofóbico e baixa densidade, impedindo as trocas gasosas entre o meio aquático e a atmosfera.",
+   "têm cadeia pequena e elevada volatilidade, contaminando a atmosfera local e regional em função dos ventos nas orlas marítimas."
+  ],
+  "correta": 3,
+  "explicacao": "O petróleo não se mistura com a água (hidrofóbico) e é menos denso: fica por cima, como uma capa. A capa impede o oxigênio de entrar e a luz de passar, e a vida embaixo sofre."
+ },
+ {
+  "id": "of-2020-132",
+  "tema": "qui-ambiente",
+  "oficial": {
+   "ano": 2020,
+   "numero": 132,
+   "caderno": "azul"
+  },
+  "texto": "Megaespetáculos com queima de grande quantidade de fogos de artifício em festas de final de ano são muito comuns no Brasil. Após a queima, grande quantidade de material particulado permanece suspensa no ar. Entre os resíduos, encontram-se compostos de sódio, potássio, bário, cálcio, chumbo, antimônio, cromo, além de percloratos e gases, como os dióxidos de nitrogênio e enxofre.",
+  "fonte": "BRUNNING, A. The Chemistry of Firework Pollution. Disponível em: www.compoundchem.com. Acesso em: 1 dez. 2017 (adaptado).",
+  "enunciado": "Esses espetáculos promovem riscos ambientais, porque",
+  "alternativas": [
+   "as substâncias resultantes da queima de fogos de artifício são inflamáveis.",
+   "os resíduos produzidos na queima de fogos de artifício ainda são explosivos.",
+   "o sódio e o potássio são os principais responsáveis pela toxicidade do produto da queima.",
+   "os produtos da queima contêm metais pesados e gases tóxicos que resultam em poluição atmosférica.",
+   "o material particulado gerado se deposita na superfície das folhas das plantas impedindo os processos de respiração celular."
+  ],
+  "correta": 3,
+  "explicacao": "O próprio texto lista chumbo, antimônio e cromo (metais pesados) e dióxidos de nitrogênio e enxofre (gases tóxicos). Tudo isso fica suspenso no ar. Sódio e potássio não são os mais tóxicos da lista."
+ },
+ {
+  "id": "of-2022-124",
+  "tema": "qui-ambiente",
+  "oficial": {
+   "ano": 2022,
+   "numero": 124,
+   "caderno": "azul"
+  },
+  "texto": "Durante o ano de 2020, impulsionado pela necessidade de respostas rápidas e eficientes para desinfectar ambientes de possíveis contaminações com o SARS-CoV-2, causador da covid-19, diversas alternativas foram buscadas para os procedimentos de descontaminação de materiais e ambientes. Entre elas, o uso de ozônio em meio aquoso como agente sanitizante para pulverização em humanos e equipamentos de proteção em câmaras ou túneis, higienização de automóveis e de ambientes fechados e descontaminação de trajes. No entanto, pouca atenção foi dada à toxicidade do ozônio, à formação de subprodutos, ao nível de concentração segura e às precauções necessárias.",
+  "fonte": "LIMA, M. J. A.; FELIX, E. P.; CARDOSO, A. A. Aplicações e implicações do ozônio na indústria, ambiente e saúde. Química Nova, n. 9, 2021 (adaptado).",
+  "enunciado": "O grande risco envolvido no emprego indiscriminado dessa substância deve-se à sua ação química como",
+  "alternativas": [
+   "catalisador.",
+   "oxidante.",
+   "redutor.",
+   "ácido.",
+   "base."
+  ],
+  "correta": 1,
+  "explicacao": "O ozônio (O₃) rouba elétrons com facilidade: é um oxidante forte. É assim que ele mata vírus e bactérias, mas também ataca o pulmão, os olhos e a pele de quem respira ou toca."
+ },
+ {
+  "id": "of-2020-97",
+  "tema": "qui-ambiente",
+  "oficial": {
+   "ano": 2020,
+   "numero": 97,
+   "caderno": "azul"
+  },
+  "texto": "Grandes reservatórios de óleo leve de melhor qualidade e que produz petróleo mais fino foram descobertos no litoral brasileiro numa camada denominada pré-sal, formada há 150 milhões de anos.",
+  "enunciado": "A utilização desse recurso energético acarreta para o ambiente um desequilíbrio no ciclo do",
+  "alternativas": [
+   "nitrogênio, devido à nitrificação ambiental transformando amônia em nitrito.",
+   "nitrogênio, devido ao aumento dos compostos nitrogenados no ambiente terrestre.",
+   "carbono, devido ao aumento dos carbonatos dissolvidos no ambiente marinho.",
+   "carbono, devido à liberação das cadeias carbônicas aprisionadas abaixo dos sedimentos.",
+   "fósforo, devido à liberação dos fosfatos acumulados no ambiente marinho."
+  ],
+  "correta": 3,
+  "explicacao": "O petróleo guarda carbono que ficou enterrado por milhões de anos. Queimá-lo devolve esse carbono ao ar como CO₂ muito mais rápido do que a natureza consegue guardar de novo. É o ciclo do carbono que se desequilibra."
  }
 ]

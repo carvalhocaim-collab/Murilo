@@ -146,6 +146,28 @@
    "capacidades": [
     "me-funcao"
    ]
+  },
+  "exemplo": {
+   "problema": "Um carro anda a 72 km/h e freia até parar em 4 segundos. Quantos metros ele anda durante a freada?",
+   "passos": [
+    {
+     "faz": "Passe a velocidade para m/s: 72 ÷ 3,6 = 20 m/s.",
+     "porque": "O tempo está em segundos e a resposta é em metros. As unidades precisam combinar."
+    },
+    {
+     "faz": "Ache a velocidade média: (20 + 0) ÷ 2 = 10 m/s.",
+     "porque": "A freada é constante, então a média é o meio entre a velocidade do começo e a do fim."
+    },
+    {
+     "faz": "Multiplique pelo tempo: 10 × 4 = 40 m.",
+     "porque": "Distância é velocidade média vezes tempo."
+    },
+    {
+     "faz": "Confira: a 20 m/s, sem frear, seriam 80 m em 4 s.",
+     "porque": "Freando, tem que dar menos. 40 é a metade, faz sentido."
+    }
+   ],
+   "resposta": "40 metros."
   }
  },
  {
@@ -173,20 +195,142 @@
     "feynman",
     "galileu"
    ]
+  },
+  "exemplo": {
+   "problema": "Você vê um raio e ouve o trovão 6 segundos depois. O som anda cerca de 340 m por segundo no ar. A que distância caiu o raio?",
+   "passos": [
+    {
+     "faz": "Pense no que chega primeiro: a luz chega quase na hora.",
+     "porque": "A luz anda 300 000 km por segundo. Dá para contar o tempo dela como zero."
+    },
+    {
+     "faz": "Os 6 segundos são o tempo de viagem do som.",
+     "porque": "O raio e o trovão acontecem juntos; só o som se atrasa."
+    },
+    {
+     "faz": "Distância = velocidade × tempo: 340 × 6 = 2 040 m.",
+     "porque": "A mesma conta de qualquer movimento com velocidade constante."
+    },
+    {
+     "faz": "Passe para km: cerca de 2 km.",
+     "porque": "Atalho: cada 3 segundos de atraso valem perto de 1 km."
+    }
+   ],
+   "resposta": "Cerca de 2 km."
+  }
+ },
+ {
+  "id": "fis-fluidos",
+  "disciplina": "fisica",
+  "titulo": "Densidade, pressão e o que boia",
+  "peso": "",
+  "competencia": "C6: conhecimentos da física para interpretar situações",
+  "comoCai": "Água, ar, mergulho, navio ou caixa-d’água, e a pergunta sobre pressão, densidade ou empuxo. Costuma vir com desenho ou gráfico para ler.",
+  "saber": [
+   "Densidade é massa ÷ volume. A água tem 1 g/cm³, que é o mesmo que 1 000 kg/m³.",
+   "Pressão é força ÷ área: a mesma força em uma área menor aperta mais (salto fino, faca afiada).",
+   "No líquido, a pressão cresce com a profundidade: ρ × g × h. A cada 10 m de água soma cerca de 100 kPa, ou 1 atmosfera.",
+   "Empuxo: o líquido empurra para cima com o peso do líquido deslocado. Boia o que é menos denso que o líquido."
+  ],
+  "armadilhas": [
+   "Contar a distância na horizontal. Para a pressão, só vale a profundidade.",
+   "Achar que objeto pesado sempre afunda: o que decide é a densidade. Navio de aço boia porque é cheio de ar."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [],
+   "capacidades": [
+    "m-proporcao"
+   ]
+  },
+  "exemplo": {
+   "problema": "Um bloco de madeira tem 600 g e volume de 1 000 cm³. Ele boia na água? Que parte dele fica dentro da água?",
+   "passos": [
+    {
+     "faz": "Ache a densidade: 600 ÷ 1 000 = 0,6 g/cm³.",
+     "porque": "Densidade é massa ÷ volume."
+    },
+    {
+     "faz": "Compare com a água: 0,6 é menor que 1.",
+     "porque": "Quem é menos denso que o líquido boia."
+    },
+    {
+     "faz": "Boiando, ele empurra 600 g de água.",
+     "porque": "Parado na água, o empuxo é igual ao peso do bloco."
+    },
+    {
+     "faz": "600 g de água ocupam 600 cm³. De 1 000 cm³, ficam 600 dentro da água: 60%.",
+     "porque": "É a mesma razão das densidades: 0,6 ÷ 1."
+    }
+   ],
+   "resposta": "Boia, com 60% do volume dentro da água."
+  }
+ },
+ {
+  "id": "fis-eletricidade",
+  "disciplina": "fisica",
+  "titulo": "Eletricidade e magnetismo",
+  "peso": "",
+  "competencia": "C2: tecnologias associadas às ciências; C6: física aplicada",
+  "comoCai": "Chuveiro, lâmpada, tomada, pilha ou usina, com potência e tensão dadas. A conta é curta: o difícil é escolher a fórmula certa.",
+  "saber": [
+   "Três fórmulas resolvem quase tudo: V = R × i, P = V × i e energia = P × tempo.",
+   "Em série, a corrente é a mesma e a tensão se divide. Em paralelo, a tensão é a mesma e a corrente se divide. A casa é ligada em paralelo.",
+   "Fusível e disjuntor cortam o circuito quando a corrente passa do limite.",
+   "Corrente cria campo magnético, e campo magnético que varia cria corrente: é o motor e o gerador."
+  ],
+  "armadilhas": [
+   "Ligar um aparelho de 110 V em 220 V: a corrente dobra e a potência fica 4 vezes maior. Queima.",
+   "Trocar kW (potência) por kWh (energia). A conta de luz cobra kWh."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "curie"
+   ],
+   "capacidades": [
+    "m-proporcao"
+   ]
+  },
+  "exemplo": {
+   "problema": "Um chuveiro de 5 500 W fica ligado em 220 V. Qual é a corrente? E quanto custa por mês usá-lo 20 minutos por dia, com o kWh a R$ 0,90?",
+   "passos": [
+    {
+     "faz": "Corrente: i = P ÷ V = 5 500 ÷ 220 = 25 A.",
+     "porque": "Vem de P = V × i. É por isso que o chuveiro pede fio grosso e disjuntor próprio."
+    },
+    {
+     "faz": "Passe a potência para kW: 5 500 ÷ 1 000 = 5,5 kW.",
+     "porque": "A conta de luz é em kWh."
+    },
+    {
+     "faz": "Tempo no mês: 20 min × 30 = 600 min = 10 h.",
+     "porque": "Precisa estar em horas para dar kWh."
+    },
+    {
+     "faz": "Energia: 5,5 × 10 = 55 kWh. Custo: 55 × 0,90 = R$ 49,50.",
+     "porque": "Energia é potência vezes tempo. Depois, vezes o preço."
+    }
+   ],
+   "resposta": "25 A e R$ 49,50 por mês."
   }
  },
  {
   "id": "fis-energia",
   "disciplina": "fisica",
-  "titulo": "Energia, calor e eletricidade",
+  "titulo": "Energia e calor",
   "peso": "",
   "competencia": "C2: tecnologias associadas às ciências; C6: física aplicada",
-  "comoCai": "Um equipamento (usina, chuveiro, fogão, aquecedor) e a pergunta sobre como a energia se transforma ou como o calor passa de um lugar a outro.",
+  "comoCai": "Um equipamento (usina, geladeira, fogão, aquecedor) e a pergunta sobre como a energia se transforma ou como o calor passa de um lugar a outro.",
   "saber": [
    "A energia não some: muda de forma. Eficiência é a parte que vira o que você queria.",
    "Calor passa por condução (contato), convecção (o líquido ou gás se move) e irradiação (ondas).",
-   "Eletricidade: V = R × i e P = V × i. Energia da conta de luz: potência (kW) × horas.",
-   "Campo magnético que varia gera corrente: é o princípio do gerador e do fogão de indução."
+   "Para esquentar: Q = m × c × ΔT. Quanto maior o calor específico c, mais difícil mudar a temperatura. O da água é alto.",
+   "Potência é energia por segundo: 1 W = 1 J por segundo."
   ],
   "armadilhas": [
    "Confundir calor (energia que passa) com temperatura (agitação das partículas).",
@@ -202,6 +346,28 @@
     "energia",
     "curie"
    ]
+  },
+  "exemplo": {
+   "problema": "Quanto tempo um aquecedor de 1 000 W leva para esquentar 2 kg de água de 20 °C a 70 °C? (Calor específico da água: 4 200 J por kg e por °C; sem perdas.)",
+   "passos": [
+    {
+     "faz": "Quanto a temperatura sobe: 70 − 20 = 50 °C.",
+     "porque": "O que conta é a variação, e não a temperatura final."
+    },
+    {
+     "faz": "Calor necessário: Q = m × c × ΔT = 2 × 4 200 × 50 = 420 000 J.",
+     "porque": "Cada kg pede 4 200 J para subir 1 °C."
+    },
+    {
+     "faz": "1 000 W quer dizer 1 000 J por segundo.",
+     "porque": "Watt é energia por segundo."
+    },
+    {
+     "faz": "Tempo: 420 000 ÷ 1 000 = 420 s = 7 min.",
+     "porque": "Divida a energia total pelo que chega em cada segundo."
+    }
+   ],
+   "resposta": "7 minutos."
   }
  },
  {
@@ -232,6 +398,28 @@
     "m-proporcao",
     "me-razao"
    ]
+  },
+  "exemplo": {
+   "problema": "Quantos gramas de CO₂ saem da queima de 46 g de etanol? A equação é C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O. (Massas: C = 12, H = 1, O = 16.)",
+   "passos": [
+    {
+     "faz": "Massa molar do etanol (C₂H₆O): 2×12 + 6×1 + 16 = 46 g.",
+     "porque": "Some a massa de cada átomo da fórmula."
+    },
+    {
+     "faz": "46 g são 1 mol de etanol.",
+     "porque": "Massa dividida pela massa molar: 46 ÷ 46."
+    },
+    {
+     "faz": "Pela equação, 1 mol de etanol forma 2 mols de CO₂.",
+     "porque": "Os números na frente das fórmulas são a receita."
+    },
+    {
+     "faz": "Massa de CO₂: 1 mol tem 12 + 2×16 = 44 g. Então 2 × 44 = 88 g.",
+     "porque": "Volte de mol para gramas. Dá mais que 46 porque o oxigênio do ar entrou na conta."
+    }
+   ],
+   "resposta": "88 g de CO₂."
   }
  },
  {
@@ -256,6 +444,28 @@
    "pessoas": [],
    "paises": [],
    "aulas": []
+  },
+  "exemplo": {
+   "problema": "Você tem uma mistura de areia, sal e água. Como separar os três?",
+   "passos": [
+    {
+     "faz": "Olhe o que está dissolvido: o sal está, a areia não.",
+     "porque": "A separação depende de cada propriedade: tamanho do grão, ponto de ebulição, solubilidade."
+    },
+    {
+     "faz": "Filtre. A areia fica no papel e a água com sal passa.",
+     "porque": "O filtro segura sólido que não se dissolveu."
+    },
+    {
+     "faz": "Destile a água com sal: ferva e resfrie o vapor.",
+     "porque": "A água ferve a 100 °C e o sal não: a água vira vapor e é recolhida em outro frasco."
+    },
+    {
+     "faz": "O sal sobra no primeiro frasco.",
+     "porque": "Se não precisasse guardar a água, bastava deixar evaporar."
+    }
+   ],
+   "resposta": "Filtração para a areia, depois destilação para separar a água do sal."
   }
  },
  {
@@ -282,6 +492,120 @@
    "aulas": [
     "energia"
    ]
+  },
+  "exemplo": {
+   "problema": "Que tipo de substância é CH₃–CH₂–CH₂–OH, e qual é o nome dela?",
+   "passos": [
+    {
+     "faz": "Conte os carbonos em fila: três.",
+     "porque": "Três carbonos dão o prefixo prop-."
+    },
+    {
+     "faz": "Veja as ligações entre carbonos: todas simples.",
+     "porque": "Só ligação simples dá -an- no meio do nome."
+    },
+    {
+     "faz": "Ache o grupo diferente: OH ligado a um carbono.",
+     "porque": "OH em carbono com ligação simples é álcool: final -ol."
+    },
+    {
+     "faz": "Diga onde está o OH: na ponta, carbono 1.",
+     "porque": "Junte tudo: prop + an + 1 + ol."
+    }
+   ],
+   "resposta": "É um álcool: propan-1-ol."
+  }
+ },
+ {
+  "id": "qui-reacoes",
+  "disciplina": "quimica",
+  "titulo": "Reações: velocidade, ácidos e ferrugem",
+  "peso": "",
+  "competencia": "C7: conhecimentos da química para interpretar situações",
+  "comoCai": "Um remédio, um metal que enferruja ou um experimento simples, e a pergunta sobre o que acontece e por quê.",
+  "saber": [
+   "A reação fica mais rápida com calor, mais concentração, mais superfície de contato ou catalisador. O catalisador não é gasto.",
+   "pH abaixo de 7 é ácido, 7 é neutro e acima de 7 é básico. Cada ponto a menos quer dizer 10 vezes mais ácido.",
+   "Ácido + base formam sal e água. Ácido + carbonato solta CO₂. Ácido + metal costuma soltar H₂.",
+   "Oxidar é perder elétrons e reduzir é ganhar. A ferrugem é o ferro perdendo elétrons para o oxigênio.",
+   "Equilíbrio: se você mexe de um lado, a reação anda para compensar. Calor favorece o lado que gasta calor."
+  ],
+  "armadilhas": [
+   "Achar que o catalisador faz render mais produto: ele só faz chegar antes.",
+   "Pensar que pH maior é mais ácido. É o contrário."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": []
+  },
+  "exemplo": {
+   "problema": "Um suco tem pH 3 e um café tem pH 5. Qual é mais ácido, e quantas vezes?",
+   "passos": [
+    {
+     "faz": "Menor pH é mais ácido: o suco.",
+     "porque": "O pH conta ao contrário: quanto mais H⁺, menor o número."
+    },
+    {
+     "faz": "A diferença é 5 − 3 = 2 pontos.",
+     "porque": "É ela que diz quantas vezes."
+    },
+    {
+     "faz": "Cada ponto vale 10 vezes: 10 × 10 = 100.",
+     "porque": "O pH é o expoente: pH 3 é 10⁻³ mol/L de H⁺ e pH 5 é 10⁻⁵."
+    }
+   ],
+   "resposta": "O suco, 100 vezes mais ácido."
+  }
+ },
+ {
+  "id": "qui-ambiente",
+  "disciplina": "quimica",
+  "titulo": "Química e meio ambiente",
+  "peso": "",
+  "competencia": "C3: intervenções no ambiente; C7: conhecimentos da química",
+  "comoCai": "Poluição do ar ou da água, chuva ácida, petróleo ou combustível, e a pergunta sobre a substância culpada ou a forma de reduzir o dano.",
+  "saber": [
+   "CO₂ e metano seguram o calor da Terra: efeito estufa. Queimar petróleo e carvão solta carbono que estava enterrado.",
+   "Óxidos de enxofre e de nitrogênio formam a chuva ácida.",
+   "O ozônio protege lá no alto, contra os raios ultravioleta, mas é poluente perto do chão.",
+   "CO₂ que se dissolve no mar deixa a água mais ácida e prejudica corais.",
+   "Metais pesados, como chumbo e mercúrio, não se decompõem e se acumulam nos seres vivos."
+  ],
+  "armadilhas": [
+   "Misturar efeito estufa com buraco na camada de ozônio: são problemas diferentes, com causas diferentes.",
+   "Achar que petróleo no mar se dissolve. Ele boia e forma uma película."
+  ],
+  "ligacoes": {
+   "marcos": [],
+   "pessoas": [],
+   "paises": [],
+   "aulas": [
+    "energia"
+   ]
+  },
+  "exemplo": {
+   "problema": "Uma cidade tem muitas fábricas que queimam carvão com enxofre. As estátuas de mármore do centro estão se gastando. Por quê?",
+   "passos": [
+    {
+     "faz": "A queima do enxofre forma SO₂, que sai pela chaminé.",
+     "porque": "Queimar é reagir com o oxigênio: S + O₂ → SO₂."
+    },
+    {
+     "faz": "No ar, o SO₂ vira SO₃ e, com a água das nuvens, H₂SO₄.",
+     "porque": "É ácido sulfúrico: a chuva fica ácida."
+    },
+    {
+     "faz": "O mármore é CaCO₃, um carbonato.",
+     "porque": "Ácido com carbonato reage, solta CO₂ e forma um sal que a chuva leva embora."
+    },
+    {
+     "faz": "Para reduzir: filtrar os gases ou tirar o enxofre do carvão antes de queimar.",
+     "porque": "A causa é o enxofre. Mexer na causa resolve mais do que proteger a estátua."
+    }
+   ],
+   "resposta": "Chuva ácida, causada pelo enxofre do carvão."
   }
  }
 ]

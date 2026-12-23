@@ -387,6 +387,8 @@ export type TemaEnem = {
   comoCai: string;
   saber: string[];
   armadilhas: string[];
+  /** exemplo resolvido, mostrado passo a passo */
+  exemplo?: { problema: string; passos: { faz: string; porque: string }[]; resposta: string };
   ligacoes: { marcos: string[]; pessoas: string[]; paises: string[]; aulas: string[]; /** degraus de matemática */ capacidades?: string[] };
 };
 export type QuestaoEnem = {
