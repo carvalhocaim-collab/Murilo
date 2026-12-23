@@ -37,7 +37,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
   const [guardados, setGuardados] = useState<Set<number>>(new Set());
   const parar = useRef<AbortController | null>(null);
 
-  // Texto compartilhado do WhatsApp ou de uma notificação
+  // Texto compartilhado do WhatsApp
   useEffect(() => {
     const c = pegarCompartilhado();
     if (c) {

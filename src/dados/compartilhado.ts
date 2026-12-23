@@ -1,5 +1,5 @@
 // Texto que chega de fora: pelo menu "Compartilhar" do celular (WhatsApp → Rascunho),
-// ou, no app Android, de uma notificação. Vem na URL (?texto=…&de=…), é guardado só
+// no navegador ou no app Android. Vem na URL (?texto=…&de=…), é guardado só
 // nesta sessão e a tela Responder com a Coruja o pega.
 
 const CHAVE = 'rascunho.compartilhado';

@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { apagarPessoa, carregarPessoas, salvarPessoa } from '../dados/db';
 import { salvarArquivo } from '../dados/arquivo';
 import { SINCRONIZOU } from '../dados/sincronia';
-import { sincronizarNomes } from '../dados/nativo';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
   perguntasParaLembrar, CARTOES_RELACOES, PRECOS, hojeNasRelacoes, ideias, type Preco, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData,
@@ -32,9 +31,6 @@ export function usePessoas() {
     window.addEventListener(SINCRONIZOU, ler);
     return () => { vivo = false; window.removeEventListener(SINCRONIZOU, ler); };
   }, []);
-  // No app Android, os avisos do WhatsApp só valem para quem tem ficha.
-  const nomes = pessoas?.map((p) => p.nome).sort().join('|');
-  useEffect(() => { if (nomes !== undefined) sincronizarNomes(nomes ? nomes.split('|') : []); }, [nomes]);
   async function salvar(p: Pessoa) {
     const nova = { ...p, atualizadaEm: new Date() };
     await salvarPessoa(nova);
