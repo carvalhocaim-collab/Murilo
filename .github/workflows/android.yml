@@ -62,6 +62,7 @@ jobs:
           "$ferramentas/aapt2" dump badging rascunho.apk | grep "versionCode='$VITE_VERSAO_ANDROID'"
           # Com uma destas permissões, o Play Protect bloqueia a instalação de um APK baixado da internet.
           "$ferramentas/aapt2" dump xmltree --file AndroidManifest.xml rascunho.apk > manifesto.txt
+          "$ferramentas/aapt2" dump permissions rascunho.apk
           if grep -E "BIND_NOTIFICATION_LISTENER_SERVICE|BIND_ACCESSIBILITY_SERVICE|(READ|RECEIVE)_SMS" manifesto.txt; then
             echo "::error::O APK pede uma permissão que o Play Protect bloqueia."
             exit 1
