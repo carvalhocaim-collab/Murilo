@@ -35,7 +35,7 @@ function useGuardarErros(l: Lingua) {
 function AvisoSemIA() {
   return (
     <p className="nota-lateral aviso-ia">
-      Esta parte usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes">Ajustes</a>.
+      Esta parte usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.
     </p>
   );
 }
@@ -75,11 +75,13 @@ export function AulaDoDia({ l }: { l: Lingua }) {
   });
   const feitos = passos.filter((p) => p.feito).length;
   const minutos = passos.reduce((a, p) => a + p.minutos, 0);
+  const proximo = passos.find((p) => !p.feito);
   return (
     <section className="painel painel-faixa aula-do-dia" aria-labelledby="t-aula">
       <span className="sobretitulo">Aula do dia · cerca de {minutos} min</span>
       <h2 id="t-aula" className="titulo-secao">{feitos === passos.length ? 'Aula de hoje completa' : `${feitos} de ${passos.length} passos feitos`}</h2>
       <div className="progresso-etapa" aria-hidden="true"><span style={{ width: `${Math.round((feitos / passos.length) * 100)}%` }} /></div>
+      {proximo && <a className="botao comecar-passo" href={proximo.href}>{feitos ? 'Continuar' : 'Começar'}: {proximo.titulo}</a>}
       <ol className="plano-dia">
         {passos.map((p) => (
           <li key={p.id} className={p.feito ? 'feito' : ''}>

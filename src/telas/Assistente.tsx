@@ -212,7 +212,7 @@ export function Assistente() {
 
       {ia === undefined && <p className="coruja-pensando" role="status">Procurando a IA…</p>}
       {ia === null && (
-        <p className="nota-lateral aviso-ia">A Super Coruja usa IA: funciona dentro do Claude ou com a sua chave da Anthropic, guardada em <a href="#/ajustes">Ajustes</a>.</p>
+        <p className="nota-lateral aviso-ia">A Super Coruja usa IA: funciona dentro do Claude ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.</p>
       )}
 
       <div className="coruja-conversa" aria-live="polite">

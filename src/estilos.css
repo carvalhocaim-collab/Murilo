@@ -847,8 +847,6 @@ input[type='text'] {
 
 /* ---------- ENEM ---------- */
 .link-claro { color: #e2a07f; }
-.grade-enem { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; }
-@media (max-width: 860px) { .grade-enem { grid-template-columns: 1fr; } }
 .placar-enem { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; }
 .placar-enem strong { font-family: var(--fonte-titulo); font-size: 1.8rem; color: var(--destaque); }
 .disciplina-enem { display: flex; flex-direction: column; gap: 12px; }
@@ -1682,7 +1680,6 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 }
 
 /* Aula guiada pela Coruja */
-.guiada-entrada { margin: 0 0 12px; }
 .guiada-roteiro { padding-left: 1.3em; display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; }
 .guiada-trilha { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 14px; }
 .guiada-trilha li { min-width: 30px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--borda); background: var(--superficie); color: var(--suave); font-family: var(--fonte-rotulo); font-size: 0.85rem; text-align: center; }
@@ -1851,3 +1848,26 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
   .cartao-pessoa { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 12px; row-gap: 0; padding: 8px 12px; border-top-width: 1px; }
   .grade-pessoas .cartao-pessoa .retrato-pequeno { float: none; margin: 0; grid-row: 1 / 4; }
 }
+
+/* ===== Telas que começam pela ação ===== */
+.mais-info summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; }
+.mais-info summary::-webkit-details-marker { display: none; }
+.mais-info summary::after { content: '+'; font-size: 1.5rem; line-height: 1; color: var(--destaque); }
+.mais-info[open] summary::after { content: '–'; }
+.mais-info[open] summary { margin-bottom: 8px; }
+.filtro-linha { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+.filtro-linha a { flex: none; }
+.cabeca-aula:has(> .retrato) { display: grid; grid-template-columns: 76px minmax(0, 1fr); column-gap: 16px; row-gap: 4px; align-items: start; }
+.cabeca-aula > .retrato { display: contents; }
+.cabeca-aula > .retrato img { width: 76px; height: 96px; grid-column: 1; grid-row: 1 / 4; }
+.cabeca-aula > .retrato figcaption { grid-column: 1 / -1; grid-row: 4; max-width: none; }
+.cabeca-aula:has(> .retrato) > :not(.retrato) { grid-column: 2; }
+.cabeca-aula + .revisao-aula { margin: 0; }
+.pergunta-aberta { color: var(--suave); font-size: 0.95rem; }
+.pergunta-aberta strong { color: var(--texto); }
+.coruja-aula { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.coruja-aula a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; min-height: 56px; border: 1px solid var(--terracota); border-radius: 14px; background: var(--superficie); color: var(--texto); text-decoration: none; }
+.coruja-aula svg { flex: none; }
+.coruja-aula span { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; }
+.coruja-aula small { color: var(--suave); }
+.comecar-passo { margin: 4px 0 16px; }

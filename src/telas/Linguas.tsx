@@ -82,20 +82,20 @@ function VisaoGeral() {
       <header className="cabeca-pagina">
         <span className="sobretitulo">Línguas</span>
         <h1>Inglês e russo, do zero</h1>
-        <p className="subtitulo">
-          O que mais funciona, segundo as pesquisas: ouvir e ler muito, revisar frases com repetição espaçada e conversar recebendo correção.
-          Aqui estão as quatro coisas, num só lugar.
-        </p>
       </header>
-      <section className="painel painel-faixa">
-        <p>
-          <strong>Sugestão:</strong> o inglês como língua principal agora, uns 45 minutos por dia. O russo em ritmo menor, 20 a 30 minutos,
-          porque leva cerca do dobro do tempo para quem fala português. Nos 2 primeiros meses de russo, só o alfabeto.
-        </p>
-      </section>
       <div className="grade-linguas">
         {LINGUAS.map((l) => <PainelLingua key={l.id} l={l} />)}
       </div>
+      <details className="painel mais-info">
+        <summary>Como dividir o tempo entre as duas</summary>
+        <p>
+          O inglês como língua principal agora, uns 45 minutos por dia. O russo em ritmo menor, 20 a 30 minutos,
+          porque leva cerca do dobro do tempo para quem fala português. Nos 2 primeiros meses de russo, só o alfabeto.
+        </p>
+        <p>
+          O que mais funciona, segundo as pesquisas: ouvir e ler muito, revisar frases com repetição espaçada e conversar recebendo correção.
+        </p>
+      </details>
       <p className="nota-lateral">
         O conteúdo desta área (frases, textos e trilha) foi escrito pelo Claude e ainda está a revisar. As frases em russo marcam a sílaba tônica com um acento (´),
         que não aparece em textos russos comuns.
@@ -120,15 +120,15 @@ function PainelLingua({ l }: { l: Lingua }) {
       <span className="sobretitulo">{l.minutosPorDia} por dia</span>
       <h2 id={`t-${l.id}`} className="titulo-secao">{l.nome}</h2>
       <p className="nota-lateral">{fase}</p>
+      <div className="acoes">
+        <a className="botao" href={`#/linguas/${l.id}`}>Estudar {l.nome.toLowerCase()} hoje</a>
+        {s.revisar.length + s.novos.length > 0 && <span className="nota-lateral">{s.revisar.length + s.novos.length} frases para hoje</span>}
+      </div>
       <dl className="numeros-lingua">
         <div><dt>Frases firmes</dt><dd>{f.firmes} <span>de {f.total}</span></dd></div>
         <div><dt>Input</dt><dd>{horas(inp.minutos)}</dd></div>
         <div><dt>Nível</dt><dd>{ultimo ? ultimo.nivel : '—'}</dd></div>
       </dl>
-      <div className="acoes">
-        <a className="botao" href={`#/linguas/${l.id}`}>Estudar {l.nome.toLowerCase()} hoje</a>
-        {s.revisar.length + s.novos.length > 0 && <span className="nota-lateral">{s.revisar.length + s.novos.length} frases para hoje</span>}
-      </div>
     </section>
   );
 }
@@ -162,17 +162,20 @@ function Hoje({ l }: { l: Lingua }) {
           </p>
         </section>
       )}
-      <ul className="grade-atalhos">
-        <li><a href={`#/linguas/${l.id}/frases`}><strong>Frases</strong><span>{s.revisar.length} para revisar, {s.novos.length} novas hoje</span></a></li>
-        <li><a href={`#/linguas/${l.id}/input`}><strong>Horas de input</strong><span>{horas(inp.minutos)} no total{inp.proximo ? `; próximo marco: ${inp.proximo} h` : ''}</span></a></li>
-        <li><a href={`#/linguas/${l.id}/missoes`}><strong>Missões de conversa</strong><span>Uma cena com objetivo, correção e nota no fim</span></a></li>
-        <li><a href={`#/linguas/${l.id}/diario`}><strong>Diário</strong><span>3 a 5 frases por dia, corrigidas pela Coruja</span></a></li>
-        <li><a href={`#/linguas/${l.id}/erros`}><strong>Caderno de erros</strong><span>Seus erros viram cartões de revisão</span></a></li>
-        <li><a href={`#/linguas/${l.id}/conversa`}><strong>Conversa livre</strong><span>Escreva, receba correção e continue</span></a></li>
-        <li><a href={`#/linguas/${l.id}/videos`}><strong>Vídeos por nível</strong><span>Com legenda em {l.nome.toLowerCase()} e botão para guardar frases</span></a></li>
-        <li><a href={`#/linguas/${l.id}/leitura`}><strong>Leitura</strong><span>Textos curtos de filosofia, história e ciências</span></a></li>
-        <li><a href={`#/linguas/${l.id}/nivel`}><strong>Teste de nível</strong><span>{prox.vencido ? 'Pode fazer agora' : `Próximo em ${prox.dias} dias`}</span></a></li>
-      </ul>
+      <details className="painel mais-info">
+        <summary>Escolher outro treino</summary>
+        <ul className="grade-atalhos">
+          <li><a href={`#/linguas/${l.id}/frases`}><strong>Frases</strong><span>{s.revisar.length} para revisar, {s.novos.length} novas hoje</span></a></li>
+          <li><a href={`#/linguas/${l.id}/input`}><strong>Horas de input</strong><span>{horas(inp.minutos)} no total{inp.proximo ? `; próximo marco: ${inp.proximo} h` : ''}</span></a></li>
+          <li><a href={`#/linguas/${l.id}/missoes`}><strong>Missões de conversa</strong><span>Uma cena com objetivo, correção e nota no fim</span></a></li>
+          <li><a href={`#/linguas/${l.id}/diario`}><strong>Diário</strong><span>3 a 5 frases por dia, corrigidas pela Coruja</span></a></li>
+          <li><a href={`#/linguas/${l.id}/erros`}><strong>Caderno de erros</strong><span>Seus erros viram cartões de revisão</span></a></li>
+          <li><a href={`#/linguas/${l.id}/conversa`}><strong>Conversa livre</strong><span>Escreva, receba correção e continue</span></a></li>
+          <li><a href={`#/linguas/${l.id}/videos`}><strong>Vídeos por nível</strong><span>Com legenda em {l.nome.toLowerCase()} e botão para guardar frases</span></a></li>
+          <li><a href={`#/linguas/${l.id}/leitura`}><strong>Leitura</strong><span>Textos curtos de filosofia, história e ciências</span></a></li>
+          <li><a href={`#/linguas/${l.id}/nivel`}><strong>Teste de nível</strong><span>{prox.vencido ? 'Pode fazer agora' : `Próximo em ${prox.dias} dias`}</span></a></li>
+        </ul>
+      </details>
     </>
   );
 }
@@ -472,7 +475,7 @@ function Conversa({ l }: { l: Lingua }) {
       {ia === undefined && <p className="nota-lateral" role="status">Procurando a IA…</p>}
       {ia === null && (
         <p className="nota-lateral aviso-ia">
-          A conversa usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes">Ajustes</a>.
+          A conversa usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.
         </p>
       )}
       {ia && (

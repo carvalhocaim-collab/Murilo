@@ -202,7 +202,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         </details>
 
         {ia === null && (
-          <p className="nota-lateral aviso-ia">Para sugerir respostas, a Coruja precisa da IA: funciona dentro do Claude ou com a sua chave da Anthropic em <a href="#/ajustes">Ajustes</a>.</p>
+          <p className="nota-lateral aviso-ia">Para sugerir respostas, a Coruja precisa da IA: funciona dentro do Claude ou com a sua chave da Anthropic em <a href="#/ajustes/coruja">Ajustes</a>.</p>
         )}
         <div className="coruja-acoes">
           {ocupado
