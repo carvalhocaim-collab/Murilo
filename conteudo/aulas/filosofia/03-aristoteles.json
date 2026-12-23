@@ -6,7 +6,7 @@
   "ficha": "aristoteles",
   "contexto": [
     "Aristóteles nasceu em Estagira, no norte da Grécia, filho do médico da corte da Macedônia. Aos 17 anos foi para Atenas e passou cerca de 20 anos na Academia de Platão, até a morte do mestre.",
-    "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu, onde dava aulas caminhando (daí o nome “peripatéticos”). Recolheu constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
+    "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu. Seus seguidores ficaram conhecidos como “peripatéticos”: a tradição diz que é porque ele ensinava caminhando, mas o nome provavelmente vem do passeio coberto (perípatos) da escola. Com seus alunos, reuniu as constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
     "Os textos que temos são, em grande parte, anotações de aula, o que explica o estilo seco. A Ética a Nicômaco, por exemplo, é um curso sobre como viver bem."
   ],
   "pergunta": "Qual é o bem supremo de uma vida humana, e como alguém se torna bom?",
@@ -48,18 +48,80 @@
     "fonte": "Aristóteles, Ética a Nicômaco, livro I, cap. 7 (1097b–1098a)."
   },
   "criticas": [
-    { "quem": "Leitores modernos", "texto": "Na Política, Aristóteles defende a escravidão “por natureza” e considera as mulheres inferiores na deliberação. A pergunta é quanto disso contamina a ética." },
-    { "quem": "Darwin e a ciência moderna", "texto": "A ideia de que cada ser tem uma finalidade natural (teleologia) perdeu força: a evolução explica funções sem um propósito dado." },
-    { "quem": "Kantianos", "texto": "“Aja como o virtuoso agiria” não diz o que fazer num dilema; falta um critério de ação claro." }
+    {
+      "quem": "Leitores modernos",
+      "texto": "Na Política, Aristóteles defende a escravidão “por natureza” e considera as mulheres inferiores na deliberação. A pergunta é quanto disso contamina a ética."
+    },
+    {
+      "quem": "Darwin e a ciência moderna",
+      "texto": "A ideia de que cada ser tem uma finalidade natural (teleologia) perdeu força: a evolução explica funções sem um propósito dado."
+    },
+    {
+      "quem": "Kantianos",
+      "texto": "“Aja como o virtuoso agiria” não diz o que fazer num dilema; falta um critério de ação claro."
+    }
   ],
   "ligacao": "A ideia de que o caráter é escrito aos poucos, pela prática, é a do Rascunho. A diferença: Aristóteles supõe uma finalidade natural, e o Rascunho fala em finalidade aberta.",
   "leia": "Aristóteles, Ética a Nicômaco, livros I e II (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é eudaimonia para Aristóteles?", "verso": "Viver e agir bem ao longo de uma vida inteira: uma atividade conforme a virtude, não um sentimento passageiro." },
-    { "nivel": 1, "frente": "O que é a virtude como meio-termo? Dê um exemplo.", "verso": "Disposição de escolher o meio entre um vício por excesso e outro por falta, relativo à pessoa e à situação. Ex.: coragem entre covardia e temeridade." },
-    { "nivel": 1, "frente": "Como alguém se torna virtuoso, segundo Aristóteles?", "verso": "Pelo hábito: praticando atos justos nos tornamos justos, como tocando cítara nos tornamos citaristas." },
-    { "nivel": 1, "frente": "O que é phronesis?", "verso": "Sabedoria prática: deliberar bem sobre o que fazer em casos concretos, onde regras gerais não bastam." },
-    { "nivel": 3, "frente": "Reconstrua o argumento da função.", "verso": "O bem de algo está em exercer bem sua função. A função humana própria é a atividade racional da alma. Logo, o bem humano é essa atividade com excelência, ao longo de uma vida completa." },
-    { "nivel": 4, "frente": "Qual a crítica kantiana à ética das virtudes?", "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é eudaimonia para Aristóteles?",
+      "verso": "Viver e agir bem ao longo de uma vida inteira: uma atividade conforme a virtude, não um sentimento passageiro."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a virtude como meio-termo? Dê um exemplo.",
+      "verso": "Disposição de escolher o meio entre um vício por excesso e outro por falta, relativo à pessoa e à situação. Ex.: coragem entre covardia e temeridade."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como alguém se torna virtuoso, segundo Aristóteles?",
+      "verso": "Pelo hábito: praticando atos justos nos tornamos justos, como tocando cítara nos tornamos citaristas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é phronesis?",
+      "verso": "Sabedoria prática: deliberar bem sobre o que fazer em casos concretos, onde regras gerais não bastam."
+    },
+    {
+      "nivel": 3,
+      "frente": "Reconstrua o argumento da função.",
+      "verso": "O bem de algo está em exercer bem sua função. A função humana própria é a atividade racional da alma. Logo, o bem humano é essa atividade com excelência, ao longo de uma vida completa."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica kantiana à ética das virtudes?",
+      "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Aristóteles (em inglês)",
+        "url": "https://plato.stanford.edu/entries/aristotle/"
+      },
+      {
+        "nome": "World History Encyclopedia, Aristóteles (em inglês)",
+        "url": "https://www.worldhistory.org/aristotle/"
+      },
+      {
+        "nome": "Wikipédia, Constituição dos atenienses (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "“Peripatéticos” vinha, com certeza, de dar aulas caminhando.",
+        "depois": "Essa é a tradição. O nome provavelmente vem do passeio coberto da escola.",
+        "fonte": "https://plato.stanford.edu/entries/aristotle/"
+      },
+      {
+        "antes": "Aristóteles aparecia sozinho como autor da coleção de 158 constituições.",
+        "depois": "A coleção é vista como trabalho dele com os alunos.",
+        "fonte": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+      }
+    ]
+  }
 }

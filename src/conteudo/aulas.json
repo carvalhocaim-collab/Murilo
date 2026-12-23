@@ -4295,7 +4295,7 @@
    },
    {
     "nome": "Relativismo sofista",
-    "explicacao": "A ideia de que a verdade depende de quem julga, e que o importante é saber convencer.",
+    "explicacao": "A ideia de que a verdade depende de quem julga. Entre os sofistas, as fontes antigas só a atribuem a Protágoras. O que eles tinham em comum era ensinar, por dinheiro, a falar e a argumentar bem.",
     "exemplo": "“O homem é a medida de todas as coisas” (Protágoras)."
    }
   ],
@@ -4358,6 +4358,26 @@
     "verso": "Porque a filosofia grega deve muito a saberes da Babilônia e do Egito."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Pré-socráticos (em inglês)",
+     "url": "https://plato.stanford.edu/archives/win2019/entries/presocratics/"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Sofistas (em inglês)",
+     "url": "https://plato.stanford.edu/entries/sophists/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O relativismo aparecia como ideia de todos os sofistas.",
+     "depois": "Só Protágoras é ligado a ele nas fontes antigas. O que unia os sofistas era ensinar por pagamento.",
+     "fonte": "https://plato.stanford.edu/entries/sophists/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -4535,6 +4555,20 @@
     "verso": "Ignora a fraqueza da vontade (acrasia): há quem saiba o que é melhor e aja contra."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Sócrates (em inglês)",
+     "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+     "nome": "Famous Trials, o julgamento de Sócrates (em inglês)",
+     "url": "https://famous-trials.com/socrates/830-criminalprocedure"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -4622,7 +4656,7 @@
   "ficha": "socrates-e-platao",
   "contexto": [
    "Platão nasceu numa família aristocrática de Atenas e cresceu durante a Guerra do Peloponeso. Parentes seus participaram do governo dos Trinta Tiranos, e depois a democracia restaurada condenou seu mestre Sócrates. Essa experiência o deixou desconfiado tanto da tirania quanto da democracia.",
-   "Por volta de 387 a.C. fundou a Academia, escola que funcionou por séculos e onde estudou Aristóteles. Escreveu diálogos, quase sempre com Sócrates como personagem principal. Nos primeiros, o Sócrates de Platão só pergunta; nos do meio, como A República, ele expõe teorias que provavelmente já são do próprio Platão."
+   "Entre 387 e 383 a.C. (as fontes divergem), fundou a Academia, escola que funcionou por séculos e onde estudou Aristóteles. Escreveu diálogos, quase sempre com Sócrates como personagem principal. Nos primeiros, o Sócrates de Platão só pergunta; nos do meio, como A República, ele expõe teorias que provavelmente já são do próprio Platão."
   ],
   "pergunta": "O que é real e estável num mundo em que tudo muda, e como organizar a alma e a cidade de acordo com isso?",
   "conceitos": [
@@ -4710,6 +4744,30 @@
     "verso": "Em A sociedade aberta e seus inimigos (1945), vê nela um projeto autoritário: censura e uma elite de filósofos decidindo por todos."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Platão (em inglês)",
+     "url": "https://plato.stanford.edu/entries/plato/"
+    },
+    {
+     "nome": "Internet Encyclopedia of Philosophy, A Academia (em inglês)",
+     "url": "https://iep.utm.edu/plato-academy/"
+    },
+    {
+     "nome": "World History Encyclopedia, Vida de Platão (em inglês)",
+     "url": "https://www.worldhistory.org/article/2241/life-of-plato-of-athens/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A Academia tinha uma data só: 387 a.C.",
+     "depois": "Entre 387 e 383 a.C., porque as fontes divergem.",
+     "fonte": "https://iep.utm.edu/plato-academy/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -4795,7 +4853,7 @@
   "ficha": "aristoteles",
   "contexto": [
    "Aristóteles nasceu em Estagira, no norte da Grécia, filho do médico da corte da Macedônia. Aos 17 anos foi para Atenas e passou cerca de 20 anos na Academia de Platão, até a morte do mestre.",
-   "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu, onde dava aulas caminhando (daí o nome “peripatéticos”). Recolheu constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
+   "Depois foi preceptor do jovem Alexandre, o Grande, e em 335 a.C. fundou em Atenas sua própria escola, o Liceu. Seus seguidores ficaram conhecidos como “peripatéticos”: a tradição diz que é porque ele ensinava caminhando, mas o nome provavelmente vem do passeio coberto (perípatos) da escola. Com seus alunos, reuniu as constituições de 158 cidades e observou animais com cuidado de biólogo. Quando Alexandre morreu, o clima contra os macedônios em Atenas o levou a sair da cidade; morreu no ano seguinte.",
    "Os textos que temos são, em grande parte, anotações de aula, o que explica o estilo seco. A Ética a Nicômaco, por exemplo, é um curso sobre como viver bem."
   ],
   "pergunta": "Qual é o bem supremo de uma vida humana, e como alguém se torna bom?",
@@ -4896,6 +4954,35 @@
     "verso": "Não dá um critério claro de ação: “faça o que o virtuoso faria” não resolve dilemas."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Aristóteles (em inglês)",
+     "url": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+     "nome": "World History Encyclopedia, Aristóteles (em inglês)",
+     "url": "https://www.worldhistory.org/aristotle/"
+    },
+    {
+     "nome": "Wikipédia, Constituição dos atenienses (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "“Peripatéticos” vinha, com certeza, de dar aulas caminhando.",
+     "depois": "Essa é a tradição. O nome provavelmente vem do passeio coberto da escola.",
+     "fonte": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+     "antes": "Aristóteles aparecia sozinho como autor da coleção de 158 constituições.",
+     "depois": "A coleção é vista como trabalho dele com os alunos.",
+     "fonte": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -4995,14 +5082,14 @@
   "ficha": "epicteto-e-seneca",
   "contexto": [
    "Epicteto nasceu escravizado em Hierápolis, na Frígia (atual Turquia). Em Roma, pertenceu a Epafrodito, secretário do imperador Nero, que lhe permitiu estudar com o estoico Musônio Rufo. Era manco, segundo algumas fontes por maus-tratos.",
-   "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos da cidade, por volta do ano 93. Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
-   "O estoicismo já tinha três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
+   "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos, entre os anos 89 e 93 (as fontes divergem). Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
+   "O estoicismo já tinha mais de três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
   ],
   "pergunta": "Como ser livre e tranquilo quando quase nada na vida depende de nós?",
   "conceitos": [
    {
     "nome": "Dicotomia do controle",
-    "explicacao": "A primeira frase do Manual separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
+    "explicacao": "O nome é moderno, mas a ideia abre o Manual, que separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
     "exemplo": "A nota da prova não depende só de você; o quanto você estudou, sim. Pôr a energia na segunda coisa é mais sensato."
    },
    {
@@ -5084,6 +5171,39 @@
     "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Epicteto (em inglês)",
+     "url": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+     "nome": "Epicteto, Manual, texto completo no Projeto Gutenberg (em inglês)",
+     "url": "https://www.gutenberg.org/ebooks/45109.txt.utf-8"
+    },
+    {
+     "nome": "Wikipédia, Epicteto (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Epictetus"
+    },
+    {
+     "nome": "Discover Psychology, artigo sobre estoicismo e terapia cognitiva (2024, em inglês)",
+     "url": "https://link.springer.com/article/10.1007/s44202-024-00121-w"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A expulsão dos filósofos tinha uma data só: cerca de 93.",
+     "depois": "Entre 89 e 93, porque as fontes divergem.",
+     "fonte": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+     "antes": "“Dicotomia do controle” parecia um termo de Epicteto.",
+     "depois": "O texto avisa que o nome é moderno. A ideia é dele.",
+     "fonte": "https://www.gutenberg.org/ebooks/45109.txt.utf-8"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -5171,7 +5291,7 @@
   "contexto": [
    "Lúcio Aneu Sêneca nasceu em Córdoba, na Hispânia romana, numa família rica, e foi educado em Roma. Foi advogado e senador, sofreu de doenças respiratórias a vida toda e passou oito anos exilado na Córsega por ordem do imperador Cláudio.",
    "Chamado de volta, tornou-se tutor e depois conselheiro do jovem Nero, e um dos homens mais ricos de Roma. Quando Nero virou tirano, Sêneca tentou se afastar. Em 65, acusado de participar de uma conspiração, recebeu ordem de se matar e obedeceu.",
-   "Escreveu tragédias, tratados e as Cartas a Lucílio, 124 cartas sobre como viver. É o estoico mais lido de todos os tempos, e também o mais acusado de não viver o que pregava."
+   "Escreveu tragédias, tratados e as Cartas a Lucílio, 124 cartas sobre como viver. É um dos estoicos mais lidos até hoje, e também um dos mais acusados de não viver o que pregava."
   ],
   "pergunta": "Por que a vida parece curta, e como usar bem o tempo que temos?",
   "conceitos": [
@@ -5259,6 +5379,29 @@
     "verso": "Trata o tempo como escolha pessoal e ignora quem não controla a própria agenda: trabalhadores, escravizados, cuidadores."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Sêneca (em inglês)",
+     "url": "https://plato.stanford.edu/entries/seneca/"
+    },
+    {
+     "nome": "Internet Encyclopedia of Philosophy, Sêneca (em inglês)",
+     "url": "https://iep.utm.edu/seneca"
+    },
+    {
+     "nome": "Wikipédia, Sêneca (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "“O estoico mais lido de todos os tempos.”",
+     "depois": "“Um dos estoicos mais lidos até hoje.” Não achei como provar a frase antiga."
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -5344,7 +5487,7 @@
   "tema": true,
   "contexto": [
    "Agostinho nasceu em 354 em Tagaste, no norte da África (atual Argélia). Depois de uma juventude agitada, converteu-se ao cristianismo e virou bispo de Hipona. Escreveu Confissões e A cidade de Deus, unindo a fé cristã a ideias de Platão.",
-   "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, recém-redescoberto pelos europeus graças a tradutores árabes e judeus, para mostrar que fé e razão não se contradizem.",
+   "Tomás de Aquino nasceu em 1225 na Itália, foi frade dominicano e professor em Paris. Na Suma teológica, usou Aristóteles, que os europeus tinham voltado a ler havia pouco, em traduções para o latim feitas do árabe e do grego, para mostrar que fé e razão não se contradizem.",
    "A filosofia medieval não foi um período de “trevas”: houve universidades, debates e a transmissão do saber grego por pensadores islâmicos como Avicena e Averróis."
   ],
   "pergunta": "Fé e razão podem conviver?",
@@ -5352,7 +5495,7 @@
    {
     "nome": "Crer para compreender",
     "explicacao": "Para Agostinho, a fé ilumina a razão: é preciso crer para entender as verdades mais altas.",
-    "exemplo": "“Creio para compreender.”"
+    "exemplo": "“Crê para que compreendas” (Sermão 43). A versão “creio para compreender” é de Anselmo, uns sete séculos depois, inspirada em Agostinho."
    },
    {
     "nome": "Livre-arbítrio e o mal",
@@ -5375,7 +5518,7 @@
    "passos": [
     "Vemos que as coisas mudam e se movem.",
     "Tudo o que se move é movido por outra coisa.",
-    "Não pode haver uma cadeia infinita de motores, senão nada começaria a se mover.",
+    "Não pode haver uma cadeia infinita de motores que dependem um do outro agora: sem um primeiro, nenhum moveria nada. Tomás não fala aqui do começo do mundo no tempo.",
     "Logo, existe um primeiro motor que não é movido por nada, e a esse chamamos Deus."
    ],
    "fonte": "Tomás de Aquino, Suma teológica, I, questão 2, artigo 3."
@@ -5429,6 +5572,48 @@
     "verso": "Por que a cadeia infinita seria impossível, e por que o primeiro motor seria o Deus cristão."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Agostinho (em inglês)",
+     "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Tomás de Aquino (em inglês)",
+     "url": "https://plato.stanford.edu/entries/aquinas/"
+    },
+    {
+     "nome": "Centro de Pesquisa sobre Agostinho, Würzburg, “Crede ut intellegas” (em alemão)",
+     "url": "https://www.augustinus.de/crede-ut-intellegas/"
+    },
+    {
+     "nome": "Wikipédia, Credo ut intelligam (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Credo_ut_intelligam"
+    },
+    {
+     "nome": "Wikipédia, Guilherme de Moerbeke (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/William_of_Moerbeke"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A frase “Creio para compreender” era dada como de Agostinho.",
+     "depois": "A dele é “Crê para que compreendas”. A outra forma é de Anselmo.",
+     "fonte": "https://en.wikipedia.org/wiki/Credo_ut_intelligam"
+    },
+    {
+     "antes": "Aristóteles teria voltado à Europa só por tradutores árabes e judeus.",
+     "depois": "Houve traduções do árabe e também diretas do grego.",
+     "fonte": "https://en.wikipedia.org/wiki/William_of_Moerbeke"
+    },
+    {
+     "antes": "A primeira via parecia falar do começo do movimento no passado.",
+     "depois": "Ela fala de causas que dependem uma da outra ao mesmo tempo.",
+     "fonte": "https://plato.stanford.edu/entries/aquinas/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -5513,7 +5698,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Criou o plano cartesiano, que você usa nos gráficos.",
+   "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Ajudou a criar a geometria analítica, e o plano cartesiano, que você usa nos gráficos, leva o nome dele.",
    "Viveu num tempo de crise das certezas: a astronomia de Copérnico e Galileu derrubava o que se ensinava havia séculos. Descartes quis encontrar uma base que ninguém pudesse duvidar.",
    "Em Meditações (1641), decidiu duvidar de tudo o que pudesse ser posto em dúvida, até achar algo certo. Morreu em 1650 em Estocolmo, para onde tinha ido dar aulas à rainha Cristina da Suécia."
   ],
@@ -5526,7 +5711,7 @@
    },
    {
     "nome": "Cogito",
-    "explicacao": "“Penso, logo existo.” Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
+    "explicacao": "“Penso, logo existo” é a forma famosa. Nas Meditações, ele escreve “eu sou, eu existo”. Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
     "exemplo": "Mesmo que tudo seja sonho, existe alguém sonhando."
    },
    {
@@ -5599,6 +5784,27 @@
     "verso": "Como algo imaterial, a mente, pode mover o corpo."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Descartes (em inglês)",
+     "url": "https://plato.stanford.edu/entries/descartes/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Descartes teria criado o plano cartesiano como usamos hoje.",
+     "depois": "Ele ajudou a criar a geometria analítica. O plano leva o nome dele.",
+     "fonte": "https://plato.stanford.edu/entries/descartes/"
+    },
+    {
+     "antes": "“Penso, logo existo” parecia ser frase das Meditações.",
+     "depois": "Nas Meditações a ideia aparece com outras palavras.",
+     "fonte": "https://plato.stanford.edu/entries/descartes/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -5683,7 +5889,7 @@
   "contexto": [
    "David Hume nasceu em Edimburgo, na Escócia, numa família de pequena nobreza sem muito dinheiro. Estudou na universidade da cidade, desistiu do Direito e, aos vinte e poucos anos, foi para a França escrever o Tratado da natureza humana (1739–1740).",
    "O livro, nas palavras dele, “saiu natimorto da gráfica”. Hume então reescreveu as ideias em textos mais curtos e claros, como a Investigação sobre o entendimento humano (1748), e ficou famoso como historiador com uma História da Inglaterra em seis volumes.",
-   "Foi recusado duas vezes como professor universitário por ser considerado ateu. Viveu o auge do Iluminismo escocês, foi amigo de Adam Smith e é lembrado como o grande cético do empirismo: aquele que levou a sério a ideia de que todo conhecimento vem da experiência, até as últimas consequências."
+   "Foi recusado duas vezes como professor universitário em parte pela fama de cético e ateu. Viveu o auge do Iluminismo escocês, foi amigo de Adam Smith e é lembrado como o grande cético do empirismo: aquele que levou a sério a ideia de que todo conhecimento vem da experiência, até as últimas consequências."
   ],
   "pergunta": "Como sabemos que o sol vai nascer amanhã, se nunca vimos o amanhã?",
   "conceitos": [
@@ -5700,7 +5906,7 @@
    {
     "nome": "O problema da indução e o hábito",
     "explicacao": "Esperamos que o futuro seja como o passado, mas nenhum raciocínio prova isso sem já supor o que quer provar. O que nos leva a esperar é o hábito (costume), não a razão. Para Hume, isso não é motivo para parar de agir, e sim para ser modesto.",
-    "exemplo": "O peru que é alimentado todo dia às 9h e “conclui” que sempre será, até a véspera do Natal (exemplo popularizado depois por Bertrand Russell)."
+    "exemplo": "A galinha que é alimentada todo dia e “conclui” que sempre será, até o dia em que o dono lhe torce o pescoço (exemplo de Bertrand Russell, que muita gente reconta com um peru)."
    },
    {
     "nome": "A razão é escrava das paixões",
@@ -5791,6 +5997,31 @@
     "verso": "Aceitou que a indução não se justifica e propôs que a ciência avança tentando refutar hipóteses, não acumulando confirmações."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Hume (em inglês)",
+     "url": "https://plato.stanford.edu/entries/hume/"
+    },
+    {
+     "nome": "Bertrand Russell, trecho sobre a indução em Os problemas da filosofia (em inglês)",
+     "url": "https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/slides/induction_senses/Russell_Problems_Philosophy.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "O exemplo de Russell era contado com um peru no Natal.",
+     "depois": "No texto de Russell é uma galinha. O peru veio em versões posteriores.",
+     "fonte": "https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/slides/induction_senses/Russell_Problems_Philosophy.pdf"
+    },
+    {
+     "antes": "Hume teria perdido as duas vagas de professor só por ser considerado ateu.",
+     "depois": "A fama de cético e ateu pesou em parte.",
+     "fonte": "https://plato.stanford.edu/entries/hume/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -5896,13 +6127,13 @@
   "contexto": [
    "Jeremy Bentham nasceu em Londres em 1748. Defendeu reformas radicais para a época: fim da escravidão, direitos das mulheres, fim da pena por homossexualidade e atenção ao sofrimento dos animais.",
    "John Stuart Mill, nascido em 1806, foi educado pelo pai, amigo de Bentham, para ser um gênio: aprendeu grego aos 3 anos. Aos 20, teve uma crise depressiva e saiu dela lendo poesia, o que mudou sua visão de felicidade.",
-   "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859) e, com Harriet Taylor, A sujeição das mulheres (1869). Foi deputado e defendeu o voto feminino no Parlamento inglês."
+   "Mill escreveu O utilitarismo (1861), Sobre a liberdade (1859), que dedicou a Harriet Taylor, sua esposa e parceira de ideias, e A sujeição das mulheres (1869), publicado depois da morte dela e próximo do que ela já defendia num ensaio de 1851. Foi deputado e defendeu o voto feminino no Parlamento inglês."
   ],
   "pergunta": "Uma ação é certa quando produz mais felicidade?",
   "conceitos": [
    {
     "nome": "Princípio de utilidade",
-    "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas.",
+    "explicacao": "A ação certa é a que produz a maior felicidade para o maior número de pessoas afetadas. O próprio Bentham depois preferiu dizer só “maior felicidade”, para não parecer que a maioria pode sacrificar a minoria.",
     "exemplo": "Uma política que melhora a vida de muitos e prejudica pouco."
    },
    {
@@ -5917,7 +6148,7 @@
    },
    {
     "nome": "Princípio do dano",
-    "explicacao": "Em Sobre a liberdade, Mill diz que o Estado só pode limitar a liberdade de alguém para evitar dano a outros.",
+    "explicacao": "Em Sobre a liberdade, Mill diz que o Estado e a sociedade só podem limitar a liberdade de alguém para evitar dano a outros. Ele inclui a pressão da opinião pública, e não só a lei.",
     "exemplo": "Proibir dirigir bêbado, mas não proibir alguém de ter uma opinião impopular."
    }
   ],
@@ -5929,7 +6160,7 @@
     "Pelo cálculo utilitarista, salvar cinco e perder um é melhor.",
     "Mas muita gente sente que empurrar uma pessoa para parar o bonde seria errado, mesmo com a mesma conta, o que mostra os limites do cálculo."
    ],
-   "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976), sobre o problema do bonde."
+   "fonte": "Philippa Foot (1967) e Judith Jarvis Thomson (1976 e 1985), sobre o problema do bonde."
   },
   "criticas": [
    {
@@ -5963,7 +6194,7 @@
     "modulo": "aula:utilitarismo",
     "nivel": 1,
     "frente": "O que é o princípio do dano de Mill?",
-    "verso": "O Estado só pode limitar a liberdade para evitar dano a outros."
+    "verso": "O Estado e a sociedade só podem limitar a liberdade de alguém para evitar dano a outros."
    },
    {
     "id": "p.utilitarismo-4",
@@ -5980,6 +6211,44 @@
     "verso": "Pessoas não podem ser usadas só como meio, mesmo para um bem maior."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Bentham (em inglês)",
+     "url": "https://plato.stanford.edu/entries/bentham/"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, John Stuart Mill (em inglês)",
+     "url": "https://plato.stanford.edu/entries/mill/"
+    },
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Harriet Taylor Mill (em inglês)",
+     "url": "https://plato.stanford.edu/entries/harriet-mill/"
+    },
+    {
+     "nome": "Cambridge University Press, introdução a um livro sobre o problema do bonde (em inglês)",
+     "url": "https://assets.cambridge.org/97810092/55622/excerpt/9781009255622_excerpt.pdf"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A sujeição das mulheres aparecia como escrita com Harriet Taylor.",
+     "depois": "O livro é de Mill. Ela morreu em 1858 e influenciou as ideias dele.",
+     "fonte": "https://plato.stanford.edu/entries/harriet-mill/"
+    },
+    {
+     "antes": "O princípio do dano limitava só o Estado.",
+     "depois": "Limita também a sociedade, como a pressão da opinião pública.",
+     "fonte": "https://plato.stanford.edu/entries/mill/"
+    },
+    {
+     "antes": "“Maior número” aparecia sem ressalva.",
+     "depois": "O texto conta que Bentham depois abandonou essa parte da fórmula.",
+     "fonte": "https://plato.stanford.edu/entries/bentham/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -6061,8 +6330,8 @@
   "ano": 1724,
   "ficha": "immanuel-kant",
   "contexto": [
-   "Immanuel Kant nasceu em Königsberg, na Prússia (hoje Kaliningrado, na Rússia), filho de um seleiro, numa família religiosa e pobre. Quase nunca saiu da cidade e ficou famoso pela rotina tão regular que, segundo a lenda, os vizinhos acertavam o relógio pelo seu passeio da tarde.",
-   "Foi professor por décadas antes de publicar a obra que mudou a filosofia: a Crítica da razão pura (1781), escrita depois de mais de dez anos de silêncio. Vieram depois a Fundamentação da metafísica dos costumes (1785) e a Crítica da razão prática (1788).",
+   "Immanuel Kant nasceu em Königsberg, na Prússia (hoje Kaliningrado, na Rússia), filho de um seleiro, numa família religiosa e pobre. Fora os anos em que foi professor particular nos arredores, viveu sempre ali, e ficou famoso pela rotina tão regular que, segundo a lenda, os vizinhos acertavam o relógio pelo seu passeio da tarde.",
+   "Foi professor por décadas antes de publicar a obra que mudou a filosofia: a Crítica da razão pura (1781), escrita depois de cerca de dez anos quase sem publicar. Vieram depois a Fundamentação da metafísica dos costumes (1785) e a Crítica da razão prática (1788).",
    "Viveu o Iluminismo e a Revolução Francesa. No texto curto “Resposta à pergunta: o que é o Esclarecimento?” (1784), resumiu o espírito da época: “Ouse saber! Tenha coragem de usar seu próprio entendimento.”"
   ],
   "pergunta": "Como saber o que é certo fazer, mesmo quando ninguém está olhando e quando mentir seria vantajoso?",
@@ -6178,6 +6447,31 @@
     "verso": "É formal demais: mostra o que é contraditório, mas não dá o conteúdo concreto do que fazer."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Kant (em inglês)",
+     "url": "https://plato.stanford.edu/entries/kant/"
+    },
+    {
+     "nome": "Wikipédia, Sobre um suposto direito de mentir (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/On_a_Supposed_Right_to_Tell_Lies_from_Benevolent_Motives"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Kant “quase nunca saiu da cidade”.",
+     "depois": "Ele passou seis anos como professor particular fora dela.",
+     "fonte": "https://plato.stanford.edu/entries/kant/"
+    },
+    {
+     "antes": "“Mais de dez anos de silêncio.”",
+     "depois": "Cerca de dez anos, entre 1770 e 1781, quase sem publicar.",
+     "fonte": "https://plato.stanford.edu/entries/kant/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -6323,7 +6617,7 @@
   "criticas": [
    {
     "quem": "Historiadores do texto",
-    "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, montado a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele."
+    "texto": "Muito do “Nietzsche” lido no início do século XX era a edição da irmã, como o livro A vontade de poder, que ela e Peter Gast, amigo dele, montaram a partir de anotações. É preciso ler as edições críticas antes de atribuir certas ideias a ele."
    },
    {
     "quem": "Leitores democráticos e igualitários",
@@ -6377,7 +6671,7 @@
     "modulo": "aula:nietzsche",
     "nivel": 4,
     "frente": "Por que é preciso cuidado com A vontade de poder?",
-    "verso": "Foi montado pela irmã a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava."
+    "verso": "Foi montado pela irmã e por Peter Gast a partir de anotações, e ela aproximou Nietzsche do antissemitismo que ele criticava."
    },
    {
     "id": "p.nietzsche-7",
@@ -6387,6 +6681,30 @@
     "verso": "Mostrar a origem de um valor não prova que ele seja falso: uma ideia pode nascer de ressentimento e ainda ser correta."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Internet Encyclopedia of Philosophy, Nietzsche (em inglês)",
+     "url": "https://iep.utm.edu/nietzsch/"
+    },
+    {
+     "nome": "Wikipédia, Nietzsche (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+    },
+    {
+     "nome": "Wikipédia, A vontade de poder (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/The_Will_to_Power_(manuscript)"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A vontade de poder teria sido montado só pela irmã.",
+     "depois": "Foi montado por ela e por Peter Gast, amigo de Nietzsche.",
+     "fonte": "https://en.wikipedia.org/wiki/The_Will_to_Power_(manuscript)"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -6597,6 +6915,24 @@
     "verso": "Recusou a independência total; críticos anticoloniais viram nisso o limite de um francês da colônia."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Camus (em inglês)",
+     "url": "https://plato.stanford.edu/entries/camus/"
+    },
+    {
+     "nome": "Wikipédia, Camus (em inglês)",
+     "url": "https://en.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+     "nome": "EBSCO Research Starters, Albert Camus (em inglês)",
+     "url": "https://ebsco.com/research-starters/history/albert-camus"
+    }
+   ],
+   "correcoes": []
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -6699,9 +7035,9 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-   "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Viveu a vida toda com Simone de Beauvoir, numa relação aberta e de parceria intelectual.",
+   "Jean-Paul Sartre nasceu em Paris em 1905. Foi professor, prisioneiro de guerra dos alemães em 1940 e participou da Resistência intelectual. Teve com Simone de Beauvoir, até morrer, uma relação aberta e uma parceria intelectual, mas os dois nunca moraram na mesma casa.",
    "Escreveu O ser e o nada (1943), romances como A náusea e peças de teatro. Em 1945 deu a conferência O existencialismo é um humanismo, que virou um manifesto popular.",
-   "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu dezenas de milhares de pessoas em Paris."
+   "Em 1964 recusou o Prêmio Nobel de Literatura, dizendo que um escritor não deve se transformar em instituição. Seu enterro, em 1980, reuniu de 50 mil a 100 mil pessoas em Paris, segundo as estimativas."
   ],
   "pergunta": "Se não há uma natureza humana pronta, quem decide quem você é?",
   "conceitos": [
@@ -6785,6 +7121,30 @@
     "verso": "Pobreza, opressão e hábitos limitam muito as escolhas reais."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Sartre (em inglês)",
+     "url": "https://plato.stanford.edu/entries/sartre/"
+    },
+    {
+     "nome": "The New York Review of Books, a carta de Sartre sobre o Nobel (1964, em inglês)",
+     "url": "https://www.nybooks.com/articles/1964/12/17/sartre-on-the-nobel-prize/"
+    },
+    {
+     "nome": "Internet Encyclopedia of Philosophy, Beauvoir (em inglês)",
+     "url": "https://iep.utm.edu/simone-de-beauvoir/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "Sartre teria vivido a vida toda com Beauvoir.",
+     "depois": "Foram parceiros até o fim, mas nunca moraram na mesma casa.",
+     "fonte": "https://iep.utm.edu/simone-de-beauvoir/"
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [
@@ -6868,8 +7228,8 @@
   "ano": 1908,
   "ficha": "albert-camus-e-simone-de-beauvoir",
   "contexto": [
-   "Simone de Beauvoir nasceu em Paris, numa família burguesa católica que empobreceu depois da Primeira Guerra. Sem dote para casar, foi incentivada a estudar e trabalhar. Em 1929 ficou em segundo lugar na agregação de filosofia, o concurso mais difícil da França; Sartre ficou em primeiro.",
-   "Ela e Sartre mantiveram por toda a vida uma relação aberta e uma parceria intelectual. Beauvoir foi professora até 1943 e depois viveu de escrever romances, ensaios e memórias.",
+   "Simone de Beauvoir nasceu em Paris, numa família burguesa católica que empobreceu depois da Primeira Guerra. Sem dote para casar, foi incentivada a estudar e trabalhar. Em 1929 ficou em segundo lugar na agregação de filosofia, um dos concursos mais disputados da França; Sartre ficou em primeiro.",
+   "Ela e Sartre mantiveram por toda a vida uma relação aberta e uma parceria intelectual. Beauvoir foi professora até 1943, quando perdeu o cargo, e depois viveu de escrever romances, ensaios e memórias.",
    "Publicou Por uma moral da ambiguidade em 1947 e O segundo sexo em 1949. O livro foi um escândalo, entrou no índice de livros proibidos do Vaticano e se tornou base do feminismo da segunda metade do século XX. Ela militou pelo direito ao aborto na França e morreu em Paris em 1986."
   ],
   "pergunta": "O que faz de alguém uma “mulher”: a natureza ou a sociedade? E por que isso importa para a liberdade?",
@@ -6882,7 +7242,7 @@
    {
     "nome": "A mulher como o Outro",
     "explicacao": "A humanidade foi definida a partir do homem, tomado como sujeito, padrão e neutro. A mulher aparece como o Outro, definida em relação a ele, como desvio ou complemento.",
-    "exemplo": "Dizer “o homem” para falar de toda a humanidade, ou testar medicamentos e equipamentos de segurança só em corpos masculinos."
+    "exemplo": "Dizer “o homem” para falar de toda a humanidade, ou testar medicamentos e equipamentos de segurança pensando sobretudo em corpos masculinos."
    },
    {
     "nome": "Transcendência e imanência",
@@ -6978,6 +7338,29 @@
     "verso": "Beauvoir separa sexo biológico e gênero construído; Butler pergunta se o próprio sexo também não é lido por normas sociais."
    }
   ],
+  "revisao": {
+   "em": "2026-12-23",
+   "fontes": [
+    {
+     "nome": "Stanford Encyclopedia of Philosophy, Beauvoir (em inglês)",
+     "url": "https://plato.stanford.edu/entries/beauvoir/"
+    },
+    {
+     "nome": "Internet Encyclopedia of Philosophy, Beauvoir (em inglês)",
+     "url": "https://iep.utm.edu/simone-de-beauvoir/"
+    }
+   ],
+   "correcoes": [
+    {
+     "antes": "A agregação era “o concurso mais difícil da França”.",
+     "depois": "“Um dos mais disputados.” Não achei como provar a frase antiga."
+    },
+    {
+     "antes": "Testes de remédios seriam feitos “só” em corpos masculinos.",
+     "depois": "A frase era exagerada. Agora diz “sobretudo”."
+    }
+   ]
+  },
   "area": "filosofia",
   "guiada": {
    "passos": [

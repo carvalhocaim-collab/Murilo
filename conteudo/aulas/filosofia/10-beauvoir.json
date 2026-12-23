@@ -5,8 +5,8 @@
   "ano": 1908,
   "ficha": "albert-camus-e-simone-de-beauvoir",
   "contexto": [
-    "Simone de Beauvoir nasceu em Paris, numa família burguesa católica que empobreceu depois da Primeira Guerra. Sem dote para casar, foi incentivada a estudar e trabalhar. Em 1929 ficou em segundo lugar na agregação de filosofia, o concurso mais difícil da França; Sartre ficou em primeiro.",
-    "Ela e Sartre mantiveram por toda a vida uma relação aberta e uma parceria intelectual. Beauvoir foi professora até 1943 e depois viveu de escrever romances, ensaios e memórias.",
+    "Simone de Beauvoir nasceu em Paris, numa família burguesa católica que empobreceu depois da Primeira Guerra. Sem dote para casar, foi incentivada a estudar e trabalhar. Em 1929 ficou em segundo lugar na agregação de filosofia, um dos concursos mais disputados da França; Sartre ficou em primeiro.",
+    "Ela e Sartre mantiveram por toda a vida uma relação aberta e uma parceria intelectual. Beauvoir foi professora até 1943, quando perdeu o cargo, e depois viveu de escrever romances, ensaios e memórias.",
     "Publicou Por uma moral da ambiguidade em 1947 e O segundo sexo em 1949. O livro foi um escândalo, entrou no índice de livros proibidos do Vaticano e se tornou base do feminismo da segunda metade do século XX. Ela militou pelo direito ao aborto na França e morreu em Paris em 1986."
   ],
   "pergunta": "O que faz de alguém uma “mulher”: a natureza ou a sociedade? E por que isso importa para a liberdade?",
@@ -19,7 +19,7 @@
     {
       "nome": "A mulher como o Outro",
       "explicacao": "A humanidade foi definida a partir do homem, tomado como sujeito, padrão e neutro. A mulher aparece como o Outro, definida em relação a ele, como desvio ou complemento.",
-      "exemplo": "Dizer “o homem” para falar de toda a humanidade, ou testar medicamentos e equipamentos de segurança só em corpos masculinos."
+      "exemplo": "Dizer “o homem” para falar de toda a humanidade, ou testar medicamentos e equipamentos de segurança pensando sobretudo em corpos masculinos."
     },
     {
       "nome": "Transcendência e imanência",
@@ -49,19 +49,79 @@
     "fonte": "Beauvoir, O segundo sexo (1949), introdução e início do volume II."
   },
   "criticas": [
-    { "quem": "Feminismo negro (bell hooks, Lélia Gonzalez)", "texto": "O segundo sexo toma como modelo a mulher branca, europeia e de classe média; raça e classe mudam muito o que é ser mulher. Mulheres negras, por exemplo, sempre trabalharam fora de casa." },
-    { "quem": "Judith Butler", "texto": "Beauvoir ainda separa um sexo biológico dado de um gênero construído; Butler pergunta se o próprio “sexo” também não é lido através de normas sociais." },
-    { "quem": "Feminismos da diferença", "texto": "Ao valorizar a transcendência e o trabalho fora de casa, Beauvoir desvalorizaria a maternidade e o cuidado em vez de reconhecê-los como experiência e trabalho." }
+    {
+      "quem": "Feminismo negro (bell hooks, Lélia Gonzalez)",
+      "texto": "O segundo sexo toma como modelo a mulher branca, europeia e de classe média; raça e classe mudam muito o que é ser mulher. Mulheres negras, por exemplo, sempre trabalharam fora de casa."
+    },
+    {
+      "quem": "Judith Butler",
+      "texto": "Beauvoir ainda separa um sexo biológico dado de um gênero construído; Butler pergunta se o próprio “sexo” também não é lido através de normas sociais."
+    },
+    {
+      "quem": "Feminismos da diferença",
+      "texto": "Ao valorizar a transcendência e o trabalho fora de casa, Beauvoir desvalorizaria a maternidade e o cuidado em vez de reconhecê-los como experiência e trabalho."
+    }
   ],
   "ligacao": "Beauvoir é central para o Rascunho quando o assunto é trabalho invisível: o cuidado que se refaz todo dia e que ninguém conta como trabalho. A crítica do feminismo negro lembra de perguntar sempre: que mulher está sendo descrita?",
   "leia": "Beauvoir, O segundo sexo, introdução do volume I (nível 4).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que significa “ninguém nasce mulher: torna-se mulher”?", "verso": "Nenhum destino biológico define a mulher; o “feminino” é produzido pela sociedade, pela educação e pelas instituições." },
-    { "nivel": 1, "frente": "O que Beauvoir quer dizer com a mulher como o Outro?", "verso": "A humanidade foi definida a partir do homem como sujeito e padrão; a mulher aparece como desvio ou complemento." },
-    { "nivel": 1, "frente": "Qual a diferença entre transcendência e imanência?", "verso": "Transcendência: projetar-se, criar, escolher. Imanência: repetição e conservação. A opressão confinou as mulheres à imanência." },
-    { "nivel": 1, "frente": "O que é “situação” em Beauvoir?", "verso": "As condições concretas (corpo, classe, época, leis) em que a liberdade é exercida. Sem mudá-las, a liberdade fica no papel." },
-    { "nivel": 1, "frente": "Em que ano saiu O segundo sexo?", "verso": "1949." },
-    { "nivel": 4, "frente": "Qual a crítica do feminismo negro a O segundo sexo?", "verso": "Toma como modelo a mulher branca, europeia e de classe média, sem considerar raça e classe." },
-    { "nivel": 4, "frente": "Qual a crítica de Judith Butler a Beauvoir?", "verso": "Beauvoir separa sexo biológico e gênero construído; Butler pergunta se o próprio sexo também não é lido por normas sociais." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que significa “ninguém nasce mulher: torna-se mulher”?",
+      "verso": "Nenhum destino biológico define a mulher; o “feminino” é produzido pela sociedade, pela educação e pelas instituições."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Beauvoir quer dizer com a mulher como o Outro?",
+      "verso": "A humanidade foi definida a partir do homem como sujeito e padrão; a mulher aparece como desvio ou complemento."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre transcendência e imanência?",
+      "verso": "Transcendência: projetar-se, criar, escolher. Imanência: repetição e conservação. A opressão confinou as mulheres à imanência."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é “situação” em Beauvoir?",
+      "verso": "As condições concretas (corpo, classe, época, leis) em que a liberdade é exercida. Sem mudá-las, a liberdade fica no papel."
+    },
+    {
+      "nivel": 1,
+      "frente": "Em que ano saiu O segundo sexo?",
+      "verso": "1949."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica do feminismo negro a O segundo sexo?",
+      "verso": "Toma como modelo a mulher branca, europeia e de classe média, sem considerar raça e classe."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Judith Butler a Beauvoir?",
+      "verso": "Beauvoir separa sexo biológico e gênero construído; Butler pergunta se o próprio sexo também não é lido por normas sociais."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Beauvoir (em inglês)",
+        "url": "https://plato.stanford.edu/entries/beauvoir/"
+      },
+      {
+        "nome": "Internet Encyclopedia of Philosophy, Beauvoir (em inglês)",
+        "url": "https://iep.utm.edu/simone-de-beauvoir/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A agregação era “o concurso mais difícil da França”.",
+        "depois": "“Um dos mais disputados.” Não achei como provar a frase antiga."
+      },
+      {
+        "antes": "Testes de remédios seriam feitos “só” em corpos masculinos.",
+        "depois": "A frase era exagerada. Agora diz “sobretudo”."
+      }
+    ]
+  }
 }

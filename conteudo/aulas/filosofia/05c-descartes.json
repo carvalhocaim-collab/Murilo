@@ -6,7 +6,7 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Criou o plano cartesiano, que você usa nos gráficos.",
+    "René Descartes nasceu na França em 1596, estudou com os jesuítas e foi soldado antes de se dedicar à filosofia e à matemática. Ajudou a criar a geometria analítica, e o plano cartesiano, que você usa nos gráficos, leva o nome dele.",
     "Viveu num tempo de crise das certezas: a astronomia de Copérnico e Galileu derrubava o que se ensinava havia séculos. Descartes quis encontrar uma base que ninguém pudesse duvidar.",
     "Em Meditações (1641), decidiu duvidar de tudo o que pudesse ser posto em dúvida, até achar algo certo. Morreu em 1650 em Estocolmo, para onde tinha ido dar aulas à rainha Cristina da Suécia."
   ],
@@ -19,7 +19,7 @@
     },
     {
       "nome": "Cogito",
-      "explicacao": "“Penso, logo existo.” Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
+      "explicacao": "“Penso, logo existo” é a forma famosa. Nas Meditações, ele escreve “eu sou, eu existo”. Mesmo duvidando de tudo, quem duvida está pensando, e para pensar precisa existir.",
       "exemplo": "Mesmo que tudo seja sonho, existe alguém sonhando."
     },
     {
@@ -81,5 +81,26 @@
       "frente": "Qual a pergunta de Elisabeth da Boêmia a Descartes?",
       "verso": "Como algo imaterial, a mente, pode mover o corpo."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Descartes (em inglês)",
+        "url": "https://plato.stanford.edu/entries/descartes/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Descartes teria criado o plano cartesiano como usamos hoje.",
+        "depois": "Ele ajudou a criar a geometria analítica. O plano leva o nome dele.",
+        "fonte": "https://plato.stanford.edu/entries/descartes/"
+      },
+      {
+        "antes": "“Penso, logo existo” parecia ser frase das Meditações.",
+        "depois": "Nas Meditações a ideia aparece com outras palavras.",
+        "fonte": "https://plato.stanford.edu/entries/descartes/"
+      }
+    ]
+  }
 }

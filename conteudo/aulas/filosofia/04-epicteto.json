@@ -6,14 +6,14 @@
   "ficha": "epicteto-e-seneca",
   "contexto": [
     "Epicteto nasceu escravizado em Hierápolis, na Frígia (atual Turquia). Em Roma, pertenceu a Epafrodito, secretário do imperador Nero, que lhe permitiu estudar com o estoico Musônio Rufo. Era manco, segundo algumas fontes por maus-tratos.",
-    "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos da cidade, por volta do ano 93. Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
-    "O estoicismo já tinha três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
+    "Depois de liberto, ensinou filosofia em Roma até que o imperador Domiciano expulsou os filósofos, entre os anos 89 e 93 (as fontes divergem). Mudou-se para Nicópolis, na Grécia, e abriu uma escola. Não escreveu nada: seu aluno Arriano anotou as aulas nas Diatribes e fez um resumo, o Manual (Encheirídion).",
+    "O estoicismo já tinha mais de três séculos. Nascido em Atenas com Zenão, ensinava que viver bem é viver de acordo com a razão e a natureza."
   ],
   "pergunta": "Como ser livre e tranquilo quando quase nada na vida depende de nós?",
   "conceitos": [
     {
       "nome": "Dicotomia do controle",
-      "explicacao": "A primeira frase do Manual separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
+      "explicacao": "O nome é moderno, mas a ideia abre o Manual, que separa o que depende de nós (nossos juízos, desejos, escolhas) do que não depende (corpo, bens, reputação, cargos). Sofremos quando tratamos como nosso o que não é.",
       "exemplo": "A nota da prova não depende só de você; o quanto você estudou, sim. Pôr a energia na segunda coisa é mais sensato."
     },
     {
@@ -43,17 +43,79 @@
     "fonte": "Epicteto, Manual, 1; Diatribes, I, 1."
   },
   "criticas": [
-    { "quem": "Críticos políticos", "texto": "Ensinar que as condições externas não importam pode servir para aceitar a injustiça, em vez de mudá-la." },
-    { "quem": "Psicologia", "texto": "Muito do que parece “depender de nós”, como emoções e juízos automáticos, depende de corpo, história e ambiente. A fronteira é menos nítida do que Epicteto supõe." },
-    { "quem": "Aristóteles (antes dele)", "texto": "Bens externos, como amigos e saúde, fazem parte de uma vida boa; não são indiferentes." }
+    {
+      "quem": "Críticos políticos",
+      "texto": "Ensinar que as condições externas não importam pode servir para aceitar a injustiça, em vez de mudá-la."
+    },
+    {
+      "quem": "Psicologia",
+      "texto": "Muito do que parece “depender de nós”, como emoções e juízos automáticos, depende de corpo, história e ambiente. A fronteira é menos nítida do que Epicteto supõe."
+    },
+    {
+      "quem": "Aristóteles (antes dele)",
+      "texto": "Bens externos, como amigos e saúde, fazem parte de uma vida boa; não são indiferentes."
+    }
   ],
   "ligacao": "A dicotomia do controle conversa com a lama e a liberdade condicionada. A tensão: o Rascunho insiste que as condições pesam, e Epicteto pode ser lido como se a atitude bastasse.",
   "leia": "Epicteto, Manual (nível 3). Cabe numa tarde.",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a dicotomia do controle?", "verso": "Separar o que depende de nós (juízos, desejos, escolhas) do que não depende (corpo, bens, reputação). Sofremos ao tratar como nosso o que não é." },
-    { "nivel": 1, "frente": "Complete e explique: “Não são as coisas que perturbam as pessoas, mas…”", "verso": "“…os juízos que elas fazem sobre as coisas” (Manual, 5). A emoção depende da interpretação." },
-    { "nivel": 1, "frente": "O que é a prohairesis para Epicteto?", "verso": "A faculdade de escolha, que dá ou nega assentimento às impressões. É a única coisa verdadeiramente nossa e o lugar da liberdade." },
-    { "nivel": 3, "frente": "Reconstrua o argumento de Epicteto sobre liberdade.", "verso": "Pôr o bem no que não depende de nós nos deixa à mercê dos outros e com medo. Juízos e escolhas dependem só de nós. Logo, quem põe o bem neles é livre e tranquilo." },
-    { "nivel": 4, "frente": "Qual a crítica política ao estoicismo de Epicteto?", "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a dicotomia do controle?",
+      "verso": "Separar o que depende de nós (juízos, desejos, escolhas) do que não depende (corpo, bens, reputação). Sofremos ao tratar como nosso o que não é."
+    },
+    {
+      "nivel": 1,
+      "frente": "Complete e explique: “Não são as coisas que perturbam as pessoas, mas…”",
+      "verso": "“…os juízos que elas fazem sobre as coisas” (Manual, 5). A emoção depende da interpretação."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a prohairesis para Epicteto?",
+      "verso": "A faculdade de escolha, que dá ou nega assentimento às impressões. É a única coisa verdadeiramente nossa e o lugar da liberdade."
+    },
+    {
+      "nivel": 3,
+      "frente": "Reconstrua o argumento de Epicteto sobre liberdade.",
+      "verso": "Pôr o bem no que não depende de nós nos deixa à mercê dos outros e com medo. Juízos e escolhas dependem só de nós. Logo, quem põe o bem neles é livre e tranquilo."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica política ao estoicismo de Epicteto?",
+      "verso": "Ao dizer que as condições externas não importam, pode ensinar a aceitar a injustiça em vez de mudá-la."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, Epicteto (em inglês)",
+        "url": "https://plato.stanford.edu/entries/epictetus/"
+      },
+      {
+        "nome": "Epicteto, Manual, texto completo no Projeto Gutenberg (em inglês)",
+        "url": "https://www.gutenberg.org/ebooks/45109.txt.utf-8"
+      },
+      {
+        "nome": "Wikipédia, Epicteto (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Epictetus"
+      },
+      {
+        "nome": "Discover Psychology, artigo sobre estoicismo e terapia cognitiva (2024, em inglês)",
+        "url": "https://link.springer.com/article/10.1007/s44202-024-00121-w"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A expulsão dos filósofos tinha uma data só: cerca de 93.",
+        "depois": "Entre 89 e 93, porque as fontes divergem.",
+        "fonte": "https://plato.stanford.edu/entries/epictetus/"
+      },
+      {
+        "antes": "“Dicotomia do controle” parecia um termo de Epicteto.",
+        "depois": "O texto avisa que o nome é moderno. A ideia é dele.",
+        "fonte": "https://www.gutenberg.org/ebooks/45109.txt.utf-8"
+      }
+    ]
+  }
 }

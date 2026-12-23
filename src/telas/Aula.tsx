@@ -6,6 +6,7 @@ import { esquemas } from '../conteudo/esquemas';
 import { Capitulos, Partes } from '../componentes/Dividir';
 import { LinhaDaArea, MapaAula, PalpitesComparados, PorQue, PreTeste } from '../componentes/Aprender';
 import { AntesEDepois, AvisoConferido, LeiturasEmDisputa, LinhaDosFatos, VerTambem } from '../componentes/HistoriaRecente';
+import { RevisaoAula } from '../componentes/RevisaoAula';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
 import { areaPorId, areas } from '../conteudo/biblioteca';
@@ -143,6 +144,8 @@ export function AulaTela({ id }: { id: string }) {
       </header>
       {a.conferido ? (
         <AvisoConferido conferido={a.conferido} />
+      ) : a.revisao ? (
+        <RevisaoAula revisao={a.revisao} />
       ) : (
         <p className="aviso-pequeno">Aula escrita pelo Claude a partir de fontes conhecidas, ainda a revisar.</p>
       )}
