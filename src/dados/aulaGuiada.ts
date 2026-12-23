@@ -129,6 +129,20 @@ Ideias esperadas na prática:
 ${lista(g.pratica.esperadas)}`;
 }
 
+/** A aula guiada inteira num pedido só, para o Claude conduzir no app dele. */
+export function aulaInteiraNoClaude(a: Aula): string {
+  return `${sistemaGuiada(a)}
+
+---
+Nesta conversa não há o app conduzindo: quem conduz é você, e as etiquetas [[avaliação: ...]] não são usadas.
+1. Siga os passos na ordem. Em cada um, explique a ideia com o exemplo, faça a pergunta de verificação e espere a resposta.
+2. Só avance quando a resposta tiver o essencial. Se faltar algo, ajude em degraus, um por mensagem: peça mais, depois dê uma dica, depois a palavra-chave e só no fim a resposta.
+3. Depois do último passo, faça a prática final sem ajuda e corrija.
+4. Termine com um resumo curto: o que o estudante já domina e o que revisar.
+
+Comece agora pelo passo 1.`;
+}
+
 export function instrucaoRevisao(c: CartaoConteudo, resposta: string): string {
   return `[Instrução do app: revisão de uma aula anterior. Pergunta: "${c.frente}". Resposta de referência: "${c.verso}". Avalie a resposta do estudante em até 3 frases: diga o que está certo e, se faltar algo, dê a resposta certa de forma curta. Termine com a etiqueta de avaliação.]\n\nResposta do estudante: ${resposta}`;
 }

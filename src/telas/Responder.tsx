@@ -2,6 +2,7 @@ import { AbasArea } from '../componentes/Dividir';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Coruja } from '../componentes/Templo';
 import { pegarArquivoCompartilhado, prepararImagem, tipoDoArquivo, transcrever } from '../dados/anexo';
+import { SEM_PERMISSAO } from '../dados/coruja';
 import { erroIA, useIA, type Imagem } from '../dados/ia';
 import { noAndroid } from '../dados/nativo';
 import { pegarCompartilhado } from '../dados/compartilhado';
@@ -179,8 +180,8 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
             <img src={`data:${print.tipo};base64,${print.dados}`} alt="Print que você escolheu" />
             <figcaption>
               {ia && !ia.veImagem
-                ? 'Aqui a Coruja não consegue ler prints: isso precisa da sua chave da Anthropic, em Ajustes. Você pode escrever a mensagem acima.'
-                : 'O print vai inteiro para a IA. Corte antes o que não quiser mostrar, como telefones.'}{' '}
+                ? 'Aqui a Coruja não consegue ler prints: isso só funciona no app do celular. Você pode escrever a mensagem acima.'
+                : 'O print vai inteiro para o Claude. Corte antes o que não quiser mostrar, como telefones.'}{' '}
               <button type="button" className="link-botao" onClick={() => setPrint(null)}>Tirar o print</button>
             </figcaption>
           </figure>
@@ -214,7 +215,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         </details>
 
         {ia === null && (
-          <p className="nota-lateral aviso-ia">Para sugerir respostas, a Coruja precisa da IA: funciona dentro do Claude ou com a sua chave da Anthropic em <a href="#/ajustes/coruja">Ajustes</a>.</p>
+          <p className="nota-lateral aviso-ia">{SEM_PERMISSAO}</p>
         )}
         <div className="coruja-acoes">
           {ocupado

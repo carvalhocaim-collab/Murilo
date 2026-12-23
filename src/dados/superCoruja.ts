@@ -288,6 +288,12 @@ export function buscarNoApp(termo: string): { titulo: string; rota: string; tipo
   return out.map((x, i) => ({ x, i })).sort((a, b) => ordem(a.x) - ordem(b.x) || a.i - b.i).map(({ x }) => x).slice(0, 6);
 }
 
+/** As pessoas com ficha cujo primeiro nome aparece no pedido. */
+export function fichasCitadas(pedido: string, lista: Pessoa[]): Pessoa[] {
+  const palavras = new Set(normalizar(pedido).split(/[^\p{L}\p{N}]+/u));
+  return lista.filter((p) => palavras.has(normalizar(p.nome).split(/\s+/)[0]));
+}
+
 /** Texto que volta para a Coruja depois de um [[ficha]] ou [[buscar]]. */
 export function resultadoDaConsulta(a: Acao, lista: Pessoa[]): string | null {
   if (a.tipo === 'ficha') {

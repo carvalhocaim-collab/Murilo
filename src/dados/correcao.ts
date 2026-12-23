@@ -3,7 +3,6 @@
 // palavras avisa quando a resposta não tem nada em comum com a referência.
 
 import type { CartaoConteudo } from '../conteudo';
-import { lerChave } from './coruja';
 import { extrairJson, limparPrivado, type Sample } from './ia';
 import { Rating, type Grade } from './srs';
 
@@ -65,11 +64,11 @@ export function nadaEmComum(resposta: string, referencia: string) {
 }
 
 const AUTO = 'rascunho.correcao.auto';
-/** Corrigir sozinha ao conferir. Com chave própria cada correção é paga, então começa desligada. */
+/** Corrigir sozinha ao conferir. Só vale dentro do Claude: fora dele, cada correção pede alguns toques. */
 export function correcaoAutomatica(): boolean {
   try {
     const v = localStorage.getItem(AUTO);
-    return v === null ? !lerChave() : v === '1';
+    return v === null || v === '1';
   } catch {
     return false;
   }

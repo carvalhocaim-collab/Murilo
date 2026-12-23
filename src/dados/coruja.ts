@@ -1,4 +1,3 @@
-import Anthropic from '@anthropic-ai/sdk';
 import {
   aulaPorId,
   marcos,
@@ -12,31 +11,21 @@ import {
 import { textoDoTema } from './brasil';
 import { contextoDefesa } from './defesa';
 import { contextoDireito } from './direitos';
+import { perguntarNoClaude } from './ponteClaude';
 import { conceitoPorId, CONEXOES, criticaPorId, ORIGENS } from '../conteudo/rascunho';
 
 /**
- * A Coruja é a professora IA do Centro de Estudos. O app não tem servidor:
- * ela fala direto com a API da Anthropic, com a chave que o próprio estudante
- * guarda neste aparelho (localStorage). A chave nunca entra na cópia de segurança.
+ * A Coruja é a professora IA do Centro de Estudos. O app não tem servidor nem chave: ela usa o Claude que o
+ * estudante já assina, direto quando o app abre dentro do Claude, ou pelo app do Claude (ponteClaude.ts).
  */
 
-export const MODELO_CORUJA = 'claude-opus-5-5';
-const CHAVE_LOCAL = 'rascunho.coruja.chave';
 const CONVERSA_LOCAL = 'rascunho.coruja.conversa';
-
-export function lerChave(): string {
-  try {
-    return localStorage.getItem(CHAVE_LOCAL) ?? '';
-  } catch {
-    return '';
-  }
-}
-
-export function salvarChave(chave: string) {
-  const limpa = chave.trim();
-  if (limpa) localStorage.setItem(CHAVE_LOCAL, limpa);
-  else localStorage.removeItem(CHAVE_LOCAL);
-}
+/** Versões antigas guardavam aqui uma chave paga da Anthropic. O app não a usa mais. */
+const CHAVE_ANTIGA = 'rascunho.coruja.chave';
+export const temChaveAntiga = () => {
+  try { return !!localStorage.getItem(CHAVE_ANTIGA); } catch { return false; }
+};
+export const apagarChaveAntiga = () => localStorage.removeItem(CHAVE_ANTIGA);
 
 export type Modo = 'explicar' | 'corrigir' | 'debater' | 'testar' | 'ensinar';
 
@@ -164,7 +153,6 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
 }
 
 export type Pedido = {
-  chave: string;
   /** outro papel para a Coruja (por exemplo, corretora de redação) */
   sistema?: string;
   contexto: string | null;
@@ -173,85 +161,57 @@ export type Pedido = {
   sinal?: AbortSignal;
 };
 
-function paraApi(historico: Mensagem[], contexto: string | null): Anthropic.Beta.BetaMessageParam[] {
-  const msgs: Anthropic.Beta.BetaMessageParam[] = historico.map((m) => ({
+type MensagemIA = { role: 'user' | 'assistant'; content: string };
+
+function paraApi(historico: Mensagem[], contexto: string | null): MensagemIA[] {
+  const msgs: MensagemIA[] = historico.map((m) => ({
     role: m.papel === 'estudante' ? 'user' : 'assistant',
     content: m.papel === 'estudante' && m.modo ? `[Modo: ${m.modo}]\n${m.texto}` : m.texto,
   }));
   if (contexto && msgs.length && msgs[0].role === 'user') {
-    msgs[0] = { role: 'user', content: `O estudante abriu a conversa a partir deste conteúdo do app:\n${contexto}\n\n${msgs[0].content as string}` };
+    msgs[0] = { role: 'user', content: `O estudante abriu a conversa a partir deste conteúdo do app:\n${contexto}\n\n${msgs[0].content}` };
   }
   return msgs;
 }
 
 type Amostra = (
-  input: { role: 'user' | 'assistant'; content: string }[],
+  input: MensagemIA[],
   opts?: { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; signal?: AbortSignal },
 ) => Promise<{ text: string; truncated?: boolean }>;
 
+type ClaudeDaPagina = { use?: (nome: string) => Promise<unknown> };
+const claudeDaPagina = () => (globalThis as { claude?: ClaudeDaPagina }).claude;
+/** O app está aberto dentro do Claude (a prévia)? */
+export const dentroDoClaude = () => !!claudeDaPagina()?.use;
+
 let amostra: Promise<Amostra | null> | null = null;
-/**
- * Quando o app abre dentro do Claude (a prévia), a Coruja pode usar a IA de lá,
- * sem chave. Fora dele, responde null e o app pede a chave da Anthropic.
- */
+/** A IA de dentro do Claude. Responde null fora dele ou sem a sua permissão. */
 export function iaDoClaude(): Promise<Amostra | null> {
   if (amostra) return amostra;
-  const c = (globalThis as { claude?: { use?: (nome: string) => Promise<unknown> } }).claude;
+  const c = claudeDaPagina();
   if (!c?.use) return Promise.resolve(null);
   amostra = c.use('sample').then((s) => (s as Amostra) ?? null, () => null);
   return amostra;
 }
 
-async function perguntarPeloClaude(ia: Amostra, { contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Omit<Pedido, 'chave'>) {
-  const msgs = paraApi(historico, contexto).map((m) => ({ role: m.role === 'assistant' ? ('assistant' as const) : ('user' as const), content: m.content as string }));
+export const SEM_PERMISSAO = 'O Claude não liberou a IA para esta página. Feche, abra de novo e toque em permitir quando ele perguntar.';
+
+/** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega quando o app está dentro do Claude. */
+export async function perguntarCoruja({ contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Pedido): Promise<string> {
+  const msgs = paraApi(historico, contexto);
   msgs[0] = { role: 'user', content: `${sistema}\n\n---\n\n${msgs[0].content}` };
+  if (!dentroDoClaude()) return perguntarNoClaude(msgs, { signal: sinal });
+  const ia = await iaDoClaude();
+  if (!ia) throw new Error(SEM_PERMISSAO);
   const r = await ia(msgs, { modelTier: 'default', signal: sinal, onText: ({ text }) => aoEscrever(text) });
   return r.truncated ? `${r.text}\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)` : r.text;
 }
 
-/** Envia a conversa e devolve o texto da Coruja, mostrando-o enquanto chega. */
-export async function perguntarCoruja({ chave, contexto, historico, aoEscrever, sinal, sistema = SISTEMA }: Pedido): Promise<string> {
-  if (!chave) {
-    const ia = await iaDoClaude();
-    if (!ia) throw new Error('A Coruja precisa de uma chave da Anthropic. Cole a sua em Ajustes.');
-    return perguntarPeloClaude(ia, { contexto, historico, aoEscrever, sinal, sistema });
-  }
-  const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
-  const fluxo = cliente.beta.messages.stream(
-    {
-      model: MODELO_CORUJA,
-      max_tokens: 8000,
-      betas: ['server-side-fallback-2026-07-01'],
-      fallbacks: 'default',
-      output_config: { effort: 'medium' },
-      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-      messages: paraApi(historico, contexto),
-    },
-    { signal: sinal },
-  );
-  let texto = '';
-  fluxo.on('text', (delta) => {
-    texto += delta;
-    aoEscrever(texto);
-  });
-  const final = await fluxo.finalMessage();
-  if (final.stop_reason === 'refusal') {
-    throw new Error('A Coruja não pode responder a esse pedido. Tente perguntar de outro jeito.');
-  }
-  if (final.stop_reason === 'max_tokens') texto += '\n\n(A resposta ficou longa e foi cortada. Peça para ela continuar.)';
-  return texto;
-}
-
 export function explicarErro(e: unknown): string {
-  if (e instanceof Anthropic.AuthenticationError) return 'A chave não foi aceita. Confira se copiou a chave inteira, em Ajustes.';
-  if (e instanceof Anthropic.PermissionDeniedError) return 'A chave não tem permissão para usar esse modelo.';
-  if (e instanceof Anthropic.RateLimitError) return 'Muitos pedidos seguidos. Espere um minuto e tente de novo.';
-  if (e instanceof Anthropic.APIUserAbortError || (e as { name?: string })?.name === 'AbortError') return 'Resposta interrompida.';
-  if (e instanceof Anthropic.APIConnectionError) return 'Sem conexão com a internet. A Coruja precisa de internet; o resto do app funciona offline.';
-  if (e instanceof Anthropic.APIError) {
-    return `A Coruja não conseguiu responder (erro ${e.status ?? 'desconhecido'}): ${e.message}`;
-  }
-  return e instanceof Error ? e.message : 'Algo deu errado. Tente de novo.';
+  const code = (e as { code?: string })?.code;
+  if (code === 'not_granted') return SEM_PERMISSAO;
+  if (code === 'rate_limited') return 'O Claude está ocupado ou você chegou ao limite do seu plano. Tente de novo mais tarde.';
+  return e instanceof Error && e.message ? e.message : 'Algo deu errado. Tente de novo.';
 }
 
 const AVISO_RASCUNHO =

@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { LembretePausa } from './componentes/Pausas';
+import { PonteClaude } from './componentes/PonteClaude';
 import { Coruja, Meandro } from './componentes/Templo';
 import { cartaoPorId } from './conteudo';
 import { soNaMemoria } from './dados/db';
@@ -368,6 +369,7 @@ export function App() {
         <MenuMais itens={itens.filter((i) => !i.principal)} ativa={ativa} lugar="baixo" />
       </nav>
       <LembretePausa />
+      <PonteClaude />
     </>
   );
 }

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { cartaoPorId, type CartaoConteudo } from '../conteudo';
 import { BotaoOuvir } from '../componentes/Ouvir';
 import { useEstado } from '../dados/estado';
+import { SEM_PERMISSAO } from '../dados/coruja';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
   CONSIGO, FRASES_RU, INDICE_FRASE, INDICE_INPUT, INDICE_LEITURA, INDICE_NIVEL, LINGUAS, MARCOS_HORAS, MODULO_LINGUAS, SITUACOES_CONVERSA, TEXTOS, TIPOS_INPUT, TRILHA_VIDEOS,
@@ -475,7 +476,7 @@ function Conversa({ l }: { l: Lingua }) {
       {ia === undefined && <p className="nota-lateral" role="status">Procurando a IA…</p>}
       {ia === null && (
         <p className="nota-lateral aviso-ia">
-          A conversa usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.
+          {SEM_PERMISSAO}
         </p>
       )}
       {ia && (

@@ -5,6 +5,7 @@ import { cartaoPorId } from '../conteudo';
 import { BotaoOuvir, useVozDisponivel } from '../componentes/Ouvir';
 import { falar } from '../dados/voz';
 import { useEstado } from '../dados/estado';
+import { SEM_PERMISSAO } from '../dados/coruja';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
   INDICE_DIARIO, INDICE_ERRO, INDICE_EXERCICIOS, INDICE_MISSAO, MODULO_LINGUAS, NOMES_EXERCICIO, TEMAS_DIARIO,
@@ -35,7 +36,7 @@ function useGuardarErros(l: Lingua) {
 function AvisoSemIA() {
   return (
     <p className="nota-lateral aviso-ia">
-      Esta parte usa a mesma IA da Coruja. Ela funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>.
+      {SEM_PERMISSAO}
     </p>
   );
 }

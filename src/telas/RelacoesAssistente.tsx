@@ -23,11 +23,11 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
   const [lendo, setLendo] = useState(false);
   const ia = useIA();
 
-  async function ler(e: FormEvent) {
-    e.preventDefault();
+  /** Pelo app do Claude, a leitura com IA é outro botão: ler só com as regras do aparelho não gasta toques. */
+  async function ler(comIA: boolean) {
     let s = extrairDoRelato(relato);
     setMsg('');
-    if (ia) {
+    if (ia && comIA) {
       setLendo(true);
       try {
         const daIA = await sugestoesDoRelato(ia, p, relato);
@@ -61,8 +61,8 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
   return (
     <section className="painel painel-faixa" aria-labelledby="t-diario">
       <h2 id="t-diario" className="sobretitulo">Diário: como foi com {p.nome}?</h2>
-      <form onSubmit={ler}>
-        <label className="rotulo" htmlFor="diario-texto">{ia ? 'Conte do seu jeito. A IA lê o relato e sugere o que guardar; você aprova.' : 'Conte do seu jeito. Frases como “ela adora…”, “não gosta de…”, “disse que…” viram sugestões.'}</label>
+      <form onSubmit={(e) => { e.preventDefault(); void ler(!ia?.deFora); }}>
+        <label className="rotulo" htmlFor="diario-texto">{ia && !ia.deFora ? 'Conte do seu jeito. A IA lê o relato e sugere o que guardar; você aprova.' : 'Conte do seu jeito. Frases como “ela adora…”, “não gosta de…”, “disse que…” viram sugestões.'}</label>
         <textarea id="diario-texto" rows={3} value={relato} onChange={(e) => setRelato(e.target.value)} placeholder="Ex.: Hoje a gente jogou Peak. Ela disse que quer voltar pro teatro. Ela não gosta de filme de terror." />
         <fieldset className="termometro-escolha">
           <legend>Quão próximos vocês se sentiram? (opcional)</legend>
@@ -74,7 +74,8 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
           <span className="nota-lateral">1 distante · 5 muito próximos</span>
         </fieldset>
         <div className="acoes">
-          <button className="botao" type="submit" disabled={!relato.trim() || lendo}>{lendo ? 'Lendo…' : ia ? 'Ler com IA e sugerir' : 'Ler e sugerir'}</button>
+          <button className="botao" type="submit" disabled={!relato.trim() || lendo}>{lendo ? 'Lendo…' : ia && !ia.deFora ? 'Ler com IA e sugerir' : 'Ler e sugerir'}</button>
+          {ia?.deFora && <button className="botao-secundario" type="button" disabled={!relato.trim() || lendo} onClick={() => ler(true)}>Ler com o Claude</button>}
           {msg && <span className="nota-lateral" role="status">{msg}</span>}
         </div>
       </form>
