@@ -6,7 +6,7 @@
   "ficha": "marie-curie",
   "contexto": [
     "Maria Skłodowska nasceu em Varsóvia, na Polônia, então ocupada pelo Império Russo, que proibia o ensino da língua e da história polonesas. Os pais eram professores. A mãe morreu de tuberculose quando Maria tinha dez anos.",
-    "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e se formou em física e matemática.",
+    "Mulheres não podiam entrar na universidade na Polônia russa. Maria estudou numa “universidade flutuante” clandestina e trabalhou anos como governanta para pagar os estudos da irmã em Paris, que depois a ajudaria. Aos 24 anos foi para a Sorbonne, onde vivia com pouquíssimo dinheiro e tirou dois diplomas: o de física em 1893 e um segundo em 1894.",
     "Casou-se com o físico Pierre Curie. Em 1903 dividiu com ele e Henri Becquerel o Nobel de Física. Pierre morreu atropelado por uma carroça em 1906, e Marie assumiu a cátedra dele, sendo a primeira mulher professora na Sorbonne. Em 1911 ganhou o Nobel de Química. Na Primeira Guerra, criou unidades móveis de raio X para tratar soldados. Morreu em 1934 de anemia aplásica, provavelmente causada pela radiação."
   ],
   "pergunta": "Como se descobre algo que ninguém consegue ver?",
@@ -19,7 +19,7 @@
     {
       "nome": "Polônio e rádio",
       "explicacao": "Ao medir minerais de urânio, os Curie perceberam que alguns eram mais radioativos do que o urânio que continham. Concluíram que havia elementos novos e, em 1898, descobriram o polônio (nome em homenagem à Polônia) e o rádio.",
-      "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trabalharam com toneladas de minério num galpão mal ventilado."
+      "exemplo": "Para isolar um décimo de grama de cloreto de rádio, trataram cerca de uma tonelada de minério num galpão mal ventilado."
     },
     {
       "nome": "Medir com precisão",
@@ -29,7 +29,7 @@
     {
       "nome": "Ciência e sociedade",
       "explicacao": "Curie recusou-se a patentear o processo de isolamento do rádio, para que outros pesquisassem livremente. A radioatividade levou à radioterapia contra o câncer e, mais tarde, também à energia e às armas nucleares.",
-      "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas em mais de um milhão de exames, segundo estimativas."
+      "exemplo": "As unidades de raio X que ela levou ao front ajudaram a localizar balas e fraturas. Estima-se que mais de um milhão de feridos passaram por elas."
     }
   ],
   "argumento": {
@@ -44,18 +44,86 @@
     "fonte": "Pierre Curie e Marie Curie, comunicações à Academia de Ciências de Paris (1898); tese de Marie Curie (1903)."
   },
   "criticas": [
-    { "quem": "Imprensa e academia da época", "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um voto, e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica." },
-    { "quem": "Historiadores da ciência", "texto": "O mito da “santa da ciência” apaga o trabalho coletivo do laboratório e as condições inseguras em que pesquisadores e funcionários foram expostos à radiação." },
-    { "quem": "Debate sobre riscos", "texto": "Nas primeiras décadas, o rádio foi vendido em cremes, águas e brinquedos como milagroso, e os riscos demoraram a ser reconhecidos, inclusive pela própria Curie." }
+    {
+      "quem": "Imprensa e academia da época",
+      "texto": "Em 1911, a Academia de Ciências francesa recusou sua entrada por um ou dois votos (as fontes variam), e a imprensa a atacou por ser mulher, estrangeira e por um relacionamento com o físico Paul Langevin. Era preconceito, não crítica científica."
+    },
+    {
+      "quem": "Historiadores da ciência",
+      "texto": "O mito da “santa da ciência” apaga o trabalho coletivo do laboratório e as condições inseguras em que pesquisadores e funcionários foram expostos à radiação."
+    },
+    {
+      "quem": "Debate sobre riscos",
+      "texto": "Nas primeiras décadas, o rádio foi vendido em cremes, águas e brinquedos como milagroso, e os riscos demoraram a ser reconhecidos, inclusive pela própria Curie."
+    }
   ],
   "ligacao": "Marie Curie é um caso perfeito para o Rascunho: talento enorme diante de barreiras de gênero e nacionalidade, superadas com apoio da irmã e muito trabalho. Mostra que o mérito precisou de condições, e de alguém que ajudasse.",
   "leia": "Eve Curie, Madame Curie, biografia escrita pela filha (nível 2).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que Marie Curie mostrou sobre a radioatividade?", "verso": "Que a emissão vem do próprio átomo, e não de reações químicas; ela criou o termo “radioatividade”." },
-    { "nivel": 1, "frente": "Quais elementos os Curie descobriram em 1898?", "verso": "O polônio e o rádio." },
-    { "nivel": 1, "frente": "Por que Marie Curie é única entre os ganhadores do Nobel?", "verso": "É a única pessoa com Nobel em duas ciências diferentes: Física (1903) e Química (1911)." },
-    { "nivel": 1, "frente": "Como os Curie perceberam que havia elementos novos?", "verso": "Alguns minérios emitiam mais radiação do que o urânio que continham explicaria." },
-    { "nivel": 1, "frente": "Por que Curie não patenteou o processo do rádio?", "verso": "Para que outros pudessem pesquisar livremente." },
-    { "nivel": 4, "frente": "Qual problema tem o mito da “santa da ciência”?", "verso": "Apaga o trabalho coletivo do laboratório e as condições inseguras de exposição à radiação." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que Marie Curie mostrou sobre a radioatividade?",
+      "verso": "Que a emissão vem do próprio átomo, e não de reações químicas; ela criou o termo “radioatividade”."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quais elementos os Curie descobriram em 1898?",
+      "verso": "O polônio e o rádio."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Marie Curie é única entre os ganhadores do Nobel?",
+      "verso": "É a única pessoa com Nobel em duas ciências diferentes: Física (1903) e Química (1911)."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como os Curie perceberam que havia elementos novos?",
+      "verso": "Alguns minérios emitiam mais radiação do que o urânio que continham explicaria."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Curie não patenteou o processo do rádio?",
+      "verso": "Para que outros pudessem pesquisar livremente."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual problema tem o mito da “santa da ciência”?",
+      "verso": "Apaga o trabalho coletivo do laboratório e as condições inseguras de exposição à radiação."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Marie Curie (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+      },
+      {
+        "nome": "American Institute of Physics, Marie Curie em 1911 (em inglês)",
+        "url": "https://history.aip.org/exhibits/curie/scandal1_text.htm"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A derrota na Academia aparecia como sendo por um voto.",
+        "depois": "As fontes falam em um ou dois votos.",
+        "fonte": "https://history.aip.org/exhibits/curie/scandal1_text.htm"
+      },
+      {
+        "antes": "“Toneladas de minério” para um décimo de grama de cloreto de rádio.",
+        "depois": "Foi cerca de uma tonelada.",
+        "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+      },
+      {
+        "antes": "O segundo diploma aparecia como de matemática, sem ressalva.",
+        "depois": "As fontes divergem: algumas dizem que foi de química.",
+        "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+      },
+      {
+        "antes": "“Mais de um milhão de exames.”",
+        "depois": "A estimativa é de feridos atendidos, e não de exames.",
+        "fonte": "https://en.wikipedia.org/wiki/Marie_Curie"
+      }
+    ]
+  }
 }

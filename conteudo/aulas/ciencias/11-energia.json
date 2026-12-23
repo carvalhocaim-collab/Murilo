@@ -6,8 +6,8 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Toda atividade humana usa energia: transporte, indústria, comida, celular. A forma como um país produz energia chama-se matriz energética.",
-    "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar.",
+    "Toda atividade humana usa energia: transporte, indústria, comida, celular. O conjunto das fontes de energia que um país usa chama-se matriz energética.",
+    "No mundo, carvão, petróleo e gás ainda são a maior parte da energia usada. O Brasil é diferente: tem uma das matrizes mais renováveis entre os grandes países, graças às hidrelétricas, ao etanol da cana e, nos últimos anos, à energia eólica e solar. Em 2025, cerca de 50% de toda a energia e 86,8% da eletricidade vieram de fontes renováveis.",
     "Toda fonte tem custos: hidrelétricas alagam áreas e deslocam populações, como em Belo Monte; usinas nucleares geram lixo radioativo; eólicas e solares dependem de vento e sol."
   ],
   "pergunta": "De onde vem a energia que usamos, e qual o custo de cada fonte?",
@@ -37,7 +37,7 @@
     "titulo": "Por que não existe energia sem impacto",
     "passos": [
       "Toda transformação de energia exige construir algo e ocupar algum espaço.",
-      "Fósseis emitem CO₂; hidrelétricas alagam florestas e terras indígenas; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
+      "Fósseis emitem CO₂; hidrelétricas alagam florestas e mudam os rios de que vivem povos indígenas e ribeirinhos; eólicas mudam paisagens e afetam aves; painéis exigem mineração.",
       "Por isso a escolha não é entre fontes “limpas” e “sujas”, mas entre impactos diferentes.",
       "Um bom plano combina fontes, reduz desperdício e ouve quem é afetado."
     ],
@@ -46,7 +46,7 @@
   "criticas": [
     {
       "quem": "Belo Monte",
-      "texto": "A usina no Pará gera energia renovável, mas foi criticada por impactos sobre povos indígenas e ribeirinhos e pelo rio Xingu."
+      "texto": "A usina no Pará gera energia renovável, mas desvia cerca de 80% da água de um trecho de 100 km do rio Xingu. Indígenas e ribeirinhos relatam falta de peixe e de água; a empresa que opera a usina nega impactos significativos."
     },
     {
       "quem": "Transição justa",
@@ -81,5 +81,34 @@
       "frente": "Qual o impacto de uma hidrelétrica?",
       "verso": "Alaga áreas, desloca populações e afeta rios, como em Belo Monte."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Empresa de Pesquisa Energética, Balanço Energético Nacional 2026",
+        "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2026"
+      },
+      {
+        "nome": "Pesquisa FAPESP, o dilema de Belo Monte",
+        "url": "https://revistapesquisa.fapesp.br/o-dilema-de-belo-monte-mudancas-climaticas-tendem-a-agravar-conflito-por-agua-do-rio-xingu/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Matriz energética aparecia como “a forma de produzir energia”.",
+        "depois": "É o conjunto das fontes que o país usa."
+      },
+      {
+        "antes": "A matriz do Brasil vinha sem números.",
+        "depois": "Renováveis em 2025: cerca de 50% de toda a energia e 86,8% da eletricidade.",
+        "fonte": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2026"
+      },
+      {
+        "antes": "O impacto de Belo Monte vinha sem detalhe e sem a posição da empresa.",
+        "depois": "Entraram o desvio de cerca de 80% da água num trecho de 100 km e a resposta da empresa.",
+        "fonte": "https://revistapesquisa.fapesp.br/o-dilema-de-belo-monte-mudancas-climaticas-tendem-a-agravar-conflito-por-agua-do-rio-xingu/"
+      }
+    ]
+  }
 }

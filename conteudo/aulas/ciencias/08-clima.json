@@ -6,16 +6,16 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra alguns graus. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
+    "Em 1896, o químico sueco Svante Arrhenius calculou que dobrar o CO₂ da atmosfera esquentaria a Terra uns 5 ou 6 °C. O efeito estufa é natural e mantém o planeta habitável; o problema é intensificá-lo.",
     "Desde 1958, medições no Havaí (curva de Keeling) mostram o CO₂ subindo sem parar, de cerca de 315 para mais de 420 partes por milhão. A causa principal é a queima de carvão, petróleo e gás, além do desmatamento.",
-    "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já está cerca de 1,1 °C mais quente que no período pré-industrial."
+    "O IPCC, painel da ONU criado em 1988, reúne milhares de cientistas. Seu relatório de 2021 diz que é inequívoco que a influência humana aqueceu o planeta, que já estava cerca de 1,1 °C mais quente que no período pré-industrial. Os anos seguintes foram ainda mais quentes: 2024 ficou 1,55 °C acima, e 2025, 1,43 °C."
   ],
   "pergunta": "Como sabemos que o clima está mudando por causa de nós?",
   "conceitos": [
     {
       "nome": "Efeito estufa",
       "explicacao": "Gases como CO₂ e metano deixam a luz do Sol entrar e seguram parte do calor que a Terra devolveria ao espaço.",
-      "exemplo": "Um carro fechado no sol esquenta por dentro, por um mecanismo parecido."
+      "exemplo": "Funciona como um cobertor: ele não cria calor, só faz o calor demorar mais a sair. O carro fechado no sol é uma comparação comum, mas imperfeita, porque ele esquenta sobretudo por prender o ar quente."
     },
     {
       "nome": "Aquecimento global",
@@ -29,7 +29,7 @@
     },
     {
       "nome": "Desmatamento no Brasil",
-      "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado.",
+      "explicacao": "No Brasil, a maior fonte de emissões é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado. Em 2025 ela respondeu por 39% do total, menos que os 44% de 2024.",
       "exemplo": "Queimadas para abrir pasto."
     }
   ],
@@ -37,7 +37,7 @@
     "titulo": "Por que o consenso científico é forte",
     "passos": [
       "Física básica, medida em laboratório desde o século XIX, mostra que o CO₂ retém calor.",
-      "Medições mostram o CO₂ e a temperatura subindo juntos desde a Revolução Industrial.",
+      "Medições mostram que o CO₂ subiu quase 50% desde 1750 e que a temperatura média também subiu, com altos e baixos de um ano para outro.",
       "A “impressão digital” do aquecimento (a alta atmosfera esfriando enquanto a baixa esquenta) é a esperada pelo efeito estufa, não por mudanças no Sol.",
       "Modelos de décadas atrás previram razoavelmente o aquecimento que veio, o que reforça a explicação."
     ],
@@ -81,5 +81,52 @@
       "frente": "Incerteza climática é dúvida sobre a causa?",
       "verso": "Não: há incerteza sobre o quanto e o quão rápido, mas não sobre a causa humana."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "NASA, causas da mudança climática (em inglês)",
+        "url": "https://science.nasa.gov/climate-change/causes/"
+      },
+      {
+        "nome": "American Institute of Physics, a história do CO₂ e do clima (em inglês)",
+        "url": "https://history.aip.org/climate/co2.htm"
+      },
+      {
+        "nome": "Organização Meteorológica Mundial, Estado do clima 2025 (em inglês)",
+        "url": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf"
+      },
+      {
+        "nome": "Portal Amazônia, emissões do Brasil em 2025 segundo o SEEG",
+        "url": "https://portalamazonia.com/meio-ambiente/emissoes-desmatamento-terra-seeg/"
+      },
+      {
+        "nome": "Universidade Estadual da Pensilvânia, por que a estufa engana (em inglês)",
+        "url": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O carro fechado aparecia como mecanismo “parecido” com o efeito estufa.",
+        "depois": "Carros e estufas esquentam sobretudo porque o ar quente não sai. Na atmosfera, os gases dificultam a saída da radiação.",
+        "fonte": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html"
+      },
+      {
+        "antes": "Arrhenius teria previsto “alguns graus”.",
+        "depois": "Ele calculou de 5 a 6 °C para o dobro de CO₂.",
+        "fonte": "https://history.aip.org/climate/co2.htm"
+      },
+      {
+        "antes": "O aquecimento parava no número de 2021.",
+        "depois": "Entraram 2024 (1,55 °C) e 2025 (1,43 °C). São valores de um ano só, que variam mais que a média de décadas.",
+        "fonte": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf"
+      },
+      {
+        "antes": "A parte do desmatamento nas emissões vinha sem número.",
+        "depois": "Mudança no uso da terra: 39% das emissões do Brasil em 2025.",
+        "fonte": "https://portalamazonia.com/meio-ambiente/emissoes-desmatamento-terra-seeg/"
+      }
+    ]
+  }
 }

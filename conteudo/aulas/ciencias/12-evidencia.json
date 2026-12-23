@@ -30,7 +30,7 @@
     {
       "nome": "Revisão por pares e replicação",
       "explicacao": "Um resultado fica mais confiável quando é revisado por outros cientistas e confirmado por estudos independentes.",
-      "exemplo": "A crise de replicação mostrou que vários resultados famosos não se confirmaram."
+      "exemplo": "Em 2015, pesquisadores repetiram 100 estudos de psicologia, e só 36% deram de novo um resultado significativo."
     }
   ],
   "argumento": {
@@ -81,5 +81,25 @@
       "frente": "Por que um estudo só não basta?",
       "verso": "Pode ser acaso ou viés; revisões de muitos estudos são mais seguras."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "British Medical Journal, o ensaio da estreptomicina de 1948 (em inglês)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114162"
+      },
+      {
+        "nome": "British Psychological Society, a tentativa de repetir 100 estudos (em inglês)",
+        "url": "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A crise de replicação vinha sem número.",
+        "depois": "Só 36% de 100 estudos de psicologia deram de novo resultado significativo.",
+        "fonte": "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings"
+      }
+    ]
+  }
 }

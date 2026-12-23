@@ -11,7 +11,7 @@ export function RevisaoAula({ revisao }: { revisao: Revisao }) {
         {correcoes.length > 0 && ` · ${correcoes.length} ${correcoes.length === 1 ? 'correção' : 'correções'}`}
       </summary>
       <p className="aviso-pequeno">
-        Conferida pelo Claude, uma IA, em {dataConferida(em)}: datas, vida do autor e ideias principais. As críticas resumem outros autores, e as obras deles não foram abertas.
+        Conferida pelo Claude, uma IA, em {dataConferida(em)}: datas, vidas, números e ideias principais. As críticas resumem outros autores, e as obras deles não foram abertas.
       </p>
       <h2 className="sobretitulo">Fontes</h2>
       <ul className="lista-fontes">

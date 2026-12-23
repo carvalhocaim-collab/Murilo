@@ -23,7 +23,7 @@
     },
     {
       "nome": "Explicar com palavras simples",
-      "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Feynman preparava aulas para calouros como teste do próprio entendimento.",
+      "explicacao": "Se você não consegue explicar algo de forma simples, talvez ainda não tenha entendido. Um colega contou que Feynman prometeu preparar uma aula para calouros sobre um tema difícil, não conseguiu e concluiu: “isso quer dizer que não entendemos de verdade”.",
       "exemplo": "Tentar explicar um conceito para um irmão mais novo e descobrir onde você trava."
     },
     {
@@ -49,18 +49,79 @@
     "fonte": "Feynman, discurso de formatura no Caltech, “Ciência de culto à carga” (1974), em O senhor está brincando, Sr. Feynman! (1985)."
   },
   "criticas": [
-    { "quem": "Biógrafos e colegas", "texto": "Parte das histórias divertidas de seus livros foi contada e recontada por ele mesmo, e o personagem do gênio brincalhão foi cuidadosamente construído." },
-    { "quem": "Críticas ao comportamento com mulheres", "texto": "Seus livros narram com orgulho atitudes machistas, como técnicas para abordar mulheres em bares, o que hoje é muito criticado." },
-    { "quem": "Educadores brasileiros", "texto": "Sua crítica ao ensino no Brasil de 1952 continua atual em parte, mas ignorava as condições materiais das escolas e dos professores." }
+    {
+      "quem": "Biógrafos e colegas",
+      "texto": "Parte das histórias divertidas de seus livros foi contada e recontada por ele mesmo, e o personagem do gênio brincalhão foi cuidadosamente construído."
+    },
+    {
+      "quem": "Críticas ao comportamento com mulheres",
+      "texto": "Seus livros narram com orgulho atitudes machistas, como técnicas para abordar mulheres em bares, o que hoje é muito criticado."
+    },
+    {
+      "quem": "Um limite da crítica ao Brasil",
+      "texto": "A crítica dele ao ensino no Brasil dos anos 1950 continua atual em parte, mas não tratava das condições materiais das escolas e dos professores."
+    }
   ],
   "ligacao": "Feynman é o espírito do Centro de Estudos: escrever de memória com suas palavras é o teste de Feynman. Se não sai, você ainda não entendeu, e tudo bem: é para isso que o cartão volta.",
   "leia": "Feynman, O senhor está brincando, Sr. Feynman!, capítulos sobre o Brasil e “Ciência de culto à carga” (nível 1).",
   "cartoes": [
-    { "nivel": 1, "frente": "Qual o primeiro princípio da ciência para Feynman?", "verso": "Não enganar a si mesmo, e você é a pessoa mais fácil de enganar." },
-    { "nivel": 1, "frente": "O que significa “saber o nome não é saber”?", "verso": "Saber nomear algo não é entender o que ele faz e por quê." },
-    { "nivel": 1, "frente": "O que é ciência de culto à carga?", "verso": "Pesquisa que imita a forma da ciência sem a honestidade e o rigor que a fazem funcionar." },
-    { "nivel": 1, "frente": "Qual teste de entendimento Feynman propunha?", "verso": "Explicar com palavras simples; se não consegue, talvez ainda não tenha entendido." },
-    { "nivel": 1, "frente": "O que Feynman mostrou na investigação do Challenger?", "verso": "Com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio." },
-    { "nivel": 4, "frente": "Que crítica se faz ao personagem de Feynman?", "verso": "O gênio brincalhão foi construído por ele mesmo, e os livros narram com orgulho atitudes machistas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Qual o primeiro princípio da ciência para Feynman?",
+      "verso": "Não enganar a si mesmo, e você é a pessoa mais fácil de enganar."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa “saber o nome não é saber”?",
+      "verso": "Saber nomear algo não é entender o que ele faz e por quê."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é ciência de culto à carga?",
+      "verso": "Pesquisa que imita a forma da ciência sem a honestidade e o rigor que a fazem funcionar."
+    },
+    {
+      "nivel": 1,
+      "frente": "Que teste de entendimento é ligado a Feynman?",
+      "verso": "Explicar com palavras simples; se não consegue, talvez ainda não tenha entendido."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Feynman mostrou na investigação do Challenger?",
+      "verso": "Com um copo de água gelada, que o anel de vedação perdia a elasticidade no frio."
+    },
+    {
+      "nivel": 4,
+      "frente": "Que crítica se faz ao personagem de Feynman?",
+      "verso": "O gênio brincalhão foi construído por ele mesmo, e os livros narram com orgulho atitudes machistas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Feynman (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+      },
+      {
+        "nome": "Caltech, o discurso Cargo Cult Science, de 1974 (em inglês)",
+        "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+      },
+      {
+        "nome": "Kottke, a história da aula para calouros contada por David Goodstein (em inglês)",
+        "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Feynman teria usado as aulas para calouros como teste de rotina.",
+        "depois": "O que se conhece é um caso, contado pelo colega David Goodstein.",
+        "fonte": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"
+      },
+      {
+        "antes": "Uma crítica era atribuída a “educadores brasileiros”, sem dizer quem.",
+        "depois": "Ela agora aparece como um limite da crítica, sem autor inventado."
+      }
+    ]
+  }
 }

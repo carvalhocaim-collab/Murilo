@@ -7,8 +7,8 @@
   "tema": true,
   "contexto": [
     "Em 1796, o médico inglês Edward Jenner inoculou material de feridas de varíola bovina num menino e mostrou que ele ficava protegido da varíola humana. A palavra vacina vem de vacca, vaca em latim.",
-    "No Brasil, em 1904, a vacinação obrigatória contra a varíola no Rio, conduzida por Oswaldo Cruz de forma autoritária, provocou a Revolta da Vacina. Em 1980, a varíola foi declarada erradicada do mundo, a primeira doença eliminada pela ação humana.",
-    "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite e já foi referência mundial em vacinação."
+    "No Brasil, em 1904, a lei da vacinação obrigatória contra a varíola provocou no Rio a Revolta da Vacina. A campanha de Oswaldo Cruz usava a força, com brigadas que entravam nas casas, e a reforma da cidade já tinha expulsado muitos moradores pobres do centro. Em 1980, a varíola foi declarada erradicada do mundo, a única doença humana erradicada até hoje.",
+    "O Programa Nacional de Imunizações, de 1973, e o SUS, criado pela Constituição de 1988, oferecem vacinas gratuitas a toda a população. O Brasil eliminou a poliomielite (último caso em 1989, certificado em 1994) e já foi referência mundial em vacinação."
   ],
   "pergunta": "Como as vacinas funcionam, e por que a vacinação é uma decisão coletiva?",
   "conceitos": [
@@ -19,7 +19,7 @@
     },
     {
       "nome": "Como a vacina funciona",
-      "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida do micróbio, sem causar a doença, para criar memória imune.",
+      "explicacao": "Mostra ao corpo uma parte ou uma versão enfraquecida ou inativada do micróbio, ou dá às células a receita de uma parte dele, para criar memória imune sem precisar passar pela doença.",
       "exemplo": "Vacinas de vírus inativado, de proteína ou de RNA mensageiro."
     },
     {
@@ -38,7 +38,7 @@
     "passos": [
       "Algumas doenças passam de pessoa para pessoa com muita facilidade, como o sarampo.",
       "Se a cobertura cai abaixo de certo nível, o micróbio volta a circular.",
-      "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado.",
+      "Foi o que aconteceu com o sarampo no Brasil, que voltou em 2018 depois de ter sido eliminado. O país perdeu o certificado em 2019 e só o recuperou em 2024.",
       "Por isso vacinar-se protege a si e aos outros."
     ],
     "fonte": "Ministério da Saúde, Programa Nacional de Imunizações; OMS, Immunization coverage."
@@ -64,7 +64,7 @@
     {
       "nivel": 1,
       "frente": "Como uma vacina funciona?",
-      "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio para criar memória imune."
+      "verso": "Mostra ao corpo uma parte ou versão enfraquecida do micróbio, ou a receita de uma parte dele, para criar memória imune."
     },
     {
       "nivel": 1,
@@ -79,7 +79,53 @@
     {
       "nivel": 4,
       "frente": "Por que o sarampo voltou ao Brasil em 2018?",
-      "verso": "Porque a cobertura vacinal caiu."
+      "verso": "Porque a cobertura vacinal caiu. O Brasil recuperou o certificado de eliminação em 2024."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "OMS, história da vacina contra a varíola (em inglês)",
+        "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+      },
+      {
+        "nome": "Ministério da Saúde, sarampo no Brasil (novembro de 2026)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-mantem-eliminacao-do-sarampo-apos-avanco-da-doenca-em-paises-das-americas"
+      },
+      {
+        "nome": "OPAS, 25 anos sem poliomielite nas Américas",
+        "url": "https://www.paho.org/pt/noticias/4-9-2019-regiao-das-americas-completa-25-anos-eliminacao-da-poliomielite"
+      },
+      {
+        "nome": "Wikipédia, Revolta da Vacina (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Vaccine_Revolt"
+      },
+      {
+        "nome": "PBS, a retirada do estudo sobre vacina e autismo (2010, em inglês)",
+        "url": "https://www.pbs.org/newshour/health/europe-jan-june10-lancet_0204"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "A varíola era chamada de primeira doença eliminada.",
+        "depois": "Ela é, segundo a OMS, a única doença humana erradicada até hoje.",
+        "fonte": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+      },
+      {
+        "antes": "O texto parava na volta do sarampo em 2018.",
+        "depois": "O Brasil perdeu o certificado em 2019, recuperou em 2024 e o mantinha em novembro de 2026.",
+        "fonte": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-mantem-eliminacao-do-sarampo-apos-avanco-da-doenca-em-paises-das-americas"
+      },
+      {
+        "antes": "A Revolta da Vacina aparecia só como reação à vacina.",
+        "depois": "A entrada à força nas casas e a reforma urbana também pesaram.",
+        "fonte": "https://en.wikipedia.org/wiki/Vaccine_Revolt"
+      },
+      {
+        "antes": "As vacinas de RNA não cabiam na explicação de como a vacina funciona.",
+        "depois": "Elas levam a receita de uma parte do micróbio, e o corpo produz essa parte."
+      }
+    ]
+  }
 }
