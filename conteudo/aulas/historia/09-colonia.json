@@ -6,15 +6,15 @@
   "ficha": "",
   "tema": true,
   "contexto": [
-    "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
-    "A partir de 1530, Portugal ocupou o território com capitanias hereditárias e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
-    "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,8 milhões de africanos escravizados desembarcaram no Brasil até 1850, o maior número das Américas."
+    "Os portugueses chegaram em 1500 a uma terra habitada por milhões de indígenas, de centenas de povos. Uma estimativa da Funai fala em 5 milhões, mas os números variam muito. Nas primeiras décadas, exploraram o pau-brasil com trabalho indígena; doenças, guerras e escravização reduziram drasticamente essa população.",
+    "A partir de 1530, Portugal ocupou o território com capitanias hereditárias (de 1534 em diante) e, depois, um governo-geral (1549). A economia girou em torno do engenho de açúcar no Nordeste, baseado no latifúndio, na monocultura para exportação e no trabalho escravizado de africanos.",
+    "No século XVIII, a descoberta de ouro em Minas Gerais deslocou o centro da colônia para o Sudeste, fez crescer cidades e levou a capital para o Rio de Janeiro (1763). Cerca de 4,86 milhões de africanos escravizados desembarcaram no Brasil, quase todos até 1850, o maior número das Américas."
   ],
   "pergunta": "Como a colonização montou as bases de desigualdade que o Brasil ainda carrega?",
   "conceitos": [
     {
       "nome": "Pacto colonial",
-      "explicacao": "A colônia existia para gerar lucro à metrópole: só podia comerciar com Portugal, vendendo matérias-primas e comprando produtos de lá.",
+      "explicacao": "A colônia existia para gerar lucro à metrópole: pela regra, só podia comerciar com Portugal e as outras colônias portuguesas, vendendo matérias-primas e comprando produtos de lá. Na prática, havia contrabando.",
       "exemplo": "O açúcar saía para a Europa; tecidos e ferramentas vinham de Portugal."
     },
     {
@@ -30,7 +30,7 @@
     {
       "nome": "Resistência",
       "explicacao": "Indígenas e africanos resistiram de muitas formas: fugas, revoltas, quilombos, preservação de línguas e religiões.",
-      "exemplo": "Palmares, em Alagoas, durou quase um século e teve Zumbi como líder."
+      "exemplo": "Palmares, um conjunto de povoados na capitania de Pernambuco (hoje Alagoas e Pernambuco), durou cerca de um século e teve líderes como Ganga Zumba e Zumbi."
     }
   ],
   "argumento": {
@@ -59,7 +59,7 @@
     {
       "nivel": 1,
       "frente": "O que era o pacto colonial?",
-      "verso": "A colônia só podia comerciar com a metrópole, vendendo matérias-primas e comprando produtos dela."
+      "verso": "A regra de que a colônia só podia comerciar com a metrópole e as outras colônias dela, vendendo matérias-primas e comprando produtos."
     },
     {
       "nivel": 1,
@@ -69,7 +69,7 @@
     {
       "nivel": 1,
       "frente": "O que foi Palmares?",
-      "verso": "O maior quilombo da colônia, em Alagoas, que resistiu por quase um século, com Zumbi como líder."
+      "verso": "O maior quilombo da colônia, na capitania de Pernambuco (hoje Alagoas e Pernambuco), que resistiu por cerca de um século, com líderes como Ganga Zumba e Zumbi."
     },
     {
       "nivel": 2,
@@ -81,5 +81,43 @@
       "frente": "Por que a ideia de escravidão “branda” foi criticada?",
       "verso": "Porque historiadores mostraram a violência sistemática e a alta mortalidade dos escravizados."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Agência Pública, checagem com o banco de dados do tráfico atlântico",
+        "url": "https://apublica.org/2018/08/truco-brasil-foi-o-local-que-mais-recebeu-escravos-nas-americas/"
+      },
+      {
+        "nome": "Pesquisa FAPESP, novos documentos sobre Palmares",
+        "url": "https://revistapesquisa.fapesp.br/documentos-originais-revelam-novos-aspectos-da-historia-de-palmares/"
+      },
+      {
+        "nome": "Wikipédia, Brasil colonial (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Colonial_Brazil"
+      },
+      {
+        "nome": "Pesquisa FAPESP, diversidade brasileira",
+        "url": "https://revistapesquisa.fapesp.br/diversidade-brasileira/"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Palmares ficava só em Alagoas e durava “quase um século”.",
+        "depois": "Eram vários povoados, em terras hoje de Alagoas e Pernambuco. O último acabou em 1714, mais de um século depois do começo.",
+        "fonte": "https://revistapesquisa.fapesp.br/documentos-originais-revelam-novos-aspectos-da-historia-de-palmares/"
+      },
+      {
+        "antes": "O pacto colonial parecia funcionar sem exceção.",
+        "depois": "A regra incluía outras colônias portuguesas, e nem sempre era cumprida.",
+        "fonte": "https://en.wikipedia.org/wiki/Colonial_Brazil"
+      },
+      {
+        "antes": "“Milhões de indígenas” vinha sem número.",
+        "depois": "Entrou a estimativa da Funai, de 5 milhões, com o aviso de que os números variam.",
+        "fonte": "https://revistapesquisa.fapesp.br/diversidade-brasileira/"
+      }
+    ]
+  }
 }

@@ -6,8 +6,8 @@
   "ficha": "fernand-braudel",
   "contexto": [
     "Fernand Braudel nasceu em Luméville, uma aldeia da Lorena, no leste da França, e passou parte da infância com a avó no campo. Foi professor de liceu na Argélia por quase dez anos, onde começou a se interessar pelo Mediterrâneo.",
-    "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que foi no Brasil que se tornou inteligente.",
-    "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II (1949). Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
+    "Entre 1935 e 1937 deu aulas na recém-criada Universidade de São Paulo, junto com outros franceses como Claude Lévi-Strauss. Disse depois que aquele foi o melhor período da sua vida.",
+    "Na Segunda Guerra, foi capturado e passou cinco anos como prisioneiro na Alemanha. Ali escreveu, em boa parte de memória e em cadernos que mandava a Lucien Febvre, sua tese O Mediterrâneo e o mundo mediterrâneo na época de Filipe II, defendida em 1947 e publicada em 1949. Depois dirigiu os Annales e escreveu Civilização material, economia e capitalismo."
   ],
   "pergunta": "Que forças moldam a nossa vida sem que a gente perceba, por serem lentas demais?",
   "conceitos": [
@@ -44,18 +44,72 @@
     "fonte": "Braudel, “História e ciências sociais: a longa duração” (1958); prefácio de O Mediterrâneo (1949)."
   },
   "criticas": [
-    { "quem": "Historiadores políticos e da ação", "texto": "Ao dar tanto peso às estruturas, Braudel deixa pouco lugar para a escolha humana, as revoluções e a política; Filipe II quase desaparece do livro com o seu nome." },
-    { "quem": "Críticos do determinismo geográfico", "texto": "A ênfase na geografia pode sugerir que o ambiente define o destino dos povos." },
-    { "quem": "Micro-historiadores (Ginzburg, Levi)", "texto": "A visão de cima, das grandes estruturas, perde os indivíduos concretos e suas escolhas, que só aparecem numa escala reduzida." }
+    {
+      "quem": "Historiadores políticos e da ação",
+      "texto": "Ao dar tanto peso às estruturas, Braudel deixa pouco lugar para a escolha humana, as revoluções e a política; Filipe II quase desaparece do livro com o seu nome."
+    },
+    {
+      "quem": "Críticos do determinismo geográfico",
+      "texto": "A ênfase na geografia pode sugerir que o ambiente define o destino dos povos."
+    },
+    {
+      "quem": "Micro-historiadores (Ginzburg, Levi)",
+      "texto": "A visão de cima, das grandes estruturas, perde os indivíduos concretos e suas escolhas, que só aparecem numa escala reduzida."
+    }
   ],
   "ligacao": "Braudel dá ao Rascunho a ideia de que muitas desigualdades são de longa duração: vêm de séculos e não mudam com uma eleição. Isso não é fatalismo, mas um aviso sobre o tamanho do esforço necessário.",
   "leia": "Braudel, Gramática das civilizações, introdução (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Quais os três tempos da história para Braudel?", "verso": "O tempo curto dos acontecimentos, o tempo médio das conjunturas e a longa duração das estruturas." },
-    { "nivel": 1, "frente": "O que é a longa duração?", "verso": "Estruturas muito lentas (geografia, clima, técnicas, mentalidades) que mudam em séculos e limitam a ação humana." },
-    { "nivel": 1, "frente": "Por que Braudel compara os acontecimentos à espuma?", "verso": "Porque são o que mais aparece, mas o que menos explica; por baixo estão as correntes profundas." },
-    { "nivel": 1, "frente": "O que é uma economia-mundo?", "verso": "Uma parte do planeta economicamente autônoma, com um centro dominante, zonas intermediárias e periferias." },
-    { "nivel": 1, "frente": "Qual a ligação de Braudel com o Brasil?", "verso": "Deu aulas na USP entre 1935 e 1937." },
-    { "nivel": 4, "frente": "Qual a principal crítica a Braudel?", "verso": "Dá tanto peso às estruturas que sobra pouco lugar para a escolha humana e a política." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Quais os três tempos da história para Braudel?",
+      "verso": "O tempo curto dos acontecimentos, o tempo médio das conjunturas e a longa duração das estruturas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a longa duração?",
+      "verso": "Estruturas muito lentas (geografia, clima, técnicas, mentalidades) que mudam em séculos e limitam a ação humana."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que Braudel compara os acontecimentos à espuma?",
+      "verso": "Porque são o que mais aparece, mas o que menos explica; por baixo estão as correntes profundas."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é uma economia-mundo?",
+      "verso": "Uma parte do planeta economicamente autônoma, com um centro dominante, zonas intermediárias e periferias."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a ligação de Braudel com o Brasil?",
+      "verso": "Deu aulas na USP entre 1935 e 1937."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a principal crítica a Braudel?",
+      "verso": "Dá tanto peso às estruturas que sobra pouco lugar para a escolha humana e a política."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Fernand Braudel (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "“Foi no Brasil que se tornou inteligente.”",
+        "depois": "Não confirmei essa frase. A fonte aberta diz que ele chamou o período no Brasil de o melhor da vida.",
+        "fonte": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+      },
+      {
+        "antes": "A tese aparecia só com a data de 1949.",
+        "depois": "Ele a defendeu em 1947, e o livro saiu em 1949.",
+        "fonte": "https://en.wikipedia.org/wiki/Fernand_Braudel"
+      }
+    ]
+  }
 }

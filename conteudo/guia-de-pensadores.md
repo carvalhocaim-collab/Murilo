@@ -141,10 +141,10 @@ Fernand Braudel (1902–1985) Sucessor de Bloch e Febvre nos Annales. Deu aulas 
 - Ligação com o Rascunho: a lama como estrutura de longa duração, que muda mais devagar que uma vida.
 Eric Hobsbawm (1917–2012) e E. P. Thompson (1924–1993) Dois historiadores marxistas britânicos. Hobsbawm nasceu em Alexandria, ficou órfão aos 14 anos em Viena e viu a ascensão nazista em Berlim antes de ir para Londres. Thompson lutou na Segunda Guerra, em que perdeu o irmão, e foi professor de educação de adultos para trabalhadores.
 - Ideia central: Hobsbawm escreveu a grande síntese do mundo moderno em quatro “eras”. Thompson defendeu a “história vista de baixo”: a classe operária fez a si mesma, não foi só produto da economia.
-Carlo Ginzburg (1939–) Italiano, filho dos escritores Natalia e Leone Ginzburg. O pai morreu numa prisão nazista quando Carlo tinha quatro anos. É o principal nome da micro-história.
+Carlo Ginzburg (1939–2026) Italiano, filho da escritora Natalia Ginzburg e do professor e editor Leone Ginzburg. O pai morreu numa prisão nazista quando Carlo tinha quatro anos. É o principal nome da micro-história. Morreu em junho de 2026.
 - Ideia central: um caso pequeno, estudado em detalhe, revela uma cultura inteira. O queijo e os vermes reconstrói a visão de mundo de um moleiro julgado pela Inquisição no século XVI.
 - Ligação com o Rascunho: o Rascunho de uma pessoa comum como objeto digno de estudo.
-Sérgio Buarque de Holanda (1902–1982) Historiador e crítico paulista, viveu em Berlim entre 1929 e 1930, onde leu Max Weber. Publicou Raízes do Brasil em 1936 e depois foi professor da USP. É pai do músico Chico Buarque.
+Sérgio Buarque de Holanda (1902–1982) Historiador e crítico paulista, viveu em Berlim a partir de 1929, onde leu Max Weber. Publicou Raízes do Brasil em 1936 e depois foi professor da USP. É pai do músico Chico Buarque.
 - Ideia central: o “homem cordial”, que não significa bondade, e sim a mistura de público e privado, e a herança ibérica e personalista do Brasil.
 - Ligação com o Rascunho: entender o Brasil que aparece em Dia Útil e nos Salmos da Lama.
 ### Escada de leituras

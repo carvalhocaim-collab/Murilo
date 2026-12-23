@@ -5,8 +5,8 @@
   "ano": -484,
   "ficha": "herodoto-e-tucidides",
   "contexto": [
-    "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Envolveu-se em disputas políticas contra o tirano local e teve de deixar a cidade.",
-    "Viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
+    "Heródoto nasceu em Halicarnasso, cidade grega na costa da Ásia Menor (hoje Bodrum, na Turquia), então sob domínio do Império Persa. Uma fonte escrita muitos séculos depois conta que ele teve de deixar a cidade por causa de disputas com o tirano local, mas não há como confirmar.",
+    "Pelo que escreve, viajou muito: Egito, Fenícia, Babilônia, o mar Negro, a Grécia. Alguns historiadores duvidam de parte dessas viagens. Em cada lugar, ouvia relatos, visitava templos e anotava costumes. Passou um tempo em Atenas no auge de Péricles e terminou a vida em Túrios, colônia grega no sul da Itália.",
     "Escreveu as Histórias, cujo nome grego, historíai, quer dizer “investigações”. O objetivo, diz ele na primeira frase, é que os grandes feitos de gregos e bárbaros não sejam esquecidos, e explicar por que entraram em guerra: as Guerras Médicas (490–479 a.C.). Cícero o chamou de “pai da história”."
   ],
   "pergunta": "Como contar o passado quando quase tudo o que temos são relatos de outras pessoas?",
@@ -44,17 +44,71 @@
     "fonte": "Heródoto, Histórias, livro I, proêmio; livro III, 38."
   },
   "criticas": [
-    { "quem": "Tucídides", "texto": "Sem citar o nome, critica quem escreve para agradar o público com histórias saborosas em vez de verdades verificadas." },
-    { "quem": "Plutarco", "texto": "No ensaio Sobre a malícia de Heródoto, acusa-o de ser parcial contra algumas cidades gregas e simpático demais aos bárbaros." },
-    { "quem": "Historiadores modernos", "texto": "Muitas informações são de segunda mão ou fantasiosas, e os números (como o tamanho do exército persa) são exagerados. Mas a arqueologia confirmou várias de suas descrições." }
+    {
+      "quem": "Tucídides",
+      "texto": "Sem citar o nome, critica quem escreve para agradar o público com histórias saborosas em vez de verdades verificadas."
+    },
+    {
+      "quem": "Plutarco",
+      "texto": "No ensaio Sobre a malícia de Heródoto, acusa-o de ser parcial contra algumas cidades gregas e simpático demais aos bárbaros."
+    },
+    {
+      "quem": "Historiadores modernos",
+      "texto": "Muitas informações são de segunda mão ou fantasiosas, e os números (como o tamanho do exército persa) são exagerados. Mas a arqueologia confirmou várias de suas descrições."
+    }
   ],
   "ligacao": "Heródoto ensina ao Rascunho um gesto simples: ouvir e comparar versões antes de concluir, e desconfiar de quem acha o próprio costume o único normal.",
   "leia": "Heródoto, Histórias, livro I, capítulos 1 a 5 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que significa historíai em grego?", "verso": "“Investigações”. A história nasce como pesquisa, não como poesia sobre os deuses." },
-    { "nivel": 1, "frente": "Qual o objetivo das Histórias de Heródoto?", "verso": "Que os grandes feitos de gregos e bárbaros não sejam esquecidos e explicar por que guerrearam (Guerras Médicas)." },
-    { "nivel": 1, "frente": "Quem chamou Heródoto de “pai da história”?", "verso": "Cícero." },
-    { "nivel": 1, "frente": "O que significa “o costume é rei de todos”?", "verso": "Cada povo acha os próprios costumes os melhores; os costumes variam e governam o que achamos normal." },
-    { "nivel": 4, "frente": "Qual a crítica de Tucídides ao estilo de Heródoto?", "verso": "Escrever para agradar o público com histórias saborosas em vez de verdades verificadas." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que significa historíai em grego?",
+      "verso": "“Investigações”. A história nasce como pesquisa, não como poesia sobre os deuses."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual o objetivo das Histórias de Heródoto?",
+      "verso": "Que os grandes feitos de gregos e bárbaros não sejam esquecidos e explicar por que guerrearam (Guerras Médicas)."
+    },
+    {
+      "nivel": 1,
+      "frente": "Quem chamou Heródoto de “pai da história”?",
+      "verso": "Cícero."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa “o costume é rei de todos”?",
+      "verso": "Cada povo acha os próprios costumes os melhores; os costumes variam e governam o que achamos normal."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Tucídides ao estilo de Heródoto?",
+      "verso": "Escrever para agradar o público com histórias saborosas em vez de verdades verificadas."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Heródoto (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Herodotus"
+      },
+      {
+        "nome": "Wikipédia, As Histórias (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Histories_(Herodotus)"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "O exílio de Heródoto aparecia como fato certo.",
+        "depois": "A história vem de uma única fonte, a enciclopédia bizantina Suda.",
+        "fonte": "https://en.wikipedia.org/wiki/Herodotus"
+      },
+      {
+        "antes": "As viagens apareciam como certas.",
+        "depois": "Elas são deduzidas do que ele escreveu, sem datas firmes.",
+        "fonte": "https://en.wikipedia.org/wiki/Herodotus"
+      }
+    ]
+  }
 }

@@ -7,7 +7,7 @@
   "tema": true,
   "contexto": [
     "Em 1964, um golpe civil-militar derrubou o presidente João Goulart, que defendia reformas como a agrária. Os militares ficaram no poder por 21 anos.",
-    "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de milhares de indígenas mortos.",
+    "Os Atos Institucionais deram poderes ao governo. O AI-5, de dezembro de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e abriu o período mais duro: censura, prisões, tortura, mortes e desaparecimentos. A Comissão Nacional da Verdade (2014) reconheceu 434 mortos e desaparecidos políticos, além de estimar ao menos 8.350 indígenas mortos, em só dez povos estudados.",
     "O “milagre econômico” (1968–1973) cresceu a economia, mas concentrou renda e terminou em dívida externa e inflação. A pressão popular (greves do ABC, Anistia em 1979, Diretas Já em 1984) levou à redemocratização e à Constituição de 1988."
   ],
   "pergunta": "Como uma ditadura começa, se mantém e termina?",
@@ -24,13 +24,13 @@
     },
     {
       "nome": "Milagre econômico",
-      "explicacao": "Crescimento acima de 10% ao ano entre 1968 e 1973, com obras grandes, mas com concentração de renda e endividamento.",
-      "exemplo": "A frase do ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
+      "explicacao": "A economia cresceu 88% em seis anos, de 1968 a 1973, uma média perto de 11% ao ano, com obras grandes, mas com concentração de renda e endividamento.",
+      "exemplo": "A frase ligada ao ministro Delfim Netto: “fazer o bolo crescer para depois dividir”."
     },
     {
       "nome": "Abertura lenta, gradual e segura",
       "explicacao": "A transição foi controlada pelos militares: Anistia (1979), volta dos partidos, eleição indireta de Tancredo Neves (1985).",
-      "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje."
+      "exemplo": "A Lei da Anistia perdoou também agentes que torturaram, o que é debatido até hoje. Em fevereiro de 2026, o STF começou a julgar se ela vale para crimes que continuaram depois de 1979, como esconder corpos, e o julgamento foi interrompido."
     }
   ],
   "argumento": {
@@ -81,5 +81,47 @@
       "frente": "Por que a Lei da Anistia é debatida?",
       "verso": "Porque perdoou também agentes do Estado que torturaram e mataram."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Human Rights Watch, o relatório da Comissão da Verdade (2014)",
+        "url": "https://www.hrw.org/pt/news/2014/12/10/brasil-comissao-da-verdade-expoe-atrocidades-da-ditadura"
+      },
+      {
+        "nome": "Agência Pública, os indígenas mortos na ditadura",
+        "url": "https://apublica.org/2025/08/crimes-na-ditadura-entenda-por-que-indigenas-reivindicam-uma-nova-comissao-da-verdade/"
+      },
+      {
+        "nome": "Rádio Câmara, o milagre econômico",
+        "url": "https://www.camara.leg.br/radio/programas/279588-o-milagre-economico-brasileiro/"
+      },
+      {
+        "nome": "Conjur, o julgamento da Lei da Anistia no STF (fevereiro de 2026)",
+        "url": "https://conjur.com.br/2026-fev-13/stf-interrompe-julgamento-sobre-aplicacao-de-lei-de-anistia-para-crimes-permanentes/"
+      },
+      {
+        "nome": "Wikipédia, O golpe de 1964 (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/1964_Brazilian_coup_d%27%C3%A9tat"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "“Milhares de indígenas mortos” vinha sem número.",
+        "depois": "Ao menos 8.350, segundo a Comissão da Verdade, em dez povos.",
+        "fonte": "https://apublica.org/2025/08/crimes-na-ditadura-entenda-por-que-indigenas-reivindicam-uma-nova-comissao-da-verdade/"
+      },
+      {
+        "antes": "“Acima de 10% ao ano” em todos os anos do milagre.",
+        "depois": "Foi a média: 88% em seis anos.",
+        "fonte": "https://www.camara.leg.br/radio/programas/279588-o-milagre-economico-brasileiro/"
+      },
+      {
+        "antes": "A aula não citava o julgamento da Lei da Anistia em 2026.",
+        "depois": "O STF começou a julgar em fevereiro de 2026 e parou por um pedido de vista. Não achei o resultado final.",
+        "fonte": "https://conjur.com.br/2026-fev-13/stf-interrompe-julgamento-sobre-aplicacao-de-lei-de-anistia-para-crimes-permanentes/"
+      }
+    ]
+  }
 }

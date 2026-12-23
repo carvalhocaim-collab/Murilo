@@ -49,18 +49,61 @@
     "fonte": "Tucídides, História da Guerra do Peloponeso, livro I, 22–23; livro V, 84–116."
   },
   "criticas": [
-    { "quem": "Historiadores modernos", "texto": "Os discursos que Tucídides põe na boca dos personagens foram em grande parte compostos por ele, “o que cada um deveria dizer”, o que mistura relato com interpretação." },
-    { "quem": "Críticos do realismo político", "texto": "Ler o diálogo dos mélios como lição de que só a força importa ignora que Tucídides pode estar mostrando a arrogância que levou Atenas à ruína." },
-    { "quem": "Historiadores sociais", "texto": "É uma história de generais, assembleias e batalhas, com pouco espaço para mulheres, escravizados e a vida cotidiana." }
+    {
+      "quem": "Historiadores modernos",
+      "texto": "Os discursos que Tucídides põe na boca dos personagens foram em grande parte compostos por ele, “o que cada um deveria dizer”, o que mistura relato com interpretação."
+    },
+    {
+      "quem": "Críticos do realismo político",
+      "texto": "Ler o diálogo dos mélios como lição de que só a força importa ignora que Tucídides pode estar mostrando a arrogância que levou Atenas à ruína."
+    },
+    {
+      "quem": "Historiadores sociais",
+      "texto": "É uma história de generais, assembleias e batalhas, com pouco espaço para mulheres, escravizados e a vida cotidiana."
+    }
   ],
   "ligacao": "Tucídides ensina ao Rascunho a distinguir pretexto de causa. E o diálogo dos mélios é um texto forte para discutir se a justiça vale quando um lado é muito mais forte.",
   "leia": "Tucídides, o diálogo dos mélios (livro V) (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Qual foi, para Tucídides, a causa mais verdadeira da Guerra do Peloponeso?", "verso": "O crescimento do poder de Atenas e o medo que isso provocou em Esparta." },
-    { "nivel": 1, "frente": "O que diz o diálogo dos mélios?", "verso": "“Os fortes fazem o que podem, e os fracos sofrem o que devem.” Base do realismo nas relações internacionais." },
-    { "nivel": 1, "frente": "Que diferença Tucídides faz entre pretexto e causa?", "verso": "Pretextos são os motivos declarados; a causa verdadeira é a disputa de poder por trás deles." },
-    { "nivel": 1, "frente": "Em que Tucídides difere de Heródoto no método?", "verso": "Exige checar cada testemunho e busca só causas humanas, sem deuses ou oráculos." },
-    { "nivel": 1, "frente": "O que é a “armadilha de Tucídides”?", "verso": "A tensão entre uma potência em ascensão e outra que se sente ameaçada, que pode levar à guerra." },
-    { "nivel": 4, "frente": "Por que os discursos de Tucídides são problemáticos como fonte?", "verso": "Foram em grande parte compostos por ele, com “o que cada um deveria dizer”, misturando relato e interpretação." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Qual foi, para Tucídides, a causa mais verdadeira da Guerra do Peloponeso?",
+      "verso": "O crescimento do poder de Atenas e o medo que isso provocou em Esparta."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que diz o diálogo dos mélios?",
+      "verso": "“Os fortes fazem o que podem, e os fracos sofrem o que devem.” Base do realismo nas relações internacionais."
+    },
+    {
+      "nivel": 1,
+      "frente": "Que diferença Tucídides faz entre pretexto e causa?",
+      "verso": "Pretextos são os motivos declarados; a causa verdadeira é a disputa de poder por trás deles."
+    },
+    {
+      "nivel": 1,
+      "frente": "Em que Tucídides difere de Heródoto no método?",
+      "verso": "Exige checar cada testemunho e busca só causas humanas, sem deuses ou oráculos."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a “armadilha de Tucídides”?",
+      "verso": "A tensão entre uma potência em ascensão e outra que se sente ameaçada, que pode levar à guerra."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que os discursos de Tucídides são problemáticos como fonte?",
+      "verso": "Foram em grande parte compostos por ele, com “o que cada um deveria dizer”, misturando relato e interpretação."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Tucídides (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Thucydides"
+      }
+    ],
+    "correcoes": []
+  }
 }

@@ -6,7 +6,7 @@
   "ficha": "eric-hobsbawm-e-e-p-thompson",
   "contexto": [
     "Edward Palmer Thompson nasceu em Oxford, filho de pais metodistas que tinham sido missionários na Índia. O irmão mais velho, Frank, foi agente britânico junto aos guerrilheiros antifascistas da Bulgária e foi executado em 1944. Edward também lutou na Segunda Guerra, comandando tanques na Itália.",
-    "Depois da guerra, entrou no Partido Comunista, mas saiu em 1956, depois da invasão soviética da Hungria, e ajudou a fundar a “Nova Esquerda” britânica. Por anos, deu aulas de educação de adultos para trabalhadores em Yorkshire, no norte industrial da Inglaterra.",
+    "Entrou no Partido Comunista quando era estudante em Cambridge e saiu em 1956, depois da invasão soviética da Hungria, e ajudou a fundar a “Nova Esquerda” britânica. Por anos, deu aulas de educação de adultos para trabalhadores em Yorkshire, no norte industrial da Inglaterra.",
     "Dessa experiência saiu A formação da classe operária inglesa (1963), um dos livros de história mais influentes do século XX. Escreveu também sobre a “economia moral da multidão” e sobre o tempo nas fábricas. Nos anos 1980, foi um líder do movimento contra as armas nucleares."
   ],
   "pergunta": "Os trabalhadores apenas sofrem a história, ou também a fazem?",
@@ -49,18 +49,67 @@
     "fonte": "E. P. Thompson, A formação da classe operária inglesa (1963), prefácio."
   },
   "criticas": [
-    { "quem": "Perry Anderson", "texto": "Thompson valoriza tanto a experiência e a ação que perde de vista as estruturas econômicas que limitam o que os trabalhadores podem fazer." },
-    { "quem": "Historiadoras feministas (Joan Scott)", "texto": "A classe operária de Thompson é quase toda masculina; a experiência de classe é tratada sem considerar o gênero." },
-    { "quem": "Historiadores do império", "texto": "O livro fala da Inglaterra quase sem mencionar o império e a escravidão colonial, que eram parte da mesma economia." }
+    {
+      "quem": "Perry Anderson",
+      "texto": "Thompson valoriza tanto a experiência e a ação que perde de vista as estruturas econômicas que limitam o que os trabalhadores podem fazer."
+    },
+    {
+      "quem": "Historiadoras feministas (Joan Scott)",
+      "texto": "A classe operária de Thompson é quase toda masculina; a experiência de classe é tratada sem considerar o gênero."
+    },
+    {
+      "quem": "Historiadores do império",
+      "texto": "O livro fala da Inglaterra quase sem mencionar o império e a escravidão colonial, que eram parte da mesma economia."
+    }
   ],
   "ligacao": "Thompson é um aliado direto do Rascunho: pessoas comuns não são só vítimas das condições, também agem sobre elas. E a disciplina do relógio conversa com o tempo confiscado.",
   "leia": "Thompson, “Tempo, disciplina de trabalho e capitalismo industrial”, em Costumes em comum (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "O que é a história vista de baixo?", "verso": "Contar a história a partir das pessoas comuns, de suas experiências e escolhas, e não só das elites." },
-    { "nivel": 1, "frente": "Como Thompson define classe?", "verso": "Um processo e uma relação: surge quando pessoas, por experiências comuns, articulam interesses comuns contra os de outros." },
-    { "nivel": 1, "frente": "O que significa dizer que a classe operária “fez-se a si mesma”?", "verso": "Foi formada tanto pelas condições quanto pela ação e cultura dos próprios trabalhadores." },
-    { "nivel": 1, "frente": "O que é a economia moral da multidão?", "verso": "A ideia de preço justo que guiava os protestos populares contra a alta do pão no século XVIII." },
-    { "nivel": 1, "frente": "O que Thompson diz sobre o tempo na fábrica?", "verso": "A fábrica impôs uma disciplina do tempo medida pelo relógio, contra o ritmo das tarefas." },
-    { "nivel": 4, "frente": "Qual a crítica de Joan Scott a Thompson?", "verso": "A classe operária dele é quase toda masculina; ignora o gênero na experiência de classe." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "O que é a história vista de baixo?",
+      "verso": "Contar a história a partir das pessoas comuns, de suas experiências e escolhas, e não só das elites."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como Thompson define classe?",
+      "verso": "Um processo e uma relação: surge quando pessoas, por experiências comuns, articulam interesses comuns contra os de outros."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que significa dizer que a classe operária “fez-se a si mesma”?",
+      "verso": "Foi formada tanto pelas condições quanto pela ação e cultura dos próprios trabalhadores."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a economia moral da multidão?",
+      "verso": "A ideia de preço justo que guiava os protestos populares contra a alta do pão no século XVIII."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que Thompson diz sobre o tempo na fábrica?",
+      "verso": "A fábrica impôs uma disciplina do tempo medida pelo relógio, contra o ritmo das tarefas."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica de Joan Scott a Thompson?",
+      "verso": "A classe operária dele é quase toda masculina; ignora o gênero na experiência de classe."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, E. P. Thompson (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/E._P._Thompson"
+      }
+    ],
+    "correcoes": [
+      {
+        "antes": "Thompson teria entrado no Partido Comunista depois da guerra.",
+        "depois": "Entrou ainda estudante, em Cambridge.",
+        "fonte": "https://en.wikipedia.org/wiki/E._P._Thompson"
+      }
+    ]
+  }
 }
