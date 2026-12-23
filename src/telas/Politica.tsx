@@ -5,14 +5,16 @@ import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { cargoPorId, direitos, type Cargo } from '../conteudo';
 import { NaoEncontrado } from './Modulo';
+import { Partidos } from './Partidos';
 import './brasil.css';
 import './direitos.css';
 
-/** #/politica/<id>: como o governo, as leis e a Justiça funcionam. O conteúdo vem de conteudo/direitos/. */
+/** #/politica/<id>: como o governo, as leis e a Justiça funcionam. O conteúdo vem de conteudo/direitos/ e conteudo/partidos/. */
 export function Politica({ id, item }: { id: string; item?: string }) {
   if (id === 'poderes') return <Poderes aberto={item} key={item ?? 'poderes'} />;
   if (id === 'leis') return <ComoFunciona />;
   if (id === 'judiciario') return <Judiciario />;
+  if (id === 'partidos') return <Partidos id={item} />;
   return <NaoEncontrado />;
 }
 

@@ -1,6 +1,7 @@
 import { cargoPorId, direitos, temaDireitoPorId, type LeiExplicada, type TemaDireito } from '../conteudo';
 import { dataConferida } from './brasil';
 import type { Escrita } from './db';
+import { contextoPartidos } from './partidos';
 
 const PREFIXO = 'direito:';
 /** Onde ficam o marcador "guardado" e a anotação de uma lei. */
@@ -31,6 +32,7 @@ export function leisGuardadas(escritas: Escrita[]): { tema: TemaDireito; lei: Le
 
 /** As páginas que explicam o governo e a Justiça. Ficam na matéria Política. */
 export const PAGINAS_POLITICA = [
+  { rota: '#/politica/partidos', titulo: 'Os partidos', resumo: 'O que defendem, como votaram, quanto recebem e por que o país se dividiu.' },
   { rota: '#/politica/poderes', titulo: 'Quem faz o quê', resumo: 'Presidente, ministros, senadores, governadores, prefeitos.' },
   { rota: '#/politica/judiciario', titulo: 'Como a Justiça funciona', resumo: 'Juiz, promotor, defensor, tribunais e o caminho de um processo.' },
   { rota: '#/politica/leis', titulo: 'Como uma lei funciona', resumo: 'Como ela nasce, quem pode mudar e como ler um artigo.' },
@@ -48,7 +50,7 @@ const textoDaLei = (l: LeiExplicada) =>
 
 const REGRAS = `Regras para falar de leis: use o conteúdo do app que vai junto. Não invente artigo, número de lei, prazo nem decisão; se não tiver certeza, diga e mande conferir no site do Planalto. Leis mudam, e o conteúdo pode estar desatualizado. Explique para que a pessoa cumpra a lei e se proteja; não ajude a escapar de punição nem a cometer crime. Você explica, mas não é advogada: em um caso real, oriente a procurar a Defensoria Pública, e em perigo o 190. Não tome partido nem diga em quem votar.`;
 
-/** Contexto da Coruja. O id é "tema", "tema.lei", "poderes", "poderes.cargo", "leis" ou "judiciario". */
+/** Contexto da Coruja. O id é "tema", "tema.lei", "poderes", "poderes.cargo", "leis", "judiciario", "partidos" ou "partidos.sigla". */
 export function contextoDireito(id: string): { titulo: string; texto: string } | null {
   const [parte, item] = id.split('.');
   if (parte === 'poderes') {
@@ -62,6 +64,7 @@ export function contextoDireito(id: string): { titulo: string; texto: string } |
     const texto = [...c.piramide, ...c.regras, ...c.ler].map((x) => `${x.nome}: ${x.texto}`).join('\n');
     return { titulo: 'Como uma lei funciona', texto: `Como uma lei funciona no Brasil.\n${texto}\nCaminho: ${c.caminho.map((x) => `${x.passo}. ${x.texto} ${x.exemplo}`).join(' ')}\n${REGRAS}` };
   }
+  if (parte === 'partidos') return contextoPartidos(item);
   if (parte === 'judiciario') {
     const j = direitos.judiciario;
     const texto = [...j.tipos, ...j.ramos, ...j.degraus, ...j.quem, ...j.palavras].map((x) => `${x.nome}: ${x.texto}`).join('\n');

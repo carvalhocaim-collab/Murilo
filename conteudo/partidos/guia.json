@@ -1,0 +1,302 @@
+{
+  "conferido": "2026-12-23",
+  "comoFunciona": [
+    {
+      "nome": "O que é um partido",
+      "texto": "Um grupo registrado na Justiça Eleitoral que disputa eleições para governar segundo um programa. No Brasil, só se candidata quem é filiado a um. Eram 30 em dezembro de 2026.",
+      "fontes": [
+        "tse"
+      ]
+    },
+    {
+      "nome": "Federação",
+      "texto": "Partidos que atuam como um só, na eleição e no Congresso, mas mantêm nome e programa. Em 2026 eram cinco: PT, PCdoB e PV; União e PP; PSOL e Rede; PRD e Solidariedade; PSDB e Cidadania. Esta última não vai continuar em 2027.",
+      "fontes": [
+        "clausula",
+        "cidadania"
+      ]
+    },
+    {
+      "nome": "Cláusula de desempenho",
+      "texto": "Votos ou deputados mínimos para receber o fundo partidário e ter tempo de rádio e TV. Em 2026: 2,5% dos votos para deputado federal, com 1,5% em nove estados, ou 13 deputados em nove estados. Quem não alcança continua existindo. PDT, Avante, Missão e a federação PRD e Solidariedade ficaram de fora. PSOL e Rede entraram depois que o TSE mudou a regra de arredondamento.",
+      "fontes": [
+        "clausula",
+        "psolclausula"
+      ]
+    },
+    {
+      "nome": "Esquerda, centro e direita",
+      "texto": "São resumos. Quase sempre falam de quanto o Estado deve agir na economia e de quanto a sociedade deve mudar os costumes. O mesmo partido pode ser de um lado num tema e de outro em outro. A nota de 0 a 10 nesta área é a média do que 519 cientistas políticos responderam em 2018, antes de Bolsonaro entrar no PL.",
+      "fontes": [
+        "ideologia"
+      ]
+    }
+  ],
+  "dinheiro": [
+    {
+      "nome": "Fundo Eleitoral",
+      "texto": "R$ 4,9 bilhões de dinheiro público para a campanha de 2026. A maior parte vai para quem elegeu mais deputados e teve mais votos na eleição anterior.",
+      "fontes": [
+        "fundao",
+        "regrafundao"
+      ]
+    },
+    {
+      "nome": "Fundo Partidário",
+      "texto": "Dinheiro público de todo ano, para manter o partido. Foram R$ 1,126 bilhão em 2025, para 19 partidos. O PL recebeu R$ 192 milhões, e o PT, R$ 140 milhões.",
+      "fontes": [
+        "fp"
+      ]
+    },
+    {
+      "nome": "Doações",
+      "texto": "Pessoas podem doar até 10% da renda do ano anterior. Empresas estão proibidas desde 2015. Em dezembro de 2026, o Senado aprovou uma proposta que permitiria a volta delas em certos anos, e o texto foi para a Câmara.",
+      "fontes": [
+        "doacao"
+      ]
+    }
+  ],
+  "polarizacao": {
+    "numeros": [
+      {
+        "valor": "62%",
+        "texto": "dos eleitores dizem que nenhum partido os representa. O PT representa 18%, e o PL, 14%.",
+        "ano": "novembro de 2026",
+        "fontes": [
+          "quaest"
+        ]
+      },
+      {
+        "valor": "De 3% a 21%",
+        "texto": "é o quanto cresceu a rejeição ao PL de 2022 a 2026. A rejeição ao PT foi de 21% para 25%.",
+        "ano": "2022 e 2026",
+        "fontes": [
+          "quaest"
+        ]
+      },
+      {
+        "valor": "54%",
+        "texto": "dos brasileiros estão nos dois grupos do meio, os que o estudo chama de “invisíveis”. Os dois grupos mais militantes, um de cada lado, somam 11%.",
+        "ano": "estudo da More in Common",
+        "fontes": [
+          "invisivel"
+        ]
+      }
+    ],
+    "imagina": {
+      "texto": "Uma pesquisa perguntou o que cada lado pensa e o que imagina que o outro pensa. A nota vai de 0 a 100 e mede o quanto a pessoa concorda.",
+      "itens": [
+        {
+          "de": "Apoiadores de Bolsonaro",
+          "por": "apoiadores de Lula",
+          "frase": "É bom que pobres possam andar de avião",
+          "real": 86,
+          "imaginado": 69
+        },
+        {
+          "de": "Apoiadores de Bolsonaro",
+          "por": "apoiadores de Lula",
+          "frase": "Homens e mulheres devem ganhar igual",
+          "real": 94,
+          "imaginado": 73
+        },
+        {
+          "de": "Apoiadores de Bolsonaro",
+          "por": "apoiadores de Lula",
+          "frase": "Defender a democracia",
+          "real": 71,
+          "imaginado": 65
+        },
+        {
+          "de": "Apoiadores de Lula",
+          "por": "apoiadores de Bolsonaro",
+          "frase": "A pobreza não justifica o crime",
+          "real": 86,
+          "imaginado": 67
+        },
+        {
+          "de": "Apoiadores de Lula",
+          "por": "apoiadores de Bolsonaro",
+          "frase": "Cada um deve ter a sua renda, sem depender do governo",
+          "real": 84,
+          "imaginado": 65
+        },
+        {
+          "de": "Apoiadores de Lula",
+          "por": "apoiadores de Bolsonaro",
+          "frase": "A família é a base de tudo",
+          "real": 95,
+          "imaginado": 72
+        }
+      ],
+      "limite": "Foram 2.000 entrevistas em agosto de 2026. Concordar com uma frase bonita é fácil; as brigas aparecem quando se decide como fazer. Mesmo assim, os dois lados erram para o mesmo lado: imaginam o outro pior do que ele diz ser.",
+      "fontes": [
+        "ipsos"
+      ]
+    },
+    "ideia": {
+      "titulo": "Discordar e odiar são coisas diferentes",
+      "texto": [
+        "Os pesquisadores separam duas polarizações. A de ideias é a distância entre o que os grupos defendem. A afetiva é o quanto um grupo desgosta e desconfia do outro.",
+        "A segunda pode crescer sem a primeira. Nela, o partido vira identidade, como um time ou uma religião. Criticar o partido passa a parecer um ataque à pessoa. É a ideia do bezerro de ouro: adorar uma coisa que nós mesmos fizemos.",
+        "No Brasil, um estudo com 5.400 pessoas viu que nove em cada dez exageravam o quanto petistas e antipetistas são “típicos”. Quem mais exagerava via os dois lados mais distantes e queria menos contato com o outro."
+      ],
+      "fontes": [
+        "iyengar",
+        "samuels"
+      ]
+    },
+    "leituras": [
+      {
+        "nome": "O partido virou identidade",
+        "texto": "Nós separamos o mundo em “nós” e “eles”. Quando religião, região e partido andam juntos, a rivalidade fica mais forte.",
+        "limite": "A maior parte destes estudos é dos Estados Unidos. No Brasil, a maioria nem tem partido.",
+        "fontes": [
+          "iyengar",
+          "quaest"
+        ]
+      },
+      {
+        "nome": "A mídia e as redes aumentam a briga",
+        "texto": "Mensagens de ataque estão ligadas a mais hostilidade contra o outro lado.",
+        "limite": "Os autores da revisão dizem que as provas sobre mídia e “bolhas” são mistas. Culpar só a internet é simples demais.",
+        "fontes": [
+          "iyengar"
+        ]
+      },
+      {
+        "nome": "Há motivos reais para o conflito",
+        "texto": "Os partidos votam mesmo de forma oposta em temas graves. Houve uma tentativa de golpe julgada pelo STF, e houve corrupção condenada em vários partidos. Indignar-se com isso não é irracional.",
+        "limite": "O motivo explica a raiva contra um ato ou um líder. Não explica odiar o vizinho que votou diferente.",
+        "fontes": [
+          "vdosimetria",
+          "dosimetriafim",
+          "stfparl"
+        ]
+      }
+    ],
+    "historia": [
+      {
+        "titulo": "Constantinopla, 532: torcidas que viraram partidos",
+        "texto": "Azuis e verdes eram torcidas das corridas de carros. O imperador Justiniano apoiava os azuis. Em janeiro de 532, as duas se uniram contra ele, e o exército matou, segundo o cronista Procópio, mais de 30 mil pessoas no hipódromo.",
+        "parecido": "A cor do grupo dizia quem era amigo e quem era inimigo.",
+        "diferente": "Não havia eleição nem Justiça para resolver o conflito. E o número de mortos vem de cronistas da época, então é incerto.",
+        "fontes": [
+          "nika"
+        ]
+      },
+      {
+        "titulo": "Florença, séculos 13 e 14: guelfos e gibelinos",
+        "texto": "Os guelfos apoiavam o papa, e os gibelinos, o imperador. Na cidade, a disputa se misturou com brigas de família, como um noivado desfeito que terminou em assassinato. Depois de vencer, os guelfos se dividiram em brancos e negros.",
+        "parecido": "Uma disputa distante virou ódio entre vizinhos. E, quando um lado venceu, ele próprio rachou.",
+        "diferente": "Eram famílias armadas numa cidade, e não partidos com milhões de eleitores.",
+        "fontes": [
+          "florenca",
+          "dante"
+        ]
+      },
+      {
+        "titulo": "Brasil, 1954: Getúlio e a UDN",
+        "texto": "A oposição, liderada pela UDN, pressionava Getúlio Vargas a sair. Um atentado contra o jornalista Carlos Lacerda matou um major da Aeronáutica, e a suspeita caiu sobre o governo. Getúlio se matou em 24 de agosto, e milhares de pessoas foram se despedir.",
+        "parecido": "O país se dividiu em torno de uma pessoa, mais do que de um programa.",
+        "diferente": "Havia militares dispostos a intervir. Dez anos depois veio o golpe de 1964.",
+        "fontes": [
+          "getulio",
+          "getulio2"
+        ]
+      },
+      {
+        "titulo": "Brasil, 1965: e se acabassem os partidos?",
+        "texto": "A ditadura extinguiu todos os partidos em 27 de outubro de 1965 e permitiu só dois: a Arena, do governo, e o MDB, a oposição autorizada. Vários partidos só voltaram a existir em 1979.",
+        "parecido": "Muita gente hoje também diz que partido não serve para nada.",
+        "diferente": "Acabar com os partidos não acabou com o conflito. Só tirou das pessoas o jeito legal de disputar o poder.",
+        "fontes": [
+          "bipart"
+        ]
+      }
+    ],
+    "melhora": {
+      "texto": "A revisão de pesquisas aponta dois caminhos com algum resultado: corrigir a ideia exagerada que temos do outro lado e lembrar uma identidade que os dois têm em comum. O contato entre os grupos parece promissor, mas ainda foi pouco testado. No Brasil, 90% das pessoas dizem querer que os partidos trabalhem juntos.",
+      "fontes": [
+        "iyengar",
+        "invisivel"
+      ]
+    }
+  },
+  "julgar": {
+    "passos": [
+      {
+        "nome": "Escolha o que importa para você",
+        "texto": "Renda, segurança, liberdade, família, natureza. Escreva antes de olhar as siglas."
+      },
+      {
+        "nome": "Leia o que o partido diz",
+        "texto": "O programa mostra a promessa. Se ele só tem palavras bonitas, isso também é informação."
+      },
+      {
+        "nome": "Veja como ele votou",
+        "texto": "O voto mostra a prática. Compare o voto com a promessa."
+      },
+      {
+        "nome": "Separe acusação de condenação",
+        "texto": "Investigado não é culpado. Condenado também não prova que todos do partido são iguais."
+      },
+      {
+        "nome": "Use a mesma régua dos dois lados",
+        "texto": "Se um caso é grave no partido que você rejeita, é grave no que você prefere."
+      },
+      {
+        "nome": "Julgue a pessoa candidata",
+        "texto": "Em quase toda votação há deputados que contrariam o próprio partido."
+      }
+    ],
+    "pergunta": "O que faria um partido fazer mal ao país? Escreva o seu critério e teste em dois partidos de lados opostos."
+  },
+  "cartoes": [
+    {
+      "nivel": 1,
+      "frente": "O que é uma federação de partidos?",
+      "verso": "Partidos que atuam como um só na eleição e no Congresso, mas mantêm nome e programa próprios."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é a cláusula de desempenho?",
+      "verso": "O mínimo de votos ou deputados para o partido receber o fundo partidário e ter tempo de rádio e TV."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual é a diferença entre polarização de ideias e polarização afetiva?",
+      "verso": "A de ideias é a distância entre o que os grupos defendem. A afetiva é o quanto um grupo desgosta e desconfia do outro."
+    },
+    {
+      "nivel": 2,
+      "frente": "Quem pode doar dinheiro para uma campanha no Brasil?",
+      "verso": "Pessoas, até 10% da renda do ano anterior. Empresas estão proibidas desde 2015."
+    },
+    {
+      "nivel": 2,
+      "frente": "Em 2026, a maioria dos eleitores se dizia representada por algum partido?",
+      "verso": "Não. Na pesquisa Quaest de novembro, 62% disseram que nenhum partido os representa."
+    },
+    {
+      "nivel": 2,
+      "frente": "O que a ditadura fez com os partidos em 1965?",
+      "verso": "Extinguiu todos e permitiu só dois: a Arena, do governo, e o MDB, a oposição autorizada."
+    },
+    {
+      "nivel": 3,
+      "frente": "PSOL e Novo votaram contra o arcabouço fiscal. Isso quer dizer que pensam igual?",
+      "verso": "Não. Para o PSOL, a regra ainda limitava demais o gasto social. Para o Novo, era frouxa com a dívida."
+    },
+    {
+      "nivel": 3,
+      "frente": "Um político teve a condenação anulada. O que isso prova?",
+      "verso": "Que o processo tinha um defeito e que ele volta a ser presumido inocente. Não prova que ele fez nem que não fez."
+    },
+    {
+      "nivel": 4,
+      "frente": "Por que “usar a mesma régua” não é dizer que todos os partidos são iguais?",
+      "verso": "A régua é o critério, e o resultado pode ser diferente. Ser justo é medir igual, e não dar a mesma nota."
+    }
+  ]
+}

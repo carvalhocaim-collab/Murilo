@@ -1,0 +1,1168 @@
+{
+  "conferido": "2026-12-23",
+  "semPartido": {
+    "deputados": 0,
+    "senadores": 1
+  },
+  "partidos": [
+    {
+      "id": "pl",
+      "sigla": "PL",
+      "nome": "Partido Liberal",
+      "numero": 22,
+      "registro": 2006,
+      "deputados": 121,
+      "senadores": 28,
+      "fundo": 881.66,
+      "nota": 7.78,
+      "origem": {
+        "texto": "Nasceu em 1985, fundado por Álvaro Valle. Em 2006 juntou-se ao Prona e virou PR. Voltou a se chamar PL em 2019. Jair Bolsonaro entrou em 2021. Hoje é a maior bancada da Câmara.",
+        "fontes": [
+          "hpl",
+          "bancadas"
+        ]
+      },
+      "diz": {
+        "texto": "O manifesto defende liberdade com igualdade social, acesso de todos à propriedade, reforma do Estado e proteção do meio ambiente. Diz: “O acesso à propriedade deve ser assegurado a todos”.",
+        "fontes": [
+          "ppl"
+        ]
+      },
+      "em2026": "Lançou Flávio Bolsonaro, que perdeu para Lula no segundo turno.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Jair Bolsonaro, ex-presidente",
+          "texto": "Condenado pelo STF em setembro de 2025 a 27 anos e 3 meses pela tentativa de golpe. A defesa diz que a pena é excessiva e, com a lei nova, pediu a redução para cerca de 22 anos. O pedido ainda não tinha resposta em 19 de dezembro de 2026.",
+          "fontes": [
+            "dosimetriafim",
+            "bolsodef"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Desvio de emendas no Maranhão e em Sergipe",
+          "texto": "Em março de 2026, o STF condenou por corrupção passiva os deputados Josimar Maranhãozinho e Pastor Gil e o ex-deputado João Bosco. Todos foram absolvidos da acusação de organização criminosa.",
+          "fontes": [
+            "plemendas"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Carla Zambelli, ex-deputada",
+          "texto": "Condenada em 2025 a 10 anos por invasão de sistema da Justiça e a 5 anos e 3 meses por porte ilegal de arma e constrangimento. Perdeu o mandato.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Valdemar Costa Neto, presidente do partido",
+          "texto": "Condenado no mensalão a 7 anos e 10 meses por corrupção passiva e lavagem. Recebeu indulto em 2016. O partido se chamava PR.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Paulo Feijó, ex-deputado",
+          "texto": "Condenado em 2017 a 12 anos e 6 meses por corrupção e lavagem, no caso da máfia das ambulâncias. O partido se chamava PR.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "punicao",
+          "titulo": "Multa ao partido",
+          "texto": "O TSE multou o PL em R$ 22,9 milhões em 2022, por má-fé, ao pedir a anulação de votos do segundo turno.",
+          "fontes": [
+            "plmulta"
+          ]
+        },
+        {
+          "status": "denuncia",
+          "titulo": "Flávio Bolsonaro, senador",
+          "texto": "Denunciado em novembro de 2026 por calúnia contra Lula. Também é investigado pelo dinheiro do filme Dark Horse, ligado ao dono do Banco Master. Ele nega irregularidade.",
+          "fontes": [
+            "pendentes"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O manifesto pede a reforma do Estado. Na reforma tributária, 75 deputados do partido votaram contra e 20 a favor. Pergunte ao deputado do seu estado de que lado ele ficou, e por quê.",
+        "fontes": [
+          "ppl",
+          "vtributaria"
+        ]
+      },
+      "notaDe": "PR, o nome do partido na época"
+    },
+    {
+      "id": "pt",
+      "sigla": "PT",
+      "nome": "Partido dos Trabalhadores",
+      "numero": 13,
+      "registro": 1982,
+      "deputados": 70,
+      "senadores": 9,
+      "fundo": 615.37,
+      "nota": 2.97,
+      "origem": {
+        "texto": "Teve o registro definitivo em 1982, no fim da ditadura. Governou o país com Lula e Dilma Rousseff, e as aulas de História do Brasil contam esses governos.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "O manifesto aprovado em abril de 2026 quer o Estado como motor do desenvolvimento, crescimento com distribuição de renda e reformas na política, nos impostos, nas plataformas digitais e na Justiça.",
+        "fontes": [
+          "ppt"
+        ]
+      },
+      "em2026": "Reelegeu Lula no segundo turno, numa coligação de sete partidos.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Mensalão",
+          "texto": "O STF condenou em 2012 dirigentes do partido, como José Dirceu, José Genoino e Delúbio Soares, e o deputado João Paulo Cunha. As penas acabaram depois por indulto ou extinção.",
+          "fontes": [
+            "mensalao",
+            "stfparl"
+          ]
+        },
+        {
+          "status": "anulada",
+          "titulo": "Lula, presidente",
+          "texto": "Foi condenado e preso na Lava Jato. Em 2021 o STF anulou as condenações, porque Curitiba não era o lugar certo para julgar, e considerou o juiz Sergio Moro parcial no caso do triplex. Sem condenação, vale a presunção de inocência. Mas o STF não julgou se ele cometeu ou não os crimes.",
+          "fontes": [
+            "lula"
+          ]
+        },
+        {
+          "status": "investigacao",
+          "titulo": "Jaques Wagner, senador",
+          "texto": "Investigado no caso do Banco Master por suspeita de benefícios. Ele nega ter agido pelo banco.",
+          "fontes": [
+            "master"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O PT se colocou contra a PEC da Blindagem, mas 12 dos seus deputados votaram a favor. E não orientou contra o perdão das multas dos próprios partidos. Cobre a diferença entre a posição oficial e o voto.",
+        "fontes": [
+          "vblindagem",
+          "vanistia2"
+        ]
+      },
+      "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+    },
+    {
+      "id": "uniao",
+      "sigla": "União",
+      "nome": "União Brasil",
+      "numero": 44,
+      "registro": 2022,
+      "deputados": 46,
+      "senadores": 5,
+      "fundo": 526.24,
+      "nota": 8.34,
+      "origem": {
+        "texto": "Surgiu em 2022, da união do DEM com o PSL, partido pelo qual Bolsonaro foi eleito em 2018.",
+        "fontes": [
+          "tse",
+          "hpl"
+        ]
+      },
+      "diz": {
+        "texto": "O manifesto da federação com o PP pede um “choque de prosperidade”: modernizar o Estado e crescer com investimento privado. Diz: “O Estado não pode continuar sendo um obstáculo à prosperidade”.",
+        "fontes": [
+          "pup"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+      "casos": [
+        {
+          "status": "prescrita",
+          "titulo": "Cássio Taniguchi e Jairo Ataíde, do antigo DEM",
+          "texto": "Condenados pelo STF em 2011 e 2012 por crime de responsabilidade. As penas prescreveram.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "denuncia",
+          "titulo": "Juscelino Filho, ex-ministro das Comunicações",
+          "texto": "Denunciado em 2025 pela Procuradoria-Geral, por suspeita de corrupção com emendas em Vitorino Freire, no Maranhão. O STF ainda não decidiu se abre o processo. Ele nega. Era do União e foi para o PSDB em março de 2026.",
+          "fontes": [
+            "juscelino",
+            "juscpsdb"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O manifesto critica o tamanho do Estado, e o partido recebeu R$ 526 milhões de dinheiro público para a campanha de 2026, o terceiro maior valor. Pergunte onde ele cortaria primeiro.",
+        "fontes": [
+          "pup",
+          "fundao"
+        ]
+      },
+      "notaDe": "média entre DEM (8,57) e PSL (8,11), que formaram o partido",
+      "federacao": "União Progressista (União e PP)"
+    },
+    {
+      "id": "psd",
+      "sigla": "PSD",
+      "nome": "Partido Social Democrático",
+      "numero": 55,
+      "registro": 2011,
+      "deputados": 43,
+      "senadores": 5,
+      "fundo": 421.01,
+      "nota": 7.09,
+      "origem": {
+        "texto": "Foi registrado em 2011. O nome é o mesmo de um partido antigo, extinto pela ditadura em 1965, mas não é o mesmo partido.",
+        "fontes": [
+          "tse",
+          "bipart"
+        ]
+      },
+      "diz": {
+        "texto": "Defende livre iniciativa, um Estado forte e democrático com foco no social, o agronegócio e o voto distrital. É “contra qualquer tipo de censura, controle, restrição ou regulamentação da mídia”.",
+        "fontes": [
+          "ppsd"
+        ]
+      },
+      "em2026": "Lançou Ronaldo Caiado. No segundo turno liberou os seus integrantes, e Caiado foi para a campanha de Flávio.",
+      "casos": [
+        {
+          "status": "punicao",
+          "titulo": "Éder Mauro, deputado",
+          "texto": "Condenado pelo STF em 2020 a pagar multa por difamação, quando era do PSD.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "arquivada",
+          "titulo": "Gilberto Kassab, dirigente do partido",
+          "texto": "Foi investigado por suposta propina da JBS. O ministro Alexandre de Moraes arquivou o inquérito em junho de 2025, como pediu a Procuradoria-Geral.",
+          "fontes": [
+            "kassab"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido se divide mais que os outros. Na PEC da Blindagem foram 25 votos a favor e 18 contra. Aqui a sigla diz pouco: olhe o voto do candidato.",
+        "fontes": [
+          "vblindagem"
+        ]
+      }
+    },
+    {
+      "id": "pp",
+      "sigla": "PP",
+      "nome": "Progressistas",
+      "numero": 11,
+      "registro": 1995,
+      "deputados": 41,
+      "senadores": 6,
+      "fundo": 417.07,
+      "nota": 8.2,
+      "origem": {
+        "texto": "O registro é de 1995. Hoje se apresenta como Progressistas.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "O manifesto da federação com o União pede modernizar o Estado e atrair investimento privado, com ação forte em saúde, educação e segurança.",
+        "fontes": [
+          "pup"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Nelson Meurer, ex-deputado",
+          "texto": "Foi o primeiro parlamentar condenado pelo STF na Lava Jato, em 2018: 13 anos e 9 meses por corrupção e lavagem.",
+          "fontes": [
+            "meurer"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Paulo Maluf, Pedro Henry e Ivo Cassol",
+          "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013).",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "arquivada",
+          "titulo": "O “quadrilhão do PP”",
+          "texto": "A denúncia de organização criminosa contra parlamentares do partido foi rejeitada pelo STF em 2021.",
+          "fontes": [
+            "ppquad"
+          ]
+        },
+        {
+          "status": "investigacao",
+          "titulo": "Ciro Nogueira, presidente do partido",
+          "texto": "Alvo de operação da Polícia Federal em maio de 2026, por suspeita de receber vantagens do Banco Master. A defesa nega ilegalidade.",
+          "fontes": [
+            "ciro"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido deu 39 votos ao arcabouço fiscal e 40 à reforma tributária, propostas que o governo Lula apoiava, e depois apoiou o adversário dele. Pergunte: o que decide o apoio, a ideia ou o acordo?",
+        "fontes": [
+          "varcabouco",
+          "vtributaria",
+          "t2"
+        ]
+      },
+      "federacao": "União Progressista (União e PP)",
+      "agora": {
+        "texto": "O Cidadania marcou para 21 de novembro de 2026 a votação que o incorporaria ao PP. Não achei o resultado confirmado.",
+        "fontes": [
+          "cidadania"
+        ]
+      }
+    },
+    {
+      "id": "republicanos",
+      "sigla": "Republicanos",
+      "nome": "Republicanos",
+      "numero": 10,
+      "registro": 2005,
+      "deputados": 41,
+      "senadores": 6,
+      "fundo": 348.59,
+      "nota": 7.78,
+      "origem": {
+        "texto": "Foi registrado em 2005 e antes se chamava PRB, Partido Republicano Brasileiro.",
+        "fontes": [
+          "tse",
+          "ideologia"
+        ]
+      },
+      "diz": {
+        "texto": "Diz que existe para dar voz ao conservadorismo e ao liberalismo econômico. Defende a família, a democracia e a inovação, e quer uma bancada alinhada à “direita conservadora”.",
+        "fontes": [
+          "prep"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+      "casos": [
+        {
+          "status": "denuncia",
+          "titulo": "Euclydes Pettersen, ex-deputado",
+          "texto": "Denunciado pela Procuradoria-Geral em dezembro de 2026, com outras 19 pessoas, no caso dos descontos ilegais do INSS. Ele nega participação.",
+          "fontes": [
+            "pettersen"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido põe “coerência entre fala e prática” entre os seus valores. Na PEC da Blindagem foram 42 votos a favor e nenhum contra. Pergunte como isso combina com transparência.",
+        "fontes": [
+          "prep",
+          "vblindagem"
+        ]
+      },
+      "notaDe": "PRB, o nome do partido na época"
+    },
+    {
+      "id": "mdb",
+      "sigla": "MDB",
+      "nome": "Movimento Democrático Brasileiro",
+      "numero": 15,
+      "registro": 1981,
+      "deputados": 36,
+      "senadores": 8,
+      "fundo": 400.0,
+      "nota": 7.01,
+      "origem": {
+        "texto": "Nasceu em 1966 como a única oposição permitida pela ditadura. Virou PMDB na reforma dos partidos de 1979, e a Justiça Eleitoral aprovou a volta ao nome MDB em 2018.",
+        "fontes": [
+          "bipart",
+          "mdbnome"
+        ]
+      },
+      "diz": {
+        "texto": "O documento de 2025 quer consolidar a democracia, retomar o investimento e reduzir a desigualdade. Diz: “Nosso caminho é do centro. Do verdadeiro centro”.",
+        "fontes": [
+          "pmdb"
+        ]
+      },
+      "em2026": "Ficou neutro. No segundo turno, 17 dos 27 diretórios estaduais apoiaram Flávio, e outros líderes ficaram com Lula.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Geddel Vieira Lima, ex-ministro",
+          "texto": "Condenado pelo STF em 2019 a 14 anos, no caso dos R$ 51 milhões guardados num apartamento.",
+          "fontes": [
+            "geddel"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Natan Donadon, ex-deputado",
+          "texto": "Condenado em 2010 a 13 anos por desvio de dinheiro público e quadrilha. Perdeu o mandato em 2014.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Zé Gerardo, Marçal Filho, Asdrúbal Bentes e Celso Jacob",
+          "texto": "Os quatro ex-deputados foram condenados pelo STF entre 2010 e 2017, por crimes como compra de votos e falsificação de documento. Só Jacob foi preso. A pena de Marçal Filho prescreveu.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "absolvicao",
+          "titulo": "O “quadrilhão do MDB”",
+          "texto": "Michel Temer, Eduardo Cunha e outros foram absolvidos em 2021. O juiz não viu prova da organização criminosa.",
+          "fontes": [
+            "mdbquad"
+          ]
+        },
+        {
+          "status": "anulada",
+          "titulo": "Eduardo Cunha, ex-presidente da Câmara",
+          "texto": "O STF anulou em 2023 uma condenação dele na Lava Jato.",
+          "fontes": [
+            "cunha"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "Um partido que apoia lados diferentes em cada estado pode ser moderado, ou pode não ter posição. Pergunte ao candidato do MDB com quem ele vai votar, e não só o que ele pensa.",
+        "fontes": [
+          "t2"
+        ]
+      },
+      "agora": {
+        "texto": "Em novembro de 2026, MDB e PSDB conversavam sobre formar uma federação.",
+        "fontes": [
+          "fusoes"
+        ]
+      }
+    },
+    {
+      "id": "podemos",
+      "sigla": "Podemos",
+      "nome": "Podemos",
+      "numero": 20,
+      "registro": 1997,
+      "deputados": 27,
+      "senadores": 2,
+      "fundo": 245.97,
+      "nota": 7.24,
+      "origem": {
+        "texto": "O registro é de 1997. O nome Podemos veio depois.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "Diz seguir três princípios: “Transparência, Participação e Democracia Direta”.",
+        "fontes": [
+          "ppode"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno e apoiou Flávio Bolsonaro no segundo.",
+      "casos": [],
+      "cobrar": {
+        "texto": "Quem defende transparência deveria querer voto aberto. Na PEC da Blindagem, que previa votação secreta, 14 deputados do partido votaram a favor e 3 contra.",
+        "fontes": [
+          "ppode",
+          "vblindagem"
+        ]
+      }
+    },
+    {
+      "id": "psb",
+      "sigla": "PSB",
+      "nome": "Partido Socialista Brasileiro",
+      "numero": 40,
+      "registro": 1988,
+      "deputados": 15,
+      "senadores": 4,
+      "fundo": 152.25,
+      "nota": 4.05,
+      "origem": {
+        "texto": "Teve o registro em 1988, na volta da democracia. Aprovou um programa novo em 2022.",
+        "fontes": [
+          "tse",
+          "ppsb"
+        ]
+      },
+      "diz": {
+        "texto": "O programa de 2022 fala em reforma do Estado, economia verde, igualdade e um “socialismo criativo”.",
+        "fontes": [
+          "ppsb"
+        ]
+      },
+      "em2026": "Fez parte da coligação de Lula.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Abelardo Camarinha, ex-deputado",
+          "texto": "Condenado pelo STF em 2012 por crime de responsabilidade, com pena alternativa.",
+          "fontes": [
+            "stfparl"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido apoiou Lula e se dividiu na PEC da Blindagem: 9 votos a favor e 6 contra. Pergunte qual é a posição dele sobre punir políticos.",
+        "fontes": [
+          "vblindagem"
+        ]
+      },
+      "agora": {
+        "texto": "Em novembro de 2026, negociava uma federação com o PDT.",
+        "fontes": [
+          "fusoes"
+        ]
+      }
+    },
+    {
+      "id": "psol",
+      "sigla": "PSOL",
+      "nome": "Partido Socialismo e Liberdade",
+      "numero": 50,
+      "registro": 2005,
+      "deputados": 14,
+      "senadores": 0,
+      "fundo": 131.51,
+      "nota": 1.28,
+      "origem": {
+        "texto": "Foi registrado em 2005, no primeiro governo Lula.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "É anticapitalista e defende socialismo com democracia. Propõe reforma agrária, tarifa zero no transporte, reverter privatizações, renda básica e aborto legal pelo SUS.",
+        "fontes": [
+          "ppsol"
+        ]
+      },
+      "em2026": "Apoiou Lula nos dois turnos.",
+      "casos": [
+        {
+          "status": "punicao",
+          "titulo": "Glauber Braga, deputado",
+          "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025. Não é uma condenação da Justiça.",
+          "fontes": [
+            "glauber"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O PSOL apoiou Lula, mas deu 12 votos contra o arcabouço fiscal, uma proposta do governo dele. Pergunte de onde viria o dinheiro para o que o programa promete.",
+        "fontes": [
+          "varcabouco",
+          "ppsol"
+        ]
+      },
+      "federacao": "PSOL e Rede",
+      "agora": {
+        "texto": "Em dezembro de 2026, Guilherme Boulos estava de saída para o PT, e outros deputados podiam ir junto.",
+        "fontes": [
+          "boulos"
+        ]
+      }
+    },
+    {
+      "id": "psdb",
+      "sigla": "PSDB",
+      "nome": "Partido da Social Democracia Brasileira",
+      "numero": 45,
+      "registro": 1989,
+      "deputados": 11,
+      "senadores": 2,
+      "fundo": 147.9,
+      "nota": 7.11,
+      "origem": {
+        "texto": "Foi registrado em 1989 e governou o país com Fernando Henrique Cardoso, de 1995 a 2002.",
+        "fontes": [
+          "tse",
+          "ppsdb"
+        ]
+      },
+      "diz": {
+        "texto": "O programa fala em democracia, estabilidade da economia, equilíbrio entre Estado e mercado, educação dos jovens e voto distrital.",
+        "fontes": [
+          "ppsdb"
+        ]
+      },
+      "em2026": "Não apoiou ninguém: liberou os seus integrantes nos dois turnos.",
+      "casos": [
+        {
+          "status": "recurso",
+          "titulo": "Eduardo Azeredo, ex-governador de Minas",
+          "texto": "Condenado no caso conhecido como mensalão tucano. Em 2021, o STF mandou o processo para a Justiça Eleitoral, que decidiria se a condenação ainda valia. Não achei o desfecho.",
+          "fontes": [
+            "azeredo"
+          ]
+        },
+        {
+          "status": "absolvicao",
+          "titulo": "Marco Tebaldi, ex-deputado",
+          "texto": "Condenado por crime de responsabilidade e absolvido pelo STF em 2015.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "absolvicao",
+          "titulo": "Aécio Neves, presidente do partido",
+          "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público disse que ia recorrer, e não achei o desfecho.",
+          "fontes": [
+            "aecio"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido diz que nasceu junto com a democracia brasileira. No PL da Dosimetria, foram 10 votos a favor de reduzir as penas e 2 contra. Pergunte como ele explica isso.",
+        "fontes": [
+          "ppsdb",
+          "vdosimetria"
+        ]
+      },
+      "agora": {
+        "texto": "A federação com o Cidadania não continua em 2027. O PSDB conversava com o MDB em novembro de 2026.",
+        "fontes": [
+          "cidadania",
+          "fusoes"
+        ]
+      }
+    },
+    {
+      "id": "pcdob",
+      "sigla": "PCdoB",
+      "nome": "Partido Comunista do Brasil",
+      "numero": 65,
+      "registro": 1988,
+      "deputados": 11,
+      "senadores": 0,
+      "fundo": 60.53,
+      "nota": 1.92,
+      "origem": {
+        "texto": "Teve o registro em 1988, já na democracia.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "Quer passar do capitalismo a um socialismo “com feição brasileira”, por meio de um projeto nacional de desenvolvimento. Também propõe mandato fixo para os ministros do STF.",
+        "fontes": [
+          "ppcdob"
+        ]
+      },
+      "em2026": "Fez parte da coligação de Lula.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Protógenes Queiroz, ex-deputado",
+          "texto": "Condenado pelo STF em 2014 por violar segredo da função e por fraude processual.",
+          "fontes": [
+            "stfparl"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido diz que “não há passagem direta do capitalismo para o socialismo”. Pergunte como as liberdades e as eleições ficam nesse caminho.",
+        "fontes": [
+          "ppcdob"
+        ]
+      },
+      "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+    },
+    {
+      "id": "novo",
+      "sigla": "Novo",
+      "nome": "Partido Novo",
+      "numero": 30,
+      "registro": 2015,
+      "deputados": 10,
+      "senadores": 3,
+      "fundo": 37.04,
+      "nota": 8.13,
+      "origem": {
+        "texto": "Foi registrado em 2015, por pessoas que queriam um Estado menor.",
+        "fontes": [
+          "tse",
+          "pnovo"
+        ]
+      },
+      "diz": {
+        "texto": "Quer reduzir o tamanho e as funções do Estado, “para torná-lo mais produtivo e mais honesto”, e pouca intervenção na economia.",
+        "fontes": [
+          "pnovo"
+        ]
+      },
+      "em2026": "Lançou Romeu Zema e apoiou Flávio Bolsonaro no segundo turno.",
+      "casos": [],
+      "cobrar": {
+        "texto": "Em 2018 um fundador escreveu que o partido era contra o fundo partidário “em todas as suas modalidades”. Em 2024 o Novo passou a usar o Fundo Eleitoral. O presidente do partido disse: “Decidimos usar as mesmas armas dos nossos adversários”.",
+        "fontes": [
+          "pnovo",
+          "novofundo"
+        ]
+      }
+    },
+    {
+      "id": "pv",
+      "sigla": "PV",
+      "nome": "Partido Verde",
+      "numero": 43,
+      "registro": 1993,
+      "deputados": 7,
+      "senadores": 0,
+      "fundo": 45.18,
+      "nota": 5.29,
+      "origem": {
+        "texto": "Teve o registro em 1993 e faz parte do movimento verde internacional.",
+        "fontes": [
+          "tse",
+          "ppv"
+        ]
+      },
+      "diz": {
+        "texto": "Defende a “ecologia política”: energia limpa, reforma agrária, renda mínima, descriminalizar o uso de drogas e legalizar o aborto.",
+        "fontes": [
+          "ppv"
+        ]
+      },
+      "em2026": "Fez parte da coligação de Lula.",
+      "casos": [],
+      "cobrar": {
+        "texto": "O partido se dividiu ao meio na PEC da Blindagem, 2 a 2. No marco temporal, um deputado votou contra a posição dos outros cinco.",
+        "fontes": [
+          "vblindagem",
+          "vmarco"
+        ]
+      },
+      "federacao": "Brasil da Esperança (PT, PCdoB e PV)"
+    },
+    {
+      "id": "pdt",
+      "sigla": "PDT",
+      "nome": "Partido Democrático Trabalhista",
+      "numero": 12,
+      "registro": 1981,
+      "deputados": 6,
+      "senadores": 1,
+      "fundo": 169.29,
+      "nota": 3.92,
+      "origem": {
+        "texto": "Foi registrado em 1981, na volta do sistema com vários partidos. Segue o trabalhismo, a tradição de Getúlio Vargas.",
+        "fontes": [
+          "tse",
+          "ppdt"
+        ]
+      },
+      "diz": {
+        "texto": "Põe crianças e jovens como prioridade máxima. Defende trabalhadores, reforma agrária, ensino gratuito e o Estado nos setores estratégicos.",
+        "fontes": [
+          "ppdt"
+        ]
+      },
+      "em2026": "Fez parte da coligação de Lula.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Acir Gurgacz, ex-senador",
+          "texto": "Condenado pelo STF em 2018 por crime contra o sistema financeiro.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "investigacao",
+          "titulo": "Weverton Rocha, senador",
+          "texto": "Investigado no caso dos descontos do INSS. Ele diz que não há base para isso.",
+          "fontes": [
+            "master",
+            "cpmi"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O programa põe as crianças em primeiro lugar. Em 2025, o partido deu 10 votos à PEC da Blindagem e 5 contra. Pergunte por que proteger parlamentares virou prioridade.",
+        "fontes": [
+          "vblindagem"
+        ]
+      },
+      "agora": {
+        "texto": "Não alcançou a cláusula de desempenho em 2026 e negociava uma federação.",
+        "fontes": [
+          "clausula",
+          "fusoes"
+        ]
+      }
+    },
+    {
+      "id": "avante",
+      "sigla": "Avante",
+      "nome": "Avante",
+      "numero": 70,
+      "registro": 1994,
+      "deputados": 5,
+      "senadores": 0,
+      "fundo": 72.52,
+      "nota": 6.32,
+      "origem": {
+        "texto": "Antes se chamava Partido Trabalhista do Brasil, o PTdoB. Mudou de nome em 2017.",
+        "fontes": [
+          "pavante"
+        ]
+      },
+      "diz": {
+        "texto": "Lista sete valores: compromisso, prosperidade, humanidade, coletividade, diálogo, transparência e liberdade. São palavras com que quase todo partido concordaria.",
+        "fontes": [
+          "pavante"
+        ]
+      },
+      "em2026": "Lançou Augusto Cury, terceiro colocado. Ele apoiou Flávio no segundo turno.",
+      "casos": [
+        {
+          "status": "acordo",
+          "titulo": "André Janones, deputado",
+          "texto": "Investigado por “rachadinha”, ficar com parte do salário de assessores. Fez um acordo com a Procuradoria-Geral, homologado pelo STF em 2025, para devolver dinheiro e encerrar o caso.",
+          "fontes": [
+            "janones"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "Peça uma proposta concreta. Valores bonitos não dizem o que o partido faria com o seu imposto.",
+        "fontes": [
+          "pavante"
+        ]
+      },
+      "agora": {
+        "texto": "Não alcançou a cláusula de desempenho em 2026.",
+        "fontes": [
+          "clausula"
+        ]
+      }
+    },
+    {
+      "id": "prd",
+      "sigla": "PRD",
+      "nome": "Partido Renovação Democrática",
+      "numero": 25,
+      "registro": 2023,
+      "deputados": 5,
+      "senadores": 0,
+      "fundo": 71.82,
+      "nota": 7.33,
+      "origem": {
+        "texto": "Surgiu em 2023, da fusão do PTB com o Patriota. Nenhum dos dois tinha alcançado a cláusula de desempenho em 2022, e juntos voltaram a receber dinheiro público.",
+        "fontes": [
+          "pprd"
+        ]
+      },
+      "diz": {
+        "texto": "É descrito como de direita, com conservadorismo social, religião cristã e liberalismo econômico. O antigo PTB vinha do trabalhismo de Getúlio Vargas, o que mostra como uma sigla pode mudar.",
+        "fontes": [
+          "pprd"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno.",
+      "casos": [
+        {
+          "status": "condenacao",
+          "titulo": "Roberto Jefferson, ex-presidente do PTB",
+          "texto": "Condenado no mensalão. Em 2024, o STF o condenou de novo, por ataques aos Poderes, calúnia e homofobia. Ele ficou fora da direção do PRD.",
+          "fontes": [
+            "mensalao",
+            "jefferson",
+            "pprd"
+          ]
+        },
+        {
+          "status": "condenacao",
+          "titulo": "Daniel Silveira, José Tatico e Nilton Capixaba, do antigo PTB",
+          "texto": "O STF condenou Silveira por ameaças à democracia (2022), Tatico por crimes contra a Previdência (2010) e Capixaba por corrupção (2018).",
+          "fontes": [
+            "stfparl"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "A fusão nasceu também de uma conta: sem ela, os dois perderiam o fundo. Pergunte que ideia une o partido, além do dinheiro.",
+        "fontes": [
+          "pprd"
+        ]
+      },
+      "notaDe": "média entre PTB (6,10) e Patriota (8,55), que formaram o partido",
+      "federacao": "Renovação Solidária (PRD e Solidariedade)",
+      "agora": {
+        "texto": "A federação não alcançou a cláusula de desempenho em 2026.",
+        "fontes": [
+          "clausula"
+        ]
+      }
+    },
+    {
+      "id": "solidariedade",
+      "sigla": "Solidariedade",
+      "nome": "Solidariedade",
+      "numero": 77,
+      "registro": 2013,
+      "deputados": 2,
+      "senadores": 0,
+      "fundo": 88.53,
+      "nota": 6.5,
+      "origem": {
+        "texto": "Foi registrado em 2013. É presidido por Paulo Pereira da Silva, o Paulinho da Força, que veio do movimento sindical.",
+        "fontes": [
+          "tse"
+        ]
+      },
+      "diz": {
+        "texto": "Diz que nasceu “com o objetivo de combater desigualdades e ajudar aqueles que mais precisam”. Defende trabalho, direitos humanos e desenvolvimento sustentável.",
+        "fontes": [
+          "psolid"
+        ]
+      },
+      "em2026": "Ficou neutro no primeiro turno.",
+      "casos": [
+        {
+          "status": "absolvicao",
+          "titulo": "Paulinho da Força, presidente do partido",
+          "texto": "Condenado por uma turma do STF em 2020 e absolvido pelo plenário em 2023.",
+          "fontes": [
+            "stfparl"
+          ]
+        },
+        {
+          "status": "denuncia",
+          "titulo": "Eurípedes Júnior, ex-presidente do partido",
+          "texto": "Virou réu em 2024, acusado de desviar R$ 36 milhões de dinheiro público do antigo PROS, que se juntou ao Solidariedade. Não achei o desfecho.",
+          "fontes": [
+            "euripedes"
+          ]
+        }
+      ],
+      "cobrar": {
+        "texto": "O partido teve 2 deputados eleitos e R$ 88,5 milhões do Fundo Eleitoral. Pergunte como esse dinheiro foi usado.",
+        "fontes": [
+          "bancadas",
+          "fundao"
+        ]
+      },
+      "federacao": "Renovação Solidária (PRD e Solidariedade)",
+      "agora": {
+        "texto": "A federação não alcançou a cláusula de desempenho em 2026.",
+        "fontes": [
+          "clausula"
+        ]
+      }
+    },
+    {
+      "id": "rede",
+      "sigla": "Rede",
+      "nome": "Rede Sustentabilidade",
+      "numero": 18,
+      "registro": 2015,
+      "deputados": 1,
+      "senadores": 1,
+      "fundo": 35.8,
+      "nota": 4.77,
+      "origem": {
+        "texto": "Foi registrada em 2015, com a sustentabilidade como ideia central.",
+        "fontes": [
+          "tse",
+          "prede"
+        ]
+      },
+      "diz": {
+        "texto": "Quer um desenvolvimento “socialmente justo” e “ambientalmente sustentável”, com economia de baixo carbono, mais participação popular e demarcação de terras indígenas.",
+        "fontes": [
+          "prede"
+        ]
+      },
+      "em2026": "Apoiou Lula nos dois turnos.",
+      "casos": [],
+      "cobrar": {
+        "texto": "O partido quer o fim do que chama de “presidencialismo de coalizão”, em que o governo troca espaço por apoio. Pergunte como governar sem maioria.",
+        "fontes": [
+          "prede"
+        ]
+      },
+      "federacao": "PSOL e Rede"
+    },
+    {
+      "id": "missao",
+      "sigla": "Missão",
+      "nome": "Partido Missão",
+      "numero": 14,
+      "registro": 2025,
+      "deputados": 1,
+      "senadores": 0,
+      "fundo": 3.31,
+      "nota": null,
+      "origem": {
+        "texto": "Foi criado pelo Movimento Brasil Livre (MBL) e registrado em novembro de 2025. É o partido mais novo do país.",
+        "fontes": [
+          "tse",
+          "pmissao"
+        ]
+      },
+      "diz": {
+        "texto": "Apresenta-se como direita liberal que não é bolsonarista, contra o PT e contra o centrão. Defende livre mercado, penas mais duras, guerra ao crime organizado e fim de privilégios.",
+        "fontes": [
+          "pmissao"
+        ]
+      },
+      "em2026": "Lançou Renan Santos e não apoiou ninguém no segundo turno.",
+      "casos": [],
+      "cobrar": {
+        "texto": "O MBL pedia o fim do dinheiro público para partidos, e o Missão decidiu usar o Fundo Eleitoral. Pergunte o que mudou.",
+        "fontes": [
+          "pmissao"
+        ]
+      },
+      "agora": {
+        "texto": "Não alcançou a cláusula de desempenho em 2026.",
+        "fontes": [
+          "clausula"
+        ]
+      }
+    }
+  ],
+  "semDeputado": [
+    {
+      "id": "agir",
+      "sigla": "Agir",
+      "numero": 36,
+      "nota": 7.86,
+      "notaDe": "PTC, o nome da época",
+      "texto": "Coligou com o Avante em 2026.",
+      "fontes": [
+        "t1"
+      ]
+    },
+    {
+      "id": "mobiliza",
+      "sigla": "Mobiliza",
+      "numero": 33,
+      "nota": 6.88,
+      "notaDe": "PMN, o nome da época",
+      "texto": "Não aparece entre os candidatos a presidente nem nas coligações de 2026.",
+      "fontes": [
+        "t1"
+      ]
+    },
+    {
+      "id": "cidadania",
+      "sigla": "Cidadania",
+      "numero": 23,
+      "nota": 4.92,
+      "notaDe": "PPS, o nome da época",
+      "texto": "A federação com o PSDB acabou, e o partido marcou votação para ser incorporado ao PP.",
+      "fontes": [
+        "cidadania"
+      ]
+    },
+    {
+      "id": "pstu",
+      "sigla": "PSTU",
+      "numero": 16,
+      "nota": 0.51,
+      "texto": "Lançou Hertz Dias. No segundo turno apoiou Lula, com críticas ao governo.",
+      "fontes": [
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "id": "pcb",
+      "sigla": "PCB",
+      "numero": 21,
+      "nota": 0.91,
+      "texto": "Lançou Edmilson Costa. No segundo turno apoiou Lula, com críticas ao governo.",
+      "fontes": [
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "id": "prtb",
+      "sigla": "PRTB",
+      "numero": 28,
+      "nota": 7.45,
+      "texto": "Lançou Leonardo Avalanche.",
+      "fontes": [
+        "t1"
+      ]
+    },
+    {
+      "id": "dc",
+      "sigla": "DC",
+      "numero": 27,
+      "nota": 8.11,
+      "texto": "Lançou Clariana Barão e apoiou Flávio Bolsonaro no segundo turno.",
+      "fontes": [
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "id": "pco",
+      "sigla": "PCO",
+      "numero": 29,
+      "nota": 0.61,
+      "texto": "Lançou Rui Costa Pimenta e orientou voto nulo no segundo turno.",
+      "fontes": [
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "id": "democrata",
+      "sigla": "Democrata",
+      "numero": 35,
+      "nota": 6.9,
+      "notaDe": "PMB, o nome da época",
+      "texto": "Lançou Wilson Grassi.",
+      "fontes": [
+        "t1"
+      ]
+    },
+    {
+      "id": "up",
+      "sigla": "UP",
+      "numero": 80,
+      "nota": null,
+      "texto": "Lançou Samara Martins e apoiou Lula no segundo turno.",
+      "fontes": [
+        "t1",
+        "t2"
+      ]
+    }
+  ],
+  "fundoSemDeputado": {
+    "agir": 3.31,
+    "mobiliza": 3.31,
+    "cidadania": 60.71,
+    "pstu": 3.31,
+    "pcb": 3.31,
+    "prtb": 3.31,
+    "dc": 3.31,
+    "pco": 3.31,
+    "democrata": 3.31,
+    "up": 3.31
+  }
+}

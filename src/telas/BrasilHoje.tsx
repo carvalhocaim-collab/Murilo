@@ -55,6 +55,7 @@ function ListaTemas() {
       </ul>
       <p><a href="#/aula/brasil-1995-2002">Como chegamos até aqui</a>: a história do Brasil de 1995 a 2026, em oito aulas.</p>
       <p><a href="#/direitos">Direitos e leis</a>: o que você pode exigir e quem cobrar em cada um destes problemas.</p>
+      <p><a href="#/politica/partidos">Os partidos</a>: o que cada um defende, como votou e por que o país se dividiu.</p>
       <p className="nota-lateral">Próximos temas: {PROXIMOS.join(', ').toLowerCase().replace('sus', 'SUS')}.</p>
       <section className="painel" aria-labelledby="t-como-ler">
         <h2 id="t-como-ler" className="titulo-secao">Como ler esta área</h2>
