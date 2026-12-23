@@ -4,6 +4,7 @@ import { Conferido, Fontes, useRolarAte } from '../componentes/PecasDireitos';
 import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { cargoPorId, direitos, type Cargo } from '../conteudo';
+import { Conferir } from './Conferir';
 import { NaoEncontrado } from './Modulo';
 import { Partidos } from './Partidos';
 import './brasil.css';
@@ -15,6 +16,7 @@ export function Politica({ id, item }: { id: string; item?: string }) {
   if (id === 'leis') return <ComoFunciona />;
   if (id === 'judiciario') return <Judiciario />;
   if (id === 'partidos') return <Partidos id={item} />;
+  if (id === 'conferir') return <Conferir />;
   return <NaoEncontrado />;
 }
 
