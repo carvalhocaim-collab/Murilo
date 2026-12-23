@@ -27,7 +27,7 @@
     { "nome": "CNJ", "texto": "Fiscaliza juízes e tribunais. Não muda sentenças, mas pode punir um juiz que agiu mal." }
   ],
   "caminho": [
-    { "passo": "Alguém conta o que houve", "texto": "A vítima registra o boletim de ocorrência. Em crimes como a ameaça, ela também precisa dizer que quer o processo.", "exemplo": "O boletim avisa a polícia, mas ainda não acusa ninguém na Justiça." },
+    { "passo": "Alguém conta o que houve", "texto": "A vítima registra o boletim de ocorrência. Em crimes como a ameaça, em regra ela também precisa dizer que quer o processo.", "exemplo": "O boletim avisa a polícia, mas ainda não acusa ninguém na Justiça." },
     { "passo": "A polícia investiga", "texto": "O inquérito junta provas e ouve testemunhas.", "exemplo": "Nesta fase, a pessoa é investigada, não culpada." },
     { "passo": "O promotor decide se acusa", "texto": "Se há provas, ele apresenta a denúncia. Se não há, pode pedir para arquivar.", "exemplo": "Em alguns crimes, como a calúnia, quem acusa é a própria vítima, com advogado. O nome é queixa-crime." },
     { "passo": "O juiz aceita ou recusa", "texto": "Se aceitar, o investigado vira réu e tem 10 dias para responder.", "exemplo": "Virar réu não é ser condenado." },
