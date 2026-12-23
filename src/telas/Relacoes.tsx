@@ -16,6 +16,7 @@ import { Analisador, Diario, MapaDescobertas, PrepararEncontro, Termometro, Trei
 import { Conselheiro, GuiaVinculo } from './RelacoesIA';
 import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
+import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
@@ -127,9 +128,15 @@ export function Relacoes() {
         </p>
       </header>
       <AvisoPrivado />
+      {pessoas && <AcaoDoDia pessoas={pessoas} />}
       {pessoas && <PainelTrilha pessoas={pessoas} />}
 
       <nav className="atalhos-psi" aria-label="Aprender sobre relações">
+        <a href="#/relacoes/ensaio" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Ensaiar</span>
+          <strong>Treinar uma conversa</strong>
+          <span>Puxar assunto, consolar, discordar, pedir desculpas: com um personagem inventado e retorno no fim.</span>
+        </a>
         <a href="#/relacoes/aprender" className="painel painel-escuro atalho-psi">
           <span className="sobretitulo">Aprender</span>
           <strong>Psicologia das relações</strong>
@@ -139,6 +146,11 @@ export function Relacoes() {
           <span className="sobretitulo">Me conhecer</span>
           <strong>Seu jeito nas relações</strong>
           <span>Questionários de personalidade e de apego, para refazer com o tempo.</span>
+        </a>
+        <a href="#/relacoes/circulos" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Círculos</span>
+          <strong>Quem está perto</strong>
+          <span>Suas pessoas em círculos de proximidade, e quem está ficando sem contato.</span>
         </a>
         <a href="#/relacoes/defesa" className="painel painel-escuro atalho-psi">
           <span className="sobretitulo">Defesa</span>
@@ -889,6 +901,7 @@ export function PessoaTela({ id }: { id?: string }) {
             <span>Plano {progressoPlano(p).feitas}/{progressoPlano(p).total}</span>
           </p>
           <MiniRetrato p={p} />
+          <MarcosRelacao p={p} />
         </div>
         {!editando && (
           <span className="botoes-nota">
@@ -989,8 +1002,8 @@ export function PessoaTela({ id }: { id?: string }) {
       <div className="aba-conteudo">
         <PlanoAproximacao p={p} salvar={salvar} />
         <div className="grade-ficha">
-          <div className="coluna-ficha"><Ideias p={p} /></div>
-          <div className="coluna-ficha"><Canais /></div>
+          <div className="coluna-ficha"><MapaDoAmor p={p} salvar={salvar} /></div>
+          <div className="coluna-ficha"><ProgramasNovos p={p} /><Ideias p={p} /><Canais /></div>
         </div>
       </div>
       )}

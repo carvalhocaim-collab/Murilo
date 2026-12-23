@@ -1,4 +1,5 @@
 import { GUIAS, type TipoVinculo } from './vinculos';
+import type { Circulo, RespostaMapa } from './aproximar';
 import type { Retrato } from './retrato';
 // Relações: fichas dos amigos. Tudo fica só no aparelho.
 
@@ -66,6 +67,10 @@ export type Pessoa = {
   retrato?: Retrato;
   /** jogo "Prever e conferir" */
   previsoes?: Previsao[];
+  /** Mapa do amor: palpites e respostas sobre o mundo da pessoa */
+  mapa?: RespostaMapa[];
+  /** círculo de proximidade escolhido (1 = mais próximos) */
+  circulo?: Circulo;
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -323,6 +328,15 @@ export function lerFicha(texto: string, agora = new Date()): Pessoa {
   if (Array.isArray(e.previsoes)) {
     p.previsoes = e.previsoes.filter((x: Previsao) => x?.pergunta && x?.previsao).map((x: Previsao) => ({ ...x, id: novoId(), em: x.em ? new Date(x.em) : agora, ...(x.conferidaEm ? { conferidaEm: new Date(x.conferidaEm) } : {}) }));
   }
+  if (Array.isArray(e.mapa)) {
+    p.mapa = e.mapa.filter((x: RespostaMapa) => x?.id && x?.palpite).map((x: RespostaMapa) => ({
+      id: String(x.id), palpite: String(x.palpite), em: x.em ? new Date(x.em) : agora,
+      ...(x.resposta ? { resposta: String(x.resposta) } : {}),
+      ...(x.resultado && ['acertei', 'quase', 'errei'].includes(x.resultado) ? { resultado: x.resultado } : {}),
+      ...(x.conferidaEm ? { conferidaEm: new Date(x.conferidaEm) } : {}),
+    }));
+  }
+  if ([1, 2, 3, 4].includes(e.circulo)) p.circulo = e.circulo;
   for (const k of ['gratidao', 'limites'] as const) {
     const notas = lista(e[k]).map((n: NotaEntrada) => paraNota(n, agora)).filter((n) => n.texto);
     if (notas.length) p[k] = notas;
@@ -360,6 +374,8 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     limites: junta(atual.limites ?? [], nova.limites ?? []),
     retrato: atual.retrato ?? nova.retrato,
     previsoes: [...(atual.previsoes ?? []), ...(nova.previsoes ?? []).filter((x) => !(atual.previsoes ?? []).some((y) => y.pergunta === x.pergunta && y.previsao === x.previsao))],
+    mapa: [...(atual.mapa ?? []), ...(nova.mapa ?? []).filter((x) => !(atual.mapa ?? []).some((y) => y.id === x.id))],
+    circulo: atual.circulo ?? nova.circulo,
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
     conversas: [...atual.conversas, ...nova.conversas.filter((x) => !atual.conversas.some((y) => y.plano === x.plano && y.reflexao === x.reflexao))],

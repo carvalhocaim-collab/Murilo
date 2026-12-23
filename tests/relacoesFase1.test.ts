@@ -71,10 +71,13 @@ describe('retrato da pessoa', () => {
 });
 
 describe('trilha de Relações', () => {
-  it('tem 12 lições com ids únicos e respostas válidas', () => {
-    expect(LICOES_REL).toHaveLength(12);
-    expect(new Set(LICOES_REL.map((l) => l.id)).size).toBe(12);
-    expect(LICOES_REL.filter((l) => l.trecho === 'ler')).toHaveLength(6);
+  it('tem 24 lições, 6 por trecho, com ids únicos e respostas válidas', () => {
+    expect(LICOES_REL).toHaveLength(24);
+    expect(new Set(LICOES_REL.map((l) => l.id)).size).toBe(24);
+    for (const t of ['ler', 'falar', 'cuidar', 'consertar']) expect(LICOES_REL.filter((l) => l.trecho === t)).toHaveLength(6);
+    // As lições da Fase 1 continuam nos mesmos índices (o progresso salvo usa o índice).
+    expect(indiceLicao('ler-perguntar')).toBe(0);
+    expect(indiceLicao('falar-abrir')).toBe(11);
     for (const l of LICOES_REL) {
       expect(l.pergunta.opcoes).toHaveLength(3);
       expect(l.pergunta.certa).toBeGreaterThanOrEqual(0);

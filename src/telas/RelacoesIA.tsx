@@ -26,7 +26,7 @@ export function TextoIA({ texto }: { texto: string }) {
   return <div className="texto-ia">{blocos}</div>;
 }
 
-function SemIA() {
+export function SemIA() {
   return (
     <p className="nota-lateral aviso-ia">
       O conselheiro usa a mesma IA da Coruja. Ele funciona dentro do Claude (na prévia) ou com a sua chave da Anthropic, guardada em <a href="#/ajustes/coruja">Ajustes</a>. Enquanto isso, use o guia abaixo e as ferramentas das outras abas, que rodam no aparelho.

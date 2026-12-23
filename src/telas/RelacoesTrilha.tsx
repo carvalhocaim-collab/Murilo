@@ -68,7 +68,7 @@ export function PainelTrilha({ pessoas }: { pessoas: Pessoa[] }) {
           <span className="nota-lateral">3 a 5 minutos · {TRECHOS.find((t) => t.id === prox.trecho)!.nome}</span>
         </a>
       ) : (
-        <p>Você terminou os trechos Ler e Falar. Os próximos chegam na Fase 2.</p>
+        <p>Você terminou a trilha inteira. Refaça as lições quando quiser revisar.</p>
       )}
     </section>
   );
@@ -92,7 +92,7 @@ export function TrilhaRelacoes() {
       <section className="painel painel-escuro painel-trilha-rel">
         <BarraNivel nivel={pl.nivel} noNivel={pl.noNivel} pontos={pl.pontos} />
         <MetaSemana feitos={pl.semana} />
-        <p className="nota-lateral claro">Contam como cuidado: lições, conversas registradas, gratidões, missões e previsões conferidas.</p>
+        <p className="nota-lateral claro">Contam como cuidado: lições, ensaios, conversas registradas, gratidões, missões e previsões conferidas.</p>
       </section>
 
       {TRECHOS.map((t) => {
@@ -138,11 +138,6 @@ export function TrilhaRelacoes() {
         );
       })}
 
-      <section className="trecho trecho-futuro">
-        <div className="trecho-cabeca">
-          <div><h2>Cuidar e Consertar</h2><p>Chegam na Fase 2, com as ferramentas que já estão nas fichas.</p></div>
-        </div>
-      </section>
 
       <section className="painel" aria-labelledby="t-conquistas">
         <h2 id="t-conquistas" className="sobretitulo">Conquistas · {ganhas.size} de {CONQUISTAS.length}</h2>
@@ -271,6 +266,7 @@ export function LicaoRelacao({ id }: { id?: string }) {
         <section className="licao-passo">
           <h2>Para a vida real</h2>
           <p className="texto-leitura">{licao.pratica}</p>
+          {licao.ferramenta && <p className="nota-lateral">{licao.ferramenta}</p>}
           <div className="cartao-previa">
             <span className="sobretitulo">Cartão para as revisões</span>
             <p><strong>{licao.cartao.frente}</strong></p>
