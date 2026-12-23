@@ -27,3 +27,13 @@ type VozNativa = {
 };
 /** O leitor de texto do Android. Use pelas funções de voz.ts, que também servem o navegador. */
 export const vozNativa = registerPlugin<VozNativa>('Voz');
+
+type Ponte = {
+  abrir(o: { texto: string; imagem?: string; esperar: boolean }): Promise<void>;
+  copiar(o: { texto: string }): Promise<void>;
+  colar(): Promise<{ texto: string }>;
+  encerrar(): Promise<void>;
+  addListener(evento: 'resposta', f: (e: { texto: string }) => void): Promise<PluginListenerHandle>;
+};
+/** Leva a pergunta para o app do Claude e traz a resposta. Use pelas funções de ponteClaude.ts. */
+export const ponte = registerPlugin<Ponte>('Ponte');

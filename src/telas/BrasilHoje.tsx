@@ -7,7 +7,7 @@ import { LegendaSelos, Selo } from '../componentes/Selo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { aulaPorId, temaBrasilPorId, temaEnemPorId, temasBrasil, type TemaBrasil } from '../conteudo';
 import { dataConferida, ELEMENTOS, numerosVelhos, pedidoCritica, SISTEMA_CRITICA } from '../dados/brasil';
-import { explicarErro, iaDoClaude, lerChave, perguntarCoruja } from '../dados/coruja';
+import { explicarErro, perguntarCoruja } from '../dados/coruja';
 import { useEstado } from '../dados/estado';
 import { dataHora } from '../formatos';
 import { TextoCoruja } from './CorujaTela';
@@ -220,10 +220,7 @@ function SuaVez({ t }: { t: TemaBrasil }) {
     const controle = new AbortController();
     parar.current = controle;
     try {
-      const chave = lerChave();
-      if (!chave && !(await iaDoClaude())) throw new Error('Para receber a crítica, ligue a Coruja com a sua chave em Ajustes. Sua proposta já está guardada.');
       const texto = await perguntarCoruja({
-        chave,
         sistema: SISTEMA_CRITICA,
         contexto: null,
         historico: [{ papel: 'estudante', texto: pedidoCritica(t, proposta.texto) }],

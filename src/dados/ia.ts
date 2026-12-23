@@ -1,21 +1,24 @@
-// Conselheiro com IA (Claude). Usa a mesma IA da Coruja: dentro do Claude (a prévia),
-// a IA de lá, que pede permissão na primeira vez; fora dele, a chave da Anthropic
-// que você guardou em Ajustes. Sem nenhuma das duas, o app usa as regras do aparelho.
+// Conselheiro com IA (Claude). Usa a mesma IA da Coruja: dentro do Claude (a prévia), a IA de lá,
+// que pede permissão na primeira vez; fora dele, a pergunta vai para o app do Claude e você traz
+// a resposta (ponteClaude.ts). Nos dois casos conta só a sua assinatura.
 // A IA sugere; você decide.
 
-import Anthropic from '@anthropic-ai/sdk';
 import { useEffect, useState } from 'react';
-import { explicarErro, iaDoClaude, lerChave, MODELO_CORUJA } from './coruja';
+import { dentroDoClaude, explicarErro, iaDoClaude } from './coruja';
+import { noAndroid } from './nativo';
+import { perguntarNoClaude, type Imagem } from './ponteClaude';
 import { CATEGORIAS, diasDesde, progressoPlano, type Pessoa } from './relacoes';
 import { guiaDe, tipoDe, type Guia } from './vinculos';
 
 export type Mensagem = { role: 'user' | 'assistant'; content: string };
-export type Imagem = { tipo: 'image/jpeg'; dados: string };
-type Opcoes = { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; cache?: boolean; signal?: AbortSignal; /** vai junto da última mensagem; só com a chave própria */ imagem?: Imagem };
+export type { Imagem };
+type Opcoes = { onText?: (r: { text: string }) => void; modelTier?: 'quick' | 'default' | 'complex'; cache?: boolean; signal?: AbortSignal; /** vai junto da última mensagem; só quando veImagem */ imagem?: Imagem };
 export type Sample = ((input: string | Mensagem[], opts?: Opcoes) => Promise<{ text: string; truncated?: boolean }>) & {
   json: (input: string | Mensagem[], opts?: Opcoes) => Promise<unknown>;
   /** true quando esta IA aceita `imagem` */
   veImagem?: boolean;
+  /** true quando cada pergunta passa pelo app do Claude: não chame sem um toque da pessoa */
+  deFora?: boolean;
 };
 
 /** Tira o primeiro objeto JSON de um texto (a IA às vezes escreve algo em volta). */
@@ -27,66 +30,32 @@ export function extrairJson(texto: string): unknown {
   try { return JSON.parse(limpo.slice(ini, fim + 1)); } catch { return null; }
 }
 
-function comImagem(mensagens: Mensagem[], imagem?: Imagem): Anthropic.Beta.BetaMessageParam[] {
-  if (!imagem) return mensagens;
-  const fim = mensagens.length - 1;
-  return mensagens.map((m, i) => i !== fim ? m : {
-    role: m.role,
-    content: [
-      { type: 'image', source: { type: 'base64', media_type: imagem.tipo, data: imagem.dados } },
-      { type: 'text', text: m.content },
-    ],
-  });
-}
+const soJson = (input: string | Mensagem[]) =>
+  typeof input === 'string' ? `${input}\n\nResponda só com o JSON, sem texto antes ou depois.` : input;
 
-/** A mesma chamada da Coruja, com a chave guardada no aparelho, no formato de "sample". */
-export function amostraPelaChave(chave: string): Sample {
-  const chamar = async (input: string | Mensagem[], opts: Opcoes = {}) => {
-    const cliente = new Anthropic({ apiKey: chave, dangerouslyAllowBrowser: true });
-    const mensagens = typeof input === 'string' ? [{ role: 'user' as const, content: input }] : input;
-    const fluxo = cliente.beta.messages.stream(
-      {
-        model: MODELO_CORUJA,
-        max_tokens: 4000,
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-        output_config: { effort: opts.modelTier === 'quick' ? 'low' : 'medium' },
-        messages: comImagem(mensagens, opts.imagem),
-      },
-      { signal: opts.signal },
-    );
-    let texto = '';
-    fluxo.on('text', (delta) => {
-      texto += delta;
-      opts.onText?.({ text: texto });
-    });
-    const final = await fluxo.finalMessage();
-    if (final.stop_reason === 'refusal') throw new Error('A IA não pode responder a esse pedido. Tente perguntar de outro jeito.');
-    return { text: texto, truncated: final.stop_reason === 'max_tokens' };
-  };
+/** As perguntas passam pelo app do Claude, uma por vez. */
+export function iaDeFora(): Sample {
+  const chamar = async (input: string | Mensagem[], o: Opcoes = {}) => ({ text: await perguntarNoClaude(input, { imagem: o.imagem, signal: o.signal }) });
   return Object.assign(chamar, {
-    veImagem: true,
-    json: async (input: string | Mensagem[], opts?: Opcoes) => {
-      const pedido = typeof input === 'string' ? `${input}\n\nResponda só com o JSON, sem texto antes ou depois.` : input;
-      return extrairJson((await chamar(pedido, opts)).text);
-    },
+    deFora: true,
+    veImagem: noAndroid(),
+    json: async (input: string | Mensagem[], o: Opcoes = {}) =>
+      extrairJson(await perguntarNoClaude(soJson(input), { json: true, imagem: o.imagem, signal: o.signal })),
   });
 }
 
-/** A IA disponível agora: a chave de Ajustes vem primeiro; depois, a IA do Claude. */
+/** A IA disponível agora. null só quando o app está dentro do Claude e você não deu permissão. */
 export async function carregarIA(): Promise<Sample | null> {
-  const chave = lerChave();
-  if (chave) return amostraPelaChave(chave);
-  return (await iaDoClaude()) as Sample | null;
+  return dentroDoClaude() ? ((await iaDoClaude()) as Sample | null) : iaDeFora();
 }
 
-/** undefined enquanto procura, null se não há IA aqui. */
+/** undefined enquanto procura, null se o Claude não liberou a IA. */
 export function useIA() {
   const [ia, setIa] = useState<Sample | null | undefined>(undefined);
   useEffect(() => {
     let vivo = true;
     // window.claude pode aparecer um pouco depois de a página abrir
-    const espera = lerChave() || (globalThis as { claude?: unknown }).claude ? 0 : 1200;
+    const espera = noAndroid() || dentroDoClaude() ? 0 : 1200;
     const t = setTimeout(() => carregarIA().then((s) => vivo && setIa(() => s)), espera);
     return () => { vivo = false; clearTimeout(t); };
   }, []);
@@ -200,10 +169,4 @@ export async function sugestoesDoRelato(ia: Sample, p: Pessoa, relato: string): 
 }
 
 /** Mensagem amigável para um erro da IA. */
-export function erroIA(e: unknown) {
-  const code = (e as { code?: string })?.code;
-  if (code === 'not_granted') return 'Sem permissão para usar a IA. Você pode permitir quando o Claude perguntar de novo.';
-  if (code === 'rate_limited') return 'A IA está ocupada agora. Tente de novo em alguns minutos.';
-  if (e instanceof Anthropic.APIError || e instanceof Error) return explicarErro(e).replace(/a Coruja/gi, 'a IA');
-  return 'Não consegui falar com a IA agora. Tente de novo.';
-}
+export const erroIA = (e: unknown) => explicarErro(e).replace(/a Coruja/gi, 'a IA');

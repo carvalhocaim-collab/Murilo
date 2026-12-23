@@ -4,7 +4,7 @@ import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Sincronia } from '../componentes/Sincronia';
 import { VersaoAndroid } from '../componentes/VersaoAndroid';
 import { correcaoAutomatica, ligarCorrecaoAutomatica } from '../dados/correcao';
-import { lerChave, salvarChave } from '../dados/coruja';
+import { apagarChaveAntiga, dentroDoClaude, temChaveAntiga } from '../dados/coruja';
 import {
   arquivoAutomatico, baixarCopia, desligarArquivoAutomatico, escolherArquivoAutomatico, guardarCopia, pedirPersistencia,
   reativarArquivoAutomatico, temCopiaAutomatica, ultimaCopia,
@@ -171,7 +171,7 @@ export function Ajustes({ parte }: { parte?: string }) {
           </section>
         </> },
         { id: 'coruja', nome: 'Coruja', conteudo: <>
-          <ChaveCoruja />
+          <AjustesCoruja />
         </> },
         { id: 'dados', nome: 'Seus dados', conteudo: <>
           <Sincronia />
@@ -252,25 +252,32 @@ export function Ajustes({ parte }: { parte?: string }) {
   );
 }
 
-function ChaveCoruja() {
-  const [tem, setTem] = useState(() => !!lerChave());
+function AjustesCoruja() {
+  const [chave, setChave] = useState(temChaveAntiga);
   const [corrige, setCorrige] = useState(correcaoAutomatica);
   return (
     <section className="painel" id="coruja">
       <h2 className="sobretitulo">Coruja, a professora IA</h2>
-      {tem ? (
+      {dentroDoClaude() ? (
         <>
-          <p>A chave da Anthropic está guardada neste aparelho. Ela não entra na cópia de segurança.</p>
-          <button type="button" className="botao-perigo" onClick={() => { salvarChave(''); setTem(false); }}>Apagar a chave</button>
+          <p>A Coruja usa a sua conta do Claude e conta no limite do seu plano.</p>
+          <label className="linha-check">
+            <input type="checkbox" checked={corrige} onChange={(e) => { ligarCorrecaoAutomatica(e.target.checked); setCorrige(e.target.checked); }} />
+            Corrigir minhas respostas sozinha quando eu conferir um cartão
+          </label>
         </>
       ) : (
-        <p>A Coruja ainda não está ligada. <a href="#/coruja">Ligar a Coruja</a></p>
+        <p>
+          A Coruja usa o Claude que você já assina, sem chave e sem cobrança à parte. Quando você pergunta, o app do Claude abre com tudo pronto:
+          você envia, copia a resposta e cola aqui.
+        </p>
       )}
-      <label className="linha-check">
-        <input type="checkbox" checked={corrige} onChange={(e) => { ligarCorrecaoAutomatica(e.target.checked); setCorrige(e.target.checked); }} />
-        Corrigir minhas respostas sozinha quando eu conferir um cartão
-      </label>
-      {tem && <p className="nota-lateral">Cada correção usa a sua chave. Desligado, você pede a correção com um toque.</p>}
+      {chave && (
+        <>
+          <p>Há uma chave paga da Anthropic guardada de uma versão antiga. O app não usa mais essa chave.</p>
+          <button type="button" className="botao-perigo" onClick={() => { apagarChaveAntiga(); setChave(false); }}>Apagar a chave</button>
+        </>
+      )}
     </section>
   );
 }

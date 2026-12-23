@@ -6,6 +6,7 @@ import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
 import androidx.core.content.IntentCompat;
 import com.getcapacitor.BridgeActivity;
+import com.getcapacitor.PluginHandle;
 
 public class MainActivity extends BridgeActivity {
 
@@ -14,6 +15,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(ArquivosPlugin.class);
         registerPlugin(MensagensPlugin.class);
         registerPlugin(VozPlugin.class);
+        registerPlugin(PontePlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         abrirMensagem(getIntent());
@@ -41,8 +43,14 @@ public class MainActivity extends BridgeActivity {
         if (arquivo != null && (tipo.startsWith("image/") || tipo.startsWith("audio/"))) {
             new Thread(() -> abrir("arquivo", Recebidos.copiar(this, arquivo) ? tipo : "erro")).start();
         } else if (tipo.equals("text/plain") && texto != null && !texto.trim().isEmpty()) {
-            abrir("texto", texto);
+            if (!respostaDoClaude(texto)) abrir("texto", texto);
         }
+    }
+
+    /** Se o app espera uma resposta do Claude, o texto compartilhado é ela, e a tela não recarrega. */
+    private boolean respostaDoClaude(String texto) {
+        PluginHandle ponte = getBridge().getPlugin("Ponte");
+        return ponte != null && ponte.getInstance() instanceof PontePlugin p && p.receber(texto);
     }
 
     private void abrir(String chave, String valor) {

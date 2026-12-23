@@ -44,8 +44,9 @@
         </provider>
     </application>
 
-    <!-- Para achar o leitor de texto do celular (Android 11 em diante) -->
+    <!-- Para achar o leitor de texto do celular e o app do Claude (Android 11 em diante) -->
     <queries>
+        <package android:name="com.anthropic.claude" />
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>

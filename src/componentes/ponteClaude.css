@@ -1,0 +1,12 @@
+.ponte { width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; margin: auto; padding: 20px; border: 1px solid var(--borda); border-top: 5px solid var(--terracota); background: var(--superficie); color: var(--texto); }
+.ponte::backdrop { background: rgba(0, 0, 0, 0.55); }
+.ponte-cabeca { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.ponte-cabeca svg { flex: none; }
+.ponte-cabeca .titulo-secao { margin: 0; }
+.ponte-passos { display: flex; flex-direction: column; gap: 18px; margin: 18px 0; padding-left: 22px; }
+.ponte-passos p { margin: 0 0 10px; }
+.ponte-aviso { padding: 10px 12px; border: 1px solid var(--ouro); background: var(--superficie-2); }
+.ponte form { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.ponte-fim { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; }
+.ponte-fim .link-botao { min-height: 44px; }
+@media (max-width: 600px) { .ponte { margin-bottom: 12px; } }
