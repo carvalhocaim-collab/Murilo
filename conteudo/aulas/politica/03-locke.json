@@ -49,18 +49,65 @@
     "fonte": "Locke, Segundo tratado sobre o governo (1689), capítulos 2, 5, 9 e 19."
   },
   "criticas": [
-    { "quem": "Críticos do colonialismo e da escravidão", "texto": "A teoria da propriedade pelo trabalho foi usada para tomar terras indígenas “não cultivadas”, e o próprio Locke investiu no tráfico de escravizados." },
-    { "quem": "Rousseau e Marx", "texto": "Proteger a propriedade como direito natural acaba protegendo a desigualdade: quem já tem muito tem mais a defender pelo Estado." },
-    { "quem": "David Hume", "texto": "Quase nenhum governo nasceu de consentimento: a maioria nasceu de conquista ou usurpação. O contrato é ficção." }
+    {
+      "quem": "Críticos do colonialismo e da escravidão",
+      "texto": "A teoria da propriedade pelo trabalho foi usada para tomar terras indígenas “não cultivadas”, e o próprio Locke investiu no tráfico de escravizados."
+    },
+    {
+      "quem": "Rousseau e Marx",
+      "texto": "Proteger a propriedade como direito natural acaba protegendo a desigualdade: quem já tem muito tem mais a defender pelo Estado."
+    },
+    {
+      "quem": "David Hume",
+      "texto": "Quase nenhum governo nasceu de consentimento: a maioria nasceu de conquista ou usurpação. O contrato é ficção."
+    }
   ],
   "ligacao": "Locke está na base das constituições liberais e da ideia de que os direitos vêm antes do governo. O Rascunho pode usar a primeira crítica para perguntar: direitos de quem, e quem ficou de fora?",
   "leia": "Locke, Segundo tratado sobre o governo, capítulos 2 e 5 (nível 3).",
   "cartoes": [
-    { "nivel": 1, "frente": "Quais os direitos naturais para Locke?", "verso": "Vida, liberdade e propriedade." },
-    { "nivel": 1, "frente": "Como se adquire propriedade, segundo Locke?", "verso": "Misturando o próprio trabalho com algo da natureza, desde que sobre para os outros e nada estrague." },
-    { "nivel": 1, "frente": "Por que os homens criam o governo, segundo Locke?", "verso": "Por consentimento, para proteger melhor os direitos que já tinham, já que no estado de natureza cada um é juiz em causa própria." },
-    { "nivel": 1, "frente": "O que é o direito de resistência em Locke?", "verso": "Se o governo viola os direitos que deveria proteger, o povo pode resistir e substituí-lo." },
-    { "nivel": 1, "frente": "Qual a diferença entre o estado de natureza de Hobbes e o de Locke?", "verso": "Hobbes: guerra de todos contra todos. Locke: já há uma lei natural e direitos, mas falta um juiz imparcial." },
-    { "nivel": 4, "frente": "Qual a crítica colonial à teoria da propriedade de Locke?", "verso": "Serviu para tomar terras indígenas “não cultivadas”, e Locke investiu no tráfico de escravizados." }
-  ]
+    {
+      "nivel": 1,
+      "frente": "Quais os direitos naturais para Locke?",
+      "verso": "Vida, liberdade e propriedade."
+    },
+    {
+      "nivel": 1,
+      "frente": "Como se adquire propriedade, segundo Locke?",
+      "verso": "Misturando o próprio trabalho com algo da natureza, desde que sobre para os outros e nada estrague."
+    },
+    {
+      "nivel": 1,
+      "frente": "Por que os homens criam o governo, segundo Locke?",
+      "verso": "Por consentimento, para proteger melhor os direitos que já tinham, já que no estado de natureza cada um é juiz em causa própria."
+    },
+    {
+      "nivel": 1,
+      "frente": "O que é o direito de resistência em Locke?",
+      "verso": "Se o governo viola os direitos que deveria proteger, o povo pode resistir e substituí-lo."
+    },
+    {
+      "nivel": 1,
+      "frente": "Qual a diferença entre o estado de natureza de Hobbes e o de Locke?",
+      "verso": "Hobbes: guerra de todos contra todos. Locke: já há uma lei natural e direitos, mas falta um juiz imparcial."
+    },
+    {
+      "nivel": 4,
+      "frente": "Qual a crítica colonial à teoria da propriedade de Locke?",
+      "verso": "Serviu para tomar terras indígenas “não cultivadas”, e Locke investiu no tráfico de escravizados."
+    }
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Locke (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/John_Locke"
+      },
+      {
+        "nome": "Stanford Encyclopedia of Philosophy, a filosofia política de Locke (em inglês)",
+        "url": "https://plato.stanford.edu/entries/locke-political/"
+      }
+    ],
+    "correcoes": []
+  }
 }

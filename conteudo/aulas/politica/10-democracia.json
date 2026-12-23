@@ -81,5 +81,27 @@
       "frente": "Como democracias costumam morrer hoje, segundo Levitsky e Ziblatt?",
       "verso": "Por dentro, com líderes eleitos que enfraquecem as instituições aos poucos."
     }
-  ]
+  ],
+  "revisao": {
+    "em": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Wikipédia, Clístenes (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/Cleisthenes"
+      },
+      {
+        "nome": "Wikipédia, Como as democracias morrem (em inglês)",
+        "url": "https://en.wikipedia.org/wiki/How_Democracies_Die"
+      },
+      {
+        "nome": "Câmara dos Deputados, a conquista do voto feminino",
+        "url": "https://www.camara.leg.br/internet/agencia/infograficos-html5/a-conquista-do-voto-feminino/index.html"
+      },
+      {
+        "nome": "Constituição de 1988, texto atual",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "correcoes": []
+  }
 }
