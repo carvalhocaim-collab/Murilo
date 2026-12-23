@@ -50,9 +50,9 @@ describe('inglês do dia', () => {
 
 describe('textos de inglês', () => {
   const textos = textosDe('en');
-  it('são 30, sem repetir, do mais fácil ao mais difícil', () => {
-    expect(textos).toHaveLength(30);
-    expect(new Set(textos.map((t) => t.id)).size).toBe(30);
+  it('são 36, sem repetir, do mais fácil ao mais difícil', () => {
+    expect(textos).toHaveLength(36);
+    expect(new Set(textos.map((t) => t.id)).size).toBe(36);
     expect([...new Set(textos.map((t) => t.nivel))]).toEqual(['Zero', 'Iniciante', 'Básico']);
   });
   it('toda palavra do glossário aparece no texto, e todo link leva a uma aula que existe', () => {

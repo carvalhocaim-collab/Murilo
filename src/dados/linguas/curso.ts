@@ -2,6 +2,7 @@
 // Escrito pelo Claude em dezembro de 2026, ainda a revisar.
 // No russo, o acento agudo (´) marca a sílaba tônica.
 import type { IdLingua } from './conteudo';
+import { LICOES_NOVAS } from './licoesNovas';
 
 // ---- Lições de gramática ----
 
@@ -21,8 +22,8 @@ export type Licao = {
   treino: Exemplo[];
 };
 
-export const LICOES: Licao[] = [
-  // ---------- Inglês, etapa 1 ----------
+const LICOES_BASE: Licao[] = [
+  // ---------- Inglês (a etapa de cada lição está no campo "etapa") ----------
   {
     id: 'to-be', lingua: 'en', etapa: 1, titulo: 'O verbo "to be" (ser e estar)',
     resumo: 'Um verbo só para "ser" e "estar": am, is, are.',
@@ -91,7 +92,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'presente-simples', lingua: 'en', etapa: 1, titulo: 'Presente simples: hábitos e fatos',
+    id: 'presente-simples', lingua: 'en', etapa: 2, titulo: 'Presente simples: hábitos e fatos',
     resumo: 'I work, she works: com he, she e it, o verbo ganha -s.',
     explicacao: [
       'O presente simples fala de hábitos, gostos e fatos: I read every day (leio todo dia).',
@@ -111,7 +112,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'do-does', lingua: 'en', etapa: 1, titulo: 'Perguntas e negativas com do e does',
+    id: 'do-does', lingua: 'en', etapa: 2, titulo: 'Perguntas e negativas com do e does',
     resumo: 'Do you like…? I don\'t know. Does she…? She doesn\'t…',
     explicacao: [
       'Fora o verbo to be, perguntas e negativas no presente usam um ajudante: do (ou does, para he, she e it).',
@@ -132,7 +133,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'can', lingua: 'en', etapa: 1, titulo: '"Can": poder e saber fazer',
+    id: 'can', lingua: 'en', etapa: 2, titulo: '"Can": poder e saber fazer',
     resumo: 'I can swim. Can you help me? Igual para todas as pessoas.',
     explicacao: [
       '"Can" indica capacidade, permissão e pedido. Não muda com a pessoa e o verbo seguinte vem sem "to": She can swim.',
@@ -150,7 +151,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'there-is', lingua: 'en', etapa: 1, titulo: '"There is / there are": existir, ter',
+    id: 'there-is', lingua: 'en', etapa: 2, titulo: '"There is / there are": existir, ter',
     resumo: 'O "tem" de "tem um livro na mesa".',
     explicacao: [
       'Para dizer que algo existe num lugar, o português usa "tem" ou "há"; o inglês usa there is (singular) e there are (plural).',
@@ -168,9 +169,8 @@ export const LICOES: Licao[] = [
       { alvo: 'Is there a bathroom here?', pt: 'Tem banheiro aqui?' },
     ],
   },
-  // ---------- Inglês, etapa 2 ----------
   {
-    id: 'continuo', lingua: 'en', etapa: 2, titulo: 'Presente contínuo: o que está acontecendo',
+    id: 'continuo', lingua: 'en', etapa: 3, titulo: 'Presente contínuo: o que está acontecendo',
     resumo: 'to be + verbo com -ing: I\'m reading.',
     explicacao: [
       'Para o que está acontecendo agora, use to be + verbo com -ing: I\'m reading (estou lendo).',
@@ -189,7 +189,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'passado', lingua: 'en', etapa: 2, titulo: 'Passado simples',
+    id: 'passado', lingua: 'en', etapa: 3, titulo: 'Passado simples',
     resumo: 'Regulares com -ed (worked); os irregulares mais comuns se decoram.',
     explicacao: [
       'O passado simples conta o que aconteceu e terminou: I watched a video yesterday.',
@@ -213,7 +213,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'futuro', lingua: 'en', etapa: 2, titulo: 'Futuro: going to e will',
+    id: 'futuro', lingua: 'en', etapa: 3, titulo: 'Futuro: going to e will',
     resumo: '"Going to" para planos; "will" para decisões na hora e previsões.',
     explicacao: [
       'Going to: algo já planejado ou que você vê que vai acontecer. I\'m going to study tonight.',
@@ -231,7 +231,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'comparativo', lingua: 'en', etapa: 2, titulo: 'Comparar: bigger, more important, the best',
+    id: 'comparativo', lingua: 'en', etapa: 3, titulo: 'Comparar: bigger, more important, the best',
     resumo: 'Palavra curta ganha -er; longa ganha "more".',
     explicacao: [
       'Adjetivos curtos ganham -er e -est: big → bigger → the biggest.',
@@ -249,9 +249,8 @@ export const LICOES: Licao[] = [
       { alvo: 'This is the worst day.', pt: 'Este é o pior dia.' },
     ],
   },
-  // ---------- Inglês, etapa 3 ----------
   {
-    id: 'present-perfect', lingua: 'en', etapa: 3, titulo: 'Present perfect: experiência e "até agora"',
+    id: 'present-perfect', lingua: 'en', etapa: 4, titulo: 'Present perfect: experiência e "até agora"',
     resumo: 'have + particípio: I have read it. Liga o passado ao agora.',
     explicacao: [
       'Use para experiências sem data (Have you ever been to Russia?), para algo que começou e continua (I have lived here for two years) e para resultado que importa agora (I\'ve lost my key).',
@@ -271,7 +270,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'modais', lingua: 'en', etapa: 3, titulo: 'Modais: should, must, might, could',
+    id: 'modais', lingua: 'en', etapa: 4, titulo: 'Modais: should, must, might, could',
     resumo: 'Conselho, obrigação e possibilidade, sem "to" depois.',
     explicacao: [
       'Should: conselho (You should sleep more). Must / have to: obrigação (I have to go). Might / may: talvez (It might rain). Could: possibilidade ou pedido educado (Could you repeat?).',
@@ -289,7 +288,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'condicional', lingua: 'en', etapa: 3, titulo: 'Condicionais: if',
+    id: 'condicional', lingua: 'en', etapa: 5, titulo: 'Condicionais: if',
     resumo: 'If + presente, will (real). If + passado, would (imaginado).',
     explicacao: [
       'Situação real ou provável: If it rains, I will stay home.',
@@ -306,7 +305,7 @@ export const LICOES: Licao[] = [
     ],
   },
 
-  // ---------- Russo, etapa 2 (a etapa 1 é o alfabeto) ----------
+  // ---------- Russo (a etapa 1 é o alfabeto) ----------
   {
     id: 'sem-ser', lingua: 'ru', etapa: 2, titulo: 'Sem o verbo "ser" no presente',
     resumo: 'Я студе́нт = Eu (sou) estudante.',
@@ -427,7 +426,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'acusativo', lingua: 'ru', etapa: 2, titulo: 'O objeto direto: кни́гу, во́ду',
+    id: 'acusativo', lingua: 'ru', etapa: 3, titulo: 'O objeto direto: кни́гу, во́ду',
     resumo: 'Palavras femininas em -а trocam para -у quando são o objeto.',
     explicacao: [
       'Quando a palavra recebe a ação (o objeto direto), ela vai para o caso acusativo.',
@@ -445,7 +444,6 @@ export const LICOES: Licao[] = [
       { alvo: 'Я ви́жу дом.', pt: 'Eu vejo a casa.' },
     ],
   },
-  // ---------- Russo, etapa 3 ----------
   {
     id: 'genitivo', lingua: 'ru', etapa: 3, titulo: 'Genitivo: "de" e "não tem"',
     resumo: 'нет вре́мени, кни́га бра́та: posse, falta e quantidade.',
@@ -501,7 +499,7 @@ export const LICOES: Licao[] = [
     ],
   },
   {
-    id: 'dativo-gostar', lingua: 'ru', etapa: 3, titulo: '"Gostar" e "idade": o dativo de pessoa',
+    id: 'dativo-gostar', lingua: 'ru', etapa: 4, titulo: '"Gostar" e "idade": o dativo de pessoa',
     resumo: 'мне нра́вится = a mim agrada; мне два́дцать лет = tenho vinte anos.',
     explicacao: [
       'Várias frases do dia a dia põem a pessoa no dativo (a quem?): мне (a mim), тебе́ (a você), ему́ (a ele), ей (a ela).',
@@ -519,6 +517,10 @@ export const LICOES: Licao[] = [
     ],
   },
 ];
+
+/** Todas as lições, em ordem de etapa dentro de cada língua (as novas entram depois das antigas da mesma etapa). */
+export const LICOES: Licao[] = (['en', 'ru'] as IdLingua[]).flatMap((l) =>
+  [...LICOES_BASE, ...LICOES_NOVAS].filter((x) => x.lingua === l).sort((a, b) => a.etapa - b.etapa));
 
 export const licoesDe = (l: IdLingua) => LICOES.filter((x) => x.lingua === l);
 export const licaoPorId = new Map(LICOES.map((x) => [`${x.lingua}.${x.id}`, x]));
@@ -640,6 +642,37 @@ export const PRONUNCIA: TopicoPronuncia[] = [
     ],
     palavras: ['about', 'photograph', 'photographer', 'comfortable', 'banana'],
   },
+  {
+    id: 'fracas', lingua: 'en', etapa: 3, titulo: 'Palavras fracas: to, of, and, can',
+    porque: 'O inglês é falado em batidas: as palavras importantes são fortes e as pequenas (to, of, and, a, can, for) ficam curtinhas, com a vogal neutra /ə/. Quem fala cada palavra com a mesma força soa robótico e, pior, não reconhece essas palavras quando um nativo fala.',
+    como: [
+      'Diga a frase batendo palmas só nas palavras importantes: I WANT to GO to the BEACH.',
+      'As outras saem rápidas e fracas: to = "tâ", of = "âv", and = "ân", can = "kân".',
+      'Na resposta curta, "can" volta a ser forte: Yes, I CAN.',
+    ],
+    palavras: ['a cup of tea', 'bread and butter', 'I want to go', 'I can swim', 'for you', 'from Brazil'],
+  },
+  {
+    id: 'entonacao', lingua: 'en', etapa: 4, titulo: 'Entonação: perguntas e listas',
+    porque: 'No português, quase toda pergunta sobe no fim. No inglês, perguntas com what, where e why costumam descer; só as de sim ou não sobem. Errar a melodia pode soar ríspido ou inseguro.',
+    como: [
+      'Sim ou não, a voz sobe: Are you OK? ↗',
+      'Com wh-, a voz desce: Where do you live? ↘',
+      'Em listas, sobe em cada item e desce no último: apples ↗, bananas ↗ and oranges ↘.',
+    ],
+    palavras: ['Are you ready?', 'Where are you from?', 'What time is it?', 'Do you like coffee?', 'red, green and blue'],
+  },
+  {
+    id: 'fala-rapida', lingua: 'en', etapa: 5, titulo: 'Fala rápida: gonna, wanna, didja',
+    porque: 'Na fala natural, as palavras se juntam e alguns sons somem. É por isso que dá para entender um texto escrito e não o mesmo texto falado. Reconhecer essas formas destrava séries e vídeos.',
+    como: [
+      'going to → "gonna"; want to → "wanna"; got to → "gotta".',
+      'did you → "didja"; what do you → "whaddaya"; let me → "lemme".',
+      'O t entre vogais, no inglês americano, vira um "r" rápido: water = "uó-rer", better = "bé-rer".',
+      'Use essas formas para entender. Na escrita, continue usando as formas completas.',
+    ],
+    palavras: ["I'm going to study", 'I want to eat', 'Did you see it?', 'What do you want?', 'Let me see', 'water', 'better'],
+  },
   // ---------- Russo ----------
   {
     id: 'tonica-ru', lingua: 'ru', etapa: 1, titulo: 'A sílaba tônica e o О que vira А',
@@ -702,6 +735,26 @@ export const PRONUNCIA: TopicoPronuncia[] = [
     palavras: ['шко́ла', 'жена́', 'щи', 'ещё', 'чай'],
     pares: [['шить', 'жить']],
   },
+  {
+    id: 'grupos-ru', lingua: 'ru', etapa: 4, titulo: 'Grupos de consoantes: здра́вствуйте',
+    porque: 'O russo junta muitas consoantes (вств, взгл, здр). Quem fala português tende a pôr um "i" entre elas ou a pular uma. Algumas letras escritas nem se pronunciam: o primeiro в de здра́вствуйте é mudo.',
+    como: [
+      'Fale devagar, sem vogal entre as consoantes: здр, não "zidr".',
+      'Em здра́вствуйте, diga "zdrástvuite": o primeiro в não soa.',
+      'Treine de trás para a frente: -те, -уйте, -ствуйте, здра́вствуйте.',
+    ],
+    palavras: ['здра́вствуйте', 'встре́ча', 'взгляд', 'чу́вство', 'пра́здник', 'мгнове́ние'],
+  },
+  {
+    id: 'entonacao-ru', lingua: 'ru', etapa: 5, titulo: 'Perguntar só com a voz',
+    porque: 'Perguntas de sim ou não não têm palavra interrogativa: a frase é igual à afirmação. A diferença está num pico de voz alto e rápido na palavra que é o foco da pergunta, e depois a voz cai.',
+    como: [
+      'Afirmação: Ты до́ма. (a voz desce no fim)',
+      'Pergunta: Ты до́ма? (a voz sobe forte em до́ма e cai logo depois)',
+      'Mude o foco mudando o pico: ТЫ до́ма? = é você que está em casa?',
+    ],
+    palavras: ['Ты до́ма?', 'Э́то твоя́ кни́га?', 'Ты говори́шь по-ру́сски?', 'Он врач?'],
+  },
 ];
 
 export const pronunciaDe = (l: IdLingua) => PRONUNCIA.filter((p) => p.lingua === l);
@@ -731,62 +784,83 @@ export type Etapa = {
 export const ETAPAS: Record<IdLingua, Etapa[]> = {
   en: [
     {
-      numero: 1, nome: 'Fundação', nivel: 'Pré-A1 → A1', quando: 'Meses 1 a 2',
-      objetivo: 'Ouvir os sons do inglês, ler e dizer frases curtas sobre você.',
-      vocabulario: 'As 300 palavras mais usadas, sempre dentro de frases.', horas: 15,
-      habilidades: ['Frases do baralho: primeiros passos e para aprender', 'Gramática da etapa 1', 'Pronúncia: th, i curto e longo, a aberto, r e h, sem "i" no fim', 'Vídeos para iniciantes absolutos'],
-      pronto: ['Fez as lições da etapa 1', '15 horas de input', 'Acerta 80% nos pares mínimos de th e i'],
+      numero: 1, nome: 'Primeiros sons', nivel: 'Pré-A1', quando: 'Mês 1',
+      objetivo: 'Ouvir os sons do inglês que não existem no português e dizer frases curtas sobre você.',
+      vocabulario: 'As primeiras 150 palavras, sempre dentro de frases.', horas: 15,
+      habilidades: ['To be, artigos, pronomes e plural, números e horas, this e that', 'Pronúncia: th, i curto e longo, a aberto, r e h, sem "i" no fim', 'Vídeos para iniciantes absolutos'],
+      pronto: ['Fez as lições da etapa 1', '15 horas de escuta', 'Acerta 80% nos pares mínimos de th e i'],
     },
     {
-      numero: 2, nome: 'Sobrevivência', nivel: 'A1 → A2', quando: 'Meses 3 a 5',
-      objetivo: 'Contar o que fez, falar de planos e se virar no dia a dia.',
-      vocabulario: 'Até 1.000 palavras: as que cobrem a maior parte das conversas comuns.', horas: 50,
-      habilidades: ['Passado, futuro, presente contínuo, comparações', 'Pronúncia: -ed e sílaba forte', 'Uma conversa de 30 minutos por semana', 'Textos curtos e notícias em inglês simplificado'],
-      pronto: ['Fez as lições da etapa 2', '50 horas de input', 'Teste de nível: A2 em ouvir e ler'],
+      numero: 2, nome: 'Dia a dia', nivel: 'A1', quando: 'Meses 2 a 3',
+      objetivo: 'Falar da rotina, pedir comida, comprar algo e fazer perguntas simples.',
+      vocabulario: 'Cerca de 500 palavras.', horas: 60,
+      habilidades: ['Presente simples, do e does, can, there is, perguntas com wh-', 'In, on, at; some e any; imperativo', 'Pronúncia: o -s final e a sílaba forte', 'Missões: pedir um café, conhecer alguém'],
+      pronto: ['Fez as lições da etapa 2', '60 horas de escuta', 'Teste de nível: A1'],
     },
     {
-      numero: 3, nome: 'Primeira independência', nivel: 'A2 → B1', quando: 'Meses 6 a 10',
-      objetivo: 'Entender vídeos sobre temas que você conhece e dar sua opinião com razões.',
-      vocabulario: 'Cerca de 2.000 palavras, que cobrem perto de 89% do que se fala numa conversa (Nation, 2006).', horas: 150,
-      habilidades: ['Present perfect, modais, condicionais', 'Conteúdo do seu interesse: filosofia, história e ciência em inglês', 'Escrever um parágrafo por semana e pedir correção', 'Ler livros graduados'],
-      pronto: ['Fez as lições da etapa 3', '150 horas de input', 'Teste de nível: B1'],
+      numero: 3, nome: 'Passado e planos', nivel: 'A2', quando: 'Meses 4 a 6',
+      objetivo: 'Contar o que fez ontem e combinar um programa.',
+      vocabulario: 'Cerca de 1.000 palavras: as que cobrem a maior parte das conversas comuns.', horas: 150,
+      habilidades: ['Passado e as perguntas com did, futuro, presente contínuo, comparações, pronomes de objeto', 'Pronúncia: -ed e palavras fracas (to, of, and)', 'Uma conversa de 30 minutos por semana', 'Textos curtos e notícias em inglês simplificado'],
+      pronto: ['Fez as lições da etapa 3', '150 horas de escuta', 'Teste de nível: A2 em ouvir e ler'],
     },
     {
-      numero: 4, nome: 'Independência', nivel: 'B1 → B2', quando: 'Meses 11 a 18',
-      objetivo: 'Ler e ouvir material autêntico do seu campo e debater.',
-      vocabulario: '3.000 a 5.000 palavras. Para ler sem dicionário, com 98% das palavras conhecidas, a estimativa é de 8.000 a 9.000 famílias de palavras (Nation, 2006).', horas: 400,
-      habilidades: ['Ler um livro de filosofia em inglês', 'Assistir aulas e palestras sem legenda em português', 'Conversa semanal sobre temas complexos'],
-      pronto: ['400 horas de input', 'Teste externo B2 (por exemplo, EF SET)'],
+      numero: 4, nome: 'Contar histórias', nivel: 'A2+', quando: 'Meses 7 a 9',
+      objetivo: 'Contar uma história com começo, meio e fim e dar uma opinião simples.',
+      vocabulario: 'Cerca de 1.600 palavras.', horas: 250,
+      habilidades: ['Present perfect, already e yet, used to, modais, phrasal verbs', 'Pronúncia: entonação de pergunta e de lista', 'Escrever um parágrafo por semana no diário', 'Ler livros graduados de nível 2 e 3'],
+      pronto: ['Fez as lições da etapa 4', '250 horas de escuta', 'Nota 7 ou mais nas missões da etapa 4'],
+    },
+    {
+      numero: 5, nome: 'Conversar de verdade', nivel: 'B1', quando: 'Meses 10 a 14',
+      objetivo: 'Acompanhar uma série com legenda em inglês e se virar numa viagem.',
+      vocabulario: 'Cerca de 2.300 palavras, perto das 2.000 famílias que cobrem 89% de uma conversa (Nation, 2006).', horas: 400,
+      habilidades: ['Condicionais, voz passiva, discurso indireto, orações com who e which', 'Pronúncia: fala rápida (gonna, wanna, sons que somem)', 'Conteúdo do seu interesse: filosofia, história e ciência em inglês'],
+      pronto: ['Fez as lições da etapa 5', '400 horas de escuta', 'Teste de nível: B1'],
+    },
+    {
+      numero: 6, nome: 'Independente', nivel: 'B1+ → B2', quando: 'Meses 15 a 24',
+      objetivo: 'Ver vídeos sem legenda sobre temas conhecidos, ler livros graduados de nível 4 e debater.',
+      vocabulario: '2.800 palavras ou mais. Para ler sem dicionário, com 98% das palavras conhecidas, a estimativa é de 8.000 a 9.000 famílias (Nation, 2006).', horas: 600,
+      habilidades: ['Conectores (however, although) e os erros comuns de quem fala português', 'Sotaques diferentes: americano, britânico e outros', 'Ler um livro de filosofia em inglês', 'Conversa semanal sobre temas complexos'],
+      pronto: ['Fez as lições da etapa 6', '600 horas de escuta', 'Teste externo B2 (por exemplo, EF SET)'],
     },
   ],
   ru: [
     {
       numero: 1, nome: 'Alfabeto e sons', nivel: 'Pré-A1', quando: 'Meses 1 e 2',
       objetivo: 'Ler cirílico em voz alta sem travar e ouvir a diferença dos sons novos.',
-      vocabulario: 'Só as palavras dos exemplos do alfabeto e das primeiras frases.', horas: 10,
+      vocabulario: 'Cerca de 80 palavras: as dos exemplos do alfabeto e das primeiras frases.', horas: 10,
       habilidades: ['Os 18 cartões do alfabeto', 'Pronúncia: tônica e redução do О, Ы e И, duras e moles, finais surdas, Р e Х', 'Treino da sílaba tônica', 'Vídeos do alfabeto, só para acostumar o ouvido'],
-      pronto: ['Viu todos os cartões do alfabeto', 'Acerta 80% no treino da tônica', '10 horas de input'],
+      pronto: ['Viu todos os cartões do alfabeto', 'Acerta 80% no treino da tônica', '10 horas de escuta'],
     },
     {
-      numero: 2, nome: 'Primeiras frases', nivel: 'Pré-A1 → A1', quando: 'Meses 3 a 6',
-      objetivo: 'Se apresentar, dizer onde está e o que faz, e entender perguntas simples.',
-      vocabulario: 'As 500 palavras mais usadas.', horas: 40,
-      habilidades: ['Gênero, pronomes, as duas conjugações', 'O primeiro caso (onde) e o objeto direto', 'Pronúncia: Ш, Щ, Ж e Ч', 'Vídeos para iniciantes com legenda em russo'],
-      pronto: ['Fez as lições da etapa 2', '40 horas de input', 'Teste de nível: A1'],
+      numero: 2, nome: 'Primeiras frases', nivel: 'A1', quando: 'Meses 3 a 6',
+      objetivo: 'Se apresentar, dizer onde mora e trabalha e fazer perguntas simples.',
+      vocabulario: 'Cerca de 380 palavras.', horas: 50,
+      habilidades: ['Sem o verbo ser, gênero, pronomes e possessivos, as duas conjugações', 'Perguntas com что, где, как; o caso preposicional (onde)', 'Pronúncia: Ш, Щ, Ж e Ч', 'Vídeos para iniciantes com legenda em russo'],
+      pronto: ['Fez as lições da etapa 2', '50 horas de escuta', 'Teste de nível: A1'],
     },
     {
-      numero: 3, nome: 'Os casos', nivel: 'A1 → A2', quando: 'Meses 7 a 12',
-      objetivo: 'Falar do passado, do que tem e do que gosta; entender histórias simples.',
-      vocabulario: '1.000 a 1.500 palavras.', horas: 120,
-      habilidades: ['Genitivo, "ter", passado, dativo de pessoa', 'Primeira conversa semanal (troca de idiomas)', 'Ler textos graduados'],
-      pronto: ['Fez as lições da etapa 3', '120 horas de input', 'Teste de nível: A2'],
+      numero: 3, nome: 'Os casos', nivel: 'A1+', quando: 'Meses 7 a 10',
+      objetivo: 'Pedir coisas, dizer o que tem e o que não tem e contar o que fez.',
+      vocabulario: 'Cerca de 780 palavras.', horas: 130,
+      habilidades: ['Acusativo, genitivo, "ter" (у меня́ есть), passado, plural', 'Primeira conversa semanal (troca de idiomas)', 'Ler textos graduados'],
+      pronto: ['Fez as lições da etapa 3', '130 horas de escuta', 'Teste de nível: A2 em ler'],
     },
     {
-      numero: 4, nome: 'Movimento e aspecto', nivel: 'A2 → B1', quando: 'Ano 2',
-      objetivo: 'Contar histórias com começo, meio e fim e entender conversas do dia a dia.',
-      vocabulario: '2.000 a 3.000 palavras.', horas: 350,
-      habilidades: ['Aspecto perfectivo e imperfectivo', 'Verbos de movimento (идти́/ходи́ть, е́хать/е́здить)', 'Instrumental e os seis casos no plural', 'Ler contos adaptados de Tchekhov e Tolstói'],
-      pronto: ['350 horas de input', 'Teste de nível: B1'],
+      numero: 4, nome: 'Movimento e aspecto', nivel: 'A2', quando: 'Meses 11 a 16',
+      objetivo: 'Falar do dia, de viagens e marcar encontros.',
+      vocabulario: 'Cerca de 1.280 palavras.', horas: 250,
+      habilidades: ['Dativo, instrumental, verbos de movimento (идти́/ходи́ть, е́хать/е́здить), aspecto', 'Pronúncia: grupos de consoantes', 'Conversas sobre o dia e sobre viagens'],
+      pronto: ['Fez as lições da etapa 4', '250 horas de escuta', 'Teste de nível: A2'],
+    },
+    {
+      numero: 5, nome: 'Histórias', nivel: 'A2+', quando: 'Meses 17 a 24',
+      objetivo: 'Ler contos adaptados e entender vídeos lentos para estudantes.',
+      vocabulario: 'Cerca de 2.000 palavras.', horas: 400,
+      habilidades: ['Futuro, imperativo e os seis casos no plural', 'Pronúncia: entonação de pergunta sem palavra interrogativa', 'Ler contos adaptados de Tchekhov e Tolstói'],
+      pronto: ['Fez as lições da etapa 5', '400 horas de escuta', 'Teste de nível: B1 em ler'],
     },
   ],
 };
