@@ -4,11 +4,12 @@ import { BotaoOuvir } from '../componentes/Ouvir';
 import { useEstado } from '../dados/estado';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
-  CONSIGO, FRASES_RU, INDICE_FRASE, INDICE_INPUT, INDICE_NIVEL, LINGUAS, MARCOS_HORAS, MODULO_LINGUAS, SITUACOES_CONVERSA, TEXTOS, TIPOS_INPUT, TRILHA_VIDEOS,
+  CONSIGO, FRASES_RU, INDICE_FRASE, INDICE_INPUT, INDICE_LEITURA, INDICE_NIVEL, LINGUAS, MARCOS_HORAS, MODULO_LINGUAS, SITUACOES_CONVERSA, TEXTOS, TIPOS_INPUT, TRILHA_VIDEOS,
   ETAPAS, alfabetoCompleto, etapaAtual, licaoFeita, licoesDe, pronunciaDe, resultadosPronuncia, situacaoEtapas, ultimoPorTopico, buscaYoutube, comecoDaLingua, embutirYoutube, frasesDe, frasesMinhas, idDoYoutube, linguaPorId, mesDeEstudo,
   minutosPorSemana, montarConversaLingua, nivelEstimado, planoDoDia, proximoTeste, registrarFrasesMinhas, registrosInput, resumoFrases, resumoInput,
   revisoesHoje, separarCorrecao, sessaoDoDia, testesNivel,
-  type FraseMinha, type IdLingua, type Lingua, type RegistroInput, type RespostaConsigo, type TesteNivel, type TipoInput,
+  leituras, textosDe,
+  type Entendi, type LeituraFeita, type FraseMinha, type IdLingua, type Lingua, type RegistroInput, type RespostaConsigo, type TesteNivel, type TipoInput,
 } from '../dados/linguas';
 import { NaoEncontrado } from './Modulo';
 import { Etapas, Gramatica, Metodo, Pronuncia, SessaoLingua } from './LinguasCurso';
@@ -271,14 +272,14 @@ function Frases({ l }: { l: Lingua }) {
 }
 
 /** Guarda uma frase como cartão de revisão. */
-function GuardarFrase({ l, origem, inicial = '' }: { l: Lingua; origem: string; inicial?: string }) {
+function GuardarFrase({ l, origem, inicial = '', inicialPt = '' }: { l: Lingua; origem: string; inicial?: string; inicialPt?: string }) {
   const { escrever } = useEstado();
   const [alvo, setAlvo] = useState(inicial);
   const [pt, setPt] = useState('');
   const [de, setDe] = useState(origem);
   const [ok, setOk] = useState('');
   useEffect(() => setDe(origem), [origem]);
-  useEffect(() => setAlvo(inicial), [inicial]);
+  useEffect(() => { setAlvo(inicial); setPt(inicialPt); }, [inicial, inicialPt]);
   async function salvar(e: FormEvent) {
     e.preventDefault();
     if (!alvo.trim()) return;
@@ -591,20 +592,23 @@ function Videos({ l }: { l: Lingua }) {
 // ---- Leitura ligada às outras matérias ----
 
 function Leituras({ l }: { l: Lingua }) {
-  const textos = TEXTOS.filter((t) => t.lingua === l.id);
+  const { escritas } = useEstado();
+  const textos = textosDe(l.id);
+  const lidos = new Set(leituras(escritas, l.id).map((r) => r.texto));
   return (
     <>
       <section className="painel painel-faixa">
         <p>
           Textos curtos sobre o que você estuda nas outras áreas do app. Leia em voz alta, tente entender sem a tradução e só depois confira.
         </p>
+        <p className="nota-lateral">{textos.filter((t) => lidos.has(t.id)).length} de {textos.length} lidos, do mais fácil ao mais difícil.</p>
       </section>
       <ul className="grade-atalhos">
         {textos.map((t) => (
           <li key={t.id}>
             <a href={`#/linguas/${l.id}/leitura/${t.id}`}>
               <strong lang={l.id}>{t.titulo}</strong>
-              <span>{t.materia} · nível {t.nivel.toLowerCase()}</span>
+              <span>{t.materia} · nível {t.nivel.toLowerCase()}{lidos.has(t.id) && ' · lido ✓'}</span>
             </a>
           </li>
         ))}
@@ -615,7 +619,7 @@ function Leituras({ l }: { l: Lingua }) {
 
 function Leitura({ l, id }: { l: Lingua; id: string }) {
   const t = TEXTOS.find((x) => x.id === id && x.lingua === l.id);
-  const [frase, setFrase] = useState('');
+  const [frase, setFrase] = useState({ alvo: '', pt: '' });
   if (!t) return <NaoEncontrado />;
   return (
     <article className="leitura-lingua">
@@ -634,7 +638,7 @@ function Leitura({ l, id }: { l: Lingua; id: string }) {
             <li key={g.alvo}>
               <span lang={l.id} className="frase-alvo">{g.alvo}</span>
               <span>{g.pt}</span>
-              <button type="button" className="link-botao" onClick={() => setFrase(g.alvo)}>Guardar</button>
+              <button type="button" className="link-botao" onClick={() => setFrase(g)}>Guardar</button>
             </li>
           ))}
         </ul>
@@ -654,10 +658,47 @@ function Leitura({ l, id }: { l: Lingua; id: string }) {
         <summary>Tradução (só depois de tentar)</summary>
         {t.traducao.map((p) => <p key={p}>{p}</p>)}
       </details>
-      <GuardarFrase l={l} origem={`Texto: ${t.titulo}`} inicial={frase} />
+      <TerminarLeitura l={l} id={t.id} />
+      <GuardarFrase l={l} origem={`Texto: ${t.titulo}`} inicial={frase.alvo} inicialPt={frase.pt} />
       {t.ligacao && <p><a href={t.ligacao.href}>{t.ligacao.rotulo} ›</a></p>}
       <RegistrarInput l={l} tituloInicial={`Texto: ${t.titulo}`} tipoInicial="leitura" />
     </article>
+  );
+}
+
+const ENTENDI: { v: Entendi; rotulo: string }[] = [
+  { v: 1, rotulo: 'Pouco' },
+  { v: 2, rotulo: 'Mais ou menos' },
+  { v: 3, rotulo: 'Quase tudo' },
+];
+
+/** Fecha a leitura com um toque: marca o texto como lido e conta como o inglês do dia. */
+function TerminarLeitura({ l, id }: { l: Lingua; id: string }) {
+  const { escritas, escrever } = useEstado();
+  const [agora, setAgora] = useState<Entendi | null>(null);
+  const antes = leituras(escritas, l.id).filter((r) => r.texto === id).at(-1);
+  async function terminar(entendi: Entendi) {
+    setAgora(entendi);
+    const r: LeituraFeita = { lingua: l.id, texto: id, entendi };
+    await escrever(MODULO_LINGUAS, 'questionario', INDICE_LEITURA, JSON.stringify(r));
+  }
+  return (
+    <section className="painel painel-faixa" aria-labelledby="t-terminar">
+      <h3 id="t-terminar" className="sobretitulo">Terminou? Quanto você entendeu?</h3>
+      {agora ? (
+        <div role="status">
+          <p>{agora === 1 ? 'Leitura guardada. Entender pouco no começo é normal: leia este texto de novo daqui a alguns dias.' : 'Leitura guardada. Se quiser fixar, guarde uma ou duas palavras novas aqui embaixo.'}</p>
+          <div className="acoes"><a className="botao" href="#/">Voltar à sessão de hoje</a></div>
+        </div>
+      ) : (
+        <>
+          {antes && <p className="nota-lateral">Você já leu este texto em {dataCurta(antes.em)}.</p>}
+          <div className="acoes">
+            {ENTENDI.map((o) => <button key={o.v} type="button" className="botao-secundario" onClick={() => terminar(o.v)}>{o.rotulo}</button>)}
+          </div>
+        </>
+      )}
+    </section>
   );
 }
 

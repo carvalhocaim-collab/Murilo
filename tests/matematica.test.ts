@@ -66,7 +66,7 @@ it('os minutos da sessão somam o plano escolhido', () => {
   for (const m of [15, 20, 25, 35, 45, 60, 90]) for (const v of [0, 1, 10, 80]) {
     const t = dividirSessao(m, v);
     expect(Object.values(t).reduce((a, b) => a + b, 0), `${m} min, ${v} vencidas`).toBe(m);
-    expect(Math.min(t.matematica, t.licao, t.escrita, t.treino)).toBeGreaterThan(0);
+    expect(Math.min(t.matematica, t.ingles, t.licao, t.escrita, t.treino)).toBeGreaterThan(0);
   }
   expect(AREAS_CAP.length).toBe(5);
 });

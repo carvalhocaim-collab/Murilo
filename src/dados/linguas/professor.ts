@@ -11,6 +11,8 @@ export const INDICE_EXERCICIOS = 5;
 export const INDICE_DIARIO = 6;
 export const INDICE_ERRO = 7;
 export const INDICE_MISSAO = 8;
+/** textos lidos até o fim (ver inglesDoDia.ts) */
+export const INDICE_LEITURA = 9;
 
 const MODULO = 'linguas';
 const nomeDa = (l: IdLingua) => (l === 'en' ? 'inglês' : 'russo');
@@ -23,7 +25,8 @@ function ler<T>(texto: string): T | null {
   }
 }
 
-function registros<T extends { lingua: IdLingua }>(escritas: Escrita[], indice: number, valido: (x: T) => boolean = () => true) {
+/** Os registros válidos de um tipo, do mais antigo ao mais novo; os estragados são ignorados. */
+export function registros<T extends { lingua: IdLingua }>(escritas: Escrita[], indice: number, valido: (x: T) => boolean = () => true) {
   return escritas
     .filter((e) => e.modulo === MODULO && e.tipo === 'questionario' && e.indice === indice)
     .map((e) => ({ e, x: ler<T>(e.texto) }))

@@ -3,6 +3,8 @@
 // Escrito pelo Claude em dezembro de 2026, ainda a revisar.
 // No russo, o acento agudo (´) marca a sílaba tônica; ele não aparece em textos russos comuns.
 
+import { TEXTOS_INGLES } from './textosIngles';
+
 export type IdLingua = 'en' | 'ru';
 
 export type Lingua = {
@@ -190,7 +192,7 @@ export type Texto = {
   materia: string;
   /** link para a matéria no app */
   ligacao?: { rotulo: string; href: string };
-  nivel: 'Zero' | 'Iniciante';
+  nivel: 'Zero' | 'Iniciante' | 'Básico';
   titulo: string;
   paragrafos: string[];
   traducao: string[];
@@ -199,6 +201,7 @@ export type Texto = {
 };
 
 export const TEXTOS: Texto[] = [
+  ...TEXTOS_INGLES,
   {
     id: 'socrates', lingua: 'en', materia: 'Filosofia', nivel: 'Zero', titulo: 'Socrates',
     ligacao: { rotulo: 'Biblioteca de filosofia', href: '#/biblioteca' },

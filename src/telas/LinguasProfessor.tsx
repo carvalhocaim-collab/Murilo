@@ -8,8 +8,8 @@ import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
   INDICE_DIARIO, INDICE_ERRO, INDICE_EXERCICIOS, INDICE_MISSAO, MODULO_LINGUAS, NOMES_EXERCICIO, TEMAS_DIARIO,
   aulaDoDia, conferir, diarioDe, errosDaCorrecao, errosDoCaderno, errosDoDiario, etapaAtual, feitoHoje, frasesDe, lerAvaliacaoMissao,
-  lerCorrecaoDiario, licaoFeita, licoesDe, melhorPorMissao, missaoPorId, missoesDe, montarConversaMissao, montarExercicios,
-  palavrasDe, pedidoAvaliacaoMissao, pedidoCorrecaoDiario, pronunciaDe, resultadosExercicios, resultadosMissoes, resultadosPronuncia,
+  lerCorrecaoDiario, licaoDeHoje, licaoFeita, licoesDe, melhorPorMissao, missaoPorId, missoesDe, montarConversaMissao, montarExercicios,
+  palavrasDe, pedidoAvaliacaoMissao, pedidoCorrecaoDiario, pronunciaDe, resultadosMissoes, resultadosPronuncia,
   resumoInput, registrosInput, separarCorrecao, sessaoDoDia, situacaoEtapas, testesNivel, ultimoPorTopico,
   type AvaliacaoMissao, type CorrecaoDiario, type EntradaDiario, type Erro, type Exercicio, type Licao, type Lingua, type Missao,
   type ResultadoExercicios, type ResultadoMissao,
@@ -49,9 +49,8 @@ export function AulaDoDia({ l }: { l: Lingua }) {
   const n = etapaAtual(situacaoEtapas(l.id, estados, escritas, agora));
   const hojeIni = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate()).getTime();
   const licoes = licoesDe(l.id);
-  const licaoDeHoje = licoes.find((x) => resultadosExercicios(escritas, l.id).some((r) => r.licao === x.id && feitoHoje([r.em], agora)))
-    ?? licoes.find((x) => x.treino.length && [...estados.values()].some((e) => e.id.startsWith(`l.${l.id}.g-${x.id}-`) && e.introduzidoEm.getTime() >= hojeIni));
-  const proximaLicao = licaoDeHoje ?? licoes.find((x) => x.etapa <= n && !licaoFeita(x, estados)) ?? licoes.find((x) => !licaoFeita(x, estados));
+  const deHoje = licaoDeHoje(l.id, estados, escritas, agora);
+  const proximaLicao = deHoje ?? licoes.find((x) => x.etapa <= n && !licaoFeita(x, estados)) ?? licoes.find((x) => !licaoFeita(x, estados));
   const pron = resultadosPronuncia(escritas, l.id);
   const ultimos = ultimoPorTopico(pron);
   const somDeHoje = pron.filter((r) => feitoHoje([r.em], agora)).at(-1);
@@ -66,7 +65,7 @@ export function AulaDoDia({ l }: { l: Lingua }) {
     l: l.id, agora,
     pendentesFrases: s.revisar.length + s.novos.length,
     revisadasHoje: respondidasHoje,
-    proximaLicao, licaoHoje: !!licaoDeHoje,
+    proximaLicao, licaoHoje: !!deHoje,
     proximoSom: proximoSom ? { id: proximoSom.id, titulo: proximoSom.titulo } : undefined, somHoje: !!somDeHoje,
     minutosInputHoje: resumoInput(registrosInput(escritas, l.id), agora).hoje,
     diarioHoje: feitoHoje(diarioDe(escritas, l.id).map((d) => d.em), agora),

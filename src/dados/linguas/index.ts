@@ -2,7 +2,7 @@
 // Os registros ficam guardados como escritas do módulo "linguas", tipo "questionario":
 // cada registro é uma nova versão datada, nada é sobrescrito.
 //   índice 1 = minutos de input; 2 = teste de nível; 3 = frases guardadas por você; 4 = pronúncia;
-//   5 = exercícios; 6 = diário; 7 = caderno de erros; 8 = missões (ver professor.ts).
+//   5 = exercícios; 6 = diário; 7 = caderno de erros; 8 = missões (ver professor.ts); 9 = textos lidos (ver inglesDoDia.ts).
 import type { CartaoConteudo } from '../../conteudo';
 import type { Escrita } from '../db';
 import { State } from 'ts-fsrs';
@@ -15,6 +15,7 @@ import { cartoesDeErros, ehErro, errosDoCaderno } from './professor';
 export * from './conteudo';
 export * from './curso';
 export * from './professor';
+export * from './inglesDoDia';
 
 // Cópias pequenas de srs.ts: este arquivo não pode importar srs.ts, que importa o conteúdo, que importa este arquivo.
 const inicioDoDia = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate());

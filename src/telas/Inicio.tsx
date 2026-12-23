@@ -13,6 +13,7 @@ import { useMatematicaDoDia, useTreinosDoDia } from './Capacidades';
 import { ROTULO_MATEMATICA } from '../dados/matematicaDoDia';
 import { treinouHoje } from '../dados/capacidades';
 import { MATERIAS, aulaFeitaHoje, diasSem, materiaDaEscrita, materiaDoDia, proximaAula } from '../dados/materias';
+import { inglesDoDia } from '../dados/linguas';
 import { dividirSessao } from '../dados/sessaoDeHoje';
 import { useFezMatematicaEnemHoje } from './Enem';
 import { degrauAtual } from '../dados/escada';
@@ -31,10 +32,11 @@ export function Inicio() {
   const rotina = ajustes.rotina;
   const minutos = rotina?.minutos ?? 35;
 
-  // Sessão de hoje: revisões, matemática (todo dia), a aula da matéria do dia (em rodízio), a escrita e o treino curto.
+  // Sessão de hoje: revisões, matemática e inglês (todo dia), a aula da matéria do dia (em rodízio), a escrita e o treino curto.
   const revisouHoje = revisoes.some((r) => r.em.getTime() >= hoje && r.estadoAntes !== State.New);
   const tempos = dividirSessao(minutos, vencidas);
   const matematica = useMatematicaDoDia(useFezMatematicaEnemHoje());
+  const ingles = inglesDoDia(estados, escritas, agora);
   const atv = useAtividade();
   const licoes = useAtividadeLicoes();
   const doDia = materiaDoDia(licoes, agora);
@@ -65,6 +67,7 @@ export function Inicio() {
       detalhe: ROTULO_MATEMATICA[matematica.tipo],
       tempo: `${tempos.matematica} min`,
     },
+    { feito: ingles.feito, href: ingles.href, titulo: ingles.titulo, detalhe: ingles.detalhe, tempo: `${tempos.ingles} min` },
     { feito: estudouDoDiaHoje, ...licao, tempo: `${tempos.licao} min` },
     {
       feito: escreveuHoje,
