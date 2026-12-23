@@ -140,6 +140,11 @@ export function Relacoes() {
           <strong>Seu jeito nas relações</strong>
           <span>Questionários de personalidade e de apego, para refazer com o tempo.</span>
         </a>
+        <a href="#/relacoes/defesa" className="painel painel-escuro atalho-psi">
+          <span className="sobretitulo">Defesa</span>
+          <strong>Lidar com manipulação</strong>
+          <span>Reconhecer a jogada, treinar a resposta e ler As 48 Leis do Poder com crítica.</span>
+        </a>
       </nav>
 
       <div className="grade-relacoes">

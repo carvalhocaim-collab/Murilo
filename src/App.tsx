@@ -19,6 +19,7 @@ const Rascunho = lazy(() => import('./telas/Rascunho').then((m) => ({ default: m
 const Linguas = lazy(() => import('./telas/Linguas').then((m) => ({ default: m.Linguas })));
 const AulaMatematicaTela = lazy(() => import('./telas/AulaMatematica').then((m) => ({ default: m.AulaMatematicaTela })));
 const BrasilHoje = lazy(() => import('./telas/BrasilHoje').then((m) => ({ default: m.BrasilHoje })));
+const Defesa = lazy(() => import('./telas/RelacoesDefesa').then((m) => ({ default: m.Defesa })));
 const Direitos = lazy(() => import('./telas/Direitos').then((m) => ({ default: m.Direitos })));
 const Politica = lazy(() => import('./telas/Politica').then((m) => ({ default: m.Politica })));
 const MapaMundo = lazy(() => import('./telas/MapaMundo').then((m) => ({ default: m.MapaMundo })));
@@ -233,6 +234,11 @@ export function App() {
     case 'relacoes':
       tela =
         arg === 'aprender' ? (partes[2] ? <AulaPsicologia id={partes[2]} key={partes[2]} /> : <TrilhaPsicologia />)
+          : arg === 'defesa' ? (
+            <Suspense fallback={<div className="carregando" role="status">Abrindo…</div>}>
+              <Defesa />
+            </Suspense>
+          )
           : arg === 'eu' ? <MeConhecer />
             : arg === 'trilha' ? <TrilhaRelacoes />
               : arg === 'licao' ? <LicaoRelacao id={partes[2]} key={partes[2]} />

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { aulaDoCartao, direitoDoCartao, moduloPorId, paisDoCartao, pessoaDoCartao, temaBrasilDoCartao, NIVEIS, perguntaARevisar, type CartaoConteudo } from '../conteudo';
+import { MODULO_DEFESA } from '../dados/defesa';
 import { MODULO_PSI, NIVEIS_PSI } from '../dados/psicologiaRelacoes';
 import { MODULO_CAP } from '../dados/capacidades';
 import { ehDeLicao, ehErro, ehEscuta, ehFraseMinha, falaDoCartao, linguaDoCartao, linguaPorId } from '../dados/linguas';
@@ -98,12 +99,14 @@ export function CartaoEstudo({
           ? 'Relações'
           : cartao.modulo === MODULO_PSI
             ? 'Psicologia das relações'
+            : cartao.modulo === MODULO_DEFESA
+              ? 'Lidar com manipulação'
             : cartao.modulo === MODULO_CAP
               ? 'Capacidades'
               : lingua
                 ? `Línguas · ${lingua.nome}`
                 : '';
-  const deClaude = !!(aula || pais || pessoa || brasil || direito || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_CAP || (lingua && !ehFraseMinha(cartao.id)));
+  const deClaude = !!(aula || pais || pessoa || brasil || direito || cartao.modulo === 'relacoes' || cartao.modulo === MODULO_PSI || cartao.modulo === MODULO_DEFESA || cartao.modulo === MODULO_CAP || (lingua && !ehFraseMinha(cartao.id)));
   const nivel = NIVEIS[cartao.nivel - 1];
 
   async function marcar(nota: Grade) {

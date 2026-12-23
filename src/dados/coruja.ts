@@ -10,6 +10,7 @@ import {
   type Aula,
 } from '../conteudo';
 import { textoDoTema } from './brasil';
+import { contextoDefesa } from './defesa';
 import { contextoDireito } from './direitos';
 import { conceitoPorId, CONEXOES, criticaPorId, ORIGENS } from '../conteudo/rascunho';
 
@@ -145,6 +146,7 @@ export function descreverContexto(tipo?: string, id?: string): { titulo: string;
       texto: `${textoDoTema(t)}\n${SEM_PARTIDO}`,
     };
   }
+  if (tipo === 'defesa') return contextoDefesa(id);
   if (tipo === 'direito') return contextoDireito(id);
   if (tipo === 'critica' || tipo === 'conceito' || tipo === 'conexao') return contextoRascunho(tipo, id);
   if (tipo === 'questao') {

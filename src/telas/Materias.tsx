@@ -232,6 +232,7 @@ function MateriaAulas({ m }: { m: Materia }) {
           {m.id === 'psicologia' && (
             <>
               <li><a href="#/relacoes/aprender">Psicologia das relações</a>: personalidade, apego, o que aproxima e afasta</li>
+              <li><a href="#/relacoes/defesa">Lidar com manipulação</a>: táticas, treino de resposta e As 48 Leis do Poder</li>
               <li><a href="#/relacoes/eu">Me conhecer</a>: questionários de personalidade e apego</li>
             </>
           )}
