@@ -1,4 +1,5 @@
 import { openDB } from 'idb';
+import { salvarArquivo } from './arquivo';
 import { exportar } from './db';
 
 /**
@@ -48,16 +49,11 @@ export async function pedirPersistencia(): Promise<boolean> {
 
 const nomeArquivo = () => `rascunho-copia-${new Date().toISOString().slice(0, 10)}.json`;
 
-/** Baixa a cópia como arquivo. */
-export async function baixarCopia() {
-  const texto = await exportar();
-  const url = URL.createObjectURL(new Blob([texto], { type: 'application/json' }));
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = nomeArquivo();
-  a.click();
-  URL.revokeObjectURL(url);
-  marcarCopia();
+/** Baixa a cópia como arquivo. Devolve false se a pessoa desistiu; só marca a data quando a cópia saiu. */
+export async function baixarCopia(): Promise<boolean> {
+  const guardada = await salvarArquivo(nomeArquivo(), await exportar(), 'application/json');
+  if (guardada) marcarCopia();
+  return guardada;
 }
 
 /**
@@ -77,8 +73,7 @@ export async function guardarCopia(): Promise<'compartilhada' | 'baixada' | 'can
       if ((e as { name?: string })?.name === 'AbortError') return 'cancelada';
     }
   }
-  await baixarCopia();
-  return 'baixada';
+  return (await baixarCopia()) ? 'baixada' : 'cancelada';
 }
 
 // ---- Cópia automática num arquivo (File System Access API, computador) ----

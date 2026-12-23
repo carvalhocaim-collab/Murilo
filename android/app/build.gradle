@@ -16,7 +16,9 @@ android {
     namespace = "br.rascunho.centro"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "br.rascunho.centro"
+        // Diferente do primeiro app (br.rascunho.centro), que saía com uma assinatura por geração:
+        // assim o novo se instala ao lado dele, sem desinstalar nem perder os dados.
+        applicationId "br.rascunho.estudos"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode versao
         versionName "1.0.${versao}"

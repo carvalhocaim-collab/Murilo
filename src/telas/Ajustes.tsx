@@ -11,9 +11,15 @@ import {
 import { desligarSincronia, esquecerBase, lerSincronia } from '../dados/sincronia';
 import { apagarTudo, importar, lerCopia } from '../dados/db';
 import { useEstado } from '../dados/estado';
+import { noAndroid } from '../dados/nativo';
 import { dataHora } from '../formatos';
 import { ligarSons, sonsLigados, tocar } from '../dados/sons';
 import { MINUTOS_ATE_PAUSA, pausasDesligadas, religarPausas } from '../componentes/Pausas';
+
+const COPIA_GUARDADA = noAndroid()
+  ? 'Cópia guardada no lugar que você escolheu.'
+  : 'Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.';
+const COPIA_FALHOU = 'Não deu para guardar a cópia. Tente de novo e escolha outro lugar.';
 
 export function Ajustes() {
   const { ajustes, mudarAjustes, recarregar, estados, escritas } = useEstado();
@@ -29,16 +35,24 @@ export function Ajustes() {
   }, []);
 
   async function baixar() {
-    await baixarCopia();
-    setUltima(ultimaCopia());
-    setMensagem('Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.');
+    try {
+      if (!(await baixarCopia())) return setMensagem('Nenhuma cópia foi guardada.');
+      setUltima(ultimaCopia());
+      setMensagem(COPIA_GUARDADA);
+    } catch {
+      setMensagem(COPIA_FALHOU);
+    }
   }
 
   async function guardar() {
-    const r = await guardarCopia();
-    setUltima(ultimaCopia());
-    if (r === 'compartilhada') setMensagem('Cópia enviada. Confira se ela chegou no lugar que você escolheu.');
-    else if (r === 'baixada') setMensagem('Cópia baixada. Guarde o arquivo num lugar seguro, como o Google Drive.');
+    try {
+      const r = await guardarCopia();
+      setUltima(ultimaCopia());
+      if (r === 'compartilhada') setMensagem('Cópia enviada. Confira se ela chegou no lugar que você escolheu.');
+      else setMensagem(r === 'baixada' ? COPIA_GUARDADA : 'Nenhuma cópia foi guardada.');
+    } catch {
+      setMensagem(COPIA_FALHOU);
+    }
   }
 
   async function ligarAutomatico() {

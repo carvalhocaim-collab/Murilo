@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Rascunho</string>
-    <string name="title_activity_main">Rascunho</string>
-    <string name="package_name">br.rascunho.centro</string>
-    <string name="custom_url_scheme">br.rascunho.centro</string>
+    <string name="app_name">Centro de Estudos</string>
+    <string name="title_activity_main">Centro de Estudos</string>
+    <string name="package_name">br.rascunho.estudos</string>
+    <string name="custom_url_scheme">br.rascunho.estudos</string>
 </resources>
