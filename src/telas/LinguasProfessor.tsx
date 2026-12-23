@@ -2,7 +2,8 @@
 // caderno de erros e conversas com missão.
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { cartaoPorId } from '../conteudo';
-import { BotaoOuvir, falar, useVozDisponivel } from '../componentes/Ouvir';
+import { BotaoOuvir, useVozDisponivel } from '../componentes/Ouvir';
+import { falar } from '../dados/voz';
 import { useEstado } from '../dados/estado';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {

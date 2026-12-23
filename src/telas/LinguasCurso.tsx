@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { cartaoPorId } from '../conteudo';
 import { CartaoEstudo } from '../componentes/CartaoEstudo';
-import { BotaoOuvir, falar, useVozDisponivel } from '../componentes/Ouvir';
+import { BotaoOuvir, FaltaVoz, useVozDisponivel } from '../componentes/Ouvir';
 import { useEstado } from '../dados/estado';
 import {
   ETAPAS, FONTES_PRONUNCIA, INDICE_PRONUNCIA, MODULO_LINGUAS, PALAVRAS_TONICA_RU, PRINCIPIOS,
@@ -11,6 +11,7 @@ import {
   type Lingua, type Licao, type ResultadoPronuncia, type TopicoPronuncia,
 } from '../dados/linguas';
 import { Rating, type Grade } from '../dados/srs';
+import { falar, falarItens, vozesDe } from '../dados/voz';
 import { NaoEncontrado } from './Modulo';
 import { Exercicios } from './LinguasProfessor';
 
@@ -288,21 +289,11 @@ function TreinoPares({ l, t }: { l: Lingua; t: TopicoPronuncia }) {
   const [acertos, setAcertos] = useState(0);
   const [resposta, setResposta] = useState<0 | 1 | null>(null);
   const salvo = useRef(false);
-  const vozes = useMemo(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return [];
-    return window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(l.voz.slice(0, 2)));
-  }, [l.voz, tem]); // eslint-disable-line react-hooks/exhaustive-deps
+  const vozes = useMemo(() => vozesDe(l.voz), [l.voz, tem]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const r = rodadas[i];
   function tocar() {
-    if (!r || !('speechSynthesis' in window)) return;
-    const s = window.speechSynthesis;
-    s.cancel();
-    const u = new SpeechSynthesisUtterance(r.par[r.certa]);
-    u.lang = l.voz;
-    u.rate = 0.85;
-    if (vozes.length) u.voice = vozes[i % vozes.length];
-    s.speak(u);
+    if (r) void falarItens([r.par[r.certa]], l.voz, { taxa: 0.85, voz: vozes[i % vozes.length]?.nome });
   }
   useEffect(() => { if (i >= 0 && i < RODADAS) tocar(); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -326,7 +317,7 @@ function TreinoPares({ l, t }: { l: Lingua; t: TopicoPronuncia }) {
   return (
     <section className="painel painel-faixa treino-pares" aria-labelledby={`t-pares-${t.id}`}>
       <h3 id={`t-pares-${t.id}`} className="sobretitulo">Treino de ouvido</h3>
-      {tem === false && <p className="nota-lateral">Este aparelho não tem voz em {l.nome.toLowerCase()} instalada, então o treino não toca. Instale a voz nas configurações do sistema.</p>}
+      {tem === false && <FaltaVoz lang={l.voz} />}
       {i === -1 && (
         <>
           <p>O app fala uma de duas palavras parecidas. Você toca na que ouviu. São {RODADAS} rodadas{vozes.length > 1 ? `, com ${vozes.length} vozes diferentes, o que treina melhor o ouvido` : ''}.</p>

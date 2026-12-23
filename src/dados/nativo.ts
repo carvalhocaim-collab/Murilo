@@ -1,6 +1,6 @@
 // O que só existe no app Android (feito com Capacitor).
 
-import { Capacitor, registerPlugin } from '@capacitor/core';
+import { Capacitor, registerPlugin, type PluginListenerHandle } from '@capacitor/core';
 
 export const noAndroid = () => Capacitor.getPlatform() === 'android';
 
@@ -17,3 +17,13 @@ const arquivos = registerPlugin<{ guardar(o: { nome: string; texto: string; tipo
 export async function guardarNoAndroid(nome: string, texto: string, tipo: string) {
   return (await arquivos.guardar({ nome, texto, tipo })).guardado;
 }
+
+type VozNativa = {
+  listar(o: { linguas: string[] }): Promise<{ vozes: { nome: string; lang: string; rede: boolean }[]; linguas: string[] }>;
+  falar(o: { leitura: number; itens: string[]; lang: string; taxa: number; voz?: string }): Promise<{ fim: 'terminou' | 'parou' }>;
+  parar(): Promise<void>;
+  instalar(): Promise<void>;
+  addListener(evento: 'trecho', f: (e: { leitura: number; i: number }) => void): Promise<PluginListenerHandle>;
+};
+/** O leitor de texto do Android. Use pelas funções de voz.ts, que também servem o navegador. */
+export const vozNativa = registerPlugin<VozNativa>('Voz');

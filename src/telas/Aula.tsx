@@ -6,6 +6,7 @@ import { esquemas } from '../conteudo/esquemas';
 import { Capitulos, Partes } from '../componentes/Dividir';
 import { LinhaDaArea, MapaAula, PalpitesComparados, PorQue, PreTeste } from '../componentes/Aprender';
 import { AntesEDepois, AvisoConferido, LeiturasEmDisputa, LinhaDosFatos, VerTambem } from '../componentes/HistoriaRecente';
+import { OuvirAula } from '../componentes/OuvirAula';
 import { RevisaoAula } from '../componentes/RevisaoAula';
 import { useState } from 'react';
 import { aulaPorId, aulas, marcos, type Aula } from '../conteudo';
@@ -189,6 +190,7 @@ export function AulaTela({ id }: { id: string }) {
 
       {abriu && pretestou && (
         <>
+          <OuvirAula key={a.id} aula={a} />
           <Partes seguir chave={`aula:${a.id}`} rotulo="Passos da aula" partes={[
         { id: 'contexto', nome: 'Contexto', conteudo: <>
           <LinhaDaArea aula={a} />
