@@ -1,3 +1,4 @@
+import { comArtigo, lembretesDeHoje } from './lembrar';
 // Relações, Fase 2: Mapa do amor, programas novos, círculos de proximidade, marcos da relação e a ação do dia.
 
 import type { Escrita } from './db';
@@ -155,7 +156,7 @@ export function marcosRelacao(p: Pessoa): Marco[] {
 
 // ---------- Ação do dia ----------
 
-export type Acao = { texto: string; detalhe: string; href: string; tipo: 'data' | 'conferir' | 'contato' | 'mapa' | 'licao' | 'retrato' };
+export type Acao = { texto: string; detalhe: string; href: string; tipo: 'data' | 'perguntar' | 'conferir' | 'contato' | 'mapa' | 'licao' | 'retrato' };
 
 const nomeCurto = (p: Pessoa) => p.nome.split(/\s+/)[0];
 const diaDoAno = (d: Date) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
@@ -168,6 +169,11 @@ export function acaoDoDia(pessoas: Pessoa[], escritas: Escrita[], hoje = new Dat
     if (dias >= 0 && dias <= 3) {
       return { tipo: 'data', href: `#/pessoa/${p.id}`, texto: `${d.titulo} de ${nomeCurto(p)} é ${dias === 0 ? 'hoje' : dias === 1 ? 'amanhã' : `em ${dias} dias`}.`, detalhe: 'Planeje uma mensagem ou um gesto. Lembrar de datas é uma forma simples de cuidar.' };
     }
+  }
+  // 2. Perguntar sobre algo que a pessoa contou que ia acontecer.
+  for (const p of pessoas) {
+    const l = lembretesDeHoje(p, hoje)[0];
+    if (l) return { tipo: 'perguntar', href: `#/pessoa/${p.id}`, texto: `Pergunte a ${nomeCurto(p)} sobre ${comArtigo(l.assunto)}.`, detalhe: `${nomeCurto(p)} tinha contado: “${l.trecho.slice(0, 90)}”. Perguntar depois mostra que você prestou atenção.` };
   }
   const opcoes: Acao[] = [];
   // 2. Previsões ou palpites do mapa esperando conferência.

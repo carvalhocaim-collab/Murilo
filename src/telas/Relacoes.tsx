@@ -18,6 +18,7 @@ import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
 import { JeitoDeFalar } from './RelacoesJeito';
 import { CaminhoRelacao } from './RelacoesCaminho';
+import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
 import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
@@ -311,13 +312,15 @@ function AnotarRapido({ p, salvar }: { p: Pessoa; salvar: (p: Pessoa) => Promise
     const t = texto.trim();
     if (!t) return;
     const nota: Nota = { id: novoId(), texto: t, em: new Date() };
+    const { pessoa: comLembrete, novos } = destino === 'favorito' ? { pessoa: p, novos: [] } : comLembretes(p, [{ texto: t, em: new Date() }], 'anotacao', novoId);
     if (destino === 'favorito') await salvar({ ...p, favoritos: [...p.favoritos, { ...nota, categoria }] });
-    else await salvar({ ...p, [destino]: [...p[destino], nota] });
+    else await salvar({ ...comLembrete, [destino]: [...p[destino], nota] });
     setTexto('');
+    const lembrete = novos[0] ? ` Vou te lembrar ${quandoTexto(novos[0].perguntarEm)} de perguntar sobre ${comArtigo(novos[0].assunto)}.` : '';
     setAviso(
-      destino === 'acho'
+      (destino === 'acho'
         ? 'Guardado como impressão. Lembre: isso é o que você supõe, não um fato. Na próxima conversa, pergunte.'
-        : 'Guardado.',
+        : 'Guardado.') + lembrete,
     );
   }
 

@@ -76,6 +76,10 @@ export type Pessoa = {
   jeito?: JeitoFalar;
   /** você mandou mensagem e está sem resposta: desde quando, e se já mandou uma mensagem leve */
   aguardando?: { desde: Date; leveEm?: Date };
+  /** perguntar depois sobre algo que a pessoa contou que ia acontecer */
+  lembretes?: import('./lembrar').Lembrete[];
+  /** o que você achou das sugestões que fez: o app repete o que aproxima */
+  retornos?: import('./caminho').Retorno[];
   criadaEm: Date;
   atualizadaEm: Date;
 };

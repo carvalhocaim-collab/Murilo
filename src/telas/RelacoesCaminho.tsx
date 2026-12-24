@@ -1,15 +1,54 @@
-import { useState } from 'react';
-import { conhecimento, conselhoSilencio, sugestaoDoDia, type Aba } from '../dados/caminho';
-import type { Pessoa } from '../dados/relacoes';
+import { useState, type FormEvent } from 'react';
+import { conhecimento, conselhoSilencio, oQueFunciona, sugestaoDoDia, type Aba, type Retorno } from '../dados/caminho';
+import { acharDia, comArtigo, comLembretes, lembretesDeHoje, lembretesFuturos, perguntaSobre, quandoTexto } from '../dados/lembrar';
+import { novoId, type Pessoa } from '../dados/relacoes';
 import { tocar } from '../dados/sons';
 
 /** O caminho da relação: quanto você já conhece a pessoa, o próximo passo, a sugestão do dia e o que fazer sem resposta. */
 export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: Pessoa) => Promise<unknown> | void; irPara: (a: Aba) => void }) {
   const [copiado, setCopiado] = useState(false);
+  const [novo, setNovo] = useState('');
+  const [aviso, setAviso] = useState('');
   const c = conhecimento(p);
   const s = conselhoSilencio(p);
   const dia = sugestaoDoDia(p);
   const nome = p.nome.split(/\s+/)[0];
+  const hoje = new Date();
+  const paraHoje = lembretesDeHoje(p, hoje);
+  const futuros = lembretesFuturos(p, hoje).slice(0, 3);
+  const funciona = oQueFunciona(p).filter((x) => x.n > 0);
+  const avaliadoHoje = (p.retornos ?? []).find((r) => r.texto === dia.texto && new Date(r.em).toDateString() === hoje.toDateString());
+
+  async function avaliar(nota: Retorno['nota']) {
+    const r: Retorno = { id: novoId(), tipo: dia.tipo, texto: dia.texto, nota, em: new Date() };
+    const lembretes = dia.lembreteId ? (p.lembretes ?? []).map((l) => (l.id === dia.lembreteId ? { ...l, feitoEm: new Date() } : l)) : p.lembretes;
+    tocar(nota > 0 ? 'acerto' : 'toque');
+    await salvar({ ...p, lembretes, retornos: [...(p.retornos ?? []), r].slice(-200), atualizadaEm: new Date() });
+  }
+
+  async function concluirLembrete(id: string) {
+    tocar('toque');
+    await salvar({ ...p, lembretes: (p.lembretes ?? []).map((l) => (l.id === id ? { ...l, feitoEm: new Date() } : l)) });
+  }
+
+  async function tirarLembrete(id: string) {
+    await salvar({ ...p, lembretes: (p.lembretes ?? []).filter((l) => l.id !== id) });
+  }
+
+  async function adicionarLembrete(e: FormEvent) {
+    e.preventDefault();
+    const t = novo.trim();
+    if (!t) return;
+    const { pessoa, novos } = comLembretes(p, [{ texto: t, em: new Date() }], 'manual', novoId);
+    if (!novos.length) {
+      setAviso(acharDia(t, new Date()) ? 'Escreva o que vai acontecer, por exemplo: “prova de história na quinta”.' : 'Diga também quando: “amanhã”, “na quinta”, “dia 15”…');
+      return;
+    }
+    await salvar(pessoa);
+    setNovo('');
+    setAviso(`Combinado: ${quandoTexto(novos[0].perguntarEm)} eu te lembro de perguntar sobre ${comArtigo(novos[0].assunto)}.`);
+    tocar('toque');
+  }
 
   const marcar = (aguardando: Pessoa['aguardando']) => {
     tocar('toque');
@@ -35,6 +74,54 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
       <div className={`caminho-dia caminho-${dia.tipo}`}>
         <span className="sobretitulo">{dia.titulo}</span>
         <p>{dia.texto}</p>
+        {dia.tipo !== 'espaco' && (avaliadoHoje ? (
+          <p className="nota-lateral">Anotado. {avaliadoHoje.nota > 0 ? 'O app vai sugerir mais coisas assim.' : avaliadoHoje.nota < 0 ? 'Essa não volta, e o app vai sugerir menos coisas desse tipo.' : 'Obrigado pelo retorno.'}</p>
+        ) : (
+          <div className="caminho-retorno">
+            <span className="nota-lateral">Fez? Como foi?</span>
+            <button type="button" className="botao-secundario" onClick={() => avaliar(1)}>Aproximou</button>
+            <button type="button" className="link-botao" onClick={() => avaliar(0)}>Tanto faz</button>
+            <button type="button" className="link-botao" onClick={() => avaliar(-1)}>Não funcionou</button>
+          </div>
+        ))}
+        {funciona.length > 0 && (
+          <p className="nota-lateral">
+            O que funciona com {nome}: {funciona.map((x) => `${x.rotulo.toLowerCase()}, ${x.media > 0.15 ? 'aproxima' : x.media < -0.15 ? 'não funciona muito' : 'resultado médio'}`).join('; ')}.
+          </p>
+        )}
+      </div>
+
+      <div className="caminho-lembrar">
+        <span className="sobretitulo">Lembrar de perguntar</span>
+        {paraHoje.filter((l) => l.id !== dia.lembreteId).map((l) => (
+          <div key={l.id} className="lembrete-hoje">
+            <strong>Pergunte sobre {comArtigo(l.assunto)}</strong>
+            <span className="nota-lateral">{nome} contou: “{l.trecho}”. Ex.: “{perguntaSobre(l)}”</span>
+            <span className="botoes-nota">
+              <button type="button" className="botao-secundario" onClick={() => concluirLembrete(l.id)}>Perguntei</button>
+              <button type="button" className="link-botao" onClick={() => tirarLembrete(l.id)}>Apagar</button>
+            </span>
+          </div>
+        ))}
+        {futuros.length > 0 && (
+          <ul className="lembretes-futuros">
+            {futuros.map((l) => (
+              <li key={l.id}>
+                {quandoTexto(l.perguntarEm)}: perguntar sobre {comArtigo(l.assunto)}
+                <button type="button" className="chip-x" aria-label="Apagar lembrete" onClick={() => tirarLembrete(l.id)}>×</button>
+              </li>
+            ))}
+          </ul>
+        )}
+        <form className="lembrar-form" onSubmit={adicionarLembrete}>
+          <label className="rotulo" htmlFor={`lembrar-${p.id}`}>{nome} contou que algo vai acontecer?</label>
+          <span className="linha-form">
+            <input id={`lembrar-${p.id}`} type="text" value={novo} onChange={(e) => { setNovo(e.target.value); setAviso(''); }} placeholder="Ex.: prova de história na quinta" autoComplete="off" />
+            <button type="submit" className="botao-secundario" disabled={!novo.trim()}>Lembrar</button>
+          </span>
+          {aviso && <span className="nota-lateral" role="status">{aviso}</span>}
+          <span className="nota-lateral">O app também percebe sozinho quando você anota, escreve no diário ou importa a conversa.</span>
+        </form>
       </div>
 
       <div className="caminho-silencio">

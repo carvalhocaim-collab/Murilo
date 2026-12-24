@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { tipoDoArquivo, transcrever } from '../dados/anexo';
 import { analisarConversa, dicasConexao, importarConversa, lerArquivoConversa, palpiteRemetente, remetentes, type MensagemWhats, type Remetente } from '../dados/conversaWhats';
 import { erroIA, useIA } from '../dados/ia';
+import { comLembretes } from '../dados/lembrar';
 import {
   adicionarExemplo, descreverEstilo, separarMensagens, juntarPistas, lerEstilo, lerLeitura, pistaParaRetrato, promptLeitura, type FonteExemplo, type PistaJeito,
 } from '../dados/jeitoFalar';
@@ -93,7 +94,11 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
     const outros = conversa.rs.filter((r) => r.nome !== conversa.escolha);
     const { resumo, exemplos: amostra } = importarConversa(conversa.msgs, conversa.escolha, novoId, new Date(), outros.length === 1 ? outros[0].nome : undefined);
     const manuais = exemplos.filter((e) => e.fonte !== 'texto' || !amostra.some((a) => a.texto === e.texto)).slice(-10);
-    await salvar({ ...p, jeito: { ...(j ?? { exemplos: [] }), exemplos: [...amostra, ...manuais], conversa: resumo } });
+    // o que ela contou nas últimas 3 semanas que ainda vai acontecer (ou acabou de acontecer) vira lembrete de perguntar
+    const desde = Date.now() - 21 * 864e5;
+    const recentes = conversa.msgs.filter((m) => m.quem === conversa.escolha && !m.audio && m.em && +m.em >= desde).map((m) => ({ texto: m.texto, em: m.em! }));
+    const { pessoa: comLembrete } = comLembretes(p, recentes, 'conversa', novoId);
+    await salvar({ ...comLembrete, jeito: { ...(j ?? { exemplos: [] }), exemplos: [...amostra, ...manuais], conversa: resumo } });
     setConversa(null);
     tocar('acerto');
   }

@@ -1958,3 +1958,11 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .escolha-remetente { border: 1px solid var(--pedra); border-radius: 8px; padding: 0.6rem 0.75rem; display: grid; gap: 0.35rem; }
 .meu-jeito { display: grid; gap: 0.4rem; margin-top: 1rem; padding: 0.75rem; border-left: 4px solid var(--azul); background: var(--superficie); }
 .meu-jeito ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; }
+.caminho-retorno { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.5rem; }
+.caminho-lembrar { display: grid; gap: 0.5rem; border-top: 1px solid var(--pedra); padding-top: 0.75rem; }
+.lembrete-hoje { display: grid; gap: 0.25rem; padding: 0.6rem 0.75rem; border-left: 4px solid var(--terracota); background: var(--fundo, transparent); }
+.lembretes-futuros { margin: 0; padding-left: 1.1rem; }
+.lembretes-futuros .chip-x { margin-left: 0.4rem; }
+.lembrar-form { display: grid; gap: 0.35rem; }
+.lembrar-form .linha-form { display: flex; gap: 0.5rem; }
+.lembrar-form .linha-form input { flex: 1; min-width: 0; }

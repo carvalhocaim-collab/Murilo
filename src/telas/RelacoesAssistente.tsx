@@ -1,3 +1,4 @@
+import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
 import { useState, type FormEvent } from 'react';
 import {
   CENARIOS, aplicarSugestoes, analisarConversa, avaliarMensagem, extrairDoRelato, lerConversa, mapaDescobertas, nomeCategoria,
@@ -45,12 +46,13 @@ export function Diario({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
 
   async function guardar() {
     const aprovadas = (sug ?? []).filter((s) => marcadas.has(s.id));
-    const comFicha = aplicarSugestoes(p, aprovadas);
+    const { pessoa: comFicha, novos } = comLembretes(aplicarSugestoes(p, aprovadas), [{ texto: relato, em: new Date() }], 'diario', novoId);
     await salvar({
       ...comFicha,
       conversas: [...comFicha.conversas, { id: novoId(), em: new Date(), plano: '', reflexao: relato.trim(), ...(prox ? { proximidade: prox } : {}) }],
     });
-    setMsg(aprovadas.length ? `Guardado no diário, e ${aprovadas.length} ${aprovadas.length === 1 ? 'coisa foi' : 'coisas foram'} para a ficha.` : 'Guardado no diário.');
+    const lembrete = novos[0] ? ` Vou te lembrar ${quandoTexto(novos[0].perguntarEm)} de perguntar sobre ${comArtigo(novos[0].assunto)}.` : '';
+    setMsg((aprovadas.length ? `Guardado no diário, e ${aprovadas.length} ${aprovadas.length === 1 ? 'coisa foi' : 'coisas foram'} para a ficha.` : 'Guardado no diário.') + lembrete);
     setRelato('');
     setProx(0);
     setSug(null);
