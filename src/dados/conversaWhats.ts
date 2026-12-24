@@ -3,6 +3,7 @@
 // o estilo contado nas mensagens dela (com mais peso no que é recente) e uma amostra de até 40 mensagens.
 // À IA vai só essa amostra, e só quando você toca no botão.
 
+import { lerHorarios } from './horarios';
 import { lerEstilo, type Estilo, type Exemplo, type JeitoFalar } from './jeitoFalar';
 
 export type MensagemWhats = { quem: string; texto: string; em?: Date; /** áudio enviado na conversa: o texto não vem no arquivo */ audio?: boolean };
@@ -163,7 +164,7 @@ export function importarConversa(msgs: MensagemWhats[], remetente: string, novoI
     ...(datas.length ? { primeira: datas[0], ultima: datas[datas.length - 1] } : {}),
     importadaEm: agora,
     estilo: estiloPonderado(dela),
-    ...(eu ? { meu: lerMeuJeito(msgs, eu, remetente) } : {}),
+    ...(eu ? { meu: lerMeuJeito(msgs, eu, remetente), horarios: lerHorarios(msgs, eu, remetente) } : {}),
   };
   const exemplos: Exemplo[] = amostraRecente(dela).map((m) => ({ id: novoId(), texto: m.texto.slice(0, 1500), fonte: 'texto', em: m.em ?? agora }));
   return { resumo, exemplos };

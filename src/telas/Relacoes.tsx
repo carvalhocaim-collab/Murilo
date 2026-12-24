@@ -20,6 +20,7 @@ import { JeitoDeFalar } from './RelacoesJeito';
 import { CaminhoRelacao } from './RelacoesCaminho';
 import { MelhorarMensagem } from './RelacoesMelhorar';
 import { Gaveta } from './Gaveta';
+import { MelhorHorario } from './RelacoesHorarios';
 import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
 import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
@@ -988,6 +989,7 @@ export function PessoaTela({ id }: { id?: string }) {
         <div className="coluna-ficha gavetas">
           <h2 className="sobretitulo gavetas-titulo">Mais sobre {p.nome.split(/\s+/)[0]}</h2>
           <Gaveta titulo="Jeito de falar" resumo={p.jeito?.conversa ? `${p.jeito.conversa.mensagens} mensagens lidas` : p.jeito?.exemplos.length ? `${p.jeito.exemplos.length} mensagens` : 'importar conversa'}><JeitoDeFalar p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Melhor horário para falar" resumo={p.jeito?.conversa?.horarios ? 'pela conversa' : p.rotina && (p.rotina.semana.length || p.rotina.fds.length) ? 'pela rotina' : undefined}><MelhorHorario p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Retrato de personalidade" resumo={p.retrato?.respostas.some((v) => v > 0) ? 'feito' : 'por fazer'}><RetratoPessoa p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Datas" resumo={p.datas.length ? `${p.datas.length}` : undefined}><Datas p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Mapa de descobertas"><MapaDescobertas p={p} /></Gaveta>

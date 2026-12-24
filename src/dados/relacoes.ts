@@ -80,6 +80,8 @@ export type Pessoa = {
   lembretes?: import('./lembrar').Lembrete[];
   /** o que você achou das sugestões que fez: o app repete o que aproxima */
   retornos?: import('./caminho').Retorno[];
+  /** horários em que a pessoa costuma estar livre, marcados por você */
+  rotina?: import('./horarios').Rotina;
   criadaEm: Date;
   atualizadaEm: Date;
 };

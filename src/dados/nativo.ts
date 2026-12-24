@@ -29,7 +29,7 @@ type VozNativa = {
 export const vozNativa = registerPlugin<VozNativa>('Voz');
 
 type Ponte = {
-  abrir(o: { texto: string; imagem?: string; esperar: boolean }): Promise<void>;
+  abrir(o: { texto: string; imagem?: string; esperar: boolean; /** abre o Claude sem a pergunta, para você ligar o chat anônimo e colar */ anonimo?: boolean }): Promise<void>;
   copiar(o: { texto: string }): Promise<void>;
   colar(): Promise<{ texto: string }>;
   encerrar(): Promise<void>;

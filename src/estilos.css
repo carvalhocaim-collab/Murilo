@@ -1992,3 +1992,15 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .caminho-mais > div { display: grid; gap: 1rem; }
 .caminho-escrever { justify-self: start; }
 #melhorar-mensagem { scroll-margin-top: calc(var(--topo, 0px) + 72px); }
+
+/* Melhor horário */
+.horario-recs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.horario-recs li { display: grid; gap: 0.15rem; border-left: 4px solid var(--azul); padding-left: 0.6rem; }
+.tabela-horarios { width: 100%; border-collapse: collapse; font-size: 0.92em; margin: 0.5rem 0; }
+.tabela-horarios th, .tabela-horarios td { border-bottom: 1px solid var(--pedra); padding: 0.35rem 0.3rem; text-align: left; }
+.rotina { border: 0; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.5rem; }
+.rotina-linha { display: grid; gap: 0.3rem; }
+.rotina .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip-escolha { border: 1px solid var(--borda); background: var(--superficie); border-radius: 999px; padding: 0.35rem 0.8rem; font: inherit; cursor: pointer; }
+.chip-escolha.marcado { background: var(--azul); color: #fff; border-color: var(--azul); }
+.caminho-horario { margin-top: 0.4rem; }

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import {
-  abrirNoClaude, acompanharPedido, copiarPergunta, desistirDoPedido, entregarResposta, lerCopiado, ouvirCompartilhada, pedidoAtual,
+  abrirNoClaude, acompanharPedido, guardarAnonimo, querAnonimo, copiarPergunta, desistirDoPedido, entregarResposta, lerCopiado, ouvirCompartilhada, pedidoAtual,
   type PedidoAoClaude,
 } from '../dados/ponteClaude';
 import { Coruja } from './Templo';
@@ -18,7 +18,9 @@ function Janela({ p }: { p: PedidoAoClaude }) {
   const [aviso, setAviso] = useState('');
   const [aMao, setAMao] = useState(false);
   const [texto, setTexto] = useState('');
+  const [anonimo, setAnonimo] = useState(querAnonimo);
   const semVolta = p.volta === 'nada';
+  const comAnonimo = anonimo && !p.imagem;
 
   useEffect(() => { janela.current?.showModal(); }, []);
   useEffect(() => ouvirCompartilhada((t) => setAviso(entregarResposta(t) ?? '')), []);
@@ -32,7 +34,7 @@ function Janela({ p }: { p: PedidoAoClaude }) {
     setAviso('');
     setAbriu(true);
     try {
-      await abrirNoClaude(p);
+      await abrirNoClaude(p, comAnonimo);
     } catch {
       setAviso('Não consegui abrir o Claude. Toque em “Copiar a pergunta”, abra o Claude e cole lá.');
     }
@@ -66,7 +68,9 @@ function Janela({ p }: { p: PedidoAoClaude }) {
       <p className="nota-lateral">Usa a sua conta do Claude. Não precisa de chave nem tem cobrança à parte.</p>
       <ol className="ponte-passos">
         <li>
-          <p>{p.imagem ? 'O print e a pergunta já vão prontos.' : 'A pergunta já vai pronta.'} No Claude, confira e toque em enviar.</p>
+          {comAnonimo
+            ? <p>A pergunta já fica copiada. No Claude, toque no fantasma no alto da tela para abrir um chat anônimo, segure o dedo no campo de mensagem, cole e envie.</p>
+            : <p>{p.imagem ? 'O print e a pergunta já vão prontos.' : 'A pergunta já vai pronta.'} No Claude, confira e toque em enviar.</p>}
           <button type="button" className={abriu && !semVolta ? 'botao-secundario' : 'botao'} onClick={abrir}>{abriu ? 'Abrir o Claude de novo' : 'Abrir no Claude'}</button>
         </li>
         {!semVolta && (
@@ -76,6 +80,16 @@ function Janela({ p }: { p: PedidoAoClaude }) {
           </li>
         )}
       </ol>
+      <label className="linha-check ponte-anonimo">
+        <input type="checkbox" checked={anonimo} onChange={(e) => { setAnonimo(e.target.checked); guardarAnonimo(e.target.checked); }} />
+        Usar chat anônimo (não fica no seu histórico do Claude)
+      </label>
+      {anonimo && (
+        <p className="nota-lateral">
+          {p.imagem ? 'Com print, a pergunta vai direto e abre um chat normal. ' : ''}
+          O chat anônimo some do histórico, mas o Claude ainda o guarda por 30 dias. Se não aparecer o fantasma, é só apagar a conversa depois.
+        </p>
+      )}
       {aviso && <p className="ponte-aviso" role="status">{aviso}</p>}
       {aMao && (
         <form onSubmit={(e) => { e.preventDefault(); setAviso(entregarResposta(texto) ?? ''); }}>

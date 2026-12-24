@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { conhecimento, conselhoSilencio, oQueFunciona, sugestaoDoDia, type Aba, type Retorno } from '../dados/caminho';
+import { horarioDeHoje } from '../dados/horarios';
 import { acharDia, comArtigo, comLembretes, lembretesDeHoje, lembretesFuturos, perguntaSobre, quandoTexto } from '../dados/lembrar';
 import { novoId, type Pessoa } from '../dados/relacoes';
 import { tocar } from '../dados/sons';
@@ -84,6 +85,7 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
             <button type="button" className="link-botao" onClick={() => avaliar(-1)}>Não funcionou</button>
           </div>
         ))}
+        {horarioDeHoje(p) && <p className="nota-lateral caminho-horario">🕒 {horarioDeHoje(p)}</p>}
         {funciona.length > 0 && (
           <p className="nota-lateral">
             O que funciona com {nome}: {funciona.map((x) => `${x.rotulo.toLowerCase()}, ${x.media > 0.15 ? 'aproxima' : x.media < -0.15 ? 'não funciona muito' : 'resultado médio'}`).join('; ')}.
