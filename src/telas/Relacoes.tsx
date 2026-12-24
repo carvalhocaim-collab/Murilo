@@ -21,12 +21,13 @@ import { CaminhoRelacao, FaleiHoje } from './RelacoesCaminho';
 import { AvisosCelular } from './RelacoesAvisos';
 import { AjusteTrava } from './TravaRelacoes';
 import { travaLigada, useTravado } from '../dados/trava';
+import { esconderRelacoes, useEscondidas } from '../dados/esconder';
 import { lerAjustesAvisos } from '../dados/avisos';
 import { faixaCurta, melhorHoraHoje } from '../dados/horarios';
 import { sugestaoDoDia } from '../dados/caminho';
 import { MelhorarMensagem } from './RelacoesMelhorar';
 import { Gaveta } from './Gaveta';
-import { reagendarDepois } from '../dados/avisosNativo';
+import { reagendarAvisos, reagendarDepois } from '../dados/avisosNativo';
 import { MelhorHorario } from './RelacoesHorarios';
 import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
 import { MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
@@ -87,6 +88,7 @@ export function Relacoes() {
   const [area, setArea] = useState<TipoVinculo | 'todas'>('todas');
   const [aviso, setAviso] = useState('');
   const [avisosLigados, setAvisosLigados] = useState(() => lerAjustesAvisos().ligado);
+  const escondidas = useEscondidas();
   const arquivo = useRef<HTMLInputElement>(null);
 
   if (!pessoas) return <div className="carregando" role="status">Abrindo as Relações…</div>;
@@ -216,6 +218,7 @@ export function Relacoes() {
       )}
 
       <div className="gavetas">
+        <Gaveta titulo="Esconder Relações" resumo={escondidas ? 'escondidas' : undefined}><AjusteEsconder /></Gaveta>
         <Gaveta titulo="Trava com digital" resumo={travaLigada() ? 'ligada' : 'desligada'}><AjusteTrava /></Gaveta>
         <Gaveta titulo="Avisos no celular" resumo={avisosLigados ? 'ligados' : 'desligados'}><AvisosCelular pessoas={pessoas} aoMudar={setAvisosLigados} /></Gaveta>
       </div>
@@ -243,6 +246,24 @@ export function Relacoes() {
           </Gaveta>
         </div>
       </section>
+    </div>
+  );
+}
+
+/** Esconder Relações do menu e do resto do app. Mais discreto que uma trava: não aparece nada para quem olha. */
+function AjusteEsconder() {
+  const escondidas = useEscondidas();
+  return (
+    <div className="trava-ajuste">
+      <label className="linha-check">
+        <input type="checkbox" checked={escondidas} onChange={(e) => { esconderRelacoes(e.target.checked); reagendarAvisos(); }} />
+        <span>Esconder Relações do app</span>
+      </label>
+      <p className="nota-lateral">
+        Some do menu, do Início e da Coruja, e os avisos no celular param. Nada é apagado: as fichas continuam aqui.
+      </p>
+      <p className="nota-lateral"><strong>Para abrir depois:</strong> segure o nome do app, lá no topo (“Centro de Estudos do Rascunho”), por 1 segundo.</p>
+      <p className="nota-lateral"><strong>Se esquecer:</strong> em Ajustes › Sobre o app, toque 5 vezes seguidas em “Versão do app”.</p>
     </div>
   );
 }
@@ -770,13 +791,14 @@ function Canais() {
 /** Cartão do Início: o que fazer hoje pelas suas relações. */
 export function HojeRelacoes() {
   const travado = useTravado();
+  const escondidas = useEscondidas();
   const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
   useEffect(() => {
     let vivo = true;
     carregarPessoas().then((p) => vivo && setPessoas(p)).catch(() => vivo && setPessoas([]));
     return () => { vivo = false; };
   }, []);
-  if (!pessoas) return null;
+  if (!pessoas || escondidas) return null;
   if (travado) {
     return (
       <section className="painel painel-faixa hoje-relacoes" aria-labelledby="hoje-rel">

@@ -3,6 +3,7 @@ import { LocalNotifications } from '@capacitor/local-notifications';
 import { carregarPessoas } from './db';
 import { lerAjustesAvisos, planejarAvisos, type AjustesAvisos } from './avisos';
 import { noAndroid } from './nativo';
+import { relacoesEscondidas } from './esconder';
 import type { Pessoa } from './relacoes';
 
 const CANAL = 'relacoes';
@@ -28,7 +29,7 @@ export function reagendarAvisos(pessoas?: Pessoa[], ajustes: AjustesAvisos = ler
       const pend = await LocalNotifications.getPending();
       const nossos = pend.notifications.filter((n) => n.id >= 1000 && n.id < 2000);
       if (nossos.length) await LocalNotifications.cancel({ notifications: nossos.map((n) => ({ id: n.id })) });
-      if (!ajustes.ligado || !(await permissaoAvisos())) return;
+      if (!ajustes.ligado || relacoesEscondidas() || !(await permissaoAvisos())) return;
       await LocalNotifications.createChannel({
         id: CANAL, name: 'Relações', description: 'Bom horário para falar e lembretes de perguntar',
         importance: 3, visibility: 0,

@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'react';
 import { noAndroid } from '../dados/nativo';
+import { abrirRelacoes, contadorDeToques } from '../dados/esconder';
+
+// Caminho de volta para Relações escondidas: 5 toques no título.
+const cincoToques = contadorDeToques(5, abrirRelacoes);
 
 const REPO = 'carvalhocaim-collab/murilo';
 /** Número da versão, posto pela geração do APK. Zero fora dela. */
@@ -27,7 +31,7 @@ export function VersaoAndroid() {
   if (!android) return null;
   return (
     <section className="painel">
-      <h2 className="sobretitulo">Versão do app</h2>
+      <h2 className="sobretitulo" onClick={cincoToques}>Versão do app</h2>
       {nova && nova > ESTA ? (
         <>
           {FIXA ? (
