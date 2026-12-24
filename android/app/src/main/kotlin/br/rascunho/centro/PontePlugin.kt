@@ -38,7 +38,9 @@ class PontePlugin : Plugin() {
         } catch (e: IOException) {
             return call.reject("Não foi possível preparar o print.", e)
         }
-        val abriu = tentar(envio) ||
+        // No modo anônimo o Claude abre sem a pergunta (já copiada): você liga o chat anônimo e cola.
+        val anonimo = call.getBoolean("anonimo", false) == true
+        val abriu = (!anonimo && tentar(envio)) ||
             tentar(context.packageManager.getLaunchIntentForPackage(CLAUDE)) ||
             tentar(Intent(Intent.ACTION_VIEW, Uri.parse("https://claude.ai/new")))
         if (!abriu) return call.reject("Não foi possível abrir o Claude.")

@@ -82,9 +82,17 @@ export function entregarResposta(texto: string): string | null {
   return problema;
 }
 
-/** Copia a pergunta e abre o Claude com ela. */
-export async function abrirNoClaude(p: PedidoAoClaude) {
-  if (noAndroid()) return void (await ponte.abrir({ texto: p.texto, imagem: p.imagem?.dados, esperar: p.volta !== 'nada' }));
+const CHAVE_ANONIMO = 'ponte-anonimo';
+/** Preferência: abrir o Claude pronto para um chat anônimo (que não fica no histórico). */
+export const querAnonimo = () => { try { return localStorage.getItem(CHAVE_ANONIMO) === '1'; } catch { return false; } };
+export const guardarAnonimo = (v: boolean) => { try { localStorage.setItem(CHAVE_ANONIMO, v ? '1' : '0'); } catch { /* sem armazenamento */ } };
+
+/**
+ * Copia a pergunta e abre o Claude com ela. No modo anônimo, o Claude abre sem a pergunta:
+ * não há link documentado que abra um chat anônimo, então você toca no fantasma e cola.
+ */
+export async function abrirNoClaude(p: PedidoAoClaude, anonimo = false) {
+  if (noAndroid()) return void (await ponte.abrir({ texto: p.texto, imagem: p.imagem?.dados, esperar: p.volta !== 'nada', anonimo: anonimo && !p.imagem }));
   // A janela abre antes da cópia terminar: depois de uma espera, o navegador a bloquearia.
   const copia = navigator.clipboard.writeText(p.texto);
   window.open('https://claude.ai/new', '_blank', 'noopener');

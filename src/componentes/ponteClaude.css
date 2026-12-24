@@ -10,3 +10,4 @@
 .ponte-fim { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; }
 .ponte-fim .link-botao { min-height: 44px; }
 @media (max-width: 600px) { .ponte { margin-bottom: 12px; } }
+.ponte-anonimo { margin-top: 0.5rem; }
