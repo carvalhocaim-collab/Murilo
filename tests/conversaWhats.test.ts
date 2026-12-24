@@ -110,7 +110,7 @@ describe('seu jeito na conversa', () => {
   });
   it('as dicas começam pelo que mais pesa', () => {
     const d = dicasConexao(lerMeuJeito(msgs, 'Caio', 'Bia')!, 'Bia');
-    expect(d[0].titulo).toMatch(/textão|conta muito/i);
+    expect(d[0].titulo).toMatch(/contam muito/i);
     expect(d.length).toBeLessThanOrEqual(4);
     expect(d.some((x) => /Puxe conversa/.test(x.titulo))).toBe(true);
   });
