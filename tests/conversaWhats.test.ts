@@ -119,3 +119,28 @@ describe('seu jeito na conversa', () => {
     expect(resumo.meu?.minhas).toBe(28);
   });
 });
+
+describe('cuidados na amostra e no seu jeito', () => {
+  it('a amostra deixa de fora números longos, endereços e links', () => {
+    const base = { quem: 'Bia', em: new Date() };
+    const a = amostraRecente([
+      { ...base, texto: 'minha chave é 123.456.789-00 tá' },
+      { ...base, texto: 'fica na Rua das Flores, 10, perto do metrô' },
+      { ...base, texto: 'olha isso https://exemplo.com muito bom' },
+      { ...base, texto: 'hoje eu fui no teatro e amei a peça' },
+    ]);
+    expect(a.map((m) => m.texto)).toEqual(['hoje eu fui no teatro e amei a peça']);
+  });
+  it('tira avisos como <Video note omitted> e conta chamadas só com o nome', () => {
+    const linhas = ['01/05/2026 9:00 da manhã - Caio: <Video note omitted>'];
+    for (let i = 0; i < 12; i++) {
+      linhas.push(`0${1 + (i % 9)}/05/2026 9:0${i % 10} da manhã - Caio: ${i % 2 ? 'BIAAA' : 'Bia?'}`);
+      linhas.push(`0${1 + (i % 9)}/05/2026 9:1${i % 10} da manhã - Bia: oi, fala que eu to aqui`);
+    }
+    const msgs = analisarConversa(linhas.join('\n'));
+    expect(msgs.some((m) => m.texto.includes('omitted'))).toBe(false);
+    const j = lerMeuJeito(msgs, 'Caio', 'Bia')!;
+    expect(j.soNome).toBe(12);
+    expect(dicasConexao(j, 'Bia')[0].titulo).toMatch(/assunto junto/);
+  });
+});

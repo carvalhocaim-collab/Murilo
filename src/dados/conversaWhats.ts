@@ -64,7 +64,7 @@ export async function lerArquivoConversa(f: File): Promise<string> {
 // Android em português também escreve "5:25 da tarde", "12:38 da madrugada".
 const LINHA = /^\u200e?\s*\[?(\d{1,2})\/(\d{1,2})\/(\d{2,4}),?\s+(\d{1,2}):(\d{2})(?::\d{2})?\s*(?:(?:da|de)\s+(madrugada|manh[ãa]|tarde|noite)|([ap])\.?\s?m\.?)?\]?\s*(?:-\s*)?([^:]{1,60}?):\s?(.*)$/i;
 const LINHA_SISTEMA = /^\u200e?\s*\[?\d{1,2}\/\d{1,2}\/\d{2,4},?\s+\d{1,2}:\d{2}/;
-const IGNORAR = /^\u200e?\s*(?:<?\s*(?:m[íi]dia oculta|media omitted|arquivo de m[íi]dia oculto)\s*>?|mensagem apagada|esta mensagem foi apagada|voc[êe] apagou esta mensagem|this message was deleted|null|.*\(arquivo anexado\)|imagem ocultada|figurinha omitida|v[íi]deo omitido|[áa]udio ocultado|sticker omitted|image omitted|audio omitted|video omitted|<esta mensagem foi editada>)\s*$/i;
+const IGNORAR = /^\u200e?\s*(?:<[^<>]{3,40}(?:omitted|oculta|ocultad[oa]|omitid[oa])>|<?\s*(?:m[íi]dia oculta|media omitted|arquivo de m[íi]dia oculto)\s*>?|mensagem apagada|esta mensagem foi apagada|voc[êe] apagou esta mensagem|this message was deleted|null|.*\(arquivo anexado\)|imagem ocultada|figurinha omitida|v[íi]deo omitido|[áa]udio ocultado|sticker omitted|image omitted|audio omitted|video omitted|<esta mensagem foi editada>)\s*$/i;
 
 const AUDIO = /^(?:PTT-\S+\.opus \(arquivo anexado\)|<?\s*[áa]udio (?:ocultado|omitido)\s*>?|audio omitted|\S+\.opus \(file attached\))$/i;
 
@@ -128,7 +128,8 @@ export function amostraRecente(msgs: MensagemWhats[], quantas = AMOSTRA_CONVERSA
   const boas = msgs.filter((m) => {
     const t = m.texto.trim();
     const k = sem(t);
-    if (t.length < 12 || t.length > 600 || vistas.has(k) || /https?:\/\//.test(t)) return false;
+    // fora da amostra: links, números longos (chave pix, documento, telefone) e endereços
+    if (t.length < 12 || t.length > 600 || vistas.has(k) || /https?:\/\/|\d[\d.\-\s/]{6,}\d|\b(?:rua|r\.|avenida|av\.|travessa|alameda|estrada)\s+\p{Lu}/iu.test(t)) return false;
     vistas.add(k);
     return true;
   });
@@ -192,6 +193,8 @@ export type MeuJeito = {
   perguntasDela: number;
   /** % das suas respostas que devolvem com uma pergunta quando ela conta algo */
   continuacao: number;
+  /** suas mensagens que são só o nome dela ("Rafa", "RAFAAA"), para chamar e esperar */
+  soNome: number;
 };
 
 export type DicaConexao = { titulo: string; texto: string; exemplo?: string };
@@ -243,10 +246,18 @@ export function lerMeuJeito(msgs: MensagemWhats[], eu: string, ela: string): Meu
     perguntasSemResposta: semResp,
     perguntasDela: pergDela,
     continuacao: pct(devolvi, relatos),
+    soNome: minhas.filter((m) => soONome(m.texto, ela)).length,
   };
 }
 
 const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
+
+/** "Rafa", "RAFAAA", "rafa?" → é só o nome. Compara sem acento e sem letras repetidas. */
+function soONome(texto: string, nome: string): boolean {
+  const limpa = (t: string) => sem(t).replace(/[^a-z]/g, '').replace(/(.)\1+/g, '$1');
+  const n = limpa(nome.split(/\s+/)[0]);
+  return n.length >= 2 && limpa(texto) === n && texto.trim().length <= nome.length + 8;
+}
 
 /** Até 4 dicas, das mais úteis para as menos, a partir do que foi contado. Sempre com o seu jeito, sem frases para decorar. */
 export function dicasConexao(j: MeuJeito, nome: string): DicaConexao[] {
@@ -256,6 +267,12 @@ export function dicasConexao(j: MeuJeito, nome: string): DicaConexao[] {
     titulo: 'Quando contam muito, responda com mais',
     texto: `Em ${j.curtasParaLongas} de ${j.longasDela} vezes que ${nome} mandou um textão, a resposta foi só algo curtinho (“kkk”, “nossa”, “sério”). Para quem contou, isso pode soar como desinteresse, mesmo sem ser. Pegue um detalhe do que foi dito e comente ou pergunte sobre ele.`,
     exemplo: 'Em vez de “nossa kkk”: “nossa, e aí? ela falou isso na sua cara mesmo?”',
+  });
+  if (j.soNome >= 5 && j.soNome / j.minhas >= 0.05) d.push({
+    peso: Math.min(1, j.soNome / j.minhas * 4) + 0.2,
+    titulo: 'Mande o assunto junto com o nome',
+    texto: `${j.soNome} mensagens suas foram só “${nome}”, para chamar e depois falar. Quem recebe fica esperando sem saber o assunto, e às vezes imagina algo ruim. Escreva tudo numa mensagem só: o nome, o assunto e, se for pergunta, a pergunta.`,
+    exemplo: `Em vez de “${nome}” e depois “queria te perguntar”: “${nome}, bora jogar hoje às 20h?”`,
   });
   if (j.continuacao < 35 && j.longasDela >= 3) d.push({
     peso: (35 - j.continuacao) / 35 + 0.3,
