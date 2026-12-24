@@ -74,6 +74,8 @@ export type Pessoa = {
   circulo?: Circulo;
   /** como a pessoa escreve: exemplos guardados, leitura da IA e pistas */
   jeito?: JeitoFalar;
+  /** você mandou mensagem e está sem resposta: desde quando, e se já mandou uma mensagem leve */
+  aguardando?: { desde: Date; leveEm?: Date };
   criadaEm: Date;
   atualizadaEm: Date;
 };

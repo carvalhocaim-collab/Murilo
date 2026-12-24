@@ -27,7 +27,13 @@ export type LeituraIA = {
   em: Date;
 };
 
-export type JeitoFalar = { exemplos: Exemplo[]; leitura?: LeituraIA; pistas?: PistaJeito[] };
+export type JeitoFalar = {
+  exemplos: Exemplo[];
+  leitura?: LeituraIA;
+  pistas?: PistaJeito[];
+  /** resumo da conversa inteira do WhatsApp, lida no aparelho (o texto da conversa não fica guardado) */
+  conversa?: { remetente: string; mensagens: number; audios?: number; primeira?: Date; ultima?: Date; importadaEm: Date; estilo: Estilo | null; /** como você escreve com a pessoa (contado no aparelho) */ meu?: import('./conversaWhats').MeuJeito | null };
+};
 
 export const MAX_EXEMPLOS = 40;
 
@@ -192,7 +198,7 @@ export function adicionarExemplo(j: JeitoFalar | undefined, texto: string, fonte
 }
 
 const sem = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-const LINHA_WHATS = /^\s*(?:\[[^\]]{4,30}\]\s*|\d{1,2}\/\d{1,2}\/\d{2,4},?\s+\d{1,2}:\d{2}(?::\d{2})?\s*-\s*)?([^:\n]{1,40}?):\s+(.*)$/;
+const LINHA_WHATS = /^\s*(?:\[[^\]]{4,30}\]\s*|\d{1,2}\/\d{1,2}\/\d{2,4},?\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s*(?:da|de)\s+(?:madrugada|manh[ãa]|tarde|noite)|\s*[ap]\.?\s?m\.?)?\s*-\s*)?([^:\n]{1,40}?):\s+(.*)$/i;
 
 /**
  * Separa o que foi colado em mensagens da pessoa. Numa conversa copiada ou exportada do WhatsApp,

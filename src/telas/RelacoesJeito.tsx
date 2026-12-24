@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { tipoDoArquivo, transcrever } from '../dados/anexo';
+import { analisarConversa, dicasConexao, importarConversa, lerArquivoConversa, palpiteRemetente, remetentes, type MensagemWhats, type Remetente } from '../dados/conversaWhats';
 import { erroIA, useIA } from '../dados/ia';
 import {
   adicionarExemplo, descreverEstilo, separarMensagens, juntarPistas, lerEstilo, lerLeitura, pistaParaRetrato, promptLeitura, type FonteExemplo, type PistaJeito,
@@ -23,9 +24,11 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
   const [ocupado, setOcupado] = useState('');
   const [erro, setErro] = useState('');
   const arquivo = useRef<HTMLInputElement>(null);
+  const arquivoConversa = useRef<HTMLInputElement>(null);
+  const [conversa, setConversa] = useState<{ msgs: MensagemWhats[]; rs: Remetente[]; escolha: string } | null>(null);
   const j = p.jeito;
   const exemplos = j?.exemplos ?? [];
-  const estilo = lerEstilo(exemplos);
+  const estilo = j?.conversa?.estilo ?? lerEstilo(exemplos);
   const frases = estilo ? descreverEstilo(estilo) : [];
   const sugeridas = (j?.pistas ?? []).filter((x) => x.estado === 'sugerida');
   const confirmadas = (j?.pistas ?? []).filter((x) => x.estado === 'confirmada');
@@ -67,6 +70,32 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
       setOcupado('');
       if (arquivo.current) arquivo.current.value = '';
     }
+  }
+
+  async function abrirConversa(f: File) {
+    setErro('');
+    setOcupado('Lendo a conversa no seu celular…');
+    try {
+      const msgs = analisarConversa(await lerArquivoConversa(f));
+      const rs = remetentes(msgs);
+      if (!rs.length) throw new Error('Não reconheci esse arquivo como uma conversa exportada do WhatsApp.');
+      setConversa({ msgs, rs, escolha: palpiteRemetente(rs, p.nome) ?? '' });
+    } catch (e) {
+      setErro(e instanceof Error ? e.message : 'Não foi possível abrir a conversa.');
+    } finally {
+      setOcupado('');
+      if (arquivoConversa.current) arquivoConversa.current.value = '';
+    }
+  }
+
+  async function guardarConversa() {
+    if (!conversa?.escolha) return;
+    const outros = conversa.rs.filter((r) => r.nome !== conversa.escolha);
+    const { resumo, exemplos: amostra } = importarConversa(conversa.msgs, conversa.escolha, novoId, new Date(), outros.length === 1 ? outros[0].nome : undefined);
+    const manuais = exemplos.filter((e) => e.fonte !== 'texto' || !amostra.some((a) => a.texto === e.texto)).slice(-10);
+    await salvar({ ...p, jeito: { ...(j ?? { exemplos: [] }), exemplos: [...amostra, ...manuais], conversa: resumo } });
+    setConversa(null);
+    tocar('acerto');
   }
 
   async function lerComIA() {
@@ -151,6 +180,54 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
       )}
       {confirmadas.length > 0 && <p className="nota-lateral">{confirmadas.length} {confirmadas.length === 1 ? 'pista confirmada foi' : 'pistas confirmadas foram'} para o Retrato.</p>}
 
+      {j?.conversa?.meu && (
+        <div className="meu-jeito">
+          <h3 className="titulo-pequeno">Seu jeito com {nome}: mensagens de mais conexão</h3>
+          <p className="nota-lateral">
+            Contado na conversa: você começou {j.conversa.meu.iniciativa}% das conversas, {j.conversa.meu.perguntas}% das suas mensagens têm pergunta e elas têm umas {Math.round(j.conversa.meu.minhasPalavras)} palavras (as de {nome}, {Math.round(j.conversa.meu.delaPalavras)}).
+          </p>
+          <ul>
+            {dicasConexao(j.conversa.meu, nome).map((d) => (
+              <li key={d.titulo}><strong>{d.titulo}.</strong> {d.texto}{d.exemplo && <span className="caminho-exemplo"> {d.exemplo}</span>}</li>
+            ))}
+          </ul>
+          <p className="nota-lateral">São tendências, não regras: use do seu jeito. Conexão vem de prestar atenção no que a pessoa conta e responder com interesse, não de frases prontas.</p>
+        </div>
+      )}
+
+      <div className="importar-conversa">
+        <h3 className="titulo-pequeno">Conversa inteira do WhatsApp</h3>
+        {j?.conversa && !conversa && (
+          <p className="nota-lateral">
+            Lida em {new Date(j.conversa.importadaEm).toLocaleDateString('pt-BR')}: {j.conversa.mensagens.toLocaleString('pt-BR')} mensagens de {nome}{j.conversa.audios ? ` e ${j.conversa.audios} áudios` : ''}
+            {j.conversa.primeira && j.conversa.ultima ? `, de ${new Date(j.conversa.primeira).toLocaleDateString('pt-BR')} a ${new Date(j.conversa.ultima).toLocaleDateString('pt-BR')}` : ''}. O estilo acima vem dela, com mais peso no que é recente.{j.conversa.audios ? ' Os áudios não vêm escritos no arquivo: para o app ler um áudio, use “Trazer áudio” aqui embaixo.' : ''}
+          </p>
+        )}
+        {!conversa ? (
+          <>
+            <p className="nota-lateral">No WhatsApp: abra a conversa, toque em ⋮, depois em Mais, depois em Exportar conversa, e escolha Sem mídia (com mídia também funciona, só demora mais). Salve o arquivo e escolha aqui. A conversa é lida no celular e o texto inteiro não fica guardado: ficam o estilo e 30 mensagens de exemplo.</p>
+            <label className="botao-secundario">
+              {j?.conversa ? 'Importar a conversa de novo' : 'Importar conversa do WhatsApp'}
+              <input ref={arquivoConversa} type="file" className="escondido" disabled={!!ocupado} accept=".txt,.zip,text/plain,application/zip" onChange={(e) => e.target.files?.[0] && abrirConversa(e.target.files[0])} />
+            </label>
+          </>
+        ) : (
+          <fieldset className="escolha-remetente">
+            <legend className="rotulo">Quem é {nome} nesta conversa?</legend>
+            {conversa.rs.slice(0, 8).map((r) => (
+              <label key={r.nome} className="linha-check">
+                <input type="radio" name={`rem-${p.id}`} checked={conversa.escolha === r.nome} onChange={() => setConversa({ ...conversa, escolha: r.nome })} />
+                {r.nome} <span className="nota-lateral">· {r.mensagens.toLocaleString('pt-BR')} mensagens</span>
+              </label>
+            ))}
+            <div className="acoes">
+              <button type="button" className="botao" disabled={!conversa.escolha} onClick={guardarConversa}>Ler as mensagens de {nome}</button>
+              <button type="button" className="link-botao" onClick={() => setConversa(null)}>Cancelar</button>
+            </div>
+          </fieldset>
+        )}
+      </div>
+
       <label className="rotulo" htmlFor={`jeito-${p.id}`}>Colar mensagens de {nome}</label>
       <textarea id={`jeito-${p.id}`} rows={3} value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Cole uma ou várias mensagens, ou um pedaço da conversa do WhatsApp." />
       <label className="linha-check">
@@ -165,6 +242,7 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
         </label>
         {ia && <button type="button" className="botao-secundario" disabled={exemplos.length < 3 || !!ocupado} onClick={lerComIA}>{exemplos.length < 3 ? 'Guarde 3 mensagens para a IA ler' : j?.leitura ? `Ler de novo ${ia.deFora ? 'no Claude' : 'com a IA'}` : ia.deFora ? 'Ler no Claude' : 'Ler com a IA'}</button>}
       </div>
+      {ia && exemplos.length >= 3 && <p className="nota-lateral">Para a IA vão só as últimas {Math.min(30, exemplos.length)} mensagens de exemplo, sem CPF, telefone e e-mail. O resto da conversa não sai do celular.</p>}
       {ocupado && <p className="coruja-pensando" role="status">{ocupado}</p>}
       {erro && <p className="nota-lateral" role="alert">{erro}</p>}
       <p className="nota-lateral">Também dá para guardar direto de <a href={`#/responder/${p.id}`}>Responder com a Coruja</a>, com texto, print ou áudio.</p>

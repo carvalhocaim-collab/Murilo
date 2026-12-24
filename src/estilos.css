@@ -1940,3 +1940,21 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .exemplos-jeito li { display: flex; align-items: flex-start; gap: 8px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--borda); }
 .exemplos-jeito li > span:first-child { flex: 1; white-space: pre-wrap; }
 .guardar-jeito { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 12px 0; padding: 10px 12px; border-radius: 10px; background: var(--superficie-2); }
+
+/* Caminho da relação */
+.painel.caminho-rel { display: grid; gap: 1rem; padding: clamp(18px, 3vw, 28px); }
+.caminho-nivel { display: grid; gap: 0.35rem; }
+.caminho-barra { height: 10px; background: var(--pedra); display: block; border-radius: 5px; overflow: hidden; }
+.caminho-barra > span { display: block; height: 100%; background: var(--azul); transition: width 0.4s; }
+.caminho-passo { display: grid; gap: 0.2rem; text-align: left; background: none; border: 1px dashed var(--azul); border-radius: 8px; padding: 0.6rem 0.75rem; font: inherit; color: inherit; cursor: pointer; }
+.caminho-dia { border-left: 4px solid var(--terracota); padding-left: 0.75rem; }
+.caminho-dia p, .caminho-silencio p { margin: 0.25rem 0 0; }
+.caminho-espaco { border-left-color: var(--azul); }
+.caminho-silencio { display: grid; gap: 0.4rem; border-top: 1px solid var(--pedra); padding-top: 0.75rem; }
+.caminho-silencio > .link-botao { justify-self: start; }
+.caminho-exemplo { font-style: italic; }
+.importar-conversa { display: grid; gap: 0.5rem; margin: 1rem 0; padding-top: 0.75rem; border-top: 1px solid var(--pedra); }
+.importar-conversa > .botao-secundario { justify-self: start; }
+.escolha-remetente { border: 1px solid var(--pedra); border-radius: 8px; padding: 0.6rem 0.75rem; display: grid; gap: 0.35rem; }
+.meu-jeito { display: grid; gap: 0.4rem; margin-top: 1rem; padding: 0.75rem; border-left: 4px solid var(--azul); background: var(--superficie); }
+.meu-jeito ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; }

@@ -17,6 +17,7 @@ import { Conselheiro, GuiaVinculo } from './RelacoesIA';
 import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
 import { JeitoDeFalar } from './RelacoesJeito';
+import { CaminhoRelacao } from './RelacoesCaminho';
 import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
@@ -913,6 +914,7 @@ export function PessoaTela({ id }: { id?: string }) {
       </header>
       <Meandro className="meandro-ficha" />
       {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
+      <CaminhoRelacao p={p} salvar={salvar} irPara={trocarAba} />
       <nav className="abas-ficha" role="tablist" aria-label="Partes da ficha">
         {ABAS.map((a) => (
           <button key={a.id} type="button" role="tab" aria-selected={aba === a.id} className={`aba${aba === a.id ? ' ativa' : ''}`} onClick={() => trocarAba(a.id)}>
