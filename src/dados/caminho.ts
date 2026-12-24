@@ -3,6 +3,7 @@
 // Nada aqui adivinha o motivo de um silêncio: o app só ajuda a não insistir e a respeitar o espaço.
 
 import { programasNovos } from './aproximar';
+import { comArtigo, lembretesDeHoje, perguntaSobre } from './lembrar';
 import { diasAte, diasDesde, ultimaConversa, type Pessoa } from './relacoes';
 import { ITENS_RETRATO } from './retrato';
 import { tipoDe } from './vinculos';
@@ -94,7 +95,45 @@ export function conselhoSilencio(p: Pessoa, agora = new Date()): Silencio | null
 // Sugestão do dia: além da conversa
 // ---------------------------------------------------------------------------
 
-export type Sugestao = { tipo: 'conversa' | 'gesto' | 'programa' | 'tempo' | 'espaco' | 'data'; titulo: string; texto: string };
+export type TipoSugestao = 'conversa' | 'gesto' | 'programa' | 'tempo' | 'espaco' | 'data' | 'perguntar';
+export type Sugestao = { tipo: TipoSugestao; titulo: string; texto: string; lembreteId?: string };
+
+/** O que você achou de uma sugestão que fez: aproximou (1), tanto faz (0) ou não funcionou (-1). */
+export type Retorno = { id: string; tipo: TipoSugestao; texto: string; nota: 1 | 0 | -1; em: Date };
+
+const ROTULO_TIPO: Record<TipoSugestao, string> = { conversa: 'Puxar conversa', gesto: 'Gestos', programa: 'Programas', tempo: 'Tempo junto', espaco: 'Dar espaço', data: 'Datas', perguntar: 'Perguntar depois' };
+
+/**
+ * O que funciona com a pessoa, por tipo de sugestão. A média começa neutra (como se houvesse um retorno 0)
+ * para que um único "não funcionou" não apague um tipo inteiro.
+ */
+export function oQueFunciona(p: Pessoa) {
+  const por = new Map<TipoSugestao, { soma: number; n: number }>();
+  for (const r of p.retornos ?? []) {
+    const x = por.get(r.tipo) ?? { soma: 0, n: 0 };
+    por.set(r.tipo, { soma: x.soma + r.nota, n: x.n + 1 });
+  }
+  return [...por.entries()]
+    .map(([tipo, { soma, n }]) => ({ tipo, rotulo: ROTULO_TIPO[tipo], n, media: soma / (n + 1) }))
+    .sort((a, b) => b.media - a.media);
+}
+
+/** Textos marcados como "não funcionou": não voltam. */
+const evitados = (p: Pessoa) => new Set((p.retornos ?? []).filter((r) => r.nota < 0).map((r) => r.texto));
+
+/** Ordena os tipos do dia pelo que funciona: os que aproximam aparecem mais; os que não funcionam, raramente. */
+function ordemAprendida(p: Pessoa, base: TipoSugestao[], k: number): TipoSugestao[] {
+  const media = new Map(oQueFunciona(p).map((x) => [x.tipo, x.media]));
+  const peso = (t: TipoSugestao) => 1 + 2 * (media.get(t) ?? 0); // de -1 a 3
+  const bolsa: TipoSugestao[] = [];
+  for (const t of base) {
+    const w = peso(t);
+    // um tipo que não funciona ainda aparece de vez em quando (1 a cada ~10 dias), para dar outra chance
+    const vezes = w <= 0.2 ? (k % 10 === 0 ? 1 : 0) : Math.round(w * 2);
+    for (let i = 0; i < vezes; i++) bolsa.push(t);
+  }
+  return bolsa.length ? bolsa : base;
+}
 
 const diaDoAno = (d: Date) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
 
@@ -114,6 +153,8 @@ export function sugestaoDoDia(p: Pessoa, hoje = new Date()): Sugestao {
   const nome = p.nome.split(/\s+/)[0];
   const s = conselhoSilencio(p, hoje);
   if (s && (s.fase === 'espaco' || s.fase === 'agora')) return { tipo: 'espaco', titulo: 'Hoje: dar espaço', texto: s.fase === 'espaco' ? `Hoje não mande mensagem para ${nome}. Invista em outra coisa: estudo, outras amizades, você.` : `Você acabou de mandar mensagem. Hoje, deixe ${nome} responder com calma.` };
+  const lembrete = lembretesDeHoje(p, hoje)[0];
+  if (lembrete) return { tipo: 'perguntar', titulo: `Hoje: perguntar sobre ${comArtigo(lembrete.assunto)}`, texto: `${nome} contou: “${lembrete.trecho}”. Pergunte como foi, com o seu jeito. Por exemplo: “${perguntaSobre(lembrete)}”`, lembreteId: lembrete.id };
   for (const d of p.datas) {
     const dias = diasAte(d.dia, hoje);
     if (dias >= 0 && dias <= 7) return { tipo: 'data', titulo: `${d.titulo} ${dias === 0 ? 'é hoje' : `em ${dias} dias`}`, texto: dias === 0 ? `Mande uma mensagem carinhosa para ${nome} hoje.` : `Comece a preparar algo para ${nome}: um presente simples, uma carta, um programa.` };
@@ -123,10 +164,20 @@ export function sugestaoDoDia(p: Pessoa, hoje = new Date()): Sugestao {
   if (s) return { tipo: 'gesto', titulo: 'Hoje: um gesto que não cobra resposta', texto: GESTOS[k % GESTOS.length](nome, fav) };
   const ult = ultimaConversa(p);
   const semConversa = ult ? diasDesde(new Date(ult), hoje) : 99;
-  const ordem: Sugestao['tipo'][] = semConversa >= 5 ? ['conversa', 'gesto', 'programa', 'tempo'] : ['gesto', 'programa', 'tempo', 'conversa'];
-  const tipo = ordem[k % ordem.length];
-  if (tipo === 'conversa') return { tipo, titulo: 'Hoje: puxar conversa', texto: fav ? `Pergunte a ${nome} sobre ${fav}: o que tem de novo, o que tem achado.` : `Faça a ${nome} uma pergunta aberta sobre algo que está vivendo agora.` };
-  if (tipo === 'programa') return { tipo, titulo: 'Hoje: pensar num programa', texto: programasNovos(p, 4)[k % 4] };
-  if (tipo === 'tempo') return { tipo, titulo: 'Hoje: tempo junto', texto: TEMPO[k % TEMPO.length](nome) };
-  return { tipo: 'gesto', titulo: 'Hoje: um gesto', texto: GESTOS[k % GESTOS.length](nome, fav) };
+  const base: TipoSugestao[] = semConversa >= 5 ? ['conversa', 'gesto', 'programa', 'tempo'] : ['gesto', 'programa', 'tempo', 'conversa'];
+  const ordem = ordemAprendida(p, base, k);
+  const fora = evitados(p);
+  const programas = programasNovos(p, 4);
+  const montar = (tipo: TipoSugestao, i: number): Sugestao => {
+    if (tipo === 'conversa') return { tipo, titulo: 'Hoje: puxar conversa', texto: fav ? `Pergunte a ${nome} sobre ${fav}: o que tem de novo, o que tem achado.` : `Faça a ${nome} uma pergunta aberta sobre algo que está vivendo agora.` };
+    if (tipo === 'programa') return { tipo, titulo: 'Hoje: pensar num programa', texto: programas[(k + i) % programas.length] };
+    if (tipo === 'tempo') return { tipo, titulo: 'Hoje: tempo junto', texto: TEMPO[(k + i) % TEMPO.length](nome) };
+    return { tipo: 'gesto', titulo: 'Hoje: um gesto', texto: GESTOS[(k + i) % GESTOS.length](nome, fav) };
+  };
+  // tenta algumas combinações até achar uma que você não marcou como "não funcionou"
+  for (let i = 0; i < 8; i++) {
+    const s = montar(ordem[(k + i) % ordem.length], i);
+    if (s.texto && !fora.has(s.texto)) return s;
+  }
+  return montar(ordem[k % ordem.length], 0);
 }
