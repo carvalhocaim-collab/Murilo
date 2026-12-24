@@ -42,15 +42,28 @@ class MensagensPlugin : Plugin() {
         escopo.launch {
             val arquivo = Recebidos.arquivo(context)
             val r = JSObject()
+            var grande = false
             try {
-                if (arquivo.exists()) r.put("dados", Base64.encodeToString(arquivo.readBytes(), Base64.NO_WRAP))
+                if (arquivo.exists()) {
+                    // arquivo grande (vídeo) não passa pela ponte: o app lê direto dele e depois chama soltarArquivo
+                    grande = arquivo.length() > LIMITE_PONTE
+                    if (grande) r.put("caminho", arquivo.absolutePath)
+                    else r.put("dados", Base64.encodeToString(arquivo.readBytes(), Base64.NO_WRAP))
+                }
                 call.resolve(r)
             } catch (e: Exception) {
+                grande = false
                 call.reject("Não foi possível abrir o arquivo.", e)
             } finally {
-                arquivo.delete()
+                if (!grande) arquivo.delete()
             }
         }
+    }
+
+    @PluginMethod
+    fun soltarArquivo(call: PluginCall) {
+        Recebidos.arquivo(context).delete()
+        call.resolve()
     }
 
     @PluginMethod
@@ -126,5 +139,7 @@ class MensagensPlugin : Plugin() {
     private companion object {
         const val LIMITE_MS = 5 * 60_000L
         val EXTENSOES = setOf("ogg", "mp3", "wav", "flac", "m4a")
+        /** Acima disso, o arquivo vai pelo caminho, não em base64. */
+        const val LIMITE_PONTE = 8L * 1024 * 1024
     }
 }

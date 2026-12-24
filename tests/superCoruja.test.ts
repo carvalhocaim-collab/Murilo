@@ -87,3 +87,22 @@ describe('Assistente', () => {
     expect(ics).toContain('SUMMARY:Ligar\\, pro Rafa');
   });
 });
+
+describe('resposta a foto e vídeo', () => {
+  it('foto: descreve sem comentar aparência e responde ao que a pessoa compartilhou', () => {
+    const p = promptResposta({ remetente: 'Bia', mensagem: '', print: true, midia: 'foto' });
+    expect(p).toMatch(/foto que Bia mandou/);
+    expect(p).toMatch(/Não comente corpo, peso ou aparência/);
+    expect(p).toMatch(/"lido":"o que aparece, em uma frase"/);
+    expect(p).not.toMatch(/balões da direita/);
+  });
+  it('vídeo: avisa que são quatro momentos sem som e usa o que ele contou', () => {
+    const p = promptResposta({ remetente: 'Bia', mensagem: 'ela canta no vídeo', print: true, midia: 'video' });
+    expect(p).toMatch(/quatro momentos, em ordem, de um vídeo/);
+    expect(p).toMatch(/o som não vem junto/);
+    expect(p).toMatch(/o que é dito nele/);
+  });
+  it('print continua igual', () => {
+    expect(promptResposta({ remetente: 'Bia', mensagem: '', print: true })).toMatch(/balões da direita/);
+  });
+});
