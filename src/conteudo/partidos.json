@@ -31,6 +31,7 @@
      "titulo": "Jair Bolsonaro, ex-presidente",
      "texto": "Condenado pelo STF em setembro de 2025 a 27 anos e 3 meses pela tentativa de golpe. A defesa diz que a pena é excessiva e, com a lei nova, pediu a redução para cerca de 22 anos. O pedido ainda não tinha resposta em 19 de dezembro de 2026.",
      "fontes": [
+      "s-golpe",
       "dosimetriafim",
       "bolsodef"
      ]
@@ -40,6 +41,7 @@
      "titulo": "Desvio de emendas no Maranhão e em Sergipe",
      "texto": "Em março de 2026, o STF condenou por corrupção passiva os deputados Josimar Maranhãozinho e Pastor Gil e o ex-deputado João Bosco. Todos foram absolvidos da acusação de organização criminosa.",
      "fontes": [
+      "s-emendas",
       "plemendas"
      ]
     },
@@ -48,6 +50,9 @@
      "titulo": "Carla Zambelli, ex-deputada",
      "texto": "Condenada em 2025 a 10 anos por invasão de sistema da Justiça e a 5 anos e 3 meses por porte ilegal de arma e constrangimento. Perdeu o mandato.",
      "fontes": [
+      "s-zambelli1",
+      "s-zambelli2",
+      "s-zambelli3",
       "stfparl"
      ]
     },
@@ -56,6 +61,8 @@
      "titulo": "Valdemar Costa Neto, presidente do partido",
      "texto": "Condenado no mensalão a 7 anos e 10 meses por corrupção passiva e lavagem. Recebeu indulto em 2016. O partido se chamava PR.",
      "fontes": [
+      "s-valdemar1",
+      "s-valdemar2",
       "stfparl"
      ]
     },
@@ -64,6 +71,7 @@
      "titulo": "Paulo Feijó, ex-deputado",
      "texto": "Condenado em 2017 a 12 anos e 6 meses por corrupção e lavagem, no caso da máfia das ambulâncias. O partido se chamava PR.",
      "fontes": [
+      "s-feijo",
       "stfparl"
      ]
     },
@@ -80,6 +88,8 @@
      "titulo": "Flávio Bolsonaro, senador",
      "texto": "Denunciado em novembro de 2026 por calúnia contra Lula. Também é investigado pelo dinheiro do filme Dark Horse, ligado ao dono do Banco Master. Ele nega irregularidade.",
      "fontes": [
+      "ab-flavio",
+      "ab-darkhorse",
       "pendentes"
      ]
     }
@@ -122,6 +132,9 @@
      "titulo": "Mensalão",
      "texto": "O STF condenou em 2012 dirigentes do partido, como José Dirceu, José Genoino e Delúbio Soares, e o deputado João Paulo Cunha. As penas acabaram depois por indulto ou extinção.",
      "fontes": [
+      "s-dirceu1",
+      "s-dirceu2",
+      "s-genoino",
       "mensalao",
       "stfparl"
      ]
@@ -131,6 +144,8 @@
      "titulo": "Lula, presidente",
      "texto": "Foi condenado e preso na Lava Jato. Em 2021 o STF anulou as condenações, porque Curitiba não era o lugar certo para julgar, e considerou o juiz Sergio Moro parcial no caso do triplex. Sem condenação, vale a presunção de inocência. Mas o STF não julgou se ele cometeu ou não os crimes.",
      "fontes": [
+      "s-lula",
+      "s-moro",
       "lula"
      ]
     },
@@ -139,6 +154,7 @@
      "titulo": "Jaques Wagner, senador",
      "texto": "Investigado no caso do Banco Master por suspeita de benefícios. Ele nega ter agido pelo banco.",
      "fontes": [
+      "ab-wagner",
       "master"
      ]
     }
@@ -182,6 +198,7 @@
      "titulo": "Cássio Taniguchi e Jairo Ataíde, do antigo DEM",
      "texto": "Condenados pelo STF em 2011 e 2012 por crime de responsabilidade. As penas prescreveram.",
      "fontes": [
+      "s-taniguchi",
       "stfparl"
      ]
     },
@@ -190,6 +207,7 @@
      "titulo": "Juscelino Filho, ex-ministro das Comunicações",
      "texto": "Denunciado em 2025 pela Procuradoria-Geral, por suspeita de corrupção com emendas em Vitorino Freire, no Maranhão. O STF ainda não decidiu se abre o processo. Ele nega. Era do União e foi para o PSDB em março de 2026.",
      "fontes": [
+      "ab-juscelino",
       "juscelino",
       "juscpsdb"
      ]
@@ -235,6 +253,7 @@
      "titulo": "Éder Mauro, deputado",
      "texto": "Condenado pelo STF em 2020 a pagar multa por difamação, quando era do PSD.",
      "fontes": [
+      "s-edermauro",
       "stfparl"
      ]
     },
@@ -283,14 +302,19 @@
      "titulo": "Nelson Meurer, ex-deputado",
      "texto": "Foi o primeiro parlamentar condenado pelo STF na Lava Jato, em 2018: 13 anos e 9 meses por corrupção e lavagem.",
      "fontes": [
+      "s-meurer",
       "meurer"
      ]
     },
     {
      "status": "condenacao",
      "titulo": "Paulo Maluf, Pedro Henry e Ivo Cassol",
-     "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013).",
+     "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013). As penas de Maluf foram extintas em 2023, por indulto.",
      "fontes": [
+      "ab-maluf",
+      "s-maluf",
+      "s-henry",
+      "s-cassol",
       "stfparl"
      ]
     },
@@ -299,6 +323,7 @@
      "titulo": "O “quadrilhão do PP”",
      "texto": "A denúncia de organização criminosa contra parlamentares do partido foi rejeitada pelo STF em 2021.",
      "fontes": [
+      "s-ppquad",
       "ppquad"
      ]
     },
@@ -307,6 +332,7 @@
      "titulo": "Ciro Nogueira, presidente do partido",
      "texto": "Alvo de operação da Polícia Federal em maio de 2026, por suspeita de receber vantagens do Banco Master. A defesa nega ilegalidade.",
      "fontes": [
+      "ab-ciro",
       "ciro"
      ]
     }
@@ -357,6 +383,7 @@
      "titulo": "Euclydes Pettersen, ex-deputado",
      "texto": "Denunciado pela Procuradoria-Geral em dezembro de 2026, com outras 19 pessoas, no caso dos descontos ilegais do INSS. Ele nega participação.",
      "fontes": [
+      "ab-pettersen",
       "pettersen"
      ]
     }
@@ -398,8 +425,11 @@
     {
      "status": "condenacao",
      "titulo": "Geddel Vieira Lima, ex-ministro",
-     "texto": "Condenado pelo STF em 2019 a 14 anos, no caso dos R$ 51 milhões guardados num apartamento.",
+     "texto": "Condenado pelo STF em 2019 a 14 anos e 10 meses, no caso dos R$ 51 milhões guardados num apartamento. Em 2021, o STF manteve a condenação por lavagem, mas retirou a de associação criminosa. Está em liberdade condicional desde 2022.",
      "fontes": [
+      "s-geddel1",
+      "s-geddel2",
+      "s-geddel3",
       "geddel"
      ]
     },
@@ -408,6 +438,7 @@
      "titulo": "Natan Donadon, ex-deputado",
      "texto": "Condenado em 2010 a 13 anos por desvio de dinheiro público e quadrilha. Perdeu o mandato em 2014.",
      "fontes": [
+      "s-donadon",
       "stfparl"
      ]
     },
@@ -416,6 +447,8 @@
      "titulo": "Zé Gerardo, Marçal Filho, Asdrúbal Bentes e Celso Jacob",
      "texto": "Os quatro ex-deputados foram condenados pelo STF entre 2010 e 2017, por crimes como compra de votos e falsificação de documento. Só Jacob foi preso. A pena de Marçal Filho prescreveu.",
      "fontes": [
+      "s-asdrubal",
+      "s-jacob",
       "stfparl"
      ]
     },
@@ -430,8 +463,10 @@
     {
      "status": "anulada",
      "titulo": "Eduardo Cunha, ex-presidente da Câmara",
-     "texto": "O STF anulou em 2023 uma condenação dele na Lava Jato.",
+     "texto": "O STF anulou em 2023, por 3 votos a 2, uma condenação de 15 anos e 11 meses na Lava Jato. Para a maioria, o caso era da Justiça Eleitoral, e não de Curitiba.",
      "fontes": [
+      "ab-cunha",
+      "s-cunha",
       "cunha"
      ]
     }
@@ -507,10 +542,11 @@
    "em2026": "Fez parte da coligação de Lula.",
    "casos": [
     {
-     "status": "condenacao",
+     "status": "prescrita",
      "titulo": "Abelardo Camarinha, ex-deputado",
-     "texto": "Condenado pelo STF em 2012 por crime de responsabilidade, com pena alternativa.",
+     "texto": "Condenado pelo STF em 2012 a quatro meses por crime de responsabilidade, quando era prefeito de Marília. O crime já tinha prescrito, e ele não cumpriu a pena.",
      "fontes": [
+      "cf-camarinha",
       "stfparl"
      ]
     }
@@ -555,8 +591,9 @@
     {
      "status": "punicao",
      "titulo": "Glauber Braga, deputado",
-     "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025. Não é uma condenação da Justiça.",
+     "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025, por 318 votos a 141, por expulsar um militante da Casa com empurrões e chutes. Ele disse que reagiu a ofensas contra a mãe. Não é uma condenação da Justiça.",
      "fontes": [
+      "c-glauber",
       "glauber"
      ]
     }
@@ -605,6 +642,8 @@
      "titulo": "Protógenes Queiroz, ex-deputado",
      "texto": "Condenado pelo STF em 2014 por violar segredo da função e por fraude processual.",
      "fontes": [
+      "s-protogenes",
+      "s-protogenes2",
       "stfparl"
      ]
     }
@@ -651,18 +690,22 @@
      ]
     },
     {
-     "status": "absolvicao",
+     "status": "prescrita",
      "titulo": "Marco Tebaldi, ex-deputado",
-     "texto": "Condenado por crime de responsabilidade e absolvido pelo STF em 2015.",
+     "texto": "Condenado pelo STF em 2014 por desvio de dinheiro público, mas a pena já tinha prescrito. Em 2015, foi absolvido em outro processo, sobre uma contratação sem licitação.",
      "fontes": [
+      "s-tebaldi1",
+      "conjur-tebaldi",
       "stfparl"
      ]
     },
     {
      "status": "absolvicao",
      "titulo": "Aécio Neves, presidente do partido",
-     "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público disse que ia recorrer, e não achei o desfecho.",
+     "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público recorreu, e o tribunal manteve a absolvição em 2023, por unanimidade.",
      "fontes": [
+      "trf3-1",
+      "trf3-2",
       "aecio"
      ]
     }
@@ -775,18 +818,22 @@
    "em2026": "Fez parte da coligação de Lula.",
    "casos": [
     {
-     "status": "condenacao",
+     "status": "recurso",
      "titulo": "Acir Gurgacz, ex-senador",
-     "texto": "Condenado pelo STF em 2018 por crime contra o sistema financeiro.",
+     "texto": "Condenado pelo STF em 2018 a 4 anos e 6 meses por crime contra o sistema financeiro. Em agosto de 2026, o ministro Nunes Marques suspendeu a condenação, por dúvida se o STF podia julgar o caso. A decisão ainda dependia da Segunda Turma. Não achei o desfecho.",
      "fontes": [
+      "s-gurgacz1",
+      "s-gurgacz2",
+      "gp-gurgacz",
       "stfparl"
      ]
     },
     {
      "status": "investigacao",
      "titulo": "Weverton Rocha, senador",
-     "texto": "Investigado no caso dos descontos do INSS. Ele diz que não há base para isso.",
+     "texto": "Investigado no caso dos descontos do INSS. A Polícia Federal fez buscas em agosto de 2026, por ordem do STF. Ele diz que a operação é política e que não tem nada a esconder.",
      "fontes": [
+      "ab-weverton",
       "master",
       "cpmi"
      ]
@@ -881,6 +928,8 @@
      "titulo": "Roberto Jefferson, ex-presidente do PTB",
      "texto": "Condenado no mensalão. Em 2024, o STF o condenou de novo, por ataques aos Poderes, calúnia e homofobia. Ele ficou fora da direção do PRD.",
      "fontes": [
+      "s-jefferson",
+      "s-jefferson2",
       "mensalao",
       "jefferson",
       "pprd"
@@ -889,8 +938,13 @@
     {
      "status": "condenacao",
      "titulo": "Daniel Silveira, José Tatico e Nilton Capixaba, do antigo PTB",
-     "texto": "O STF condenou Silveira por ameaças à democracia (2022), Tatico por crimes contra a Previdência (2010) e Capixaba por corrupção (2018).",
+     "texto": "O STF condenou Silveira a 8 anos e 9 meses por ameaças à democracia (2022), e anulou em 2023 o indulto dado por Bolsonaro. Condenou Tatico por crimes contra a Previdência (2010), mas a pena foi extinta em 2013. Condenou Capixaba por corrupção (2018).",
      "fontes": [
+      "s-silveira1",
+      "s-silveira2",
+      "s-tatico1",
+      "s-tatico2",
+      "s-capixaba",
       "stfparl"
      ]
     }
@@ -937,8 +991,10 @@
     {
      "status": "absolvicao",
      "titulo": "Paulinho da Força, presidente do partido",
-     "texto": "Condenado por uma turma do STF em 2020 e absolvido pelo plenário em 2023.",
+     "texto": "Condenado por uma turma do STF em 2020 a 10 anos e 2 meses, por suposto desvio de dinheiro do BNDES. O plenário reverteu em 2023, por 6 votos a 3, por falta de provas.",
      "fontes": [
+      "s-paulinho",
+      "ab-paulinho",
       "stfparl"
      ]
     },
@@ -947,6 +1003,7 @@
      "titulo": "Eurípedes Júnior, ex-presidente do partido",
      "texto": "Virou réu em 2024, acusado de desviar R$ 36 milhões de dinheiro público do antigo PROS, que se juntou ao Solidariedade. Não achei o desfecho.",
      "fontes": [
+      "ab-euripedes",
       "euripedes"
      ]
     }
@@ -1804,6 +1861,1203 @@
    "depois": "O Senado aprovou em outubro de 2026, e a mudança começou a valer em 15 de dezembro: dois dias de folga e 42 horas por semana, até chegar a 40."
   }
  ],
+ "votacoesSenado": [
+  {
+   "nome": "Arcabouço fiscal",
+   "oque": "Criar uma regra nova para limitar o crescimento dos gastos do governo, no lugar do teto de gastos.",
+   "sim": "Dá uma regra que dá para cumprir: controla a dívida sem congelar saúde e educação.",
+   "nao": "Para uns, é frouxa e deixa a dívida crescer. Para outros, ainda corta o que os mais pobres precisam.",
+   "id": "senado-arcabouco",
+   "data": "21 de junho de 2023",
+   "total": [
+    57,
+    17
+   ],
+   "votos": {
+    "uniao": [
+     8,
+     0
+    ],
+    "mdb": [
+     11,
+     0
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     13,
+     0
+    ],
+    "pt": [
+     7,
+     0
+    ],
+    "pl": [
+     1,
+     10
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "pdt": [
+     3,
+     0
+    ],
+    "pp": [
+     1,
+     5
+    ],
+    "republicanos": [
+     3,
+     1
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     2,
+     0
+    ],
+    "rede": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-arcabouco"
+   ]
+  },
+  {
+   "nome": "Marco temporal",
+   "oque": "Dizer que os indígenas só têm direito às terras que ocupavam em 5 de outubro de 1988.",
+   "sim": "Dá segurança a quem comprou e produz na terra, e põe um fim nas disputas.",
+   "nao": "Pune povos que foram expulsos antes de 1988 e contraria a Constituição.",
+   "id": "senado-marco-temporal",
+   "data": "27 de setembro de 2023",
+   "total": [
+    43,
+    21
+   ],
+   "votos": {
+    "uniao": [
+     8,
+     0
+    ],
+    "mdb": [
+     3,
+     4
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pt": [
+     0,
+     7
+    ],
+    "podemos": [
+     7,
+     0
+    ],
+    "pdt": [
+     1,
+     2
+    ],
+    "pp": [
+     5,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "psd": [
+     4,
+     5
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "pl": [
+     7,
+     1
+    ],
+    "psdb": [
+     1,
+     0
+    ],
+    "rede": [
+     0,
+     1
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-marco"
+   ]
+  },
+  {
+   "nome": "Reforma tributária (1º turno)",
+   "oque": "Trocar vários impostos sobre o consumo por impostos mais simples e iguais no país todo.",
+   "sim": "Simplifica, reduz disputas na Justiça e ajuda a economia a crescer.",
+   "nao": "Pode aumentar o imposto de alguns setores e tirar poder de estados e cidades.",
+   "id": "senado-tributaria",
+   "data": "8 de novembro de 2023",
+   "total": [
+    53,
+    24
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     1
+    ],
+    "mdb": [
+     11,
+     0
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     13,
+     0
+    ],
+    "pl": [
+     1,
+     10
+    ],
+    "pt": [
+     8,
+     0
+    ],
+    "podemos": [
+     4,
+     3
+    ],
+    "pp": [
+     2,
+     4
+    ],
+    "republicanos": [
+     0,
+     4
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     1,
+     1
+    ],
+    "pdt": [
+     2,
+     0
+    ],
+    "rede": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-trib"
+   ]
+  },
+  {
+   "id": "senado-stf",
+   "data": "22 de novembro de 2023",
+   "nome": "Limitar decisões individuais no STF",
+   "oque": "Proibir que um ministro sozinho suspenda uma lei aprovada pelo Congresso.",
+   "sim": "Uma lei votada por centenas de eleitos não deve cair pela decisão de uma pessoa só.",
+   "nao": "Há casos urgentes em que esperar o tribunal todo causa um dano que não se desfaz.",
+   "depois": "A proposta seguiu para a Câmara. A Comissão de Justiça aprovou em 2024, e em dezembro de 2026 ela ainda esperava uma comissão especial.",
+   "total": [
+    52,
+    18
+   ],
+   "votos": {
+    "uniao": [
+     7,
+     0
+    ],
+    "mdb": [
+     4,
+     3
+    ],
+    "psd": [
+     7,
+     4
+    ],
+    "pl": [
+     11,
+     1
+    ],
+    "pt": [
+     1,
+     7
+    ],
+    "podemos": [
+     7,
+     0
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     3,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "psdb": [
+     2,
+     0
+    ],
+    "pdt": [
+     1,
+     1
+    ],
+    "rede": [
+     0,
+     1
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-stf",
+    "sen-stf",
+    "cam-stf"
+   ]
+  },
+  {
+   "id": "senado-drogas",
+   "data": "16 de abril de 2024",
+   "nome": "PEC das Drogas",
+   "oque": "Escrever na Constituição que ter droga é crime em qualquer quantidade, separando o usuário do traficante.",
+   "sim": "Dá uma regra clara e evita que a Justiça libere o porte.",
+   "nao": "Trata como caso de polícia o que é de saúde e pode prender mais gente pobre como traficante.",
+   "depois": "A Comissão de Justiça da Câmara aprovou em 2024, e em dezembro de 2026 a proposta ainda esperava uma comissão especial.",
+   "total": [
+    53,
+    9
+   ],
+   "votos": {
+    "mdb": [
+     5,
+     3
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     10,
+     0
+    ],
+    "pt": [
+     0,
+     6
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "uniao": [
+     6,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "pl": [
+     11,
+     0
+    ],
+    "pdt": [
+     1,
+     0
+    ],
+    "podemos": [
+     4,
+     0
+    ],
+    "psdb": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-drogas",
+    "sen-drogas",
+    "ab-drogas"
+   ]
+  },
+  {
+   "id": "senado-ambiental",
+   "data": "21 de maio de 2025",
+   "nome": "Licenciamento ambiental",
+   "oque": "Criar uma lei geral, mais simples, para autorizar obras que afetam o meio ambiente.",
+   "sim": "Acaba com a demora e a confusão de regras que travam obras necessárias.",
+   "nao": "Afrouxa o controle e aumenta o risco de desastres e de dano a povos tradicionais.",
+   "depois": "Lula vetou partes, e o Congresso derrubou 52 itens do veto em novembro de 2025. A lei vale desde fevereiro de 2026, com ações no STF ainda sem julgamento no começo de dezembro.",
+   "total": [
+    54,
+    13
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     0
+    ],
+    "pdt": [
+     1,
+     2
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "pl": [
+     12,
+     0
+    ],
+    "pt": [
+     0,
+     8
+    ],
+    "podemos": [
+     4,
+     0
+    ],
+    "psb": [
+     1,
+     1
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "mdb": [
+     7,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "psdb": [
+     3,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-ambiental",
+    "sen-ambiental",
+    "ab-ambiental",
+    "stf-ambiental"
+   ]
+  },
+  {
+   "id": "senado-deputados",
+   "data": "25 de junho de 2025",
+   "nome": "Mais vagas de deputado",
+   "oque": "Aumentar a Câmara de 513 para 531 deputados.",
+   "sim": "Acompanha o crescimento da população sem tirar vaga de nenhum estado.",
+   "nao": "Cria mais gasto. Bastava redistribuir as 513 vagas entre os estados.",
+   "depois": "Lula vetou em julho de 2025, e o STF manteve o número de 513 para a eleição de 2026.",
+   "repare": "Foi a votação mais apertada desta lista, e muitos partidos se dividiram ao meio.",
+   "total": [
+    41,
+    33
+   ],
+   "votos": {
+    "uniao": [
+     3,
+     4
+    ],
+    "mdb": [
+     8,
+     3
+    ],
+    "pdt": [
+     2,
+     1
+    ],
+    "pl": [
+     6,
+     7
+    ],
+    "pt": [
+     5,
+     4
+    ],
+    "podemos": [
+     2,
+     2
+    ],
+    "psb": [
+     1,
+     0
+    ],
+    "pp": [
+     3,
+     4
+    ],
+    "republicanos": [
+     1,
+     3
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "psdb": [
+     1,
+     2
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-deputados",
+    "sen-deputados",
+    "sen-deputados2"
+   ]
+  },
+  {
+   "id": "senado-ficha",
+   "data": "2 de setembro de 2025",
+   "nome": "Mudança na Ficha Limpa",
+   "oque": "Contar de outro jeito os oito anos em que um político condenado não pode ser candidato, com um limite de 12 anos.",
+   "sim": "Antes, alguns ficavam fora muito mais do que oito anos. A lei passa a ter um prazo certo.",
+   "nao": "Encurta a punição e enfraquece uma lei que nasceu de um abaixo-assinado popular.",
+   "depois": "Lula sancionou em setembro de 2025 com vetos. O STF começou a julgar a mudança em 2026. Não achei o resultado.",
+   "total": [
+    50,
+    24
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     0
+    ],
+    "mdb": [
+     4,
+     8
+    ],
+    "pdt": [
+     2,
+     1
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "pl": [
+     11,
+     1
+    ],
+    "pt": [
+     3,
+     5
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pp": [
+     8,
+     0
+    ],
+    "republicanos": [
+     1,
+     3
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     1,
+     2
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-ficha",
+    "sen-ficha",
+    "ab-ficha"
+   ]
+  },
+  {
+   "nome": "PL da Dosimetria",
+   "oque": "Reduzir as penas de quem foi condenado pelo 8 de Janeiro e pela tentativa de golpe, inclusive Jair Bolsonaro.",
+   "sim": "As penas foram exageradas para muita gente, e reduzir ajuda a pacificar o país.",
+   "nao": "Alivia quem atacou a democracia e incentiva outra tentativa.",
+   "depois": "Lula vetou, o Congresso derrubou o veto em maio de 2026, e em dezembro o STF validou a lei por 8 a 2.",
+   "id": "senado-dosimetria",
+   "data": "17 de dezembro de 2025",
+   "total": [
+    48,
+    25
+   ],
+   "votos": {
+    "republicanos": [
+     5,
+     0
+    ],
+    "mdb": [
+     2,
+     7
+    ],
+    "pdt": [
+     0,
+     2
+    ],
+    "pl": [
+     15,
+     0
+    ],
+    "pt": [
+     0,
+     9
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "pp": [
+     5,
+     1
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "uniao": [
+     4,
+     0
+    ],
+    "psd": [
+     6,
+     5
+    ],
+    "podemos": [
+     2,
+     1
+    ],
+    "psdb": [
+     3,
+     0
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Sem partido",
+     "votos": [
+      1,
+      0
+     ]
+    }
+   ],
+   "fontes": [
+    "v-sen-dosimetria"
+   ]
+  },
+  {
+   "nome": "Fim da escala 6x1 (1º turno)",
+   "oque": "Mudar a Constituição para acabar com a escala de seis dias de trabalho por um de folga.",
+   "sim": "Dá descanso, saúde e tempo com a família a quem trabalha.",
+   "nao": "Encarece a contratação, sobretudo em pequenos negócios, e pode tirar empregos.",
+   "id": "senado-escala-6x1",
+   "data": "14 de outubro de 2026",
+   "total": [
+    75,
+    1
+   ],
+   "votos": {
+    "republicanos": [
+     5,
+     1
+    ],
+    "mdb": [
+     9,
+     0
+    ],
+    "psb": [
+     7,
+     0
+    ],
+    "pl": [
+     12,
+     0
+    ],
+    "pt": [
+     9,
+     0
+    ],
+    "psd": [
+     14,
+     0
+    ],
+    "pp": [
+     7,
+     0
+    ],
+    "psdb": [
+     4,
+     0
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "uniao": [
+     2,
+     0
+    ],
+    "avante": [
+     1,
+     0
+    ],
+    "pdt": [
+     1,
+     0
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Sem partido",
+     "votos": [
+      1,
+      0
+     ]
+    }
+   ],
+   "fontes": [
+    "v-sen-escala",
+    "sen-6x1"
+   ]
+  }
+ ],
+ "doacoes": {
+  "conferido": "2026-12-23",
+  "porPartido": {
+   "agir": {
+    "partido": 0.222,
+    "candidatos": 8.184,
+    "pessoas": 1041,
+    "maiores": [
+     {
+      "nome": "Antonio Marcos do Nascimento",
+      "valor": 0.48
+     },
+     {
+      "nome": "Eudes Lopes Borges",
+      "valor": 0.26
+     },
+     {
+      "nome": "Antonio Carlos Rodrigues Fernandes",
+      "valor": 0.2
+     }
+    ]
+   },
+   "avante": {
+    "partido": 1.083,
+    "candidatos": 17.472,
+    "pessoas": 2681,
+    "maiores": [
+     {
+      "nome": "Jonas Guimaraes",
+      "valor": 0.4
+     },
+     {
+      "nome": "Gabriel Alexandre da Silva Lima",
+      "valor": 0.315
+     },
+     {
+      "nome": "Eduardo Robson Raineri de Almeida",
+      "valor": 0.3
+     }
+    ]
+   },
+   "cidadania": {
+    "partido": 0.044,
+    "candidatos": 1.409,
+    "pessoas": 236,
+    "maiores": []
+   },
+   "dc": {
+    "partido": 0.102,
+    "candidatos": 2.644,
+    "pessoas": 644,
+    "maiores": []
+   },
+   "democrata": {
+    "partido": 0.021,
+    "candidatos": 2.675,
+    "pessoas": 384,
+    "maiores": [
+     {
+      "nome": "Renato Lima Paiva Figueiredo",
+      "valor": 0.274
+     },
+     {
+      "nome": "Rubens Ometto Silveira Mello",
+      "valor": 0.2
+     },
+     {
+      "nome": "Renato Perboni",
+      "valor": 0.2
+     }
+    ]
+   },
+   "mdb": {
+    "partido": 16.763,
+    "candidatos": 84.796,
+    "pessoas": 8748,
+    "maiores": [
+     {
+      "nome": "Fabiano Augusto Martins Silveira",
+      "valor": 2
+     },
+     {
+      "nome": "Jose Ricardo Rezek",
+      "valor": 1.555
+     },
+     {
+      "nome": "Rubens Ometto Silveira Mello",
+      "valor": 1.35
+     }
+    ]
+   },
+   "missao": {
+    "partido": 0.266,
+    "candidatos": 1.792,
+    "pessoas": 2269,
+    "maiores": [
+     {
+      "nome": "Roberto Lombardi de Barros",
+      "valor": 0.15
+     }
+    ]
+   },
+   "mobiliza": {
+    "partido": 0.111,
+    "candidatos": 6.999,
+    "pessoas": 785,
+    "maiores": [
+     {
+      "nome": "Celso Goncalo de Sousa",
+      "valor": 0.317
+     },
+     {
+      "nome": "Rafaela Massouh",
+      "valor": 0.251
+     },
+     {
+      "nome": "Anacleto Rodrigues Aguiar Neto",
+      "valor": 0.179
+     }
+    ]
+   },
+   "novo": {
+    "partido": 0.885,
+    "candidatos": 29.553,
+    "pessoas": 4044,
+    "maiores": [
+     {
+      "nome": "Gustavo Henrique Caputo Bastos",
+      "valor": 1.2
+     },
+     {
+      "nome": "Joao Goncalves Filho",
+      "valor": 0.974
+     },
+     {
+      "nome": "Nizar Karfan",
+      "valor": 0.367
+     }
+    ]
+   },
+   "pcb": {
+    "partido": 0.001,
+    "candidatos": 0.045,
+    "pessoas": 41,
+    "maiores": []
+   },
+   "pcdob": {
+    "partido": 0.945,
+    "candidatos": 5.32,
+    "pessoas": 2232,
+    "maiores": [
+     {
+      "nome": "Patricia Leal Queiroz",
+      "valor": 0.3
+     },
+     {
+      "nome": "Baudilio Biagi Neto",
+      "valor": 0.122
+     },
+     {
+      "nome": "Felipe Bilison Nascimento",
+      "valor": 0.115
+     }
+    ]
+   },
+   "pco": {
+    "partido": 0,
+    "candidatos": 0,
+    "pessoas": 0,
+    "maiores": []
+   },
+   "pdt": {
+    "partido": 2.255,
+    "candidatos": 13.044,
+    "pessoas": 2797,
+    "maiores": [
+     {
+      "nome": "Paulo Roberto Cerf Caneca",
+      "valor": 0.5
+     },
+     {
+      "nome": "Paulo Cesar Mota Santiago",
+      "valor": 0.4
+     },
+     {
+      "nome": "Nayna Arantes Torrecillas",
+      "valor": 0.32
+     }
+    ]
+   },
+   "pl": {
+    "partido": 19.3,
+    "candidatos": 165.01,
+    "pessoas": 12995,
+    "maiores": [
+     {
+      "nome": "Alexandre Grendene Bartelle",
+      "valor": 4
+     },
+     {
+      "nome": "Marcelo Soares Cruz",
+      "valor": 2.425
+     },
+     {
+      "nome": "Carla Rosana de Freitas",
+      "valor": 2.221
+     }
+    ]
+   },
+   "podemos": {
+    "partido": 3.082,
+    "candidatos": 40.779,
+    "pessoas": 5957,
+    "maiores": [
+     {
+      "nome": "Nelson Ramon Aguilera Junior",
+      "valor": 1
+     },
+     {
+      "nome": "Otto Medeiros de Azevedo Junior",
+      "valor": 0.4
+     },
+     {
+      "nome": "Alexandre Augustin",
+      "valor": 0.4
+     }
+    ]
+   },
+   "pp": {
+    "partido": 13.064,
+    "candidatos": 37.44,
+    "pessoas": 4096,
+    "maiores": [
+     {
+      "nome": "Robert Carlos Lyra",
+      "valor": 1.5
+     },
+     {
+      "nome": "Rubens Ometto Silveira Mello",
+      "valor": 1.1
+     },
+     {
+      "nome": "Carlos Seabra Suarez",
+      "valor": 1
+     }
+    ]
+   },
+   "prd": {
+    "partido": 0.339,
+    "candidatos": 11.829,
+    "pessoas": 1426,
+    "maiores": [
+     {
+      "nome": "Alessandro Jose Cesilio",
+      "valor": 0.541
+     },
+     {
+      "nome": "Alexandre Ramos Souza",
+      "valor": 0.32
+     },
+     {
+      "nome": "Ricardo Fernandes de Araujo",
+      "valor": 0.3
+     }
+    ]
+   },
+   "prtb": {
+    "partido": 0,
+    "candidatos": 0.375,
+    "pessoas": 561,
+    "maiores": [
+     {
+      "nome": "Terezinha de Jesus Coelho Rocha",
+      "valor": 0.3
+     }
+    ]
+   },
+   "psb": {
+    "partido": 7.894,
+    "candidatos": 42.001,
+    "pessoas": 4409,
+    "maiores": [
+     {
+      "nome": "Inacio de Barros Melo Neto",
+      "valor": 1.35
+     },
+     {
+      "nome": "Rose Aline Matos Ferreira de Freitas Guimaraes",
+      "valor": 1.1
+     },
+     {
+      "nome": "Igo Proenca Alencar",
+      "valor": 0.7
+     }
+    ]
+   },
+   "psd": {
+    "partido": 60.504,
+    "candidatos": 105.008,
+    "pessoas": 10885,
+    "maiores": [
+     {
+      "nome": "Luciano Franco Barreto",
+      "valor": 3.496
+     },
+     {
+      "nome": "Carlos Eduardo Ferraz de Mattos Barroso",
+      "valor": 2.3
+     },
+     {
+      "nome": "Carlos Roberto Massa",
+      "valor": 2.006
+     }
+    ]
+   },
+   "psdb": {
+    "partido": 15.326,
+    "candidatos": 40.246,
+    "pessoas": 3662,
+    "maiores": [
+     {
+      "nome": "Luis Felipe Belmonte dos Santos",
+      "valor": 1.525
+     },
+     {
+      "nome": "Mario Roberto Candia de Figueiredo",
+      "valor": 1.4
+     },
+     {
+      "nome": "Izabele Antunes de Figueiredo",
+      "valor": 1.307
+     }
+    ]
+   },
+   "psol": {
+    "partido": 0.019,
+    "candidatos": 4.863,
+    "pessoas": 2257,
+    "maiores": [
+     {
+      "nome": "Beatriz Sawaya Botelho Bracher",
+      "valor": 0.39
+     },
+     {
+      "nome": "Gisela Maria Moreau",
+      "valor": 0.15
+     },
+     {
+      "nome": "Daniela Maria Moreau",
+      "valor": 0.105
+     }
+    ]
+   },
+   "pstu": {
+    "partido": 0.008,
+    "candidatos": 0.145,
+    "pessoas": 176,
+    "maiores": []
+   },
+   "pt": {
+    "partido": 3.483,
+    "candidatos": 97.584,
+    "pessoas": 26540,
+    "maiores": [
+     {
+      "nome": "Pedro Grendene Bartelle",
+      "valor": 5.13
+     },
+     {
+      "nome": "Maria Consuelo Saraiva Leao Dias Branco",
+      "valor": 1.68
+     },
+     {
+      "nome": "Walfrido Silvino dos Mares Guia Neto",
+      "valor": 1.031
+     }
+    ]
+   },
+   "pv": {
+    "partido": 0.224,
+    "candidatos": 15.241,
+    "pessoas": 1494,
+    "maiores": [
+     {
+      "nome": "Dalton Roberto Benevides Gadelha",
+      "valor": 1.217
+     },
+     {
+      "nome": "Ivanilton Alves de Oliveira Sobrinho",
+      "valor": 0.26
+     },
+     {
+      "nome": "Rafael Carneiro Monteiro Picciani",
+      "valor": 0.25
+     }
+    ]
+   },
+   "rede": {
+    "partido": 0.03,
+    "candidatos": 2.853,
+    "pessoas": 417,
+    "maiores": [
+     {
+      "nome": "Eunicio Lopes de Oliveira",
+      "valor": 0.315
+     },
+     {
+      "nome": "Beatriz Sawaya Botelho Bracher",
+      "valor": 0.315
+     },
+     {
+      "nome": "Gisela Maria Moreau",
+      "valor": 0.215
+     }
+    ]
+   },
+   "republicanos": {
+    "partido": 12.817,
+    "candidatos": 71.742,
+    "pessoas": 6469,
+    "maiores": [
+     {
+      "nome": "Edivaldo Campelo Pinheiro",
+      "valor": 1.411
+     },
+     {
+      "nome": "Rubens Ometto Silveira Mello",
+      "valor": 1.3
+     },
+     {
+      "nome": "Itamar Locks",
+      "valor": 1
+     }
+    ]
+   },
+   "solidariedade": {
+    "partido": 0.003,
+    "candidatos": 4.77,
+    "pessoas": 1032,
+    "maiores": [
+     {
+      "nome": "Rodrigo Silveira Fernandes",
+      "valor": 0.48
+     },
+     {
+      "nome": "Paulo Crisogono Carvalho de Velloso Vianna",
+      "valor": 0.161
+     },
+     {
+      "nome": "Frederico Andrade dos Santos",
+      "valor": 0.11
+     }
+    ]
+   },
+   "uniao": {
+    "partido": 6.6,
+    "candidatos": 38.113,
+    "pessoas": 5696,
+    "maiores": [
+     {
+      "nome": "Carlos Seabra Suarez",
+      "valor": 1
+     },
+     {
+      "nome": "Maria Silvia Fonseca Ribeiro Carvalho de Moraes",
+      "valor": 0.9
+     },
+     {
+      "nome": "Jose Ricardo Rezek",
+      "valor": 0.9
+     }
+    ]
+   },
+   "up": {
+    "partido": 0.011,
+    "candidatos": 0.281,
+    "pessoas": 994,
+    "maiores": []
+   }
+  },
+  "fontes": [
+   "tse-doacoes"
+  ]
+ },
  "juntos": [
   {
    "titulo": "Isenção do imposto de renda até R$ 5 mil",
@@ -2612,6 +3866,406 @@
    "id": "eleitos",
    "nome": "TSE, dados abertos com todos os eleitos de 2026 (arquivo para baixar)",
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip"
+  },
+  {
+   "id": "s-golpe",
+   "nome": "STF, as penas da tentativa de golpe (2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-penas-de-16-a-27-anos-para-condenados-por-tentativa-de-golpe-de-estado/"
+  },
+  {
+   "id": "s-emendas",
+   "nome": "STF, sete réus condenados por desvio de emendas (2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-sete-reus-por-desvio-de-emendas-parlamentares-destinadas-a-municipio-do-maranhao/"
+  },
+  {
+   "id": "s-zambelli1",
+   "nome": "STF, Zambelli condenada por invasão de sistema (2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/por-unanimidade-stf-condena-deputada-carla-zambelli-e-hacker-walter-delgatti/"
+  },
+  {
+   "id": "s-zambelli2",
+   "nome": "STF, Zambelli condenada por porte de arma (2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/deputada-carla-zambelli-e-condenada-pelo-stf-por-porte-ilegal-de-arma-de-fogo-e-constrangimento-ilegal/"
+  },
+  {
+   "id": "s-zambelli3",
+   "nome": "STF, a perda do mandato de Zambelli (2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-perda-imediata-do-mandato-de-carla-zambelli/"
+  },
+  {
+   "id": "s-valdemar1",
+   "nome": "STF, as penas de Valdemar no mensalão (2012)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/ap-470-stf-fixa-penas-do-deputado-federal-valdemar-costa-neto/"
+  },
+  {
+   "id": "s-valdemar2",
+   "nome": "STF, o indulto a Valdemar (2016)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/ministro-defere-pedido-de-indulto-a-ex-deputado-valdemar-costa-neto/"
+  },
+  {
+   "id": "s-feijo",
+   "nome": "STF, a condenação de Paulo Feijó (2017)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/1a-turma-condena-deputado-paulo-feijo-pr-rj-por-corrupcao-e-lavagem-de-dinheiro/"
+  },
+  {
+   "id": "ab-flavio",
+   "nome": "Agência Brasil, a denúncia contra Flávio Bolsonaro (novembro de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula"
+  },
+  {
+   "id": "ab-darkhorse",
+   "nome": "Agência Brasil, o caso Dark Horse (setembro de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/mendonca-incluiu-flavio-bolsonaro-como-investigado-no-caso-dark-horse"
+  },
+  {
+   "id": "s-dirceu1",
+   "nome": "STF, as penas de José Dirceu (2012)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/ap-470-plenario-fixa-penas-de-jose-dirceu/"
+  },
+  {
+   "id": "s-dirceu2",
+   "nome": "STF, o indulto a José Dirceu (2016)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/indulto-extingue-a-punibilidade-de-jose-dirceu-na-ap-470/"
+  },
+  {
+   "id": "s-genoino",
+   "nome": "STF, as condenações de Genoino e Pedro Henry mantidas (2013)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-stf-mantem-condenacoes-de-jose-genoino-e-pedro-henry/"
+  },
+  {
+   "id": "s-lula",
+   "nome": "STF, a anulação das condenações de Lula (2021)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261&ori=1"
+  },
+  {
+   "id": "s-moro",
+   "nome": "STF, a suspeição de Sergio Moro (2021)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-suspeicao-de-sergio-moro-na-acao-do-triplex-do-guaruja/"
+  },
+  {
+   "id": "ab-wagner",
+   "nome": "Agência Brasil, a apuração sobre Jaques Wagner (junho de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-06/apuracao-da-pf-acusa-jaques-wagner-de-receber-vantagens-senador-nega"
+  },
+  {
+   "id": "s-taniguchi",
+   "nome": "STF, a condenação de Taniguchi e a prescrição",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-deputado-federal-cassio-taniguchi-dem-pr-mas-declara-prescricao-da-pena/"
+  },
+  {
+   "id": "s-edermauro",
+   "nome": "STF, a condenação de Éder Mauro (2020)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=449809&ori=1"
+  },
+  {
+   "id": "s-meurer",
+   "nome": "STF, a condenação de Nelson Meurer (2018)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-condena-deputado-federal-nelson-meurer-por-corrupcao-passiva-e-lavagem-de-dinheiro/"
+  },
+  {
+   "id": "ab-maluf",
+   "nome": "Agência Brasil, o STF extingue a pena de Maluf (2023)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-05/supremo-extingue-pena-do-ex-deputado-paulo-maluf"
+  },
+  {
+   "id": "s-maluf",
+   "nome": "STF, o indulto a Paulo Maluf (2023)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507375&ori=1"
+  },
+  {
+   "id": "s-henry",
+   "nome": "STF, as penas de Pedro Henry no mensalão (2012)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/fixadas-as-penas-do-reu-pedro-henry-por-corrupcao-passiva-e-lavagem/"
+  },
+  {
+   "id": "s-cassol",
+   "nome": "STF, a pena de Ivo Cassol em 4 anos",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-acolhe-embargos-e-fixa-pena-do-senador-ivo-cassol-pp-ro-em-4-anos/"
+  },
+  {
+   "id": "s-ppquad",
+   "nome": "STF, a denúncia contra parlamentares do PP rejeitada (2021)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461507&ori=1"
+  },
+  {
+   "id": "ab-pettersen",
+   "nome": "Agência Brasil, a operação do INSS que alcançou Pettersen (novembro de 2025)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-11/fraudes-no-inss-ex-ministro-de-bolsonaro-e-deputados-sao-alvos-da-pf"
+  },
+  {
+   "id": "ab-juscelino",
+   "nome": "Agência Brasil, a denúncia contra Juscelino Filho (2025)",
+   "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2025-04/pgr-denuncia-ministro-juscelino-filho-por-desvio-em-emenda-parlamentar"
+  },
+  {
+   "id": "ab-ciro",
+   "nome": "Agência Brasil, a operação do caso Master (maio de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/policia-federal-deflagra-5a-fase-da-operacao-compliance-zero"
+  },
+  {
+   "id": "s-geddel1",
+   "nome": "STF, a condenação de Geddel (2019)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=427720&ori=1"
+  },
+  {
+   "id": "s-geddel2",
+   "nome": "STF, Geddel absolvido de associação criminosa (2021)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=471541&ori=1"
+  },
+  {
+   "id": "s-geddel3",
+   "nome": "STF, a liberdade condicional de Geddel (2022)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/fachin-defere-liberdade-condicional-ao-ex-ministro-geddel-vieira-lima/"
+  },
+  {
+   "id": "s-donadon",
+   "nome": "STF, a condenação de Natan Donadon (2010)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/ex-deputado-natan-donadon-e-condenado-pelo-stf-a-13-anos-4-meses-e-10-dias-de-reclusao/"
+  },
+  {
+   "id": "s-asdrubal",
+   "nome": "STF, a condenação de Asdrúbal Bentes",
+   "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-stf-condena-deputado-asdrubal-bentes-por-crime-de-esterilizacao-irregular/"
+  },
+  {
+   "id": "s-jacob",
+   "nome": "STF, a condenação de Celso Jacob mantida",
+   "url": "https://noticias.stf.jus.br/postsnoticias/mantida-condenacao-do-deputado-celso-jacob-pmdb-rj-por-falsificacao-de-documento-publico-e-dispensa-indevida-de-licitacao/"
+  },
+  {
+   "id": "ab-cunha",
+   "nome": "Agência Brasil, o STF anula condenação de Cunha (2023)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-05/supremo-anula-condenacao-de-cunha-na-lava-jato"
+  },
+  {
+   "id": "s-cunha",
+   "nome": "STF, a condenação de Eduardo Cunha anulada (2023)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=508022&ori=1"
+  },
+  {
+   "id": "cf-camarinha",
+   "nome": "Congresso em Foco, a condenação de Abelardo Camarinha (2012)",
+   "url": "https://congressoemfoco.com.br/noticias/stf-condena-deputado-a-quatro-meses-de-prisao"
+  },
+  {
+   "id": "c-glauber",
+   "nome": "Câmara, a suspensão de Glauber Braga (dezembro de 2025)",
+   "url": "https://www.camara.leg.br/noticias/1232055-camara-aprova-suspensao-por-seis-meses-do-mandato-de-glauber-braga"
+  },
+  {
+   "id": "s-tebaldi1",
+   "nome": "STF, a pena prescrita de Marco Tebaldi",
+   "url": "https://noticias.stf.jus.br/postsnoticias/prescrita-pena-do-deputado-marco-tebaldi-por-desvio-de-recursos-publicos/"
+  },
+  {
+   "id": "conjur-tebaldi",
+   "nome": "ConJur, o STF absolve Tebaldi no caso da licitação (2015)",
+   "url": "https://www.conjur.com.br/2015-ago-26/stf-absolve-deputado-tucano-crime-lei-licitacoes//?print=1"
+  },
+  {
+   "id": "trf3-1",
+   "nome": "Justiça Federal de São Paulo, a absolvição de Aécio (2022)",
+   "url": "https://web.trf3.jus.br/noticias-sjsp/Noticiar/ExibirNoticia/227-justica-federal-absolve-deputado-federal-aecio-neves"
+  },
+  {
+   "id": "trf3-2",
+   "nome": "TRF3, a absolvição de Aécio mantida (2023)",
+   "url": "https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/425021-decima-primeira-turma-mantem-sentenca-que-absolveu"
+  },
+  {
+   "id": "s-protogenes",
+   "nome": "STF, a condenação de Protógenes mantida",
+   "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-mantem-condenacao-de-deputado-por-violacao-de-sigilo-em-operacao-policial/"
+  },
+  {
+   "id": "s-protogenes2",
+   "nome": "STF, a condenação de Protógenes se torna definitiva",
+   "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-declara-transito-em-julgado-da-condenacao-imposta-ao-ex-deputado-protogenes-queiroz/"
+  },
+  {
+   "id": "s-gurgacz1",
+   "nome": "STF, a condenação de Acir Gurgacz (2018)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/senador-acir-gurgacz-e-condenado-por-desvio-de-finalidade-na-aplicacao-de-financiamento/"
+  },
+  {
+   "id": "s-gurgacz2",
+   "nome": "STF, os direitos políticos de Gurgacz restabelecidos (2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/relator-restabelece-direitos-politicos-de-ex-senador-acir-gurgacz/"
+  },
+  {
+   "id": "gp-gurgacz",
+   "nome": "Gazeta do Povo, a decisão sobre Gurgacz (agosto de 2026)",
+   "url": "https://www.gazetadopovo.com.br/eleicoes/2026/nunes-marques-libera-ex-senador-para-disputar-eleicao-em-processo-de-revisao-criminal/"
+  },
+  {
+   "id": "ab-weverton",
+   "nome": "Agência Brasil, a operação contra Weverton Rocha (agosto de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-08/pf-investiga-senador-weverton-rocha-por-suspeita-de-desvios-no-inss"
+  },
+  {
+   "id": "s-jefferson",
+   "nome": "STF, a condenação de Roberto Jefferson (2024)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-roberto-jefferson-por-atentar-contra-exercicio-dos-poderes/"
+  },
+  {
+   "id": "s-jefferson2",
+   "nome": "STF, a prisão domiciliar de Jefferson",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-concede-prisao-domiciliar-humanitaria-ao-ex-deputado-federal-roberto-jefferson/"
+  },
+  {
+   "id": "s-silveira1",
+   "nome": "STF, a condenação de Daniel Silveira (2022)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=485660&ori=1"
+  },
+  {
+   "id": "s-silveira2",
+   "nome": "STF, o indulto a Daniel Silveira anulado (2023)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507050&ori=1"
+  },
+  {
+   "id": "s-tatico1",
+   "nome": "STF, a condenação de José Tatico (2010)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-deputado-federal-tatico-por-sonegacao-previdenciaria-e-apropriacao-indebita-de-contribuicoes/"
+  },
+  {
+   "id": "s-tatico2",
+   "nome": "STF, a pena de José Tatico extinta (2013)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-extingue-punibilidade-de-ex-deputado-federal-jose-tatico/"
+  },
+  {
+   "id": "s-capixaba",
+   "nome": "STF, a condenação de Nilton Capixaba (2018)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-condena-deputado-nilton-capixaba-por-envolvimento-na-mafia-dos-sanguessugas/"
+  },
+  {
+   "id": "s-paulinho",
+   "nome": "STF, a condenação de Paulinho da Força (2020)",
+   "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=445007&ori=1"
+  },
+  {
+   "id": "ab-paulinho",
+   "nome": "Agência Brasil, o STF reverte a condenação de Paulinho (2023)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-11/plenario-do-stf-reverte-condenacao-de-ex-deputado-paulinho-da-forca"
+  },
+  {
+   "id": "ab-euripedes",
+   "nome": "Agência Brasil, o caso do antigo PROS (2024)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-08/justica-manda-soltar-suspeito-por-desvio-em-fundos-partidarios"
+  },
+  {
+   "id": "v-sen-arcabouco",
+   "nome": "Senado, voto a voto: PLP 93/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=342138"
+  },
+  {
+   "id": "v-sen-marco",
+   "nome": "Senado, voto a voto: PL 2903/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=359754"
+  },
+  {
+   "id": "v-sen-trib",
+   "nome": "Senado, voto a voto: PEC 45/2019",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=368878"
+  },
+  {
+   "id": "v-sen-stf",
+   "nome": "Senado, voto a voto: PEC 8/2021",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=372367"
+  },
+  {
+   "id": "sen-stf",
+   "nome": "Senado, a PEC das decisões individuais (2023)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2023/11/22/senado-aprova-pec-que-limita-decisoes-individuais-em-tribunais"
+  },
+  {
+   "id": "cam-stf",
+   "nome": "Câmara, a PEC das decisões individuais na Comissão de Justiça (2024)",
+   "url": "https://www.camara.leg.br/noticias/1101762-comissao-de-constituicao-e-justica-aprova-proposta-que-limita-decisao-monocratica-no-stf/"
+  },
+  {
+   "id": "v-sen-drogas",
+   "nome": "Senado, voto a voto: PEC 45/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=394860"
+  },
+  {
+   "id": "sen-drogas",
+   "nome": "Senado, a PEC sobre drogas (2024)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2024/04/16/senado-aprova-pec-sobre-drogas-que-segue-para-a-camara"
+  },
+  {
+   "id": "ab-drogas",
+   "nome": "Agência Brasil, a PEC das Drogas na Câmara (2024)",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-06/ccj-aprova-incluir-na-constituicao-criminalizacao-do-porte-de-drogas"
+  },
+  {
+   "id": "v-sen-ambiental",
+   "nome": "Senado, voto a voto: PL 2159/2021",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=457111"
+  },
+  {
+   "id": "sen-ambiental",
+   "nome": "Senado, a derrubada dos vetos ao licenciamento (2025)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/congresso-derruba-52-itens-de-veto-a-lei-geral-do-licenciamento-ambiental"
+  },
+  {
+   "id": "ab-ambiental",
+   "nome": "Agência Brasil, a lei do licenciamento entra em vigor (2026)",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-02/lei-do-licenciamento-ambiental-entra-em-vigor-com-acoes-no-stf-0"
+  },
+  {
+   "id": "stf-ambiental",
+   "nome": "Brasil em Folhas, o STF adia o julgamento (dezembro de 2026)",
+   "url": "https://brasilemfolhas.com.br/2026/12/stf-adia-julgamento-sobre-constitucionalidade-de-lei-de-licenciamento-ambiental/"
+  },
+  {
+   "id": "v-sen-deputados",
+   "nome": "Senado, voto a voto: PLP 177/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=461404"
+  },
+  {
+   "id": "sen-deputados",
+   "nome": "Senado, a aprovação das 531 vagas (2025)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2025/06/25/senado-aprova-ampliacao-da-camara-para-531-deputados-a-partir-de-2027"
+  },
+  {
+   "id": "sen-deputados2",
+   "nome": "Senado, o STF mantém o número de deputados (2025)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2025/09/30/fux-defere-pedido-de-davi-e-mantem-atual-numero-de-deputados-na-eleicao-de-2026"
+  },
+  {
+   "id": "v-sen-ficha",
+   "nome": "Senado, voto a voto: PLP 192/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=480035"
+  },
+  {
+   "id": "sen-ficha",
+   "nome": "Senado, a Ficha Limpa sancionada com vetos (2025)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2025/09/30/inelegibilidade-alteracao-na-lei-da-ficha-limpa-e-sancionada-com-vetos"
+  },
+  {
+   "id": "ab-ficha",
+   "nome": "Agência Brasil, o STF julga a Ficha Limpa (setembro de 2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/stf-retoma-julgamento-da-lei-da-ficha-limpa-com-voto-de-gilmar-mendes"
+  },
+  {
+   "id": "v-sen-dosimetria",
+   "nome": "Senado, voto a voto: PL 2162/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=526732"
+  },
+  {
+   "id": "v-sen-escala",
+   "nome": "Senado, voto a voto: PEC 221/2019",
+   "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=591267"
+  },
+  {
+   "id": "sen-6x1",
+   "nome": "Senado, a aprovação do fim da escala 6x1 (2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1"
+  },
+  {
+   "id": "tse-doacoes",
+   "nome": "TSE, prestação de contas de partidos e candidatos em 2026",
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026"
   }
  ]
 }

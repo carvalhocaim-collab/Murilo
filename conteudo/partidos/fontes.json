@@ -374,5 +374,325 @@
   "eleitos": {
     "nome": "TSE, dados abertos com todos os eleitos de 2026 (arquivo para baixar)",
     "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip"
+  },
+  "s-golpe": {
+    "nome": "STF, as penas da tentativa de golpe (2025)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-penas-de-16-a-27-anos-para-condenados-por-tentativa-de-golpe-de-estado/"
+  },
+  "s-emendas": {
+    "nome": "STF, sete réus condenados por desvio de emendas (2026)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-sete-reus-por-desvio-de-emendas-parlamentares-destinadas-a-municipio-do-maranhao/"
+  },
+  "s-zambelli1": {
+    "nome": "STF, Zambelli condenada por invasão de sistema (2025)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/por-unanimidade-stf-condena-deputada-carla-zambelli-e-hacker-walter-delgatti/"
+  },
+  "s-zambelli2": {
+    "nome": "STF, Zambelli condenada por porte de arma (2025)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/deputada-carla-zambelli-e-condenada-pelo-stf-por-porte-ilegal-de-arma-de-fogo-e-constrangimento-ilegal/"
+  },
+  "s-zambelli3": {
+    "nome": "STF, a perda do mandato de Zambelli (2025)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-perda-imediata-do-mandato-de-carla-zambelli/"
+  },
+  "s-valdemar1": {
+    "nome": "STF, as penas de Valdemar no mensalão (2012)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/ap-470-stf-fixa-penas-do-deputado-federal-valdemar-costa-neto/"
+  },
+  "s-valdemar2": {
+    "nome": "STF, o indulto a Valdemar (2016)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/ministro-defere-pedido-de-indulto-a-ex-deputado-valdemar-costa-neto/"
+  },
+  "s-feijo": {
+    "nome": "STF, a condenação de Paulo Feijó (2017)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/1a-turma-condena-deputado-paulo-feijo-pr-rj-por-corrupcao-e-lavagem-de-dinheiro/"
+  },
+  "ab-flavio": {
+    "nome": "Agência Brasil, a denúncia contra Flávio Bolsonaro (novembro de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula"
+  },
+  "ab-darkhorse": {
+    "nome": "Agência Brasil, o caso Dark Horse (setembro de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/mendonca-incluiu-flavio-bolsonaro-como-investigado-no-caso-dark-horse"
+  },
+  "s-dirceu1": {
+    "nome": "STF, as penas de José Dirceu (2012)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/ap-470-plenario-fixa-penas-de-jose-dirceu/"
+  },
+  "s-dirceu2": {
+    "nome": "STF, o indulto a José Dirceu (2016)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/indulto-extingue-a-punibilidade-de-jose-dirceu-na-ap-470/"
+  },
+  "s-genoino": {
+    "nome": "STF, as condenações de Genoino e Pedro Henry mantidas (2013)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-stf-mantem-condenacoes-de-jose-genoino-e-pedro-henry/"
+  },
+  "s-lula": {
+    "nome": "STF, a anulação das condenações de Lula (2021)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261&ori=1"
+  },
+  "s-moro": {
+    "nome": "STF, a suspeição de Sergio Moro (2021)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-suspeicao-de-sergio-moro-na-acao-do-triplex-do-guaruja/"
+  },
+  "ab-wagner": {
+    "nome": "Agência Brasil, a apuração sobre Jaques Wagner (junho de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-06/apuracao-da-pf-acusa-jaques-wagner-de-receber-vantagens-senador-nega"
+  },
+  "s-taniguchi": {
+    "nome": "STF, a condenação de Taniguchi e a prescrição",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-deputado-federal-cassio-taniguchi-dem-pr-mas-declara-prescricao-da-pena/"
+  },
+  "s-edermauro": {
+    "nome": "STF, a condenação de Éder Mauro (2020)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=449809&ori=1"
+  },
+  "s-meurer": {
+    "nome": "STF, a condenação de Nelson Meurer (2018)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-condena-deputado-federal-nelson-meurer-por-corrupcao-passiva-e-lavagem-de-dinheiro/"
+  },
+  "ab-maluf": {
+    "nome": "Agência Brasil, o STF extingue a pena de Maluf (2023)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-05/supremo-extingue-pena-do-ex-deputado-paulo-maluf"
+  },
+  "s-maluf": {
+    "nome": "STF, o indulto a Paulo Maluf (2023)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507375&ori=1"
+  },
+  "s-henry": {
+    "nome": "STF, as penas de Pedro Henry no mensalão (2012)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/fixadas-as-penas-do-reu-pedro-henry-por-corrupcao-passiva-e-lavagem/"
+  },
+  "s-cassol": {
+    "nome": "STF, a pena de Ivo Cassol em 4 anos",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-acolhe-embargos-e-fixa-pena-do-senador-ivo-cassol-pp-ro-em-4-anos/"
+  },
+  "s-ppquad": {
+    "nome": "STF, a denúncia contra parlamentares do PP rejeitada (2021)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461507&ori=1"
+  },
+  "ab-pettersen": {
+    "nome": "Agência Brasil, a operação do INSS que alcançou Pettersen (novembro de 2025)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-11/fraudes-no-inss-ex-ministro-de-bolsonaro-e-deputados-sao-alvos-da-pf"
+  },
+  "ab-juscelino": {
+    "nome": "Agência Brasil, a denúncia contra Juscelino Filho (2025)",
+    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2025-04/pgr-denuncia-ministro-juscelino-filho-por-desvio-em-emenda-parlamentar"
+  },
+  "ab-ciro": {
+    "nome": "Agência Brasil, a operação do caso Master (maio de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/policia-federal-deflagra-5a-fase-da-operacao-compliance-zero"
+  },
+  "s-geddel1": {
+    "nome": "STF, a condenação de Geddel (2019)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=427720&ori=1"
+  },
+  "s-geddel2": {
+    "nome": "STF, Geddel absolvido de associação criminosa (2021)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=471541&ori=1"
+  },
+  "s-geddel3": {
+    "nome": "STF, a liberdade condicional de Geddel (2022)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/fachin-defere-liberdade-condicional-ao-ex-ministro-geddel-vieira-lima/"
+  },
+  "s-donadon": {
+    "nome": "STF, a condenação de Natan Donadon (2010)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/ex-deputado-natan-donadon-e-condenado-pelo-stf-a-13-anos-4-meses-e-10-dias-de-reclusao/"
+  },
+  "s-asdrubal": {
+    "nome": "STF, a condenação de Asdrúbal Bentes",
+    "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-stf-condena-deputado-asdrubal-bentes-por-crime-de-esterilizacao-irregular/"
+  },
+  "s-jacob": {
+    "nome": "STF, a condenação de Celso Jacob mantida",
+    "url": "https://noticias.stf.jus.br/postsnoticias/mantida-condenacao-do-deputado-celso-jacob-pmdb-rj-por-falsificacao-de-documento-publico-e-dispensa-indevida-de-licitacao/"
+  },
+  "ab-cunha": {
+    "nome": "Agência Brasil, o STF anula condenação de Cunha (2023)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-05/supremo-anula-condenacao-de-cunha-na-lava-jato"
+  },
+  "s-cunha": {
+    "nome": "STF, a condenação de Eduardo Cunha anulada (2023)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=508022&ori=1"
+  },
+  "cf-camarinha": {
+    "nome": "Congresso em Foco, a condenação de Abelardo Camarinha (2012)",
+    "url": "https://congressoemfoco.com.br/noticias/stf-condena-deputado-a-quatro-meses-de-prisao"
+  },
+  "c-glauber": {
+    "nome": "Câmara, a suspensão de Glauber Braga (dezembro de 2025)",
+    "url": "https://www.camara.leg.br/noticias/1232055-camara-aprova-suspensao-por-seis-meses-do-mandato-de-glauber-braga"
+  },
+  "s-tebaldi1": {
+    "nome": "STF, a pena prescrita de Marco Tebaldi",
+    "url": "https://noticias.stf.jus.br/postsnoticias/prescrita-pena-do-deputado-marco-tebaldi-por-desvio-de-recursos-publicos/"
+  },
+  "conjur-tebaldi": {
+    "nome": "ConJur, o STF absolve Tebaldi no caso da licitação (2015)",
+    "url": "https://www.conjur.com.br/2015-ago-26/stf-absolve-deputado-tucano-crime-lei-licitacoes//?print=1"
+  },
+  "trf3-1": {
+    "nome": "Justiça Federal de São Paulo, a absolvição de Aécio (2022)",
+    "url": "https://web.trf3.jus.br/noticias-sjsp/Noticiar/ExibirNoticia/227-justica-federal-absolve-deputado-federal-aecio-neves"
+  },
+  "trf3-2": {
+    "nome": "TRF3, a absolvição de Aécio mantida (2023)",
+    "url": "https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/425021-decima-primeira-turma-mantem-sentenca-que-absolveu"
+  },
+  "s-protogenes": {
+    "nome": "STF, a condenação de Protógenes mantida",
+    "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-mantem-condenacao-de-deputado-por-violacao-de-sigilo-em-operacao-policial/"
+  },
+  "s-protogenes2": {
+    "nome": "STF, a condenação de Protógenes se torna definitiva",
+    "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-declara-transito-em-julgado-da-condenacao-imposta-ao-ex-deputado-protogenes-queiroz/"
+  },
+  "s-gurgacz1": {
+    "nome": "STF, a condenação de Acir Gurgacz (2018)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/senador-acir-gurgacz-e-condenado-por-desvio-de-finalidade-na-aplicacao-de-financiamento/"
+  },
+  "s-gurgacz2": {
+    "nome": "STF, os direitos políticos de Gurgacz restabelecidos (2026)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/relator-restabelece-direitos-politicos-de-ex-senador-acir-gurgacz/"
+  },
+  "gp-gurgacz": {
+    "nome": "Gazeta do Povo, a decisão sobre Gurgacz (agosto de 2026)",
+    "url": "https://www.gazetadopovo.com.br/eleicoes/2026/nunes-marques-libera-ex-senador-para-disputar-eleicao-em-processo-de-revisao-criminal/"
+  },
+  "ab-weverton": {
+    "nome": "Agência Brasil, a operação contra Weverton Rocha (agosto de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-08/pf-investiga-senador-weverton-rocha-por-suspeita-de-desvios-no-inss"
+  },
+  "s-jefferson": {
+    "nome": "STF, a condenação de Roberto Jefferson (2024)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-roberto-jefferson-por-atentar-contra-exercicio-dos-poderes/"
+  },
+  "s-jefferson2": {
+    "nome": "STF, a prisão domiciliar de Jefferson",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-concede-prisao-domiciliar-humanitaria-ao-ex-deputado-federal-roberto-jefferson/"
+  },
+  "s-silveira1": {
+    "nome": "STF, a condenação de Daniel Silveira (2022)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=485660&ori=1"
+  },
+  "s-silveira2": {
+    "nome": "STF, o indulto a Daniel Silveira anulado (2023)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507050&ori=1"
+  },
+  "s-tatico1": {
+    "nome": "STF, a condenação de José Tatico (2010)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-deputado-federal-tatico-por-sonegacao-previdenciaria-e-apropriacao-indebita-de-contribuicoes/"
+  },
+  "s-tatico2": {
+    "nome": "STF, a pena de José Tatico extinta (2013)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-extingue-punibilidade-de-ex-deputado-federal-jose-tatico/"
+  },
+  "s-capixaba": {
+    "nome": "STF, a condenação de Nilton Capixaba (2018)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-condena-deputado-nilton-capixaba-por-envolvimento-na-mafia-dos-sanguessugas/"
+  },
+  "s-paulinho": {
+    "nome": "STF, a condenação de Paulinho da Força (2020)",
+    "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=445007&ori=1"
+  },
+  "ab-paulinho": {
+    "nome": "Agência Brasil, o STF reverte a condenação de Paulinho (2023)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-11/plenario-do-stf-reverte-condenacao-de-ex-deputado-paulinho-da-forca"
+  },
+  "ab-euripedes": {
+    "nome": "Agência Brasil, o caso do antigo PROS (2024)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-08/justica-manda-soltar-suspeito-por-desvio-em-fundos-partidarios"
+  },
+  "v-sen-arcabouco": {
+    "nome": "Senado, voto a voto: PLP 93/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=342138"
+  },
+  "v-sen-marco": {
+    "nome": "Senado, voto a voto: PL 2903/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=359754"
+  },
+  "v-sen-trib": {
+    "nome": "Senado, voto a voto: PEC 45/2019",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=368878"
+  },
+  "v-sen-stf": {
+    "nome": "Senado, voto a voto: PEC 8/2021",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=372367"
+  },
+  "sen-stf": {
+    "nome": "Senado, a PEC das decisões individuais (2023)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/11/22/senado-aprova-pec-que-limita-decisoes-individuais-em-tribunais"
+  },
+  "cam-stf": {
+    "nome": "Câmara, a PEC das decisões individuais na Comissão de Justiça (2024)",
+    "url": "https://www.camara.leg.br/noticias/1101762-comissao-de-constituicao-e-justica-aprova-proposta-que-limita-decisao-monocratica-no-stf/"
+  },
+  "v-sen-drogas": {
+    "nome": "Senado, voto a voto: PEC 45/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=394860"
+  },
+  "sen-drogas": {
+    "nome": "Senado, a PEC sobre drogas (2024)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/04/16/senado-aprova-pec-sobre-drogas-que-segue-para-a-camara"
+  },
+  "ab-drogas": {
+    "nome": "Agência Brasil, a PEC das Drogas na Câmara (2024)",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-06/ccj-aprova-incluir-na-constituicao-criminalizacao-do-porte-de-drogas"
+  },
+  "v-sen-ambiental": {
+    "nome": "Senado, voto a voto: PL 2159/2021",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=457111"
+  },
+  "sen-ambiental": {
+    "nome": "Senado, a derrubada dos vetos ao licenciamento (2025)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/congresso-derruba-52-itens-de-veto-a-lei-geral-do-licenciamento-ambiental"
+  },
+  "ab-ambiental": {
+    "nome": "Agência Brasil, a lei do licenciamento entra em vigor (2026)",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-02/lei-do-licenciamento-ambiental-entra-em-vigor-com-acoes-no-stf-0"
+  },
+  "stf-ambiental": {
+    "nome": "Brasil em Folhas, o STF adia o julgamento (dezembro de 2026)",
+    "url": "https://brasilemfolhas.com.br/2026/12/stf-adia-julgamento-sobre-constitucionalidade-de-lei-de-licenciamento-ambiental/"
+  },
+  "v-sen-deputados": {
+    "nome": "Senado, voto a voto: PLP 177/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=461404"
+  },
+  "sen-deputados": {
+    "nome": "Senado, a aprovação das 531 vagas (2025)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/25/senado-aprova-ampliacao-da-camara-para-531-deputados-a-partir-de-2027"
+  },
+  "sen-deputados2": {
+    "nome": "Senado, o STF mantém o número de deputados (2025)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/09/30/fux-defere-pedido-de-davi-e-mantem-atual-numero-de-deputados-na-eleicao-de-2026"
+  },
+  "v-sen-ficha": {
+    "nome": "Senado, voto a voto: PLP 192/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=480035"
+  },
+  "sen-ficha": {
+    "nome": "Senado, a Ficha Limpa sancionada com vetos (2025)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/09/30/inelegibilidade-alteracao-na-lei-da-ficha-limpa-e-sancionada-com-vetos"
+  },
+  "ab-ficha": {
+    "nome": "Agência Brasil, o STF julga a Ficha Limpa (setembro de 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/stf-retoma-julgamento-da-lei-da-ficha-limpa-com-voto-de-gilmar-mendes"
+  },
+  "v-sen-dosimetria": {
+    "nome": "Senado, voto a voto: PL 2162/2023",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=526732"
+  },
+  "v-sen-escala": {
+    "nome": "Senado, voto a voto: PEC 221/2019",
+    "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=591267"
+  },
+  "sen-6x1": {
+    "nome": "Senado, a aprovação do fim da escala 6x1 (2026)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1"
+  },
+  "tse-doacoes": {
+    "nome": "TSE, prestação de contas de partidos e candidatos em 2026",
+    "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026"
   }
 }

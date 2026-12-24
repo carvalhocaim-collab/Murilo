@@ -39,8 +39,17 @@ export function coincidencias(respostas: Respostas): { partido: Partido; iguais:
   });
 }
 
-/** 81.66 → "R$ 81,7 milhões". */
-export const milhoes = (n: number) => `R$ ${n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} milhões`;
+/** 81.66 → "81,7" */
+export const umaCasa = (n: number) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+/** 81.66 → "R$ 81,7 milhões"; 0.019 → "R$ 19 mil". */
+export const milhoes = (n: number) => (n < 1 ? `R$ ${Math.round(n * 1000)} mil` : `R$ ${umaCasa(n)} ${n < 1.95 ? 'milhão' : 'milhões'}`);
+
+/** O que pessoas doaram em 2026 ao partido e aos candidatos dele, em milhões. */
+export const totalDoado = (id: string) => {
+  const { partido, candidatos } = dadosDosPartidos.doacoes.porPartido[id];
+  return partido + candidatos;
+};
 
 const REGRAS = `Regras para falar de partidos: use o conteúdo do app que vai junto, e diga a data dele. Não diga em quem votar, nem qual partido é bom, ruim, melhor ou pior, mesmo se a pessoa insistir: explique que o julgamento é dela e ajude com perguntas e critérios. Use a mesma régua para todos: se citar um caso de um partido, lembre que há casos em outros. Separe investigação, denúncia, condenação, anulação e absolvição. Não invente voto, número, frase nem processo; se não souber, diga. Não zombe de eleitores de nenhum lado.`;
 
@@ -50,7 +59,8 @@ const textoDoPartido = (p: Partido) =>
     `Origem: ${p.origem.texto}`,
     `O que diz: ${p.diz.texto}`,
     `Eleição de 2026: ${p.em2026}`,
-    `Votações (sim a não): ${dadosDosPartidos.votacoes.filter((v) => v.votos[p.id]).map((v) => `${v.nome} ${v.votos[p.id].join(' a ')}`).join('; ')}.`,
+    ...([['Câmara', dadosDosPartidos.votacoes], ['Senado', dadosDosPartidos.votacoesSenado]] as const).map(([casa, lista]) => `Votações, ${casa} (sim a não): ${lista.filter((v) => v.votos[p.id]).map((v) => `${v.nome} ${v.votos[p.id].join(' a ')}`).join('; ') || 'nenhuma'}.`),
+    `Doações de pessoas em 2026, ao partido e aos candidatos: ${milhoes(totalDoado(p.id))}.`,
     p.casos.length ? `Casos: ${p.casos.map((c) => `[${SITUACOES[c.status].rotulo}] ${c.titulo}: ${c.texto}`).join(' ')}` : 'Casos: nenhum encontrado no critério do app, o que não prova que não existam.',
     `Para cobrar: ${p.cobrar.texto}`,
     p.agora ? `Agora: ${p.agora.texto}` : '',
@@ -70,6 +80,7 @@ export function contextoPartidos(id?: string): { titulo: string; texto: string }
       `Os partidos do Brasil ${data}.`,
       ...d.partidos.map((p) => `${p.sigla}: ${p.deputados} deputados. ${p.diz.texto}`),
       `Votações: ${d.votacoes.map((v) => `${v.nome} (${v.data}), ${v.total.join(' a ')}. ${v.oque} A favor: ${v.sim} Contra: ${v.nao}`).join('\n')}`,
+      `Votações no Senado: ${d.votacoesSenado.map((v) => `${v.nome} (${v.data}), ${v.total.join(' a ')}.`).join(' ')}`,
       `Regras: ${[...d.comoFunciona, ...d.dinheiro].map((x) => `${x.nome}: ${x.texto}`).join('\n')}`,
       `Polarização: ${[...d.polarizacao.ideia.texto, ...d.polarizacao.leituras.map((x) => `${x.nome}. ${x.texto} Limite: ${x.limite}`), ...d.polarizacao.historia.map((x) => `${x.titulo}. ${x.texto} Parecido: ${x.parecido} Diferente: ${x.diferente}`)].join('\n')}`,
       REGRAS,

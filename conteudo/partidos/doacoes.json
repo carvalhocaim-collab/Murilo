@@ -1,0 +1,484 @@
+{
+ "conferido": "2026-12-23",
+ "porPartido": {
+  "agir": {
+   "partido": 0.222,
+   "candidatos": 8.184,
+   "pessoas": 1041,
+   "maiores": [
+    {
+     "nome": "Antonio Marcos do Nascimento",
+     "valor": 0.48
+    },
+    {
+     "nome": "Eudes Lopes Borges",
+     "valor": 0.26
+    },
+    {
+     "nome": "Antonio Carlos Rodrigues Fernandes",
+     "valor": 0.2
+    }
+   ]
+  },
+  "avante": {
+   "partido": 1.083,
+   "candidatos": 17.472,
+   "pessoas": 2681,
+   "maiores": [
+    {
+     "nome": "Jonas Guimaraes",
+     "valor": 0.4
+    },
+    {
+     "nome": "Gabriel Alexandre da Silva Lima",
+     "valor": 0.315
+    },
+    {
+     "nome": "Eduardo Robson Raineri de Almeida",
+     "valor": 0.3
+    }
+   ]
+  },
+  "cidadania": {
+   "partido": 0.044,
+   "candidatos": 1.409,
+   "pessoas": 236,
+   "maiores": []
+  },
+  "dc": {
+   "partido": 0.102,
+   "candidatos": 2.644,
+   "pessoas": 644,
+   "maiores": []
+  },
+  "democrata": {
+   "partido": 0.021,
+   "candidatos": 2.675,
+   "pessoas": 384,
+   "maiores": [
+    {
+     "nome": "Renato Lima Paiva Figueiredo",
+     "valor": 0.274
+    },
+    {
+     "nome": "Rubens Ometto Silveira Mello",
+     "valor": 0.2
+    },
+    {
+     "nome": "Renato Perboni",
+     "valor": 0.2
+    }
+   ]
+  },
+  "mdb": {
+   "partido": 16.763,
+   "candidatos": 84.796,
+   "pessoas": 8748,
+   "maiores": [
+    {
+     "nome": "Fabiano Augusto Martins Silveira",
+     "valor": 2.0
+    },
+    {
+     "nome": "Jose Ricardo Rezek",
+     "valor": 1.555
+    },
+    {
+     "nome": "Rubens Ometto Silveira Mello",
+     "valor": 1.35
+    }
+   ]
+  },
+  "missao": {
+   "partido": 0.266,
+   "candidatos": 1.792,
+   "pessoas": 2269,
+   "maiores": [
+    {
+     "nome": "Roberto Lombardi de Barros",
+     "valor": 0.15
+    }
+   ]
+  },
+  "mobiliza": {
+   "partido": 0.111,
+   "candidatos": 6.999,
+   "pessoas": 785,
+   "maiores": [
+    {
+     "nome": "Celso Goncalo de Sousa",
+     "valor": 0.317
+    },
+    {
+     "nome": "Rafaela Massouh",
+     "valor": 0.251
+    },
+    {
+     "nome": "Anacleto Rodrigues Aguiar Neto",
+     "valor": 0.179
+    }
+   ]
+  },
+  "novo": {
+   "partido": 0.885,
+   "candidatos": 29.553,
+   "pessoas": 4044,
+   "maiores": [
+    {
+     "nome": "Gustavo Henrique Caputo Bastos",
+     "valor": 1.2
+    },
+    {
+     "nome": "Joao Goncalves Filho",
+     "valor": 0.974
+    },
+    {
+     "nome": "Nizar Karfan",
+     "valor": 0.367
+    }
+   ]
+  },
+  "pcb": {
+   "partido": 0.001,
+   "candidatos": 0.045,
+   "pessoas": 41,
+   "maiores": []
+  },
+  "pcdob": {
+   "partido": 0.945,
+   "candidatos": 5.32,
+   "pessoas": 2232,
+   "maiores": [
+    {
+     "nome": "Patricia Leal Queiroz",
+     "valor": 0.3
+    },
+    {
+     "nome": "Baudilio Biagi Neto",
+     "valor": 0.122
+    },
+    {
+     "nome": "Felipe Bilison Nascimento",
+     "valor": 0.115
+    }
+   ]
+  },
+  "pco": {
+   "partido": 0.0,
+   "candidatos": 0.0,
+   "pessoas": 0,
+   "maiores": []
+  },
+  "pdt": {
+   "partido": 2.255,
+   "candidatos": 13.044,
+   "pessoas": 2797,
+   "maiores": [
+    {
+     "nome": "Paulo Roberto Cerf Caneca",
+     "valor": 0.5
+    },
+    {
+     "nome": "Paulo Cesar Mota Santiago",
+     "valor": 0.4
+    },
+    {
+     "nome": "Nayna Arantes Torrecillas",
+     "valor": 0.32
+    }
+   ]
+  },
+  "pl": {
+   "partido": 19.3,
+   "candidatos": 165.01,
+   "pessoas": 12995,
+   "maiores": [
+    {
+     "nome": "Alexandre Grendene Bartelle",
+     "valor": 4.0
+    },
+    {
+     "nome": "Marcelo Soares Cruz",
+     "valor": 2.425
+    },
+    {
+     "nome": "Carla Rosana de Freitas",
+     "valor": 2.221
+    }
+   ]
+  },
+  "podemos": {
+   "partido": 3.082,
+   "candidatos": 40.779,
+   "pessoas": 5957,
+   "maiores": [
+    {
+     "nome": "Nelson Ramon Aguilera Junior",
+     "valor": 1.0
+    },
+    {
+     "nome": "Otto Medeiros de Azevedo Junior",
+     "valor": 0.4
+    },
+    {
+     "nome": "Alexandre Augustin",
+     "valor": 0.4
+    }
+   ]
+  },
+  "pp": {
+   "partido": 13.064,
+   "candidatos": 37.44,
+   "pessoas": 4096,
+   "maiores": [
+    {
+     "nome": "Robert Carlos Lyra",
+     "valor": 1.5
+    },
+    {
+     "nome": "Rubens Ometto Silveira Mello",
+     "valor": 1.1
+    },
+    {
+     "nome": "Carlos Seabra Suarez",
+     "valor": 1.0
+    }
+   ]
+  },
+  "prd": {
+   "partido": 0.339,
+   "candidatos": 11.829,
+   "pessoas": 1426,
+   "maiores": [
+    {
+     "nome": "Alessandro Jose Cesilio",
+     "valor": 0.541
+    },
+    {
+     "nome": "Alexandre Ramos Souza",
+     "valor": 0.32
+    },
+    {
+     "nome": "Ricardo Fernandes de Araujo",
+     "valor": 0.3
+    }
+   ]
+  },
+  "prtb": {
+   "partido": 0.0,
+   "candidatos": 0.375,
+   "pessoas": 561,
+   "maiores": [
+    {
+     "nome": "Terezinha de Jesus Coelho Rocha",
+     "valor": 0.3
+    }
+   ]
+  },
+  "psb": {
+   "partido": 7.894,
+   "candidatos": 42.001,
+   "pessoas": 4409,
+   "maiores": [
+    {
+     "nome": "Inacio de Barros Melo Neto",
+     "valor": 1.35
+    },
+    {
+     "nome": "Rose Aline Matos Ferreira de Freitas Guimaraes",
+     "valor": 1.1
+    },
+    {
+     "nome": "Igo Proenca Alencar",
+     "valor": 0.7
+    }
+   ]
+  },
+  "psd": {
+   "partido": 60.504,
+   "candidatos": 105.008,
+   "pessoas": 10885,
+   "maiores": [
+    {
+     "nome": "Luciano Franco Barreto",
+     "valor": 3.496
+    },
+    {
+     "nome": "Carlos Eduardo Ferraz de Mattos Barroso",
+     "valor": 2.3
+    },
+    {
+     "nome": "Carlos Roberto Massa",
+     "valor": 2.006
+    }
+   ]
+  },
+  "psdb": {
+   "partido": 15.326,
+   "candidatos": 40.246,
+   "pessoas": 3662,
+   "maiores": [
+    {
+     "nome": "Luis Felipe Belmonte dos Santos",
+     "valor": 1.525
+    },
+    {
+     "nome": "Mario Roberto Candia de Figueiredo",
+     "valor": 1.4
+    },
+    {
+     "nome": "Izabele Antunes de Figueiredo",
+     "valor": 1.307
+    }
+   ]
+  },
+  "psol": {
+   "partido": 0.019,
+   "candidatos": 4.863,
+   "pessoas": 2257,
+   "maiores": [
+    {
+     "nome": "Beatriz Sawaya Botelho Bracher",
+     "valor": 0.39
+    },
+    {
+     "nome": "Gisela Maria Moreau",
+     "valor": 0.15
+    },
+    {
+     "nome": "Daniela Maria Moreau",
+     "valor": 0.105
+    }
+   ]
+  },
+  "pstu": {
+   "partido": 0.008,
+   "candidatos": 0.145,
+   "pessoas": 176,
+   "maiores": []
+  },
+  "pt": {
+   "partido": 3.483,
+   "candidatos": 97.584,
+   "pessoas": 26540,
+   "maiores": [
+    {
+     "nome": "Pedro Grendene Bartelle",
+     "valor": 5.13
+    },
+    {
+     "nome": "Maria Consuelo Saraiva Leao Dias Branco",
+     "valor": 1.68
+    },
+    {
+     "nome": "Walfrido Silvino dos Mares Guia Neto",
+     "valor": 1.031
+    }
+   ]
+  },
+  "pv": {
+   "partido": 0.224,
+   "candidatos": 15.241,
+   "pessoas": 1494,
+   "maiores": [
+    {
+     "nome": "Dalton Roberto Benevides Gadelha",
+     "valor": 1.217
+    },
+    {
+     "nome": "Ivanilton Alves de Oliveira Sobrinho",
+     "valor": 0.26
+    },
+    {
+     "nome": "Rafael Carneiro Monteiro Picciani",
+     "valor": 0.25
+    }
+   ]
+  },
+  "rede": {
+   "partido": 0.03,
+   "candidatos": 2.853,
+   "pessoas": 417,
+   "maiores": [
+    {
+     "nome": "Eunicio Lopes de Oliveira",
+     "valor": 0.315
+    },
+    {
+     "nome": "Beatriz Sawaya Botelho Bracher",
+     "valor": 0.315
+    },
+    {
+     "nome": "Gisela Maria Moreau",
+     "valor": 0.215
+    }
+   ]
+  },
+  "republicanos": {
+   "partido": 12.817,
+   "candidatos": 71.742,
+   "pessoas": 6469,
+   "maiores": [
+    {
+     "nome": "Edivaldo Campelo Pinheiro",
+     "valor": 1.411
+    },
+    {
+     "nome": "Rubens Ometto Silveira Mello",
+     "valor": 1.3
+    },
+    {
+     "nome": "Itamar Locks",
+     "valor": 1.0
+    }
+   ]
+  },
+  "solidariedade": {
+   "partido": 0.003,
+   "candidatos": 4.77,
+   "pessoas": 1032,
+   "maiores": [
+    {
+     "nome": "Rodrigo Silveira Fernandes",
+     "valor": 0.48
+    },
+    {
+     "nome": "Paulo Crisogono Carvalho de Velloso Vianna",
+     "valor": 0.161
+    },
+    {
+     "nome": "Frederico Andrade dos Santos",
+     "valor": 0.11
+    }
+   ]
+  },
+  "uniao": {
+   "partido": 6.6,
+   "candidatos": 38.113,
+   "pessoas": 5696,
+   "maiores": [
+    {
+     "nome": "Carlos Seabra Suarez",
+     "valor": 1.0
+    },
+    {
+     "nome": "Maria Silvia Fonseca Ribeiro Carvalho de Moraes",
+     "valor": 0.9
+    },
+    {
+     "nome": "Jose Ricardo Rezek",
+     "valor": 0.9
+    }
+   ]
+  },
+  "up": {
+   "partido": 0.011,
+   "candidatos": 0.281,
+   "pessoas": 994,
+   "maiores": []
+  }
+ },
+ "fontes": [
+  "tse-doacoes"
+ ]
+}
