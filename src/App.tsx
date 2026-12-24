@@ -329,12 +329,20 @@ export function App() {
       </a>
       <header className="topo">
         <div className="topo-linha">
-          <a href="#/" className="marca" {...segurarParaAbrir}>
+          {/* não é um <a>: no Android, segurar um link abre o menu de link e atrapalha o "segurar para abrir" */}
+          <span
+            role="link"
+            tabIndex={0}
+            className="marca"
+            {...segurarParaAbrir}
+            onClick={(e) => { segurarParaAbrir.onClick(e); if (!e.defaultPrevented) location.hash = '#/'; }}
+            onKeyDown={(e) => { if (e.key === 'Enter') location.hash = '#/'; }}
+          >
             <Coruja />
             <span>
               Centro de Estudos <span className="marca-destaque">do Rascunho</span>
             </span>
-          </a>
+          </span>
           <nav aria-label="Menu principal" className="menu-topo">
             {itens
               .filter((i) => i.principal || i.computador)
