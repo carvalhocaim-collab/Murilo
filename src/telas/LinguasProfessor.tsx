@@ -12,7 +12,7 @@ import {
   aulaDoDia, conferir, diarioDe, errosDaCorrecao, errosDoCaderno, errosDoDiario, etapaAtual, feitoHoje, frasesDe, lerAvaliacaoMissao,
   lerCorrecaoDiario, licaoDeHoje, licaoFeita, licoesDe, melhorPorMissao, missaoPorId, missoesDe, montarConversaMissao, montarExercicios,
   palavrasDe, pedidoAvaliacaoMissao, pedidoCorrecaoDiario, pronunciaDe, resultadosMissoes, resultadosPronuncia,
-  resumoInput, registrosInput, separarCorrecao, sessaoDoDia, situacaoEtapas, testesNivel, ultimoPorTopico,
+  resumoInput, registrosInput, separarCorrecao, sessaoDoDia, situacaoEtapas, testesNivel, ultimoPorTopico, ETAPAS, proximoTeste,
   type AvaliacaoMissao, type CorrecaoDiario, type EntradaDiario, type Erro, type Exercicio, type Licao, type Lingua, type Missao,
   type ResultadoExercicios, type ResultadoMissao,
 } from '../dados/linguas';
@@ -43,16 +43,17 @@ function AvisoSemIA() {
 
 // ---- Aula do dia ----
 
-export function AulaDoDia({ l }: { l: Lingua }) {
+/** Os passos da aula de hoje e a etapa em que você está. */
+export function usePassosAula(l: Lingua) {
   const { estados, escritas, revisoes } = useEstado();
   const agora = new Date();
   const cartoes = [...cartaoPorId.values()].filter((c) => c.id.startsWith(`l.${l.id}.`));
   const s = sessaoDoDia(l.id, estados, cartoes, agora, l.novosPorDia);
   const n = etapaAtual(situacaoEtapas(l.id, estados, escritas, agora));
   const hojeIni = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate()).getTime();
-  const licoes = licoesDe(l.id);
   const deHoje = licaoDeHoje(l.id, estados, escritas, agora);
-  const proximaLicao = deHoje ?? licoes.find((x) => x.etapa <= n && !licaoFeita(x, estados)) ?? licoes.find((x) => !licaoFeita(x, estados));
+  // Só lições da etapa atual ou de antes: quem está no alfabeto do russo não recebe a gramática da etapa 2.
+  const proximaLicao = deHoje ?? licoesDe(l.id).find((x) => x.etapa <= n && !licaoFeita(x, estados));
   const pron = resultadosPronuncia(escritas, l.id);
   const ultimos = ultimoPorTopico(pron);
   const somDeHoje = pron.filter((r) => feitoHoje([r.em], agora)).at(-1);
@@ -74,30 +75,61 @@ export function AulaDoDia({ l }: { l: Lingua }) {
     missaoHoje: feitoHoje(missoes.map((m) => m.em), agora),
     proximaMissao,
   });
+  return { passos, etapa: ETAPAS[l.id].find((e) => e.numero === n)!, totalEtapas: ETAPAS[l.id].length, testes: testesNivel(escritas, l.id) };
+}
+
+/** A aula de hoje num cartão só: um botão, e os passos riscando conforme você faz. */
+export function AulaDoDia({ l }: { l: Lingua }) {
+  const { passos, etapa, totalEtapas, testes } = usePassosAula(l);
   const feitos = passos.filter((p) => p.feito).length;
-  const minutos = passos.reduce((a, p) => a + p.minutos, 0);
+  const minutos = passos.filter((p) => !p.feito).reduce((a, p) => a + p.minutos, 0);
   const proximo = passos.find((p) => !p.feito);
+  const prox = proximoTeste(testes, new Date());
   return (
     <section className="painel painel-faixa aula-do-dia" aria-labelledby="t-aula">
-      <span className="sobretitulo">Aula do dia · cerca de {minutos} min</span>
-      <h2 id="t-aula" className="titulo-secao">{feitos === passos.length ? 'Aula de hoje completa' : `${feitos} de ${passos.length} passos feitos`}</h2>
-      <div className="progresso-etapa" aria-hidden="true"><span style={{ width: `${Math.round((feitos / passos.length) * 100)}%` }} /></div>
-      {proximo && <a className="botao comecar-passo" href={proximo.href}>{feitos ? 'Continuar' : 'Começar'}: {proximo.titulo}</a>}
+      <span className="sobretitulo">Etapa {etapa.numero} de {totalEtapas} · {etapa.nome}</span>
+      <h2 id="t-aula" className="titulo-secao">{proximo ? 'Aula de hoje' : 'Aula de hoje completa'}</h2>
+      <p className="nota-lateral">{proximo ? `${feitos} de ${passos.length} passos feitos · faltam cerca de ${minutos} min` : 'Tudo feito. Amanhã tem mais.'}</p>
+      <div className="progresso-aula" aria-hidden="true"><span style={{ width: `${Math.round((feitos / passos.length) * 100)}%` }} /></div>
+      {proximo && (
+        <a className="botao botao-grande comecar-passo" href={proximo.href}>
+          {feitos ? 'Continuar a aula' : 'Começar a aula de hoje'}
+          <span>{proximo.titulo}: {proximo.texto}</span>
+        </a>
+      )}
       <ol className="plano-dia">
         {passos.map((p) => (
-          <li key={p.id} className={p.feito ? 'feito' : ''}>
+          <li key={p.id} className={p.feito ? 'feito' : p === proximo ? 'agora' : ''}>
             <a href={p.href}>
-              <strong>{p.titulo}</strong> <span className="nota-lateral">{p.minutos} min</span>
-              <span>{p.texto}</span>
-              {p.feito && <span className="etiqueta-hoje">feito hoje</span>}
+              <strong>{p.titulo}</strong>
+              <span className="nota-lateral">{p.feito ? 'feito' : `${p.minutos} min`}</span>
             </a>
           </li>
         ))}
       </ol>
-      <p className="nota-lateral">
-        A ordem segue a pesquisa: primeiro lembrar o que já viu, depois uma coisa nova, ouvir bastante e, no fim, usar a língua. Se o tempo for curto, faça só as revisões.
-      </p>
+      {prox.vencido && (
+        <p className="nota-lateral">
+          {testes.length ? 'Já faz 3 meses do último teste de nível.' : 'Ainda não há teste de nível.'}{' '}
+          <a href={`#/linguas/${l.id}/nivel`}>Fazer o teste (5 min) ›</a>
+        </p>
+      )}
     </section>
+  );
+}
+
+/** Dentro de um passo da aula: mostra em que passo você está e leva ao seguinte. */
+export function BarraDaAula({ l, rota }: { l: Lingua; rota: string }) {
+  const { passos } = usePassosAula(l);
+  const i = passos.findIndex((p) => p.href === rota);
+  if (i < 0) return null;
+  const seguinte = passos.slice(i + 1).find((p) => !p.feito) ?? passos.find((p, j) => j !== i && !p.feito);
+  return (
+    <nav className="barra-aula" aria-label="Aula de hoje">
+      <a href={`#/linguas/${l.id}`}>‹ Aula · passo {i + 1} de {passos.length}</a>
+      {seguinte
+        ? <a className="botao" href={seguinte.href}>Próximo: {seguinte.titulo} ›</a>
+        : <a className="botao" href={`#/linguas/${l.id}`}>Fechar a aula ›</a>}
+    </nav>
   );
 }
 

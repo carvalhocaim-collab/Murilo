@@ -62,7 +62,7 @@ export function Etapas({ l }: { l: Lingua }) {
     <>
       <section className="painel painel-faixa">
         <p>
-          O caminho do zero ao B2 em {sit.length} etapas. Cada etapa diz o que aprender, quanto vocabulário buscar e quando seguir adiante.
+          O caminho do zero ao {ETAPAS[l.id].at(-1)!.nivel.split(' → ').at(-1)} em {sit.length} etapas. Cada etapa diz o que aprender, quanto vocabulário buscar e quando seguir adiante.
           Você está na <strong>etapa {atual}</strong>. Os tempos são estimativas para quem estuda todo dia; o que conta é cumprir os critérios.
         </p>
       </section>
