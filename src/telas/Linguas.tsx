@@ -6,15 +6,15 @@ import { SEM_PERMISSAO } from '../dados/coruja';
 import { erroIA, useIA, type Mensagem } from '../dados/ia';
 import {
   CONSIGO, FRASES_RU, INDICE_FRASE, INDICE_INPUT, INDICE_LEITURA, INDICE_NIVEL, LINGUAS, MARCOS_HORAS, MODULO_LINGUAS, SITUACOES_CONVERSA, TEXTOS, TIPOS_INPUT, TRILHA_VIDEOS,
-  ETAPAS, alfabetoCompleto, etapaAtual, licaoFeita, licoesDe, pronunciaDe, resultadosPronuncia, situacaoEtapas, ultimoPorTopico, buscaYoutube, comecoDaLingua, embutirYoutube, frasesDe, frasesMinhas, idDoYoutube, linguaPorId, mesDeEstudo,
-  minutosPorSemana, montarConversaLingua, nivelEstimado, planoDoDia, proximoTeste, registrarFrasesMinhas, registrosInput, resumoFrases, resumoInput,
-  revisoesHoje, separarCorrecao, sessaoDoDia, testesNivel,
+  ETAPAS, alfabetoCompleto, etapaAtual, situacaoEtapas, buscaYoutube, embutirYoutube, frasesDe, frasesMinhas, idDoYoutube, linguaPorId,
+  minutosPorSemana, montarConversaLingua, nivelEstimado, proximoTeste, registrarFrasesMinhas, registrosInput, resumoFrases, resumoInput,
+  separarCorrecao, sessaoDoDia, testesNivel,
   leituras, textosDe,
   type Entendi, type LeituraFeita, type FraseMinha, type IdLingua, type Lingua, type RegistroInput, type RespostaConsigo, type TesteNivel, type TipoInput,
 } from '../dados/linguas';
 import { NaoEncontrado } from './Modulo';
 import { Etapas, Gramatica, Metodo, Pronuncia, SessaoLingua } from './LinguasCurso';
-import { AulaDoDia, Caderno, Diario, GuardarErrosDaConversa, Missoes } from './LinguasProfessor';
+import { AulaDoDia, BarraDaAula, Caderno, Diario, GuardarErrosDaConversa, Missoes } from './LinguasProfessor';
 import './linguas.css';
 import { TextoIA } from './RelacoesIA';
 
@@ -56,10 +56,8 @@ export function Linguas({ partes }: { partes: string[] }) {
                   : secao === 'erros' ? <Caderno l={l} />
                   : secao === 'missoes' ? <Missoes l={l} id={extra} key={extra ?? 'todas'} />
                   : <NaoEncontrado />;
-  const abas = [
-    ['', 'Hoje'], ['etapas', 'Etapas'], ['frases', 'Frases'], ['gramatica', 'Gramática'], ['pronuncia', 'Pronúncia'], ['missoes', 'Missões'], ['diario', 'Diário'],
-    ['erros', 'Caderno de erros'], ['input', 'Horas de input'], ['conversa', 'Conversa'], ['videos', 'Vídeos'], ['leitura', 'Leitura'], ['nivel', 'Nível'], ['metodo', 'Por que funciona'],
-  ];
+  const grupo = GRUPOS.find((g) => g.secoes.some(([x]) => x === (secao ?? ''))) ?? GRUPOS[0];
+  const rota = `#/linguas/${l.id}${secao ? `/${secao}` : ''}${extra ? `/${extra}` : ''}`;
   return (
     <div className="pagina linguas">
       <a className="voltar" href="#/linguas">‹ Línguas</a>
@@ -67,15 +65,34 @@ export function Linguas({ partes }: { partes: string[] }) {
         <span className="sobretitulo">Línguas</span>
         <h1>{l.nome}</h1>
       </header>
-      <nav className="filtro-areas abas-linguas" aria-label={`Partes de ${l.nome}`} ref={(n) => n?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })}>
-        {abas.map(([s, rotulo]) => (
-          <a key={s} href={`#/linguas/${l.id}${s ? `/${s}` : ''}`} aria-current={(secao ?? '') === s ? 'page' : undefined}>{rotulo}</a>
+      <nav className="abas-linguas" aria-label={`Partes de ${l.nome}`}>
+        {GRUPOS.map((g) => (
+          <a key={g.nome} href={`#/linguas/${l.id}${g.secoes[0][0] ? `/${g.secoes[0][0]}` : ''}`} aria-current={g === grupo ? 'page' : undefined}>{g.nome}</a>
         ))}
       </nav>
+      {grupo !== GRUPOS[0] && (
+        <nav className="filtro-areas subabas-linguas" aria-label={grupo.nome}>
+          {grupo.secoes.map(([x, rotulo]) => (
+            <a key={x} href={`#/linguas/${l.id}/${x}`} aria-current={secao === x ? 'page' : undefined}>{rotulo}</a>
+          ))}
+        </nav>
+      )}
+      {secao && <BarraDaAula l={l} rota={rota} />}
       {conteudo}
+      <p className="nota-lateral rodape-linguas">
+        <a href={`#/linguas/${l.id}/nivel`}>Teste de nível</a> · <a href={`#/linguas/${l.id}/metodo`}>Por que funciona</a>
+      </p>
     </div>
   );
 }
+
+/** As 4 abas de cada língua; dentro de cada uma, as partes dela. */
+const GRUPOS: { nome: string; secoes: [string, string][] }[] = [
+  { nome: 'Hoje', secoes: [['', 'Hoje'], ['nivel', 'Nível'], ['metodo', 'Por que funciona']] },
+  { nome: 'Curso', secoes: [['etapas', 'Etapas'], ['gramatica', 'Lições'], ['pronuncia', 'Pronúncia']] },
+  { nome: 'Praticar', secoes: [['frases', 'Frases'], ['missoes', 'Missões'], ['diario', 'Diário'], ['erros', 'Erros'], ['conversa', 'Conversa']] },
+  { nome: 'Ler e ouvir', secoes: [['leitura', 'Textos'], ['videos', 'Vídeos'], ['input', 'Horas']] },
+];
 
 function VisaoGeral() {
   return (
@@ -112,15 +129,15 @@ function PainelLingua({ l }: { l: Lingua }) {
   const f = resumoFrases(l.id, estados, cartoes);
   const inp = resumoInput(registrosInput(escritas, l.id), agora);
   const testes = testesNivel(escritas, l.id);
-  const mes = mesDeEstudo(comecoDaLingua(l.id, estados, escritas), agora);
-  const { fase } = planoDoDia(l.id, mes);
+  const n = etapaAtual(situacaoEtapas(l.id, estados, escritas, agora));
+  const etapa = ETAPAS[l.id].find((e) => e.numero === n)!;
   const s = sessaoDoDia(l.id, estados, cartoes, agora, l.novosPorDia);
   const ultimo = testes[testes.length - 1];
   return (
     <section className="painel painel-lingua" aria-labelledby={`t-${l.id}`}>
       <span className="sobretitulo">{l.minutosPorDia} por dia</span>
       <h2 id={`t-${l.id}`} className="titulo-secao">{l.nome}</h2>
-      <p className="nota-lateral">{fase}</p>
+      <p className="nota-lateral">Etapa {n} de {ETAPAS[l.id].length}: {etapa.nome} ({etapa.nivel})</p>
       <div className="acoes">
         <a className="botao" href={`#/linguas/${l.id}`}>Estudar {l.nome.toLowerCase()} hoje</a>
         {s.revisar.length + s.novos.length > 0 && <span className="nota-lateral">{s.revisar.length + s.novos.length} frases para hoje</span>}
@@ -128,7 +145,7 @@ function PainelLingua({ l }: { l: Lingua }) {
       <dl className="numeros-lingua">
         <div><dt>Frases firmes</dt><dd>{f.firmes} <span>de {f.total}</span></dd></div>
         <div><dt>Input</dt><dd>{horas(inp.minutos)}</dd></div>
-        <div><dt>Nível</dt><dd>{ultimo ? ultimo.nivel : '—'}</dd></div>
+        <div><dt>Nível</dt><dd>{ultimo ? ultimo.nivel : <a className="link-teste" href={`#/linguas/${l.id}/nivel`}>fazer o teste</a>}</dd></div>
       </dl>
     </section>
   );
@@ -137,72 +154,7 @@ function PainelLingua({ l }: { l: Lingua }) {
 // ---- Hoje: o plano do dia ----
 
 function Hoje({ l }: { l: Lingua }) {
-  const { estados, escritas, revisoes } = useEstado();
-  const cartoes = useCartoesDaLingua(l.id);
-  const agora = new Date();
-  const mes = mesDeEstudo(comecoDaLingua(l.id, estados, escritas), agora);
-  const plano = planoDoDia(l.id, mes);
-  const s = sessaoDoDia(l.id, estados, cartoes, agora, l.novosPorDia);
-  const inp = resumoInput(registrosInput(escritas, l.id), agora);
-  const feitasHoje = revisoesHoje(revisoes, l.id, agora);
-  const prox = proximoTeste(testesNivel(escritas, l.id), agora);
-
-  return (
-    <>
-      <AulaDoDia l={l} />
-      <p className="nota-lateral">
-        {plano.fase}. Hoje: {feitasHoje} {feitasHoje === 1 ? 'cartão revisado' : 'cartões revisados'} e {inp.hoje} min de escuta.
-        {l.id === 'en' && mes >= 3 && ' Nesta fase, some uma conversa de 30 minutos por semana (troca de idiomas ou professor).'}
-      </p>
-      <ProximoPasso l={l} />
-      {prox.vencido && (
-        <section className="painel">
-          <p>
-            {testesNivel(escritas, l.id).length ? 'Já se passaram 3 meses desde o último teste de nível.' : 'Faça o primeiro teste de nível para ter um ponto de partida.'}{' '}
-            <a href={`#/linguas/${l.id}/nivel`}>Fazer o teste de nível ›</a>
-          </p>
-        </section>
-      )}
-      <details className="painel mais-info">
-        <summary>Escolher outro treino</summary>
-        <ul className="grade-atalhos">
-          <li><a href={`#/linguas/${l.id}/frases`}><strong>Frases</strong><span>{s.revisar.length} para revisar, {s.novos.length} novas hoje</span></a></li>
-          <li><a href={`#/linguas/${l.id}/input`}><strong>Horas de input</strong><span>{horas(inp.minutos)} no total{inp.proximo ? `; próximo marco: ${inp.proximo} h` : ''}</span></a></li>
-          <li><a href={`#/linguas/${l.id}/missoes`}><strong>Missões de conversa</strong><span>Uma cena com objetivo, correção e nota no fim</span></a></li>
-          <li><a href={`#/linguas/${l.id}/diario`}><strong>Diário</strong><span>3 a 5 frases por dia, corrigidas pela Coruja</span></a></li>
-          <li><a href={`#/linguas/${l.id}/erros`}><strong>Caderno de erros</strong><span>Seus erros viram cartões de revisão</span></a></li>
-          <li><a href={`#/linguas/${l.id}/conversa`}><strong>Conversa livre</strong><span>Escreva, receba correção e continue</span></a></li>
-          <li><a href={`#/linguas/${l.id}/videos`}><strong>Vídeos por nível</strong><span>Com legenda em {l.nome.toLowerCase()} e botão para guardar frases</span></a></li>
-          <li><a href={`#/linguas/${l.id}/leitura`}><strong>Leitura</strong><span>Textos curtos de filosofia, história e ciências</span></a></li>
-          <li><a href={`#/linguas/${l.id}/nivel`}><strong>Teste de nível</strong><span>{prox.vencido ? 'Pode fazer agora' : `Próximo em ${prox.dias} dias`}</span></a></li>
-        </ul>
-      </details>
-    </>
-  );
-}
-
-/** A etapa em que você está e o próximo passo dela: a lição ou o som que falta. */
-function ProximoPasso({ l }: { l: Lingua }) {
-  const { estados, escritas } = useEstado();
-  const sit = situacaoEtapas(l.id, estados, escritas, new Date());
-  const n = etapaAtual(sit);
-  const e = ETAPAS[l.id].find((x) => x.numero === n)!;
-  const licao = licoesDe(l.id).find((x) => x.etapa <= n && !licaoFeita(x, estados));
-  const feitos = ultimoPorTopico(resultadosPronuncia(escritas, l.id));
-  const som = pronunciaDe(l.id).find((t) => t.etapa <= n && t.pares && (feitos.get(t.id)?.acertos ?? 0) < (feitos.get(t.id)?.total ?? 1) * 0.8);
-  return (
-    <section className="painel">
-      <span className="sobretitulo">Etapa {n} de {ETAPAS[l.id].length} · {e.nivel}</span>
-      <h2 className="titulo-secao">{e.nome}</h2>
-      <p>{e.objetivo}</p>
-      <ul className="grade-atalhos">
-        {licao && <li><a href={`#/linguas/${l.id}/gramatica/${licao.id}`}><strong>Próxima lição</strong><span>{licao.titulo}</span></a></li>}
-        {som && <li><a href={`#/linguas/${l.id}/pronuncia/${som.id}`}><strong>Treinar o som</strong><span>{som.titulo}</span></a></li>}
-        {l.id === 'ru' && n === 1 && <li><a href="#/linguas/ru/pronuncia/tonica"><strong>Sílaba tônica</strong><span>Toque na sílaba forte</span></a></li>}
-        <li><a href={`#/linguas/${l.id}/etapas`}><strong>Ver todas as etapas</strong><span>O que vem depois, do zero ao B2</span></a></li>
-      </ul>
-    </section>
-  );
+  return <AulaDoDia l={l} />;
 }
 
 // ---- Frases: revisão espaçada com áudio ----

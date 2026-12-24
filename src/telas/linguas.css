@@ -8,16 +8,43 @@
 .numeros-lingua dd { margin: 0; font-family: var(--fonte-titulo); font-size: 1.7rem; font-weight: 600; line-height: 1.1; }
 .numeros-lingua dd span { font-family: var(--fonte-texto); font-size: 0.85rem; font-weight: 400; color: var(--suave); }
 
-.plano-dia { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; counter-reset: passo; }
+/* abas: 4 grandes e, dentro de cada uma, as partes dela */
+.abas-linguas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--borda); border-radius: 12px; overflow: hidden; background: var(--superficie); }
+.abas-linguas a { padding: 10px 4px; text-align: center; text-decoration: none; color: var(--texto); font-weight: 600; font-size: 0.92rem; }
+.abas-linguas a + a { border-left: 1px solid var(--borda); }
+.abas-linguas a[aria-current='page'] { background: var(--escuro-fundo); color: #c9a24a; }
+.subabas-linguas { margin-top: -8px; }
+.subabas-linguas { gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.subabas-linguas a { flex: none; padding: 4px 10px; font-size: 0.85rem; }
+.rodape-linguas { margin-top: 28px; text-align: center; }
+
+/* a aula de hoje */
+.aula-do-dia { display: flex; flex-direction: column; gap: 10px; }
+.aula-do-dia h2 { margin: 0; }
+.aula-do-dia > .nota-lateral { margin: 0; }
+.progresso-aula { height: 8px; border-radius: 99px; background: var(--superficie-2); overflow: hidden; }
+.progresso-aula span { display: block; height: 100%; background: var(--destaque); border-radius: 99px; transition: width 0.3s; }
+.comecar-passo { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; margin: 6px 0 4px; }
+.comecar-passo span { font-size: 0.85rem; font-weight: 400; opacity: 0.9; }
+.plano-dia { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; counter-reset: passo; }
 .plano-dia li a {
-  display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; align-items: baseline; padding: 12px 14px; text-decoration: none; color: var(--texto);
-  background: var(--campo); border: 1px solid var(--borda); border-radius: 2px;
+  display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; text-decoration: none; color: var(--texto);
+  border-bottom: 1px solid var(--borda);
 }
-.plano-dia li a::before { counter-increment: passo; content: counter(passo); grid-row: span 3; font-family: var(--fonte-titulo); font-size: 1.6rem; color: var(--destaque); }
-.plano-dia li a > span:not(.nota-lateral):not(.etiqueta-hoje) { grid-column: 2; }
-.plano-dia li a .etiqueta-hoje { grid-column: 2; justify-self: start; }
-.plano-dia li.feito a { border-color: var(--ouro); }
-.plano-dia li a:hover { background: var(--superficie-2); }
+.plano-dia li:last-child a { border-bottom: 0; }
+.plano-dia li a::before { counter-increment: passo; content: counter(passo); width: 1.2em; font-family: var(--fonte-titulo); font-size: 1.3rem; color: var(--destaque); }
+.plano-dia li a strong { flex: 1; font-weight: 600; }
+.plano-dia li.feito a strong { text-decoration: line-through; color: var(--suave); font-weight: 400; }
+.plano-dia li.feito a::before { content: '✓'; color: var(--ouro); }
+.plano-dia li.agora a strong { color: var(--destaque); }
+
+/* dentro de um passo da aula */
+.barra-aula {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 8px 12px; background: var(--superficie); border: 1px solid var(--destaque); border-radius: 12px;
+}
+.barra-aula > a:first-child { font-size: 0.9rem; color: var(--destaque); text-decoration: none; }
+.barra-aula .botao { min-height: 38px; padding: 6px 14px; font-size: 0.9rem; text-decoration: none; }
 
 .grade-atalhos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
 .grade-atalhos a {
@@ -81,8 +108,6 @@
 }
 
 /* ---------- curso: etapas, gramática, pronúncia ---------- */
-.abas-linguas { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-.abas-linguas a { flex: none; }
 .etapas-lingua { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
 .etapas-lingua > li { display: flex; flex-direction: column; gap: 8px; }
 .etapas-lingua > li p { margin: 0; }
@@ -136,3 +161,4 @@
 .lista-objetivos li.errada { color: var(--perigo); }
 .nota-grande { font-size: 1.3rem; }
 .lista-licoes li.mais-tarde { opacity: 0.7; }
+.numeros-lingua dd .link-teste { font-family: var(--fonte-texto); font-size: 0.9rem; font-weight: 600; color: var(--destaque); }
