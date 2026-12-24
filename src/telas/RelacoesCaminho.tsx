@@ -91,6 +91,7 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
         )}
       </div>
 
+      {paraHoje.filter((l) => l.id !== dia.lembreteId).length > 0 && (
       <div className="caminho-lembrar">
         <span className="sobretitulo">Lembrar de perguntar</span>
         {paraHoje.filter((l) => l.id !== dia.lembreteId).map((l) => (
@@ -103,6 +104,35 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
             </span>
           </div>
         ))}
+      </div>
+      )}
+      {s && (
+      <div className="caminho-silencio">
+          <>
+            <span className="sobretitulo">Sem resposta {s.dias > 0 ? `há ${s.dias} ${s.dias === 1 ? 'dia' : 'dias'}` : 'há pouco'}</span>
+            <strong>{s.titulo}</strong>
+            <p>{s.texto}</p>
+            {s.exemplo && (
+              <p className="caminho-exemplo">
+                “{s.exemplo}”{' '}
+                <button type="button" className="link-botao" onClick={() => { navigator.clipboard?.writeText(s.exemplo!); setCopiado(true); }}>{copiado ? 'Copiado' : 'Copiar'}</button>
+              </p>
+            )}
+            <span className="botoes-nota">
+              <button type="button" className="botao" onClick={() => marcar(undefined)}>{nome} respondeu</button>
+              {s.fase === 'leve' && <button type="button" className="link-botao" onClick={() => marcar({ ...p.aguardando!, leveEm: new Date() })}>Mandei a mensagem leve</button>}
+            </span>
+            <span className="nota-lateral">O app não sabe por que {nome} não respondeu. Pode ser cansaço, correria ou outra coisa. Não tire conclusões só pelo silêncio.</span>
+          </>
+      </div>
+      )}
+      <button type="button" className="botao caminho-escrever" onClick={() => { irPara('conversas'); setTimeout(() => document.getElementById('melhorar-mensagem')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>Escrever mensagem para {nome}</button>
+
+      <details className="caminho-mais">
+        <summary>{!s ? `Lembrar de perguntar e “${nome} não respondeu”` : 'Lembrar de perguntar'}</summary>
+        <div>
+          <div className="caminho-lembrar">
+            <span className="sobretitulo">Lembrar de perguntar</span>
         {futuros.length > 0 && (
           <ul className="lembretes-futuros">
             {futuros.map((l) => (
@@ -122,30 +152,14 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
           {aviso && <span className="nota-lateral" role="status">{aviso}</span>}
           <span className="nota-lateral">O app também percebe sozinho quando você anota, escreve no diário ou importa a conversa.</span>
         </form>
-      </div>
-
-      <div className="caminho-silencio">
-        {!s ? (
-          <button type="button" className="link-botao" onClick={() => marcar({ desde: new Date() })}>Mandei mensagem e {nome} ainda não respondeu</button>
-        ) : (
-          <>
-            <span className="sobretitulo">Sem resposta {s.dias > 0 ? `há ${s.dias} ${s.dias === 1 ? 'dia' : 'dias'}` : 'há pouco'}</span>
-            <strong>{s.titulo}</strong>
-            <p>{s.texto}</p>
-            {s.exemplo && (
-              <p className="caminho-exemplo">
-                “{s.exemplo}”{' '}
-                <button type="button" className="link-botao" onClick={() => { navigator.clipboard?.writeText(s.exemplo!); setCopiado(true); }}>{copiado ? 'Copiado' : 'Copiar'}</button>
-              </p>
-            )}
-            <span className="botoes-nota">
-              <button type="button" className="botao" onClick={() => marcar(undefined)}>{nome} respondeu</button>
-              {s.fase === 'leve' && <button type="button" className="link-botao" onClick={() => marcar({ ...p.aguardando!, leveEm: new Date() })}>Mandei a mensagem leve</button>}
-            </span>
-            <span className="nota-lateral">O app não sabe por que {nome} não respondeu. Pode ser cansaço, correria ou outra coisa. Não tire conclusões só pelo silêncio.</span>
-          </>
-        )}
-      </div>
+          </div>
+          {!s && (
+            <div className="caminho-silencio">
+              <button type="button" className="link-botao" onClick={() => marcar({ desde: new Date() })}>Mandei mensagem e {nome} ainda não respondeu</button>
+            </div>
+          )}
+        </div>
+      </details>
     </section>
   );
 }

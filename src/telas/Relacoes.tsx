@@ -18,6 +18,8 @@ import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
 import { JeitoDeFalar } from './RelacoesJeito';
 import { CaminhoRelacao } from './RelacoesCaminho';
+import { MelhorarMensagem } from './RelacoesMelhorar';
+import { Gaveta } from './Gaveta';
 import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
 import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
@@ -983,13 +985,14 @@ export function PessoaTela({ id }: { id?: string }) {
             </details>
           </section>
         </div>
-        <div className="coluna-ficha">
-          <RetratoPessoa p={p} salvar={salvar} />
-          <JeitoDeFalar p={p} salvar={salvar} />
-          <MapaDescobertas p={p} />
-          <Datas p={p} salvar={salvar} />
-          <Gratidao p={p} salvar={salvar} />
-          <Lembrar p={p} />
+        <div className="coluna-ficha gavetas">
+          <h2 className="sobretitulo gavetas-titulo">Mais sobre {p.nome.split(/\s+/)[0]}</h2>
+          <Gaveta titulo="Jeito de falar" resumo={p.jeito?.conversa ? `${p.jeito.conversa.mensagens} mensagens lidas` : p.jeito?.exemplos.length ? `${p.jeito.exemplos.length} mensagens` : 'importar conversa'}><JeitoDeFalar p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Retrato de personalidade" resumo={p.retrato?.respostas.some((v) => v > 0) ? 'feito' : 'por fazer'}><RetratoPessoa p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Datas" resumo={p.datas.length ? `${p.datas.length}` : undefined}><Datas p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Mapa de descobertas"><MapaDescobertas p={p} /></Gaveta>
+          <Gaveta titulo="Gratidão" resumo={p.gratidao?.length ? `${p.gratidao.length}` : undefined}><Gratidao p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Lembretes da ficha"><Lembrar p={p} /></Gaveta>
         </div>
       </div>
       )}
@@ -1008,9 +1011,12 @@ export function PessoaTela({ id }: { id?: string }) {
       {aba === 'plano' && (
       <div className="aba-conteudo">
         <PlanoAproximacao p={p} salvar={salvar} />
-        <div className="grade-ficha">
-          <div className="coluna-ficha"><MapaDoAmor p={p} salvar={salvar} /></div>
-          <div className="coluna-ficha"><ProgramasNovos p={p} /><Ideias p={p} /><Canais /></div>
+        <div className="gavetas">
+          <h2 className="sobretitulo gavetas-titulo">Mais ideias</h2>
+          <Gaveta titulo="Mapa do amor" resumo={p.mapa?.length ? `${p.mapa.filter((r) => r.resultado).length} conferidas` : undefined}><MapaDoAmor p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Programas novos"><ProgramasNovos p={p} /></Gaveta>
+          <Gaveta titulo="Ideias de presente e passeio"><Ideias p={p} /></Gaveta>
+          <Gaveta titulo="Qual canal usar"><Canais /></Gaveta>
         </div>
       </div>
       )}
@@ -1018,16 +1024,18 @@ export function PessoaTela({ id }: { id?: string }) {
       {aba === 'conversas' && (
       <div className="grade-ficha aba-conteudo">
         <div className="coluna-ficha">
+          <MelhorarMensagem p={p} />
           <Diario p={p} salvar={salvar} />
-          <Reparo p={p} salvar={salvar} />
-          <Analisador p={p} />
         </div>
-        <div className="coluna-ficha">
-          <PreverConferir p={p} salvar={salvar} />
-          <PrepararEncontro p={p} />
-          <Limites p={p} salvar={salvar} />
-          <Termometro p={p} />
-          <Conversas p={p} salvar={salvar} />
+        <div className="coluna-ficha gavetas">
+          <h2 className="sobretitulo gavetas-titulo">Mais ferramentas</h2>
+          <Gaveta titulo="Prever e conferir" resumo={(p.previsoes ?? []).some((v) => !v.resultado) ? 'tem previsão para conferir' : undefined}><PreverConferir p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Preparar um encontro"><PrepararEncontro p={p} /></Gaveta>
+          <Gaveta titulo="Analisar uma conversa colada"><Analisador p={p} /></Gaveta>
+          <Gaveta titulo="Depois de uma briga"><Reparo p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Limites"><Limites p={p} salvar={salvar} /></Gaveta>
+          <Gaveta titulo="Termômetro da relação"><Termometro p={p} /></Gaveta>
+          <Gaveta titulo="Planejar uma conversa" resumo={p.conversas.length ? `${p.conversas.length} no diário` : undefined}><Conversas p={p} salvar={salvar} /></Gaveta>
         </div>
       </div>
       )}
