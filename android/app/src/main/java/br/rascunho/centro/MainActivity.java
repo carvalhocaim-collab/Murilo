@@ -41,8 +41,9 @@ public class MainActivity extends BridgeActivity {
         // tira o conteúdo para não reabrir a mesma mensagem ao girar a tela
         intent.removeExtra(Intent.EXTRA_TEXT);
         intent.removeExtra(Intent.EXTRA_STREAM);
-        if (arquivo != null && (tipo.startsWith("image/") || tipo.startsWith("audio/"))) {
-            new Thread(() -> abrir("arquivo", Recebidos.copiar(this, arquivo) ? tipo : "erro")).start();
+        if (arquivo != null && (tipo.startsWith("image/") || tipo.startsWith("audio/") || tipo.startsWith("video/"))) {
+            long limite = tipo.startsWith("video/") ? Recebidos.LIMITE_VIDEO : Recebidos.LIMITE;
+            new Thread(() -> abrir("arquivo", Recebidos.copiar(this, arquivo, limite) ? tipo : "erro")).start();
         } else if (tipo.equals("text/plain") && texto != null && !texto.trim().isEmpty()) {
             if (!respostaDoClaude(texto)) abrir("texto", texto);
         }

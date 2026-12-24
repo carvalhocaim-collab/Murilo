@@ -2065,3 +2065,4 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .marca { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; touch-action: none; cursor: pointer; }
 .trava-ajuste { display: grid; gap: 8px; padding: 0 1rem 1rem; }
 .trava-ajuste p { margin: 0; }
+.midia-escolha { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }

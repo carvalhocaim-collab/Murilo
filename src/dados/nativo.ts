@@ -5,7 +5,9 @@ import { Capacitor, registerPlugin, type PluginListenerHandle } from '@capacitor
 export const noAndroid = () => Capacitor.getPlatform() === 'android';
 
 type Mensagens = {
-  pegarArquivo(): Promise<{ dados?: string }>;
+  /** arquivo pequeno vem em base64; grande (vídeo) vem pelo caminho, e depois chama soltarArquivo */
+  pegarArquivo(): Promise<{ dados?: string; caminho?: string }>;
+  soltarArquivo(): Promise<void>;
   transcrever(o: { dados: string; extensao: string }): Promise<{ texto: string }>;
 };
 /** Prints e áudios: o que chega pelo Compartilhar e a transcrição feita no celular. */

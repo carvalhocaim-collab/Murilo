@@ -1,9 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-const plugin = { transcrever: vi.fn(), pegarArquivo: vi.fn() };
+const plugin = { transcrever: vi.fn(), pegarArquivo: vi.fn(), soltarArquivo: vi.fn(async () => {}) };
 let plataforma = 'android';
-vi.mock('@capacitor/core', () => ({ Capacitor: { getPlatform: () => plataforma }, registerPlugin: () => plugin }));
-const { extensaoDoAudio, pegarArquivoCompartilhado, tipoDoArquivo, transcrever } = await import('../src/dados/anexo');
+vi.mock('@capacitor/core', () => ({ Capacitor: { getPlatform: () => plataforma, convertFileSrc: (c: string) => `https://localhost/_capacitor_file_${c}` }, registerPlugin: () => plugin }));
+const { extensaoDoAudio, parecePrint, pegarArquivoCompartilhado, tipoDoArquivo, transcrever } = await import('../src/dados/anexo');
 
 beforeEach(() => {
   plataforma = 'android';
@@ -41,4 +41,29 @@ describe('prints e áudios', () => {
     expect([await f!.text(), f!.type]).toEqual(['som', 'audio/ogg']);
     expect(await pegarArquivoCompartilhado('erro')).toBeNull();
   });
+});
+
+describe('foto e vídeo', () => {
+  it('reconhece vídeo pelo tipo ou pela extensão', () => {
+    expect(tipoDoArquivo({ name: 'x', type: 'video/mp4' })).toBe('video');
+    expect(tipoDoArquivo({ name: 'VID-2026.mp4', type: '' })).toBe('video');
+  });
+  it('palpite: print de tela é alto e fino; foto não', () => {
+    expect(parecePrint(1080, 2400)).toBe(true);
+    expect(parecePrint(1600, 1200)).toBe(false);
+    expect(parecePrint(1200, 1600)).toBe(false);
+  });
+});
+
+it('vídeo grande compartilhado vem pelo caminho, e o arquivo é solto depois', async () => {
+  plataforma = 'android';
+  plugin.pegarArquivo.mockResolvedValue({ caminho: '/cache/recebidos/compartilhado' });
+  const busca = vi.fn(async () => new Response(new Blob(['abc'])));
+  vi.stubGlobal('fetch', busca);
+  const f = await pegarArquivoCompartilhado('video/mp4');
+  expect(busca).toHaveBeenCalledWith('https://localhost/_capacitor_file_/cache/recebidos/compartilhado');
+  expect(f?.type).toBe('video/mp4');
+  expect(f?.size).toBe(3);
+  expect(plugin.soltarArquivo).toHaveBeenCalled();
+  vi.unstubAllGlobals();
 });
