@@ -1,3 +1,4 @@
+import { ComTrava } from './telas/TravaRelacoes';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { LembretePausa } from './componentes/Pausas';
 import { PonteClaude } from './componentes/PonteClaude';
@@ -247,10 +248,11 @@ export function App() {
               : arg === 'licao' ? <LicaoRelacao id={partes[2]} key={partes[2]} />
               : arg === 'ensaio' ? <EnsaioConversa />
               : arg === 'circulos' ? <CirculosProximidade />
-                : <Relacoes />;
+                : <ComTrava><Relacoes /></ComTrava>;
+      if (arg === 'circulos') tela = <ComTrava>{tela}</ComTrava>;
       break;
     case 'pessoa':
-      tela = <PessoaTela id={arg} key={arg} />;
+      tela = <ComTrava><PessoaTela id={arg} key={arg} /></ComTrava>;
       ativa = 'relacoes';
       break;
     case 'coruja':

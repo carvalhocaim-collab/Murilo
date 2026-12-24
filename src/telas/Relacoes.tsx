@@ -19,6 +19,8 @@ import { PainelTrilha } from './RelacoesTrilha';
 import { JeitoDeFalar } from './RelacoesJeito';
 import { CaminhoRelacao, FaleiHoje } from './RelacoesCaminho';
 import { AvisosCelular } from './RelacoesAvisos';
+import { AjusteTrava } from './TravaRelacoes';
+import { travaLigada, useTravado } from '../dados/trava';
 import { lerAjustesAvisos } from '../dados/avisos';
 import { faixaCurta, melhorHoraHoje } from '../dados/horarios';
 import { sugestaoDoDia } from '../dados/caminho';
@@ -214,6 +216,7 @@ export function Relacoes() {
       )}
 
       <div className="gavetas">
+        <Gaveta titulo="Trava com digital" resumo={travaLigada() ? 'ligada' : 'desligada'}><AjusteTrava /></Gaveta>
         <Gaveta titulo="Avisos no celular" resumo={avisosLigados ? 'ligados' : 'desligados'}><AvisosCelular pessoas={pessoas} aoMudar={setAvisosLigados} /></Gaveta>
       </div>
       <AvisoPrivado />
@@ -766,6 +769,7 @@ function Canais() {
 
 /** Cartão do Início: o que fazer hoje pelas suas relações. */
 export function HojeRelacoes() {
+  const travado = useTravado();
   const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
   useEffect(() => {
     let vivo = true;
@@ -773,6 +777,14 @@ export function HojeRelacoes() {
     return () => { vivo = false; };
   }, []);
   if (!pessoas) return null;
+  if (travado) {
+    return (
+      <section className="painel painel-faixa hoje-relacoes" aria-labelledby="hoje-rel">
+        <span className="sobretitulo" id="hoje-rel">Hoje nas Relações</span>
+        <p className="nota-lateral">As Relações estão travadas. <a href="#/relacoes">Abrir Relações</a></p>
+      </section>
+    );
+  }
   const itens = hojeNasRelacoes(pessoas);
   const rotulo = { data: 'Data', missao: 'Missão', contato: 'Contato' } as const;
   return (

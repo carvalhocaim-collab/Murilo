@@ -1,6 +1,15 @@
 import { openDB } from 'idb';
 import { salvarArquivo } from './arquivo';
 import { exportar } from './db';
+import { cifrarCopia, lerChaveCopia } from './copiaCifrada';
+import { arquivos, noAndroid } from './nativo';
+
+/** O texto da cópia: cifrado com a sua senha, se você criou uma; senão, o JSON comum. */
+export async function textoDaCopia(): Promise<string> {
+  const texto = await exportar();
+  const chave = lerChaveCopia();
+  return chave ? cifrarCopia(texto, chave) : texto;
+}
 
 /**
  * Cópias de segurança sem servidor:
@@ -51,7 +60,7 @@ const nomeArquivo = () => `rascunho-copia-${new Date().toISOString().slice(0, 10
 
 /** Baixa a cópia como arquivo. Devolve false se a pessoa desistiu; só marca a data quando a cópia saiu. */
 export async function baixarCopia(): Promise<boolean> {
-  const guardada = await salvarArquivo(nomeArquivo(), await exportar(), 'application/json');
+  const guardada = await salvarArquivo(nomeArquivo(), await textoDaCopia(), 'application/json');
   if (guardada) marcarCopia();
   return guardada;
 }
@@ -61,7 +70,7 @@ export async function baixarCopia(): Promise<boolean> {
  * (para mandar ao Drive, ao WhatsApp ou ao e-mail); onde não dá, baixa o arquivo.
  */
 export async function guardarCopia(): Promise<'compartilhada' | 'baixada' | 'cancelada'> {
-  const texto = await exportar();
+  const texto = await textoDaCopia();
   const arquivo = new File([texto], nomeArquivo(), { type: 'application/json' });
   const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
   if (nav.canShare?.({ files: [arquivo] }) && nav.share) {
@@ -106,7 +115,7 @@ export async function arquivoAutomatico(): Promise<Alca | null> {
 
 async function gravar(alca: Alca) {
   const w = await alca.createWritable();
-  await w.write(await exportar());
+  await w.write(await textoDaCopia());
   await w.close();
   marcarCopia();
 }
@@ -163,10 +172,74 @@ export async function reativarArquivoAutomatico(): Promise<boolean> {
   }
 }
 
+// ---- Cópia automática no Android: um arquivo escolhido uma vez (de preferência no Google Drive) ----
+
+const DESTINO = 'rascunho.copia.destino';
+const ULTIMA_ANDROID = 'rascunho.copia.android';
+const FALHOU_ANDROID = 'rascunho.copia.android.falhou';
+/** No máximo uma gravação por hora: ao sair do app, se passou esse tempo. */
+export const MINUTOS_ENTRE_COPIAS = 60;
+
+export type Destino = { uri: string; nome: string };
+
+export function destinoAndroid(): Destino | null {
+  try {
+    const d = JSON.parse(localStorage.getItem(DESTINO) ?? 'null');
+    return d?.uri ? d : null;
+  } catch {
+    return null;
+  }
+}
+
+export const copiaAndroidFalhou = () => { try { return localStorage.getItem(FALHOU_ANDROID) === '1'; } catch { return false; } };
+
+/** Abre a tela do Android para escolher onde fica a cópia automática, e já grava a primeira. Precisa da senha da cópia. */
+export async function escolherDestinoAndroid(): Promise<Destino | null> {
+  if (!noAndroid() || !lerChaveCopia()) return null;
+  const r = await arquivos.escolherDestino({ nome: 'rascunho-copia-automatica.json', tipo: 'application/json', texto: await textoDaCopia() });
+  if (!r.guardado || !r.uri) return null;
+  const d = { uri: r.uri, nome: r.nome ?? 'copia' };
+  try {
+    localStorage.setItem(DESTINO, JSON.stringify(d));
+    localStorage.setItem(ULTIMA_ANDROID, String(Date.now()));
+    localStorage.removeItem(FALHOU_ANDROID);
+  } catch { /* sem armazenamento */ }
+  marcarCopia();
+  return d;
+}
+
+export function desligarDestinoAndroid() {
+  try { localStorage.removeItem(DESTINO); localStorage.removeItem(FALHOU_ANDROID); } catch { /* nada */ }
+}
+
+/** Regrava a cópia automática no Android. Só grava cifrada: sem senha da cópia, não grava. */
+export async function copiaAndroid(forcar = false): Promise<boolean> {
+  const d = destinoAndroid();
+  if (!noAndroid() || !d || !lerChaveCopia()) return false;
+  try {
+    const ultima = Number(localStorage.getItem(ULTIMA_ANDROID) ?? 0);
+    if (!forcar && Date.now() - ultima < MINUTOS_ENTRE_COPIAS * 60_000) return false;
+    const { guardado } = await arquivos.gravarEm({ uri: d.uri, texto: await textoDaCopia() });
+    if (guardado) {
+      localStorage.setItem(ULTIMA_ANDROID, String(Date.now()));
+      localStorage.removeItem(FALHOU_ANDROID);
+      marcarCopia();
+    } else localStorage.setItem(FALHOU_ANDROID, '1');
+    return guardado;
+  } catch {
+    try { localStorage.setItem(FALHOU_ANDROID, '1'); } catch { /* nada */ }
+    return false;
+  }
+}
+
 /** Liga a cópia automática: grava ao sair do app (trocar de aba, minimizar, fechar). */
 export function iniciarCopiaAutomatica() {
   pedirPersistencia();
+  copiaAndroid();
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') copiaAutomatica();
+    if (document.visibilityState === 'hidden') {
+      copiaAutomatica();
+      copiaAndroid();
+    }
   });
 }
