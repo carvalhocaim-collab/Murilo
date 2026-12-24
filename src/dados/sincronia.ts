@@ -23,14 +23,14 @@ export const CRIAR_TOKEN =
 
 // ---- Bytes, compressão e cifra ----
 
-function paraBase64(b: Uint8Array) {
+export function paraBase64(b: Uint8Array) {
   let s = '';
   for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode(...b.subarray(i, i + 0x8000));
   return btoa(s);
 }
-const deBase64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+export const deBase64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
-async function passar(b: Uint8Array<ArrayBuffer>, t: CompressionStream | DecompressionStream) {
+export async function passar(b: Uint8Array<ArrayBuffer>, t: CompressionStream | DecompressionStream) {
   return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(t)).arrayBuffer());
 }
 const chaveCifra = (chave: string) => crypto.subtle.importKey('raw', deBase64(chave), 'AES-GCM', false, ['encrypt', 'decrypt']);

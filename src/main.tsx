@@ -15,10 +15,12 @@ import { ProvedorEstado } from './dados/estado';
 import { iniciarCopiaAutomatica } from './dados/backup';
 import { iniciarSincronia } from './dados/sincronia';
 import { receberCompartilhado } from './dados/compartilhado';
+import { iniciarAvisos } from './dados/avisosNativo';
 
 iniciarCopiaAutomatica();
 iniciarSincronia();
 receberCompartilhado();
+iniciarAvisos();
 
 createRoot(document.getElementById('raiz')!).render(
   <StrictMode>

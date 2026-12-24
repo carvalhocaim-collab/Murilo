@@ -16,6 +16,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(MensagensPlugin.class);
         registerPlugin(VozPlugin.class);
         registerPlugin(PontePlugin.class);
+        registerPlugin(TravaPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         abrirMensagem(getIntent());

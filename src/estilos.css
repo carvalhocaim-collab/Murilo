@@ -2004,3 +2004,61 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .chip-escolha { border: 1px solid var(--borda); background: var(--superficie); border-radius: 999px; padding: 0.35rem 0.8rem; font: inherit; cursor: pointer; }
 .chip-escolha.marcado { background: var(--azul); color: #fff; border-color: var(--azul); }
 .caminho-horario { margin-top: 0.4rem; }
+
+/* ---------- Relações v2: pessoas primeiro, ficha mais curta ---------- */
+.pagina-relacoes > .painel, .pagina-relacoes > .gavetas, .pagina-relacoes > .aviso-privado { margin-bottom: 14px; }
+.item-pessoa { display: flex; align-items: stretch; gap: 8px; }
+.item-pessoa .linha-pessoa { flex: 1; min-width: 0; }
+.pessoa-hoje { font-size: 0.92rem; color: var(--texto); line-height: 1.3; }
+.pessoa-hora { font-size: 0.85rem; color: var(--azul); font-weight: 600; }
+.falei {
+  flex: none; align-self: center; min-height: 44px; padding: 0 12px; border-radius: 99px; font: inherit; font-size: 0.85rem; font-weight: 600;
+  border: 1px solid var(--borda); background: var(--fundo); color: var(--texto); cursor: pointer;
+}
+.falei.compacto { width: 92px; padding: 0 6px; }
+.falei.feito { background: var(--oliva, #5E7A3A); border-color: transparent; color: #fff; }
+.adicionar-pessoa { border-top: 1px solid var(--borda); margin-top: 12px; padding-top: 12px; }
+.adicionar-pessoa > summary { cursor: pointer; color: var(--destaque); font-weight: 600; min-height: 32px; }
+.adicionar-pessoa .form-pessoa { border-top: 0; margin-top: 8px; padding-top: 0; }
+.atalhos-lista { list-style: none; margin: 0 0 10px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px; }
+.atalhos-lista a {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; text-decoration: none; color: var(--texto);
+  border: 1px solid var(--borda); border-left: 3px solid var(--terracota); background: var(--superficie);
+}
+.atalhos-lista strong { font-weight: 600; }
+.atalhos-lista span { font-size: 0.85rem; color: var(--suave); }
+.atalhos-lista a:hover strong { text-decoration: underline; }
+.estudar-relacoes { margin-top: 22px; }
+.avisos-celular { display: grid; gap: 10px; padding: 0 1rem 1rem; }
+.grupo-radio { border: 0; padding: 0; margin: 0; display: grid; gap: 6px; }
+.grupo-radio label { display: flex; gap: 8px; align-items: flex-start; line-height: 1.35; min-height: 32px; }
+.grupo-radio input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--destaque); flex: none; }
+
+/* Ficha: o "Hoje" primeiro, a hora em destaque, o nível numa linha */
+.caminho-retorno { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.caminho-retorno > .nota-lateral { grid-column: 1 / -1; }
+.retorno-botao {
+  min-height: 40px; padding: 4px 6px; border-radius: 99px; border: 1px solid var(--borda); background: var(--fundo);
+  font: inherit; font-size: 0.88rem; color: var(--texto); cursor: pointer;
+}
+.retorno-botao:first-of-type { border-color: var(--azul); color: var(--azul); font-weight: 600; }
+.hora-hoje {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer;
+  border: 1px solid var(--azul); background: color-mix(in srgb, var(--azul) 8%, transparent); border-radius: 10px; padding: 10px 12px;
+}
+.hora-hoje > span:nth-child(2) { flex: 1; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 6px; }
+.hora-hoje strong { font-size: 1.1rem; color: var(--azul); }
+.hora-hoje .nota-lateral { flex-basis: 100%; font-size: 0.82rem; }
+.hora-hoje.sem-hora { border-style: dashed; background: none; }
+.hora-rotulo { font-weight: 600; }
+.hora-ver { color: var(--azul); font-size: 1.3rem; }
+.caminho-acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.caminho-acoes .falei { min-height: 46px; padding: 0 18px; }
+.caminho-nivel { border-top: 1px solid var(--pedra); padding-top: 0.75rem; gap: 0.5rem; }
+.caminho-nivel-linha { display: grid; gap: 0.35rem; font-size: 0.95rem; }
+.caminho-nivel .caminho-barra { height: 6px; }
+.caminho-passo { border-style: solid; border-color: var(--borda); font-size: 0.95rem; }
+.falei { white-space: nowrap; }
+.falei.compacto { width: auto; min-width: 92px; padding: 0 10px; }
+.retorno-botao { border-radius: 12px; line-height: 1.2; }
+#gaveta-horario { scroll-margin-top: calc(var(--topo, 0px) + 80px); }

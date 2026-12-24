@@ -75,6 +75,14 @@ export function melhoresHorarios(p: Pessoa): Recomendacao[] {
 }
 
 /** Uma frase para hoje, ou null sem dados. */
+/** A recomendação de horário para o dia (semana ou fim de semana), se houver. */
+export function melhorHoraHoje(p: Pessoa, hoje = new Date()): Recomendacao | null {
+  return melhoresHorarios(p).find((x) => x.periodo === periodoDe(hoje)) ?? null;
+}
+
+/** Nome curto da faixa, para caber numa linha: "tarde (12h–18h)". */
+export const faixaCurta = (f: Faixa) => rotuloFaixa(f).replace(/^Começo da /, '').replace(/^Fim da noite/, 'fim da noite').toLowerCase();
+
 export function horarioDeHoje(p: Pessoa, hoje = new Date()): string | null {
   const r = melhoresHorarios(p).find((x) => x.periodo === periodoDe(hoje));
   if (!r) return null;

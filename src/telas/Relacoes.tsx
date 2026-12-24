@@ -5,7 +5,7 @@ import { SINCRONIZOU } from '../dados/sincronia';
 import {
   CATEGORIAS, CONSTRUIR_CONVERSA, DESCOBRIR_EVITAR, LIVROS, PERGUNTAS, PRINCIPIOS, diasDesde, exportarFicha, juntarFichas, lerFicha,
   perguntasParaLembrar, CARTOES_RELACOES, PRECOS, hojeNasRelacoes, ideias, type Preco, CANAIS, FASES, progressoPlano, textoMissao, type Canal, haQuanto, iniciais, novaPessoa, novoId, proximaData,
-  resumoPessoa, sugestoes, ultimaConversa, type Categoria, type DataImportante, type Nota, type Pessoa,
+  sugestoes, ultimaConversa, type Categoria, type DataImportante, type Nota, type Pessoa,
 } from '../dados/relacoes';
 import { NaoEncontrado } from './Modulo';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
@@ -17,12 +17,19 @@ import { Conselheiro, GuiaVinculo } from './RelacoesIA';
 import { MiniRetrato, PreverConferir, RetratoPessoa } from './RelacoesRetrato';
 import { PainelTrilha } from './RelacoesTrilha';
 import { JeitoDeFalar } from './RelacoesJeito';
-import { CaminhoRelacao } from './RelacoesCaminho';
+import { CaminhoRelacao, FaleiHoje } from './RelacoesCaminho';
+import { AvisosCelular } from './RelacoesAvisos';
+import { AjusteTrava } from './TravaRelacoes';
+import { travaLigada, useTravado } from '../dados/trava';
+import { lerAjustesAvisos } from '../dados/avisos';
+import { faixaCurta, melhorHoraHoje } from '../dados/horarios';
+import { sugestaoDoDia } from '../dados/caminho';
 import { MelhorarMensagem } from './RelacoesMelhorar';
 import { Gaveta } from './Gaveta';
+import { reagendarDepois } from '../dados/avisosNativo';
 import { MelhorHorario } from './RelacoesHorarios';
 import { comArtigo, comLembretes, quandoTexto } from '../dados/lembrar';
-import { AcaoDoDia, MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
+import { MapaDoAmor, MarcosRelacao, ProgramasNovos } from './RelacoesAproximar';
 import { EscutaAtiva, Gratidao, Limites, Reparo, RevisaoDoMes } from './RelacoesCuidado';
 import { GUIAS, guiaDe, tipoDe, type TipoVinculo } from '../dados/vinculos';
 
@@ -41,6 +48,7 @@ export function usePessoas() {
   async function salvar(p: Pessoa) {
     const nova = { ...p, atualizadaEm: new Date() };
     await salvarPessoa(nova);
+    reagendarDepois();
     setPessoas((lista) => {
       const resto = (lista ?? []).filter((x) => x.id !== nova.id);
       return [...resto, nova];
@@ -78,6 +86,7 @@ export function Relacoes() {
   const [tipo, setTipo] = useState<TipoVinculo>('amizade');
   const [area, setArea] = useState<TipoVinculo | 'todas'>('todas');
   const [aviso, setAviso] = useState('');
+  const [avisosLigados, setAvisosLigados] = useState(() => lerAjustesAvisos().ligado);
   const arquivo = useRef<HTMLInputElement>(null);
 
   if (!pessoas) return <div className="carregando" role="status">Abrindo as Relações…</div>;
@@ -124,56 +133,22 @@ export function Relacoes() {
   }
 
   return (
-    <div className="pagina">
+    <div className="pagina pagina-relacoes">
       <header className="cabeca-pagina">
         <span className="sobretitulo">Relações</span>
-        <h1>Cuidar das suas relações</h1>
-        <p className="nota-lateral">
-          Uma ficha para cada pessoa, separada por área: amor, amizades, mãe e pai, irmãos e o resto da família.
-          Cada área tem a sua abordagem, os seus livros e um conselheiro com IA que conhece a ficha.
-        </p>
+        <h1>Suas pessoas</h1>
+        <p className="nota-lateral">Uma ficha para cada pessoa, com o que fazer hoje e a melhor hora para falar.</p>
       </header>
-      <AvisoPrivado />
-      {pessoas && <AcaoDoDia pessoas={pessoas} />}
-      {pessoas && <PainelTrilha pessoas={pessoas} />}
 
-      <nav className="atalhos-psi" aria-label="Aprender sobre relações">
-        <a href="#/relacoes/ensaio" className="painel painel-escuro atalho-psi">
-          <span className="sobretitulo">Ensaiar</span>
-          <strong>Treinar uma conversa</strong>
-          <span>Puxar assunto, consolar, discordar, pedir desculpas: com um personagem inventado e retorno no fim.</span>
-        </a>
-        <a href="#/relacoes/aprender" className="painel painel-escuro atalho-psi">
-          <span className="sobretitulo">Aprender</span>
-          <strong>Psicologia das relações</strong>
-          <span>Personalidade, apego, infância, conflito e mitos, em cinco níveis.</span>
-        </a>
-        <a href="#/relacoes/eu" className="painel painel-escuro atalho-psi">
-          <span className="sobretitulo">Me conhecer</span>
-          <strong>Seu jeito nas relações</strong>
-          <span>Questionários de personalidade e de apego, para refazer com o tempo.</span>
-        </a>
-        <a href="#/relacoes/circulos" className="painel painel-escuro atalho-psi">
-          <span className="sobretitulo">Círculos</span>
-          <strong>Quem está perto</strong>
-          <span>Suas pessoas em círculos de proximidade, e quem está ficando sem contato.</span>
-        </a>
-        <a href="#/relacoes/defesa" className="painel painel-escuro atalho-psi">
-          <span className="sobretitulo">Defesa</span>
-          <strong>Lidar com manipulação</strong>
-          <span>Reconhecer a jogada, treinar a resposta e ler As 48 Leis do Poder com crítica.</span>
-        </a>
-      </nav>
-
-      <div className="grade-relacoes">
-        <section className="painel" aria-labelledby="t-pessoas">
-          <h2 id="t-pessoas" className="sobretitulo">Pessoas</h2>
-          {ordenadas.length === 0 ? (
-            <Vazio desenho="coluna" titulo="Ninguém por aqui ainda">
-              <p className="nota-lateral">Comece por quem você mais quer cuidar agora: preencha o nome logo abaixo.</p>
-            </Vazio>
-          ) : (
-            <>
+      <section className="painel" aria-labelledby="t-pessoas">
+        <h2 id="t-pessoas" className="sr-only">Pessoas</h2>
+        {ordenadas.length === 0 ? (
+          <Vazio desenho="coluna" titulo="Ninguém por aqui ainda">
+            <p className="nota-lateral">Comece por quem você mais quer cuidar agora: toque em “Adicionar pessoa”, logo abaixo.</p>
+          </Vazio>
+        ) : (
+          <>
+            {grupos.length > 1 && (
               <div className="filtros areas" role="group" aria-label="Áreas">
                 <button type="button" className={`filtro${area === 'todas' ? ' ativo' : ''}`} aria-pressed={area === 'todas'} onClick={() => setArea('todas')}>Todas · {ordenadas.length}</button>
                 {grupos.map(({ g, lista }) => (
@@ -182,28 +157,20 @@ export function Relacoes() {
                   </button>
                 ))}
               </div>
-              {grupos.filter(({ g }) => area === 'todas' || area === g.id).map(({ g, lista }) => (
-                <div key={g.id} className={`area-pessoas area-${g.id}`}>
-                  <h3 className="titulo-pequeno">{g.plural}</h3>
-                  <ul className="lista-pessoas">
-                    {lista.map((p) => (
-                      <li key={p.id}>
-                        <a href={`#/pessoa/${p.id}`} className="linha-pessoa">
-                          <Avatar p={p} />
-                          <span>
-                            <strong>{p.nome}</strong>
-                            <span className="nota-lateral">{[p.vinculo, resumoPessoa(p, hoje)].filter(Boolean).join(' · ')}</span>
-                          </span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </>
-          )}
+            )}
+            {grupos.filter(({ g }) => area === 'todas' || area === g.id).map(({ g, lista }) => (
+              <div key={g.id} className={`area-pessoas area-${g.id}`}>
+                <h3 className="titulo-pequeno">{g.plural}</h3>
+                <ul className="lista-pessoas">
+                  {lista.map((p) => <LinhaPessoa key={p.id} p={p} salvar={salvar} hoje={hoje} />)}
+                </ul>
+              </div>
+            ))}
+          </>
+        )}
+        <details className="adicionar-pessoa" open={ordenadas.length === 0}>
+          <summary>+ Adicionar ou importar pessoa</summary>
           <form onSubmit={adicionar} className="form-pessoa">
-            <h3 className="titulo-pequeno">Adicionar pessoa</h3>
             <label className="rotulo" htmlFor="nova-nome">Nome ou apelido</label>
             <input id="nova-nome" type="text" value={nome} onChange={(e) => setNome(e.target.value)} autoComplete="off" />
             <label className="rotulo" htmlFor="nova-tipo">Que relação vocês têm</label>
@@ -222,44 +189,89 @@ export function Relacoes() {
             {aviso && <span className="nota-lateral" role="status">{aviso}</span>}
           </div>
           <p className="nota-lateral">Uma ficha pronta, em arquivo, entra aqui. Se a pessoa já existir, as anotações novas são juntadas.</p>
-        </section>
+        </details>
+      </section>
 
-        <div className="coluna-relacoes">
-          <RevisaoDoMes pessoas={pessoas} />
-          <section className="painel painel-faixa" aria-labelledby="t-datas">
-            <h2 id="t-datas" className="sobretitulo">Próximas datas</h2>
-            {datas.length === 0 ? (
-              <p className="nota-lateral">Nenhuma data anotada ainda. Anote aniversários na ficha de cada pessoa.</p>
-            ) : (
+      {(datas.length > 0 || semContato.length > 0) && (
+        <section className="painel painel-faixa" aria-labelledby="t-datas">
+          {datas.length > 0 && (
+            <>
+              <h2 id="t-datas" className="sobretitulo">Próximas datas</h2>
               <ul className="cartoes-data">
                 {datas.map(({ p, d, dias }) => <CartaoData key={d.id} d={d} dias={dias} nome={p.nome} href={`#/pessoa/${p.id}`} />)}
               </ul>
-            )}
-          </section>
+            </>
+          )}
           {semContato.length > 0 && (
-            <section className="painel" aria-labelledby="t-tempo">
-              <h2 id="t-tempo" className="sobretitulo">Faz tempo que vocês não conversam</h2>
+            <>
+              <h2 className="sobretitulo">Faz tempo que vocês não conversam</h2>
               <ul className="lista-simples">
                 {semContato.map(({ p, ult }) => (
                   <li key={p.id}><a href={`#/pessoa/${p.id}`}>{p.nome}</a>: última conversa {haQuanto(diasDesde(ult!, hoje))}</li>
                 ))}
               </ul>
-            </section>
+            </>
           )}
-          <Principios />
-          <section className="painel" aria-labelledby="t-treino">
-            <h2 id="t-treino" className="sobretitulo">Treinar até virar hábito</h2>
-            <SessaoCartoes
-              id="t-treino"
-              cartoes={CARTOES_RELACOES}
-              mostrarNiveis={false}
-              rotuloBotao="Estudar os cartões de Relações"
-            />
-            <p className="nota-lateral">Depois de estudados, eles voltam nas suas Revisões, como os cartões das aulas.</p>
-          </section>
-        </div>
+        </section>
+      )}
+
+      <div className="gavetas">
+        <Gaveta titulo="Trava com digital" resumo={travaLigada() ? 'ligada' : 'desligada'}><AjusteTrava /></Gaveta>
+        <Gaveta titulo="Avisos no celular" resumo={avisosLigados ? 'ligados' : 'desligados'}><AvisosCelular pessoas={pessoas} aoMudar={setAvisosLigados} /></Gaveta>
       </div>
+      <AvisoPrivado />
+
+      <section className="estudar-relacoes" aria-labelledby="t-estudar">
+        <h2 id="t-estudar" className="sobretitulo gavetas-titulo">Estudar e treinar</h2>
+        <ul className="atalhos-lista">
+          {ATALHOS.map((a) => (
+            <li key={a.href}>
+              <a href={a.href}><strong>{a.titulo}</strong><span>{a.texto}</span></a>
+            </li>
+          ))}
+        </ul>
+        <div className="gavetas">
+          <Gaveta titulo="Trilha de Relações"><PainelTrilha pessoas={pessoas} /></Gaveta>
+          <Gaveta titulo={`Revisão de ${MESES[hoje.getMonth()]}`}><RevisaoDoMes pessoas={pessoas} /></Gaveta>
+          <Gaveta titulo="O que a pesquisa diz que aproxima"><Principios /></Gaveta>
+          <Gaveta titulo="Cartões para virar hábito">
+            <section className="painel" aria-labelledby="t-treino">
+              <h2 id="t-treino" className="sobretitulo">Treinar até virar hábito</h2>
+              <SessaoCartoes id="t-treino" cartoes={CARTOES_RELACOES} mostrarNiveis={false} rotuloBotao="Estudar os cartões de Relações" />
+              <p className="nota-lateral">Depois de estudados, eles voltam nas suas Revisões, como os cartões das aulas.</p>
+            </section>
+          </Gaveta>
+        </div>
+      </section>
     </div>
+  );
+}
+
+const ATALHOS = [
+  { href: '#/relacoes/ensaio', titulo: 'Treinar uma conversa', texto: 'Com um personagem inventado' },
+  { href: '#/relacoes/aprender', titulo: 'Psicologia das relações', texto: 'Apego, conflito e mitos' },
+  { href: '#/relacoes/eu', titulo: 'Seu jeito nas relações', texto: 'Personalidade e apego' },
+  { href: '#/relacoes/circulos', titulo: 'Quem está perto', texto: 'Círculos de proximidade' },
+  { href: '#/relacoes/defesa', titulo: 'Lidar com manipulação', texto: 'Reconhecer e responder' },
+];
+
+/** Uma pessoa na lista: o que fazer hoje, a melhor hora e o "Falei hoje", sem precisar abrir a ficha. */
+function LinhaPessoa({ p, salvar, hoje }: { p: Pessoa; salvar: (p: Pessoa) => Promise<Pessoa>; hoje: Date }) {
+  const dia = sugestaoDoDia(p, hoje);
+  const hora = melhorHoraHoje(p, hoje);
+  const prox = proximaData(p, hoje);
+  return (
+    <li className="item-pessoa">
+      <a href={`#/pessoa/${p.id}`} className="linha-pessoa">
+        <Avatar p={p} />
+        <span>
+          <strong>{p.nome}</strong>
+          <span className="pessoa-hoje">{dia.titulo.replace(/^Hoje: /, '')}{prox && prox.dias <= 7 && dia.tipo !== 'data' ? ` · ${prox.data.titulo} ${prox.dias === 0 ? 'hoje' : `em ${prox.dias} d`}` : ''}</span>
+          {hora && <span className="pessoa-hora"><span aria-hidden="true">🕒</span> melhor hora: {faixaCurta(hora.faixa)}</span>}
+        </span>
+      </a>
+      <FaleiHoje p={p} salvar={salvar} compacto />
+    </li>
   );
 }
 
@@ -757,6 +769,7 @@ function Canais() {
 
 /** Cartão do Início: o que fazer hoje pelas suas relações. */
 export function HojeRelacoes() {
+  const travado = useTravado();
   const [pessoas, setPessoas] = useState<Pessoa[] | null>(null);
   useEffect(() => {
     let vivo = true;
@@ -764,6 +777,14 @@ export function HojeRelacoes() {
     return () => { vivo = false; };
   }, []);
   if (!pessoas) return null;
+  if (travado) {
+    return (
+      <section className="painel painel-faixa hoje-relacoes" aria-labelledby="hoje-rel">
+        <span className="sobretitulo" id="hoje-rel">Hoje nas Relações</span>
+        <p className="nota-lateral">As Relações estão travadas. <a href="#/relacoes">Abrir Relações</a></p>
+      </section>
+    );
+  }
   const itens = hojeNasRelacoes(pessoas);
   const rotulo = { data: 'Data', missao: 'Missão', contato: 'Contato' } as const;
   return (
@@ -920,7 +941,6 @@ export function PessoaTela({ id }: { id?: string }) {
       </header>
       <Meandro className="meandro-ficha" />
       {editando && <EditarPessoa p={p} salvar={salvar} remover={remover} fechar={() => setEditando(false)} />}
-      <CaminhoRelacao p={p} salvar={salvar} irPara={trocarAba} />
       <nav className="abas-ficha" role="tablist" aria-label="Partes da ficha">
         {ABAS.map((a) => (
           <button key={a.id} type="button" role="tab" aria-selected={aba === a.id} className={`aba${aba === a.id ? ' ativa' : ''}`} onClick={() => trocarAba(a.id)}>
@@ -933,6 +953,7 @@ export function PessoaTela({ id }: { id?: string }) {
       {aba === 'ficha' && (
       <div className="grade-ficha aba-conteudo">
         <div className="coluna-ficha">
+          <CaminhoRelacao p={p} salvar={salvar} irPara={trocarAba} />
           <AnotarRapido p={p} salvar={salvar} />
           <div className="duas-colunas">
             <section className="painel" aria-labelledby="t-disse">
@@ -989,7 +1010,7 @@ export function PessoaTela({ id }: { id?: string }) {
         <div className="coluna-ficha gavetas">
           <h2 className="sobretitulo gavetas-titulo">Mais sobre {p.nome.split(/\s+/)[0]}</h2>
           <Gaveta titulo="Jeito de falar" resumo={p.jeito?.conversa ? `${p.jeito.conversa.mensagens} mensagens lidas` : p.jeito?.exemplos.length ? `${p.jeito.exemplos.length} mensagens` : 'importar conversa'}><JeitoDeFalar p={p} salvar={salvar} /></Gaveta>
-          <Gaveta titulo="Melhor horário para falar" resumo={p.jeito?.conversa?.horarios ? 'pela conversa' : p.rotina && (p.rotina.semana.length || p.rotina.fds.length) ? 'pela rotina' : undefined}><MelhorHorario p={p} salvar={salvar} /></Gaveta>
+          <Gaveta id="gaveta-horario" titulo="Melhor horário para falar" resumo={p.jeito?.conversa?.horarios ? 'pela conversa' : p.rotina && (p.rotina.semana.length || p.rotina.fds.length) ? 'pela rotina' : undefined}><MelhorHorario p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Retrato de personalidade" resumo={p.retrato?.respostas.some((v) => v > 0) ? 'feito' : 'por fazer'}><RetratoPessoa p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Datas" resumo={p.datas.length ? `${p.datas.length}` : undefined}><Datas p={p} salvar={salvar} /></Gaveta>
           <Gaveta titulo="Mapa de descobertas"><MapaDescobertas p={p} /></Gaveta>

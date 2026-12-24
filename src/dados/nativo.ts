@@ -11,7 +11,12 @@ type Mensagens = {
 /** Prints e áudios: o que chega pelo Compartilhar e a transcrição feita no celular. */
 export const mensagens = registerPlugin<Mensagens>('Mensagens');
 
-const arquivos = registerPlugin<{ guardar(o: { nome: string; texto: string; tipo: string }): Promise<{ guardado: boolean }> }>('Arquivos');
+export const arquivos = registerPlugin<{
+  guardar(o: { nome: string; texto: string; tipo: string }): Promise<{ guardado: boolean }>;
+  /** escolhe um arquivo uma vez e guarda a permissão de regravar nele */
+  escolherDestino(o: { nome: string; tipo: string; texto?: string }): Promise<{ guardado: boolean; uri?: string; nome?: string }>;
+  gravarEm(o: { uri: string; texto: string }): Promise<{ guardado: boolean }>;
+}>('Arquivos');
 
 /** Abre a tela do Android para escolher onde guardar. Devolve false se a pessoa desistiu. */
 export async function guardarNoAndroid(nome: string, texto: string, tipo: string) {

@@ -82,6 +82,8 @@ export type Pessoa = {
   retornos?: import('./caminho').Retorno[];
   /** horários em que a pessoa costuma estar livre, marcados por você */
   rotina?: import('./horarios').Rotina;
+  /** dias em que vocês conversaram, marcados com um toque em "Falei hoje" */
+  contatos?: Date[];
   criadaEm: Date;
   atualizadaEm: Date;
 };
@@ -125,9 +127,30 @@ export function diasDesde(d: Date, hoje = new Date()) {
   return Math.floor((meiaNoite(hoje).getTime() - meiaNoite(d).getTime()) / DIA);
 }
 
+/** A conversa mais recente que o app conhece: diário, "Falei hoje" ou a última mensagem da conversa importada. */
 export function ultimaConversa(p: Pessoa): Date | null {
-  if (!p.conversas.length) return null;
-  return p.conversas.reduce((a, c) => (c.em > a ? c.em : a), p.conversas[0].em);
+  const datas = [
+    ...p.conversas.map((c) => c.em),
+    ...(p.contatos ?? []),
+    ...(p.jeito?.conversa?.ultima ? [p.jeito.conversa.ultima] : []),
+  ].map((d) => new Date(d)).filter((d) => !Number.isNaN(d.getTime()));
+  if (!datas.length) return null;
+  return datas.reduce((a, d) => (d > a ? d : a));
+}
+
+const mesmoDia = (a: Date, b: Date) => a.toDateString() === b.toDateString();
+
+/** Vocês já conversaram hoje (marcado em "Falei hoje")? */
+export function falouHoje(p: Pessoa, hoje = new Date()): boolean {
+  return (p.contatos ?? []).some((d) => mesmoDia(new Date(d), hoje));
+}
+
+/** Marca ou desmarca que vocês conversaram hoje. Guarda só a data, nada do que foi dito. */
+export function marcarFalei(p: Pessoa, agora = new Date()): Pessoa {
+  const lista = (p.contatos ?? []).map((d) => new Date(d));
+  const contatos = falouHoje(p, agora) ? lista.filter((d) => !mesmoDia(d, agora)) : [...lista, agora].slice(-120);
+  // falou com a pessoa: o "sem resposta" deixa de valer
+  return { ...p, contatos, aguardando: falouHoje(p, agora) ? p.aguardando : undefined };
 }
 
 export function proximaData(p: Pessoa, hoje = new Date()) {
@@ -405,6 +428,9 @@ export function juntarFichas(atual: Pessoa, nova: Pessoa): Pessoa {
     favoritos: junta(atual.favoritos, nova.favoritos),
     datas: [...atual.datas, ...nova.datas.filter((d) => !datasVistas.has(`${d.titulo.toLowerCase()}|${d.dia}`))],
     conversas: [...atual.conversas, ...nova.conversas.filter((x) => !atual.conversas.some((y) => y.plano === x.plano && y.reflexao === x.reflexao))],
+    ...(atual.contatos || nova.contatos ? {
+      contatos: [...(atual.contatos ?? []), ...(nova.contatos ?? []).filter((d) => !(atual.contatos ?? []).some((x) => new Date(x).toDateString() === new Date(d).toDateString()))].map((d) => new Date(d)),
+    } : {}),
   };
 }
 

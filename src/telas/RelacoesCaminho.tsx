@@ -1,11 +1,35 @@
 import { useState, type FormEvent } from 'react';
 import { conhecimento, conselhoSilencio, oQueFunciona, sugestaoDoDia, type Aba, type Retorno } from '../dados/caminho';
-import { horarioDeHoje } from '../dados/horarios';
+import { faixaCurta, melhorHoraHoje } from '../dados/horarios';
 import { acharDia, comArtigo, comLembretes, lembretesDeHoje, lembretesFuturos, perguntaSobre, quandoTexto } from '../dados/lembrar';
-import { novoId, type Pessoa } from '../dados/relacoes';
+import { falouHoje, marcarFalei, novoId, type Pessoa } from '../dados/relacoes';
 import { tocar } from '../dados/sons';
 
-/** O caminho da relação: quanto você já conhece a pessoa, o próximo passo, a sugestão do dia e o que fazer sem resposta. */
+/** Abre a gaveta do melhor horário, na aba Ficha, e rola até ela. */
+export function abrirGavetaHorario() {
+  const d = document.getElementById('gaveta-horario') as HTMLDetailsElement | null;
+  if (!d) return;
+  d.open = true;
+  d.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/** Botão "Falei hoje": um toque marca que vocês conversaram. Só guarda a data. */
+export function FaleiHoje({ p, salvar, compacto }: { p: Pessoa; salvar: (p: Pessoa) => Promise<unknown> | void; compacto?: boolean }) {
+  const feito = falouHoje(p);
+  return (
+    <button
+      type="button"
+      className={`falei${feito ? ' feito' : ''}${compacto ? ' compacto' : ''}`}
+      aria-pressed={feito}
+      aria-label={compacto ? (feito ? `Você falou com ${p.nome} hoje. Tocar desfaz.` : `Marcar que falei com ${p.nome} hoje`) : undefined}
+      onClick={() => { tocar('toque'); salvar(marcarFalei(p)); }}
+    >
+      {feito ? '✓ Falou hoje' : 'Falei hoje'}
+    </button>
+  );
+}
+
+/** O caminho da relação: a sugestão do dia, a melhor hora, o que fazer sem resposta e quanto você já conhece a pessoa. */
 export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: Pessoa) => Promise<unknown> | void; irPara: (a: Aba) => void }) {
   const [copiado, setCopiado] = useState(false);
   const [novo, setNovo] = useState('');
@@ -56,42 +80,40 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
     return salvar({ ...p, aguardando, atualizadaEm: new Date() });
   };
 
-  return (
-    <section className="painel caminho-rel" aria-label="Caminho da relação">
-      <div className="caminho-nivel">
-        <span className="sobretitulo">O quanto você conhece {nome}</span>
-        <strong>{c.nivel.nome} · {c.pontos}%</strong>
-        <span className="caminho-barra" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={c.pontos}><span style={{ width: `${c.pontos}%` }} /></span>
-        <span className="nota-lateral">{c.nivel.descricao}{c.proximoNivel ? ` Próximo nível: ${c.proximoNivel.nome}, em ${c.proximoNivel.min}%.` : ''}</span>
-        {c.proximo && (
-          <button type="button" className="caminho-passo" onClick={() => irPara(c.proximo!.aba)}>
-            <span className="sobretitulo">Próximo passo</span>
-            <span>{c.proximo.texto}</span>
-            <span className="nota-lateral">{c.proximo.onde} ›</span>
-          </button>
-        )}
-      </div>
+  const hora = melhorHoraHoje(p, hoje);
 
+  return (
+    <section className="painel caminho-rel" aria-label="Hoje com a pessoa">
       <div className={`caminho-dia caminho-${dia.tipo}`}>
         <span className="sobretitulo">{dia.titulo}</span>
         <p>{dia.texto}</p>
         {dia.tipo !== 'espaco' && (avaliadoHoje ? (
           <p className="nota-lateral">Anotado. {avaliadoHoje.nota > 0 ? 'O app vai sugerir mais coisas assim.' : avaliadoHoje.nota < 0 ? 'Essa não volta, e o app vai sugerir menos coisas desse tipo.' : 'Obrigado pelo retorno.'}</p>
         ) : (
-          <div className="caminho-retorno">
+          <div className="caminho-retorno" role="group" aria-label="Fez? Como foi?">
             <span className="nota-lateral">Fez? Como foi?</span>
-            <button type="button" className="botao-secundario" onClick={() => avaliar(1)}>Aproximou</button>
-            <button type="button" className="link-botao" onClick={() => avaliar(0)}>Tanto faz</button>
-            <button type="button" className="link-botao" onClick={() => avaliar(-1)}>Não funcionou</button>
+            <button type="button" className="retorno-botao" onClick={() => avaliar(1)}>Aproximou</button>
+            <button type="button" className="retorno-botao" onClick={() => avaliar(0)}>Tanto faz</button>
+            <button type="button" className="retorno-botao" onClick={() => avaliar(-1)}>Não funcionou</button>
           </div>
         ))}
-        {horarioDeHoje(p) && <p className="nota-lateral caminho-horario">🕒 {horarioDeHoje(p)}</p>}
         {funciona.length > 0 && (
           <p className="nota-lateral">
             O que funciona com {nome}: {funciona.map((x) => `${x.rotulo.toLowerCase()}, ${x.media > 0.15 ? 'aproxima' : x.media < -0.15 ? 'não funciona muito' : 'resultado médio'}`).join('; ')}.
           </p>
         )}
       </div>
+
+      <button type="button" className={`hora-hoje${hora ? '' : ' sem-hora'}`} onClick={abrirGavetaHorario}>
+        <span aria-hidden="true">🕒</span>
+        {hora ? (
+          <span><span className="hora-rotulo">Melhor hora hoje</span> <strong>{faixaCurta(hora.faixa)}</strong>
+            <span className="nota-lateral">{hora.forca === 'rotina' ? 'pela rotina que você marcou' : `${hora.pct}% de respostas rápidas em ${hora.n} casos`}</span></span>
+        ) : (
+          <span><span className="hora-rotulo">Melhor hora para falar</span> <span className="nota-lateral">importe a conversa ou marque a rotina de {nome}</span></span>
+        )}
+        <span className="hora-ver" aria-hidden="true">›</span>
+      </button>
 
       {paraHoje.filter((l) => l.id !== dia.lembreteId).length > 0 && (
       <div className="caminho-lembrar">
@@ -110,7 +132,6 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
       )}
       {s && (
       <div className="caminho-silencio">
-          <>
             <span className="sobretitulo">Sem resposta {s.dias > 0 ? `há ${s.dias} ${s.dias === 1 ? 'dia' : 'dias'}` : 'há pouco'}</span>
             <strong>{s.titulo}</strong>
             <p>{s.texto}</p>
@@ -125,10 +146,25 @@ export function CaminhoRelacao({ p, salvar, irPara }: { p: Pessoa; salvar: (p: P
               {s.fase === 'leve' && <button type="button" className="link-botao" onClick={() => marcar({ ...p.aguardando!, leveEm: new Date() })}>Mandei a mensagem leve</button>}
             </span>
             <span className="nota-lateral">O app não sabe por que {nome} não respondeu. Pode ser cansaço, correria ou outra coisa. Não tire conclusões só pelo silêncio.</span>
-          </>
       </div>
       )}
-      <button type="button" className="botao caminho-escrever" onClick={() => { irPara('conversas'); setTimeout(() => document.getElementById('melhorar-mensagem')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>Escrever mensagem para {nome}</button>
+      <div className="caminho-acoes">
+        <button type="button" className="botao caminho-escrever" onClick={() => { irPara('conversas'); setTimeout(() => document.getElementById('melhorar-mensagem')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>Escrever mensagem</button>
+        <FaleiHoje p={p} salvar={salvar} />
+      </div>
+
+      <div className="caminho-nivel">
+        <span className="caminho-nivel-linha">
+          <span>Você conhece {nome}: <strong>{c.nivel.nome} · {c.pontos}%</strong></span>
+          <span className="caminho-barra" role="progressbar" aria-label={`O quanto você conhece ${nome}`} aria-valuemin={0} aria-valuemax={100} aria-valuenow={c.pontos}><span style={{ width: `${c.pontos}%` }} /></span>
+        </span>
+        {c.proximo && (
+          <button type="button" className="caminho-passo" onClick={() => irPara(c.proximo!.aba)}>
+            <span>Próximo passo: {c.proximo.texto}</span>
+            <span className="nota-lateral">{c.proximo.onde} ›</span>
+          </button>
+        )}
+      </div>
 
       <details className="caminho-mais">
         <summary>{!s ? `Lembrar de perguntar e “${nome} não respondeu”` : 'Lembrar de perguntar'}</summary>

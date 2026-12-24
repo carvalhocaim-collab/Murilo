@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Partes } from '../componentes/Dividir';
 import { PlanoRotina } from '../componentes/PlanoRotina';
 import { Sincronia } from '../componentes/Sincronia';
+import { CopiaProtegida } from '../componentes/CopiaProtegida';
+import { decifrarCopia, ehCopiaCifrada } from '../dados/copiaCifrada';
 import { VersaoAndroid } from '../componentes/VersaoAndroid';
 import { correcaoAutomatica, ligarCorrecaoAutomatica } from '../dados/correcao';
 import { apagarChaveAntiga, dentroDoClaude, temChaveAntiga } from '../dados/coruja';
@@ -68,7 +70,12 @@ export function Ajustes({ parte }: { parte?: string }) {
 
   async function restaurar(f: File) {
     try {
-      const texto = await f.text();
+      let texto = await f.text();
+      if (ehCopiaCifrada(texto)) {
+        const senha = window.prompt('Esta cópia está protegida. Digite a senha da cópia:');
+        if (!senha) return;
+        texto = await decifrarCopia(texto, senha);
+      }
       const copia = lerCopia(texto);
       const ok = window.confirm(
         `Restaurar a cópia de ${dataHora(copia.exportadoEm)}? ` +
@@ -204,6 +211,7 @@ export function Ajustes({ parte }: { parte?: string }) {
                 />
               </label>
             </div>
+            <CopiaProtegida aoGuardar={() => setUltima(ultimaCopia())} />
             {temCopiaAutomatica() && (
               <div className="copia-automatica">
                 <h3 className="titulo-pequeno">Cópia automática</h3>
