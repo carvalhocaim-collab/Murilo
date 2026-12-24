@@ -1966,3 +1966,29 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .lembrar-form { display: grid; gap: 0.35rem; }
 .lembrar-form .linha-form { display: flex; gap: 0.5rem; }
 .lembrar-form .linha-form input { flex: 1; min-width: 0; }
+
+/* Melhorar minha mensagem */
+.avisos-rascunho { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.35rem; }
+.avisos-rascunho li { padding: 0.4rem 0.6rem; border-left: 4px solid var(--pedra); font-size: 0.95em; }
+.avisos-rascunho .aviso-bom { border-left-color: var(--azul); }
+.avisos-rascunho .aviso-atencao { border-left-color: var(--terracota); }
+.versoes { display: grid; gap: 0.75rem; margin-top: 0.75rem; }
+.versao { display: grid; gap: 0.3rem; padding: 0.75rem; border: 1px solid var(--pedra); border-radius: 8px; }
+.versao-texto { margin: 0; white-space: pre-wrap; font-size: 1.05em; }
+
+/* Gavetas: ferramentas guardadas na ficha */
+.gavetas { display: grid; gap: 0.5rem; }
+.gavetas-titulo { margin: 0.5rem 0 0; }
+.gaveta { border: 1px solid var(--borda); background: var(--superficie); }
+.gaveta > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; padding: 0.85rem 1rem; font-weight: 600; }
+.gaveta > summary::-webkit-details-marker { display: none; }
+.gaveta > summary::after { content: '+'; font-weight: 400; color: var(--terracota); margin-left: auto; }
+.gaveta[open] > summary::after { content: '−'; }
+.gaveta-resumo { font-weight: 400; font-size: 0.9em; color: var(--texto-suave, inherit); opacity: 0.8; margin-left: auto; text-align: right; }
+.gaveta-conteudo > .painel { border: 0; border-top: 1px solid var(--borda); }
+.gaveta-conteudo > .painel > h2.sobretitulo:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.caminho-mais > summary { cursor: pointer; color: var(--azul); }
+.caminho-mais[open] > summary { margin-bottom: 0.75rem; }
+.caminho-mais > div { display: grid; gap: 1rem; }
+.caminho-escrever { justify-self: start; }
+#melhorar-mensagem { scroll-margin-top: calc(var(--topo, 0px) + 72px); }
