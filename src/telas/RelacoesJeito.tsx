@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { tipoDoArquivo, transcrever } from '../dados/anexo';
-import { analisarConversa, importarConversa, lerArquivoConversa, palpiteRemetente, remetentes, type MensagemWhats, type Remetente } from '../dados/conversaWhats';
+import { analisarConversa, dicasConexao, importarConversa, lerArquivoConversa, palpiteRemetente, remetentes, type MensagemWhats, type Remetente } from '../dados/conversaWhats';
 import { erroIA, useIA } from '../dados/ia';
 import {
   adicionarExemplo, descreverEstilo, separarMensagens, juntarPistas, lerEstilo, lerLeitura, pistaParaRetrato, promptLeitura, type FonteExemplo, type PistaJeito,
@@ -90,7 +90,8 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
 
   async function guardarConversa() {
     if (!conversa?.escolha) return;
-    const { resumo, exemplos: amostra } = importarConversa(conversa.msgs, conversa.escolha, novoId);
+    const outros = conversa.rs.filter((r) => r.nome !== conversa.escolha);
+    const { resumo, exemplos: amostra } = importarConversa(conversa.msgs, conversa.escolha, novoId, new Date(), outros.length === 1 ? outros[0].nome : undefined);
     const manuais = exemplos.filter((e) => e.fonte !== 'texto' || !amostra.some((a) => a.texto === e.texto)).slice(-10);
     await salvar({ ...p, jeito: { ...(j ?? { exemplos: [] }), exemplos: [...amostra, ...manuais], conversa: resumo } });
     setConversa(null);
@@ -178,6 +179,21 @@ export function JeitoDeFalar({ p, salvar }: { p: Pessoa; salvar: Salvar }) {
         </div>
       )}
       {confirmadas.length > 0 && <p className="nota-lateral">{confirmadas.length} {confirmadas.length === 1 ? 'pista confirmada foi' : 'pistas confirmadas foram'} para o Retrato.</p>}
+
+      {j?.conversa?.meu && (
+        <div className="meu-jeito">
+          <h3 className="titulo-pequeno">Seu jeito com {nome}: mensagens de mais conexão</h3>
+          <p className="nota-lateral">
+            Contado na conversa: você começou {j.conversa.meu.iniciativa}% das conversas, {j.conversa.meu.perguntas}% das suas mensagens têm pergunta e elas têm umas {Math.round(j.conversa.meu.minhasPalavras)} palavras (as de {nome}, {Math.round(j.conversa.meu.delaPalavras)}).
+          </p>
+          <ul>
+            {dicasConexao(j.conversa.meu, nome).map((d) => (
+              <li key={d.titulo}><strong>{d.titulo}.</strong> {d.texto}{d.exemplo && <span className="caminho-exemplo"> {d.exemplo}</span>}</li>
+            ))}
+          </ul>
+          <p className="nota-lateral">São tendências, não regras: use do seu jeito. Conexão vem de prestar atenção no que a pessoa conta e responder com interesse, não de frases prontas.</p>
+        </div>
+      )}
 
       <div className="importar-conversa">
         <h3 className="titulo-pequeno">Conversa inteira do WhatsApp</h3>

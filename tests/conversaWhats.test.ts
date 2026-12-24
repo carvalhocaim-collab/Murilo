@@ -1,6 +1,6 @@
 import { deflateRawSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { amostraRecente, analisarConversa, importarConversa, palpiteRemetente, remetentes, textoDoZip } from '../src/dados/conversaWhats';
+import { amostraRecente, analisarConversa, dicasConexao, importarConversa, lerMeuJeito, palpiteRemetente, remetentes, textoDoZip } from '../src/dados/conversaWhats';
 
 const ANDROID = [
   '01/03/2025 10:00 - As mensagens e as ligações são protegidas com a criptografia de ponta a ponta.',
@@ -88,5 +88,34 @@ describe('formato com período do dia e áudios', () => {
     const { resumo } = importarConversa(msgs, 'Bia', () => 'x');
     expect(resumo.audios).toBe(1);
     expect(resumo.mensagens).toBe(1);
+  });
+});
+
+describe('seu jeito na conversa', () => {
+  const linhas: string[] = [];
+  for (let d = 1; d <= 14; d++) {
+    const dia = `${String(d).padStart(2, '0')}/05/2026`;
+    linhas.push(`${dia} 9:00 da manhã - Bia: hoje aconteceu uma coisa muito doida na escola, a professora brigou com a sala inteira por causa de um celular que tocou`);
+    linhas.push(`${dia} 9:05 da manhã - Caio: ${d % 2 ? 'kkkk' : 'nossa'}`);
+    linhas.push(`${dia} 9:10 da manhã - Bia: você vai na festa sábado?`);
+    linhas.push(`${dia} 9:12 da manhã - Caio: vou sim`);
+  }
+  const msgs = analisarConversa(linhas.join('\n'));
+  it('conta respostas curtas a textões, perguntas e iniciativa', () => {
+    const j = lerMeuJeito(msgs, 'Caio', 'Bia')!;
+    expect(j.longasDela).toBe(14);
+    expect(j.curtasParaLongas).toBe(14);
+    expect(j.iniciativa).toBe(0);
+    expect(j.perguntasSemResposta).toBe(0);
+  });
+  it('as dicas começam pelo que mais pesa', () => {
+    const d = dicasConexao(lerMeuJeito(msgs, 'Caio', 'Bia')!, 'Bia');
+    expect(d[0].titulo).toMatch(/textão|conta muito/i);
+    expect(d.length).toBeLessThanOrEqual(4);
+    expect(d.some((x) => /Puxe conversa/.test(x.titulo))).toBe(true);
+  });
+  it('a importação guarda o seu jeito quando a conversa é a dois', () => {
+    const { resumo } = importarConversa(msgs, 'Bia', () => 'x', new Date(), 'Caio');
+    expect(resumo.meu?.minhas).toBe(28);
   });
 });

@@ -32,7 +32,7 @@ export type JeitoFalar = {
   leitura?: LeituraIA;
   pistas?: PistaJeito[];
   /** resumo da conversa inteira do WhatsApp, lida no aparelho (o texto da conversa não fica guardado) */
-  conversa?: { remetente: string; mensagens: number; audios?: number; primeira?: Date; ultima?: Date; importadaEm: Date; estilo: Estilo | null };
+  conversa?: { remetente: string; mensagens: number; audios?: number; primeira?: Date; ultima?: Date; importadaEm: Date; estilo: Estilo | null; /** como você escreve com a pessoa (contado no aparelho) */ meu?: import('./conversaWhats').MeuJeito | null };
 };
 
 export const MAX_EXEMPLOS = 40;

@@ -1956,3 +1956,5 @@ a.casa:active { transform: translateY(4px); box-shadow: none !important; }
 .importar-conversa { display: grid; gap: 0.5rem; margin: 1rem 0; padding-top: 0.75rem; border-top: 1px solid var(--pedra); }
 .importar-conversa > .botao-secundario { justify-self: start; }
 .escolha-remetente { border: 1px solid var(--pedra); border-radius: 8px; padding: 0.6rem 0.75rem; display: grid; gap: 0.35rem; }
+.meu-jeito { display: grid; gap: 0.4rem; margin-top: 1rem; padding: 0.75rem; border-left: 4px solid var(--azul); background: var(--superficie); }
+.meu-jeito ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; }

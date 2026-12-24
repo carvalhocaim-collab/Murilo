@@ -151,7 +151,7 @@ export function estiloPonderado(msgs: MensagemWhats[]): Estilo | null {
 }
 
 /** Monta o que fica guardado na ficha a partir da conversa inteira. */
-export function importarConversa(msgs: MensagemWhats[], remetente: string, novoId: () => string, agora = new Date()) {
+export function importarConversa(msgs: MensagemWhats[], remetente: string, novoId: () => string, agora = new Date(), eu?: string) {
   const audios = msgs.filter((m) => m.quem === remetente && m.audio).length;
   const dela = msgs.filter((m) => m.quem === remetente && !m.audio);
   const datas = dela.map((m) => m.em).filter((d): d is Date => !!d && !isNaN(+d));
@@ -162,7 +162,134 @@ export function importarConversa(msgs: MensagemWhats[], remetente: string, novoI
     ...(datas.length ? { primeira: datas[0], ultima: datas[datas.length - 1] } : {}),
     importadaEm: agora,
     estilo: estiloPonderado(dela),
+    ...(eu ? { meu: lerMeuJeito(msgs, eu, remetente) } : {}),
   };
   const exemplos: Exemplo[] = amostraRecente(dela).map((m) => ({ id: novoId(), texto: m.texto.slice(0, 1500), fonte: 'texto', em: m.em ?? agora }));
   return { resumo, exemplos };
+}
+
+// ---------------------------------------------------------------------------
+// O seu jeito na conversa: dicas para mensagens de mais conexão
+// ---------------------------------------------------------------------------
+// Baseado em pesquisa sobre conversa e vínculo: responder aos "convites" do outro (Gottman, "bids"),
+// reagir com interesse às boas notícias (Gable, 2004, resposta ativa e construtiva), fazer perguntas de continuação
+// (Huang e colegas, 2017) e dividir a iniciativa. Tudo contado no aparelho; nada sai do celular.
+
+export type MeuJeito = {
+  minhas: number;
+  /** % das suas mensagens com pergunta */
+  perguntas: number;
+  /** palavras por mensagem: suas e dela */
+  minhasPalavras: number;
+  delaPalavras: number;
+  /** % das conversas (depois de 6 h de silêncio) que você começou */
+  iniciativa: number;
+  /** mensagens longas dela (15+ palavras) que você respondeu só com algo curtinho ("kkk", "sim", "nossa") */
+  curtasParaLongas: number;
+  longasDela: number;
+  /** perguntas dela que ficaram sem resposta sua no mesmo dia */
+  perguntasSemResposta: number;
+  perguntasDela: number;
+  /** % das suas respostas que devolvem com uma pergunta quando ela conta algo */
+  continuacao: number;
+};
+
+export type DicaConexao = { titulo: string; texto: string; exemplo?: string };
+
+const palavras = (t: string) => t.split(/\s+/).filter(Boolean).length;
+const CURTINHA = /^(?:k{2,}|(?:ha){2,}|rs+|sim|s|n|não|nao|ok|blz|beleza|nossa|sério|serio|aham|uhum|ss|top|massa|daora|legal|verdade|pois é|é|eh|ata|ah|oxe|mds|kk|😂|🤣|😭|👍|❤️|\p{Extended_Pictographic})[\s!?.]*$/iu;
+
+/** Lê como você escreve com a pessoa. `eu` é o seu nome na conversa. Sem mensagens suficientes, devolve null. */
+export function lerMeuJeito(msgs: MensagemWhats[], eu: string, ela: string): MeuJeito | null {
+  const txt = msgs.filter((m) => !m.audio && (m.quem === eu || m.quem === ela));
+  const minhas = txt.filter((m) => m.quem === eu);
+  const delas = txt.filter((m) => m.quem === ela);
+  if (minhas.length < 10 || delas.length < 10) return null;
+  const media = (xs: MensagemWhats[]) => Math.round((xs.reduce((s, m) => s + palavras(m.texto), 0) / xs.length) * 10) / 10;
+  // conversas e iniciativa (todas as mensagens, inclusive áudio, contam como começo)
+  const todas = msgs.filter((m) => m.em && (m.quem === eu || m.quem === ela));
+  let conversas = 0, minhasIniciativas = 0;
+  todas.forEach((m, i) => {
+    const antes = todas[i - 1];
+    if (!antes || +m.em! - +antes.em! > 6 * 36e5) { conversas++; if (m.quem === eu) minhasIniciativas++; }
+  });
+  // respostas: a próxima mensagem minha depois de uma dela
+  // (áudios contam como resposta, mas não dá para saber o que diziam)
+  const conv = msgs.filter((m) => m.quem === eu || m.quem === ela);
+  let longas = 0, curtas = 0, pergDela = 0, semResp = 0, relatos = 0, devolvi = 0;
+  for (let i = 0; i < conv.length; i++) {
+    const m = conv[i];
+    if (m.quem !== ela || conv[i + 1]?.quem === ela) continue; // olha o fim de cada sequência dela
+    const resp = conv[i + 1];
+    const respondeu = !!resp && (!m.em || !resp.em || +resp.em - +m.em < 24 * 36e5);
+    const bloco: string[] = [];
+    for (let k = i; k >= 0 && conv[k].quem === ela; k--) if (!conv[k].audio) bloco.unshift(conv[k].texto);
+    const tudo = bloco.join(' ');
+    if (palavras(tudo) >= 15) {
+      longas++;
+      if (respondeu && !resp.audio && CURTINHA.test(resp.texto.trim())) curtas++;
+      if (!tudo.includes('?') && !(respondeu && resp.audio)) { relatos++; if (respondeu && resp.texto.includes('?')) devolvi++; }
+    }
+    if (tudo.includes('?')) { pergDela++; if (!respondeu) semResp++; }
+  }
+  return {
+    minhas: minhas.length,
+    perguntas: pct(minhas.filter((m) => m.texto.includes('?')).length, minhas.length),
+    minhasPalavras: media(minhas),
+    delaPalavras: media(delas),
+    iniciativa: pct(minhasIniciativas, conversas),
+    curtasParaLongas: curtas,
+    longasDela: longas,
+    perguntasSemResposta: semResp,
+    perguntasDela: pergDela,
+    continuacao: pct(devolvi, relatos),
+  };
+}
+
+const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
+
+/** Até 4 dicas, das mais úteis para as menos, a partir do que foi contado. Sempre com o seu jeito, sem frases para decorar. */
+export function dicasConexao(j: MeuJeito, nome: string): DicaConexao[] {
+  const d: (DicaConexao & { peso: number })[] = [];
+  if (j.longasDela >= 3 && j.curtasParaLongas / j.longasDela >= 0.2) d.push({
+    peso: j.curtasParaLongas / j.longasDela + 0.5,
+    titulo: 'Quando contam muito, responda com mais',
+    texto: `Em ${j.curtasParaLongas} de ${j.longasDela} vezes que ${nome} mandou um textão, a resposta foi só algo curtinho (“kkk”, “nossa”, “sério”). Para quem contou, isso pode soar como desinteresse, mesmo sem ser. Pegue um detalhe do que foi dito e comente ou pergunte sobre ele.`,
+    exemplo: 'Em vez de “nossa kkk”: “nossa, e aí? ela falou isso na sua cara mesmo?”',
+  });
+  if (j.continuacao < 35 && j.longasDela >= 3) d.push({
+    peso: (35 - j.continuacao) / 35 + 0.3,
+    titulo: 'Faça a pergunta de continuação',
+    texto: `Quando ${nome} conta algo, só ${j.continuacao}% das suas respostas devolvem uma pergunta sobre o assunto. Pesquisas com conversas reais mostram que perguntas que continuam o que o outro disse fazem a pessoa gostar mais da conversa e de quem perguntou.`,
+    exemplo: '“e como você ficou depois disso?”, “o que foi a melhor parte?”',
+  });
+  if (j.perguntasDela >= 3 && j.perguntasSemResposta / j.perguntasDela >= 0.2) d.push({
+    peso: j.perguntasSemResposta / j.perguntasDela + 0.4,
+    titulo: 'Não deixe pergunta no vácuo',
+    texto: `${j.perguntasSemResposta} de ${j.perguntasDela} perguntas de ${nome} ficaram sem resposta sua no mesmo dia. Pergunta é um convite para conversar. Se não der para responder na hora, um “já te respondo direito” resolve.`,
+  });
+  if (j.iniciativa < 35) d.push({
+    peso: (35 - j.iniciativa) / 35,
+    titulo: 'Puxe conversa mais vezes',
+    texto: `Você começou ${j.iniciativa}% das conversas. Quando um lado sempre começa, ele pode sentir que gosta mais. Puxe assunto com algo que lembrou ${nome}: um meme, uma música, algo que contou.`,
+  });
+  if (j.iniciativa > 75) d.push({
+    peso: (j.iniciativa - 75) / 25,
+    titulo: 'Deixe espaço para a pessoa vir',
+    texto: `Você começou ${j.iniciativa}% das conversas. É ótimo mostrar interesse, mas deixe às vezes que ${nome} venha até você. Isso ajuda a ver o ritmo de ${nome}.`,
+  });
+  if (j.minhasPalavras > j.delaPalavras * 2 && j.minhasPalavras >= 10) d.push({
+    peso: 0.5,
+    titulo: 'Equilibre o tamanho',
+    texto: `Suas mensagens têm umas ${Math.round(j.minhasPalavras)} palavras, e as de ${nome} umas ${Math.round(j.delaPalavras)}. Mensagens muito maiores que as do outro podem pesar. Tente chegar mais perto do tamanho das mensagens de ${nome}.`,
+  });
+  if (j.perguntas < 10) d.push({
+    peso: 0.35,
+    titulo: 'Pergunte mais',
+    texto: `Só ${j.perguntas}% das suas mensagens têm pergunta. Perguntas sobre a vida de ${nome} (não só “e aí?”) mostram que você quer conhecer ${nome}.`,
+  });
+  d.sort((a, b) => b.peso - a.peso);
+  const out = d.slice(0, 4).map(({ peso: _peso, ...x }) => x);
+  if (!out.length) out.push({ titulo: 'Você está indo bem', texto: `Pelo que deu para contar, você responde ao que ${nome} conta, pergunta e divide a iniciativa. Continue reagindo com interesse às coisas boas que ${nome} conta: isso é o que mais aproxima.` });
+  return out;
 }
