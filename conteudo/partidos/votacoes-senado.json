@@ -1,0 +1,700 @@
+{
+ "conferido": "2026-12-24",
+ "lista": [
+  {
+   "id": "senado-arcabouco",
+   "data": "21 de junho de 2023",
+   "igual": "arcabouco",
+   "total": [
+    57,
+    17
+   ],
+   "votos": {
+    "uniao": [
+     8,
+     0
+    ],
+    "mdb": [
+     11,
+     0
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     13,
+     0
+    ],
+    "pt": [
+     7,
+     0
+    ],
+    "pl": [
+     1,
+     10
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "pdt": [
+     3,
+     0
+    ],
+    "pp": [
+     1,
+     5
+    ],
+    "republicanos": [
+     3,
+     1
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     2,
+     0
+    ],
+    "rede": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-arcabouco"
+   ]
+  },
+  {
+   "id": "senado-marco-temporal",
+   "data": "27 de setembro de 2023",
+   "igual": "marco-temporal",
+   "total": [
+    43,
+    21
+   ],
+   "votos": {
+    "uniao": [
+     8,
+     0
+    ],
+    "mdb": [
+     3,
+     4
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pt": [
+     0,
+     7
+    ],
+    "podemos": [
+     7,
+     0
+    ],
+    "pdt": [
+     1,
+     2
+    ],
+    "pp": [
+     5,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "psd": [
+     4,
+     5
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "pl": [
+     7,
+     1
+    ],
+    "psdb": [
+     1,
+     0
+    ],
+    "rede": [
+     0,
+     1
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-marco"
+   ]
+  },
+  {
+   "id": "senado-tributaria",
+   "data": "8 de novembro de 2023",
+   "igual": "tributaria",
+   "total": [
+    53,
+    24
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     1
+    ],
+    "mdb": [
+     11,
+     0
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     13,
+     0
+    ],
+    "pl": [
+     1,
+     10
+    ],
+    "pt": [
+     8,
+     0
+    ],
+    "podemos": [
+     4,
+     3
+    ],
+    "pp": [
+     2,
+     4
+    ],
+    "republicanos": [
+     0,
+     4
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     1,
+     1
+    ],
+    "pdt": [
+     2,
+     0
+    ],
+    "rede": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-trib"
+   ]
+  },
+  {
+   "id": "senado-stf",
+   "data": "22 de novembro de 2023",
+   "nome": "Limitar decisões individuais no STF",
+   "oque": "Proibir que um ministro sozinho suspenda uma lei aprovada pelo Congresso.",
+   "sim": "Uma lei votada por centenas de eleitos não deve cair pela decisão de uma pessoa só.",
+   "nao": "Há casos urgentes em que esperar o tribunal todo causa um dano que não se desfaz.",
+   "depois": "A proposta seguiu para a Câmara. A Comissão de Justiça aprovou em 2024, e em dezembro de 2026 ela ainda esperava uma comissão especial.",
+   "total": [
+    52,
+    18
+   ],
+   "votos": {
+    "uniao": [
+     7,
+     0
+    ],
+    "mdb": [
+     4,
+     3
+    ],
+    "psd": [
+     7,
+     4
+    ],
+    "pl": [
+     11,
+     1
+    ],
+    "pt": [
+     1,
+     7
+    ],
+    "podemos": [
+     7,
+     0
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     3,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "psdb": [
+     2,
+     0
+    ],
+    "pdt": [
+     1,
+     1
+    ],
+    "rede": [
+     0,
+     1
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-stf",
+    "sen-stf",
+    "cam-stf"
+   ]
+  },
+  {
+   "id": "senado-drogas",
+   "data": "16 de abril de 2024",
+   "nome": "PEC das Drogas",
+   "oque": "Escrever na Constituição que ter droga é crime em qualquer quantidade, separando o usuário do traficante.",
+   "sim": "Dá uma regra clara e evita que a Justiça libere o porte.",
+   "nao": "Trata como caso de polícia o que é de saúde e pode prender mais gente pobre como traficante.",
+   "depois": "A Comissão de Justiça da Câmara aprovou em 2024, e em dezembro de 2026 a proposta ainda esperava uma comissão especial.",
+   "total": [
+    53,
+    9
+   ],
+   "votos": {
+    "mdb": [
+     5,
+     3
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "psd": [
+     10,
+     0
+    ],
+    "pt": [
+     0,
+     6
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "uniao": [
+     6,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "pl": [
+     11,
+     0
+    ],
+    "pdt": [
+     1,
+     0
+    ],
+    "podemos": [
+     4,
+     0
+    ],
+    "psdb": [
+     1,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-drogas",
+    "sen-drogas",
+    "ab-drogas"
+   ]
+  },
+  {
+   "id": "senado-ambiental",
+   "data": "21 de maio de 2025",
+   "nome": "Licenciamento ambiental",
+   "oque": "Criar uma lei geral, mais simples, para autorizar obras que afetam o meio ambiente.",
+   "sim": "Acaba com a demora e a confusão de regras que travam obras necessárias.",
+   "nao": "Afrouxa o controle e aumenta o risco de desastres e de dano a povos tradicionais.",
+   "depois": "Lula vetou partes, e o Congresso derrubou 52 itens do veto em novembro de 2025. A lei vale desde fevereiro de 2026, com ações no STF ainda sem julgamento no começo de dezembro.",
+   "total": [
+    54,
+    13
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     0
+    ],
+    "pdt": [
+     1,
+     2
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "pl": [
+     12,
+     0
+    ],
+    "pt": [
+     0,
+     8
+    ],
+    "podemos": [
+     4,
+     0
+    ],
+    "psb": [
+     1,
+     1
+    ],
+    "pp": [
+     6,
+     0
+    ],
+    "republicanos": [
+     4,
+     0
+    ],
+    "mdb": [
+     7,
+     0
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "psdb": [
+     3,
+     0
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-ambiental",
+    "sen-ambiental",
+    "ab-ambiental",
+    "stf-ambiental"
+   ]
+  },
+  {
+   "id": "senado-deputados",
+   "data": "25 de junho de 2025",
+   "nome": "Mais vagas de deputado",
+   "oque": "Aumentar a Câmara de 513 para 531 deputados.",
+   "sim": "Acompanha o crescimento da população sem tirar vaga de nenhum estado.",
+   "nao": "Cria mais gasto. Bastava redistribuir as 513 vagas entre os estados.",
+   "depois": "Lula vetou em julho de 2025, e o STF manteve o número de 513 para a eleição de 2026.",
+   "repare": "Foi a votação mais apertada desta lista, e muitos partidos se dividiram ao meio.",
+   "total": [
+    41,
+    33
+   ],
+   "votos": {
+    "uniao": [
+     3,
+     4
+    ],
+    "mdb": [
+     8,
+     3
+    ],
+    "pdt": [
+     2,
+     1
+    ],
+    "pl": [
+     6,
+     7
+    ],
+    "pt": [
+     5,
+     4
+    ],
+    "podemos": [
+     2,
+     2
+    ],
+    "psb": [
+     1,
+     0
+    ],
+    "pp": [
+     3,
+     4
+    ],
+    "republicanos": [
+     1,
+     3
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "psdb": [
+     1,
+     2
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-deputados",
+    "sen-deputados",
+    "sen-deputados2"
+   ]
+  },
+  {
+   "id": "senado-ficha",
+   "data": "2 de setembro de 2025",
+   "nome": "Mudança na Ficha Limpa",
+   "oque": "Contar de outro jeito os oito anos em que um político condenado não pode ser candidato, com um limite de 12 anos.",
+   "sim": "Antes, alguns ficavam fora muito mais do que oito anos. A lei passa a ter um prazo certo.",
+   "nao": "Encurta a punição e enfraquece uma lei que nasceu de um abaixo-assinado popular.",
+   "depois": "Lula sancionou em setembro de 2025 com vetos. O STF começou a julgar a mudança em 2026. Não achei o resultado.",
+   "total": [
+    50,
+    24
+   ],
+   "votos": {
+    "uniao": [
+     6,
+     0
+    ],
+    "mdb": [
+     4,
+     8
+    ],
+    "pdt": [
+     2,
+     1
+    ],
+    "psd": [
+     9,
+     2
+    ],
+    "pl": [
+     11,
+     1
+    ],
+    "pt": [
+     3,
+     5
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "psb": [
+     2,
+     1
+    ],
+    "pp": [
+     8,
+     0
+    ],
+    "republicanos": [
+     1,
+     3
+    ],
+    "novo": [
+     0,
+     1
+    ],
+    "psdb": [
+     1,
+     2
+    ]
+   },
+   "outros": [],
+   "fontes": [
+    "v-sen-ficha",
+    "sen-ficha",
+    "ab-ficha"
+   ]
+  },
+  {
+   "id": "senado-dosimetria",
+   "data": "17 de dezembro de 2025",
+   "igual": "dosimetria",
+   "total": [
+    48,
+    25
+   ],
+   "votos": {
+    "republicanos": [
+     5,
+     0
+    ],
+    "mdb": [
+     2,
+     7
+    ],
+    "pdt": [
+     0,
+     2
+    ],
+    "pl": [
+     15,
+     0
+    ],
+    "pt": [
+     0,
+     9
+    ],
+    "psb": [
+     4,
+     0
+    ],
+    "pp": [
+     5,
+     1
+    ],
+    "novo": [
+     1,
+     0
+    ],
+    "uniao": [
+     4,
+     0
+    ],
+    "psd": [
+     6,
+     5
+    ],
+    "podemos": [
+     2,
+     1
+    ],
+    "psdb": [
+     3,
+     0
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Sem partido",
+     "votos": [
+      1,
+      0
+     ]
+    }
+   ],
+   "fontes": [
+    "v-sen-dosimetria"
+   ]
+  },
+  {
+   "id": "senado-escala-6x1",
+   "data": "14 de outubro de 2026",
+   "igual": "escala-6x1",
+   "total": [
+    75,
+    1
+   ],
+   "votos": {
+    "republicanos": [
+     5,
+     1
+    ],
+    "mdb": [
+     9,
+     0
+    ],
+    "psb": [
+     7,
+     0
+    ],
+    "pl": [
+     12,
+     0
+    ],
+    "pt": [
+     9,
+     0
+    ],
+    "psd": [
+     14,
+     0
+    ],
+    "pp": [
+     7,
+     0
+    ],
+    "psdb": [
+     4,
+     0
+    ],
+    "podemos": [
+     3,
+     0
+    ],
+    "uniao": [
+     2,
+     0
+    ],
+    "avante": [
+     1,
+     0
+    ],
+    "pdt": [
+     1,
+     0
+    ]
+   },
+   "outros": [
+    {
+     "nome": "Sem partido",
+     "votos": [
+      1,
+      0
+     ]
+    }
+   ],
+   "fontes": [
+    "v-sen-escala",
+    "sen-6x1"
+   ]
+  }
+ ]
+}

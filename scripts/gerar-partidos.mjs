@@ -11,6 +11,8 @@ const erro = (m) => { throw new Error(`partidos: ${m}`); };
 
 const { partidos, semDeputado, semPartido, fundoSemDeputado, conferido } = json('partidos.json');
 const votacoes = json('votacoes.json');
+const senado = json('votacoes-senado.json');
+const doacoes = json('doacoes.json');
 const guia = json('guia.json');
 const fontes = json('fontes.json');
 
@@ -22,7 +24,7 @@ const usar = (ids, onde) => {
 };
 const soma = (lista, f) => lista.reduce((n, x) => n + f(x), 0);
 
-for (const d of [conferido, votacoes.conferido, guia.conferido]) if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) erro(`data "conferido" inválida: ${d}`);
+for (const d of [conferido, votacoes.conferido, senado.conferido, doacoes.conferido, guia.conferido]) if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) erro(`data "conferido" inválida: ${d}`);
 
 for (const p of partidos) {
   for (const k of ['origem', 'diz', 'cobrar']) usar(p[k].fontes, `${p.id}: ${k}`);
@@ -39,7 +41,15 @@ if (ids.size !== 30) erro(`são 30 partidos registrados, e a lista tem ${ids.siz
 if (soma(partidos, (p) => p.deputados) + semPartido.deputados !== 513) erro('os deputados não somam 513');
 if (soma(partidos, (p) => p.senadores) + semPartido.senadores !== 81) erro('os senadores não somam 81');
 
-for (const v of votacoes.lista) {
+// As do Senado sobre a mesma proposta aproveitam o texto da Câmara ("igual").
+const votacoesSenado = senado.lista.map(({ igual, ...v }) => {
+  if (!igual) return v;
+  const camara = votacoes.lista.find((x) => x.id === igual) ?? erro(`${v.id}: votação desconhecida ${igual}`);
+  const { oque, sim, nao, depois } = camara;
+  return { nome: camara.nome, oque, sim, nao, ...(depois && !depois.startsWith('O Senado') && { depois }), ...v };
+});
+for (const v of [...votacoes.lista, ...votacoesSenado]) {
+  for (const k of ['nome', 'data', 'oque', 'sim', 'nao']) if (!v[k]) erro(`${v.id}: falta ${k}`);
   usar(v.fontes, v.id);
   for (const id of Object.keys(v.votos)) if (!ids.has(id)) erro(`${v.id}: partido desconhecido ${id}`);
   [0, 1].forEach((i) => {
@@ -47,6 +57,9 @@ for (const v of votacoes.lista) {
     if (total !== v.total[i]) erro(`${v.id}: ${i ? 'não' : 'sim'} soma ${total}, e o total é ${v.total[i]}`);
   });
 }
+usar(doacoes.fontes, 'doações');
+for (const id of ids) if (!doacoes.porPartido[id]) erro(`${id}: sem doações`);
+for (const id of Object.keys(doacoes.porPartido)) if (!ids.has(id)) erro(`doações: partido desconhecido ${id}`);
 for (const j of votacoes.juntos) usar(j.fontes, j.titulo);
 
 const { polarizacao: pol } = guia;
@@ -60,10 +73,12 @@ const saida = {
   partidos: [...partidos].sort((a, b) => b.deputados - a.deputados || a.sigla.localeCompare(b.sigla, 'pt')),
   semDeputado: semDeputado.map((p) => ({ ...p, fundo: fundoSemDeputado[p.id] })).sort((a, b) => a.sigla.localeCompare(b.sigla, 'pt')),
   votacoes: votacoes.lista,
+  votacoesSenado,
+  doacoes,
   juntos: votacoes.juntos,
   ...guia,
   cartoes,
   fontes: Object.entries(fontes).map(([id, f]) => ({ id, ...f })),
 };
 writeFileSync(join(raiz, 'src/conteudo/partidos.json'), JSON.stringify(saida, null, 1) + '\n');
-console.log(`Partidos: ${partidos.length} com deputados, ${semDeputado.length} sem, ${votacoes.lista.length} votações`);
+console.log(`Partidos: ${partidos.length} com deputados, ${semDeputado.length} sem, ${votacoes.lista.length} votações na Câmara, ${votacoesSenado.length} no Senado`);

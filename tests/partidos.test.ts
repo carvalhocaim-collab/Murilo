@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { cartaoPorId, dadosDosPartidos as d, direitoDoCartao, ehCartaoDaTrilha, temaDireitoPorId } from '../src/conteudo';
 import { descreverContexto } from '../src/dados/coruja';
 import { materiaDaEscrita, materiaDoCartao } from '../src/dados/materias';
-import { coincidencias, ladoDoPartido, SITUACOES } from '../src/dados/partidos';
+import { coincidencias, ladoDoPartido, milhoes, SITUACOES, totalDoado } from '../src/dados/partidos';
 import { buscarNoApp } from '../src/dados/superCoruja';
 
 const votacao = (id: string) => d.votacoes.find((v) => v.id === id)!;
@@ -40,6 +40,26 @@ describe('Os partidos', () => {
     expect(de(r, 'pt')).toEqual([1, 2]);
     expect(de(r, 'pv')).toEqual([0, 1]);
     expect(de(r, 'missao')).toEqual([0, 0]);
+  });
+
+  it('o Senado usa o texto da Câmara quando a proposta é a mesma, com o seu próprio placar', () => {
+    const v = d.votacoesSenado.find((x) => x.id === 'senado-dosimetria')!;
+    expect(v.oque).toBe(votacao('dosimetria').oque);
+    expect(v.total).toEqual([48, 25]);
+    expect(new Set(d.votacoesSenado.map((x) => x.id)).size).toBe(10);
+    // A escala 6x1 foi aprovada no Senado: "O Senado aprovou" não cabe como o que veio depois.
+    expect(d.votacoesSenado.find((x) => x.id === 'senado-escala-6x1')?.depois).toBeUndefined();
+  });
+
+  it('mostra as doações de todos os partidos, com nome só a partir de R$ 100 mil', () => {
+    for (const p of [...d.partidos, ...d.semDeputado]) {
+      const x = d.doacoes.porPartido[p.id];
+      expect(totalDoado(p.id)).toBeCloseTo(x.partido + x.candidatos);
+      for (const m of x.maiores) expect(m.valor).toBeGreaterThanOrEqual(0.1);
+    }
+    expect(milhoes(0.019)).toBe('R$ 19 mil');
+    expect(milhoes(1.2)).toBe('R$ 1,2 milhão');
+    expect(milhoes(81.66)).toBe('R$ 81,7 milhões');
   });
 
   it('os cartões e a escrita contam em Política, sem erguer o templo', () => {

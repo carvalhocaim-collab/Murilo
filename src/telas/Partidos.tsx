@@ -6,7 +6,7 @@ import { PerguntarCoruja } from '../componentes/PerguntarCoruja';
 import { SessaoCartoes } from '../componentes/SessaoCartoes';
 import { dadosDosPartidos as dados, partidoPorId, type Partido, type SituacaoCaso, type VotacaoPartidos } from '../conteudo';
 import { dataConferida, numerosVelhos } from '../dados/brasil';
-import { coincidencias, milhoes, SITUACOES, type Resposta, type Respostas } from '../dados/partidos';
+import { coincidencias, milhoes, SITUACOES, totalDoado, umaCasa, type Resposta, type Respostas } from '../dados/partidos';
 import { NaoEncontrado } from './Modulo';
 import './partidos.css';
 
@@ -188,33 +188,45 @@ function VotoAsCegas() {
   );
 }
 
-const notaTexto = (n: number | null) => (n === null ? 'sem nota' : n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
+/** Cada votação num capítulo: o que era, os dois lados e o placar por partido. */
+const Votacoes = ({ lista }: { lista: VotacaoPartidos[] }) => (
+  <Capitulos inicial={null} itens={lista.map((v) => ({
+    id: v.id, titulo: v.nome, sobre: `${v.data} · ${v.total[0]} a ${v.total[1]}`,
+    conteudo: (
+      <>
+        <p className="texto-leitura">{v.oque}</p>
+        <dl className="ficha-lei">
+          <div><dt>Quem é a favor diz</dt><dd>{v.sim}</dd></div>
+          <div><dt>Quem é contra diz</dt><dd>{v.nao}</dd></div>
+          {v.repare && <div><dt>Repare</dt><dd>{v.repare}</dd></div>}
+          {v.depois && <div><dt>E depois?</dt><dd>{v.depois}</dd></div>}
+        </dl>
+        {v.ver && <p><a href={v.ver.rota}>{v.ver.texto}</a></p>}
+        <PlacarPorPartido v={v} />
+        <Fontes ids={v.fontes} />
+      </>
+    ),
+  }))} />
+);
+
+const notaTexto = (n: number | null) => (n === null ? 'sem nota' : umaCasa(n));
 
 function Comparar() {
   const maior = Math.max(...dados.partidos.map((p) => p.fundo));
   const linhas = [...dados.partidos, ...dados.semDeputado].sort((a, b) => b.fundo - a.fundo);
+  const doadas = linhas.map((p) => ({ ...p, total: totalDoado(p.id) })).sort((a, b) => b.total - a.total);
   return (
     <>
       <section aria-labelledby="t-votacoes">
         <h2 id="t-votacoes" className="titulo-secao">Como votaram na Câmara</h2>
         <p className="nota-lateral">Seis votações conhecidas, de 2023 a 2026. Os placares foram conferidos com os votos registrados na Câmara e contam os partidos como eram no dia.</p>
-        <Capitulos inicial={null} itens={dados.votacoes.map((v) => ({
-          id: v.id, titulo: v.nome, sobre: `${v.data} · ${v.total[0]} a ${v.total[1]}`,
-          conteudo: (
-            <>
-              <p className="texto-leitura">{v.oque}</p>
-              <dl className="ficha-lei">
-                <div><dt>Quem é a favor diz</dt><dd>{v.sim}</dd></div>
-                <div><dt>Quem é contra diz</dt><dd>{v.nao}</dd></div>
-                {v.repare && <div><dt>Repare</dt><dd>{v.repare}</dd></div>}
-                {v.depois && <div><dt>E depois?</dt><dd>{v.depois}</dd></div>}
-              </dl>
-              {v.ver && <p><a href={v.ver.rota}>{v.ver.texto}</a></p>}
-              <PlacarPorPartido v={v} />
-              <Fontes ids={v.fontes} />
-            </>
-          ),
-        }))} />
+        <Votacoes lista={dados.votacoes} />
+      </section>
+
+      <section aria-labelledby="t-votacoes-senado">
+        <h2 id="t-votacoes-senado" className="titulo-secao">Como votaram no Senado</h2>
+        <p className="nota-lateral">Dez votações conhecidas, de 2023 a 2026: cinco são as mesmas propostas da Câmara. A PEC da Blindagem não aparece porque parou numa comissão. Os placares vêm dos votos registrados no Senado, com o partido de cada senador no dia.</p>
+        <Votacoes lista={dados.votacoesSenado} />
       </section>
 
       <section className="painel" aria-labelledby="t-juntos">
@@ -233,13 +245,27 @@ function Comparar() {
               <li key={p.id}>
                 <span className="linha-voto-nome">{p.sigla}</span>
                 <span className="barra-voto" aria-hidden="true"><i className="barra-fundo" style={{ width: `${(p.fundo / maior) * 100}%` }} /></span>
-                <span className="linha-voto-placar">{p.fundo.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</span>
+                <span className="linha-voto-placar">{umaCasa(p.fundo)}</span>
               </li>
             ))}
           </ul>
           <Fontes ids={['fundao']} />
         </details>
-        <p className="cuidado"><strong>O que falta aqui.</strong> Não reuni os doadores de cada partido. Dá para ver quem doou e quanto cada campanha gastou no site do TSE: <a href="https://divulgacandcontas.tse.jus.br" target="_blank" rel="noreferrer">DivulgaCandContas</a>.</p>
+        <details className="painel">
+          <summary>Doações de pessoas em 2026, partido por partido</summary>
+          <p className="nota-lateral">Em milhões de reais, somando o que foi doado ao partido e aos candidatos dele. Não entra dinheiro público, nem o que o candidato pôs do próprio bolso.</p>
+          <ul className="linhas-voto">
+            {doadas.map((p) => (
+              <li key={p.id}>
+                <span className="linha-voto-nome">{p.sigla}</span>
+                <span className="barra-voto" aria-hidden="true"><i className="barra-fundo" style={{ width: `${(p.total / doadas[0].total) * 100}%` }} /></span>
+                <span className="linha-voto-placar">{umaCasa(p.total)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="nota-lateral">Os maiores doadores estão na página de cada partido. Para ver todos, um por um, abra o <a href="https://divulgacandcontas.tse.jus.br" target="_blank" rel="noreferrer">DivulgaCandContas</a>, do TSE.</p>
+          <Fontes ids={dados.doacoes.fontes} />
+        </details>
       </section>
 
       <section aria-labelledby="t-regras-partidos">
@@ -328,6 +354,8 @@ function Julgar() {
 function UmPartido({ p }: { p: Partido }) {
   const usadas = (Object.keys(SITUACOES) as SituacaoCaso[]).filter((s) => p.casos.some((c) => c.status === s));
   const votacoes = dados.votacoes.filter((v) => v.votos[p.id]);
+  const noSenado = dados.votacoesSenado.filter((v) => v.votos[p.id]);
+  const doado = dados.doacoes.porPartido[p.id];
   return (
     <div className="pagina estreita">
       <a href="#/politica/partidos" className="voltar">‹ Os partidos</a>
@@ -367,8 +395,18 @@ function UmPartido({ p }: { p: Partido }) {
 
       <section aria-labelledby="t-votou">
         <h2 id="t-votou" className="titulo-secao">Como votou</h2>
-        {votacoes.length > 0 ? <><LegendaVoto /><ul className="linhas-voto larga">{votacoes.map((v) => <LinhaVoto key={v.id} nome={v.nome} votos={v.votos[p.id]} />)}</ul></> : <p>Não há votos deste partido nas votações desta área.</p>}
+        {votacoes.length + noSenado.length > 0 ? <LegendaVoto /> : <p>Não há votos deste partido nas votações desta área.</p>}
+        {votacoes.length > 0 && <><h3>Na Câmara</h3><ul className="linhas-voto larga">{votacoes.map((v) => <LinhaVoto key={v.id} nome={v.nome} votos={v.votos[p.id]} />)}</ul></>}
+        {noSenado.length > 0 && <><h3>No Senado</h3><ul className="linhas-voto larga">{noSenado.map((v) => <LinhaVoto key={v.id} nome={v.nome} votos={v.votos[p.id]} />)}</ul></>}
         <p className="nota-lateral">O que era cada votação e as fontes estão na parte Comparar, em <a href="#/politica/partidos">Os partidos</a>.</p>
+      </section>
+
+      <section aria-labelledby="t-doou">
+        <h2 id="t-doou" className="titulo-secao">Quem doou em 2026</h2>
+        <p className="texto-leitura">{plural(doado.pessoas, 'pessoa doou', 'pessoas doaram')} {milhoes(totalDoado(p.id))}: {milhoes(doado.partido)} ao partido e {milhoes(doado.candidatos)} direto aos candidatos dele.</p>
+        {doado.maiores.length > 0 && <p>Quem mais doou: {doado.maiores.map((x) => `${x.nome} (${milhoes(x.valor)})`).join(', ')}.</p>}
+        <p className="nota-lateral">Doar é legal, e a lei manda mostrar quem doou. O nome aparece aqui a partir de R$ 100 mil, e a mesma pessoa pode doar a vários partidos. Contas entregues ao TSE até {dataConferida(dados.doacoes.conferido)}.</p>
+        <Fontes ids={dados.doacoes.fontes} />
       </section>
 
       <section aria-labelledby="t-casos">

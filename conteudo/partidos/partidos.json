@@ -35,6 +35,7 @@
           "titulo": "Jair Bolsonaro, ex-presidente",
           "texto": "Condenado pelo STF em setembro de 2025 a 27 anos e 3 meses pela tentativa de golpe. A defesa diz que a pena é excessiva e, com a lei nova, pediu a redução para cerca de 22 anos. O pedido ainda não tinha resposta em 19 de dezembro de 2026.",
           "fontes": [
+            "s-golpe",
             "dosimetriafim",
             "bolsodef"
           ]
@@ -44,6 +45,7 @@
           "titulo": "Desvio de emendas no Maranhão e em Sergipe",
           "texto": "Em março de 2026, o STF condenou por corrupção passiva os deputados Josimar Maranhãozinho e Pastor Gil e o ex-deputado João Bosco. Todos foram absolvidos da acusação de organização criminosa.",
           "fontes": [
+            "s-emendas",
             "plemendas"
           ]
         },
@@ -52,6 +54,9 @@
           "titulo": "Carla Zambelli, ex-deputada",
           "texto": "Condenada em 2025 a 10 anos por invasão de sistema da Justiça e a 5 anos e 3 meses por porte ilegal de arma e constrangimento. Perdeu o mandato.",
           "fontes": [
+            "s-zambelli1",
+            "s-zambelli2",
+            "s-zambelli3",
             "stfparl"
           ]
         },
@@ -60,6 +65,8 @@
           "titulo": "Valdemar Costa Neto, presidente do partido",
           "texto": "Condenado no mensalão a 7 anos e 10 meses por corrupção passiva e lavagem. Recebeu indulto em 2016. O partido se chamava PR.",
           "fontes": [
+            "s-valdemar1",
+            "s-valdemar2",
             "stfparl"
           ]
         },
@@ -68,6 +75,7 @@
           "titulo": "Paulo Feijó, ex-deputado",
           "texto": "Condenado em 2017 a 12 anos e 6 meses por corrupção e lavagem, no caso da máfia das ambulâncias. O partido se chamava PR.",
           "fontes": [
+            "s-feijo",
             "stfparl"
           ]
         },
@@ -84,6 +92,8 @@
           "titulo": "Flávio Bolsonaro, senador",
           "texto": "Denunciado em novembro de 2026 por calúnia contra Lula. Também é investigado pelo dinheiro do filme Dark Horse, ligado ao dono do Banco Master. Ele nega irregularidade.",
           "fontes": [
+            "ab-flavio",
+            "ab-darkhorse",
             "pendentes"
           ]
         }
@@ -126,6 +136,9 @@
           "titulo": "Mensalão",
           "texto": "O STF condenou em 2012 dirigentes do partido, como José Dirceu, José Genoino e Delúbio Soares, e o deputado João Paulo Cunha. As penas acabaram depois por indulto ou extinção.",
           "fontes": [
+            "s-dirceu1",
+            "s-dirceu2",
+            "s-genoino",
             "mensalao",
             "stfparl"
           ]
@@ -135,6 +148,8 @@
           "titulo": "Lula, presidente",
           "texto": "Foi condenado e preso na Lava Jato. Em 2021 o STF anulou as condenações, porque Curitiba não era o lugar certo para julgar, e considerou o juiz Sergio Moro parcial no caso do triplex. Sem condenação, vale a presunção de inocência. Mas o STF não julgou se ele cometeu ou não os crimes.",
           "fontes": [
+            "s-lula",
+            "s-moro",
             "lula"
           ]
         },
@@ -143,6 +158,7 @@
           "titulo": "Jaques Wagner, senador",
           "texto": "Investigado no caso do Banco Master por suspeita de benefícios. Ele nega ter agido pelo banco.",
           "fontes": [
+            "ab-wagner",
             "master"
           ]
         }
@@ -186,6 +202,7 @@
           "titulo": "Cássio Taniguchi e Jairo Ataíde, do antigo DEM",
           "texto": "Condenados pelo STF em 2011 e 2012 por crime de responsabilidade. As penas prescreveram.",
           "fontes": [
+            "s-taniguchi",
             "stfparl"
           ]
         },
@@ -194,6 +211,7 @@
           "titulo": "Juscelino Filho, ex-ministro das Comunicações",
           "texto": "Denunciado em 2025 pela Procuradoria-Geral, por suspeita de corrupção com emendas em Vitorino Freire, no Maranhão. O STF ainda não decidiu se abre o processo. Ele nega. Era do União e foi para o PSDB em março de 2026.",
           "fontes": [
+            "ab-juscelino",
             "juscelino",
             "juscpsdb"
           ]
@@ -239,6 +257,7 @@
           "titulo": "Éder Mauro, deputado",
           "texto": "Condenado pelo STF em 2020 a pagar multa por difamação, quando era do PSD.",
           "fontes": [
+            "s-edermauro",
             "stfparl"
           ]
         },
@@ -287,14 +306,19 @@
           "titulo": "Nelson Meurer, ex-deputado",
           "texto": "Foi o primeiro parlamentar condenado pelo STF na Lava Jato, em 2018: 13 anos e 9 meses por corrupção e lavagem.",
           "fontes": [
+            "s-meurer",
             "meurer"
           ]
         },
         {
           "status": "condenacao",
           "titulo": "Paulo Maluf, Pedro Henry e Ivo Cassol",
-          "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013).",
+          "texto": "O STF condenou Maluf por lavagem (2017), Henry no mensalão (2012) e Cassol por fraude em licitação (2013). As penas de Maluf foram extintas em 2023, por indulto.",
           "fontes": [
+            "ab-maluf",
+            "s-maluf",
+            "s-henry",
+            "s-cassol",
             "stfparl"
           ]
         },
@@ -303,6 +327,7 @@
           "titulo": "O “quadrilhão do PP”",
           "texto": "A denúncia de organização criminosa contra parlamentares do partido foi rejeitada pelo STF em 2021.",
           "fontes": [
+            "s-ppquad",
             "ppquad"
           ]
         },
@@ -311,6 +336,7 @@
           "titulo": "Ciro Nogueira, presidente do partido",
           "texto": "Alvo de operação da Polícia Federal em maio de 2026, por suspeita de receber vantagens do Banco Master. A defesa nega ilegalidade.",
           "fontes": [
+            "ab-ciro",
             "ciro"
           ]
         }
@@ -361,6 +387,7 @@
           "titulo": "Euclydes Pettersen, ex-deputado",
           "texto": "Denunciado pela Procuradoria-Geral em dezembro de 2026, com outras 19 pessoas, no caso dos descontos ilegais do INSS. Ele nega participação.",
           "fontes": [
+            "ab-pettersen",
             "pettersen"
           ]
         }
@@ -402,8 +429,11 @@
         {
           "status": "condenacao",
           "titulo": "Geddel Vieira Lima, ex-ministro",
-          "texto": "Condenado pelo STF em 2019 a 14 anos, no caso dos R$ 51 milhões guardados num apartamento.",
+          "texto": "Condenado pelo STF em 2019 a 14 anos e 10 meses, no caso dos R$ 51 milhões guardados num apartamento. Em 2021, o STF manteve a condenação por lavagem, mas retirou a de associação criminosa. Está em liberdade condicional desde 2022.",
           "fontes": [
+            "s-geddel1",
+            "s-geddel2",
+            "s-geddel3",
             "geddel"
           ]
         },
@@ -412,6 +442,7 @@
           "titulo": "Natan Donadon, ex-deputado",
           "texto": "Condenado em 2010 a 13 anos por desvio de dinheiro público e quadrilha. Perdeu o mandato em 2014.",
           "fontes": [
+            "s-donadon",
             "stfparl"
           ]
         },
@@ -420,6 +451,8 @@
           "titulo": "Zé Gerardo, Marçal Filho, Asdrúbal Bentes e Celso Jacob",
           "texto": "Os quatro ex-deputados foram condenados pelo STF entre 2010 e 2017, por crimes como compra de votos e falsificação de documento. Só Jacob foi preso. A pena de Marçal Filho prescreveu.",
           "fontes": [
+            "s-asdrubal",
+            "s-jacob",
             "stfparl"
           ]
         },
@@ -434,8 +467,10 @@
         {
           "status": "anulada",
           "titulo": "Eduardo Cunha, ex-presidente da Câmara",
-          "texto": "O STF anulou em 2023 uma condenação dele na Lava Jato.",
+          "texto": "O STF anulou em 2023, por 3 votos a 2, uma condenação de 15 anos e 11 meses na Lava Jato. Para a maioria, o caso era da Justiça Eleitoral, e não de Curitiba.",
           "fontes": [
+            "ab-cunha",
+            "s-cunha",
             "cunha"
           ]
         }
@@ -511,10 +546,11 @@
       "em2026": "Fez parte da coligação de Lula.",
       "casos": [
         {
-          "status": "condenacao",
+          "status": "prescrita",
           "titulo": "Abelardo Camarinha, ex-deputado",
-          "texto": "Condenado pelo STF em 2012 por crime de responsabilidade, com pena alternativa.",
+          "texto": "Condenado pelo STF em 2012 a quatro meses por crime de responsabilidade, quando era prefeito de Marília. O crime já tinha prescrito, e ele não cumpriu a pena.",
           "fontes": [
+            "cf-camarinha",
             "stfparl"
           ]
         }
@@ -559,8 +595,9 @@
         {
           "status": "punicao",
           "titulo": "Glauber Braga, deputado",
-          "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025. Não é uma condenação da Justiça.",
+          "texto": "A Câmara suspendeu o mandato dele por seis meses em dezembro de 2025, por 318 votos a 141, por expulsar um militante da Casa com empurrões e chutes. Ele disse que reagiu a ofensas contra a mãe. Não é uma condenação da Justiça.",
           "fontes": [
+            "c-glauber",
             "glauber"
           ]
         }
@@ -614,18 +651,22 @@
           ]
         },
         {
-          "status": "absolvicao",
+          "status": "prescrita",
           "titulo": "Marco Tebaldi, ex-deputado",
-          "texto": "Condenado por crime de responsabilidade e absolvido pelo STF em 2015.",
+          "texto": "Condenado pelo STF em 2014 por desvio de dinheiro público, mas a pena já tinha prescrito. Em 2015, foi absolvido em outro processo, sobre uma contratação sem licitação.",
           "fontes": [
+            "s-tebaldi1",
+            "conjur-tebaldi",
             "stfparl"
           ]
         },
         {
           "status": "absolvicao",
           "titulo": "Aécio Neves, presidente do partido",
-          "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público disse que ia recorrer, e não achei o desfecho.",
+          "texto": "Foi absolvido em 2022 pela Justiça Federal de São Paulo da acusação de corrupção no caso da JBS. O Ministério Público recorreu, e o tribunal manteve a absolvição em 2023, por unanimidade.",
           "fontes": [
+            "trf3-1",
+            "trf3-2",
             "aecio"
           ]
         }
@@ -674,6 +715,8 @@
           "titulo": "Protógenes Queiroz, ex-deputado",
           "texto": "Condenado pelo STF em 2014 por violar segredo da função e por fraude processual.",
           "fontes": [
+            "s-protogenes",
+            "s-protogenes2",
             "stfparl"
           ]
         }
@@ -779,18 +822,22 @@
       "em2026": "Fez parte da coligação de Lula.",
       "casos": [
         {
-          "status": "condenacao",
+          "status": "recurso",
           "titulo": "Acir Gurgacz, ex-senador",
-          "texto": "Condenado pelo STF em 2018 por crime contra o sistema financeiro.",
+          "texto": "Condenado pelo STF em 2018 a 4 anos e 6 meses por crime contra o sistema financeiro. Em agosto de 2026, o ministro Nunes Marques suspendeu a condenação, por dúvida se o STF podia julgar o caso. A decisão ainda dependia da Segunda Turma. Não achei o desfecho.",
           "fontes": [
+            "s-gurgacz1",
+            "s-gurgacz2",
+            "gp-gurgacz",
             "stfparl"
           ]
         },
         {
           "status": "investigacao",
           "titulo": "Weverton Rocha, senador",
-          "texto": "Investigado no caso dos descontos do INSS. Ele diz que não há base para isso.",
+          "texto": "Investigado no caso dos descontos do INSS. A Polícia Federal fez buscas em agosto de 2026, por ordem do STF. Ele diz que a operação é política e que não tem nada a esconder.",
           "fontes": [
+            "ab-weverton",
             "master",
             "cpmi"
           ]
@@ -885,6 +932,8 @@
           "titulo": "Roberto Jefferson, ex-presidente do PTB",
           "texto": "Condenado no mensalão. Em 2024, o STF o condenou de novo, por ataques aos Poderes, calúnia e homofobia. Ele ficou fora da direção do PRD.",
           "fontes": [
+            "s-jefferson",
+            "s-jefferson2",
             "mensalao",
             "jefferson",
             "pprd"
@@ -893,8 +942,13 @@
         {
           "status": "condenacao",
           "titulo": "Daniel Silveira, José Tatico e Nilton Capixaba, do antigo PTB",
-          "texto": "O STF condenou Silveira por ameaças à democracia (2022), Tatico por crimes contra a Previdência (2010) e Capixaba por corrupção (2018).",
+          "texto": "O STF condenou Silveira a 8 anos e 9 meses por ameaças à democracia (2022), e anulou em 2023 o indulto dado por Bolsonaro. Condenou Tatico por crimes contra a Previdência (2010), mas a pena foi extinta em 2013. Condenou Capixaba por corrupção (2018).",
           "fontes": [
+            "s-silveira1",
+            "s-silveira2",
+            "s-tatico1",
+            "s-tatico2",
+            "s-capixaba",
             "stfparl"
           ]
         }
@@ -941,8 +995,10 @@
         {
           "status": "absolvicao",
           "titulo": "Paulinho da Força, presidente do partido",
-          "texto": "Condenado por uma turma do STF em 2020 e absolvido pelo plenário em 2023.",
+          "texto": "Condenado por uma turma do STF em 2020 a 10 anos e 2 meses, por suposto desvio de dinheiro do BNDES. O plenário reverteu em 2023, por 6 votos a 3, por falta de provas.",
           "fontes": [
+            "s-paulinho",
+            "ab-paulinho",
             "stfparl"
           ]
         },
@@ -951,6 +1007,7 @@
           "titulo": "Eurípedes Júnior, ex-presidente do partido",
           "texto": "Virou réu em 2024, acusado de desviar R$ 36 milhões de dinheiro público do antigo PROS, que se juntou ao Solidariedade. Não achei o desfecho.",
           "fontes": [
+            "ab-euripedes",
             "euripedes"
           ]
         }

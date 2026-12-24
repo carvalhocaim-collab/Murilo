@@ -291,11 +291,15 @@ export type VotacaoPartidos = {
   fontes: string[]; repare?: string; depois?: string;
   ver?: { texto: string; rota: string };
 };
+/** Doações de pessoas na campanha, em milhões de reais: ao partido e aos candidatos dele. */
+export type DoacoesPartido = { partido: number; candidatos: number; pessoas: number; maiores: { nome: string; valor: number }[] };
 export type DadosPartidos = {
   conferido: string;
   partidos: Partido[];
   semDeputado: { id: string; sigla: string; numero: number; nota: number | null; notaDe?: string; texto: string; fontes: string[]; fundo: number }[];
   votacoes: VotacaoPartidos[];
+  votacoesSenado: VotacaoPartidos[];
+  doacoes: { conferido: string; porPartido: Record<string, DoacoesPartido>; fontes: string[] };
   juntos: (ComFonte & { titulo: string; data: string })[];
   comoFunciona: NomeComFonte[];
   dinheiro: NomeComFonte[];
