@@ -21,12 +21,16 @@ import {
   type Sugestoes,
 } from '../dados/superCoruja';
 import { usePessoas } from './Relacoes';
+import { useEscondidas } from '../dados/esconder';
 
 const OBJETIVOS = ['Aceitar', 'Recusar com carinho', 'Puxar assunto', 'Pedir desculpa', 'Consolar', 'Marcar um encontro'];
 
 /** Responder com a Coruja: a mensagem que chegou + a ficha da pessoa = três sugestões. Você escolhe e envia. */
 export function Responder({ pessoaId }: { pessoaId?: string }) {
-  const { pessoas, salvar } = usePessoas();
+  const { pessoas: todas, salvar } = usePessoas();
+  // Relações escondidas: a Coruja não vê nem cita as fichas
+  const escondidas = useEscondidas();
+  const pessoas = escondidas ? todas && [] : todas;
   const ia = useIA();
   const [bruto, setBruto] = useState('');
   const [remetente, setRemetente] = useState('');
@@ -198,7 +202,7 @@ export function Responder({ pessoaId }: { pessoaId?: string }) {
         </select>
         {pessoa
           ? <p className="aviso-pequeno">A Coruja vai usar a ficha de {pessoa.nome}: o que disse, gostos, o que evitar, datas e últimas conversas.</p>
-          : nomeDetectado && <p className="aviso-pequeno">Não achei ficha de “{nomeDetectado}”. As sugestões serão mais genéricas. <a href="#/relacoes">Criar ficha</a></p>}
+          : nomeDetectado && !escondidas && <p className="aviso-pequeno">Não achei ficha de “{nomeDetectado}”. As sugestões serão mais genéricas. <a href="#/relacoes">Criar ficha</a></p>}
 
         <label htmlFor="msg-objetivo" className="sobretitulo">O que você quer com a resposta (opcional)</label>
         <input id="msg-objetivo" type="text" value={objetivo} onChange={(e) => setObjetivo(e.target.value)} placeholder="Ex.: aceitar, mas só depois das 18h" />

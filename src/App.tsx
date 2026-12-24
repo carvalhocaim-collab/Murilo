@@ -1,4 +1,6 @@
 import { ComTrava } from './telas/TravaRelacoes';
+import { abrirRelacoes, useEscondidas } from './dados/esconder';
+import { useSegurar } from './componentes/Segurar';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { LembretePausa } from './componentes/Pausas';
 import { PonteClaude } from './componentes/PonteClaude';
@@ -71,6 +73,8 @@ function Icone({ nome }: { nome: string }) {
 
 export function App() {
   const { pronto, estados, exerciciosFeitos, escritas } = useEstado();
+  const escondidas = useEscondidas();
+  const segurarParaAbrir = useSegurar(abrirRelacoes);
   const partes = useRota();
   // As frases que você guardou em Línguas viram cartões: entram no mapa antes de qualquer tela abrir.
   useMemo(() => registrarFrasesMinhas(escritas, cartaoPorId), [escritas]);
@@ -312,7 +316,7 @@ export function App() {
     { id: 'mundo', rotulo: 'Mundo', href: '#/mundo', grupo: 'Estudar' },
     { id: 'brasil', rotulo: 'Brasil hoje', href: '#/brasil', grupo: 'Vida real' },
     { id: 'direitos', rotulo: 'Direitos e leis', href: '#/direitos', grupo: 'Vida real' },
-    { id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', grupo: 'Vida real', computador: true },
+    ...(escondidas ? [] : [{ id: 'relacoes', rotulo: 'Relações', href: '#/relacoes', grupo: 'Vida real' as const, computador: true }]),
     { id: 'rascunho', rotulo: 'Filosofia do Rascunho', href: '#/rascunho', grupo: 'Seu espaço' },
     { id: 'coruja', rotulo: 'Coruja', href: '#/assistente', grupo: 'Seu espaço' },
     { id: 'ajustes', rotulo: 'Ajustes', href: '#/ajustes', grupo: 'Seu espaço' },
@@ -325,7 +329,7 @@ export function App() {
       </a>
       <header className="topo">
         <div className="topo-linha">
-          <a href="#/" className="marca">
+          <a href="#/" className="marca" {...segurarParaAbrir}>
             <Coruja />
             <span>
               Centro de Estudos <span className="marca-destaque">do Rascunho</span>

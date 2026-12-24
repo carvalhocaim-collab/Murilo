@@ -26,6 +26,7 @@ import { salvarArquivo } from '../dados/arquivo';
 import { noAndroid } from '../dados/nativo';
 import { falar, parar as pararVoz, temVoz } from '../dados/voz';
 import { TextoCoruja } from './CorujaTela';
+import { useEscondidas } from '../dados/esconder';
 
 type Fala = { papel: 'eu' | 'coruja'; texto: string; acoes?: Acao[]; consultou?: string[] };
 const GUARDA = 'rascunho.assistente';
@@ -53,7 +54,10 @@ const falarCoruja = (texto: string) => void falar(texto, 'pt-BR', 1);
 /** A Super Coruja: conversa sobre o seu dia, estudos, pessoas e ideias, com botões para agir. */
 export function Assistente() {
   const { estados, revisoes, exerciciosFeitos, ajustes } = useEstado();
-  const { pessoas, salvar } = usePessoas();
+  const { pessoas: todas, salvar } = usePessoas();
+  // Relações escondidas: a Coruja não vê nem cita as fichas
+  const escondidas = useEscondidas();
+  const pessoas = escondidas ? todas && [] : todas;
   const ia = useIA();
   const inicial = useRef(lerGuardado());
   const [falas, setFalas] = useState<Fala[]>(inicial.current.falas);
